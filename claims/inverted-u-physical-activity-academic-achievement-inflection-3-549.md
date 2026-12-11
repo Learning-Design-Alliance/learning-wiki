@@ -53,3 +53,4 @@ Cross-sectional secondary analysis of CEPS 2013–2014 baseline data (n = 12,960
 - [Urban and rural adolescents show similarly small differences in physical activity achievement returns, with the rural inflection point (3.964 h/week) slightly higher than the urban one (3.453 h/week)](urban-rural-inflection-point-difference-physical-activity.md) — a narrower finding that bears on this claim
 - [The well-being–achievement association is approximately linear, with no threshold level of depression or well-being where performance benefits or suffers most](linear-wellbeing-achievement-association.md) — related
 - [Linearized school mathematics contributed to a resilient clockwork-reality worldview](linearized-curriculum-clockwork-worldview.md) — related
+- [A mega-analysis found no nonlinear relationship between in-person and online exam scores beyond a robust linear association](no-curvilinear-online-exam-cheating-pattern.md) — related

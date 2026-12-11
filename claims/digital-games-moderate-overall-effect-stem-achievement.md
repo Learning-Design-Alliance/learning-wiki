@@ -48,3 +48,4 @@ Meta-analysis of 33 studies published 2010–2020, searched via PRISMA across si
 - [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](science-highest-es-subject-discipline.md) — related
 - [Digital game-based instruction outperformed both traditional and multimedia control treatments, with no statistically significant difference between the two control types](control-treatment-traditional-multimedia-no-difference.md) — related
 - [A meta-analysis of 17 studies finds digital games have a small overall weighted effect (d = 0.37) on mathematics learning, with effect sizes varying widely across studies](dgbl-mathematics-meta-analysis-d-037.md) — related
+- [Digital game-based STEM learning outperforms traditional STEM learning with a larger-than-medium pooled effect (g = 0.624)](meta1-dgbl-stem-medium-large-general-effect.md) — related

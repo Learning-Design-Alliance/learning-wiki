@@ -49,3 +49,4 @@ Wilcoxon Sign Test on the 20-student experimental group's pre-test and post-test
 - [The experimental group improved significantly from pre-test to post-test after learning the synthesis strategy](experimental-group-pre-post-gain.md) — possibly the same claim (merge candidate)
 - [Within the experimental group, involvement rose from pre-test through post-test and was retained four weeks later](mosaic-involvement-gains-retained-four-weeks.md) — related
 - [Classroom participation was rated significantly higher in the flipped project-based class than in the control class](flipped-translation-classroom-participation-higher.md) — related
+- [Disengagement decreased after playful service-learning and increased after the traditional methodology](playful-sl-reduced-disengagement-versus-traditional.md) — related

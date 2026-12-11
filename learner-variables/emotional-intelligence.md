@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 195 claims (131 show a difference, 38 mixed, 26 no difference) · 118 studies (51 causal, 29 associational, 16 review, 15 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 40 of 118 report an effect size · 190 claims rest on one study
+> **Evidence** · 199 claims (134 show a difference, 39 mixed, 26 no difference) · 122 studies (53 causal, 29 associational, 17 review, 16 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 41 of 122 report an effect size · 193 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -239,6 +239,10 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Hypothesized effects: PPC strengthens social-emotional competence and career readiness, with trauma as a stated boundary condition](../claims/ep4c-hypotheses-and-trauma-boundary.md) [~W] — measured as an outcome of the instruction studied
 - [Implementing proactive plus reactive circles together is associated with decreases in discipline referrals and suspensions and improvements in social and emotional skills](../claims/proactive-reactive-circles-reduce-discipline-referrals.md) [+M] — measured as an outcome of the instruction studied
 - [Restorative circles are associated with development of social-emotional skills and improved school climate, but reactive circles also produced negative outcomes such as frustration and disappointment](../claims/restorative-circles-socioemotional-and-mixed-outcomes.md) [~M] — measured as an outcome of the instruction studied
+- [Loose parts play and relaxation programs each increase preschoolers' positive emotion expression relative to a waitlist control over 12 weeks](../claims/lpp-relaxation-increase-positive-emotion-expression.md) [+W] — measured as an outcome of the instruction studied
+- [SEL programs significantly improve SE skills, attitudes toward self and others, positive social behavior, conduct problems, and emotional problems (ES = 0.20–0.31) at post-intervention among Japanese children](../claims/japanese-sel-five-outcome-category-effects.md) [+M] — measured as an outcome of the instruction studied
+- [The relaxation program increased parent-rated emotion recognition in preschoolers, with a significant omnibus test but no surviving pairwise differences](../claims/relaxation-increase-emotion-recognition-parents.md) [~M] — measured as an outcome of the instruction studied
+- [VRG training improved self- and socio-emotional awareness in people with ASD across eight reviewed studies](../claims/vrg-asd-socio-emotional-awareness-gains.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

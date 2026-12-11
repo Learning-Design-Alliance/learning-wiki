@@ -49,3 +49,4 @@ MANOVA across four class levels (N=1409). Tukey tests showed second-year student
 - [Entity theory correlates positively with performance goal orientation and incremental theory with learning goal orientation among student teachers](mindset-goal-orientation-correlation-student-teachers.md) — related
 - [Turkish student teachers score higher on entity theory than incremental theory and on performance goal orientation than learning goal orientation](turkish-student-teachers-entity-performance-higher.md) — related
 - [A one-hour presentation intervention shifts first-year university students toward a more incremental theory of intelligence in the short term](one-hour-intervention-shifts-incremental-theory-short-term.md) — related
+- [Study year was significantly associated with usability and short-term knowledge, with fourth-year students rating usability higher than second-year students](study-year-sus-kt1-association-zambia-elearning.md) — related

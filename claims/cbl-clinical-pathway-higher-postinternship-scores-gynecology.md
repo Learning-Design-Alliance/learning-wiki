@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-11
 sources:
   - id: wang-xiaoxia-2024
     resource: "https://doi.org/10.7717/peerj.17813"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In a randomized comparison of 104 experimental vs 102 control students, the experimental group performed significantly better on post-internship theoretical and skill tests (P < 0.001). [→ Wang Xiaoxia 2024](#wang-xiaoxia-2024)
@@ -56,3 +57,4 @@ Randomized two-group comparison during a 4-week gynecological internship in Jiax
 - [Medical interns taught via the smartphone application scored significantly higher than traditionally taught peers on pediatric, cardiovascular and respiratory exam topics](mobile-app-interns-higher-exam-scores-three-topics.md) — related
 - [Undergraduate medical students receiving integrated PBL combined with LBC scored significantly higher than LBC-only students in most clinical examinations (all P < .01)](integrated-pbl-lbc-higher-clinical-exam-scores.md) — related
 - [Interns taught with 3D printing + PBL achieved significantly higher post-class theoretical examination scores than interns taught with traditional methods](3d-printing-pbl-higher-post-class-theoretical-scores.md) — related
+- [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](pbl-cbl-higher-icd-encoding-exam-scores.md) — related

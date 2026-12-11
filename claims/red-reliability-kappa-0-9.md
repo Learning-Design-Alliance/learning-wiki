@@ -72,3 +72,4 @@ Randomly sampled responses were coded and the sample increased until difficultie
 - [Rubric-based assessment showed substantial to almost-perfect inter-rater reliability across all three time points](rubric-interrater-reliability-visualization-assessment.md) — related
 - [Machine learning detects five of eight reflective-writing categories with substantial or almost perfect reliability and three with moderate reliability (Cohen's κ .53–.85)](ml-detects-reflection-categories-kappa-053-085.md) — related
 - [An LLM-based AI Evaluator agrees with expert human raters on collaboration transcripts at a level similar to inter-expert agreement](llm-evaluator-agreement-matches-expert-raters.md) — related
+- [Interrater reliability of the EnTPACK rubric across all three datasets reached a Cohen's Kappa of 0.704.](entpack-rubric-kappa-0704-three-datasets.md) — related

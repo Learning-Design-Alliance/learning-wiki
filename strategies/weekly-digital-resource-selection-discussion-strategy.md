@@ -52,7 +52,8 @@ The article's implementable recipe: weekly, students select digital resources (T
 - [Participants in the connectivist activity predominantly agreed that connectivism is suitable for collaborative digital learning and that WhatsApp discussions helped them understand physics concepts](../claims/student-perceptions-connectivist-activity-favourable.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Five-step CTCA lesson protocol combining pre-lesson indigenous knowledge and web search, group sharing, contextual examples, misconception clearing, and WhatsApp summaries](ctca-five-step-lesson-protocol.md)
 
 ## Examples
 -

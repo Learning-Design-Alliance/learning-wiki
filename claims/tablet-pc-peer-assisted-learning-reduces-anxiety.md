@@ -94,3 +94,4 @@ The review reports Chen's (2013) examination of Tablet PC use for informal Engli
 - [Technology affordances such as synchronous discussion, video assessment, and mobile or blog support enhance peer feedback outcomes](technology-affordances-enhance-peer-feedback-outcomes.md) — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — related
 - [The authors interpret Duolingo users' confident speaking as reflecting reduced anxiety from becoming accustomed to speaking English with natives](duolingo-anxiety-reduction-confidence.md) — related
+- [The teachers-as-writers intervention changed teachers’ identities and classroom practice and improved students’ motivation and confidence, but did not improve student writing quality](writing-residential-motivation-gain-no-quality-gain.md) — related

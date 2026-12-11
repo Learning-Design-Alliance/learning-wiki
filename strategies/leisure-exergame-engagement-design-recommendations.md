@@ -46,6 +46,7 @@ The article's conclusions enumerate design improvements for exergames played in 
 ## Related Strategies
 
 - [Balancing Screen Time with Physical Activity](balancing_screen_time_with_physical_activity.md)
+- [Increase usability and complexity of gamified e-learning to raise time investment and lower dropouts](improve-usability-and-complexity-gamified-elearning.md)
 
 ## Examples
 -

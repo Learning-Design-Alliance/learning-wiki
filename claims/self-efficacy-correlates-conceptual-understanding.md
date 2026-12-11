@@ -57,3 +57,4 @@ Pearson product-moment correlations between posttest conceptual understanding an
 - [In one flipped calculus study, prior achievement level had no significant main effect on self-efficacy, although it interacted with teaching method](prior-achievement-null-self-efficacy.md) — related
 - [PTFC and CFC differ on general and future self-efficacy dimensions but not on grade-anxiety, in-class, or assignment dimensions](self-efficacy-dimension-differences-ptfc-cfc.md) — related
 - [Mathematics teachers differ from other teachers in data use, attitudes, and self-efficacy for DBDM](math-teachers-data-use-attitudes-self-efficacy.md) — related
+- [Academic self-efficacy positively predicts learning engagement in a blended flipped research-methods course](academic-self-efficacy-positively-predicts-learning-engagement-blended-flipped.md) — related

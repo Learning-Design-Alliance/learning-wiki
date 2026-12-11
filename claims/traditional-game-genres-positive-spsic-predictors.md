@@ -51,3 +51,4 @@ Multiple regression with traditional game genres predicting SPSIC scores (R=.344
 - [British children spend more daily time on videogames while Turkish children spend more on traditional games](cross-cultural-game-time-differences-children.md) — related
 - [Teaching Games for Understanding improves tactical decision-making more than traditional physical education instruction.](teaching-games-for-understanding-improves-tactical-decision-making.md) — related
 - [Girls' social problem-solving scores exceed boys' overall and in the Turkish sample but not in the British sample](girls-higher-spsic-turkish-not-british.md) — related
+- [Surgical technology students' cognitive function scores in the scrub technologist role rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled pre-post study](cabg-puzzle-game-improved-cognitive-function.md) — related

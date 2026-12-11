@@ -51,6 +51,7 @@ Because e-learning as a remote method can lack relatedness, the article recommen
 - [Facilitate online social interaction through small, non-obligatory discussion groups and support teachers to adapt their teaching style](small-non-obligatory-discussion-groups-blended-support.md)
 - [Go beyond autonomy support with competence-supporting behaviors such as high-quality feedback](competence-support-high-quality-feedback.md)
 - [Adopt a hybrid model and enhance interactive online elements to bridge the gap between online and face-to-face clinical teaching](hybrid-model-enhanced-interactivity-clinical-online.md)
+- [Apply motivation theory in practical courses by providing choices, setting challenging goals, and emphasizing career relevance](motivation-theory-strategies-practical-courses.md)
 
 ## Examples
 -

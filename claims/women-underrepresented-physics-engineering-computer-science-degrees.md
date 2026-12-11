@@ -55,3 +55,4 @@ Descriptive statistics reported in the guide's overview, drawn from National Sci
 - [Women and minority students are underrepresented in quantum-related Bachelor's disciplines, motivating early introductory QISE courses as gateways](qise-underrepresentation-early-gateway-courses.md) — related
 - After GIPWG's establishment, women's share of IPA awards rose from 9% to 23% and of DAE C. V. Raman Lecture speakers from 8% to 24% since 2017 — related
 - [By 2019 six faculties recorded female shares above 45–55%, some surpassing parity, while Engineering, ICT, Computer Science and Physics stayed below 20%](faculty-level-female-share-variation-2019.md) — related
+- [Students' recognition of the human-computer interaction teaching mode improved after the experiment, and boys showed higher recognition than girls](hci-teaching-recognition-gender-difference.md) — a narrower finding that bears on this claim

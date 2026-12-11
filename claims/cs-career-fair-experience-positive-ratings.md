@@ -48,3 +48,4 @@ Survey question #12 asked the 86 participants to evaluate their overall experien
 - [About half of CS students at a career fair learn about new career paths or technologies, spanning technical, government/defense, and management roles](career-fair-new-career-path-discovery.md) — related
 - [Participants rated the GREET checklist positively for layout and ease of use, with 93% rating it Good or better](greet-positive-usability-ratings.md) — related
 - [CS students prepare lightly to moderately for career fairs, most commonly by updating resumes, and none sought advice from faculty or career offices](cs-career-fair-preparation-resume-updating.md) — related
+- [Implementation of the model is rated good by students and very good by teachers](construction-project-model-implementation-ratings.md) — related

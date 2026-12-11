@@ -55,3 +55,4 @@ Prospective controlled study of 55 third-year students (42 consenting: 19 interv
 - [A 12-week communication course measurably improved third-year medical students' history-taking and communication skills on all 28 CCOG items](communication-course-improves-medical-student-ccog-scores.md) — related
 - [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](cl-first-year-blinded-cbl-reasoning-gains.md) — related
 - [Written patient feedback did not significantly improve history-taking, examination or problem-solving sub-scores, with examination marginal](written-feedback-no-clinical-subscores-difference.md) — related
+- [Mid-term self-assessment did not significantly improve final CE-assessed APP total scores compared with control](self-assessment-no-final-app-score-difference.md) — related

@@ -68,3 +68,4 @@ Survey finding listed among DFOT's principal results: "nearly 40% get disconnect
 - [Students predominantly accessed the podcasts on smartphones and laptops, contrasting with earlier computer-dominated access patterns](podcasts-accessed-mainly-smartphones.md) — related
 - [Smartphones were the most common device for accessing VM among University of Ghana histology learners](smartphones-primary-vm-device.md) — related
 - [Under-connectivity limits educational internet use: children with mobile-only access use the internet for interest-driven learning less than those with desktop or laptop access](under-connectivity-limits-interest-driven-learning.md) — related
+- [All video adjunct participants accessed the video at least once, mostly on desktop devices](video-access-analytics-full-viewing-desktop.md) — related

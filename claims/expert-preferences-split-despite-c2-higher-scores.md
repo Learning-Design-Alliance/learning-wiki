@@ -50,3 +50,4 @@ Analysis of individual expert total scores and stated preferences (Table 4) amon
 - [The education-focused AI platform (C2) received numerically higher expert ratings than the general-purpose platform (C1) across all eight overall quality criteria](education-focused-ai-platform-higher-overall-lesson-plan-ratings.md) — related
 - [Most experts judged the AI-generated plans conditionally applicable, endorsing use only after correction rather than direct classroom use](experts-judge-ai-plans-applicable-after-correction.md)
 - [Automated metrics and LLM judges can misalign with expert human preferences in non-verifiable educational evaluation](non-verifiability-crisis-llm-judges-misalign.md) — a broader claim this one bears on
+- [Some students found the greater freedom and reduced teacher direction unhelpful, preferring structure, planning time or their own judgement](some-students-found-greater-writing-freedom-unhelpful.md) — related

@@ -50,3 +50,4 @@ Postintervention Likert-scale attitude comparison between control and J-ADEM int
 - [Medical students who participated in a J-ADEM team were significantly more competent than control students in managing ADRs and correctly applying all diagnostic steps (83.3% vs. 38.5%, p < 0.001)](jadem-students-more-competent-adr-management.md) — related
 - [A J-ADEM student team feasibly detected and reported ADRs in hospital: 65 ADR reports from 136 screened patients, with high patient satisfaction and physician endorsement](jadem-team-feasibility-outcomes.md) — related
 - [J-ADEM participation significantly increased students' use of all four BAT-M diagnostic steps when detecting an ADR](jadem-batm-diagnostic-skills-increase.md) — related
+- [Attitudes towards patient safety management improved significantly after using the application](vr-app-patient-safety-attitude-gain.md) — related

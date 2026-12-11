@@ -68,3 +68,4 @@ Same study's parent-form SSRS results: no significant differences between parent
 - [Evidence on cognitive function benefits of forest preschool is mixed: teacher-rated global cognition improved, but executive functions and working memory showed no significant differences](forest-school-cognitive-function-mixed.md) — related
 - [Forest preschool shows mixed subjective-outcome effects: improved sleep, resilience, and curiosity, but no changes in academic readiness or illness and injury incidence](forest-school-subjective-outcomes-mixed.md) — related
 - Forest-school benefits are measured with heterogeneous methods, mostly questionnaires and tasks administered to children, with only two studies using objective measures — a broader claim this one bears on
+- [Effects of the body-oriented programs on preschoolers' social competence were mixed across programs, reporters, and measures](mixed-effects-social-competence-body-oriented-programs.md) — related

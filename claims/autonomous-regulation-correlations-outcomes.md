@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-11-05
+source_checked: 2026-12-11
 sources:
   - id: ana-rothes-2017
     resource: "https://doi.org/10.1177/0741713616669588"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2017 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Autonomous regulation had significant positive correlations with all external variables except teacher-reported engagement, especially learning strategies (r = .45), behavioral engagement (r = .37), and self-efficacy (r = .34). [→ Ana Rothes 2017](#ana-rothes-2017)
@@ -77,3 +77,5 @@ Correlational analysis of all measured variables (Table 1) among 188 adult learn
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — related
 - [In a digital game-based learning setting, self-efficacy and learning motivation positively affect learning performance, and emotional state negatively affects learning motivation and self-efficacy](sct-paths-dgbl-motivation-performance.md) — related
 - [Self-regulation, intrinsic motivation, and self-efficacy were significantly positively correlated at the follow-up measurement](self-regulation-motivation-self-efficacy-correlated-follow-up.md) — related
+- [Academic self-efficacy negatively predicts cognitive load in a blended flipped research-methods course](academic-self-efficacy-negatively-predicts-cognitive-load-blended-flipped.md) — related
+- [Academic self-efficacy positively predicts learning engagement in a blended flipped research-methods course](academic-self-efficacy-positively-predicts-learning-engagement-blended-flipped.md) — related

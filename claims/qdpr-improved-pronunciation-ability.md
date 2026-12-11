@@ -50,3 +50,4 @@ Oral reading test: participants read aloud a 405-word passage; two senior EFL le
 - [Common serious mispronunciations of Indonesian learners were reported alongside absent L1 phonemes and different sound categorisation in the L1](l1-absence-and-categorization-cause-mispronunciations.md) — related
 - [Indonesian EFL teachers and students perceived segmentals (consonants and vowels) as the top priority for pronunciation teaching, contrary to the suprasegmental trend](segmentals-prioritized-by-indonesian-efl-teachers-students.md) — related
 - [Theta /theta/ sounds were pronounced more accurately than eth /eth/ sounds across all tests](theta-more-accurate-than-eth.md) — related
+- [Indonesian third graders' word reading (pronunciation) scores rose from pre-test to post-test after the synthetic phonics trial, in one uncontrolled pre-post study](word-reading-significant-prepost-gain.md) — related

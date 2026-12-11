@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 89 claims (50 show a difference, 17 mixed, 22 no difference) · 53 studies (32 causal, 9 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 28 of 53 report an effect size · 86 claims rest on one study
+> **Evidence** · 92 claims (51 show a difference, 18 mixed, 23 no difference) · 55 studies (34 causal, 9 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 29 of 55 report an effect size · 89 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -130,6 +130,9 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [Fine motor-enriched 'b'/'d' training improved first-grade children's letter recognition accuracy more than non-motor training, immediately and at one-day retention](../claims/fine-motor-enriched-letter-recognition-better-than-control.md) [+M] — measured as an outcome of the instruction studied
 - [BSLA Tier 1 teaching significantly improved letter-sound knowledge, with younger children scoring higher than older children](../claims/bsla-tier1-letter-sound-effect.md) [+M] — measured as an outcome of the instruction studied
 - [Preschool unexpected phonological awareness and unexpected print knowledge longitudinally predict unexpected decoding through second grade (Study 3)](../claims/longitudinal-unexpected-predictors-decoding.md) [+M] — learners who differ on it differ in outcomes
+- [LSK training showed a significant interaction with time for letter-sound knowledge at p < .05, but the overall model was not significant](../claims/lsk-training-lsk-improvement-qualified.md) [~M] — measured as an outcome of the instruction studied
+- [Pre-test sound isolation and letter-sound knowledge predicted dynamic reading, but did not moderate training-type effects](../claims/pretest-pa-lsk-predict-dynamic-reading.md) [+M] — learners who differ on it differ in outcomes
+- [RULER access showed no statistically significant effect on preschoolers' Alphabet Knowledge or Comprehension growth](../claims/no-ruler-effect-alphabet-knowledge-comprehension.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.
@@ -149,6 +152,8 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [Visual Processing](visual-processing.md): visual processing aids learning the shapes of letters.
 
 ## Examples
+
+- [Preschool Early Literacy Indicators (PELI)](../products/preschool-early-literacy-indicators-peli.md)
 
 ## Key Sources
 - Digital Promise. *Learner Variability Navigator*: Alphabet Knowledge (Building Literacy PK-3). [lvp.digitalpromiseglobal.org](https://lvp.digitalpromiseglobal.org/content-area/literacy-pk-3/factors/alphabet-knowledge-literacy-pk-3/summary). Licensed CC BY-NC 4.0.

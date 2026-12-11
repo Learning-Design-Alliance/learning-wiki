@@ -1,0 +1,50 @@
+---
+type: design
+id: teachers-as-writers-residential-intervention
+title: A week-long creative writing residential led by two professional writers, with group workshops, one-to-one tutorials, individual writing time and a shared anthology
+description: "The intervention was a week-long residential at one of Arvon’s writing centers with \"a daily pattern of writing workshops as a group, one-to-one tutorials with a professional writer, and individual time and space for..."
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-11
+sources:
+  - id: myhill-d-2023
+    resource: "https://doi.org/10.3389/fpsyg.2023.1212940"
+    title: "Myhill D, Cremin T and Oliver L (2023) The impact of a changed writing environment on students’ motivation to write. Front. Psychol. 14:1212940. https://doi.org/10.3389/fpsyg.2023.1212940"
+    author: Myhill D, Cremin T and Oliver L
+---
+
+# A week-long creative writing residential led by two professional writers, with group workshops, one-to-one tutorials, individual writing time and a shared anthology
+
+> **Design** · [All designs](index.md)
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+
+## Description
+The intervention was a week-long residential at one of Arvon’s writing centers with "a daily pattern of writing workshops as a group, one-to-one tutorials with a professional writer, and individual time and space for writing". The professional writers explicitly emphasized a collaborative writing environment establishing a community of writers, with teachers routinely sharing drafts and peer feedback fostered, ending with a shared anthology intended to boost self-efficacy, autonomy, choice and control.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Led by two professional writers who explicitly emphasized a collaborative writing environment and a community of writers, with sharing of drafts and peer feedback.
+#### Constraints
+- The residential focussed on creative writing, and each teacher subsequently co-planned a narrative writing teaching unit with a professional writer, including two co-taught lessons.
+
+### Target Learners
+- teachers of English teaching classes of students aged 7-14
+
+### Learning Goals
+- teachers’ identities and self-efficacy as writers
+- changed pedagogical practices in the writing classroom
+
+### Claims
+- [Writing Residential Motivation Gain No Quality Gain](../claims/writing-residential-motivation-gain-no-quality-gain.md) [+M]
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- Myhill D, Cremin T and Oliver L (2023) The impact of a changed writing environment on students’ motivation to write. Front. Psychol. 14:1212940. https://doi.org/10.3389/fpsyg.2023.1212940

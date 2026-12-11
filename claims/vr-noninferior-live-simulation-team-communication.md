@@ -89,3 +89,4 @@ The review attributes this to Liaw et al.'s 2020 integration of computer-based V
 - [Virtual reality team training produced communication performance posttest scores not significantly different from live simulation training](vr-live-simulation-no-difference-communication-performance.md) — related
 - [Simulation problem-based learning significantly increased health profession undergraduates' team efficacy](spbl-increased-team-efficacy.md) — related
 - [Neither the virtual art-based nor the conventional program changed participants' handling of uncertainty](no-effect-on-uncertainty-competence.md) — related
+- [Interprofessional communication knowledge and performance did not differ between AI-powered and human-controlled VRS groups, and both groups improved from baseline](communication-knowledge-performance-no-group-difference.md) — related

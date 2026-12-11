@@ -66,3 +66,4 @@ U-tests comparing male (N = 105) and female (N = 49) teachers on both sub-measur
 ## Related Claims
 - [Students perceive contextualized physics problems as more difficult than decontextualized ones in grades 9–11, but not in 8th grade, and difficulty perception shows no gender differences](cpp-perceived-difficulty-rises-after-grade-8.md) — related
 - [Prior work has elucidated factors contributing to middle and high school students' perceptions, but less is known about elementary students' perceptions](less-known-about-elementary-students-perceptions-of-teacher-interactions.md) — related
+- [Refractive indices is perceived by senior secondary physics students as the most difficult concept in the WASSCE physics syllabus](refractive-indices-most-difficult-physics-concept-survey.md) — related

@@ -49,3 +49,4 @@ Demographic comparison of the two class groups before RFETM teaching, evaluating
 - [At baseline, the intervention and control groups showed no statistically significant differences in demographics, evaluation location, or referral type, and comparable low pre-intervention Mini-CEX scores](serious-game-burn-trial-baseline-equivalence.md) — related
 - The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher — related
 - [The two compared dental classes did not differ significantly in gender composition or previous scores at baseline](baseline-equivalence-cariology-cohorts.md) — related
+- [Before the internship, the experiment and control groups did not differ significantly on SRSSDL self-directed learning dimensions or in gender and educational background composition](srsdl-baseline-equivalence-ed-intern-groups.md) — related

@@ -39,7 +39,8 @@ A preschool intervention developed by researchers that combines the Preschool PA
 - [The REDI intervention increases Head Start teachers' child-directed talk, decontextualized utterances, and richness-sensitivity of language.](../claims/redi-increases-teacher-talk-quality.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Preschool Early Literacy Indicators (PELI)](preschool-early-literacy-indicators-peli.md)
 
 ## Key Sources
 - REDI (Research Based, Developmentally Informed). (2024). Program description page, Evidence Rating: promising. https://evidenceforessa.org/program/redi-research-based-developmentally-informed/

@@ -46,6 +46,7 @@ The authors recommend extending their successful classroom experience beyond cam
 - [Integrate financial education as a requirement in regular high school rather than leaving it as optional summer camp enrollment](integrate-financial-education-in-school-curriculum.md)
 - [Extend EFL learning beyond the classroom with daily Web 2.0 interaction alongside traditional teaching](daily-web20-interaction-extends-efl-learning.md)
 - [Mobilize community colleges to address low-income students' basic needs and financial stability to support completion](college-mobilization-basic-needs-financial-stability.md)
+- [Pilot instructional educational games in didactic pharmacy courses and research their outcomes](pilot-games-didactic-pharmacy-courses.md)
 
 ## Examples
 -

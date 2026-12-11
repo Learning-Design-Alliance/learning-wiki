@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 548 claims (302 for, 217 mixed, 29 against) · 413 studies (129 associational, 103 design, 75 causal, 49 review, 35 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 40 of 413 report an effect size · 536 claims rest on one study
+> **Evidence** · 550 claims (303 for, 218 mixed, 29 against) · 414 studies (130 associational, 103 design, 75 causal, 49 review, 35 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 41 of 414 report an effect size · 538 claims rest on one study
 
 ## Conditional relationship
 
@@ -392,6 +392,8 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Multiple category scoring is substantially more precise than dichotomous scoring for subjects of less than median ability, and about equally precise above the median](../claims/multiple-scoring-more-precise-below-median-ability.md) [~W] — attached 2026-12-10 from R. Darrell Bock (1972), which proposed "Score multiple choice items in two or more nominal categories to recover information from wrong responses when estimating ability"; tests this page's relationship.
 - [False accusation risk varies widely across detection tools, from zero for half the tools to half of all positive classifications for GPT Zero](../claims/ai-detector-false-accusation-risk.md) [+W] — attached 2026-12-10 from Weber-Wulff et al. (2023), which proposed "Do not accuse students of unauthorised content generation on the basis of AI-detection tool output alone"; tests this page's relationship.
 - [School-level test scores are quite imprecise measures of school performance because the median elementary school contains only 69 children per grade level](../claims/school-level-test-scores-imprecise-small-grade-cohorts.md) [+W] — attached 2026-12-10 from Kane et al. (2002), which proposed "School accountability design should anticipate the imprecision of school-level test scores"; tests this page's relationship.
+- [Unproctored online exam scores showed a strongly positive correlation (r = 0.59) with in-person exam scores during Spring 2020](../claims/online-inperson-exam-correlation-r059.md) [+W] — attached 2026-12-11 from Chan et al. (2023), which proposed "Judge exam-mode equivalence by within-subject score correlation across individuals, not by comparing group means"; tests this page's relationship.
+- [The Spring 2020 online-in-person correlation was significantly lower than the first-to-second-half correlation of fully in-person semesters, but not significantly so for the nine same-instructor courses](../claims/s2020-correlation-lower-than-inperson-semesters.md) [~W] — attached 2026-12-11 from Chan et al. (2023), which proposed "Judge exam-mode equivalence by within-subject score correlation across individuals, not by comparing group means"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

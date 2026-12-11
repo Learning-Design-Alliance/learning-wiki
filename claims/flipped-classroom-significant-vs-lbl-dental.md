@@ -73,3 +73,4 @@ Subgroup analysis by teaching method (Figure 3B) across the 29 included RCTs; FC
 - [Flipped classroom improves theoretical test scores over lecture-based learning in Chinese pharmacy education (SMD = 1.08)](fc-improves-theoretical-test-scores-chinese-pharmacy.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — a narrower finding that bears on this claim
 - [FC physiology teaching yields higher scores in diagnostics and internal medicine but not surgery pandect](fc-long-term-clinical-courses-mixed.md) — a narrower finding that bears on this claim
+- [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related

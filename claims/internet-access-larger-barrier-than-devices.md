@@ -67,3 +67,4 @@ The LEA survey found that "Access to reliable Internet connection was a larger b
 - [Mobile devices served as the primary tool for learners and teachers during the emergent remote teaching process of the pandemic](mobile-devices-primary-tool-emergent-remote-teaching.md) — related
 - Flexibility and access are an initial characterization of Open Teaching — related
 - [Internet access quality was a common material-access challenge, especially for rural mentees relying on cellular data](internet-quality-barrier-rural-mentees.md) — related
+- [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related

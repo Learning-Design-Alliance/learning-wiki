@@ -47,7 +47,8 @@ The article recommends a differentiated professional-development agenda for phys
 - [A recurrent understanding–application gap: physics instructors' conceptual mastery of teaching competences generally exceeds their operational enactment in practice](../claims/understanding-application-gap-physics-teaching.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Professional development programs focused on digital collaboration and assessment methodologies](pd-programs-digital-collaboration-and-assessment.md)
 
 ## Examples
 -

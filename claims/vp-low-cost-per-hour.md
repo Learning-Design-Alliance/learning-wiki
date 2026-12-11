@@ -50,3 +50,4 @@ Cost comparison reported in the Discussion, with software and faculty time costs
 - [Simulation-based LISA training to the minimum passing score costs a median of USD 68 per novice using trained investigators as onsite raters](lisa-simulation-training-cost.md) — related
 - [The 3-hour difficult airway management simulation program cost an estimated 17,892€ overall, approximately 406€ per resident](dam-simulation-program-cost-406-euros-per-resident.md) — related
 - [Clinical reasoning skills of ophthalmology residents significantly improve after a 30-minute virtual-patient exercise (pretest 12.7 ± 3.84 to posttest 16.30 ± 3.19)](vp-exercise-improves-clinical-reasoning-significantly.md) — related
+- [VR-based BLS training costs 9.1 euros more per student than role-playing training, due to software licensing](vr-bls-training-costs-9-1-euros-more-per-student.md) — related

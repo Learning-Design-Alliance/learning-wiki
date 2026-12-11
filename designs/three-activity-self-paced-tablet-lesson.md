@@ -42,6 +42,7 @@ The individualized lesson was structured as three sequenced activities through w
 ## Related Designs
 
 - [Modular exercise sequence progressing from cognitive visualization to combined haptic-visual drawing](exploring-3d-anatomy-modular-exercise-progression.md)
+- [Self-paced sequential mobile learning with mandatory theme progression](self-paced-sequential-vr-app-learning.md)
 
 ## Examples
 -

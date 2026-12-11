@@ -72,3 +72,4 @@ Same RCT, norm-referenced TNL-2 outcomes at posttest. Both subtests favored SKIL
 - [Grade level moderates the SKILL effect on reading comprehension, benefiting Grades 3–4 but not Grades 1–2, while oral and written language effects do not vary by grade](skill-grade-moderation-reading.md) — related
 - [Oral narrative advantage is maintained five months after intervention on the researcher-designed rubric but not on the norm-referenced TNL-2](skill-oral-narration-followup-maintenance.md) — related
 - [Oral narration gains generalize to written narration at posttest and are maintained at follow-up](skill-written-narration-gains.md) — related
+- [Emplotment, characterization, generation, and narration improved significantly with moderate effect sizes under generative AI platforms](genai-narrative-dimensions-moderate-gains.md) — related

@@ -63,3 +63,5 @@ Same exploratory next-day analyses: transformative motivational feedback on next
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction with the study day, and adherence to time schedule over 36 days](daily-feedback-improves-daily-srl-processes.md) — related
 - [No statistically significant interaction effects between satisfaction and adaptive feedback on the subsequent pre-actional phase; only marginal trends emerged (H4 not supported)](no-significant-satisfaction-feedback-interactions.md) — related
 - [AIGC feedback quality predicts satisfaction but not self-efficacy, and satisfaction does not predict self-regulated learning](feedback-quality-satisfaction-not-srl.md) — related
+- [Transformative feedback on planning improved next-day planning in exploratory analyses](transformative-planning-feedback-next-day-planning.md) — possibly the same claim (merge candidate)
+- [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](daily-feedback-improves-process-srl.md) — related

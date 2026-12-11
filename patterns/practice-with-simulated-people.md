@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 311 claims (173 for, 118 mixed, 20 against) · 178 studies (65 causal, 37 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 34 of 178 report an effect size · 302 claims rest on one study
+> **Evidence** · 313 claims (175 for, 118 mixed, 20 against) · 179 studies (66 causal, 37 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 34 of 179 report an effect size · 304 claims rest on one study
 
 ## Description and scope
 
@@ -239,6 +239,8 @@ Read against the model on 2026-10-19; these bear on the page but do not change a
 - [In peer role plays, students who play the parent show a higher learning gain in the Medical Expert role than those playing physician or observer](../claims/parent-role-higher-medical-expert-gain.md) [+M] — attached 2026-12-11 from Schneider Achim et al. (2022), which proposed "Use standardised patients when realism and motivation matter, and peer role plays when cost efficiency and taking the patient's perspective matter".
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](../claims/sp-role-play-rated-more-realistic-motivating.md) [+M] — attached 2026-12-11 from Schneider Achim et al. (2022), which proposed "Use standardised patients when realism and motivation matter, and peer role plays when cost efficiency and taking the patient's perspective matter".
 - [Biochemistry multiple-choice exam results do not differ between students who role-played with peers and those who role-played with standardised patients](../claims/no-exam-difference-peer-vs-sp.md) [~M] — attached 2026-12-11 from Schneider Achim et al. (2022), which proposed "Use standardised patients when realism and motivation matter, and peer role plays when cost efficiency and taking the patient's perspective matter".
+- [Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language](../claims/role-play-improved-dialogue-skills-prepost.md) [+W] — attached 2026-12-11 from Ayman Sabry Daif-Allah et al. (2023), which proposed "Expand the use of the role-play strategy in teaching the basic skills of Arabic to non-native speakers"; tests this page's relationship.
+- [Post-administration dialogue skills scores of the role-play group exceeded those of the traditionally taught control group](../claims/role-play-posttest-scores-exceeded-control.md) [+W] — attached 2026-12-11 from Ayman Sabry Daif-Allah et al. (2023), which proposed "Expand the use of the role-play strategy in teaching the basic skills of Arabic to non-native speakers"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

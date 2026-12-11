@@ -13,7 +13,7 @@ generated:
 # Proportional Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 87 claims (58 show a difference, 22 mixed, 7 no difference) · 45 studies (24 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 16 of 45 report an effect size · 85 claims rest on one study
+> **Evidence** · 88 claims (59 show a difference, 22 mixed, 7 no difference) · 46 studies (25 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 16 of 46 report an effect size · 86 claims rest on one study
 
 ## Description
 Proportional reasoning is understanding ratio and how ratios relate to one another. The Learner Variability Navigator describes a ratio as a relationship between parts and wholes that can be written as a fraction, a percentage or a rate. It is assessed with tasks that ask learners to rank fractions shown in different forms (shaded shapes, numerals, decimals) by size, and with missing-value problems in which one quantity in a pair of equivalent ratios must be found.
@@ -128,6 +128,7 @@ LVN treats it as an essential part of arithmetic proficiency in primary school a
 - [Error analysis-based learning produced a statistically significant improvement in seventh-grade students' proportional reasoning post-test scores, with a large effect](../claims/error-analysis-proportional-reasoning-gain.md) [+M] — measured as an outcome of the instruction studied
 - [Interviewed experimental-group students reported that error analysis-based learning improved their understanding of proportional reasoning concepts and skills](../claims/error-analysis-interview-understanding-gains.md) [+W] — measured as an outcome of the instruction studied
 - [Formative assessment instruction improved grade 11 students' proportional reasoning achievement compared with conventional teaching after controlling for pretest scores](../claims/formative-assessment-improves-proportional-reasoning-achievement.md) [+M] — measured as an outcome of the instruction studied
+- [Writing Equations, Limiting Reactant, and Stoichiometric Ratio improved after problem construction while the control group's success with these subtopics worsened](../claims/problem-construction-improves-weq-lr-sr-control-worsens.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Ranking Proportions Task** (e.g., Mazzocco & Devlin, 2008): Magnitude comparison for fractions and rational numbers where students rank order different representations of fractions including shaded circles, numerical fractions, and decimals.

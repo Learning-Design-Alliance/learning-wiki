@@ -86,3 +86,4 @@ Meta-analysis of 45 samples reporting pass/fail or DFW rates. The article report
 - [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](active-learning-outperforms-lecture-stem.md) — related
 - [Students in traditionally taught Omani physics sections were more than 3.5 times as likely to fail as students in active-learning sections](mena-active-learning-lowers-failure-odds.md) — related
 - [Video and bedside teaching groups did not differ significantly in pass/fail or distinction rates on the clinical examination](video-bedside-pass-distinction-rates-nonsignificant.md) — related
+- [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related

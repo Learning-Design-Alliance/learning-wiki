@@ -169,3 +169,4 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health at post-test or follow-up in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — a narrower finding that bears on this claim
 - [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — related
 - [Effects of adolescent SEL programs on self-regulation and interpersonal skills appear greater when evaluation occurs later after the intervention](sel-self-regulation-effects-greater-at-later-evaluation.md) — related
+- [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — possibly the same claim (merge candidate)

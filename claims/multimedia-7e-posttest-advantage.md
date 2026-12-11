@@ -57,3 +57,4 @@ Independent-groups t-tests comparing post-test scores in the Solomon four-group 
 - [The pre-test was a significant predictor of post-test achievement, alone explaining 19% of post-test variance](pretest-predicts-posttest-19-percent.md) — related
 - [Project-based learning produces significantly higher academic achievement than traditional teaching, explaining 24% of the variance in achievement](pbl-raises-achievement-24-percent-variance.md) — related
 - [Robotic-assisted science education with LEGO WeDo 2.0 produced significantly higher academic achievement than traditional direct instruction in 5th grade science](lego-wedo-robotics-science-achievement.md) — related
+- [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related

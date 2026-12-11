@@ -55,3 +55,4 @@ Nineteen-item 1–5 Likert satisfaction questionnaire (α 0.93, ω 0.94) compare
 - [Flipped classroom students reported significantly higher satisfaction than traditional lecture students](flipped-classroom-higher-satisfaction-gondar.md) — related
 - [Traditional course students rated their counseling confidence statistically higher than flipped experiential students on all four self-care topics](confidence-higher-traditional-all-topics.md) — related
 - [Student satisfaction does not differ significantly between flipped and traditional ACLS classrooms](flipped-classroom-acls-satisfaction-null.md) — related
+- [Students in the flipped section reported higher satisfaction and perceived learning despite equivalent exam grades](flipped-section-higher-perceived-learning-satisfaction.md) — related

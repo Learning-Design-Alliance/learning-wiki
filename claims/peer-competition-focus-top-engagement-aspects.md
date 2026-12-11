@@ -78,3 +78,5 @@ Same survey's engagement category: the prize-focus item was the lowest-rated, at
 - [CRUSH participants reported positive perceptions of gamification and unanimously found the hands-on ultrasound games enjoyable](crush-participants-positive-gamification-perceptions.md) — related
 - [Students rated crossword puzzles highly: 82.86% strongly agreed they were enjoyable and 85.71% strongly felt they enhanced learning through recreation](students-rate-crosswords-useful-enjoyable.md) — related
 - [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related
+- [Most medical students rejected competition in the gamified e-learning programme](students-rejected-competition-mc-duell.md) — reports the opposite
+- [Students invested minimal weekly time in the competitive quiz game](mc-duell-minimal-time-investment.md) — reports the opposite

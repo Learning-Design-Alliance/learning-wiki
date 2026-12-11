@@ -62,6 +62,7 @@ The article's implementable recipe runs: instructors prepare PowerPoint, cases a
 - [Organize PPOL teams of 3–4 students per solution method with staged data collection](ppol-team-organization-data-collection-strategy.md)
 - [Run the MF + CBL course as a two-period sequence: teacher-led CBL discussion first, student micro-film presentations with expert comments second](two-period-cbl-then-micro-film-presentation.md)
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
+- [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
 
 ## Examples
 -

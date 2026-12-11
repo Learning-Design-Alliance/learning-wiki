@@ -78,3 +78,4 @@ ANOVA of pre-test MSLQ scores (Table 5; test anxiety F = 3,466, p = ,021). Posth
 - [Experimental-group students showed higher perceived self-efficacy than controls for most intervention core ideas, with domain-dependent exceptions](experimental-vs-control-self-efficacy-comparison.md) — related
 - [Neither intervention produced significant changes in stress perception or general teacher self-efficacy compared to control](no-significant-effects-stress-self-efficacy.md) — related
 - [Intrinsic motivation, self-efficacy, and knowledge showed large pre-to-post increases in the SB-VLS group during a molecular cloning unit](sb-vls-large-within-group-gains-motivation-efficacy-knowledge.md) — related
+- [Postgraduate students using the Bashayer chatbot reported higher task value and self-efficacy for learning and performance than control-group peers in traditional instruction](bashayer-higher-task-value-self-efficacy.md) — related

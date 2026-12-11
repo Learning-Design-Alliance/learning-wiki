@@ -37,7 +37,7 @@ sources:
 # Case-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 107 claims (61 for, 44 mixed, 2 against) · 82 studies (45 causal, 15 quant-synthesis, 10 review, 5 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 24 of 82 report an effect size · 101 claims rest on one study
+> **Evidence** · 109 claims (63 for, 44 mixed, 2 against) · 83 studies (46 causal, 15 quant-synthesis, 10 review, 5 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 24 of 83 report an effect size · 103 claims rest on one study
 
 ## Description and scope
 
@@ -175,6 +175,8 @@ Claims this page cited before it was rewritten as a conditional model. Both clai
 - [First-year participants in a blinded prospective case-based course self-assessed significantly greater improvement than controls in step-by-step clinical reasoning, longitudinal case work-through, and sharing information with patients](../claims/cl-first-year-blinded-cbl-reasoning-gains.md) [+W] — attached 2026-12-02 from Waliany S et al. (2019), which proposed "Emphasize longitudinal patient care and chronic illness management in preclinical case-based curricula".
 - [A small number of MF + CBL students did not favour the model because it was more time consuming and energy consuming than self-study](../claims/mf-cbl-time-energy-dissatisfaction.md) [~W] — attached 2026-12-04 from Pan Y et al. (2020), which proposed "Blend case-based learning with micro-film production to develop comprehensive capacity beyond what lectures achieve".
 - [CBL combined with the STEM education concept improved undergraduate nursing students' overall critical thinking disposition, self-directed learning and self-efficacy compared with traditional education over one semester](../claims/cbl-stem-improved-ctdi-cv-overall.md) [~W] — attached 2026-12-04 from Zhu Xinhong et al. (2020), which proposed "A semester-long CBL-plus-STEM clinical thinking training cycle of pre-class case preparation, in-class mutual evaluation, scenario simulation and heuristic guidance, and extracurricular video review".
+- [BOPPPS-CBL training yields significantly higher total and ECG-interpretation (application) scores than LBL one week after training](../claims/boppps-cbl-higher-total-application-scores-post-training.md) [+W] — attached 2026-12-11 from Wen H et al. (2023), which proposed "BOPPPS-CBL lesson structure for ECG teaching: staged session carrying real clinical cases through student-led discussion"; tests this page's relationship.
+- [BOPPPS-CBL retention advantage at six months: higher total and application scores than LBL, while the LBL group's application score showed no significant gain over baseline](../claims/boppps-cbl-retention-advantage-six-months.md) [+W] — attached 2026-12-11 from Wen H et al. (2023), which proposed "BOPPPS-CBL lesson structure for ECG teaching: staged session carrying real clinical cases through student-led discussion"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

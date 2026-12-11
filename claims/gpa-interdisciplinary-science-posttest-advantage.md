@@ -72,3 +72,4 @@ Bonferroni post-hoc comparisons on the achievement posttest found the control gr
 - Interdisciplinary biology–PE teaching produces significantly greater knowledge growth than subject-related lessons in German sixth-form students — related
 - [Journal writing as a writing-to-learn activity raises fourth-grade science achievement more than regular instruction alone](journal-writing-wtl-improves-fourth-grade-science-achievement.md) — related
 - [Neither intervention produces a statistically significant improvement in grade point average compared with waitlist](no-gpa-effects-hops-chief.md) — related
+- [Technology-oriented differentiated instruction raises third-graders' motivation to learn science more than regular instruction](technology-oriented-di-raises-third-grade-science-motivation.md) — related

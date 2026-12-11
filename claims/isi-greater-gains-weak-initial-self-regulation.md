@@ -55,3 +55,4 @@ HLM analysis of the cluster randomized trial modeled spring HTKS controlling for
 - [ISI teachers demonstrate stronger classroom management than control teachers, with more instructional time and fewer disruptions](isi-teachers-stronger-classroom-management.md) — related
 - [Teachers' time spent using A2i predicted students' word reading gains, with about 0.1 GE per 100 extra minutes of use](a2i-teacher-usage-predicts-gains.md) — related
 - [No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)](transmedia-math-supplement-no-htks-effect.md) — reports the opposite
+- [No intervention effects were found for most self-regulation and communication dimensions across student, family, and teacher reports, and none on peer relations for third graders](no-effects-most-ses-dimensions.md) — related

@@ -71,7 +71,7 @@ sources:
 # Cultural & Life Experiences Connections
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 66 claims (55 for, 11 mixed) · 61 studies (18 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 3 of 61 report an effect size · 60 claims rest on one study
+> **Evidence** · 68 claims (57 for, 11 mixed) · 62 studies (19 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 3 of 62 report an effect size · 62 claims rest on one study
 
 ## Conditional relationship
 
@@ -209,6 +209,8 @@ Read 2026-10-19 and moved into the model above: the gateway-mathematics, story-p
 - [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](../claims/home-related-science-activities-improve-basic-science-performance.md) [+W] — attached 2026-12-04 from B.J. Obomanu (2012), which proposed "Domesticate science teaching by citing relevant examples from students' home background"; tests this page's relationship.
 - [SS2 chemistry students taught distillation with cultural resources scored higher on chemistry achievement than students taught with conventional methods](../claims/cultural-resources-improve-chemistry-achievement.md) [+W] — attached 2026-12-11 from Nja CO et al. (2022), which proposed "Use cultural resources familiar to learners when teaching chemistry"; tests this page's relationship.
 - [Academic self-concept of chemistry students rose significantly from pre-test to post-test in one group with no comparison group taught with cultural resources](../claims/cultural-resources-increase-academic-self-concept.md) [+W] — attached 2026-12-11 from Nja CO et al. (2022), which proposed "Use cultural resources familiar to learners when teaching chemistry".
+- [The experimental (digital book) group's effectiveness test results were higher than the control group's, which the authors read as the local wisdom digital book improving short story writing results](../claims/digital-book-effectiveness-higher-than-control.md) [+M] — attached 2026-12-11 from Hastuti et al. (2023), which proposed "Incorporate local wisdom elements into short story writing materials to introduce regional cultural heritage and support theme ideas and creativity"; tests this page's relationship.
+- [The authors report the digital textbook made it easier for students to determine the theme and inspired them through its examples](../claims/digital-textbook-eased-theme-determination.md) [+W] — attached 2026-12-11 from Hastuti et al. (2023), which proposed "Incorporate local wisdom elements into short story writing materials to introduce regional cultural heritage and support theme ideas and creativity".
 
 ## Objective and learner-valued goal
 

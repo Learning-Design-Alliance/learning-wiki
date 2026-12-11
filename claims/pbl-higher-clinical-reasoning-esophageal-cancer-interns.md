@@ -58,3 +58,4 @@ Retrospective nonrandomized cohort of 132 medical interns: PBL group (n=68) vers
 - [Workshop students more often recommended specialist cancer management and suggested another appointment in the OSCE](specialist-referral-and-follow-up-appointment-items.md) — related
 - PBL combined with situational simulation teaching yields higher small and special presentation scores than conventional teaching in radiology interns — related
 - [Clinical medicine interns taught with the BOPPPS model scored significantly higher on a written theoretical examination in thoracic surgery than interns taught with the traditional instructional approach](boppps-higher-theoretical-exam-scores-thoracic-surgery.md) — related
+- [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](pbl-cbl-higher-icd-encoding-exam-scores.md) — related

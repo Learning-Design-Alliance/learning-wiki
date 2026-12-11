@@ -58,3 +58,4 @@ Qualitative semi-structured interviews with four OFD participants (S1–S4), ana
 - [Students reported positive motivation and engagement during the CA-PT despite its perceived difficulty](ca-pt-motivation-engagement-positive.md) — related
 - [Students identified authentic cases, collaborative learning, feedback, worksheets, journal writing, and appropriate difficulty as beneficial, with time constraints and workload as challenges](focus-group-benefits-challenges-flipped-reasoning.md) — related
 - [Technology affordances such as synchronous discussion, video assessment, and mobile or blog support enhance peer feedback outcomes](technology-affordances-enhance-peer-feedback-outcomes.md) — related
+- [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](pbl-thesis-skills-autonomy-dignity-interviews.md) — related

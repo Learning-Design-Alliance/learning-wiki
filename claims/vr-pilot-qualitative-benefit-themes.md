@@ -107,3 +107,4 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [Game jam participation was not superior to a lecture plus interactive workshop in changing medical students' intended culturally safe behaviour, the trial's primary outcome](game-jam-not-superior-cultural-safety-intentions.md) — related
 - [Students perceived the clinical simulation training as a safe environment to focus on and accept feelings](simulation-safe-environment-perception-ipv.md) — related
 - [Thematic analysis of open-ended responses identified enthusiasm for learning and role-play perspective-taking as what students learned from the course](open-ended-themes-enthusiasm-role-play-perspectives.md) — related
+- [Students named repetitive practice the VP's most important feature but wanted dual conversation with the virtual patient](vp-repetitive-practice-valued-dual-conversation-wanted.md) — related

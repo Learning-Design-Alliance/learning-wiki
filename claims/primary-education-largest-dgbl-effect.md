@@ -71,3 +71,4 @@ Subgroup analysis of education level: primary education showed the largest subgr
 - [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
 - [Digital game-based instruction outperformed both traditional and multimedia control treatments, with no statistically significant difference between the two control types](control-treatment-traditional-multimedia-no-difference.md) — related
 - [Educational level does not significantly moderate Gen-AI's effect on HOT, though K-12 subgroups show a larger effect (ES = 0.857) than post-secondary (ES = 0.539)](genai-education-level-moderator.md) — related
+- [Game type significantly moderates the effect of game-based STEM learning, with strategy games showing extremely large effects (g = 1.841)](moderator-game-type-meta1.md) — related

@@ -65,3 +65,4 @@ Multivariate random-effects meta-analysis of the classic I/E model (k = 118 data
 - [Dimensional and social comparison effects are consistently smaller in fourth-grade than in secondary-age cohorts](comparison-effects-weaker-primary-than-secondary.md) — related
 - [Meta-analytic path analysis supports the I/E model: achievement positively predicts same-domain self-concept and negatively predicts cross-domain self-concept](ie-model-meta-analytic-cross-paths-negative.md) — related
 - [The classic I/E model applies to third-grade elementary school students, with positive within-domain and negative cross-domain achievement–self-concept relations](ie-model-holds-third-grade.md) — a narrower finding that bears on this claim
+- [Correlations between different reading and mathematics competencies are generally smaller than within-domain correlations](cross-domain-reading-math-correlations-smaller-than-within-domain.md) — related

@@ -66,3 +66,4 @@ Teacher quote (T3, 4 years of teaching, Help-Seeking/Giving Control) from the AI
 - [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](deepseek-pbl-satisfaction-and-accuracy-concerns.md) — related
 - [Controlling instructional practices undermine students' motivation, whereas supportive practices are associated with better adjustment and engagement](controlling-practices-undermine-motivation.md) — a broader claim this one bears on
 - [A minority of students raised concerns about competitiveness and inequality in group portfolio support](competitiveness-concerns-in-group-portfolio-support.md) — related
+- [Some students found the greater freedom and reduced teacher direction unhelpful, preferring structure, planning time or their own judgement](some-students-found-greater-writing-freedom-unhelpful.md) — related

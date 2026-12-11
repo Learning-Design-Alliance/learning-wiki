@@ -58,3 +58,4 @@ Paired-sample t-test on the 25 control-group students taught technical vocabular
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — possibly the same claim (merge candidate)
 - [Control-group students taught with conventional coursebook vocabulary tasks showed a 2.8% decrease in scores over the same period](control-group-2-8-percent-decrease.md) — related
 - [Control group also improved significantly from pre-test to post-test in both courses](control-group-significant-pre-post-gains.md) — reports the opposite
+- [The control group's mean dialogue skills score rose only slightly, from 6.04 to 9.09, with no statistically significant pre–post difference](control-group-no-significant-dialogue-gain.md) — possibly the same claim (merge candidate)

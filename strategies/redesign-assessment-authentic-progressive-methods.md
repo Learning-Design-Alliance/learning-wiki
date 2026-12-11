@@ -53,6 +53,7 @@ To preserve academic integrity and assessment fairness in the age of GenAI, the 
 - [Shift assessment away from inauthentic timed examinations toward more scientifically authentic evaluation activities](shift-away-from-timed-examinations.md)
 - [Retire unsupervised closed-response online assessment and shift credit toward process evidence, supervised settings, and AI-transparent work](retire-unsupervised-online-assessment-shift-process-evidence.md)
 - [Redesign assessment toward process- and performance-based, synchronous, and interpersonal formats rather than output-based detection](process-performance-assessment-redesign-strategy.md)
+- [Pivot online assessment from memorization-based questions toward reasoning and application, leveraging online delivery advantages](pivot-online-assessment-reasoning-application.md)
 
 ## Examples
 -

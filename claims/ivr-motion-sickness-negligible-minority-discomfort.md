@@ -66,3 +66,4 @@ Simulator Sickness Questionnaire administered to the experimental group after th
 - [Simulator sickness decreased over virtual training relative to baseline for the conventional-cues group, with no increase for either VR group](ssq-discomfort-decreased-over-vr-training.md) — related
 - [Virtual reality sickness remained low and unchanged across the MR session, indicating the MR application was well tolerated](mr-vrsq-low-well-tolerated.md) — related
 - [Simulation sickness scores did not differ between AR and manikin simulations](simulation-sickness-no-difference.md) — related
+- [Most students found the teaching mode combining virtual simulation experiments with Icourse useful, though a small number experienced discomfort](virtual-simulation-acceptance-clinical-biochemistry.md) — related

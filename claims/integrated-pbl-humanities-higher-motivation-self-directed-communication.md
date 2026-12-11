@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-11
 sources:
   - id: wang-sufen-2026
     resource: "https://doi.org/10.1186/s12909-026-09701-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After adjustment for class-level clustering, the experimental group scored significantly higher than the control group in learning motivation, self-directed learning ability, and communication and expression skills (all P < 0.05). [→ Wang Sufen 2026](#wang-sufen-2026)

@@ -56,3 +56,4 @@ Mann-Whitney U subgroup analysis of SE by sex (n = 91 after dropping two 'prefer
 - [Male students reported higher confidence in using VR simulation technology independently than female students](gender-gap-vr-confidence-orthodontics.md) — related
 - [After simulation-based training, students report high satisfaction and self-confidence with no difference between genders](high-satisfaction-self-confidence-after-sbt.md) — related
 - [Male students report higher self-efficacy than female students despite similar simulator performance](gender-self-efficacy-gap-simulator.md) — related
+- [Theoretical knowledge scores rose significantly after the hybrid BOPPPS internship, and the pre-internship gender difference was no longer present afterwards](boppps-gyn-prepost-gain-gender-gap-closed.md) — related

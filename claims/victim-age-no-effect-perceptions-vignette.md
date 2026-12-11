@@ -51,3 +51,4 @@ In the same crowdsourced vignette experiment, the first MANOVA's victim-age main
 - [Label type, victim age, and their interaction showed no significant effects on treatment amenability subscales (capacity to change, treatment ineffectiveness, incapacitation)](treatment-amenability-subscales-null-manova.md) — related
 - [Perception measures of social distance, treatment amenability, perceived recidivism, and sentencing severity are mostly significantly intercorrelated](perception-measures-intercorrelations.md) — related
 - [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
+- [The age of the book protagonist (child vs. adult) did not significantly affect 3-year-olds' distraction behavior in Experiment 1](protagonist-age-no-significant-distraction-effect.md) — related

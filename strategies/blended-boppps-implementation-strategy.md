@@ -61,6 +61,7 @@ The article recommends popularizing the online and offline blended BOPPPS teachi
 - [Blend VSO with offline practical teaching using the BOPPPS model for high-risk laboratory skills](vso-boppps-blended-teaching-strategy.md)
 - [Use effective curriculum design and MOOC-based blending to increase engagement in blended learning programs](curriculum-design-and-moocs-increase-blended-engagement.md)
 - [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
+- [Implement blended learning in clinical biochemistry practical courses by combining online modules with offline case discussions](blended-learning-clinical-biochemistry-recommendation.md)
 
 ## Examples
 -

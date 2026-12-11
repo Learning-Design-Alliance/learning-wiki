@@ -52,3 +52,4 @@ Planned paired-samples t-test within the same OSCE cohort (valid cases 103–104
 - [Self-assessment overestimates ultrasound skills relative to external examination, while meta-analyses show moderate self-assessment accuracy overall](self-assessment-overestimates-ultrasound-skills.md) — related
 - [No standardized method exists for assessing ultrasound knowledge or examination performance, and self-assessment reliance risks skill overestimation](no-standardized-ultrasound-assessment.md) — related
 - [Negative examiner feedback yields more accurate self-assessment of skill performance than positive feedback among nursing students.](negative-feedback-more-accurate-self-assessment.md) — related
+- [Overestimation was more common among students in their first clinical training and earlier academic year](overestimation-earlier-academic-stage.md) — related

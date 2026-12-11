@@ -48,3 +48,4 @@ Review synthesis of users' perceptions across the included studies (Section 5.3.
 - [AWE systems improve writing motivation and self-efficacy even when writing quality gains are absent](awe-motivation-self-efficacy.md) — a narrower finding that bears on this claim
 - [Some students struggled to use Ecree's and MI Write's automated feedback](some-students-struggled-automated-feedback-use.md) — a narrower finding that bears on this claim
 - [A review of 50 studies reports that AWE tools can improve the organization and overall quality of writing and encourage self-directed learning](awe-enhance-organization-quality-self-directed-learning.md) — related
+- [The teachers-as-writers intervention changed teachers’ identities and classroom practice and improved students’ motivation and confidence, but did not improve student writing quality](writing-residential-motivation-gain-no-quality-gain.md) — related

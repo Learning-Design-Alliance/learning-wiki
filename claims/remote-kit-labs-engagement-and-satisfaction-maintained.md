@@ -70,3 +70,5 @@ End-of-semester survey item SU23: "a majority of the students felt that the remo
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related
 - [Interviewed students reported learning the most in the student-defined project lab, and 75% would assign it over the other remote lab types](claim-project-lab-learned-most-interviews.md) — related
 - [Maintaining motivation was the most prevalent non-technology challenge students faced learning at a distance](motivation-most-prevalent-remote-challenge.md) — reports the opposite
+- [The microbial growth experiment drew the highest online resource engagement of the home-kit activities (52.4%) but only three students shared experimental data on the discussion boards](microbial-growth-highest-resource-engagement.md) — related
+- [Students who engaged with the home-kit activities reported improved confidence in practical skills and maintained or enhanced motivation and interest in the subject](student-reflections-confidence-motivation-gains.md) — related

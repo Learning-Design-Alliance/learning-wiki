@@ -48,3 +48,4 @@ Prospective quasi-experimental study in which 233 PPE II pharmacy students self-
 - [Game-based learners scored significantly higher than traditional learners on all four competency-based domain averages of the course exam](gbl-higher-competency-domain-averages.md) — related
 - [Higher motivation to engage in GBL, measured by the ALMAS, is associated with and prognostic of higher attainment of learning outcomes among game-based learners](almas-motivation-predicts-attainment.md) — related
 - [Nursing students who used the digital game-based study guide scored significantly higher on post-intervention practical skills than control students](game-based-study-guide-higher-practical-skills.md) — related
+- [Pharmacy students who participated in instructional educational games achieved significantly higher total posttest course averages than control students (Beta = 7.695)](gamification-higher-posttest-total-average-ppe.md) — related

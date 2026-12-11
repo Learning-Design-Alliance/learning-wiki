@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 744 claims (521 for, 196 mixed, 27 against) · 481 studies (225 causal, 93 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 66 of 481 report an effect size · 731 claims rest on one study
+> **Evidence** · 749 claims (523 for, 199 mixed, 27 against) · 485 studies (228 causal, 94 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 67 of 485 report an effect size · 736 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -811,6 +811,11 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](../claims/virtual-simulation-pulpotomy-positive-student-feedback.md) [+W] — attached 2026-12-10 from Jiaxuan Lu et al. (2022), which proposed "Virtual simulation experimental platform for teaching pulpotomy".
 - [Student midwives report significantly higher satisfaction with virtual simulation than with usual supervised work for learning PPH management](../claims/virtual-simulation-higher-satisfaction-pph.md) [+W] — attached 2026-12-11 from Sandrine Voillequin et al. (2022), which proposed "Perinatsims virtual simulation for PPH management training".
 - [Virtual simulation did not produce better knowledge of the PPH management algorithm than usual supervised work](../claims/virtual-simulation-knowledge-no-difference-pph.md) [~W] — attached 2026-12-11 from Sandrine Voillequin et al. (2022), which proposed "Perinatsims virtual simulation for PPH management training"; tests this page's relationship.
+- [AI-powered VRS produced higher sepsis care knowledge than human-controlled VRS in nursing students](../claims/ai-vrs-higher-sepsis-care-knowledge.md) [+M] — attached 2026-12-11 from Sok Ying Liaw et al. (2023), which proposed "AI-powered doctor agent in virtual reality simulation for sepsis team training".
+- [Students rated the final VP application purpose-appropriate and user-friendly but expected a higher level of AI-supported application](../claims/vp-validation-user-friendly-purpose-appropriate.md) [~W] — attached 2026-12-11 from Sezer B et al. (2023), which proposed "Hacettepe virtual patient application for communication skills training".
+- [Five MASK-ED™ simulation tutorials produced no significant improvement in physiotherapy students' clinical performance (APP) during work-integrated learning compared with role-play with peers](../claims/masked-ed-no-effect-app-clinical-performance.md) [~W] — attached 2026-12-11 from Ryall T et al. (2022), which proposed "MASK-ED™ (KRS) simulation".
+- [Most students found the teaching mode combining virtual simulation experiments with Icourse useful, though a small number experienced discomfort](../claims/virtual-simulation-acceptance-clinical-biochemistry.md) [+M] — attached 2026-12-11 from Sun L et al. (2023), which proposed "Web-based virtual simulation laboratory for clinical biochemistry practical experiments".
+- [Semi-structured interviews identified time and energy demands, lack of realism in simulated scenes, and network connectivity issues as drawbacks of the blended teaching mode](../claims/interview-identified-blended-mode-limitations.md) [~W] — attached 2026-12-11 from Sun L et al. (2023), which proposed "Web-based virtual simulation laboratory for clinical biochemistry practical experiments".
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

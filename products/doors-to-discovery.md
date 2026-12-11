@@ -35,7 +35,8 @@ Doors to Discovery™ is a preschool literacy curriculum developed and distribut
 - [Doors to Discovery™ shows potentially positive effects on preschool print knowledge, with mixed findings across two studies](../claims/doors-to-discovery-potentially-positive-print-knowledge.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [Preschool Early Literacy Indicators (PELI)](preschool-early-literacy-indicators-peli.md)
 
 ## Key Sources
 - Doors to Discovery™ WWC Intervention Report, U.S. Department of Education, What Works Clearinghouse. (2013). Doors to Discovery™ Intervention Report, Early Childhood Education. https://ies.ed.gov/ncee/wwc/InterventionReport/153

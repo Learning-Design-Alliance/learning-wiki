@@ -73,3 +73,4 @@ Table 3 posttest t-test row for observing: experimental 1.73 (0.876) vs control 
 - [Within the eco-hunt group, all six science process skill dimensions improved significantly, with classifying improving most (39.3%) and predicting least (9.2%)](sps-dimension-gains-classifying-most-predicting-least.md) — related
 - Experimental class outperforms control class on every individual science process skill indicator — reports the opposite
 - [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — related
+- [Analysis, inferencing and deduction scores improved significantly after the Telegram-mediated program, with a medium effect size for analysis (0.56) and a low one for inferencing (0.39)](analysis-inferencing-deduction-significant-gains.md) — related

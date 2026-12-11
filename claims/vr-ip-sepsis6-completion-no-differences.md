@@ -49,3 +49,4 @@ Secondary analysis of the pilot (n=32) compared Sepsis 6 component completion ac
 - [Recent sepsis training was associated with higher confidence but not higher knowledge scores](recent-training-confidence-not-knowledge.md) — related
 - [AI-based virtual reality sepsis training shows no significant performance difference from human-controlled virtual reality training](ai-versus-human-control-vr-sepsis-null.md) — related
 - [VPS and IPS produce no significant difference in overall sepsis resuscitation checklist performance among novices at delayed assessment](vps-ips-no-difference-sepsis-checklist.md) — related
+- [Sepsis care performance did not differ significantly between nursing students trained with an AI-powered doctor versus a human-controlled doctor in virtual reality simulation](sepsis-care-performance-no-difference-ai-vs-human-vrs.md) — related

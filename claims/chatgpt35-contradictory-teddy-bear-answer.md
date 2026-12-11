@@ -49,3 +49,4 @@ Analysis of the ChatGPT-3.5 response in the first session, drawing on Gregorcic 
 - [Bard gave an incorrect answer to the teddy bear acceleration problem, reproducing the misconception that acceleration is zero at the highest point of a trajectory.](bard-incorrect-zero-acceleration-highest-point.md) — related
 - [ChatGPT-4's teddy bear answer was correct and detailed, addressing the common free-fall misconception and supporting critical thinking.](chatgpt4-correct-detailed-teddy-bear-answer.md) — related
 - [Across 1.77M answer-pair comparisons, explicit contradiction is rare (0.06%) while compatible differences in detail dominate (57.3% complementary) among non-absent pairs](contradiction-rare-complementary-dominates.md) — a broader claim this one bears on
+- [ChatGPT 3.5 generated contradictory and non-reproducible answers to identical questions during learning conversations](chatgpt-35-inconsistent-contradictory-answers.md) — a broader claim this one bears on

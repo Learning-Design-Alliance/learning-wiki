@@ -63,3 +63,4 @@ Descriptive analysis of the self-assessment accuracy distribution in the same N 
 - [Platform B participants' perceived comprehension correlated more strongly with actual learning gains (r=0.41 vs r=0.26), yet they reported lower perceived comprehension than Platform A participants](platform-b-better-metacognition-lower-perceived-gains.md) — related
 - [Self-perceived ETI competence is miscalibrated in both specialties: pediatricians overestimate and anesthetists underestimate their neonatal ETI ability](self-perceived-competence-miscalibration-eti.md) — a narrower finding that bears on this claim
 - [Students overestimate their skill performance under both feedback types, with significantly greater overestimation under positive feedback.](self-assessment-overestimation-both-feedback-types.md) — related
+- [Overestimation was more common among students in their first clinical training and earlier academic year](overestimation-earlier-academic-stage.md) — related

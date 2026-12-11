@@ -9,6 +9,7 @@ generated:
   at: 2026-11-10
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-11
 sources:
   - id: nevin-christa-r-2014
     resource: "https://doi.org/10.1136/postgradmedj-2013-132486"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In focus groups, residents reported the leaderboard was the most important motivator of participation. [→ Nevin Christa R 2014](#nevin-christa-r-2014)
@@ -49,3 +50,4 @@ Four focus groups of 17 residents who participated in round 1 of Kaizen-IM, audi
 - [Residents answered a gamified medical knowledge competition heavily outside scheduled hours, with 28.8% of questions completed on weekends and 53.1% between 17:00 and 08:00.](kaizen-im-off-hours-engagement.md) — related
 - [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
 - [Weekly leaderboard competitions in week 3 produced a clear peak in engagement, suggesting competitive elements can reignite student interest](weekly-leaderboard-competition-engagement-peak.md) — related
+- [Most medical students rejected competition in the gamified e-learning programme](students-rejected-competition-mc-duell.md) — reports the opposite

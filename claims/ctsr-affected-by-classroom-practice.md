@@ -55,3 +55,4 @@ Authors' interpretation in the conclusion, based on the single-section Spring 20
 - [Only a modest fraction of elementary education students enter the program as formal reasoners on the CTSR](modest-fraction-formal-reasoners-education-majors.md) — related
 - [Classroom exposure to Thinking Science interventions changed pre-service teachers' classroom behavior, with lesson vocabulary spreading and discussions deepening](thinking-science-classroom-behavior-changes.md) — related
 - The authors conclude that argumentation-based science teaching produces spillover benefits into Mathematics and Reading via critical thinking rather than content acquisition — a broader claim this one bears on
+- [The authors conclude that students' critical thinking skills do not affect student learning outcomes](academic-ability-no-effect-learning-outcomes.md) — reports the opposite

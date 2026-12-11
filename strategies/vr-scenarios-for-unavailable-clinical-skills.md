@@ -48,6 +48,7 @@ The article recommends VR as an alternative when patients with the needed sympto
 - [Virtual patient scenarios should encompass acute illnesses, emergencies, invasive procedures, and infectious diseases to broaden empathy development across diverse clinical settings](broaden-vp-scenarios-beyond-psychological-distress.md)
 - [Position immersive technologies and virtual patients as supplementary components within blended learning rather than stand-alone replacements for established clinical communication training](immersive-tech-adjunctive-blended-not-replacement.md)
 - [Seven implementation recommendations for educators deploying virtual environments in teaching](dvsim-seven-implementation-recommendations.md)
+- [Deploy VR self-training for BLS where trainees are dispersed or traditional formats are unavailable, such as pandemics](vr-bls-self-training-dispersed-regions-pandemics.md)
 
 ## Examples
 -

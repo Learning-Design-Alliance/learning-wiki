@@ -57,6 +57,7 @@ Because skill and confidence decayed between posttest and the 3-month retention 
 - [Sustain resuscitation skills with daily practice, equipment checks, supportive supervision, and periodic refresher training](hbb-ongoing-practice-and-refresher-strategy.md)
 - [Counter skill decay with repeated training and periodic formative assessments](repeated-training-formative-assessments-skill-retention.md)
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
+- [Reconsider BLS recertification frequency in light of six-month knowledge decay](reconsider-bls-recertification-frequency.md)
 
 ## Examples
 -

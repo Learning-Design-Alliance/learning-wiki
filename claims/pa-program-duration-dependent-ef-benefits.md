@@ -82,3 +82,4 @@ Narrative attribution in the discussion: the article reports, citing reference 2
 - [Individual (vs. group) sessions and longer training duration significantly moderate EF training effects in preschoolers, while number of sessions and computerization do not](moderators-individual-length-significant.md) — related
 - [Among executive function and attention outcomes, only inhibition showed a differential effect of enriched vs traditional PE, favoring the enriched intervention](enriched-pe-differential-inhibition-effect.md) — related
 - [Non-linguistic cognitive training could be expected to boost language learning and linguistic skills](cognitive-training-could-boost-language-learning.md) — related
+- [Intervention duration of at least 24 academic hours had negligible impact on reported positive outcomes, except a low-medium association with social-domain outcomes](intervention-duration-negligible-impact-except-social.md) — a narrower finding that bears on this claim

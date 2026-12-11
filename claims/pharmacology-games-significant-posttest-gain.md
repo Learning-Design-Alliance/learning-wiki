@@ -50,3 +50,5 @@ Pretest-posttest, nonrandomized control group design during the first 3 weeks of
 - [Most surveyed medical students perceived the pharmacology games as enjoyable and effective for understanding concepts](students-perceive-games-enjoyable-effective.md) — related
 - [Playing Losing the Lake significantly increased seventh graders' objective-test content knowledge relative to a control group viewing an earth science website](losing-the-lake-objective-test-gains.md) — a broader claim this one bears on
 - [GPs given a week of access to the Hygie serious game showed a significantly larger pretest-to-posttest knowledge gain at 3 to 5 weeks than GPs given access to the source articles](hygie-dq5-gain-superior-to-article-reading.md) — related
+- [Chatbot game access is associated with significantly higher overall PCC exam scores (pulmonology, cardiology and critical care medicine)](chatbot-access-improves-overall-pcc-exam-scores.md) — related
+- [Access to the Chatprogress chatbot game is associated with significantly higher pulmonology subtest scores in fourth-year medical students](chatbot-access-improves-pulmonology-subtest-scores.md) — related

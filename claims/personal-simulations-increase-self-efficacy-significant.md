@@ -59,3 +59,4 @@ Pre-post paired-samples t-test analysis of 20 interns' self-efficacy questionnai
 - [In one single-group pre-post study, nurses' self-reported confidence in coping with patient aggression rose from pre-test to post-test after workplace violence simulation training](simulation-training-increases-confidence-coping-aggression.md) — related
 - [Informants across professions reported enhanced self-efficacy and reduced stress after multi-professional PPH simulation training](enhanced-self-efficacy-reduced-stress-pph-simulation.md) — related
 - [STP2 participation was not associated with changes in disability identity or academic self-efficacy, and knowledge gains were unrelated to symptom change](stp2-null-disability-identity-self-efficacy.md) — reports the opposite
+- [Online group career counseling increased self-efficacy in university students](ogcc-training-increased-self-efficacy.md) — related

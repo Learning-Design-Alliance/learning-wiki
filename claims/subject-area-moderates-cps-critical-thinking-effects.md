@@ -77,3 +77,4 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [Peer-teacher agreement is significantly lower in medical/clinical subject areas than in social science/arts or science/engineering](medical-clinical-peer-assessment-lower-agreement.md) — related
 - [The effect of immersive virtual reality on academic achievement was largest in occupational safety (d = 2.124) and STEM (d = 0.700) among subject areas](immersive-vr-effect-size-subject-area-moderator.md) — related
 - [The authors state the model's effectiveness evidence is limited to one subject and level, with psychological variables uncontrolled](nbi-effectiveness-limits-future-research.md) — related
+- [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — related

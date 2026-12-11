@@ -54,3 +54,4 @@ ITT ANCOVA on child-assessed emotion recognition change scores from the pre-regi
 - [Exploratory 3-month follow-up suggested a sleeper effect on parent-rated empathy, but no maintained gains in other outcomes](zirkus-empathico-followup-sleeper-empathy.md) — related
 - [Training group showed larger P3 amplitudes to happy versus neutral and angry faces post-training; early ERP components were unaffected](zirkus-empathico-p3-happy-faces-erp.md) — related
 - [Zirkus Empathico reduced parent-rated behavioral problems in preschoolers](zirkus-empathico-reduced-behavioral-problems.md) — related
+- [The relaxation program increased parent-rated emotion recognition in preschoolers, with a significant omnibus test but no surviving pairwise differences](relaxation-increase-emotion-recognition-parents.md) — related

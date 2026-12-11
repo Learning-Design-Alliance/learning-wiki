@@ -79,3 +79,4 @@ A further measurement caveat: self-determination is typically assessed via self-
 - The family-involved SDLMI significantly improves academic engagement of middle school students with disabilities who exhibit problem behavior — related
 - The family-involved SDLMI significantly improves goal attainment in Korean language of middle school students with disabilities who exhibit problem behavior — a narrower finding that bears on this claim
 - Teachers and families rate the family-involved SDLMI as highly acceptable and socially valid — related
+- [VRG training improved memory, perception, and self-control in people with intellectual disabilities across four studies with 167 participants](vrg-id-memory-self-control-gains.md) — related

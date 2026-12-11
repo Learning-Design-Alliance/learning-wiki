@@ -68,3 +68,5 @@ Theme cluster 'Difference in effectiveness according to the instructor' from the
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](vr-communication-training-challenges-realism-urgency-language.md) — related
 - [AI-generated virtual patients exhibit limitations including inauthentic conversational flow, excessive agreeableness, role departure, and clinical inaccuracy](ai-virtual-patient-limitations-flow-agreeableness-role-departure.md) — related
 - [Residents found mannequins unrealistic in physical characteristics but acknowledged simulation allowed verification of technique](mannequin-realism-technique-verification.md) — related
+- [Students reported MASK-ED™ simulation was an enjoyable way to learn and more realistic than practising on peers, though some found the character unrealistic](masked-ed-enjoyable-realistic-themes.md) — related
+- [Students reported the group setting limited individual practice time with the MASK-ED™ character, preferring one-on-one encounters](masked-ed-group-setting-limited-individual-practice.md) — related

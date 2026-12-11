@@ -64,3 +64,5 @@ Critical thinking was measured with the researcher-built [CTTBE: Critical Thinki
 - [Cooperative learning benefits higher-achieving students more on competency tests](cooperative-learning-benefits-higher-achievers.md) — related
 - [Experimental-group students gained far more within-group achievement than control students (d = 1.215 vs d = .464)](mobile-vp-within-group-effect-sizes.md) — related
 - [Collaborating the Jigsaw cooperative model with problem-based learning is followed by significantly higher critical-thinking test scores in VHS accounting students](jigsaw-pbl-collaboration-critical-thinking-gain.md) — related
+- [STAD-type cooperative learning with an electronic learning tool significantly improved fifth-graders' critical thinking posttest scores relative to lecture-based instruction](stad-elt-raises-critical-thinking-posttest.md) — related
+- [The STAD-based electronic learning tool group excelled in five of six critical thinking aspects, with the lecture group higher only in interpretation](stad-elt-aspect-level-critical-thinking-differences.md) — related

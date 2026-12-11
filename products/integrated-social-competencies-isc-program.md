@@ -26,7 +26,8 @@ A school-based social-emotional competencies intervention developed by CED and d
 - [A school-based social-emotional skills program produced significant pre-post gains in interpersonal relationships and defining goals, while a waiting-list group showed no significant change](../claims/isc-program-improves-interpersonal-relationships-and-goal-definition.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Calmamente (Calmly – Learning to Learn Yourself)](calmamente-calmly-learning-to-learn-yourself.md)
 
 ## Key Sources
 - Tania Gaspar, Ana Cerqueira, Cátia Branquinho & Margarida G. Matos. (2018). The Effect of a Social-Emotional School-Based Intervention upon Social and Personal Skills in Children and Adolescents. Journal of Education and Learning, 7(6). https://doi.org/10.5539/jel.v7n6p57

@@ -44,7 +44,8 @@ A service-learning programme embedded in the course on body language and motor g
 - [Sl Programme Improves Sec Pst](../claims/sl-programme-improves-sec-pst.md) [+M]
 
 ## Related Designs
-- 
+
+- [Service-learning project on digital music competences in secondary music education](sl-music-ict-secondary-school-project.md)
 
 ## Examples
 -

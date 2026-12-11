@@ -57,6 +57,7 @@ Because marker detection of GenAI-produced work is unreliable, the review recomm
 - [Redesign assessment toward supervised, oral, process-based and authentic formats to verify students' own reasoning under GenAI](supervised-oral-process-based-assessment-redesign-genai.md)
 - [Redesign assessment so AI-generated text cannot substitute for student work: reflective, contextualised and project-based assignments](assessment-redesign-reflective-contextualised-assignments.md)
 - [Renew writing assessment and integrity practice through AI-literacy instruction, process-focused assessment design, and contextual detector training](genai-literacy-and-process-focused-assessment-renewal.md)
+- [Pivot online assessment from memorization-based questions toward reasoning and application, leveraging online delivery advantages](pivot-online-assessment-reasoning-application.md)
 
 ## Examples
 -

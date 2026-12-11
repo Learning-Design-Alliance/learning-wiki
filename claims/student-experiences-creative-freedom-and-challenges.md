@@ -73,3 +73,4 @@ The same follow-up interviews surfaced challenges: "it could be difficult to cho
 - [Six of 25 pilot-section students pursued independent projects with the WinterLab board outside the course](winterlab-six-of-25-independent-projects.md) — related
 - [AI projects are argued to form a classroom context highly conducive to creativity because they offer many degrees of design freedom and task-appropriate applications](ai-projects-foster-creativity.md) — related
 - [For one pair, explaining work in writing was harder than coding, and essay writing deepened their physics understanding](writing-harder-than-coding-deepened-understanding.md) — related
+- [Students’ enjoyment of writing was enhanced by creative freedom, autonomy, ownership and imagination, and detracted from by non-fiction, prescribed tasks and inflexible routines](writing-enjoyment-enhancers-detractors.md) — related

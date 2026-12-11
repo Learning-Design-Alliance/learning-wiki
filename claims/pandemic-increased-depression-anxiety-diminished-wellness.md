@@ -58,3 +58,4 @@ The article cites literature (Rajkumar 2020; Hartshorne et al. 2020) documenting
 - [Graduate students report notably higher rates of depression and anxiety symptoms than the general population, and many who seek help feel unsupported](grad-mental-health-unsupported-counseling-need.md) — related
 - [Family stress among students during COVID-19 significantly generates depression among students](covid-family-stress-generates-depression.md) — a narrower finding that bears on this claim
 - [Higher depression, anxiety, and stress scores are associated with students reporting a worsened professional future outlook after the pandemic](negative-affectivity-associated-worse-professional-outlook-post-covid.md) — a narrower finding that bears on this claim
+- [COVID-related stress exposure was associated with more school burnout symptoms during the pandemic, controlling for pre-pandemic burnout](covid-stress-exposure-school-burnout.md) — related

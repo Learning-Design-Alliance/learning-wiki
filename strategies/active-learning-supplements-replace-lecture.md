@@ -46,7 +46,8 @@ The review recommends that "Utilization of recorded lectures, flipped classroom,
 - [Probability of failing is higher under traditional methodology](../claims/traditional-methodology-higher-failure-probability.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Combine gamification with traditional methodology over the long term and select games according to students' feelings](gamification-future-two-methodology-combination.md)
 
 ## Examples
 -

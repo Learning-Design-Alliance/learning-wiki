@@ -60,3 +60,4 @@ Intention-to-treat ANCOVAs across the language and literacy battery in the RCT r
 - [Preschool phonological awareness training produced no durable effects on Grade 6 reading measures relative to control](phoneme-training-no-grade6-effect.md) — related
 - [Neither intervention improved theory of mind or letter-word literacy relative to BAU](tom-literacy-no-condition-effects.md) — related
 - [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonological awareness, non-word reading and spelling](bsla-tier2-additional-benefit.md) — related
+- [Decoding training produced a significantly greater improvement in phonological awareness (sound isolation) over time](dec-training-greater-sound-isolation-improvement.md) — related

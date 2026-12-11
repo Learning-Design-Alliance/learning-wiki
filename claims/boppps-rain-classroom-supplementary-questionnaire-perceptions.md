@@ -9,6 +9,7 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-11
 sources:
   - id: wang-yujia-2026
     resource: "https://doi.org/10.1186/s12909-026-08714-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Wang Yujia 2026: no comparison group (read from the study by two models, 2026-11-05)
 
 ## Subclaims
@@ -82,3 +83,6 @@ Investigator-developed supplementary questionnaire of eight items on five-point 
 - [Experimental-group students unanimously reported that flipped classroom learning triggered their motivation, and large majorities reported it made cake-making learning easier and more creative.](flipped-classroom-club-motivation-and-satisfaction.md) — related
 - [Most students in the flipped micro-video group agreed the model stimulated learning interest and developed autonomous learning, analyzing and problem-solving abilities](micro-video-flipped-classroom-perceived-ability-gains.md) — related
 - [Students rated the online case-study MOOC mode higher than offline teaching for interest, problem solving, communication and clinical thinking, team cooperation, and independent innovation](online-case-mooc-satisfaction-engagement-higher.md) — related
+- [Most hybrid BOPPPS trainees reported improved self-study ability and stimulated interest in learning](boppps-gyn-interest-selfstudy-satisfaction.md) — related
+- [Students identified group collaborative learning as the dominant contributor to flipped classroom's effect on learning effectiveness](fc-perceived-contributors-collaborative-learning.md) — related
+- [Flipped classroom designs in OT education yielded equal learning outcomes and professional reasoning skills, with positive peer interaction](flipped-classroom-ot-equal-outcomes-peer-interaction.md) — related

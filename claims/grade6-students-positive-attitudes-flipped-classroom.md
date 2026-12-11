@@ -71,3 +71,4 @@ Same nine-item survey, on the perceived benefit of flipped learning making the p
 - [Kuwaiti pre-service teachers held favourable perceptions of flipped learning, with over 90% agreement on six questionnaire items](positive-student-perceptions-flipped-learning.md) — related
 - [Experimental-group students held positive attitudes toward the flipped model across peers, teacher, ICT tools and motivation, with ICT tools rated highest](positive-attitudes-flipped-adt-four-dimensions.md) — related
 - [Flipped Classroom and badge-based gamification in a nutrition didactic unit were followed by higher post-test scores in motivation, autonomy and self-regulation among sixth-grade primary students](flipped-gamification-nutrition-unit-post-test-gains.md) — related
+- [Experimental-group students' highest post-test rating was for learning varied ways to use ICT in the study of history](experimental-group-ict-highest-posttest-rating.md) — related

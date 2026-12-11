@@ -68,3 +68,4 @@ Observation from the same Discussion section on a two-round approach used with t
 - [In the pig transport role play, observer reporting of implicit value appeals makes students recognise the normative dimension of stakeholder positions, which engineering students tend to overlook](role-play-makes-implicit-value-appeals-visible.md) — related
 - [Through the pig transport role play, students discover that bare factual information has little impact on the discussion and decisions made](role-play-shows-facts-have-little-impact.md) — related
 - [Negotiation and diplomacy skills were the most consistently addressed competency, appearing in all eight studies](negotiation-diplomacy-skills-all-eight-studies.md) — related
+- [The authors report that role-play helped learners develop self-confidence, decision-making, and persistence during dialogue sessions](role-play-observed-self-confidence-decision-persistence.md) — related

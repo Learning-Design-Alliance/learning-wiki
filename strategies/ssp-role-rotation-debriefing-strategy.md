@@ -53,6 +53,7 @@ The article's intervention used Student Standardized Patients (SSP) in small gro
 - [Use a practical role-play unit with standardized drama patients plus an online theory module for one-time communication training](drama-patient-roleplay-communication-training-strategy.md)
 - [Use breakout-room role-play and simulation with instructor and peer observation and immediate real-time feedback](breakout-room-role-play-real-time-feedback.md)
 - [Standardized-patient simulation sessions with demonstration, practice, self-evaluation, teacher evaluation, and reflection diaries](sp-simulation-session-structure-nursing.md)
+- [Use small-group role-play sessions with observer note-taking and instructor feedback to develop dialogue skills](role-play-dialogue-corner-group-procedure.md)
 
 ## Examples
 -

@@ -55,3 +55,5 @@ Independent samples t-tests on TTCT Figural Form A subcomponent post-test scores
 - [Total figural creativity scores changed significantly after the Van Hiele phase-based tangram intervention](tangram-van-hiele-total-ttct-significant-change.md) — related
 - [Within the PBL-with-simulation group, gains varied by indicator: generation of alternatives (83%) and fluency (63%) improved most, while solution implementation/verification and elaboration improved least (39% each)](pbl-simulation-indicator-level-n-gain-variation.md) — related
 - [The combined escape room intervention significantly improved figural creative thinking across all four TTCT dimensions versus control, including elaboration](escape-room-improves-figural-creative-thinking.md) — related
+- [A STEM-based curriculum did not significantly change TTCT elaboration relative to a traditional curriculum](stem-curriculum-no-elaboration-gain.md) — related
+- [A STEM-based physics curriculum produced significantly higher TTCT fluency, flexibility, and originality than a traditional curriculum in UAE high-school students](stem-curriculum-higher-fluency-flexibility-originality.md) — related

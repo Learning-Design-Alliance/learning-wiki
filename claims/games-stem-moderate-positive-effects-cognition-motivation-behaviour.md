@@ -55,3 +55,5 @@ Random-effects meta-analyses of 39 included papers (43 coded studies, 60 effect 
 - 60% of evaluated educational serious games were assessed in universities versus 40% in primary or secondary schools — related
 - [Game-based learning in STEM education has a moderately positive effect on cognition, motivation, and behaviour, with stronger outcomes for primary school students](game-based-learning-moderate-effect-stem.md) — related
 - [Game-based learning shows significant positive pooled effects on cognitive, social, emotional, motivation, and engagement outcomes in early childhood education](gbl-moderate-effects-early-childhood-five-outcomes.md) — related
+- [Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](meta2-added-design-elements-enhancement-effect.md) — related
+- [Learning outcome type significantly moderates game-based STEM learning effects: cognitive-skills outcomes (g = 0.91) exceed knowledge outcomes (g = 0.538)](moderator-learning-outcome-meta1.md) — related

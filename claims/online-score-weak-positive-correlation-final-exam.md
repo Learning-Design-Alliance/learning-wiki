@@ -47,3 +47,4 @@ Pearson correlation analysis between the app-generated online score (video watch
 ## Related Claims
 - [Virtual simulation-based assessment performance correlates positively but weakly with final multiple-choice examination score (r = 0.31)](weak-correlation-virtual-sba-mce.md) — related
 - [Gamified mobile microlearning improved written exam scores but not global clinical performance assessments in psychiatry clerkship students](gamified-microlearning-exam-only.md) — related
+- [Usual performance correlated with final exam scores in the flipped classroom but not in the traditional teaching group](fc-online-final-exam-correlation-physiology.md) — related

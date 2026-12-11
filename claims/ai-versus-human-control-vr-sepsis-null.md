@@ -47,3 +47,5 @@ Trial by Liaw et al. (2023) randomizing 64 nursing students to AI-based sepsis t
 ## Related Claims
 - [No differences between groups in completion of the Sepsis 6 bundle components](vr-ip-sepsis6-completion-no-differences.md) — related
 - [VR sepsis game decreased nursing students' anxiety by a reported 23.4%](vr-sepsis-game-anxiety-decrease.md) — related
+- [AI-powered VRS produced higher sepsis care knowledge than human-controlled VRS in nursing students](ai-vrs-higher-sepsis-care-knowledge.md) — related
+- [Sepsis care performance did not differ significantly between nursing students trained with an AI-powered doctor versus a human-controlled doctor in virtual reality simulation](sepsis-care-performance-no-difference-ai-vs-human-vrs.md) — possibly the same claim (merge candidate)

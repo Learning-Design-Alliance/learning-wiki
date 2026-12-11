@@ -43,7 +43,8 @@ The article recommends the combined PBL+CBL teaching mode for TACE clinical educ
 - [Pbl Cbl Combination Most Effective Tace Teaching](../claims/pbl-cbl-combination-most-effective-tace-teaching.md) [+M]
 
 ## Related Designs
-- 
+
+- [Teach ICD encoding with PBL combined with CBL rather than lecture-based teaching](pbl-cbl-combined-mode-icd-encoding.md)
 
 ## Examples
 -

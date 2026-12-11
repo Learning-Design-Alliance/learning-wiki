@@ -75,3 +75,6 @@ The design is a single group of 21 students tested before and after, with no com
 - [Role-play leads elementary EFL learners to the highest vocabulary gain among four post-teaching activity types (M=19.27, SD=3.70)](role-play-highest-vocabulary-gain-elementary-efl.md) — related
 - [Perceptions of gamification for enhancing learner autonomy in vocabulary learning did not significantly change](quizizz-autonomy-perceptions-no-significant-change.md) — related
 - [Students' perceptions of gamification as a facilitator of vocabulary training significantly decreased after the intervention](quizizz-training-perceptions-significant-decrease.md) — related
+- [ChatGPT was leveraged to support effective English language learning among Thai students, as announced in the article's title (article retracted December 18, 2023)](chatgpt-english-language-learning-thai-students-retracted.md) — related
+- [Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language](role-play-improved-dialogue-skills-prepost.md) — related
+- [The experimental group's Business English Writing performance improved significantly from pre-test to post-test under WPP-based instruction](wpp-experimental-group-significant-writing-gain.md) — related

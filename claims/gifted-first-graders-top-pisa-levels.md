@@ -54,3 +54,4 @@ PISA 2006 science competencies testing in May 2007 with a 2-hours paper-pencil s
 - [Serbia's whole PISA 2006 sample scored 436 against the OECD mean of 500, equivalent to losing about one and a half school years](serbia-pisa-below-oecd-average.md) — related
 - [Pupils from standard classes are unable to solve physics problems, with problem-solving records tending to zero across three generations](standard-class-problem-solving-near-zero.md) — related
 - [Special physics class pupils concentrate at the top PISA science proficiency levels far more than grammar school peers, and almost all first-grade gifted pupils reach the highest levels](pisa-top-levels-special-physics-class.md) — a broader claim this one bears on
+- [Improvement at PISA difficulty level 6 was reflected in only one question out of three, with OECD-expected results not achieved at that difficulty level](pisa-level6-difficulty-not-achieved.md) — related

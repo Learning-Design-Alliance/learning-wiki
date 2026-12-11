@@ -71,3 +71,4 @@ Survey of all 72 students with a 100% response rate, rated on five-point Likert 
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
 - [Interns rated the BOPPPS model higher than traditional teaching on course satisfaction, student–teacher interaction, and four self-evaluated abilities](boppps-higher-questionnaire-ratings-thoracic-surgery.md) — related
 - [Survey measures of peer interaction, student–teacher interaction, and course satisfaction showed no statistically significant difference between the MIM and AOD groups](mim-aod-no-survey-emotional-difference.md) — related
+- [BOPPPS-CBL students reported significantly higher self-learning enthusiasm, understanding, interaction, satisfaction, self-confidence and interest than LBL students](boppps-cbl-higher-student-attitudes.md) — related

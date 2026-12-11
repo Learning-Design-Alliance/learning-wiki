@@ -15,11 +15,11 @@ generated:
 > **Evidence** · no claims cited
 
 ## Description
-The article adopts the Toulmin Scheme (Toulmin, 2003) as the structure for analyzing mathematical argumentation, used "to compare and analyze the content of argumentation and proving from a cognitive perspective". The scheme consists of claim (C), the speaker's statement; data (D), justifying the claim; warrant (W), the rules of inference connecting data to claim; and backing/support (B), pertinent rules taken into account when warrants are not yet revealed. The study's scoring rubric and revised answer format both operationalize these components.
+The article adopts the Toulmin Scheme ([Toulmin, 2003](https://doi.org/10.1017/cbo9780511840005)) as the structure for analyzing mathematical argumentation, used "to compare and analyze the content of argumentation and proving from a cognitive perspective". The scheme consists of claim (C), the speaker's statement; data (D), justifying the claim; warrant (W), the rules of inference connecting data to claim; and backing/support (B), pertinent rules taken into account when warrants are not yet revealed. The study's scoring rubric and revised answer format both operationalize these components.
 
 ## Accounts
 <!-- How each source describes or uses the method -->
-- **Toulmin Scheme as the analytic framework for mathematical argumentation components (claim, data, warrant, backing)**: The article adopts the Toulmin Scheme (Toulmin, 2003) as the structure for analyzing mathematical argumentation, used "to compare and analyze the content of argumentation and proving from a cognitive perspective". The scheme consists of claim (C), the speaker's statement; data (D), justifying the claim; warrant (W), the rules of inference connecting data to claim; and backing/support (B), pertinent rules taken into account when warrants are not yet revealed. The study's scoring rubric and revised answer format both operationalize these components. (Tristanti et al. (2022))
+- **Toulmin Scheme as the analytic framework for mathematical argumentation components (claim, data, warrant, backing)**: The article adopts the Toulmin Scheme ([Toulmin, 2003](https://doi.org/10.1017/cbo9780511840005)) as the structure for analyzing mathematical argumentation, used "to compare and analyze the content of argumentation and proving from a cognitive perspective". The scheme consists of claim (C), the speaker's statement; data (D), justifying the claim; warrant (W), the rules of inference connecting data to claim; and backing/support (B), pertinent rules taken into account when warrants are not yet revealed. The study's scoring rubric and revised answer format both operationalize these components. (Tristanti et al. (2022))
 
 ### Claims
 

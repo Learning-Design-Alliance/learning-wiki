@@ -68,3 +68,4 @@ The review describes Adams et al's pilot study comparing a new MI training proto
 - [DCD prevalence estimates range from 1.8% to 6.9% with a male predominance of 2:1 to 3:1, and the disorder persists into adulthood for 30–70% of those diagnosed as children](dcd-prevalence-1-8-to-6-9-percent-male-predominance.md) — related
 - [Process-oriented (bottom-up) therapies for DCD show weak or null effects, while task-oriented approaches are effective in improving motor performance](process-oriented-weak-task-oriented-effective-dcd.md) — related
 - [A four-week home-based online typing-game intervention improves children's MABC-2 manual dexterity standard scores compared to a control group](typing-intervention-improves-mabc2-manual-dexterity.md) — related
+- [The MI strategy had a significant effect on BMS mastery but no separate effect on S.C.](mi-main-effect-bms-not-sc.md) — a narrower finding that bears on this claim

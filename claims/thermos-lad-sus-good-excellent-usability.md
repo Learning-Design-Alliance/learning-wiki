@@ -69,3 +69,5 @@ A survey of 42 participants from various study programs completed the ten-item S
 - [Participants rate course achievability as acceptable (between 4 and 5) and tutor support very positively, though for many the workload is perceived as very heavy](athena-workload-tutor-support-perceptions.md) — related
 - [First-version MR application scores 83.60% on the system usability scale and all participants report its visualizations helpful](mr-application-sus-83-6-visualizations-helpful.md) — related
 - [Reading experts, English practitioners, and students rated the local-content sensitizing reading textbook in the 'good' category](local-sensitizing-textbook-good-validation-ratings.md) — related
+- [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
+- [Implementation of the model is rated good by students and very good by teachers](construction-project-model-implementation-ratings.md) — related

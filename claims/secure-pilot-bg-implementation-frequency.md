@@ -44,3 +44,4 @@ Teacher-reported implementation data from the authors' large pilot of the SECURe
 
 ## Related Claims
 - [Pre-K teachers implemented PKTP's common classroom practices more consistently than kindergarten teachers, with dramatic play and trauma-sensitive practices least frequent among kindergarten teachers](pktp-practice-implementation-grade-differences.md) — related
+- [Students invested minimal weekly time in the competitive quiz game](mc-duell-minimal-time-investment.md) — related

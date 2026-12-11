@@ -49,3 +49,4 @@ Formative interview finding: a participant reported that SP access was mostly ti
 - [Learners valued repeatable practice and recorded review in MedEasy while questioning missing actions and feedback criteria](learners-value-repeatable-practice-question-gaps.md) — related
 - [In an evaluative study, medical learners interpreted MedEasy as a connected consultation environment and used its components together to judge case coherence](learners-interpret-medeasy-connected-environment.md) — related
 - [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
+- [Students reported the group setting limited individual practice time with the MASK-ED™ character, preferring one-on-one encounters](masked-ed-group-setting-limited-individual-practice.md) — related

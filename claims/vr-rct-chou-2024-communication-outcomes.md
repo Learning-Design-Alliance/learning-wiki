@@ -74,3 +74,5 @@ A pragmatic randomized controlled trial with 84 second-year nursing students (42
 - [HMD-based VR simulation improves nursing students' learning attitude more than handout self-learning](hmd-vrp-improves-learning-attitude.md) — related
 - [HMD-based VR simulation improves nursing students' post-intervention knowledge of Chemoport insertion surgery nursing more than handout self-learning](hmd-vrp-improves-nursing-knowledge-chemoport.md) — related
 - [HMD-based VR simulation increases nursing students' satisfaction with self-practice more than handout self-learning](hmd-vrp-increases-self-practice-satisfaction.md) — related
+- [Using the VR application significantly improved patient safety management knowledge compared with the control group](vr-app-patient-safety-knowledge-gain.md) — related
+- [Attitudes towards patient safety management improved significantly after using the application](vr-app-patient-safety-attitude-gain.md) — related

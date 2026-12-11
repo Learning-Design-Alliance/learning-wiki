@@ -8,16 +8,16 @@ This wiki is written by language models, from published research, and checked by
 
 | | |
 |---|---|
-| Claims | 95,401, from 23,003 sources |
+| Claims | 95,902, from 23,109 sources |
 | Reviewed by a person | 0 |
-| Every evidence entry compared with its source by the faithfulness judge | 8,187 claims (9%) |
-| Claims citing at least one DOI | 87,585 claims (92%) |
-| Sources whose citations went through the Crossref identity gate | 22,165 of 23,003 |
+| Every evidence entry compared with its source by the faithfulness judge | 8,227 claims (9%) |
+| Claims citing at least one DOI | 88,077 claims (92%) |
+| Sources whose citations went through the Crossref identity gate | 22,271 of 23,109 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
 | Retracted sources found and acted on | 13 |
-| Claims past their recheck year (fast-ageing kinds only) | 8,265 of 18,065 with one |
-| Claims removed by a check, all time | 15,421 |
+| Claims past their recheck year (fast-ageing kinds only) | 8,266 of 18,093 with one |
+| Claims removed by a check, all time | 15,447 |
 
 ## The checks, in the order a claim meets them
 
@@ -27,7 +27,7 @@ Each source is screened against the published [inclusion criteria](https://githu
 
 **Cannot catch.** A source that is in scope and badly done. Inclusion is about what a source is, not how good it is.
 
-**Coverage.** 26,703 sources reviewed: 23,003 ingested, 3,700 refused (out-of-scope 3,138, no-ingestable-content 246, validation-error 237, already-covered 31, uncoded 22, opinion-piece 17, parse-error 5, no-contributions-extracted 4).
+**Coverage.** 26,810 sources reviewed: 23,109 ingested, 3,701 refused (out-of-scope 3,138, no-ingestable-content 246, validation-error 238, already-covered 31, uncoded 22, opinion-piece 17, parse-error 5, no-contributions-extracted 4).
 
 ### 2. Extraction and structural validation
 
@@ -35,7 +35,7 @@ A model reads the article and writes claims with their evidence. A validator ref
 
 **Cannot catch.** A well-formed claim that misreads its article (step 5 looks for that).
 
-**Coverage.** 242 articles refused by the validator.
+**Coverage.** 243 articles refused by the validator.
 
 ### 3. Citation identity
 
@@ -43,7 +43,7 @@ Every DOI written on a page is resolved against Crossref (DataCite after a Cross
 
 **Cannot catch.** A citation with no DOI and no registry record; a correct citation to a study that is itself wrong.
 
-**Coverage.** 22,165 of 23,003 ingested sources passed the gate with the registry reachable; 602 DOIs removed as the wrong paper, 114 flagged for a person; 3 book citations verified by a person.
+**Coverage.** 22,271 of 23,109 ingested sources passed the gate with the registry reachable; 602 DOIs removed as the wrong paper, 114 flagged for a person; 3 book citations verified by a person.
 
 ### 4. A verifiable source for every claim
 
@@ -51,7 +51,7 @@ A claim whose evidence has no DOI after a Crossref and DataCite search is remove
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
-**Coverage.** 87,585 of 95,401 claims (92%) cite a DOI; 7,434 claims removed for having none.
+**Coverage.** 88,077 of 95,902 claims (92%) cite a DOI; 7,434 claims removed for having none.
 
 ### 5. Faithfulness to the source
 
@@ -59,7 +59,7 @@ A second model, from a different provider, reads each evidence entry beside the 
 
 **Cannot catch.** A claim checked only against an abstract, for detail an abstract does not carry. The judge is a model and has been wrong; its failures are read before they are acted on.
 
-**Coverage.** 8,187 claims (9%) have had every evidence entry compared with its source and passed; 236 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
+**Coverage.** 8,227 claims (9%) have had every evidence entry compared with its source and passed; 236 judge failures were read and recorded with a reason. Each claim states this on its page, in its *Currency* line.
 
 ### 6. Can the source be believed?
 
@@ -83,7 +83,7 @@ Each evidence entry carries a design tier (`q1`–`q4`), an impact code (`i0`–
 
 **Cannot catch.** Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.
 
-**Coverage.** 114,264 evidence entries; 14,466 rest on a printed effect size and 99,830 report none (`i?`); 107,407 carry a rigour rating.
+**Coverage.** 115,018 evidence entries; 14,600 rest on a printed effect size and 100,450 report none (`i?`); 108,110 carry a rigour rating.
 
 ### 9. Duplicates and merges
 
@@ -91,7 +91,7 @@ Two claims stating the same finding are merged, and two pages on the same thing 
 
 **Cannot catch.** Near-duplicates phrased far apart.
 
-**Coverage.** 8,144 pair decisions recorded.
+**Coverage.** 8,203 pair decisions recorded.
 
 ### 10. Currency
 
@@ -99,7 +99,7 @@ Each claim states the year of its newest study and when its sources were last ch
 
 **Cannot catch.** A finding superseded by newer research the wiki has not ingested.
 
-**Coverage.** 18,065 claims carry a recheck year; 8,265 are past it.
+**Coverage.** 18,093 claims carry a recheck year; 8,266 are past it.
 
 ### 11. Structure
 
@@ -116,11 +116,11 @@ Removals are logged with their reason in `eval/removed/pages.ndjson`; git histor
 | Reason | Claims and pages |
 |---|---|
 | No verifiable source (no DOI after a Crossref and DataCite search) | 7,434 |
-| About how research is done, not a design decision | 4,309 |
+| About how research is done, not a design decision | 4,334 |
 | Local context only (one district, programme or year) | 217 |
 | Source cannot be believed (impossible statistics, invented references, retraction) | 29 |
 | Citation chase: a retracted article or off-topic methods literature | 83 |
-| Misfiled or thin page folded or dropped | 246 |
+| Misfiled or thin page folded or dropped | 247 |
 | Other (see eval/removed/pages.ndjson) | 3,103 |
 
 ## What no check here does

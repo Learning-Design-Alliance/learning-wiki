@@ -47,6 +47,7 @@ Based on its evaluation of key indicators across the three universities, the rev
 ## Related Strategies
 
 - [Blended Learning](blended_learning.md)
+- [Digital Training and Support Workshop for the Virtual Learning System with a four-moment session dynamic](unasam-vls-digital-training-support-workshop.md)
 
 ## Examples
 -

@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 169 claims (101 for, 66 mixed, 2 against) · 110 studies (53 causal, 29 associational, 16 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 25 of 110 report an effect size · 164 claims rest on one study
+> **Evidence** · 170 claims (102 for, 66 mixed, 2 against) · 111 studies (53 causal, 29 associational, 17 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 25 of 111 report an effect size · 165 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.
@@ -233,6 +233,7 @@ Information processing models are often criticized as overly linear and serial, 
 - [Stress prior to or during encoding impairs episodic memory, unless the delay between the stressor and encoding is very short and the study materials are directly related to the stressor, in which case stress improves encoding.](../claims/pre-encoding-stress-impairs-memory-unless-short-delay-stress-related.md) [~W] — attached 2026-12-10 from Shields et al. (2017), which proposed "Four theoretical accounts of stress effects on episodic memory: consolidation, dual-mode, executive control, and reconsolidation".
 - [Sounds associated with learned objects, replayed during non-REM sleep, improve later spatial recall of the cued objects' locations compared with uncued objects](../claims/auditory-cues-during-sleep-improve-spatial-recall.md) [+W] — attached 2026-12-10 from John D Rudoy et al. (2009), which proposed "Targeted memory reactivation: sound cues during sleep prompt preferential, highly specific processing and consolidation of the corresponding memories".
 - [EEG responses to sleep-presented sound cues were larger for object locations with less forgetting, indexing sound-induced memory processing during sleep](../claims/erp-amplitude-sound-cues-less-forgetting.md) [+W] — attached 2026-12-10 from John D Rudoy et al. (2009), which proposed "Targeted memory reactivation: sound cues during sleep prompt preferential, highly specific processing and consolidation of the corresponding memories".
+- [An acquired schema speeds systems consolidation of new paired associates in rats](../claims/schema-prior-knowledge-rapid-consolidation-tse.md) [+W] — attached 2026-12-11 from Larry R Squire et al. (2015), which proposed "Standard model of systems consolidation: fast hippocampal storage trains slow neocortical networks".
 
 ## The evidence by question
 - *How large should a unit be, and does grouping static material help?* [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]

@@ -25,7 +25,7 @@ An LDbase-hosted research repository released by Johnson et al. containing the p
 - [Reading anxiety is moderately negatively correlated with reading achievement (r = −.30)](../claims/reading-anxiety-negative-correlation-achievement.md) [+M]
 
 ## Related Products and Programmes
--
+
 
 ## Key Sources
 - Johnson Rachelle M., Schaefer Maxine, Norris Cynthia U., Wagner Richard K., Hart Sara A. (2026). The Association between Reading Anxiety and Reading Achievement: A Meta-Analysis and Systematic Review. Psychological bulletin. https://doi.org/10.1037/bul0000517

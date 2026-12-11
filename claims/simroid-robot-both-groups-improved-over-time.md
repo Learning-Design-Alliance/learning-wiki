@@ -53,3 +53,4 @@ Repeated-measures analysis showed the experimental group's scores immediately af
 - [Both groups improved significantly in LS-CAT scores and operation error counts across the three tests over the training period](both-groups-improve-lscat-across-tests.md) — related
 - [Both groups improved with internship duration, but the SP group's advantage narrowed over time while remaining ahead](performance-improves-with-internship-duration-gap-narrows.md) — related
 - [Self-assessed communication skills improved only non-significantly between the beginning and end of the internship despite the training](self-assessed-skills-nonsignificant-change-over-term.md) — related
+- [APP total scores improved significantly over the training period in both groups](app-score-improvement-both-groups.md) — related

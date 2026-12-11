@@ -52,6 +52,7 @@ Based on their findings, the authors recommend that instructors lead students to
 - [Treat AI literacy as educational support by teaching students to question AI responses, attempt problems first, and avoid substituting AI output for engagement](ai-literacy-guidance-productive-ai-use.md)
 - [Embed structured AI literacy in business curricula: teach verification, comparison, and transparent AI-use declarations rather than restricting or unrestrictedly encouraging GenAI](structured-ai-literacy-genai-business-curricula.md)
 - [Move beyond permit-or-restrict GenAI policies toward policies that clarify appropriate use, support equitable access, and extend rather than replace independent reasoning](genai-policy-clarify-access-extend-reasoning.md)
+- [Lecturers intending to use ChatGPT as a learning tool should undergo the learning experience themselves first](lecturers-undergo-chatgpt-learning-first.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Close multimodal analysis of Episode 1, a pre-departure check of a course plan i
 - [Persistence of inscriptions in the VMT environment supported students explaining postings and establishing collaborative activity](persistence-affordance-supports-collaborative-explanation.md) — related
 - [Organization-simulation knowledge practices support interdisciplinary learning](organization-simulation-knowledge-practices-support-interdisciplinary-learning.md) — related
 - [Microgenetic case studies show learners translating across complementary inscriptions develop progressively refined explanations linking computational actions and physics concepts](microgenetic-complementary-inscriptions-refined-explanations.md) — related
+- [Knowledge graph-based automated assessment and feedback improved college students' group performance on posttests and group artefacts in online collaborative learning](kg-feedback-group-performance-posttest-artefacts.md) — related

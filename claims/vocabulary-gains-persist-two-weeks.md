@@ -80,3 +80,4 @@ Delayed posttest administered 2 weeks after the first session to 14 of the initi
 - [The intervention effect on algebraic reasoning weakened slightly on delayed measurements](balance-model-intervention-effect-weakening.md) — related
 - [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related
 - [Vocabulary meaning scores declined significantly from immediate to delayed post-test in both input groups](vocabulary-meaning-declines-week-both-input-modes.md) — related
+- [Long-term knowledge gain did not differ between groups, and neither group showed significant knowledge loss after the study period](no-kt2-difference-no-knowledge-loss-copd-zambia.md) — related

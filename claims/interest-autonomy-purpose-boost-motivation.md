@@ -76,3 +76,5 @@ The synthesis reports that autonomy and meaningful goals improve intrinsic motiv
 - [The review reports that constructivist approaches foster intrinsic motivation through autonomy over learning](constructivist-approaches-foster-intrinsic-motivation.md) — related
 - [Autonomy is critical to teacher occupational wellbeing, increasing motivation and job satisfaction, while bureaucratic processes and unclear role expectations decrease autonomy](teacher-autonomy-wellbeing.md) — a narrower finding that bears on this claim
 - [MPOWER did not significantly change composite purpose, purpose meaningfulness, or purpose engagement](mpower-no-effect-composite-purpose-subscales.md) — related
+- [Students attributed their enjoyment of the reading programme chiefly to interesting storybooks and the freedom to choose books](storybook-enjoyment-interest-and-choice.md) — a narrower finding that bears on this claim
+- [Students’ enjoyment of writing was enhanced by creative freedom, autonomy, ownership and imagination, and detracted from by non-fiction, prescribed tasks and inflexible routines](writing-enjoyment-enhancers-detractors.md) — a narrower finding that bears on this claim

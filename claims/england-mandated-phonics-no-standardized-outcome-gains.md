@@ -69,3 +69,5 @@ The author computed means from the GOV.UK 'phonics tables' for 2012–2019: mean
 - [Instruction that includes systematic phonics leads to better spelling and reading outcomes than instruction that does not](systematic-phonics-benefits-spelling-and-reading.md) — related
 - [Early synthetic phonics teaching that emphasises blending letter sounds showed no evidence of impairing reading of irregular words](synthetic-phonics-no-irregular-word-impairment.md) — related
 - [The group taught by synthetic phonics showed better word reading, spelling, and reading comprehension overall than the analytic phonics group](synthetic-phonics-group-better-overall-outcomes.md) — related
+- [Indonesian third graders' word reading (pronunciation) scores rose from pre-test to post-test after the synthetic phonics trial, in one uncontrolled pre-post study](word-reading-significant-prepost-gain.md) — related
+- [The synthetic phonics trial significantly improved students' text comprehension scores](comprehension-significant-prepost-gain.md) — related

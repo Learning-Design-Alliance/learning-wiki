@@ -54,3 +54,4 @@ Mann-Whitney U tests on the confidence subscale and total scale in the randomize
 - [Simulation-assisted application increases nursing students' satisfaction and self-confidence in learning compared with clinical practice alone](simulation-raises-nursing-satisfaction-self-confidence.md) — reports the opposite
 - [Course satisfaction does not differ significantly between the CBL+MOC and traditional CBL teaching models](cbl-moc-satisfaction-unaffected.md) — related
 - [More students in the CBL combined with STEM education concept group were willing to engage in nursing work after graduation compared with the control group](cbl-stem-increased-nursing-career-choice.md) — related
+- [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — reports the opposite

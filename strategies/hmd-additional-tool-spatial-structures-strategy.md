@@ -49,6 +49,7 @@ The review recommends XR-based HMDs as a supplementary teaching tool, stating th
 ## Related Strategies
 
 - [Future simulation research should use rigorous designs, standardized tools, and transparent reporting](strategy-rigorous-simulation-research-design.md)
+- [Minimize technical barriers to e-learning before evaluating interactive e-learning in LMICs](minimize-technical-barriers-elearning-lmics.md)
 
 ## Examples
 -

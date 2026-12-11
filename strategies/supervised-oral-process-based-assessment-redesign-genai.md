@@ -58,6 +58,7 @@ Participants described moving away from unsupervised written essays toward more 
 - [Retire unsupervised closed-response online assessment and shift credit toward process evidence, supervised settings, and AI-transparent work](retire-unsupervised-online-assessment-shift-process-evidence.md)
 - [Pair project-based take-home exams with written reports and oral presentations to assess understanding and expose plagiarism](oral-presentation-pairing-for-project-exams.md)
 - [Redesign assessment toward process- and performance-based, synchronous, and interpersonal formats rather than output-based detection](process-performance-assessment-redesign-strategy.md)
+- [Pivot online assessment from memorization-based questions toward reasoning and application, leveraging online delivery advantages](pivot-online-assessment-reasoning-application.md)
 
 ## Examples
 -

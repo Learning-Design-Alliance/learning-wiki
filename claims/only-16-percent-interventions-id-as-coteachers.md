@@ -52,3 +52,4 @@ Finding synthesized from an included literature review of 48 papers on involveme
 - [A semester-long seminar co-taught by educational specialists with intellectual disabilities showed no statistically significant scale-level pre–post changes in pre-service teachers' inclusion attitudes or self-efficacy](seminar-cotaught-id-no-scale-level-attitude-change.md) — related
 - [Effective online teaching requires viewing learners as active, capable, and independent individuals rather than passive recipients](independent-learners-online-teaching-perspective.md) — related
 - [A majority of schools involved people with intellectual disability in designing and teaching content, but the extent of involvement was inconsistent](inclusive-teaching-people-with-id-audit.md) — related
+- [VRG training improved memory, perception, and self-control in people with intellectual disabilities across four studies with 167 participants](vrg-id-memory-self-control-gains.md) — related

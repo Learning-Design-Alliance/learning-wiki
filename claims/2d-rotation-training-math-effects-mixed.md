@@ -77,3 +77,4 @@ The review reports Hawes et al. found "statistically significant correlations be
 - [Spatial ability scores are positively associated with mathematics performance across children and adults, as the review reports](spatial-ability-associated-mathematics-performance.md) — related
 - A single session of mental rotation training improves math calculation performance in 6- to 8-year-olds — related
 - [The author observes that convolution and correlation are better appreciated with two-dimensional spatial signals than with one-dimensional time signals](2d-spatial-signals-clearer-for-convolution-teaching.md) — related
+- [All spatial and mathematics measures were significantly correlated at pretest](pretest-spatial-math-correlations.md) — related

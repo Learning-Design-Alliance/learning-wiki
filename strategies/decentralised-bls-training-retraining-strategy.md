@@ -54,6 +54,7 @@ The authors recommend moving BLS training from a centralised model to decentrali
 - [Use regular refresher training to counter significant decline in BLS knowledge and skills at 3 months](regular-refresher-training-for-bls-decline.md)
 - [Sustain certification through dynamic renewal, multi-channel feedback, and a training–certification–motivation–development cycle](dynamic-certification-renewal-cycle-strategy.md)
 - [Use flexible, context-specific BLS training strategies — mobile learning, small-group simulation, train-the-trainer, routine refreshers and remote supervision — in conflict settings](wartime-bls-training-strategies-gaza.md)
+- [Reconsider BLS recertification frequency in light of six-month knowledge decay](reconsider-bls-recertification-frequency.md)
 
 ## Examples
 -

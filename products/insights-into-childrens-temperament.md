@@ -39,7 +39,8 @@ INSIGHTS into Children's Temperament is an evidence-based intervention programme
 - [INSIGHTS is protective against conflictual teacher–child relationships for kindergarten children high in negative reactivity](../claims/insights-protective-against-conflict-negative-reactivity.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Calmamente (Calmly – Learning to Learn Yourself)](calmamente-calmly-learning-to-learn-yourself.md)
 
 ## Key Sources
 - INSIGHTS into Children's Temperament. (2010). Program description and evidence summary. https://www.evidencebasedprograms.org/programs/insights-into-childrens-temperament/

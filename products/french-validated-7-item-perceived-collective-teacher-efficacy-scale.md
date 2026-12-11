@@ -25,7 +25,8 @@ A seven-item, five-point Likert self-report scale translated and validated in Fr
 ### Claims
 
 ## Related Products and Programmes
--
+
+- [Adapted 14-item self-report altruism scale (French translation, α = .861)](adapted-14-item-self-report-altruism-scale-french-translation-861.md)
 
 ## Key Sources
 - Deltour C, Dachet D, Monseur C and Baye A (2021) Does SWPBIS Increase Teachers' Collective Efficacy? Evidence From a Quasi-experiment. Front. Educ. 6:720065. https://doi.org/10.3389/feduc.2021.720065

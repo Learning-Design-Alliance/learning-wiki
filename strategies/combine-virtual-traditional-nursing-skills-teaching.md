@@ -69,6 +69,7 @@ The article recommends using both delivery modes together rather than choosing o
 - [Combine virtual simulation experimental teaching with real experiments so the two complement each other in experimental courses](combine-virtual-simulation-with-real-experiments.md)
 - [Use virtual training as a complement or alternative to in-person training for staff who cannot attend face-to-face courses](virtual-training-complement-for-non-attenders.md)
 - [Blend online theoretical learning with concentrated offline simulation delivery for full-time working RN-BSN students](hybrid-online-offline-delivery-rnbsn-simulation.md)
+- [Implement blended learning in clinical biochemistry practical courses by combining online modules with offline case discussions](blended-learning-clinical-biochemistry-recommendation.md)
 
 ## Examples
 -

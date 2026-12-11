@@ -85,3 +85,5 @@ ANCOVA row from Table 10 for the critical thinking dimension in the same RCT, sh
 - [Flipped learning improves higher-order thinking skills (analyzing, evaluating, creating) of college business ESP students more than traditional teaching](flipped-learning-improves-hots-business-esp-students.md) — related
 - [Students report the exercise enhanced creative problem-solving (80% agree or strongly agree)](pbl-enhanced-problem-solving-perceptions.md) — related
 - [82%–89% of students agreed experiential learning courses gave them chances to think creatively and judge data and arguments, and improved their ability to apply knowledge to new problems](el-critical-thinking-gains-82-89-percent.md) — related
+- [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](a5e-stem-greater-higher-order-thinking-skills.md) — related
+- [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related

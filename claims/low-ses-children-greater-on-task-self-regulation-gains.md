@@ -48,3 +48,4 @@ Covariate analysis within the repeated-measures ANCOVA of on-task self-regulatio
 - [SES moderated change in emotional/motivational regulation, with lower-SES children increasing and higher-SES children slightly decreasing](ses-moderates-emotional-motivational-regulation-change.md) — related
 - [Musical play intervention significantly increased children's metacognitive knowledge of strategies at interview](musical-play-intervention-metacognitive-knowledge-of-strategies-gains.md) — related
 - [Lower pre-test exploratory levels predicted greater gain scores, with the covariate significantly predicting difference scores](inquiry-preschool-science-pretest-covariate-gain.md) — related
+- [Self-regulation moderated math gains — only low-self-regulation children improved after mediation — and insertion count significantly predicted math scores while measurements did not](nins-predicts-math-low-sr-gains.md) — related

@@ -72,3 +72,4 @@ Measurement model evaluation of the 38-item, nine-construct questionnaire in the
 - [ASPECT's 16 items load onto three engagement factors (value of group activity, personal effort, instructor contribution) with Cronbach's alpha 0.78–0.91](aspect-sixteen-items-three-factors.md) — related
 - [Psychometric profile of evaluation instruments: satisfactory Cronbach's alpha for most questionnaires, but criterion and construct validity data often lacking](psychometrics-evaluation-instruments.md) — related
 - [Internal consistency of the OCTQ five-factor solution exceeded 0.70, though Factors 4 and 5 were moderate](octq-internal-consistency-above-070.md) — related
+- [The custom cognitive-skill questionnaire showed strong reliability and validity](pbl-cognitive-skill-measurement-model-reliability.md) — related

@@ -48,3 +48,4 @@ In the same RCT, procedural skills were assessed in simulated OSCE stations cove
 - [SOM-PBL improves monitoring technology application and adverse-event management subdomains but not clinical decision-making or aseptic technique](som-pbl-subdomain-mixed-results.md) — related
 - [SOM-PBL improves clinical reasoning performance overall and specifically diagnostic cognitive rigor, but not integrative history analysis or time-critical decision-making](som-pbl-clinical-reasoning-gains.md) — related
 - [Facilitated interactive video and simulation-based training produce no statistically significant difference in 3-week BLS OSCE performance when both follow the same standardized lecture](bls-video-vs-simulation-osce-no-difference.md) — related
+- [PBL did not significantly improve critical thinking, logical reasoning, or decision-making skills](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — related

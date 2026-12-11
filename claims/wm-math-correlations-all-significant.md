@@ -49,3 +49,4 @@ Pairwise correlation analysis (Table 1) across ten measures, with raw correlatio
 - [Working memory measures taken at age 7–8 predict mathematics performance at age 9–10 two years later, over and above earlier mathematics performance](wm-predicts-math-two-years-later.md) — related
 - [At T2 the spatial–sequential working memory–mathematics relationship is stronger than the verbal one but not significantly so, and the strongest relationship is between mathematics at T1 and T2](sequential-vs-verbal-strength-t2.md) — related
 - [Between ages 7–8 and 9–10, the influential visuospatial working memory subcomponent for mathematics shifts from spatial–simultaneous to spatial–sequential, while verbal working memory remains a significant predictor](wm-component-shift-simultaneous-to-sequential.md) — related
+- [All spatial and mathematics measures were significantly correlated at pretest](pretest-spatial-math-correlations.md) — related

@@ -54,3 +54,4 @@ Quasi-experiment with 51 third-year business majors (26 experimental, 25 control
 - [Wiki-based instruction improved business writing more than traditional instruction among 60 second-year Business Administration EFL students at one Saudi university](wikis-improve-business-writing-skills-efl.md) — related
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related
 - [Flipped instruction produces significantly higher paragraph writing posttest scores than non-flipped instruction among basic EFL users (small effect).](flipped-vs-nonflipped-writing-posttest.md) — related
+- [WeChat Public Platform-based instruction yields significantly higher Business English Writing post-test scores than traditional instruction for Chinese EFL undergraduates](wechat-wpp-improves-bew-posttest-performance.md) — related

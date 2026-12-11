@@ -65,3 +65,4 @@ Follow-up multilevel analysis after an 8-week summer break and the transition to
 - [Formative assessment intervention effects on intrinsic motivation emerged by posttest and showed no decrease after the transition to secondary education](formative-assessment-intrinsic-motivation-gains-persist-transition.md) — related
 - [The formative assessment intervention did not affect students' external regulation after the transition to secondary education](formative-assessment-no-effect-external-regulation.md) — reports the opposite
 - [Self-efficacy did not differ between formative assessment conditions across time after the transition to secondary education](formative-assessment-no-self-efficacy-condition-time-effect.md) — related
+- [No intervention effects were found for most self-regulation and communication dimensions across student, family, and teacher reports, and none on peer relations for third graders](no-effects-most-ses-dimensions.md) — related

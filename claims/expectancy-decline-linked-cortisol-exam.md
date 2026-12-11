@@ -51,3 +51,4 @@ The review reports this single physiological study, which combined self-reports 
 - [Session-level physiological synchrony occurred in the two groups that struggled with the collaborative exam, while the two groups that found the task easy showed no synchrony.](physiological-synchrony-occurs-with-difficulties.md) — related
 - [Declining math self-efficacy is characterized by decreasing mastery experiences and increasing negative emotional and physiological arousal](decreasing-se-negative-mastery-and-arousal.md) — related
 - [Only self-reported, not physiological, indices of math-related state anxiety correlate with both math anxiety and math performance](self-report-not-physiological-state-anxiety-predicts.md) — related
+- [Loose parts play reduced salivary cortisol acutely during the 24th session, with no overall pre–post or between-group differences](lpp-acute-cortisol-decrease-24th-session.md) — related

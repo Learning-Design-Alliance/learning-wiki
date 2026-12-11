@@ -68,3 +68,4 @@ Authors' interpretive conclusion drawn from observations of each PjBFC syntax du
 - [Post-test critical thinking qualifications reached the top categories far more often in the PjBFC group than in the PjBL group](cl-pjbfc-posttest-top-qualification-distribution.md) — related
 - [Observed implementation of the model was practical: learning-activity elements averaged in the good category and 85.7% of students responded positively](cmtl-model-practicality-observations.md) — related
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
+- [Observed student changes across the model's ten sub-indicators show movement from difficulty to active, confident, market-aligned work](student-changes-barrow-syntax-observation.md) — related

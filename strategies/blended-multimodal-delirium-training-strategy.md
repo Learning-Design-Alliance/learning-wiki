@@ -56,6 +56,7 @@ The authors recommend that, following refinement, the e-learning program be embe
 - [Regular e-learning followed by a screening test with tailored follow-up for nurses' drug dose calculation skills](e-learning-screening-test-tailored-follow-up-strategy.md)
 - [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
 - [Combine tailored face-to-face sessions with daily home app practice to shorten specialized training for children with mathematical difficulty](tailored-training-plus-home-app-shortens-sessions.md)
+- [Intensify technology-mediated critical thinking programs with more interactive videos, more materials, repetition, and group-based games](student-suggested-program-intensification.md)
 
 ## Examples
 -

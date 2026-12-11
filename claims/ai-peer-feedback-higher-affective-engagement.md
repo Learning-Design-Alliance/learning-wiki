@@ -55,3 +55,5 @@ Quasi-experimental pretest-posttest study with 122 Chinese EFL students; three o
 - [Overall teaching skills scores rose from pre-test to post-test after performance feedback, in one uncontrolled pre-post study among student teachers working with students with MDVI](performance-feedback-improves-teaching-skills-mdvi-student-teachers.md) — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — a broader claim this one bears on
 - [ChatGPT can engage EFL students in the writing classroom but its use can impose heavy cognitive demands](chatgpt-engagement-cognitive-load-tradeoff.md) — related
+- [Playful service-learning raised compliance, affective, behavioral and cognitive engagement relative to directive teaching](playful-sl-gbl-increased-engagement-subscale-scores.md) — related
+- [Generative AI platforms raised undergraduates’ overall writing self-efficacy (SAWSES) compared with conventional platforms](genai-platforms-writing-self-efficacy-gain.md) — related

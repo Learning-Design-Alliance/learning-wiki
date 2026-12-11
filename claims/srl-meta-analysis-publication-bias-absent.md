@@ -141,3 +141,4 @@ Publication-bias assessment of the 21-study meta-analysis using a thesis-vs-arti
 - [Effect sizes in the grade-retention literature are heterogeneous across studies, and the funnel plot and Q statistic indicate a lack of publication bias](retention-effect-sizes-heterogeneous-no-publication-bias.md) — related
 - [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related
 - [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — reports the opposite
+- [A funnel-plot analysis found no study selection bias inflating the online-in-person exam correlation](funnel-plot-no-selection-bias-online-exams.md) — related

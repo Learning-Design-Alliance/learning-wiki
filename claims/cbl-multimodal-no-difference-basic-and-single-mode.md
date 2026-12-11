@@ -51,3 +51,4 @@ Null results from the same quasi-experiment: Table 2 prints image basic knowledg
 - [No significant difference between PBL-CBL and traditional groups in post-class basic knowledge or skills scores](pbl-cbl-no-difference-basic-knowledge-skills-scores.md) — related
 - [No significant difference between CBL-FC and LBL groups in theoretical knowledge after intervention](cbl-fc-no-gain-theoretical-knowledge.md) — related
 - [SPOC+EIL improves ability-analysis and total written scores but not basic knowledge scores relative to LBL](spoc-eil-ability-scores-not-basic-knowledge.md) — related
+- [Knowledge acquisition ability did not differ significantly between the PBL-CBL and LBL groups](no-difference-knowledge-acquisition-ability-icd.md) — related

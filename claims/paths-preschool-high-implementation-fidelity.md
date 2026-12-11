@@ -56,3 +56,4 @@ Process evaluation using monthly coordinator ratings on 13 items rated on a 4-po
 - Schools implemented the Lesson Study programme with high fidelity, attending training and completing roughly one cycle per term — related
 - [The course was delivered with high fidelity: 81% of participants reported minimal problems, and objective assessment outcomes were consistent across all six sessions with a median score of 40/40.](us-pivc-course-implementation-fidelity.md) — related
 - [PATHS was implemented with high fidelity, quality, responsiveness and reach but roughly half the recommended lesson dosage](paths-implementation-high-fidelity-low-dosage.md) — related
+- [Teachers implemented the GBL model by following its learning process and were satisfied with the instruction and student engagement](teachers-followed-gbl-learning-process.md) — a narrower finding that bears on this claim

@@ -32,7 +32,8 @@ A classroom training programme for kindergarten and first-grade children that co
 - [Middle-term ToM and SIP training improves preschoolers' social problem solving more than free play](../claims/middle-term-sip-training-improves-preschool-social-problem-solving.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Calmamente (Calmly – Learning to Learn Yourself)](calmamente-calmly-learning-to-learn-yourself.md)
 
 ## Key Sources
 - Honoré N, Houssa M, Volckaert A, Noël M-P and Nader-Grosbois N (2020) Training Inhibition and Social Cognition in the Classrooms. Front. Psychol. 11:1974. https://doi.org/10.3389/fpsyg.2020.01974

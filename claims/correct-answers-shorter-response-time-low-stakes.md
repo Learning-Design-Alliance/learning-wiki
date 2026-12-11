@@ -49,3 +49,4 @@ Secondary analysis of response-time logs from the PD09 low-stakes computer-based
 - [A warm-up effect exists in unspeeded testing: response times are longest at the first item positions and rise again at the end (cool-down)](warm-up-effect-unspeeded-testing.md) — related
 - [Boys respond significantly faster than girls on the unspeeded low-stakes test, but the difference does not affect achievement](boys-faster-than-girls-unspeeded-test.md) — related
 - [Higher prior proficiency is associated with faster step-level response-time propensities](higher-proficiency-faster-step-responses.md) — related
+- [Correct Kahoot! answers came faster than incorrect ones, except on very easy or very hard questions](kahoot-response-time-shorter-for-correct-answers-with-boundary.md) — related

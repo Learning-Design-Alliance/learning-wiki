@@ -85,3 +85,4 @@ Descriptive distribution analysis of final grades across the 2021–2024 academi
 - [Flipped-teaching students outperformed controls in retained learning effectiveness on national model exams taken after the course ended](flipped-electronics-retained-effectiveness.md) — related
 - [The BOPPPS score advantage concentrated in the 80–89 band, with more control students in the 70–79 band, in a post-hoc reading of the score distribution](boppps-score-range-80-89-gain-pattern.md) — a narrower finding that bears on this claim
 - [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related
+- [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related

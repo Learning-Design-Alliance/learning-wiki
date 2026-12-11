@@ -54,3 +54,4 @@ ANCOVA on post-test scores of the 50-item multiple-choice Academic Achievement T
 - [A cooperative learning program produced significantly higher mathematics achievement than traditional teaching in fourth-grade students](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [Students learning chemistry with project-based e-learning show higher achievement than students learning with direct e-learning](pjbel-higher-achievement-than-del.md) — a narrower finding that bears on this claim
 - [Project-based IBL with the INTe-L strategy produced significantly higher post-test scores than instructivist teaching in third graders](project-ibl-intel-posttest-significant-advantage.md) — a narrower finding that bears on this claim
+- [No statistically significant pairwise differences between IBL and traditional, PBL and traditional, or IBL and PBL learning outcomes](no-pairwise-differences-ibl-pbl-traditional.md) — reports the opposite

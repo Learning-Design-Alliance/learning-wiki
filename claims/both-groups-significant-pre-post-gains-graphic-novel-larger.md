@@ -54,3 +54,4 @@ Wilcoxon within-group comparisons in the same quasi-experiment: both groups "sig
 - [No significant difference existed between the graphic-novel and control groups on the pre-test](no-pretest-difference-graphic-novel-control.md) — related
 - Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — related
 - Both groups improved from pre-test to post-test, but the experiment group's within-group gains in mastery goal and achievement were larger than the control group's — related
+- [Both the experimental and the control group improved significantly from pre-test to post-test](icpbl-both-groups-prepost-gains.md) — related

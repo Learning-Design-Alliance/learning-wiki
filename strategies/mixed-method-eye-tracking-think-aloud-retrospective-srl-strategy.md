@@ -47,6 +47,7 @@ The article's methodological approach is a "multi-study, mixed method design" th
 - [Use qualitative interview data from teachers and students to account for quantitative results and derive productive AR implementation strategies](qualitative-interviews-guide-ar-implementation.md)
 - [Use mixed methods (HLM plus exploratory case study) to characterize factors behind digital skills](mixed-methods-digital-skills-factors.md)
 - [Use a sequential exploratory mixed-methods design to identify and then objectively test the effects of a pedagogical approach](sequential-exploratory-mixed-methods-pedagogy-effects.md)
+- [Follow a quantitative teaching comparison with semi-structured interviews in an explanatory sequential design](explanatory-sequential-interviews-explain-achievement-results.md)
 
 ## Examples
 -

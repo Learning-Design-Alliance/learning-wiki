@@ -48,3 +48,5 @@ Heckman (1979) two-step estimator with a first-stage probit on camp attendance (
 - [Financial knowledge of low-income 8th graders rose by roughly 12 percentage points from pre-test to post-test after a 1-week financial fitness camp, in one uncontrolled pre-post study](financial-fitness-camp-12-point-gain.md) — related
 - [IDA participation and contribution level showed no statistically significant effect on financial knowledge gains from camp instruction](ida-participation-no-knowledge-gain.md) — related
 - [Parents with high present bias were less likely to enroll their 8th graders in the financial literacy camp](present-bias-reduces-camp-enrollment.md) — related
+- [The pretest gap between students attending extra-curricular English classes and those not attending decreased considerably after the intervention](gamification-balanced-extracurricular-english-inequality.md) — related
+- [Participation in a two-week Swiss summer camp was associated with a significantly larger altruism gain than in a school comparison group](summer-camp-altruism-gain-exceeds-control.md) — related

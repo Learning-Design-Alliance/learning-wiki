@@ -57,3 +57,4 @@ Comparison of final academic performance between the two cohorts; course evaluat
 - [High-gaming students scored substantially lower on the post-test than never-gaming students with equally low pre-test scores (44% vs 68%).](high-gaming-lower-posttest-than-matched-low-pretest.md) — related
 - [The experimental and existing classes had similar pretest means, but the experimental-class posttest mean was higher (81 vs 72.55)](cel-badis-posttest-mean-advantage-similar-pretests.md) — related
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — related
+- [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](positive-student-attitudes-gamification-ppe.md) — related

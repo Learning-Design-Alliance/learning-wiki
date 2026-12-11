@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 196 claims (130 show a difference, 34 mixed, 32 no difference) · 132 studies (56 causal, 30 associational, 26 quant-synthesis, 14 review, 4 design, 2 theoretical), `q1`–`q4` · 52 of 132 report an effect size · 187 claims rest on one study
+> **Evidence** · 198 claims (131 show a difference, 34 mixed, 33 no difference) · 134 studies (58 causal, 30 associational, 26 quant-synthesis, 14 review, 4 design, 2 theoretical), `q1`–`q4` · 52 of 134 report an effect size · 189 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -250,6 +250,8 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [The reading racetracks treatment group significantly outperformed the math racetracks control group at posttest and at both follow-up measurements.](../claims/reading-racetracks-outperformed-control-posttest-followups.md) [+M] — measured as an outcome of the instruction studied
 - [Core5 supplementation produced no significant difference in oral reading fluency relative to business-as-usual supplemental instruction](../claims/core5-null-oral-reading-fluency.md) [-M] — measured as an outcome of the instruction studied
 - [Supplemental REWARDS word recognition instruction added to Corrective Reading Decoding produced statistically significant greater gains in basic reading skills than CRD alone in middle school students with reading difficulties](../claims/rewards-adds-basic-reading-gains-over-crd.md) [+M] — measured as an outcome of the instruction studied
+- [Indonesian third graders' word reading (pronunciation) scores rose from pre-test to post-test after the synthetic phonics trial, in one uncontrolled pre-post study](../claims/word-reading-significant-prepost-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Type of additional training (PA, LSK, or decoding) had no effect on post-test dynamic reading scores in struggling beginner readers](../claims/training-condition-no-effect-dynamic-decoding.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

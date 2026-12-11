@@ -51,3 +51,5 @@ Retrospective analysis of USMLE scores and residency match data from five gradua
 - [Mean licensing exam scores differ substantially between students matching into high- versus low-competitiveness specialties](exam-score-gaps-high-vs-low-competitiveness.md) — related
 - [Students matching into Dermatology had the highest mean USMLE scores and students matching into Family Medicine the lowest](dermatology-highest-family-medicine-lowest-usmle-means.md) — a narrower finding that bears on this claim
 - [Non-USIMGs had higher Step 2 CK scores and slightly higher patient volume than USIMGs](non-usimgs-higher-step2-scores.md) — related
+- [Predictive value of Step 1 and Step 2 CK is mixed and depends on the outcome measure](step-score-predictive-value-depends-on-outcome-measure.md) — related
+- [Neither Step 1 nor Step 2 CK correlates with ACGME competency-domain resident assessments](step-scores-no-association-acgme-competency-domains.md) — related

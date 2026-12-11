@@ -54,3 +54,4 @@ Repeated-measures model over T2 and T3 in the field experiment showed the follow
 - [Two weeks of uniform refresher training produced no measurable knowledge gain in this experienced workforce](uniform-refresher-no-knowledge-gain.md) — related
 - [The self-study-before-discussion advantage persisted at one-week delayed tests, with lecture-condition scores declining over time while self-study-condition scores remained stable](self-study-discussion-long-term-retention-transfer.md) — related
 - [Knowledge gains from the CMV eLearning course decline by three months but remain significantly above pre-course levels](cmv-elearning-knowledge-retained-three-months.md) — related
+- [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related

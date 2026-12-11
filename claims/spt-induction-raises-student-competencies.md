@@ -51,3 +51,4 @@ Preregistered student-level regression from the results robustness table on stan
 - [The social perspective taking induction increased treatment teachers' effort to understand their focal students (Cohen's d = 0.51)](spt-induction-raises-teacher-effort.md) — related
 - [Students of treatment teachers perceived more positive relationships with their teachers (Cohen's d = 0.82)](spt-induction-raises-student-tsr-positivity.md) — related
 - [No significant effect on focal students' perceived relationship negativity](spt-induction-no-student-negativity-effect.md) — related
+- [Students of treatment teachers attained higher course competency scores](focal-student-competency-scores-improved.md) — possibly the same claim (merge candidate)

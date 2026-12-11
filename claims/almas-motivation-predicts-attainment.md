@@ -68,3 +68,6 @@ Multivariable linear regression taking the end-of-class total average as depende
 - [Students in GBL and gamification conditions reported higher motivation than traditional teaching students across ARCS components](gbl-gamification-higher-motivation-arcs.md) — related
 - [ROC analysis establishes an ALMAS cutoff of 33.50 for better motivation, with 91.3% sensitivity, 76.9% specificity and an AUC of 0.878](almas-roc-cutoff-diagnostic-accuracy.md) — related
 - [Game-based learners attained a significantly higher total exam average than traditional learners in a pharmacy practice experience course](gbl-higher-total-exam-average-ppe.md) — related
+- [Educational games raise posttest averages across all four competency domains of the pharmacy practice experience course](gbl-higher-competency-domain-averages.md) — related
+- [Pharmacy students who participated in instructional educational games achieved significantly higher total posttest course averages than control students (Beta = 7.695)](gamification-higher-posttest-total-average-ppe.md) — related
+- [Higher GPA is associated with higher total posttest course average (Beta = 10.949)](gpa-associated-posttest-average-ppe.md) — related

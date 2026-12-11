@@ -55,3 +55,6 @@ Randomized controlled comparison of 19 experimental versus 19 control master's s
 - [Adopting CBL combined with BOPPPS raises teachers' Personal Teaching Efficiency and Sense of Teaching Efficiency scores](cbl-boppps-raises-teacher-teaching-efficacy.md) — related
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related
 - [The MF + CBL group outperformed the LBL group on both final-examination components, fundamental knowledge and case study](mf-cbl-exam-subcomponent-scores.md) — related
+- [BOPPPS-CBL training yields significantly higher total and ECG-interpretation (application) scores than LBL one week after training](boppps-cbl-higher-total-application-scores-post-training.md) — related
+- [BOPPPS-CBL group's theoretical knowledge score was significantly lower than the LBL group's six months after training](boppps-cbl-lower-theoretical-score-six-months.md) — reports the opposite
+- [No significant difference in basic theoretical knowledge scores between BOPPPS-CBL and LBL groups after training](no-theoretical-knowledge-difference-post-training.md) — reports the opposite

@@ -92,3 +92,4 @@ One-way repeated-measures ANOVA on experiment-1's pre-test, post-test and retent
 - [The pre-test was a significant predictor of post-test achievement, alone explaining 19% of post-test variance](pretest-predicts-posttest-19-percent.md) — related
 - [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related
 - [Experimental-group knowledge gains are maintained over time, with no significant difference between post-test I and post-test II scores](stem-group-optics-gains-maintained-over-time.md) — related
+- [MC-Duell training produced no evidence of improved e-test performance; score gains were attributable to chance](mc-duell-no-e-test-learning-effect.md) — related

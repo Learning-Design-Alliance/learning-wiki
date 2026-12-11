@@ -47,3 +47,4 @@ Teacher evaluation study in which eight instructors independently scored twelve 
 
 ## Related Claims
 - [16.67% (2/12) of LLM-generated ophthalmology cases contained hallucinations, including contradictory gonioscopy findings and inappropriate imaging modalities](llm-case-hallucinations-2-of-12.md) — related
+- [After S-PBL, all post-test clinical reasoning scores were in the higher range of the achieving level (25 to < 35 points)](spbl-posttests-achieving-level.md) — related

@@ -50,3 +50,4 @@ MANCOVA effect of academic procrastination on critical thinking in the quasi-exp
 ## Related Claims
 - [Students with low academic procrastination achieve higher chemistry learning achievement than students with high academic procrastination](low-procrastination-higher-achievement.md) — related
 - [No interactive effect between learning model (PjBeL vs DeL) and academic procrastination (LAP vs HAP) on achievement or critical thinking](no-interaction-model-procrastination.md) — related
+- [The authors conclude that students' critical thinking skills do not affect student learning outcomes](academic-ability-no-effect-learning-outcomes.md) — related

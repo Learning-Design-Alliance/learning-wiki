@@ -95,3 +95,4 @@ Simple ANOVA follow-up on amotivation within each group; the article reports amo
 - [Gamification did not change intrinsic motivation or amotivation in university PE students](gamification-no-intrinsic-motivation-amotivation-change.md) — related
 - [The program improved the Flow dimensions of sense of control (d = 0.47) and loss of self-consciousness (d = 0.70) but not transformation of time or autotelic experience](hami-improved-control-and-self-consciousness-dimensions.md) — related
 - [Gamified group improved significantly from pre to post on all variables with medium-to-large effects, while the control group showed no significant changes](gamification-within-group-flow-gains-control-unchanged.md) — reports the opposite
+- [The gamified group's motivation increased significantly from pretest to post-test while the control group's did not](amonglish-motivation-significant-increase-experimental.md) — related

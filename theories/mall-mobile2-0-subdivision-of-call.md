@@ -51,7 +51,8 @@ The review frames mobile assisted language learning (MALL) as "a burgeoning subd
 - 
 
 ## Examples
--
+
+- [Integrate WeChat into EFL curricula through WeChat-based assignments, peer assessment and anxiety-reducing mobile-assisted practice](../strategies/wechat-based-assignments-peer-assessment-efl-writing.md)
 
 ## Key Sources
 - Jaeseok Yang. (2013). Mobile Assisted Language Learning: Review of the Recent Applications of Emerging Mobile Technologies. English Language Teaching, 6(7). https://doi.org/10.5539/elt.v6n7p19

@@ -48,3 +48,4 @@ Because difference-score distributions were non-normal (as the printed K-S value
 - [In Experiment 1, the three PEIM experimental groups exceeded the two control groups significantly in verbal problem-solving means at end-of-course evaluation](peim-experiment1-experimental-groups-exceed-control.md) — related
 - [In Experiment 2, the PEIM and control groups differed significantly on the TEDI-MATH test for both measurement time and group](peim-experiment2-tedimath-main-effects.md) — related
 - [Learning evolution under PEIM was similar across IQ categories, though higher-ability students scored slightly higher](peim-learning-evolution-similar-across-iq.md) — related
+- [Only Group 3 improved significantly from pre-test to post-test, while the control group, Group 1, and Group 2 showed no statistical differences](group3-prepost-significant-improvement.md) — related

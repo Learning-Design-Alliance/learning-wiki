@@ -72,3 +72,5 @@ Course-grade comparison in the same experiment: FG-URM students trailed CG-Major
 - [The utility-value intervention was most effective for students who endorsed more helping motives as reasons for attending college, though helping motives otherwise predicted lower grades](uv-intervention-most-effective-helping-motives.md) — related
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — related
 - [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](utility-value-essay-intervention-no-additional-effect.md) — related
+- [A Fall-semester adverse-outcome check revealed a negative effect of the prosocial-combined UVI on course grades for URM students in introductory chemistry](prosocial-combined-uvi-negative-grades-urm-students.md) — related
+- [Prosocial utility value is argued to be more personally meaningful and motivationally powerful for first-generation and URM students](prosocial-value-more-powerful-for-fg-urm-students-argument.md) — related

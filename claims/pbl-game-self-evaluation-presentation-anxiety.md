@@ -73,3 +73,5 @@ Content analysis of self-evaluation form themes: presentation was coded 12 times
 - [Group innovation project presentations scored a mean of 80.57 ± 11.29 out of 100, with teamwork the highest-rated dimension](innovation-demonstration-scores-descriptive.md) — related
 - [Student-written experiment reports scored an average of 4.2 out of 5, which the authors took as positive evidence of experimental competence](lidyef2018-experiment-reports-4-2.md) — related
 - [Students reported reduced assessment anxiety and high satisfaction, with SETU assessment-item ratings averaging above 4 of 5 (combined mean 4.27)](psa-student-feedback-reduced-anxiety-high-setu.md) — related
+- [Experimental-group students found presentation the most challenging phase but enjoyed group work and the learning experience](icpbl-presentation-anxiety-groupwork-enjoyment.md) — possibly the same claim (merge candidate)
+- [Experimental-group self-assessment responses fell within and above the average range](icpbl-self-assessment-above-average.md) — possibly the same claim (merge candidate)

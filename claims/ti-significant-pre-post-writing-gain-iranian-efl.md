@@ -78,3 +78,4 @@ The article's abstract-level summary of the paired analyses for both the 10-stud
 - [Virtual language learning produced higher posttest writing scores than regular classroom instruction in a small Iranian EFL quasi-experiment](virtual-learning-outperformed-regular-writing-instruction-iranian-efl.md) — related
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
 - [The virtual-learning group’s writing ability scores rose significantly from pretest to posttest](virtual-group-significant-writing-gain-pretest-posttest.md) — related
+- [Short story writing scores differed significantly from pre-test to post-test in both the control and experimental groups (paired samples t-test p = 0.003 and p = 0.011)](significant-prepost-difference-both-groups-short-story.md) — related

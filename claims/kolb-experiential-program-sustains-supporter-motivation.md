@@ -52,3 +52,4 @@ Quasi-experimental interventional study with 37 intervention and 44 control part
 - [Content analysis of post-program interviews yielded six categories of dementia supporters' thoughts and learning, including changed images of people with dementia and possible community support](six-interview-categories-supporter-learning.md) — related
 - [Knowledge and attitude changes persisted up to two years after completing the program, with no significant difference between recent and earlier completers](sti-elearning-lasting-effect-two-years.md) — related
 - [Positive affect subscale scores, including active positive affect, increased descriptively from baseline to follow-up](tpas-subscales-increased-descriptively.md) — related
+- [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related

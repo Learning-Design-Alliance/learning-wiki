@@ -58,3 +58,4 @@ The review's synthesis of higher-order thinking outcomes covers seven studies. E
 - [Computer-based scaffolding shows a consistently positive effect on cognitive outcomes in STEM education](computer-based-scaffolding-positive-cognitive-outcomes-stem.md) — related
 - [The POED-based VR approach improved students' problem-solving tendency more than the POEE-based VR approach](poed-vr-improves-problem-solving-tendency.md) — related
 - [Many students enter astronomy degree programs without sufficient skills to solve computational problems in their core classes or contribute immediately to research](astronomy-students-enter-lacking-computational-skills.md) — related
+- [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](a5e-stem-greater-higher-order-thinking-skills.md) — related

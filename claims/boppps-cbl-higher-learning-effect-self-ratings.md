@@ -51,3 +51,6 @@ Learning-effects dimension of the post-clerkship questionnaire (71 respondents).
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
 - [Students rate CBL combined with BOPPPS as improving learning initiative, objective clarity, and clinical speculative thinking, with no significant difference in reported learning pressure](cbl-boppps-student-satisfaction-ratings.md) — related
+- [BOPPPS-CBL students reported significantly higher self-learning enthusiasm, understanding, interaction, satisfaction, self-confidence and interest than LBL students](boppps-cbl-higher-student-attitudes.md) — related
+- [Most hybrid BOPPPS trainees reported improved self-study ability and stimulated interest in learning](boppps-gyn-interest-selfstudy-satisfaction.md) — related
+- [The experimental group expressed higher satisfaction than the control group across five learning outcomes, with statistically significant differences](experimental-group-higher-satisfaction-five-outcomes.md) — related

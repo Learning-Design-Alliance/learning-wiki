@@ -69,3 +69,4 @@ Intention-to-treat analysis including all 997 randomised doctors, with missing T
 - [Both groups were satisfied with the usability and usefulness of the learning materials, and 76.8% of the intervention group found combining DNAT recommendations with reading materials useful](dnat-acceptable-and-useful-to-learners.md) — related
 - [Language was the only significant covariate, with German participants scoring lower at baseline but improving by an equivalent amount during the study](language-significant-covariate-knowledge-scores.md) — related
 - [Score gains of pairs were not significantly different from score gains of students completing the module individually](pairs-singles-score-gains-no-difference.md) — related
+- [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related

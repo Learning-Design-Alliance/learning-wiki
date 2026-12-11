@@ -56,3 +56,7 @@ Pre-test equivalence check on both groups (42 each) before treatment. Table 5 pr
 - [Story-mapping instruction produced higher short story writing post-test scores than traditional instruction in tenth-grade EFL students](story-mapping-improves-short-story-writing-posttest.md) — related
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](facebook-peer-comments-improve-writing-quality.md) — related
 - [Posttest speaking and writing achievement was significantly higher for students taught through short stories than for control-group students](short-stories-posttest-mean-difference.md) — related
+- [Before treatment, the control group had difficulty determining the short story topic or theme](control-group-theme-difficulty-before-treatment.md) — related
+- [The experimental (digital book) group's effectiveness test results were higher than the control group's, which the authors read as the local wisdom digital book improving short story writing results](digital-book-effectiveness-higher-than-control.md) — related
+- [Assumption tests gave significance values of 0.69 and 0.284 (normality) and 0.447 (homogeneity) for the experimental class's short story writing scores](short-story-normality-homogeneity-significance-values.md) — related
+- [The authors report the digital textbook made it easier for students to determine the theme and inspired them through its examples](digital-textbook-eased-theme-determination.md) — related

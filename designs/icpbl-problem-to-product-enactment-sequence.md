@@ -1,0 +1,51 @@
+---
+type: design
+id: icpbl-problem-to-product-enactment-sequence
+title: "Unit-level enactment sequence for Inquiry Collaboration Project Based Learning: from problem formulation to communicating results"
+description: A unit-level enactment sequence for the model.
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-11
+sources:
+  - id: darmuki-2023
+    resource: "https://doi.org/10.29333/iji.2023.16215a"
+    title: "Darmuki, A., Nugrahani, F., Fathurohman, I., Kanzunnudin, M., & Hidayati, N. A. (2023). The impact of inquiry collaboration project based learning model of Indonesian language course achievement. International Journal of Instruction, 16(2), 247-266. https://doi.org/10.29333/iji.2023.16215a"
+    author: "Darmuki, A., Nugrahani, F., Fathurohman, I., Kanzunnudin, M., & Hidayati, N. A"
+---
+
+# Unit-level enactment sequence for Inquiry Collaboration Project Based Learning: from problem formulation to communicating results
+
+> **Design** · [All designs](index.md)
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+
+## Description
+A unit-level enactment sequence for the model. The article reports that its implementation "uses 5 syntax (Baran et. al. 2018), each of it facilitates students in understanding the materials", starting from activities to plan investigations through problem formulation and ending with communicating the results. In the study this ran across ten meetings, with students designing inquiry tools and presenting them in the fifth week.
+
+## Design Implications
+
+### Context
+#### Requirements
+- The lecturer designs inquiry project based learning tools fitted to the assigned topics, presents problems connected to real-life phenomena, and monitors students' activities.
+#### Constraints
+- The article notes the preparation "requires careful planning and much time allotment in the preparation of project planning".
+
+### Target Learners
+- first-year university students in an Indonesian Language and Literature Education study program
+
+### Learning Goals
+- Indonesian language course achievement through investigating and solving daily-life problems in groups
+
+### Claims
+
+- [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](../claims/spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) [~W]
+
+## Related Designs
+
+- [Guided Inquiry Learning model: concept discovery through a sequence of scientific procedures with teacher facilitation](gil-guided-inquiry-scientific-procedures-model.md)
+
+## Examples
+-
+
+## Key Sources
+- Darmuki, A., Nugrahani, F., Fathurohman, I., Kanzunnudin, M., & Hidayati, N. A. (2023). The impact of inquiry collaboration project based learning model of Indonesian language course achievement. International Journal of Instruction, 16(2), 247-266. https://doi.org/10.29333/iji.2023.16215a

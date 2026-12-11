@@ -104,3 +104,4 @@ The article's abstract reports the psychometric outcome across the validation sa
 - [The virtual case-based assessment scale has high internal consistency (Cronbach's alpha 0.848)](virtual-case-tool-alpha-0848.md) — related
 - [The developed instruments for aesthetic (IaePP) and affective (IafPP) perception of science-related pictures show internal consistencies well above 0.7](iaepp-iafpp-instruments-validated-perception-pictures.md) — related
 - [SDL instruments show good internal consistency, with Cronbach's alpha above 0.71 and reliability estimates from 0.73 to 0.91](sdl-instruments-internal-consistency-good.md) — related
+- [The DigCompEdu Check-In instrument showed high internal consistency in this sample, with a Cronbach's alpha of 0.949 across the 22 items](digcompedu-checkin-high-reliability-utm-sample.md) — related

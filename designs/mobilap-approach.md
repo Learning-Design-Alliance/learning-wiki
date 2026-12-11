@@ -45,7 +45,8 @@ MobiLAP is a learning approach that, as the article states, "integrates citizen 
 ### Claims
 
 ## Related Designs
-- 
+
+- [Service-Learning as a methodology combining academic learning with training for active citizenship](service-learning-active-citizenship-methodology.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ Subgroup analysis of the pretest-posttest equivalent group experiment: 14 low ac
 ## Related Claims
 - [High achievers taught through activity based learning significantly outscored high achievers taught traditionally on the speaking post-test](abl-high-achievers-speaking-posttest.md) — related
 - [Descriptively, the experimental group reached a good achievement category in speaking and writing while the control group reached only average](descriptive-achievement-levels-groups.md) — related
+- [Post-administration dialogue skills scores of the role-play group exceeded those of the traditionally taught control group](role-play-posttest-scores-exceeded-control.md) — related

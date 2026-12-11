@@ -57,3 +57,4 @@ Descriptive statistics from Table 1 of the pretest-posttest-delayed posttest stu
 - [Students who scored below average on the ICT showed greater increases in performance from ICT to GCT after peer interaction, though some students' performance did not increase, in one uncontrolled pre-post study](qm-clicker-low-ict-students-benefited-most.md) — related
 - [Students preferred a participation-only clicker grade over grades crediting correctness](participation-only-clicker-grading-preferred.md) — related
 - [Learners who entered more words per interaction with the LLM system achieved higher vocabulary learning outcomes, though an exception learned effectively with few words](cl-word-entry-engagement-learning-outcomes.md) — related
+- [Post-hoc analysis suggested a trend towards better Communication scores with MASK-ED™ among low-GPA students (p = 0.09), which the authors state is not a definitive finding](masked-ed-low-gpa-communication-trend-post-hoc.md) — related

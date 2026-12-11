@@ -51,3 +51,4 @@ Self-report satisfaction survey developed via the Delphi method, content-validit
 - [Students in the experimental group reported high satisfaction with the BOPPPS-based “One Case to the End” reform](one-case-boppps-high-student-satisfaction.md) — related
 - [Students underreport their own LLM use on graded assignments, reporting substantially lower personal use than the use they attribute to peers](students-underreport-llm-use-graded-assignments.md) — related
 - [Experimental-group students overwhelmingly endorsed the case-based social media–assisted cariology teaching method in an anonymous end-of-term survey](students-endorse-wechat-cbl-cariology-survey.md) — related
+- [80.2% of hybrid BOPPPS trainees reported high study pressure, which the authors list as a limitation](boppps-gyn-high-study-pressure.md) — reports the opposite

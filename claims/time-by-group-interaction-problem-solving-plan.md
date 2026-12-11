@@ -95,3 +95,4 @@ The interaction is described as disordinal and strongest for females who receive
 - [Group-by-time interaction effects were statistically significant for all four outcome measures in repeated-measures ANOVA](flipped-simulation-group-time-interaction-significant.md) — related
 - [In Experiment 2, the PEIM and control groups differed significantly on the TEDI-MATH test for both measurement time and group](peim-experiment2-tedimath-main-effects.md) — related
 - [Sketchnote-only training significantly improves word problem solving from post-test to follow-up for students with dyscalculia](sketchnote-only-improves-word-problem-solving.md) — related
+- [Both spatial training groups improved word problem performance from pre- to post-test while control did not](word-problem-gains-both-spatial-trainings.md) — related

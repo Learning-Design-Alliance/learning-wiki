@@ -48,3 +48,4 @@ Pearson correlations in the experimental group after the experiment (Table 8); t
 - [In the flipped group after the experiment, perception of learning correlated with final survey scores and final grades](perception-learning-grades-flipped-after.md) — related
 - [Teamwork correlated with grades in the flipped group before the experiment but not after, and never converged in canonical analysis](teamwork-grades-correlation-flipped-group.md) — related
 - [The flipped classroom per se neither improves nor worsens students’ performance in hard or soft skills relative to a semi-traditional class with active learning techniques](fc-per-se-no-effect-hard-soft-skills.md) — related
+- [Usual performance correlated with final exam scores in the flipped classroom but not in the traditional teaching group](fc-online-final-exam-correlation-physiology.md) — related

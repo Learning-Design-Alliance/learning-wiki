@@ -69,3 +69,4 @@ Pretest equivalence check on the 60 matched and randomly assigned teachers: Leve
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
 - [Emergent literacy and emergent numeracy are distinct domains: baseline skills were equivalent across groups and measures were largely intercorrelated](emergent-literacy-numeracy-distinct-domains.md) — related
 - [Experimental and control groups were equivalent in geometry self-efficacy before the intervention, with no significant pre-test differences on any sub-dimension](pretest-equivalence-of-experimental-and-control-groups.md) — related
+- [Before the intervention, students reported the lowest perceptions for learning chronology and ICT use in history classes](pretest-low-perception-chronology-ict.md) — related

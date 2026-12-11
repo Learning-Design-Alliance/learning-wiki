@@ -85,3 +85,4 @@ Qualitative case studies of 28 STEM courses at nine institutions; interviews and
 - [Comparisons of different online eLearning modes against each other show inconsistent effects of interactivity on knowledge and satisfaction](elearning-mode-comparisons-inconsistent.md) — related
 - [K-12 flipped classrooms combine instructional videos with varied pre-class activities (reading, note-taking, online exercises) and in-class activities (brief review, individual practice, small-group work, presentations)](k12-flipped-learning-activities-inventory.md) — related
 - [Focus group students reported the PALS space was conducive to learning and helped them engage with peers](focus-groups-space-conducive-to-learning.md) — related
+- [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related

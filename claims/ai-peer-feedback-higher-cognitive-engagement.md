@@ -60,3 +60,4 @@ One-way ANCOVA on posttest cognitive engagement with pretest covariate in the qu
 - [Introducing regular formative self-assessment significantly improves EFL learners' self-efficacy in a quasi-experimental institute setting](self-assessment-improves-efl-self-efficacy.md) — related
 - Both DS-integrated and traditional writing instruction significantly improved narrative writing scores from pre-test to post-test — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — a broader claim this one bears on
+- [Generative AI platforms raised undergraduates’ overall writing self-efficacy (SAWSES) compared with conventional platforms](genai-platforms-writing-self-efficacy-gain.md) — related

@@ -57,7 +57,8 @@ A K–12 curriculum developed and delivered by Positive Action, Inc. that uses s
 - [Effect sizes for all examined school-level outcomes were moderate to large, with larger effects at one-year post trial](../claims/pa-moderate-large-effect-sizes.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Calmamente (Calmly – Learning to Learn Yourself)](calmamente-calmly-learning-to-learn-yourself.md)
 
 ## Key Sources
 - WWC Intervention Report: Positive Action. (2007). What Works Clearinghouse, U.S. Department of Education. http://www.positiveaction.net

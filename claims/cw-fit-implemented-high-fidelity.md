@@ -66,3 +66,4 @@ Fidelity probes in baseline and comparison conditions showed "use of CW-FIT proc
 ## Related Claims
 - [Teachers implement CW-FIT with high procedural fidelity when supported by coaching](cw-fit-high-fidelity-implementation.md) — possibly the same claim (merge candidate)
 - [Higher fidelity of CW-FIT implementation is associated with better outcomes on social skill, problem behavior, and academic measures in the treatment group](cw-fit-fidelity-associated-with-better-outcomes.md) — related
+- [Video-based fidelity checks indicated both teachers implemented TGfU and TGfU-SE with all fit means above 0.80](tgfu-se-model-fidelity-checks.md) — related

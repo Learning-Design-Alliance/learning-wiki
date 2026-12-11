@@ -53,3 +53,4 @@ The review reports psychoacoustic studies showing children's speech identificati
 - [Children are more susceptible than adults to the effects of environmental noise on cognitive performance](children-more-susceptible-to-noise-than-adults.md) — a broader claim this one bears on
 - [Attention and speech perception in noise predict which children are most disadvantaged by open-plan classrooms](attention-and-speech-in-noise-predict-environment-sensitivity.md) — a narrower finding that bears on this claim
 - [Among boys, elevated high-frequency thresholds and speech-in-noise thresholds are associated with higher parent-reported total, social, attention, internalizing, and externalizing problem scores](boys-hpta-srt-higher-cbcl-problem-scores.md) — related
+- [At low signal-to-noise ratios, endpoint detection based on A0 complexity is more accurate than detection based on spectral entropy](a0-complexity-endpoint-detection-low-snr.md) — related

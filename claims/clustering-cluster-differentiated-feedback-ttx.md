@@ -59,3 +59,4 @@ Qualitative analysis (RQ2) of clustering outputs from the EXF exercise's 13 team
 - [Milestone logic lets designers adapt TTX pacing to each team instead of delivering injects at predefined times.](milestones-adapt-exercise-pace-per-team.md) — related
 - [Instructor feedback based on writing subtask sequence patterns becomes problematic as the number of learners increases](manual-sequence-analysis-unscalable.md) — related
 - [Latent representations cluster into interpretable behavior types at question level, with less distinguishable task-switching clusters at student level](process-bert-representations-cluster-behavior-types.md) — related
+- [K-means clustering of platform-recorded learning behavior data classified students into comprehensive, interactive, and passive types with distinct behavior profiles](kmeans-three-learning-behavior-types.md) — related

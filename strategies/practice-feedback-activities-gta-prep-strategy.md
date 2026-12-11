@@ -49,7 +49,8 @@ The article's assessment data indicate GTAs value practical, interactive activit
 - [Coaching feedback was associated with transient increases in right is right and active circulation, but cold-call use was unresponsive to any feedback type](../claims/coaching-feedback-effects-technique-specific.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use small-group role-play sessions with observer note-taking and instructor feedback to develop dialogue skills](role-play-dialogue-corner-group-procedure.md)
 
 ## Examples
 -

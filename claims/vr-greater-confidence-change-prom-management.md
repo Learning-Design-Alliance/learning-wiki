@@ -47,3 +47,5 @@ Figure 4 forest plots of mean difference in pre-to-post confidence change betwee
 ## Related Claims
 - [VR simulation training raises post-intervention confidence in managing PROM, performing CS as operator, and knowledge of CS indications and complications more than video training](vr-simulation-raises-clinical-confidence-all-four-aspects.md) — related
 - [VR simulation training produces higher post-intervention knowledge scores than video-based training in a randomized trial of PROM management and cesarean section](vr-simulation-higher-knowledge-scores-than-video-cs-training.md) — related
+- [Confidence in patient safety management differed significantly between the groups after using the application](vr-app-patient-safety-confidence-gain.md) — related
+- [Using the VR application significantly improved patient safety management knowledge compared with the control group](vr-app-patient-safety-knowledge-gain.md) — related

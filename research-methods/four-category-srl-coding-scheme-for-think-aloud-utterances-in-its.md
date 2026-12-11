@@ -26,7 +26,8 @@ A coding scheme adapted from Winne and Hadwin's four-stage model, labeling each 
 - [SRL behaviors can be reliably hand-coded from out-of-the-box automated think-aloud transcriptions](../claims/whisper-transcripts-srl-coding-feasibility.md) [+M]
 
 ## Related Research Methods
--
+
+- [COSINE coding system for subproblem-level analysis of stoichiometry solutions](cosine-coding-system-for-subproblem-level-analysis-of-stoichiometry-solutions.md)
 
 ## Key Sources
 - Conrad Borchers, Jiayi Zhang, Ryan S. Baker, and Vincent Aleven. 2024. Using Think-Aloud Data to Understand Relations between Self-Regulation Cycle Characteristics and Student Performance in Intelligent Tutoring Systems. In The 14th Learning Analytics and Knowledge Conference (LAK '24). ACM. https://doi.org/10.1145/3636555.3636911

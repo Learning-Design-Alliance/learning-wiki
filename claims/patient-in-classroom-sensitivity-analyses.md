@@ -88,3 +88,4 @@ Sensitivity analyses in the same study: intention-to-treat with 20 imputations (
 - [The e-learning advantage is robust to prior NIHSS knowledge, prior NIHSS courses, ward experience, and multi-day completion, but only immediate retention was tested](e-learning-nihss-advantage-robust-sensitivity-immediate-only.md) — related
 - [Effects of LP-based personalization are robust to individual characteristics such as school satisfaction, technology experience, gender and age](personalization-effects-robust-to-individual-characteristics.md) — related
 - [Including FASD diagnosis as a covariate did not change the pattern of intervention results](fasd-covariate-sensitivity-consistent.md) — related
+- [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related

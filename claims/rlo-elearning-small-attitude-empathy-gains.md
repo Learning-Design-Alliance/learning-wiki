@@ -52,3 +52,4 @@ Item-level analysis of the SHAS and Reynolds Empathy Scale in the single-group p
 - [Empathy scores increased significantly from pre to post after MOOC participation in health sciences undergraduates](mooc-prepost-empathy-increase.md) — related
 - [In one uncontrolled pre-post study, nurses' self-rated attitudes towards CYP who self-harm rose on the Effectiveness factor only from pre-test to post-test, with no significant changes on Negativity or Worry (completers d = 0.49)](attitude-effectiveness-improvement-completers.md) — related
 - [Registered children's nurses who completed the co-produced digital educational intervention showed a statistically significant increase in knowledge of self-harm in CYP (Cohen's d = 0.69 in completers)](coproduced-rlo-knowledge-gains-self-harm-nurses.md) — related
+- [Attitudes towards patient safety management improved significantly after using the application](vr-app-patient-safety-attitude-gain.md) — related

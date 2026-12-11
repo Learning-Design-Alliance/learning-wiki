@@ -81,3 +81,4 @@ Post-semester interviews conducted by a co-author with no course association; in
 - [Students reported that interlinking physics, mathematics and computational content across modules helped them see connections and accelerated understanding of complex topics](cross-module-integration-accelerates-understanding.md) — related
 - [Course goals for algebra-based physics should differ from those of other physics courses](algebra-based-course-goals-differ.md) — related
 - [Real-world case studies in forensic physics enhance student engagement and motivation at the undergraduate level](real-world-forensic-cases-enhance-engagement.md) — related
+- [Students who engaged with the home-kit activities reported improved confidence in practical skills and maintained or enhanced motivation and interest in the subject](student-reflections-confidence-motivation-gains.md) — related

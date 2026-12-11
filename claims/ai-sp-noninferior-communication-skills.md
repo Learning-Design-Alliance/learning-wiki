@@ -53,3 +53,5 @@ The article cites existing empirical studies, including a 2026 3-arm randomized 
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — related
 - [AI-SP training was associated with higher simulated clinical interview scores in information collection, communication, and diagnostic reasoning, but not empathy](ai-sp-interview-performance-empathy-null.md) — related
 - [A review reports that all 17 included studies of computer-based communication training showed self-efficacy and knowledge learning effects](review-17-studies-elearning-communication-effects.md) — related
+- [Human-controlled VRS produced significantly higher self-efficacy in interprofessional communication than AI-powered VRS](human-vrs-higher-communication-self-efficacy.md) — reports the opposite
+- [Interprofessional communication knowledge and performance did not differ between AI-powered and human-controlled VRS groups, and both groups improved from baseline](communication-knowledge-performance-no-group-difference.md) — related

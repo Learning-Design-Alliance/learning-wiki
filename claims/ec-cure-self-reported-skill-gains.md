@@ -68,3 +68,5 @@ The second distinguishing item was oral presentation skill, from the same series
 - [One-semester Phage Discovery students report learning gains comparable to or higher than national CRE-course and summer-research students, except in primary-literature reading and oral presentation](phage-discovery-cure-gains-comparable.md) — related
 - [ec-CURE students report higher STEM importance than no-CURE students, while STEM support and career interest differences are not significant](ec-cure-stem-importance-higher.md) — related
 - [External collaboration in CUREs did not improve scientific literacy skills (TOSLS) relative to single-institution CUREs or no-CURE courses](ec-cure-tosls-no-difference.md) — related
+- [Condition differences in self-reported learning gains concentrate in research-focused activities, with no differences in course structure or data handling activities](ccure-research-learning-activities-differ.md) — related
+- [CURE duration shows no significant effect on scientific literacy, self-reported learning gains, one-year GPA, or one-year retention](cure-duration-null-learning-outcomes.md) — related

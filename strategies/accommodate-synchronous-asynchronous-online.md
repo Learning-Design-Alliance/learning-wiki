@@ -41,7 +41,8 @@ The review's second guideline holds that online learning has two technologically
 - [Time zone differences affected international students' timely participation in asynchronous forums, and a balance of synchronous and asynchronous communication was regarded as beneficial](../claims/time-zone-differences-asynchronous-participation-balance.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use synchronous and asynchronous technologies for thinking, reflection, discussion, peer learning, and gamification to promote active learning in OT digital courses](technology-active-learning-strategies-ot-digital.md)
 
 ## Examples
 -

@@ -1,0 +1,53 @@
+---
+type: claim
+title: A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction
+description: A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction
+id: pbl-improves-problem-solving-geometric-construction
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2023
+source_checked: 2026-12-11
+sources:
+  - id: tursynkulova-e-2023
+    title: Tursynkulova E 2023
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: "?"
+---
+
+# A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r?` · `q2`
+> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+
+## Subclaims
+`q2 i?` Students taught with PBL rated their problem-solving gains significantly higher than students receiving traditional instruction in solving geometric construction problems. [→ Tursynkulova E 2023](#tursynkulova-e-2023)
+
+## Evidence
+
+### Tursynkulova E 2023
+
+Tursynkulova E, Madiyarov N, Sultanbek T and Duysebayeva P (2023) The effect of problem-based learning on cognitive skills in solving geometric construction problems: a case study in Kazakhstan. Front. Educ. 8:1284305. https://doi.org/10.3389/feduc.2023.1284305
+
+`q2 · i?` · `causal · r?`
+
+Quasi-experimental t-test comparison after a 15-week PBL geometry course; the control group mean (M = 3.12, SD = 0.76) was "significantly lower compared to the experimental group" (M = 3.98, SD = 0.92), t = 2.86, p < 0.05.
+
+> "Regarding problem-solving, the mean score of the control group (M = 3.12, SD = 0.76) was significantly lower compared to the experimental group (M = 3.98, SD = 0.92). The t-value of 2.86* indicated a statistically significant difference (p < 0.05)."
+
+## Discussion
+
+
+## Learner Variables
+- [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
+- [In an RCT, pharmacy students taught with PBL rated their own problem-solving and self-directed learning significantly higher on a questionnaire than LBL students did](pbl-rct-higher-problem-solving-self-directed-learning.md) — related
+- [PBL did not significantly improve critical thinking, logical reasoning, or decision-making skills](pbl-no-significant-gain-critical-thinking-logical-reasoning-decision-making.md) — related
+- [PBL combined with computer simulation significantly improves students’ problem-solving skills compared with PBL only and conventional instruction](pbl-simulation-improves-problem-solving-physics.md) — related

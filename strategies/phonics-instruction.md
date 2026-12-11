@@ -85,6 +85,7 @@ Phonics works because it builds automatic word recognition, which frees limited 
 - [Apply phonics/word-study skills to reading connected text to build oral reading fluency in students with LD](apply-word-study-to-connected-text-strategy.md)
 - [Use flashcards and letter-sound correspondence teaching to support early word reading](flashcards-letter-sound-correspondence-strategy.md)
 - [Use self-directed phonics applications for constrained knowledge to free teacher time for higher-order learning](self-directed-phonics-apps-free-teacher-time.md)
+- [Develop blending-skills training combined with direct vocabulary instruction for struggling beginner readers](blending-plus-vocabulary-training-programme.md)
 
 ## Examples
 - **[Letters and Sounds (UK)](https://www.gov.uk/government/publications/letters-and-sounds)** — England's national synthetic phonics programme, teaching correspondences in six phases with decodable readers.

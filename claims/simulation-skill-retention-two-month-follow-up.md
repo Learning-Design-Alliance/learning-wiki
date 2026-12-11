@@ -83,3 +83,4 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [At 2-month follow-up, ISVS gains were retained in the virtual group but not the simulation group, and ATHCT gains were not retained in either group](followup-isvs-retained-virtual-not-simulation.md) — possibly the same claim (merge candidate)
 - [Teamwork attitudes rose from baseline to immediately after virtual reality or live simulation team training, in within-group pre-post comparisons](team-training-increases-teamwork-attitudes-both-modalities.md) — related
 - [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related
+- [Interprofessional communication knowledge and performance did not differ between AI-powered and human-controlled VRS groups, and both groups improved from baseline](communication-knowledge-performance-no-group-difference.md) — related

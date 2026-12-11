@@ -43,7 +43,8 @@ The article's teaching procedure divides each scenario case into three stages: S
 - [Reflection Logs Show Engagement And Collaborative Inquiry](../claims/reflection-logs-show-engagement-and-collaborative-inquiry.md) [+M]
 
 ## Related Designs
-- 
+
+- [S-PBL program: three 3-hour simulation with problem-based learning sessions using high-risk obstetrics-gynecology scenarios](spbl-high-risk-obgyn-program.md)
 
 ## Examples
 -

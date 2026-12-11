@@ -26,7 +26,8 @@ A 27-item, three-dimension self-report questionnaire developed by Wanzhen et al.
 - [Clinical nurses in Hunan province score above average on narrative medicine competence, with attentive listening the lowest-scoring dimension](../claims/hunan-nurses-nm-competence-above-average.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Narrative Intelligence Scale (NIS)](narrative-intelligence-scale-nis.md)
 
 ## Key Sources
 - Yang Chao, Su Wanying, Qiu Hailing, Pan Yingyan, Qi Qiong, Zhang Siqi, Yin Hao. (2025). Analysis of influencing factors of narrative medicine competence in the clinical nursing population in Hunan province, China: a cross-sectional study. BMJ Open. https://doi.org/10.1136/bmjopen-2024-084554

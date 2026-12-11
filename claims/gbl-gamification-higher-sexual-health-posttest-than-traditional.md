@@ -72,3 +72,4 @@ Post-hoc pairwise follow-up tests in the same RCT. Both experimental conditions 
 - [Pre-test sexual health knowledge scores did not differ significantly across the three teaching conditions](pretest-scores-similar-across-three-conditions.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Gamification in a flipped learning environment produced higher knowledge-evaluation scores than gamification, flipped class and lecture methods in nursing students learning health assessment](gamification-flipped-environment-higher-knowledge-scores.md) — related
+- [Board game-based learning lessons increased lower secondary students' problem-solving behavior scores in all three classes](board-gbl-increased-problem-solving-behavior.md) — related

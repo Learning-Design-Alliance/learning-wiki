@@ -52,3 +52,4 @@ Quasi-experiment with 61 vocational high school learners in two intact classes (
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
 - [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
+- [Students taught with Inquiry Collaboration Project Based Learning achieved higher post-test scores in the Indonesian language course than students taught by lecturing](icpbl-posttest-achievement-higher-than-lecture.md) — related

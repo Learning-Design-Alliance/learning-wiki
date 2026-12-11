@@ -53,3 +53,4 @@ Spearman correlation analysis in the Study 1 user evaluation with 11 adults foun
 - [No significant associations between baseline anatomical knowledge or visuospatial ability and ultrasound performance](no-baseline-predictors-ultrasound-performance.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — a broader claim this one bears on
 - [Experimental-group participants rated TibetCPR highly usable (SUS = 84.3, an Excellent rating), with the highest items on voluntary engagement and independent use](tibetcpr-high-usability-sus-84-3.md) — related
+- [Study year was significantly associated with usability and short-term knowledge, with fourth-year students rating usability higher than second-year students](study-year-sus-kt1-association-zambia-elearning.md) — related

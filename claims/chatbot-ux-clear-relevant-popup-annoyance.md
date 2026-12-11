@@ -83,3 +83,4 @@ Reflexive thematic analysis of non-user open-ended comments (Fig. 5): "Usability
 - [Students report mostly positive responses to reminder emails, but some experience stress, annoyance, or feeling targeted](student-perceptions-of-reminder-emails-mixed.md) — related
 - [LLM-based chatbots receive significantly higher usability ratings than predefined chatbots in a VR cultural heritage game](llm-chatbot-higher-usability-vr-heritage.md) — related
 - [SAM's chatbot achieved a 97.6% response accuracy rate](sam-chatbot-97-6-accuracy.md) — related
+- [Medical students reported high satisfaction with the Chatprogress chatbot game and asked for more games and pedagogical comments](chatprogress-high-satisfaction-survey.md) — related

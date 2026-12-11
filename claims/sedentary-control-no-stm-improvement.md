@@ -49,3 +49,4 @@ In the school experiment, the sedentary control group (Italian grammar classroom
 - [A single bout of open-skill exercise improves short-term memory performance in primary-school children of both age groups (7–8 and 9–10 years).](open-skill-exercise-improves-stm-both-ages.md) — related
 - [The effect of a single exercise bout on children's short-term memory depends on an interaction of time, age, and exercise type.](time-age-exercise-interaction-stm.md) — a broader claim this one bears on
 - [Short-term memory task profiles differ by age: 7–8-year-olds show no verbal–spatial difference, while 9–10-year-olds show a verbal > visuo-spatial > motor gradient.](stm-task-profiles-differ-by-age.md) — related
+- [Control group children reported higher training engagement than either spatial training group](control-group-higher-engagement.md) — related

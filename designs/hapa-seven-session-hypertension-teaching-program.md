@@ -43,6 +43,7 @@ A structured teaching program of seven weekly one-hour lecture and group-discuss
 
 - [TPB-based 12-week active learning health education program for older adults](tpb-active-learning-health-literacy-program.md)
 - [24-week weekly 90-minute active learning health promotion program with group work and self-monitoring](active-learning-health-promotion-program-24-week.md)
+- [Eight-week group-based positive thinking training program for older adults](eight-week-positive-thinking-group-program.md)
 
 ## Examples
 -

@@ -89,3 +89,4 @@ Focus-group findings (Further development theme, 11 codes). Teachers cited Wi-Fi
 - [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
 - [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related
+- [Semi-structured interviews identified time and energy demands, lack of realism in simulated scenes, and network connectivity issues as drawbacks of the blended teaching mode](interview-identified-blended-mode-limitations.md) — related

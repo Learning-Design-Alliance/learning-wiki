@@ -41,6 +41,7 @@ The review identifies teacher training as a vital component of TGfU implementati
 - [Adopt AI-PBL frameworks with institutional and policy-level support and teacher training investment](adopt-ai-pbl-with-teacher-training-investment.md)
 - [Pre Training](pre-training.md)
 - [Pretraining](pretraining.md)
+- [Hold teaching workshops and pre-service programs so PE teachers learn to integrate TGfU into the SE model](tgfu-se-teacher-workshops-strategy.md)
 
 ## Examples
 -

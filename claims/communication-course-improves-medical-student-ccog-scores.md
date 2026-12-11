@@ -54,3 +54,4 @@ Exploratory before-and-after study rating videotaped simulated-patient interview
 - [Students' pre-course self-assessment of history-taking skills exceeds post-course self-assessment in all three groups](pre-course-self-assessment-higher.md) — related
 - [Technically oriented communication items improved more after the course than emotional communication items](technical-communication-items-improve-more-than-emotional.md) — a narrower finding that bears on this claim
 - [Female students benefited more from the communication course than male students, whose overall improvement was not significant](female-students-gain-more-communication-skills-than-male.md) — a narrower finding that bears on this claim
+- [Patient acceptance of trainee-doctor history taking and examination reportedly increased under the new model, without statistical analysis](boppps-gyn-patient-acceptance-increase.md) — related

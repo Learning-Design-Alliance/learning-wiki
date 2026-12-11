@@ -49,3 +49,6 @@ The article's introduction summarizes international TPSR studies: a Turkish syst
 - [A 16-lesson TPSR leadership program significantly improved personal and social responsibility scores of sports high school students compared with a control group](tpsr-program-improves-responsibility-scores.md) — a narrower finding that bears on this claim
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — a broader claim this one bears on
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — related
+- [Post-test scores differed between the TPSR intervention and control groups on three items: helping others, being pleasant toward teammates, and making an effort](tpsr-intervention-vs-control-item-differences.md) — a narrower finding that bears on this claim
+- [Social responsibility showed a positive but statistically non-significant change in the TPSR intervention group](tpsr-sr-dimension-not-significant.md) — a narrower finding that bears on this claim
+- [Personal responsibility improved significantly from pre- to post-test in the TPSR intervention group (t = 0.85, p = 0.04)](tpsr-pr-dimension-significant-gain.md) — a narrower finding that bears on this claim

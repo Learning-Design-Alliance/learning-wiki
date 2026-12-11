@@ -51,6 +51,7 @@ This strategy pairs the PE teacher with the classroom teacher when preparing int
 - [Implement a systematic faculty development program combining interdisciplinary team formation, structured training, peer observation, and weekly collaborative lesson preparation.](pbl-bridge-faculty-development-program.md)
 - [Mentor-apprentice co-teaching with weekly full-team studio preparation to sustain active-learning implementation](mentor-apprentice-coteaching-ipls.md)
 - [Select and adapt Eduball games to learners' current non-native language level](adapt-eduball-games-to-l2-level.md)
+- [Have teachers master the game's rules and co-plan lessons before deploying game-based learning](teacher-game-familiarity-lesson-planning-gbl.md)
 
 ## Examples
 -

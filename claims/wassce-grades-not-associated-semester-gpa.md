@@ -49,3 +49,4 @@ Pearson's chi-square tests of independence between WASSCE core subject grades an
 - [WASSCE aggregate score and psychological preparedness constructs were not independently associated with GPA after adjustment](preparedness-constructs-not-associated-gpa-ghana-nursing.md) — a broader claim this one bears on
 - [English Language and Social Studies WASSCE grades were significantly associated with academic referral status, while Core Mathematics and Integrated Science were not](wassce-english-social-studies-associated-referral.md) — related
 - [No predictors reached conventional statistical significance for academic referral status in the multivariable logistic regression](no-significant-predictors-referral-status-ghana-nursing.md) — related
+- [Average national performance in physics in WASSCE was about 55% over the last 12 years](wassce-physics-average-55-percent.md) — related

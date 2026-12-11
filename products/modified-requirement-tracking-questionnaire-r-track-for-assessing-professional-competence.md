@@ -26,7 +26,8 @@ A 66-item French-translated Likert questionnaire adapted from the Fleishman Job 
 - [Stress resistance, workload management and tactfulness are the highest-ranked individual competencies, while resistance to monotony, numeracy and mathematical reasoning rank lowest](../claims/og-item-level-competence-ranking.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Adapted 14-item self-report altruism scale (French translation, α = .861)](adapted-14-item-self-report-altruism-scale-french-translation-861.md)
 
 ## Key Sources
 - Tarasi Baptiste, Oubaid Viktor, Baud David. (2025). Defining competence profiles in obstetrics and gynecology using the modified requirement tracking questionnaire. BMC Medical Education. https://doi.org/10.1186/s12909-025-06806-7

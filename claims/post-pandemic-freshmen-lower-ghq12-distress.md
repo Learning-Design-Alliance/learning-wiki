@@ -53,3 +53,4 @@ Propensity score matching of two web-survey freshman samples (n = 553 matched pa
 - [Most surveyed students felt the need for psychological support and one in ten screened positive for dysfunctional COVID-19 anxiety](psychological-support-need-and-covid-anxiety-prevalence.md) — related
 - [60% of post-pandemic freshmen say the pandemic improved their examination grades, with venting, sedative use, and gambling severity positively and intrinsic motivation negatively associated](pandemic-improved-grades-predictors.md) — related
 - [Pooled burnout prevalence was slightly lower during the COVID-19 pandemic (11.5%) than before it (12.2%)](burnout-prevalence-covid-19-pandemic-stratification.md) — related
+- [COVID-related stress exposure was associated with more school burnout symptoms during the pandemic, controlling for pre-pandemic burnout](covid-stress-exposure-school-burnout.md) — related

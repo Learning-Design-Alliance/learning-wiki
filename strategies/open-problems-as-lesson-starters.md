@@ -46,6 +46,7 @@ The article recommends presenting open-ended, non-routine problems drawn from co
 - [Introduce short open-ended and non-routine questions as a soft transition to performance-based evaluation](soft-transition-open-ended-non-routine-questions.md)
 - [Use a familiar-object starter activity to introduce modeling trade-offs before demanding content](familiar-object-starter-modeling-tradeoffs.md)
 - [Actionable suggestions for elementary out-of-school-time science education emphasize creativity, questioning, explicit NOS instruction, and experience over knowledge](dsbk-ost-science-actionable-suggestions.md)
+- [Provide non-routine problems, alongside an active learning model and positive resilience, to improve mathematical problem-solving ability](non-routine-problems-build-problem-solving-strategy.md)
 
 ## Examples
 -

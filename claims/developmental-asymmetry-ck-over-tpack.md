@@ -56,3 +56,4 @@ Theoretical interpretation built on the study's AHP weight results from 18 exper
 - [Faculty report high self-perceived knowledge in traditional TPACK domains but substantially lower self-perceived knowledge in technology-integrated GenAI domains](faculty-high-traditional-low-technology-integrated-genai-knowledge.md) — related
 - [Monte Carlo simulation confirms weight and score stability of the expert-derived priorities under judgment perturbation](mc-simulation-robustness-ahp-fahp-weights.md) — related
 - [AHP weighting ranks Communication and Health Education Skills highest (0.235) among the seven competency dimensions](ahp-weights-communication-highest-tb-educator-competency.md) — related
+- [Faculty at the Technical University of Manabí self-perceive their digital teaching competence predominantly in the intermediate Integrator and Expert categories](utm-faculty-self-perceive-dtc-integrator-expert.md) — related

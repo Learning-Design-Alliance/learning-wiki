@@ -53,3 +53,5 @@ Stepwise regression on N = 97 adolescents; step 1 (age, gender, pre-measurement)
 - [School burnout negatively predicts autonomous motivation during home-based learning, but does not mediate the mindset-motivation relationship](school-burnout-predicts-lower-autonomous-motivation-no-mediation.md) — related
 - [Positivity of parent-adolescent interaction and self-efficacy did not significantly predict autonomous motivation during home-based learning](relatedness-and-self-efficacy-null-during-home-based-learning.md) — related
 - [Perceived parental autonomy support positively predicts adolescents' autonomous motivation during home-based learning](parental-autonomy-support-predicts-autonomous-motivation.md) — related
+- [COVID-related stress exposure was associated with more school burnout symptoms during the pandemic, controlling for pre-pandemic burnout](covid-stress-exposure-school-burnout.md) — related
+- [Adolescents who more strongly endorsed a growth mindset demonstrated higher school-related resilience during the COVID-19 pandemic](growth-mindset-school-resilience-covid.md) — related

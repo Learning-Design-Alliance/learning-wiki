@@ -43,6 +43,7 @@ The article's design strategy runs a qualitative phase first to narrow which var
 - [Combine qualitative and quantitative methods with theory-based analysis when evaluating exchange programs](combine-qual-quant-theory-based-exchange-evaluation.md)
 - [Use a multi-study mixed method design combining process data (eye tracking), concurrent think-aloud, and retrospective interviews to study SRL adaptation](mixed-method-eye-tracking-think-aloud-retrospective-srl-strategy.md)
 - [Use mixed methods (HLM plus exploratory case study) to characterize factors behind digital skills](mixed-methods-digital-skills-factors.md)
+- [Follow a quantitative teaching comparison with semi-structured interviews in an explanatory sequential design](explanatory-sequential-interviews-explain-achievement-results.md)
 
 ## Examples
 -

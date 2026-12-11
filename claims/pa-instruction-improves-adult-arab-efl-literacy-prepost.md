@@ -55,3 +55,4 @@ Paired-sample t-test on the treatment group (n=36 completers) in a quasi-experim
 - [Phonological-based instruction shows moderate median effects on non-word reading in primary-school EFL students, with all six comparisons significant](nonword-reading-moderate-effects-efl.md) — related
 - [Phonological-based instruction yields a moderate median effect size (Hedge's g = 0.62) on phonemic awareness in primary-school EFL students](pa-instruction-moderate-phonemic-awareness-efl.md) — related
 - [Effects of phonological-based instruction on EFL real word reading are inconsistent: a small median pronunciation effect (0.32) and no significant lexical-access effects](word-reading-effects-inconsistent-efl.md) — related
+- [Indonesian third graders' word reading (pronunciation) scores rose from pre-test to post-test after the synthetic phonics trial, in one uncontrolled pre-post study](word-reading-significant-prepost-gain.md) — related

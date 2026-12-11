@@ -68,3 +68,4 @@ Subgroup effect sizes under the random-effects model: the effect "compared to mu
 - [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](science-highest-es-subject-discipline.md) — related
 - [Digital game-based STEM education showed a moderate overall positive effect on students' learning achievement compared with non-digital game instruction (ES = 0.667)](digital-games-moderate-overall-effect-stem-achievement.md) — related
 - [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — related
+- [Digital game-based STEM learning outperforms traditional STEM learning with a larger-than-medium pooled effect (g = 0.624)](meta1-dgbl-stem-medium-large-general-effect.md) — related

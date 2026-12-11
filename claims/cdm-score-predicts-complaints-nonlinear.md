@@ -68,3 +68,4 @@ Generalized additive model nonparametric extension of Poisson regression with sm
 - [Lower patient-physician communication scores on the MCC clinical skills examination predict higher rates of retained patient complaints in practice](cse-communication-score-predicts-retained-complaints.md) — related
 - [The CSE communication score explained additional retained and communication complaints beyond the traditional written examination's clinical decision-making score](cse-communication-adds-prediction-beyond-written-exam.md) — related
 - [Most retained complaints against study physicians were for attitude/communication and quality-of-care problems](retained-complaints-mostly-communication-quality.md) — related
+- [A mega-analysis found no nonlinear relationship between in-person and online exam scores beyond a robust linear association](no-curvilinear-online-exam-cheating-pattern.md) — related

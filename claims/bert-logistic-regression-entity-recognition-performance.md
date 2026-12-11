@@ -49,3 +49,4 @@ Reported performance of the entity recognition module, which used Spacy rule-bas
 - [LLMs show robust zero- and few-shot Bloom classification of OOD AI-assisted questions compared with ML and BERT models](llms-robust-ood-bloom-classification.md) — related
 - [Fine-tuned BERT outperforms FFNN and LSTM deep learning architectures for classifying segments of written reflections, with weighted F1 average of .82](bert-outperforms-ffnn-lstm-reflective-writing-classification.md) — related
 - [A DistilBERT dialogue-act classifier trained on weakly supervised data reached an average F1 score of 0.71 for the mathematical questioning scenario](distilbert-dialogue-act-f1-0-71-weak-supervision.md) — related
+- [The study selected BERT-BiLSTM-CRF for entity recognition because it achieved the highest performance among the tested deep neural network models](bert-bilstm-crf-entity-recognition-highest.md) — related

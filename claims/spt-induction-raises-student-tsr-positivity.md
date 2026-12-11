@@ -3,6 +3,7 @@ type: claim
 title: "Students of treatment teachers perceived more positive relationships with their teachers (Cohen's d = 0.82)"
 description: "Students of treatment teachers perceived more positive relationships with their teachers (Cohen's d = 0.82)"
 id: spt-induction-raises-student-tsr-positivity
+aliases: [student-tsr-positivity-increased]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -27,7 +28,12 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q3 i3` Focal students of treatment teachers reported more positive teacher-student relationships than focal students of control teachers (Cohen's d = 0.82, 95% CI 0.29-1.37). [→ Gehlbach 2021](#gehlbach-2021)
+
+`q3 i3` Students of treatment teachers reported more positive TSRs than students of control teachers (Cohen's d = 0.82). [→ Gehlbach 2021](#gehlbach-2021)
+
+`q3 i2` Student-reported TSR-negativity showed no statistically significant difference between conditions (Cohen's d = -0.45, CI spanning zero); equivalence was not tested. [→ Gehlbach 2021 (2)](#gehlbach-2021)
 
 ## Evidence
 
@@ -41,12 +47,39 @@ Preregistered student-level regression (controlling for gender and grade) from t
 
 > "TSR-positivity 40/51/- 0.82 (0.29, 1.37)"
 
+<!-- merged 2026-12-11 from student-tsr-positivity-increased: that page's entry for this study, which differed from the one above, kept verbatim.
+### Gehlbach 2021 (2)
+
+Gehlbach, H., Mascio, B., & McIntyre, J. (2021). Social perspective taking: A professional development induction to improve teacher-student relationships and student learning. https://osf.io/suhvj/. [doi:10.35542/osf.io/yvcdb](https://doi.org/10.35542/osf.io/yvcdb)
+
+`q3 · i2`
+
+Same student survey administration (Table 5, Mean Effect Sizes in Cohen's d; n = 46 students). Student-reported TSR-negativity showed Cohen's d = -0.45: "-0.45 (-0.98, 0.11)", an interval that includes zero, so no statistically significant difference was detected and equivalence was not tested.
+
+> "TSR-negativity 46/51/- -0.45 (-0.98, 0.11) -0.44 (-1.13, 0.23) -0.27 (-0.82, 0.27) 0.21 (-0.26, 0.70)"
+-->
+
+<!-- merged 2026-12-11 from student-tsr-positivity-increased: that page's entry for this study, which differed from the one above, kept verbatim.
+### Gehlbach 2021
+
+Gehlbach, H., Mascio, B., & McIntyre, J. (2021). Social perspective taking: A professional development induction to improve teacher-student relationships and student learning. https://osf.io/suhvj/. [doi:10.35542/osf.io/yvcdb](https://doi.org/10.35542/osf.io/yvcdb)
+
+`q3 · i3`
+
+Student-reported outcomes from the same field experiment (Table 5, Mean Effect Sizes in Cohen's d; n = 40 students with matched survey records). Students of treatment teachers reported more positive TSRs, Cohen's d = 0.82: "0.82 (0.29, 1.37)", though the FIML estimate was smaller, 0.28 (-0.23, 0.81).
+
+> "Student construct TSR-positivity 40/51/- 0.82 (0.29, 1.37) 0.82 (0.20, 1.44) 0.82 (0.30, 1.36) 0.28 (-0.23, 0.81)"
+-->
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [The induction improved treatment teachers' relationships with focal students: more positivity (Cohen's d = 0.41) and less negativity (Cohen's d = -0.52)](spt-induction-improves-teacher-tsr.md) — related
 - [The induction did not increase teachers' perceived similarity with focal students](spt-induction-no-similarity-effect.md) — related
 - [No significant effect on focal students' perceived relationship negativity](spt-induction-no-student-negativity-effect.md) — related
 - [Focal students of treatment teachers attained higher course competency scores (Cohen's d = 0.45)](spt-induction-raises-student-competencies.md) — related
 - [Teacher Treatment improves teachers' perceived teacher-student relationships but shows minimal effect on students' perceived relationships](teacher-treatment-improves-teacher-perceived-tsr-not-student.md) — reports the opposite
+- [Students of treatment teachers attained higher course competency scores](focal-student-competency-scores-improved.md) — related

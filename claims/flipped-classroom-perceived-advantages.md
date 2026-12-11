@@ -69,3 +69,5 @@ Content analysis of open-ended questionnaire responses from the experimental gro
 - [The authors attribute the CBL advantage partly to repetition, feedback, and higher student motivation](cbl-advantage-attributed-to-repetition-feedback-motivation.md) — related
 - [Most flipped-classroom electronics students reported positive views, and peer discussion helped both lower-graded and higher-graded students](flipped-electronics-student-perceptions.md) — related
 - [Active learning is reported to increase students' self-efficacy (review-attributed)](active-learning-increases-math-self-efficacy-indonesia.md) — related
+- [Students identified group collaborative learning as the dominant contributor to flipped classroom's effect on learning effectiveness](fc-perceived-contributors-collaborative-learning.md) — related
+- [Flipped classroom designs in OT education yielded equal learning outcomes and professional reasoning skills, with positive peer interaction](flipped-classroom-ot-equal-outcomes-peer-interaction.md) — related

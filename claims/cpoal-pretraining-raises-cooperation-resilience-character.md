@@ -55,3 +55,4 @@ Randomized controlled trial of 20 newly recruited pharmacists (10 per group) str
 - [After standardized training, the CPOAL group showed a significant decrease in insight and independent thinking while the control group showed a significant decrease in resilience](post-training-within-group-score-decreases.md) — related
 - [After standardized training, the CPOAL group earned higher total expert-rated clinical soft skills scores than controls, with significant differences in adaptability, comprehensive analytical skills, and clinical reasoning](cpoal-raises-expert-rated-soft-skills.md) — related
 - [Before training, the two intern groups showed no statistically significant differences in any assessment items](pal-scenario-baseline-equivalence-interns.md) — related
+- [Online group career counseling increased resilience in Italian university students](ogcc-training-increased-resilience-university-students.md) — related

@@ -65,3 +65,5 @@ Post-intervention sub-score comparison in the same quasi-randomized study: singl
 - [CBL combined with BOPPPS yields higher theoretical knowledge scores than traditional LBL in oral and maxillofacial surgery master's students](cbl-boppps-higher-theoretical-knowledge-scores.md) — reports the opposite
 - [FC+CBL students scored higher on design questions than traditional-method students in Introduction to Environmental Health Science](fc-cbl-higher-design-question-scores-mph.md) — related
 - [No significant difference between FC and LBL groups on multiple-choice question scores](fc-no-difference-multiple-choice-scores.md) — related
+- [BOPPPS-CBL training yields significantly higher total and ECG-interpretation (application) scores than LBL one week after training](boppps-cbl-higher-total-application-scores-post-training.md) — related
+- [No significant difference in basic theoretical knowledge scores between BOPPPS-CBL and LBL groups after training](no-theoretical-knowledge-difference-post-training.md) — related

@@ -51,3 +51,4 @@ Supplementary sparsity analysis (Appendix B.1, Figure 5) comparing representatio
 - [Existing deep sequential knowledge tracing encoders treat concept nodes as isolated deterministic vectors, limiting handling of structural sparsity and epistemic uncertainty](kt-encoders-entity-isolated-deterministic-limits.md) — related
 - [A Bayesian DINA model converges successfully on educational response data with 91.3% sparsity where the EM algorithm failed](bayesian-dina-converges-sparse-data.md) — related
 - [SAINT achieved state-of-the-art knowledge tracing performance with a dramatic AUROC improvement when trained on EdNet-KT1](saint-sota-on-ednet-kt1.md) — related
+- [Only the gamified AIER group exhibited significant competition, feedback-checking, and emotional behavior sequences during learning](gaier-unique-competition-feedback-emotion-behaviors.md) — related

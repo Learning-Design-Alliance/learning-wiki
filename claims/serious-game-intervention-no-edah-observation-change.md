@@ -51,3 +51,5 @@ Parent-completed EDAH scale scores (attention deficit, hyperactivity/impulsivity
 - [Cog-Fun intervention significantly reduced impulsive near-miss errors on the Children's Color Trails Test in school-aged children with ADHD](cctt-near-misses-decreased-cog-fun.md) — related
 - [Adaptive working-memory and cognitive-flexibility game training showed no statistically significant group differences over mock training in children with ASD, with a 26% attrition rate](braingame-brian-executive-function-training-no-group-differences.md) — related
 - [Impulsivity decreased in the abacus group but increased in the control group over the intervention](abacus-impulsivity-decreased-in-eg.md) — reports the opposite
+- [VRG training improved attentional awareness, self-regulation, and motivation in people with ADHD across eight reviewed studies](vrg-adhd-attention-self-regulation-gains.md) — reports the opposite
+- [VRG training improved memory, perception, and self-control in people with intellectual disabilities across four studies with 167 participants](vrg-id-memory-self-control-gains.md) — related

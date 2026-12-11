@@ -95,3 +95,4 @@ Citing Gonzalez and Amanti (1992) and Moll et al. (1992), the digest reports tha
 - [Home visits are rarely offered and rated lowest of any engagement resource, with Black, Latino, and multilingual parents rating them less favorably](home-visits-rare-and-lowest-rated.md) — related
 - [Moll and Greenberg found that Mexican American students judged cognitively deficient in school performed complex cognitive tasks in their home communities, attributing the deficit judgment to culture-laden evaluative mediation](moll-greenberg-culture-laden-evaluative-mediation.md) — related
 - [Schools and teachers unintentionally communicate identity messages to adolescents through the hidden curriculum](hidden-curriculum-unintentional-identity-messages.md) — related
+- [76.19% of trainees came to value the identity-building role of musical styles through the service-learning project](sl-identity-building-musical-styles-76.md) — related

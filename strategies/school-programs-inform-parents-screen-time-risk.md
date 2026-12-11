@@ -48,6 +48,7 @@ The article recommends that school-based health programs and physical education 
 - [Restrict leisure screen-based sedentary behavior on weekends to support academic performance](restrict-weekend-leisure-screen-sb-strategy.md)
 - [Multi-stakeholder strategies for managing children's screen time](screen-time-management-strategies-children.md)
 - [Parent awareness-raising programs and parent schools should emphasize both parents’ warmth and replace excessive control with communication and inductive discipline](parent-schools-both-parents-warmth-program.md)
+- [Integrate digital parental screen time education into primary health care and preschool wellness programs](stop-and-play-integration-primary-care-preschools.md)
 
 ## Examples
 -

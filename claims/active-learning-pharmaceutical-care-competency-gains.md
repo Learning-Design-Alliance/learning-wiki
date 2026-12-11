@@ -48,3 +48,4 @@ Quasi-experimental two-group pretest-posttest survey of perception of competence
 - [In the active learning pharmaceutical care course no student failed and the overall average grade was 7.97 (SD 0.59) on a 0–10 scale](active-learning-course-overall-grades.md) — related
 - [Student performance on the virtual patient assessment was statistically superior to the other three evaluation methods in the active learning pharmaceutical care course](virtual-patient-assessment-superior-scores.md) — related
 - [Most students in the course preferred active learning methods over traditional methods and wanted them in other disciplines](students-prefer-active-learning-pharmacy-course.md) — related
+- [Control group showed no significant pre-to-post gain on the Pharmaceutical Care domain](control-group-d2-no-prepost-gain.md) — related

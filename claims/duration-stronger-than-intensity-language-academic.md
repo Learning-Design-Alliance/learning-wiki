@@ -67,3 +67,4 @@ From the Results section reporting the domain-specific regression models (Table 
 - [Treatment intensity and duration together accounted for 50–67% of variance in mastered learning objectives, highest in the motor domain and lowest in the social domain](dosage-variance-explained-ranges-50-67-percent.md) — related
 - [Treatment intensity and duration are both significant predictors of mastered learning objectives across all eight ABA treatment domains](intensity-duration-predict-mastery-all-eight-domains.md) — related
 - [The adaptive and motor domains showed the lowest dose–response effect sizes, indicating a slower rate of learning in those domains](adaptive-motor-domains-slowest-learning-rate.md) — related
+- [Intervention duration of at least 24 academic hours had negligible impact on reported positive outcomes, except a low-medium association with social-domain outcomes](intervention-duration-negligible-impact-except-social.md) — related

@@ -51,3 +51,4 @@ Implementation study finding: the brief identifies "a lack of both curriculum in
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related
 - [The review reports that insufficient prep time, curriculum-alignment difficulty, and low teacher confidence with new technologies are barriers to implementing simulations in K-12](teacher-time-confidence-barriers-simulation-implementation.md) — related
 - [Regular and tailored support helped teachers integrate Ecree and MI Write into their teaching](regular-tailored-support-helped-teachers-integrate-tools.md) — related
+- [The English classroom teacher doubted fitting the phonics instruction into the regular timetable without pre-arrangement and training](teacher-doubts-timetable-fit-training.md) — related

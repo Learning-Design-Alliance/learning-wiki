@@ -152,6 +152,7 @@ This pattern is scoped to building skill in a practice learners can carry out at
 - [Collaborative Learning](collaborative-learning.md) — peer conferencing and share sessions structure productive interdependence among writers
 
 ## Examples
+
 **Writing workshop — Teachers College Reading & Writing Project:** Calkins' [Units of Study](https://www.unitsofstudy.com) curriculum structures daily writing workshops: a 10-minute mini-lesson on a craft move, 30–40 minutes of student writing with teacher conferring, and an author's share.
 
 **Reading workshop — independent reading conferences:** Atwell's *In the Middle* model: students read self-selected books for the bulk of the period while the teacher holds 3–5 minute conferences, tracking each reader's next strategy in an anecdotal record.
@@ -162,6 +163,7 @@ This pattern is scoped to building skill in a practice learners can carry out at
 - **Teachers College Reading & Writing Project (Calkins Units of Study):** The most widely implemented K–8 writing workshop curriculum; each unit sequences mini-lessons, conferring, and publication celebrations. [https://readingandwritingproject.org](https://readingandwritingproject.org)
 - **Nancie Atwell's Center for Teaching and Learning:** Middle-school workshop in which students write daily across genres and publish in real venues; documented in *In the Middle*.
 - **College first-year composition:** Many composition programs run workshop-style peer review sessions in which students exchange drafts with structured response sheets before revision, replacing instructor-only grading.
+- [A week-long creative writing residential led by two professional writers, with group workshops, one-to-one tutorials, individual writing time and a shared anthology](../designs/teachers-as-writers-residential-intervention.md)
 
 ## Key Sources
 - Atwell, N. (1998). *In the middle: New understandings about writing, reading, and learning* (2nd ed.). Boynton/Cook.

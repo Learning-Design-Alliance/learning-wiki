@@ -44,6 +44,7 @@ For the classroom deployment phase, the authors plan to "work closely with the t
 - [Action Research](action-research.md)
 - [Student Shadowing (Qualitative Data Collection)](student-shadowing-qualitative-data-collection.md)
 - [Collective Data Analysis](collective_data_analysis.md)
+- [Have teachers master the game's rules and co-plan lessons before deploying game-based learning](teacher-game-familiarity-lesson-planning-gbl.md)
 
 ## Examples
 -

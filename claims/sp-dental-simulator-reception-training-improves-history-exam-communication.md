@@ -53,3 +53,4 @@ Historical control trial of 65 fifth-year dental undergraduates (SP group n=36, 
 - [Dental students rated their communication skills slightly but not significantly higher after targeted communication training with simulated patients, in one uncontrolled pre-post study, although the abstract reports a significant improvement](targeted-training-simulated-patients-improved-communication-skills.md) — related
 - [Students and teachers viewed online patient encounters as more distanced, hindering relationship-building with patients](online-patient-encounters-hinder-relationship-building.md) — related
 - [Role-play scores did not correlate with next-day patient-encounter scores when the complaint was the same](same-complaint-no-correlation-roleplay-encounter.md) — related
+- [Patient acceptance of trainee-doctor history taking and examination reportedly increased under the new model, without statistical analysis](boppps-gyn-patient-acceptance-increase.md) — related

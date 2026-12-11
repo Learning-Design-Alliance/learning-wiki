@@ -56,3 +56,4 @@ Homeroom teacher ADHD-RS ratings in the same RCT. For teacher-rated inattention 
 - [12 weeks of Kindergarten-based yoga reduces teacher-rated inattention and hyperactivity behavior compared with both PE and control, with all effects surviving correction](yoga-reduces-inattention-hyperactivity.md) — a broader claim this one bears on
 - [Preschool PATHS was associated with an unexpected increase in teacher-rated hyperactivity/impulsivity relative to control](paths-preschool-hyperactivity-increase.md) — related
 - [Teacher-rated hyperactivity-inattention remained stable in both groups, though intervention children with initially higher levels tended to improve](la-classe-enchantee-hyperactivity-stable-subgroup-improvement.md) — reports the opposite
+- [Mediation shifted children across the four clinical subgroups, with control-group impulsive children most likely to remain impulsive](sti-r-clinical-subgroup-shifts.md) — related

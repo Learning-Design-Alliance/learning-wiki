@@ -52,3 +52,5 @@ Multivariate Cox logistic regression on 40 trainee doctors in extreme groups fou
 - [Doctors' self-ratings of understanding overestimate their actual ability to define and use accuracy measures](self-rated-understanding-overestimates-ability.md) — related
 - [SR–OB profile patterns differ by prior AI literacy experience: overestimation appears only among experienced teachers and a low–low profile only among inexperienced teachers](prior-experience-moderates-sr-ob-profiles.md) — reports the opposite
 - [Delegates' pre-workshop self-evaluated knowledge was inversely proportional to their actual pre-workshop mOSATS score](self-evaluation-inversely-proportional-mosats.md) — related
+- [Overestimation was more common among students in their first clinical training and earlier academic year](overestimation-earlier-academic-stage.md) — possibly the same claim (merge candidate)
+- [Students who overestimated their abilities tended to have lower CE-assessed scores at mid-term](overestimators-lower-midterm-ce-scores.md) — related

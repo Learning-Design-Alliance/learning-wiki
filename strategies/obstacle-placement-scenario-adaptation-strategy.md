@@ -48,6 +48,7 @@ Different professionals have different needs in terms of spatial knowledge of th
 - [Scenario-targeted professional development interventions matched to learners' current metacognitive configuration](scenario-targeted-metacognitive-interventions.md)
 - [Use paired self-survey and scenario-based competence assessment results to build need-based emergency medicine curricula](competence-assessment-driven-curriculum-development-strategy.md)
 - [Use the interactive debriefing interface to valorize hunts: itineraries, safety discussion, alternatives and learner self-explanation](indys-debriefing-valorization-strategy.md)
+- [Design VRGs for SEND that are personalized and learner-adaptive, with multi-disciplinary teams and safety assessment](personalized-learner-adaptive-vrg-design-strategy.md)
 
 ## Examples
 -

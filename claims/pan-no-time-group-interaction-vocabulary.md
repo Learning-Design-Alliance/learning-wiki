@@ -51,3 +51,4 @@ Quasi-experimental classroom study of 29 intermediate French learners in two int
 - [French scores improved significantly over the year in both groups, with a significant group-by-time interaction (p = 0.04)](french-group-time-interaction-significant.md) — reports the opposite
 - [ANOVA of score variation attributed differences in improvement between groups to classroom and student levels, not the school level, in both subjects](improvement-variation-classroom-student-not-school.md) — related
 - [After one year, PLC schools showed no significant difference from control schools in French achievement at either pre-test or post-test](plc-no-french-achievement-effect-year-one.md) — related
+- [Significant time-by-group interactions indicate the two conditions produced different development in vocabulary knowledge and self-regulatory capacity](time-group-interaction-vocabulary-and-self-regulation.md) — reports the opposite

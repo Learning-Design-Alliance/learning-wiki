@@ -55,3 +55,4 @@ Random effects subgroup analysis by subject area across the 43 studies (Table 6)
 - [No statistically significant difference in calculus achievement was found among students by major (medicine, applied medical science, engineering, computer science, science)](no-achievement-difference-by-major-flipped-calculus.md) — related
 - [Students judge infographics most useful in natural science courses and least useful in social science courses](infographics-usefulness-varies-by-discipline.md) — related
 - [Flipped learning practices concentrate in English, Mathematics, Science Education and IT courses](flipped-learning-discipline-distribution.md) — related
+- [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — related

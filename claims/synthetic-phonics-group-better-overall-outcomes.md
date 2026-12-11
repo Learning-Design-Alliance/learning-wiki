@@ -57,3 +57,5 @@ The article's overall group comparison of 10-year-olds taught by the two phonics
 - [Systematic phonics outperforms unsystematic or no-phonics instruction on children's reading overall, but its advantage over whole-word teaching on novel words is untested in children and contested](phonics-instruction-outperforms-whole-word-for-generalization.md) — a broader claim this one bears on
 - [Instruction that includes systematic phonics leads to better spelling and reading outcomes than instruction that does not](systematic-phonics-benefits-spelling-and-reading.md) — related
 - [Over a decade of legally mandated synthetic phonics in England has not improved standardized reading outcomes (PIRLS, PISA, SATs)](england-mandated-phonics-no-standardized-outcome-gains.md) — related
+- [The synthetic phonics trial significantly improved students' text comprehension scores](comprehension-significant-prepost-gain.md) — related
+- [Indonesian third graders' word reading (pronunciation) scores rose from pre-test to post-test after the synthetic phonics trial, in one uncontrolled pre-post study](word-reading-significant-prepost-gain.md) — related

@@ -50,3 +50,4 @@ Structural equation model on the experimental group (n = 173) with good fit (χ2
 ## Related Claims
 - [Motivation to join a MOOC significantly predicted MOOC completion and participation, explaining 50% of its variance](motivation-predicts-mooc-engagement.md) — related
 - [Health sciences undergraduates who completed a MOOC achieved significantly higher academic performance in subjects related to the MOOC content](mooc-higher-academic-performance-related-subjects.md) — related
+- [MOOC integration in OT education improved cognitive and affective empathy (d = 0.86) and academic performance versus control](mooc-ot-empathy-academic-performance-gains.md) — related

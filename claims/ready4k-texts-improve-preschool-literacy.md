@@ -64,3 +64,4 @@ Randomized controlled trial with the San Francisco Unified School District durin
 - SPARK significantly improved early-grade literacy (PALS), with an overall effect of 5.7 scale points (g = .35) — related
 - Texting parents about tests, homework and lesson content produced a small positive effect on maths attainment (ES 0.067) in a cluster RCT — related
 - [Assigning K–2 nonresponders to gamification plus parent text messages, rather than gamification alone, raised one fall reading-comprehension subscore; the overall MAP gain was marginal](gamification-plus-texting-beats-gamification-only.md) — related
+- [Children assessed with the 4–5-year-old PELI book version scored significantly higher, by 41.26 points, than children administered the 3–4-year-old version](older-book-version-higher-peli-scores.md) — related

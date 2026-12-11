@@ -56,6 +56,7 @@ The article draws implementation remarks for digital trainings for young childre
 - [Parent Workshops](parent-workshops.md)
 - [Blend digital and physical learning experiences to address screen-time concerns in early childhood technology](blend-digital-physical-learning-experiences.md)
 - [Use family WeChat groups as the intervention carrier for tumor screening education](family-wechat-groups-intervention-carrier.md)
+- [Integrate digital parental screen time education into primary health care and preschool wellness programs](stop-and-play-integration-primary-care-preschools.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Partial correlations between pre-test LSS fluency factor score and post-test wor
 - [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](lss-training-large-fluency-gains-dyslexia.md) — related
 - [Trained dyslexic children improved in word reading at a faster rate than typical readers, while untrained dyslexics did not](trained-dyslexics-faster-rate-than-typical-readers.md) — related
 - [Training improved spelling accuracy, spelling fluency and letter-speech sound identification fluency relative to waiting-list controls](lss-training-spelling-and-identification-fluency-gains.md) — related
+- [Pre-test sound isolation and letter-sound knowledge predicted dynamic reading, but did not moderate training-type effects](pretest-pa-lsk-predict-dynamic-reading.md) — related

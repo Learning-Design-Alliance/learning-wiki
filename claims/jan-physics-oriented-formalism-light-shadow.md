@@ -49,3 +49,4 @@ Eight weeks after the first episode, the same group worked the Light and Shadow 
 - [Incremental conceptual change adds or deletes single resources, and the two incremental changes in the light-and-shadow tutorial can be independent of each other](incremental-change-independent-additions-light-shadow.md) — related
 - [In a shadows-and-light tutorial episode, evidence supports the individual, not the group, as the unit of cognitive analysis](individual-unit-shadows-light-episode.md) — related
 - [A student's epistemological wall between formal and everyday reasoning is associated with between-type reconciliation in only 13% of opportunities versus 46% within type](epistemology-wall-between-type-reconciliation.md) — related
+- [Learning with ChatGPT produced a feeling of knowing that overestimated actual knowledge, which external expert assessment later revealed](overestimated-knowledge-feeling-of-knowing-chatgpt.md) — related

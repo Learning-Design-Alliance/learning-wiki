@@ -48,3 +48,4 @@ Quasi-experimental pretest-posttest control group study of 85 undergraduates in 
 - [Sidak post hoc tests showed blended learning and e-learning each significantly outperformed traditional teaching, but did not differ significantly from each other](sidak-posthoc-blended-elearning-traditional.md) — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [No significant gender difference in performance among undergraduates taught with blended learning](no-gender-difference-blended-learning-performance.md) — related
+- [SS1 students taught refractive indices with the culturo-techno-contextual approach significantly outperformed students taught with the lecture method](ctca-outperformed-lecture-refractive-indices.md) — related

@@ -52,3 +52,5 @@ The review's synthesis of the included studies reports that with integrated virt
 - [Virtual reality use in TEPBLL positively boosted students' motivation, supporting a self-determination theory interpretation](vr-projects-boost-motivation-sdt.md) — related
 - [VR-based safety training enhances self-efficacy more effectively than traditional lecture-based training](vr-safety-training-enhances-self-efficacy.md) — related
 - [Personalized gamification can enhance student cognition in programming courses by improving motivation, engagement, and learning outcomes](personalized-gamification-enhances-cognition-programming-courses.md) — related
+- [The gamified AIER group scored significantly higher learning achievement than the traditional instruction group in a laboratory safety course](gaier-higher-achievement-lab-safety.md) — a narrower finding that bears on this claim
+- [The gamified AIER group showed higher learning motivation than the traditional instruction group](gaier-higher-motivation-lab-safety.md) — a narrower finding that bears on this claim

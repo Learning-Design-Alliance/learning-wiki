@@ -90,3 +90,4 @@ Factorial ANOVA on total dispositional flow scores in the same natural experimen
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
 - [Flow experience does not differ between feedback and control groups in simulated laparoscopy](flow-no-group-difference-laparoscopy.md) — related
 - [The program improved the Flow dimensions of sense of control (d = 0.47) and loss of self-consciousness (d = 0.70) but not transformation of time or autotelic experience](hami-improved-control-and-self-consciousness-dimensions.md) — reports the opposite
+- [The gamified AIER group reported higher flow experience than both comparison groups](gaier-higher-flow-experience-lab-safety.md) — related

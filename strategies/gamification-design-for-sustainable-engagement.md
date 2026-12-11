@@ -53,6 +53,7 @@ The review recommends treating gamification as an intentional pedagogical strate
 - [Incorporate game elements such as rewards, adaptive difficulty, immersive environments, and clear feedback into digital interventions for ADHD](game-elements-strategy-adhd-digital-interventions.md)
 - [Leaderboards](leaderboards.md)
 - [Hybrid gamification design combining traditional instruction with gamified elements that emphasize individual progress and feedback over intense competition](hybrid-gamification-individual-progress-strategy.md)
+- [Five-phase design process for gamified AIER instruction](five-phase-gamified-aier-design-process.md)
 
 ## Examples
 -

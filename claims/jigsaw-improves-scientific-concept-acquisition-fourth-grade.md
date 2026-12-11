@@ -49,3 +49,4 @@ Semi-experimental ANCOVA on post-test scores of 70 fourth graders (experimental 
 - The effect of Jigsaw teaching on scientific concept acquisition did not differ by student gender — related
 - The pre-test covariate had no statistically significant effect on post-test concept acquisition — related
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](jigsaw-and-control-both-gain-significantly-pre-to-post.md) — related
+- [Technology-oriented differentiated instruction raises third-graders' motivation to learn science more than regular instruction](technology-oriented-di-raises-third-grade-science-motivation.md) — related

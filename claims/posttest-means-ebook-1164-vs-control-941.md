@@ -70,3 +70,4 @@ Descriptive statistics from Table 2 of the quasi-experiment (experimental n = 30
 - [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — related
 - [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related
 - [Within-group improvement effect sizes (Cohen's d) from pre- to post-test were larger for the Think Bright group than the control group on every outcome measure](think-bright-larger-within-group-gains.md) — related
+- [STAD-type cooperative learning with an electronic learning tool significantly improved fifth-graders' critical thinking posttest scores relative to lecture-based instruction](stad-elt-raises-critical-thinking-posttest.md) — related

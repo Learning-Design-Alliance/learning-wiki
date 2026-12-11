@@ -52,6 +52,7 @@ The article proposes an imaginative use of generative AI in teaching: the teache
 - [Scaffolded LLM-collaboration assignment cycle: draft, LLM critique, then rebut or incorporate](scaffolded-llm-argumentation-assignment-cycle.md)
 - [Embed AI as a learning partner and redesign assessments for AI-rich contexts](ai-learning-partner-assessment-redesign-strategies.md)
 - [Use AI as a creative writing partner that maintains flow and opens a space of possibilities](ai-creative-writing-partner.md)
+- [Integrate generative AI platforms into writing instruction while leaving space for human creativity](genai-balance-assistance-human-creativity-strategy.md)
 
 ## Examples
 -

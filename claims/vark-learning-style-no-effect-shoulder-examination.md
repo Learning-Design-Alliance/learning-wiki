@@ -54,3 +54,4 @@ Model comparison in the trial: a mixed effects model with Intervention Group and
 - [Statistically significant item-level OSCE gains occur in shoulder and elbow palpation, shoulder active and passive range of motion, patient comfort, and examination organisation after a near-peer tutorial](near-peer-tutorial-significant-osce-item-gains.md) — related
 - [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — a broader claim this one bears on
 - [CBM performance does not differ significantly across VARK learner types](cbm-no-vark-learner-type-discrimination.md) — related
+- [Age and gender of participants showed no effect on shoulder examination learning in the video adjunct trial](age-gender-covariates-no-effect-learning.md) — related

@@ -47,3 +47,4 @@ Pearson correlation analysis of teacher-scored classroom performance (attendance
 ## Related Claims
 - [RFPETM students scored significantly higher than TPETM students on online, midterm, experimental report, final, and composite pharmacology experimental course scores](rfpetm-higher-qelp-scores-than-tpetm.md) — related
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
+- [Usual performance correlated with final exam scores in the flipped classroom but not in the traditional teaching group](fc-online-final-exam-correlation-physiology.md) — related

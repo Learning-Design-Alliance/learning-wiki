@@ -45,7 +45,8 @@ An open-source Moodle course covering the Reproductive Health section of the Pub
 - [E Learning Higher Ceq Good Teaching Goals Workload](../claims/e-learning-higher-ceq-good-teaching-goals-workload.md) [+M]
 
 ## Related Designs
-- 
+
+- [Interactive COPD e-learning module with virtual patient, quizzes, and interactive interfaces (iSpring Suite on Moodle)](interactive-copd-elearning-module-ispring-lmmu.md)
 
 ## Examples
 -

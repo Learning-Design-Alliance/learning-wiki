@@ -28,7 +28,8 @@ A dynamic assessment and intervention instrument developed by Tzuriel for evalua
 - [Within the experimental group, RCPM scores improved significantly from pre-test to post-test following MLE intervention, while the control group showed no significant improvement](../claims/mle-intervention-significant-within-group-rcpm-gain.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Seria-Think Instrument-Revised (STI-R)](seria-think-instrument-revised-sti-r.md)
 
 ## Key Sources
 - Tzuriel, D. (2000). Dynamic Assessment of Young Children: Educational and Intervention Perspectives. Educational Psychology Review. https://doi.org/10.1023/A:1009032414088

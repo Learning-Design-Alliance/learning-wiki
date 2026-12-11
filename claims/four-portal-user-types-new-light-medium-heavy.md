@@ -50,3 +50,4 @@ A two-step cluster analysis on five usage parameters from 919 teachers' portal l
 - [Teachers use the portal primarily to search for and download material rather than to share or upload it](portal-use-downloading-over-uploading.md) — related
 - [Teachers become more efficient in searching the portal over time, and most use it more frequently](teachers-become-more-efficient-portal-searchers.md) — related
 - [User types differ significantly in acceptance of the portal, with perceived behavioral control more important for heavy users and subjective norms and ease of use more important for light and medium users](user-types-differ-in-acceptance-determinants.md) — a narrower finding that bears on this claim
+- [K-means clustering of platform-recorded learning behavior data classified students into comprehensive, interactive, and passive types with distinct behavior profiles](kmeans-three-learning-behavior-types.md) — related

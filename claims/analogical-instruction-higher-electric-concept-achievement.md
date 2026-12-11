@@ -55,3 +55,4 @@ Independent group t-test comparing post Electric Concept Test scores in a non-eq
 - Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely — related
 - [The analogy group's distribution of correct answers differed radically from the traditional group's, suggesting student-centered methodologies may favor academic performance in Higher Education.](analogy-group-radically-different-curve-performance.md) — related
 - [Students significantly improved overall DIRECT performance after instruction, yet TMA showed they did not typically have solid understanding of direct current circuit power](overall-gain-masks-unstable-resource-activation.md) — related
+- [Control groups taught with traditional instruction showed no statistically significant change in beliefs about physics and learning physics in either country](stem-pjbl-control-no-belief-change.md) — related

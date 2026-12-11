@@ -42,6 +42,7 @@ The article recommends ordering case questions so simpler ones lead groups towar
 
 - [Incorporate assessment questions that elicit causal mechanistic reasoning through phenomena, scaffolded but not over-probed](align-assessments-with-cmr-phenomena.md)
 - [Select simple, typical, important authentic cases and sequence them from simple to complex, starting text-based before immersive modalities](sequenced-authentic-whole-task-cases-flipped-learning.md)
+- [Pivot online assessment from memorization-based questions toward reasoning and application, leveraging online delivery advantages](pivot-online-assessment-reasoning-application.md)
 
 ## Examples
 -

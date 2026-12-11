@@ -52,3 +52,4 @@ Temporal stratification of the pooled prevalence: 53 pre-pandemic studies at 12.
 - [During the COVID-19 pandemic, most surveyed Chinese medical postgraduates had no or mild anxiety or depression symptoms and none had severe depression](covid19-medical-postgraduates-mild-mental-health-symptoms.md) — related
 - [Pooled burnout prevalence differs by measurement tool: 10.8% with the Maslach Burnout Inventory versus 41.6% with the Copenhagen Burnout Inventory](burnout-prevalence-varies-by-measurement-tool.md) — related
 - [The pooled prevalence of burnout among university students in low- and middle-income countries is 12.1%](lmic-university-student-burnout-pooled-prevalence-12-1.md) — related
+- [COVID-related stress exposure was associated with more school burnout symptoms during the pandemic, controlling for pre-pandemic burnout](covid-stress-exposure-school-burnout.md) — related

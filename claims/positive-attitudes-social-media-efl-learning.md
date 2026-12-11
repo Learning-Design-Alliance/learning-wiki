@@ -47,3 +47,4 @@ Descriptive analysis of the Shaheen et al. (2020) 19-item attitude questionnaire
 - [Iranian EFL learners taught via Telegram held significantly positive attitudes toward using it for English learning](positive-attitudes-toward-telegram-efl.md) — related
 - [Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively](multimedia-vocabulary-app-favorable-attitudes.md) — related
 - [Learners perceived social media use as developing grammar skills, particularly through watching videos](social-media-videos-perceived-grammar-gains.md) — related
+- [Chinese EFL undergraduates perceived WeChat as user-friendly for collaborative writing and reported improved confidence, vocabulary and grammar](efl-student-perceptions-wechat-collaborative-writing.md) — a narrower finding that bears on this claim

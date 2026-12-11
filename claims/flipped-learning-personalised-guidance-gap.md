@@ -56,3 +56,4 @@ The article states this as the motivating gap for developing ChatGPT-FLGA, witho
 - [A rapid review reports that ChatGPT in higher education can provide individualized instruction, prompt feedback, facilitated access to learning, and promoted student interaction](chatgpt-benefits-individualized-feedback-access-interaction.md) — related
 - [Integrating chatbots into flipped learning yields five reported benefits, led by immediate feedback and increased student-chatbot interaction](chatbot-flipped-learning-benefits-five.md) — related
 - [Three challenges recur in chatbot-supported flipped learning: limited technical functionality, lacking authenticity, and insufficient student motivation](chatbot-flipped-learning-challenges-three.md) — related
+- [Instant replies from ChatGPT 3.5 contributed to a flow experience and sustained motivation during learning](instant-replies-flow-learning-chatgpt.md) — related

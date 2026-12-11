@@ -21,6 +21,7 @@ The European Commission's framework organizes educators' digital competence into
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **DigCompEdu six-level progression of teachers' digital teaching competence**: The DigCompEdu framework organizes teachers' digital teaching competence into six progressive levels used as the basis of this study: "Novice (A1); Explorer (A2); Integrator (B1); Expert (B2); Leader (C1); and Pioneer (C2)". The associated DigCompEdu Check-In instrument measures self-perceived competence across six areas (professional commitment, digital resources, digital pedagogy, evaluation and feedback, empowering students, and facilitating students' digital competence) with 22 questions scored 0–4, giving a maximum overall score of 88 that places a teacher at a level. The article applies this framework to classify 3,142 Peruvian basic education teachers. (Hurtado-Mazeyra A et al. (2022))
+- **DigCompEdu framework of six educator competence areas**: The European Framework for Digital Competence of Educators (DigCompEdu) is the article's reference model for digital teaching competence. It "covers six competence areas: professional engagement, digital resources, teaching and learning, assessment and feedback, student empowerment, and fostering students' digital competence", organised from basic (A1, A2) through intermediate (B1, B2) to advanced (C1, C2) proficiency levels. The article uses it as the scientific foundation for the Check-In self-assessment instrument applied to the Ecuadorian faculty. (Moreira-Choez JS et al. (2024))
 
 ### Claims
 - [Very low percentages of teachers reach the leadership levels Leader (C1) and Pioneer (C2)](../claims/low-percentages-leader-pioneer-levels.md) [+M]
@@ -31,7 +32,9 @@ The European Commission's framework organizes educators' digital competence into
 - [HeDiCom (Higher Education Digital Competence) framework](hedicom-higher-education-digital-competence-framework.md)
 - [European Commission's Digital Competence Framework (DigComp)](european-commissions-digital-competence-framework-digcomp.md)
 - [AI digital competencies framework extending DigCompEdu and revising P21](ai-digital-competencies-framework-extending-digcompedu-and-revising-p21.md)
+- [DigCompEdu Check-In questionnaire](digcompedu-check-in-questionnaire.md)
 
 ## Key Sources
 - Zhao Yu, Pinto Llorente Ana María, Sánchez Gómez María Cruz. (2021). Digital competence in higher education research: A systematic literature review. Computers & Education, 168, 104212. https://doi.org/10.1016/j.compedu.2021.104212
 - Hurtado-Mazeyra A, Núñez-Pacheco R, Barreda-Parra A, Guillén-Chávez E-P and Turpo-Gebera O. (2022). Digital competencies of Peruvian teachers in basic education. Front. Educ. 7:1058653. https://doi.org/10.3389/feduc.2022.1058653
+- Moreira-Choez JS, Zambrano-Acosta JM and López-Padrón A. (2024). Digital teaching competence of higher education professors: self-perception study in an Ecuadorian university [version 2; peer review: 2 approved]. F1000Research 12:1484. https://doi.org/10.12688/f1000research.139064.2

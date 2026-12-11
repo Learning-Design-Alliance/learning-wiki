@@ -32,6 +32,7 @@ A 36-item five-point Likert self-report scale developed by Fang Binru et al. to 
 ## Related Products and Programmes
 
 - [HSPNCS](hspncs.md)
+- [Narrative Intelligence Scale (NIS)](narrative-intelligence-scale-nis.md)
 
 ## Key Sources
 - Fang Binru, Guo Lina, Zhang Hao, Yang Yongting, Wu Rong, Wu Jin, Jiang Shunjie, Zhu Liming. (2026). Development and psychometric validation of the hospital Security Personnel Narrative Competency Scale (HSPNCS). BMC Health Services Research. https://doi.org/10.1186/s12913-026-15542-7

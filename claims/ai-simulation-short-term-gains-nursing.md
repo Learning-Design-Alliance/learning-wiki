@@ -109,3 +109,6 @@ Design-tier stratification of the review's included studies: 3 RCTs assessed wit
 - [Communication skill outcomes for semi-structured interviewed versus non-interviewed students are mixed, with one study showing higher OSCE failure among non-interviewed candidates](semi-structured-interview-communication-osce-mixed.md) — related
 - [Virtual simulation is more effective for patient management content than for clinical procedural skills content](virtual-simulation-patient-management-content-more-effective.md) — related
 - [Virtual patients positively impacted manual skills and theoretical knowledge while reducing anxiety and building confidence with real patients](virtual-patients-dental-education-benefits.md) — related
+- [Human-controlled VRS produced significantly higher self-efficacy in interprofessional communication than AI-powered VRS](human-vrs-higher-communication-self-efficacy.md) — related
+- [Using the VR application significantly improved patient safety management knowledge compared with the control group](vr-app-patient-safety-knowledge-gain.md) — related
+- [Sepsis care performance did not differ significantly between nursing students trained with an AI-powered doctor versus a human-controlled doctor in virtual reality simulation](sepsis-care-performance-no-difference-ai-vs-human-vrs.md) — related

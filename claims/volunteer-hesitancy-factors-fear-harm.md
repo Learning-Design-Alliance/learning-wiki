@@ -48,3 +48,4 @@ Goodman and Kruskal's gamma analysis of hesitancy reasons in the same survey (Ta
 - [Among 4870 Indonesian medical students surveyed during COVID-19, 48.7% were willing to volunteer but only 18.6% had adequate readiness to practice](indonesian-medical-students-willing-not-ready-covid19.md) — related
 - [Male sex, residence in Central Indonesia, public university enrollment, and prior volunteering experience independently increased willingness to volunteer, while lower-middle family income decreased it](willingness-volunteer-determinants-indonesia.md) — related
 - [The feeling of playing an important role against the epidemic was the most prominent factor underlying willingness to change IPC behavior](feeling-important-role-epidemic-top-motivator.md) — related
+- [Online group career counseling reduced fear of the COVID-19 pandemic in university students](ogcc-training-reduced-covid19-fear.md) — related

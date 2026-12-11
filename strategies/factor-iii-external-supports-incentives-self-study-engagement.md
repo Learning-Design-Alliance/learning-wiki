@@ -50,6 +50,7 @@ Drawing on Factor III of the SELF framework, the authors recommend embedding mot
 
 - [Phase-dependent use of extrinsic rewards and external support to start up and then protect the self-rewarding learning cycle](phase-dependent-extrinsic-rewards-knowledge-acquisition.md)
 - [Use the three interaction types (learner-system, instructor-learner, learner-learner) at necessary stages to sustain motivation in asynchronous e-learning](three-interactions-motivation-asynchronous-elearning.md)
+- [Promote chatbot-based learning tool usage with incentives and rewards plus regular progress feedback](incentives-and-regular-feedback-chatbot-adoption.md)
 
 ## Examples
 -

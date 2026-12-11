@@ -55,3 +55,4 @@ Non-randomized controlled pre-post study of 120 clinical medical interns (60 per
 - [3DIPT-assisted teaching produces higher self-directed anatomy learning scores than traditional teaching after 6 months](3dipt-higher-self-directed-anatomy-learning.md) — related
 - [3DIPT-assisted teaching produces higher social medical curiosity scores than traditional teaching after 6 months](3dipt-higher-social-medical-curiosity.md) — related
 - [3DIPT-assisted teaching produces higher transformational learning readiness scores than traditional teaching after 6 months](3dipt-higher-transformational-learning-readiness.md) — related
+- [Pre-intervention examination scores did not differ significantly between the randomised groups](pre-intervention-scores-no-significant-group-difference.md) — related

@@ -77,3 +77,4 @@ Authors' qualitative class observations during the treatment (students' activiti
 - [Interactive media alone did not increase questioning and opinion expression; verbal interaction still depended on teacher prompting](sahat-verbal-interaction-teacher-prompting.md) — related
 - [Students taught with cube-presented materials showed more enthusiasm and engagement than students given the same exploration materials on paper worksheets](cube-presentation-engagement-observation.md) — related
 - [Authors' observations during implementation indicated each PjBFC syntax supported critical thinking development in the MPPG course](cl-pjbfc-syntax-observations-ct.md) — related
+- [Observed student changes across the model's ten sub-indicators show movement from difficulty to active, confident, market-aligned work](student-changes-barrow-syntax-observation.md) — related

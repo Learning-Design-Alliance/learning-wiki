@@ -25,7 +25,8 @@ A researcher-developed, expert-validated 10-item descriptive pretest/posttest me
 - [Junior high students taught with Problem-Based Learning show higher problem-solving ability than students taught with Direct Instruction](../claims/pbl-higher-problem-solving-than-direct-instruction-social-studies.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Four-item problem-solving essay test and 40-statement mathematical resilience questionnaire](four-item-problem-solving-essay-test-and-40-statement-mathematical-resilience-questionnair.md)
 
 ## Key Sources
 - Surur, M., Degeng, I. N. S., Setyosari, P., & Kuswandi, D. (2020). The Effect of Problem-Based Learning Strategies and Cognitive Styles on Junior High School Students' Problem-Solving Abilities. International Journal of Instruction, 13(4), 35-48. https://doi.org/10.29333/iji.2020.1343a

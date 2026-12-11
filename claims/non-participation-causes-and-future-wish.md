@@ -70,3 +70,4 @@ In the same non-participation questionnaire, 65 of 106 students (nearly 62%) exp
 ## Related Claims
 - [Rural TECTA participants faced distinct barriers including travel burden, limited stipends, inconvenient class timing, technology access, and unclear registration](rural-childcare-structural-barriers-tecta-participation.md) — related
 - [Infrastructure and access constraints were reported in 18 of 54 studies (33%) as the second higher-order technical limitation category](infrastructure-access-constraints-ai-efl.md) — related
+- [Access barriers caused high dropout, and the interactive module was harder to access than the noninteractive module](access-barriers-dropout-interactive-module-zambia.md) — related

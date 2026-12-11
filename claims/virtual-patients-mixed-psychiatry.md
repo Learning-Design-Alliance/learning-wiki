@@ -143,3 +143,4 @@ Uncontrolled before-after study (RT-SIM) with 32 psychiatry residents completing
 - [Interactive video cases in preparatory lectures significantly increased medical students' self-efficacy in patient-centredness during a psychiatry clerkship](video-cases-increase-patient-centredness-self-efficacy.md) — related
 - [Constructing virtual patient cases yields no better skills transfer than solving VP cases in novice medical students](vp-construction-no-superior-transfer-rime.md) — related
 - [A 3-minute video instruction on Tukey Tri-Split improves student teachers' and in-service teachers' short-term predictive accuracy more than a text-based hint](video-tukey-tri-split-improves-prediction-accuracy.md) — related
+- [The short-term knowledge advantage of VR-based BLS training disappears at six-month follow-up](vr-bls-knowledge-advantage-disappears-six-months.md) — related

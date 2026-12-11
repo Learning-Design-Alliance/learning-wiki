@@ -53,6 +53,7 @@ Based on the logistical obstacles encountered in the first implementation, the a
 - [Provide active semester-long support to keep study groups active](semester-long-active-study-group-support.md)
 - [Tutor carousel rotation to reduce tutor variation in multi-tutor online courses](tutor-carousel-rotation-strategy.md)
 - [Implement large introductory courses in inquiry-based, laboratory-based environments using existing staffing plus undergraduate teaching assistants](large-enrollment-inquiry-based-implementation-strategy.md)
+- [Rotate senior gynecologists through a one-year full-time teaching administrator post](full-time-teaching-administrator-post.md)
 
 ## Examples
 -

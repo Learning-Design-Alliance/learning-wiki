@@ -142546,5 +142546,597 @@
  "media-design\tthree animation-type conditions\teach other": {
   "label": "different animation types vs each other",
   "treatment_is_a": true
+ },
+ "active-learning\tEntrepreneurship Learning Model based on Construction Building Project\tconventional lecture method": {
+  "label": "Construction-based entrepreneurship learning vs conventional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tJigsaw cooperative learning strategy\tstudies not reporting Jigsaw": {
+  "label": "Jigsaw cooperative learning vs non-Jigsaw instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tLearning Team (LT) cooperative strategy\tother or non-LT reviewed interventions": {
+  "label": "Learning Team cooperative learning vs non-Learning-Team instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL combined with CBL\ttraditional LBL teaching": {
+  "label": "PBL combined with CBL vs traditional lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tSTAD-type cooperative learning based on an Electronic Learning Tool\tconventional learning with varied lectures": {
+  "label": "STAD-type cooperative learning with an electronic learning tool vs conventional lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\ta more collaborative classroom writing community\tprevious individual or teacher-directed writing practices": {
+  "label": "Collaborative writing community vs individual or teacher-directed writing",
+  "treatment_is_a": true
+ },
+ "active-learning\ta more collaborative way of working in writing lessons\tless collaborative writing instruction": {
+  "label": "Collaborative writing instruction vs less-collaborative writing instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended teaching\tpre-semester baseline": {
+  "label": "Blended teaching vs pre-semester baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended teaching with online resources, quizzes, case discussions and interaction\ttraditional teacher-dominated didactic teaching": {
+  "label": "Blended teaching vs traditional teacher-dominated instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcombined cooperative-learning strategies\tstudies without combined strategies": {
+  "label": "Combined cooperative-learning strategies vs no combined cooperative-learning strategies",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped class\tlecture class": {
+  "label": "Flipped classroom vs lecture classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped class section\tlecture class section": {
+  "label": "Flipped classroom vs lecture classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped class with repeated review\tlecture class with repeated review": {
+  "label": "Flipped classroom vs lecture classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped class with review\tlecture class with review": {
+  "label": "Flipped classroom vs lecture classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\tlecture classroom": {
+  "label": "Flipped classroom vs lecture classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom combined with virtual simulation\ttraditional teaching methods": {
+  "label": "Flipped classroom vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom combined with virtual simulation and online platforms\ttraditional teaching methods": {
+  "label": "Flipped classroom vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with Icourse/DingTalk\ttraditional teaching methods": {
+  "label": "Flipped classroom vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with Icourse/DingTalk and clinical cases\ttraditional offline instruction": {
+  "label": "Flipped classroom vs traditional offline instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with clinical cases, experiment design, analysis, and discussion\ttraditional teacher-led practical instruction": {
+  "label": "Flipped classroom vs traditional teacher-led practical instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with online resources and clinical-case discussion\ttraditional teacher-led instruction": {
+  "label": "Flipped classroom vs traditional teacher-led instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with online resources, cases, and discussion\ttraditional teacher-led instruction": {
+  "label": "Flipped classroom vs traditional teacher-led instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with virtual simulation\ttraditional teaching methods": {
+  "label": "Flipped classroom vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped section\tlecture section": {
+  "label": "Flipped classroom vs lecture classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\thistorical-thinking unit using active methods and digital resources\ttraditional teacher-led unit using note-taking and textbook": {
+  "label": "Active historical-thinking instruction with digital resources vs traditional teacher-led instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\thistorical-thinking unit using active methods and digital resources\ttraditional teacher-led unit with note-taking and textbook use": {
+  "label": "Active historical-thinking instruction with digital resources vs traditional teacher-led instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\thybrid BOPPPS teaching model\ttraditional teaching model": {
+  "label": "Hybrid BOPPPS teaching vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tinquiry-based learning\tconversion method": {
+  "label": "Inquiry-based learning vs conversion method",
+  "treatment_is_a": true
+ },
+ "active-learning\tinquiry-based learning\ttraditional method": {
+  "label": "Inquiry-based learning vs traditional method",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline CBL post-test\tpre-test before online CBL": {
+  "label": "Online case-based learning vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline case-based learning\tcontrol, comparison condition, or pre-intervention": {
+  "label": "Online case-based learning vs control or comparison condition",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline case-based learning\tpre-test before online case-based learning": {
+  "label": "Online case-based learning vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline peer learning in groups with online resources\tnot stated": {
+  "label": "Online peer learning in groups vs no stated peer-learning intervention",
+  "treatment_is_a": true
+ },
+ "active-learning\tonline peer learning in groups with online resources\tpre-test baseline": {
+  "label": "Online peer learning in groups vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning course\ttraditional instructional methods": {
+  "label": "Problem-based learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-centered STEM approach\tteacher-centered traditional approach": {
+  "label": "Student-centered STEM learning vs teacher-centered traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-centered flipped classroom\ttraditional lecture teaching": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudent-centered flipped classroom with pre-class online study and in-class group discussion\ttraditional teacher-centered lectures": {
+  "label": "Flipped classroom vs traditional teacher-centered lecture",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tChanged practices with greater autonomy, choice, and collaboration\tPrevious writing-classroom practices": {
+  "label": "Autonomy-supportive writing instruction vs usual writing instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tFreewriting with freedom to choose a topic\tWriting with a given subject and more structure or planning time": {
+  "label": "Free topic choice vs assigned topic and structured writing",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy or entrustment\tmicromanagement": {
+  "label": "Autonomy and entrustment vs micromanagement",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy, entrustment, coaching and effective supervision\tmicromanagement involving excessive control and scrutiny": {
+  "label": "Autonomy-supportive supervision vs micromanagement",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchanged writing environment and teaching practices after teachers’ writing residential\tusual writing teaching": {
+  "label": "Autonomy-supportive writing instruction vs usual writing instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchanged writing practices with greater autonomy, choice, and collaboration\tstudents’ prior writing classroom practices": {
+  "label": "Autonomy-supportive writing instruction vs usual writing instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tentrusting or empowering trainees with encouragement and clear communication\tother suggested solutions to micromanagement": {
+  "label": "Entrusting and empowering trainees vs alternative responses to micromanagement",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tgreater autonomy and choice in writing\tless autonomous prior writing practices": {
+  "label": "Autonomy-supportive writing instruction vs usual writing instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tgreater autonomy and choice in writing\tprevious writing instruction with less autonomy and choice": {
+  "label": "Autonomy-supportive writing instruction vs usual writing instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tgreater autonomy and choice in writing\tprior writing classroom practices": {
+  "label": "Autonomy-supportive writing instruction vs usual writing instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-selected storybook reading\tregular teacher-directed reading": {
+  "label": "Self-selected reading vs teacher-directed reading",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tteaching with greater autonomy and choice\tprevious more prescribed teaching": {
+  "label": "Autonomy-supportive writing instruction vs usual writing instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSTI-R strategy mediation\tSTI-R practice without mediation": {
+  "label": "strategy instruction/mediation vs practice without strategy mediation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSTI-R strategy mediation\tSTI-R practice-only substitute intervention": {
+  "label": "strategy instruction/mediation vs practice without strategy mediation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSTI-R strategy teaching\tSTI-R practice and play without mediation": {
+  "label": "strategy instruction/mediation vs practice without strategy mediation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSTI-R strategy teaching\tsubstitute STI-R practice": {
+  "label": "strategy instruction/mediation vs practice without strategy mediation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tSTI-R teaching of problem-solving strategies\tsubstitute intervention without mediation": {
+  "label": "strategy instruction/mediation vs practice without strategy mediation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-teaching after strategy mediation\tpre-teaching baseline": {
+  "label": "post-instruction vs pre-instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-teaching phase after strategy instruction\tpre-teaching phase before instruction": {
+  "label": "post-instruction vs pre-instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tstrategy mediation during teaching phase\tsubstitute practice without mediation": {
+  "label": "strategy instruction/mediation vs practice without strategy mediation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsynthetic phonics extended to storybook reading\tpre-intervention baseline": {
+  "label": "synthetic phonics instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsynthetic phonics extended to storybook reading\tpre-trial reading instruction": {
+  "label": "synthetic phonics instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsynthetic phonics extended to storybook reading\tregular English classroom instruction": {
+  "label": "synthetic phonics instruction vs regular classroom instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteachers backed off, offering clues or prompts and encouraging independent thinking\tdidactic teaching with detailed guidance or spoon-feeding": {
+  "label": "didactic explicit instruction vs guided prompting for independent thinking",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\ttransfer phase after strategy instruction\tpost-teaching phase": {
+  "label": "transfer phase vs post-instruction phase",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttransfer phase after strategy instruction\tpre-teaching phase": {
+  "label": "transfer phase vs pre-instruction phase",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tChatGPT learning followed by human expert feedback\tChatGPT learning alone": {
+  "label": "human-expert feedback vs no human-expert feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tChatGPT learning followed by human-expert formative feedback\tChatGPT as the sole learning aid": {
+  "label": "human-expert feedback vs no human-expert feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tChatGPT learning followed by human-expert formative feedback\tChatGPT learning alone": {
+  "label": "human-expert feedback vs no human-expert feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tautomated assessment and feedback\tcollaborative learning without automated assessment and feedback": {
+  "label": "automated assessment and feedback vs no automated assessment and feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tautomated assessment and feedback\tsame collaborative learning without automated assessment and feedback": {
+  "label": "automated assessment and feedback vs no automated assessment and feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tautomated assessment and feedback\tsame online collaborative learning without automated assessment and feedback": {
+  "label": "automated assessment and feedback vs no automated assessment and feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tknowledge-graph automated assessment and feedback\tsame collaborative learning without automated assessment and feedback": {
+  "label": "automated assessment and feedback vs no automated assessment and feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tChatGPT critiquing the learner’s summary\tChatGPT tutoring the learner through dialogue": {
+  "label": "summary critique vs dialogic tutoring",
+  "treatment_is_a": true
+ },
+ "feedback-type\tChatGPT learning followed by human-expert feedback\tChatGPT as the sole learning resource": {
+  "label": "human-expert feedback vs no human-expert feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tHuman-expert critique of the learner’s summary\tChatGPT critique of the learner’s summary": {
+  "label": "human-expert feedback vs ChatGPT feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thuman-expert critique of the learner’s summary\tChatGPT critique of the learner’s summary": {
+  "label": "human-expert feedback vs ChatGPT feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpeer feedback\tstudents' own judgement": {
+  "label": "peer feedback vs self-assessment",
+  "treatment_is_a": true
+ },
+ "feedback-type\ttransformative feedback with strategy suggestions\tlearning diary without feedback": {
+  "label": "transformative feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tChatGPT critique of the learner’s summary\tHuman-expert critique of the learner’s summary": {
+  "label": "ChatGPT critique vs human-expert critique",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tChatGPT learning followed by human-expert formative feedback\tChatGPT as the sole learning resource": {
+  "label": "ChatGPT learning plus human-expert feedback vs ChatGPT alone",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tChatGPT learning support alone\tChatGPT learning support followed by human-expert feedback": {
+  "label": "ChatGPT learning plus human-expert feedback vs ChatGPT alone",
+  "treatment_is_a": false
+ },
+ "formative-assessment\tFormative evaluation during a 4-week emergency-department internship, including quizzes, interviews, scenario simulations, and skills testing\tTraditional summative evaluation and routine mentoring": {
+  "label": "Formative assessment vs summative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tFormative evaluation during a 4-week emergency-department internship, including scenario simulations and operational skills testing\tTraditional summative evaluation and routine mentoring": {
+  "label": "Formative assessment vs summative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tFormative evaluation during mentoring\tTraditional summative evaluation and routine mentoring": {
+  "label": "Formative assessment vs summative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tFormative evaluation with quizzes, interviews, simulations, skills testing, and feedback\tTraditional summative evaluation and routine mentoring": {
+  "label": "Formative assessment vs summative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tFormative evaluation with repeated feedback and communication during the internship\tTraditional summative evaluation and routine mentoring": {
+  "label": "Formative assessment vs summative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative evaluation during emergency-department mentoring\ttraditional summative evaluation": {
+  "label": "Formative assessment vs summative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative evaluation during mentoring\ttraditional summative evaluation": {
+  "label": "Formative assessment vs summative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative-evaluation mentoring group\ttraditional summative-evaluation mentoring group": {
+  "label": "Formative assessment vs summative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\thuman expert feedback on the learner's summary\tChatGPT alone": {
+  "label": "ChatGPT learning plus human-expert feedback vs ChatGPT alone",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmid-term self-assessment discussed with the clinical educator, with feedback and goal setting\tno mid-term self-assessment": {
+  "label": "Mid-term self-assessment vs no mid-term self-assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmid-term self-assessment integrated into the assessment meeting\tno mid-term student self-assessment": {
+  "label": "Mid-term self-assessment vs no mid-term self-assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmid-term self-assessment using the APP, discussed with the clinical educator\tclinical educator assessment without student self-assessment": {
+  "label": "Mid-term self-assessment vs no mid-term self-assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmid-term self-assessment with CE discussion and goal setting\tCE assessment without student self-assessment": {
+  "label": "Mid-term self-assessment vs no mid-term self-assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmid-term self-assessment with CE discussion and goal setting\tno mid-term self-assessment": {
+  "label": "Mid-term self-assessment vs no mid-term self-assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmid-term self-assessment with CE discussion and goal setting, overestimating subgroup\tmid-term self-assessment with CE discussion and goal setting, CE≥student subgroup": {
+  "label": "Student overestimation vs no student overestimation",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmid-term self-assessment with feedback and goal setting\tno mid-term student self-assessment": {
+  "label": "Mid-term self-assessment vs no mid-term self-assessment",
+  "treatment_is_a": true
+ },
+ "gamification\t14-day online CABG puzzle game\tpre-intervention assessment": {
+  "label": "CABG puzzle-game training vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tAmonglish us eight-session gamified English intervention using ICT\ttransmission instructional model": {
+  "label": "Gamified English instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tAmonglish us gamification\texperimental-group pretest": {
+  "label": "Gamified English instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tAmonglish us gamification\ttraditional methodology": {
+  "label": "Gamified English instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tAmonglish us gamified English experience\ttraditional methodology": {
+  "label": "Gamified English instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tAmonglish us gamified English experience\ttraditional transmission methodology": {
+  "label": "Gamified English instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tAmonglish us gamified English instruction\ttraditional methodology": {
+  "label": "Gamified English instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tAmonglish us gamified English instruction\ttraditional transmission methodology": {
+  "label": "Gamified English instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tAmonglish us gamified experience\ttransmission instructional model": {
+  "label": "Gamified English instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tCABG surgery puzzle game\tpre-intervention baseline without puzzle-game training": {
+  "label": "CABG puzzle-game training vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tCompetitive MC-Duell quiz-game training\tPre-training baseline": {
+  "label": "Competitive MC-Duell quiz-game training vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! methodology\ttraditional teaching/learning methodology": {
+  "label": "Kahoot-based instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tTermbot crossword chatbot practice\ttraditional independent learning": {
+  "label": "Termbot crossword practice vs traditional independent learning",
+  "treatment_is_a": true
+ },
+ "gamification\tadventure digital educational games\tconventional STEM learning": {
+  "label": "Adventure digital educational games vs conventional STEM learning",
+  "treatment_is_a": true
+ },
+ "gamification\tboard game-based learning\tpre-lesson baseline": {
+  "label": "Board game-based learning vs pre-lesson baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tboard game-based learning\tpretest baseline before the lesson": {
+  "label": "Board game-based learning vs pre-lesson baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tboard game-based learning\tpretest before board game-based learning": {
+  "label": "Board game-based learning vs pre-lesson baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tboard game-based learning lesson\tpre-lesson baseline": {
+  "label": "Board game-based learning vs pre-lesson baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetitive MC-Duell practice on corresponding topics\ttopics not practised with MC-Duell during that phase": {
+  "label": "Competitive MC-Duell practice vs no MC-Duell practice",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetitive MC-Duell programme\tpre-intervention survey": {
+  "label": "Competitive MC-Duell quiz-game training vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetitive MC-Duell quiz practice\tpretest before MC-Duell practice": {
+  "label": "Competitive MC-Duell quiz-game training vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetitive real-time quiz game\tnon-competitive learning": {
+  "label": "Competitive quiz-game learning vs non-competitive learning",
+  "treatment_is_a": true
+ },
+ "gamification\tenhanced digital educational game with added game-design elements\tbase version of the digital educational game": {
+  "label": "Game with added game-design elements vs base game",
+  "treatment_is_a": true
+ },
+ "gamification\tgame version with added game-design elements\tbase game version": {
+  "label": "Game with added game-design elements vs base game",
+  "treatment_is_a": true
+ },
+ "gamification\tgame with added game-design elements\tbase game version": {
+  "label": "Game with added game-design elements vs base game",
+  "treatment_is_a": true
+ },
+ "gamification\tgame with added game-design elements\tbase version of the same game": {
+  "label": "Game with added game-design elements vs base game",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-design elements added for content learning\tbase game version": {
+  "label": "Game with added game-design elements vs base game",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified AI educational robot\tgeneral anthropomorphic robot": {
+  "label": "Gamified AI educational robot vs general anthropomorphic robot",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified AIER system\tgeneral anthropomorphic robot system": {
+  "label": "Gamified AI educational robot vs general anthropomorphic robot",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified AIER system\tgeneral anthropomorphic robot system and traditional classroom learning": {
+  "label": "Gamified AI educational robot vs general robot or traditional classroom learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified AIER system\ttraditional classroom instruction": {
+  "label": "Gamified AI educational robot vs traditional classroom instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified AIER system\ttraditional classroom learning": {
+  "label": "Gamified AI educational robot vs traditional classroom instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified interactive e-book flipped classroom\ttraditional flipped classroom": {
+  "label": "Gamified interactive e-book flipped classroom vs traditional flipped classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified interactive e-book flipped classroom\ttraditional teaching classroom": {
+  "label": "Gamified interactive e-book flipped classroom vs traditional teaching classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified interactive e-book flipped classroom (GIEFC)\ttraditional flipped classroom (TFC)": {
+  "label": "Gamified interactive e-book flipped classroom vs traditional flipped classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified interactive e-book flipped classroom (GIEFC)\ttraditional teaching classroom (TTC)": {
+  "label": "Gamified interactive e-book flipped classroom vs traditional teaching classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified interactive e-book in a flipped classroom\ttraditional flipped classroom": {
+  "label": "Gamified interactive e-book flipped classroom vs traditional flipped classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified interactive e-book in a flipped classroom\ttraditional teaching classroom": {
+  "label": "Gamified interactive e-book flipped classroom vs traditional teaching classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tinstructional educational games\tclass activities that did not use the game": {
+  "label": "Instructional educational games vs non-game learning activities",
+  "treatment_is_a": true
+ },
+ "gamification\tinstructional educational games\tpre-gamification course learning": {
+  "label": "Instructional educational games vs pre-gamification learning",
+  "treatment_is_a": true
+ },
+ "gamification\tinstructional educational games\ttraditional learning activities": {
+  "label": "Instructional educational games vs traditional learning activities",
+  "treatment_is_a": true
+ },
+ "gamification\tinstructional educational games using Gamilab, Wisc-Online, and Quizizz\ttraditional learning activities without games": {
+  "label": "Instructional educational games vs traditional learning activities",
+  "treatment_is_a": true
+ },
+ "gamification\tposttest experience with MC-Duell\tpretest expectation of enjoying MC-Duell": {
+  "label": "Post-intervention experience vs pre-intervention expectation",
+  "treatment_is_a": true
+ },
+ "gamification\tpuzzle digital educational games\tconventional STEM learning": {
+  "label": "Puzzle digital educational games vs conventional STEM learning",
+  "treatment_is_a": true
+ },
+ "gamification\trole-playing digital educational games\tconventional STEM learning": {
+  "label": "Role-playing digital educational games vs conventional STEM learning",
+  "treatment_is_a": true
+ },
+ "gamification\tstrategy digital educational games\tconventional STEM learning": {
+  "label": "Strategy digital educational games vs conventional STEM learning",
+  "treatment_is_a": true
+ },
+ "gamification\tteam-based instructional games using Gamilab, Wisc-Online, and Quizizz\ttraditional learning activities without games": {
+  "label": "Team-based instructional games vs traditional learning activities",
+  "treatment_is_a": true
+ },
+ "gamification\tteam-based instructional games using case-scenario questions\ttraditional learning activities without games": {
+  "label": "Team-based instructional games vs traditional learning activities",
+  "treatment_is_a": true
+ },
+ "gamification\ttraditional flipped classroom (TFC)\ttraditional teaching classroom (TTC)": {
+  "label": "Traditional flipped classroom vs traditional teaching classroom",
+  "treatment_is_a": false
+ },
+ "gamification\ttraditional teaching classroom (TTC)\ttraditional flipped classroom (TFC)": {
+  "label": "Traditional flipped classroom vs traditional teaching classroom",
+  "treatment_is_a": false
+ },
+ "media-design\tdialogic picture-book reading\tsimple-text picture-book reading": {
+  "label": "dialogic picture-book reading vs simple-text picture-book reading",
+  "treatment_is_a": true
+ },
+ "media-design\tpicture book depicting a protagonist using distraction while waiting\tunrelated picture book": {
+  "label": "distraction-strategy picture book vs unrelated picture book",
+  "treatment_is_a": true
  }
 }

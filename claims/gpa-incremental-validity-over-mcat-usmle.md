@@ -54,3 +54,4 @@ Regression analysis across 89 institutions testing GPA's contribution beyond MCA
 - [Cumulative GPA, USMLE Step 1, USMLE Step 2 CK and MCAT scores were not predictive of self-directed learning readiness](gpa-usmle-mcat-not-predictive-sdlr.md) — related
 - [MCAT components explain 12.0% of variance in USMLE Step 2 CK scores, where VR is more predictive than PS](mcat-components-regression-step2ck.md) — related
 - [MCAT composite scores correlate positively but fairly weakly with USMLE Step 1 (r=0.39) and Step 2 CK (r=0.31) scores](mcat-composite-correlates-usle-step1-step2ck.md) — related
+- [Step 1 and Step 2 CK predict Step 3 overall score far better than its CCS case simulation component](step-scores-predict-step3-knowledge-not-ccs.md) — related

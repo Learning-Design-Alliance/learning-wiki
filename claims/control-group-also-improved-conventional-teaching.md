@@ -55,3 +55,4 @@ Paired pre-test/post-test comparison of the 15-student control group under conve
 - [Conventional teaching produces a smaller writing score gain than either experimental technique](conventional-teaching-smaller-writing-gain.md) — related
 - Traditional course-book instruction showed no significant pre-to-post achievement change in the control group — reports the opposite
 - Traditional teaching also produced a significant pre-to-post achievement gain in the control group — related
+- [The control group's Business English Writing scores also improved significantly under traditional instruction, but by less than the WPP group](control-group-smaller-significant-writing-gain.md) — related

@@ -48,3 +48,4 @@ Baseline tests across the three groups (n=553) before the 16-hour intervention: 
 - [Adding concept cartoons to problem based learning produced no additional effect on inquiry learning skill perceptions](concept-cartoons-no-additional-inquiry-perception-effect.md) — related
 - [Neither PBL nor PBL with concept cartoons significantly changed students' levels of relating knowledge with daily life](pbl-no-effect-knowledge-daily-life-relation.md) — related
 - [Problem based learning, with or without concept cartoons, raises sixth graders' inquiry learning skill perceptions more than the standard science programme](pbl-raises-inquiry-skill-perceptions-middle-school.md) — related
+- [Before instruction, the two groups' cognitive structures were nearly identical, dominated by daily-life associations, with about 60% of associations being alternative conceptions](pretest-shared-daily-life-alternative-conceptions.md) — related

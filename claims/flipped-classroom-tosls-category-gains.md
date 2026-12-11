@@ -77,3 +77,4 @@ The same pre-post analysis reports non-significant changes for creating graphs (
 - [Continued practice with graphing and proportional-relationship activities improves students' weak math skills over the semester](math-practice-graphing-improves-over-semester.md) — reports the opposite
 - [No class performed well on the graph-interpretation and data-analysis problem; this was the one problem where inquiry-based students did not do as well](graph-interpretation-weak-across-all-classes.md) — related
 - [Determine accuracy showed the highest inquiry-skill improvement (almost 15%), with larger gains than Design experiment and Transform data to standard forms](determine-accuracy-largest-inquiry-skill-gain.md) — related
+- [CURE duration shows no significant effect on scientific literacy, self-reported learning gains, one-year GPA, or one-year retention](cure-duration-null-learning-outcomes.md) — related

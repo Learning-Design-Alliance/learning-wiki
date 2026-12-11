@@ -46,6 +46,7 @@ The article recommends establishing continuing-education offers for outpatient o
 
 - [Interprofessional co-teaching team pairing expert midwives with an obstetrician-gynecologist for suturing instruction](interprofessional-suturing-coteaching-team.md)
 - [Advocate regular simulation training for the whole delivery team, including senior staff](whole-team-regular-simulation-training.md)
+- [Rotate senior gynecologists through a one-year full-time teaching administrator post](full-time-teaching-administrator-post.md)
 
 ## Examples
 -

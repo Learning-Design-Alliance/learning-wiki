@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 158 claims (106 show a difference, 31 mixed, 21 no difference) · 96 studies (42 causal, 28 associational, 13 review, 8 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 24 of 96 report an effect size · 156 claims rest on one study
+> **Evidence** · 159 claims (107 show a difference, 31 mixed, 21 no difference) · 97 studies (43 causal, 28 associational, 13 review, 8 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 24 of 97 report an effect size · 157 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -203,6 +203,7 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [ER-Lab training with Bee-Bot improves visuospatial working memory (Matrix Path) in 5- and 6-year-olds compared to waitlist control](../claims/er-lab-improves-visuospatial-working-memory-matrix-path.md) [+M] — measured as an outcome of the instruction studied
 - [A 12-week coordinative ability training program improves adolescent visuospatial working memory more than general wellness training (Corsi span, large effect)](../claims/coordinative-training-improves-corsi-span-adolescents.md) [+M] — measured as an outcome of the instruction studied
 - [Coordinative ability training shows no significant benefit for motion spatial planning (Slalom Bask Test) relative to control](../claims/coordinative-training-null-slalom-spatial-planning.md) [-M] — measured as an outcome of the instruction studied
+- [Both embodied and non-embodied spatial training improved trained spatial skills compared to active control](../claims/spatial-training-near-transfer-both-modalities.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

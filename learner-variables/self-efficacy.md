@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 410 claims (313 show a difference, 57 mixed, 40 no difference) · 323 studies (108 causal, 103 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 67 of 323 report an effect size · 405 claims rest on one study
+> **Evidence** · 414 claims (317 show a difference, 57 mixed, 40 no difference) · 324 studies (108 causal, 104 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 68 of 324 report an effect size · 409 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -459,6 +459,10 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [A three-way interaction of disability type, teaching self-efficacy, and student/trainee status shapes perceived self-efficacy in inclusive education](../claims/three-way-interaction-disability-self-efficacy-status.md) [~W] — an instructional effect differs with it
 - [Item-level post-test results show significant intervention-group advantages on specific knowledge, confidence, and ability items in all three learning areas](../claims/whatsapp-item-level-significant-improvements.md) [+M] — measured as an outcome of the instruction studied
 - [Student and trainee teachers with high teaching self-efficacy report more perceived self-efficacy in and more positive attitudes toward inclusive education than those with low teaching self-efficacy](../claims/teaching-self-efficacy-main-effect-inclusive-attitudes.md) [+M] — learners who differ on it differ in outcomes
+- [Academic self-efficacy positively predicts learning engagement in a blended flipped research-methods course](../claims/academic-self-efficacy-positively-predicts-learning-engagement-blended-flipped.md) [+M] — learners who differ on it differ in outcomes
+- [Cognitive load negatively predicts enhancement of academic self-confidence in a blended flipped course](../claims/cognitive-load-negatively-predicts-academic-self-confidence-blended.md) [+M] — measured as an outcome of the instruction studied
+- [Learning engagement positively predicts enhancement of academic self-confidence in a blended flipped course](../claims/learning-engagement-positively-predicts-academic-self-confidence-blended.md) [+M] — measured as an outcome of the instruction studied
+- [Teacher-implemented SRL intervention increased fourth-graders' perceived competence relative to the comparison group](../claims/srl-intervention-increased-perceived-competence.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

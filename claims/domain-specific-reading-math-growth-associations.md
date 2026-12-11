@@ -48,3 +48,4 @@ Post-hoc multivariate latent-growth-curve models relating reading and math skill
 ## Related Claims
 - [No clear pattern of cumulative, compensatory, or stable development emerged for either reading-related or math skills in this sample](no-clear-developmental-pattern-reading-math.md) — related
 - [Initial levels and growth in numerical relational skills contribute to counting skill development, suggesting NRS may precede CS](nrs-contributes-to-cs-development.md) — related
+- [Correlations between different reading and mathematics competencies are generally smaller than within-domain correlations](cross-domain-reading-math-correlations-smaller-than-within-domain.md) — possibly the same claim (merge candidate)

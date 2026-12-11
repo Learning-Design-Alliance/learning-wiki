@@ -45,6 +45,10 @@ A lesson/programme-level design in which learners follow a progressive strength-
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](../claims/koku-high-usability-acceptability.md) [+W]
 - [KOKU improves lower-limb function, concerns about falling and health-related quality of life, but not mood, physical activity, fatigue or fall rate](../claims/koku-secondary-outcomes-mixed.md) [+M]
 
+## Related Designs
+
+- [Self-paced sequential mobile learning with mandatory theme progression](self-paced-sequential-vr-app-learning.md)
+
 ## Related Patterns
 - 
 

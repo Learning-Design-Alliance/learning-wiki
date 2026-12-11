@@ -54,3 +54,4 @@ Three-way comparison of satisfaction ratings (0–10) across online breakout roo
 - [Virtual surgical skills teaching significantly improved students' perceptions of supervision, view of demonstrations and interaction with instructors](virtual-skills-teaching-improved-perceptions.md) — related
 - [Blocked weekly didactic formats show higher learner satisfaction, improved attendance, and fewer interruptions than shorter daily formats, but no objective outcome differences](blocked-weekly-didactics-satisfaction-attendance.md) — related
 - [Students whose performance improved or stayed unchanged reported significantly higher satisfaction with blended learning methods and tutor support than those whose performance worsened](mwu-satisfaction-performance-groups.md) — related
+- [E-learning was largely equivalent to face-to-face teaching in OT education, though one workshop study favored face-to-face for satisfaction](e-learning-ot-equivalent-f2f-outcomes.md) — related

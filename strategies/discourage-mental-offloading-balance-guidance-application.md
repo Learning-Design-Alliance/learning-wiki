@@ -52,6 +52,7 @@ Under Scaffold Creativity, the framework recommends encouraging creativity throu
 - [Phase-specific adaptivity: strong AI guidance during critical procedural phases and lighter guidance during open-ended exploration](phase-specific-adaptivity-strategy.md)
 - [Balance AI assistance with human tutoring to optimize learning outcomes](balance-ai-assistance-human-tutoring.md)
 - [Balance guidance and self-generation demands in inquiry learning at a mid-level of assistance](mid-level-assistance-inquiry-balance.md)
+- [Integrate generative AI platforms into writing instruction while leaving space for human creativity](genai-balance-assistance-human-creativity-strategy.md)
 
 ## Examples
 -

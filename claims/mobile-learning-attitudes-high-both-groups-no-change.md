@@ -49,3 +49,4 @@ Attitude Scale Toward Mobile Learning (45 items, four factors, Cronbach's alpha 
 - Intervention and control groups did not differ significantly in attitudes towards statistics at pre-test — related
 - [Attitudes towards the teacher did not change notably in either group during the semester](teacher-attitude-no-change.md) — related
 - The MobiLAP intervention produced no significant interactions on attitudes toward learning science and technology or toward mobile learning — related
+- [Control groups taught with traditional instruction showed no statistically significant change in beliefs about physics and learning physics in either country](stem-pjbl-control-no-belief-change.md) — related

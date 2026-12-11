@@ -49,3 +49,4 @@ Interview theme on perceived risks. A GP worried a trainee with a student for a 
 - [Workload and availability of protected teaching time, students, teachers and patients shape entrustment of student supervision in general practice](context-factors-workload-and-protected-teaching-time.md) — related
 - [GPs' wish for support and their own positive experience with near-peer teaching influence decisions to delegate student supervision](gp-wish-for-support-and-near-peer-experience.md) — related
 - [Entrustment of student supervision to GP trainees is influenced by factors related to the trainee, the GP, their relationship, the teaching task, the context, and perceived risks](teaching-entrustment-factor-categories-gp-practice.md) — a broader claim this one bears on
+- [Autonomy or entrustment is the most frequently mentioned counterbalancing concept to micromanagement in clinical supervision](mm-autonomy-entrustment-most-cited-counterbalance.md) — related

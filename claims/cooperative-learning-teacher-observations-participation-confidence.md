@@ -53,3 +53,4 @@ Qualitative teacher observation reported after teaching both groups during the 4
 - [The authors report that using the didactic sequences fostered student protagonism, with visible growth in students' confidence and ability to lead interventions](student-protagonism-didactic-sequences.md) — related
 - [High-GPA elementary students cooperate more strategically, sending more cooperation to friends than low-GPA students](high-gpa-strategic-cooperation.md) — related
 - [Providing constructive feedback and role-playing opportunities is reported to have a significant and positive impact on students' confidence and self-esteem](feedback-role-playing-confidence-self-esteem.md) — related
+- [The authors report that role-play helped learners develop self-confidence, decision-making, and persistence during dialogue sessions](role-play-observed-self-confidence-decision-persistence.md) — related

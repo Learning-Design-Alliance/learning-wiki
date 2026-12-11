@@ -62,6 +62,7 @@ The authors' six-step recommendation set for teachers or administrators wishing 
 - [Implement learn-before-lecture incrementally, starting with difficult topics, using the easiest format, and not reteaching in class](incremental-lbl-implementation-strategy.md)
 - [Assign effective, guidance-rich science simulations as unsupervised home activities to free class time and widen access](assign-simulations-as-home-homework.md)
 - [Prepare flipped classroom implementation through teacher training, orientation, monitoring, and short video lessons](fc-implementation-preparation-strategy.md)
+- [Evaluate students' technology knowledge and provide training before implementing blog-based instruction](assess-tech-knowledge-train-before-blog-instruction.md)
 
 ## Examples
 -

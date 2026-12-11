@@ -49,3 +49,4 @@ Pretest and post-test of intervention group	Dependent t test	< 0.001	20.8	Signif
 - [Medical students who played the Diabe-teach board game scored higher on an immediate diabetes post-test than students in a self-study control group](diabe-teach-posttest-outperformed-self-study.md) — related
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
 - [Both flipped and traditional patient safety training significantly improved self-reported competency within groups](both-groups-prepost-competency-improvement.md) — related
+- [Both the gamified and control groups improved attention significantly from pretest to post-test, with no significant between-group difference](amonglish-attention-prepost-improvement-both-groups.md) — a narrower finding that bears on this claim

@@ -67,3 +67,4 @@ The authors' discussion of the multivariable logistic regression (Table 5) repor
 - [Concurrent sleep problems at age 11–13 do not increase the risk of poor academic performance after controlling for mental health problems](concurrent-dims-no-adjusted-risk.md) — related
 - [Skipping breakfast is associated with low academic performance in univariate analysis but not after adjustment for other lifestyle factors](breakfast-skipping-null-after-adjustment-academic-performance.md) — related
 - [Education level shows mixed associations with ECMO nursing activities, significant univariately but not in multivariable models](education-univariate-not-multivariable-ecmo-activities.md) — related
+- [The Stop and Play intervention did not significantly reduce the presence of screen devices in the child's bedroom](stop-and-play-no-bedroom-device-reduction.md) — related

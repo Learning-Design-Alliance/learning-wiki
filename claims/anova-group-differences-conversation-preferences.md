@@ -54,3 +54,4 @@ One-way ANOVA across the three preference groups (N = 2023) preceded the SEM as 
 - [US and HK adolescents differ in conversation-topic preferences: HK adolescents more often prefer instrumental help-seeking and self-disclosure, while US adolescents more often report nothing to say to chatbots](chatbot-topic-preference-regional-differences.md) — related
 - [Victim group children score higher than bullies on the SDQ prosocial behavior subscale](victims-higher-prosocial-behavior-than-bullies.md)
 - [Emotion regulation difficulties are reliably associated with maladaptive trajectories including non-suicidal self-injury, aggression, bullying, and social withdrawal in at-risk adolescents](er-difficulties-maladaptive-trajectories-at-risk-adolescents.md) — related
+- [Growth mindset related to less maladaptive and humor coping and more acceptance coping, but not to active coping](growth-mindset-coping-style-correlations.md) — related

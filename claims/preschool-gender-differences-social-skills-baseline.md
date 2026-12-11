@@ -52,3 +52,4 @@ Mann-Whitney U analysis of initial PKBS-2 teacher ratings for 14 girls and 26 bo
 - [Bullied preadolescent children show greater behavioral problems across CBCL domains than non-bullied peers](bullying-associated-with-greater-behavioral-problems.md) — related
 - [Among girls, elevated low-frequency thresholds are associated with higher self-reported attention problem scores on the YSR](girls-lpta-higher-ysr-attention-problems.md) — related
 - [Bullied boys show greater behavioral problems than bullied girls in withdrawn/depressed, social, thought, and aggression domains](bullied-boys-greater-behavioral-problems-than-bullied-girls.md) — related
+- [No significant gender differences appeared in students' initial perceptions of history teaching effectiveness and transfer](no-gender-differences-initial-perception.md) — related

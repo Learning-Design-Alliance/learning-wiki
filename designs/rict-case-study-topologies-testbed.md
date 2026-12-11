@@ -42,6 +42,7 @@ The RICT case is an on-campus pre-service teacher-training course, "Educational 
 ## Related Designs
 
 - [Two-hour station-based microintervention workshop with Scratch, Makey Makey, and micro:bit–Maqueen including an introductory machine-learning component](two-hour-station-workshop-scratch-makeymakey-microbit.md)
+- [Service-learning project on digital music competences in secondary music education](sl-music-ict-secondary-school-project.md)
 
 ## Examples
 -

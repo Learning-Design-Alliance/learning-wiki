@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 101 claims (75 for, 21 mixed, 5 against) · 65 studies (42 causal, 8 review, 7 quant-synthesis, 5 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 19 of 65 report an effect size · 100 claims rest on one study
+> **Evidence** · 105 claims (79 for, 21 mixed, 5 against) · 67 studies (44 causal, 8 review, 7 quant-synthesis, 5 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 19 of 67 report an effect size · 104 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -130,6 +130,10 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Students' self-rated fear of being injured by movement (kinesiophobia) decreased from pre-test to post-test after using the gamified web platform in a single-group pre-post study (d = 0.6)](../claims/gamified-platform-reduces-kinesiophobia.md) [+M] — attached 2026-12-11 from Valenzuela-Pascual F et al. (2022), which proposed "Gamified web platform for pain neurophysiology with notes, videos, clinical cases and quizzes".
 - [Gamified cooperative learning produced statistically significant improvement over directive teaching on all study variables (the nine classroom flow factors), with big effect sizes](../claims/gamification-improves-classroom-flow-znts.md) [+W] — attached 2026-12-11 from Ana Manzano-León et al. (2023), which proposed "The Legends of Elendor: a narrative gamification program for Spanish language and social sciences"; tests this page's relationship.
 - [Gamification improved academic achievement in the Spanish language more than directive teaching, with a large effect size](../claims/gamification-improves-spanish-academic-achievement-znts.md) [+W] — attached 2026-12-11 from Ana Manzano-León et al. (2023), which proposed "The Legends of Elendor: a narrative gamification program for Spanish language and social sciences".
+- [The Among us-based gamification group obtained significantly better post-test linguistic competence means than the transmission-model control group](../claims/amonglish-gamification-linguistic-competence-posttest.md) [+W] — attached 2026-12-11 from Casanova-Mata (2023), which proposed "Amonglish us: an eight-session Among us-based gamified English intervention programme".
+- [The gamified group's motivation increased significantly from pretest to post-test while the control group's did not](../claims/amonglish-motivation-significant-increase-experimental.md) [+W] — attached 2026-12-11 from Casanova-Mata (2023), which proposed "Amonglish us: an eight-session Among us-based gamified English intervention programme"; tests this page's relationship.
+- [The gamified AIER group scored significantly higher learning achievement than the traditional instruction group in a laboratory safety course](../claims/gaier-higher-achievement-lab-safety.md) [+M] — attached 2026-12-11 from Qi-Fan Yang et al. (2023), which proposed "Gamified AIER system for laboratory safety learning".
+- [Only the gamified AIER group exhibited significant competition, feedback-checking, and emotional behavior sequences during learning](../claims/gaier-unique-competition-feedback-emotion-behaviors.md) [+W] — attached 2026-12-11 from Qi-Fan Yang et al. (2023), which proposed "Gamified AIER system for laboratory safety learning".
 
 ## Examples
 

@@ -50,3 +50,4 @@ Posttest of the conceptual understanding test in a quasi-experimental pretest-po
 - [Interviews show constructivist-taught students explained path difference and fringe formation, while control students retained path-difference misconceptions](interview-path-difference-understanding-difference.md) — related
 - Individual development charts show all experimental students improved their ideas, compared with 47.62% of control students — related
 - [Triple-slit simulation tasks made students reconsider the interference conditions because the two-slit minimization condition fails for three slits](triple-slit-minimization-condition-fails.md) — related
+- [At posttest, alternative conceptions comprised 18.5% of experimental-group associations versus 38.7% in the control group](stem-approach-reduced-alternative-conceptions-posttest.md) — related

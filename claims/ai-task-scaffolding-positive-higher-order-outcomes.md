@@ -63,3 +63,4 @@ Structural equation modeling of survey data from 533 Ghanaian university student
 - [All metacognitive strategy factors and critical thinking subfactors were significantly and positively correlated with each other and with academic writing](metacognition-critical-thinking-writing-correlations.md) — related
 - [Self-efficacy directly predicts critical thinking among university students](self-efficacy-predicts-critical-thinking.md) — related
 - [Academic motivation positively predicts metacognitive strategies and critical thinking, which positively predict academic performance](motivation-predicts-strategies-thinking-which-predict-performance.md) — related
+- [SEM showed significant positive interrelationships among the five cognitive skills, including a positive effect of creativity on problem-solving](sem-paths-among-cognitive-skills-pbl.md) — related

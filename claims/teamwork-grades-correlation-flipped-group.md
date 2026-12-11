@@ -50,3 +50,4 @@ Pearson correlations in the experimental group before the experiment (Table 4); 
 - [The only significant canonical correlation between hard and soft skills occurred in the semi-traditional group after the experiment](significant-cca-control-after.md) — related
 - [Self-efficacy correlated with grades in the semi-traditional group before and after the experiment, though canonical correlations were not significant](self-efficacy-grades-control-group.md) — related
 - [In the flipped group after the experiment, perception of learning correlated with final survey scores and final grades](perception-learning-grades-flipped-after.md) — related
+- [Usual performance correlated with final exam scores in the flipped classroom but not in the traditional teaching group](fc-online-final-exam-correlation-physiology.md) — related

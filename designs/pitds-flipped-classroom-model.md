@@ -44,7 +44,8 @@ The P-I-T-D-S model is a five-step extended flipped classroom framework for dent
 - [Pitds Flipped Higher Satisfaction](../claims/pitds-flipped-higher-satisfaction.md) [+M]
 
 ## Related Designs
-- 
+
+- [O-PIRTATD/S: an extended flipped-classroom model adding transfer and discussion stages](o-pirtatd-s-extended-flipped-classroom-model.md)
 
 ## Examples
 -

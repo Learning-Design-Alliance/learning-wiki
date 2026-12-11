@@ -1,0 +1,51 @@
+---
+type: design
+id: tgfu-se-basketball-curricular-plan
+title: TGfU-SE 10-week basketball curricular plan with pre-season, season and post-season phases
+description: "A 10-week basketball curricular plan for junior high PE: \"The curricular unit of the current study was basketball for 10 weeks with 20 PE lessons.\" The control TGfU plan paired tactical-awareness and skill goals with..."
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-11
+sources:
+  - id: pan-y-h-2023
+    resource: "https://doi.org/10.3389/fpsyg.2023.1165064"
+    title: "Pan Y-H, Huang C-H and Hsu W-T (2023) A comparison of the learning effects between TGfU-SE and TGfU on learning motivation, sport enjoyment, responsibility, and game performance in physical education. Front. Psychol. 14:1165064. https://doi.org/10.3389/fpsyg.2023.1165064"
+    author: Pan Y-H, Huang C-H and Hsu W-T
+---
+
+# TGfU-SE 10-week basketball curricular plan with pre-season, season and post-season phases
+
+> **Design** · [All designs](index.md)
+> **Evidence** · no claims cited
+
+## Description
+A 10-week basketball curricular plan for junior high PE: "The curricular unit of the current study was basketball for 10 weeks with 20 PE lessons." The control TGfU plan paired tactical-awareness and skill goals with modified games, tactical discussions and random competition each lesson, while the experimental plan added the six SE features across pre-season, season and post-season phases.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Curricular plans must be checked for fit with the characteristics of the TGfU and TGfU-SE models, as done in this study by two sport pedagogy scholars and five physical educators with teaching experience in TGfU and SE
+#### Constraints
+- Implemented and tested only as a 10-week, 20-lesson basketball unit in Taiwanese junior high school PE
+
+### Target Learners
+- junior high school physical education students
+
+### Learning Goals
+- basketball tactical understanding and decision-making
+- basketball skill execution
+- team cooperation
+
+### Claims
+- 
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- Pan Y-H, Huang C-H and Hsu W-T (2023) A comparison of the learning effects between TGfU-SE and TGfU on learning motivation, sport enjoyment, responsibility, and game performance in physical education. Front. Psychol. 14:1165064. https://doi.org/10.3389/fpsyg.2023.1165064

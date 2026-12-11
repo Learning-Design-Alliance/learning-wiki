@@ -77,3 +77,4 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related
 - [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related
 - [The experimental group's post-test mean (6.41) exceeded its pre-test mean (2.28), while the control group moved only from 2.22 to 3.47](dst-flipped-posttest-mean-gain-descriptive.md) — related
+- [Both the experimental and control groups improved significantly from pretest to posttest on total course average](course-prepost-gains-both-groups-ppe.md) — related

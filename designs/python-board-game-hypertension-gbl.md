@@ -43,6 +43,7 @@ The GBL intervention was a board game format consisting of multiple-choice pract
 ## Related Designs
 
 - [PsychCare Quest: a purpose-designed 72-square spiral board game for psychiatric nursing internships](psychcare-quest-board-game.md)
+- [Three purpose-built board games for problem-solving competency: Control Wave, Yes/No Organ, and P.W. Mastery](three-board-games-problem-solving-stem.md)
 
 ## Examples
 -

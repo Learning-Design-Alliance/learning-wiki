@@ -51,3 +51,4 @@ Repeated-measures MANOVA in a quasi-experimental pretest-posttest study of 90 ex
 - [The teacher-implemented SRL narrative intervention increases all four dimensions of classroom engagement (behavioral, emotional, cognitive, agentic) with small-to-medium effects](srl-intervention-increases-four-engagement-dimensions.md) — related
 - [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related
 - [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
+- [Teacher-implemented SRL intervention increased fourth-graders' perceived competence relative to the comparison group](srl-intervention-increased-perceived-competence.md) — possibly the same claim (merge candidate)

@@ -68,3 +68,4 @@ Moodle Activity completion reports for the 22/23 cohort comparing newly introduc
 - [Lay health care workers report high engagement with and satisfaction toward blended digital training in low-resource settings](digital-training-high-engagement-satisfaction.md) — related
 - [Attendance at case study tutorial sessions increased by 20% in 2022/23 compared with 2021/22](tutorial-attendance-increase-2223.md) — related
 - [Choice-based problem-solving attendance shows no considerable effect on overall student performance compared to mandatory attendance](choice-based-attendance-no-performance-effect.md) — related
+- [Engagement with online home-kit pipetting resources was low relative to other formative VLE activities in the 2020–2021 first-year cohort](low-vle-engagement-pipetting-resources.md) — related

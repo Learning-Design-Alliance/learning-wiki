@@ -68,6 +68,8 @@ The article's concluding recommendation is that one-time training is insufficien
 - [Implement blended simulation and e-learning through faculty development, infrastructure investment, and CBME alignment](blended-simulation-elearning-implementation-strategy.md)
 - [Establish a dedicated medical education centre to sustain faculty development gains and combine workplace-based with conventional assessment](dedicated-medical-education-centre-strategy.md)
 - [Integrate IPV communication training transversally and as an ongoing initiative rather than a single session](ongoing-transversal-ipv-curriculum-integration.md)
+- [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
+- [Professional development programs focused on digital collaboration and assessment methodologies](pd-programs-digital-collaboration-and-assessment.md)
 
 ## Examples
 -

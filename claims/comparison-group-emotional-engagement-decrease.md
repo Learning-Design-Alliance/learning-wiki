@@ -3,6 +3,7 @@ type: claim
 title: Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest
 description: Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest
 id: comparison-group-emotional-engagement-decrease
+aliases: [comparison-group-emotional-engagement-decreased]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -27,7 +28,10 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q3 i?` Students in the comparison group, who received usual fourth-grade instruction, significantly decreased in reported emotional engagement over the school period, while the experimental group increased. [→ Cunha 2023](#cunha-2023)
+
+`q3 i?` Comparison-group students' reported emotional engagement decreased significantly from pretest to posttest; no effect size was printed for this contrast. [→ Cunha J 2023](#cunha-2023)
 
 ## Evidence
 
@@ -41,10 +45,24 @@ Pairwise comparisons following the repeated-measures MANOVA in the quasi-experim
 
 > "The comparison group revealed a statistically significant decrease in the reported emotional engagement from pretest to posttest (see Figure 1B)."
 
+<!-- merged 2026-12-11 from comparison-group-emotional-engagement-decreased: that page's entry for this study, which differed from the one above, kept verbatim.
+### Cunha J 2023
+
+Cunha J, Martins J, Peseta R and Rosário P. (2023). A self-regulation intervention conducted by class teachers: impact on elementary students' basic psychological needs and classroom engagement. Front. Psychol. 14:1220536. https://doi.org/10.3389/fpsyg.2023.1220536
+
+`q3 · i?`
+
+Pairwise comparisons within the repeated-measures MANOVA of 90 experimental and 91 comparison students showed that "the comparison group revealed a statistically significant decrease in the reported emotional engagement" over the intervention period; no effect size was printed for this contrast.
+
+> "The comparison group revealed a statistically significant decrease in the reported emotional engagement from pretest to posttest (see Figure 1B)."
+-->
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
 - [Attitude change from pretest to posttest was not significant in the manipulatives group, while the traditional-instruction group's attitudes decreased significantly](attitude-change-nonsignificant-experiment-decrease-control.md) — related
 - [The comparison group showed a statistically significant decrease in reading rate from pretest to posttest](comparison-group-significant-rate-decrease.md) — related

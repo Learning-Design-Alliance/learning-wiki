@@ -51,3 +51,4 @@ Psychometric reliability analysis comparing pretest responses of the two first-y
 - [BEDCI scores discriminated between student cohorts, but third-year laboratory students scored unexpectedly low](bedci-cohort-discrimination-third-year-low.md) — related
 - [Generative students' per-question scores correlate highly with real students' (Pearson's r=0.72), while random students' scores do not (r=-0.16)](generative-students-real-response-correlation.md) — related
 - [Pretest scores contributed little to posttest scores under narrative feedback (r about 0.11) but were highly correlated under the e-learning module (r = 0.56)](pretest-contribution-varies-by-treatment.md) — related
+- [The UNASAM pretest–posttest survey showed excellent alternate-form reliability (r = 0.824789581) and a non-normal score distribution (K-S P = 0.003)](unasam-survey-reliability-nonnormal-distribution.md) — related

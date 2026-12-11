@@ -56,3 +56,4 @@ Qualitative single case study of one mentor-mentee dyad over a four-week first p
 - [In the Ethiopian TDT study, novice teachers performed as well as facilitators in designing communicative English lessons](ethiopia-novice-teachers-performed-as-facilitators.md) — related
 - [Findings suggest VR-mediated mentoring with 360VR supports newly qualified teachers' noticing, classroom management competencies and self-efficacy](abc-vr-mentoring-supports-teacher-noticing-self-efficacy.md) — related
 - [Few interns had a formal university VR curriculum, and informal sources dominated VR learning; learned tests and maneuvers differed by phase](vr-learning-sources-and-learned-tests.md) — related
+- [The English classroom teacher doubted fitting the phonics instruction into the regular timetable without pre-arrangement and training](teacher-doubts-timetable-fit-training.md) — related

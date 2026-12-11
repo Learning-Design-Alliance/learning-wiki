@@ -42,7 +42,8 @@ The article describes an introductory physics course for life sciences built aro
 - [Ipls General Quantitative Skills Gain](../claims/ipls-general-quantitative-skills-gain.md) [+M]
 
 ## Related Designs
-- 
+
+- [Preparation for Future Learning (PFL) as the transfer framework underlying the Swarthmore IPLS course](pfl-transfer-framework-ipls-swarthmore.md)
 
 ## Examples
 -

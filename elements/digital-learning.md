@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 81 claims (45 for, 32 mixed, 4 against) · 65 studies (31 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 7 of 65 report an effect size · 80 claims rest on one study
+> **Evidence** · 83 claims (46 for, 33 mixed, 4 against) · 66 studies (32 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 8 of 66 report an effect size · 82 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -120,6 +120,8 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [Blended learning produced higher overall post-test paragraph writing scores than traditional instruction among Saudi EFL students](../claims/blended-learning-higher-paragraph-writing-posttest.md) [+W] — attached 2026-12-04 from Omar Obaid Alrouji (2020), which proposed "Blended learning paragraph-writing intervention at Shaqra University"; tests this page's relationship.
 - [Students using digital learning material scored significantly higher on social skills than students using printed-out textbooks in social studies learning](../claims/digital-learning-material-higher-social-skills-sig-028.md) [+W] — attached 2026-12-06 from Sariyatun et al. (2021), which proposed "Internet-connected digital learning material Social Studies Learning with Scientific-Thematic Approach".
 - [CALL- and MALL-based instruction yielded significantly higher posttest motivation than face-to-face instruction](../claims/call-mall-outperformed-ftf-motivation.md) [+W] — attached 2026-12-10 from Dong L et al. (2022), which proposed "Skype-based CALL and WhatsApp-based MALL instruction for Iranian EFL learners"; tests this page's relationship.
+- [A five-week video-mediated Telegram self-study program produced a statistically significant but low-level improvement in EFL students' total critical thinking test score (effect size 0.47)](../claims/cctst-total-score-low-effect-gain.md) [+W] — attached 2026-12-11 from Algouzi S et al. (2023), which proposed "Video-mediated self-study program delivered through Telegram".
+- [Participants' induction and evaluation scores did not change from pre-test to post-test in one group after the video-mediated Telegram program](../claims/no-posttest-gains-induction-evaluation.md) [~W] — attached 2026-12-11 from Algouzi S et al. (2023), which proposed "Video-mediated self-study program delivered through Telegram".
 
 ## Related Elements
 

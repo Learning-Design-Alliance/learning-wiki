@@ -46,3 +46,7 @@ Posttest ANCOVA in a randomized pretest–posttest trial comparing a SEM-based i
 - [Sem No Gains Cognitive Reappraisal Normative Adjustment](sem-no-gains-cognitive-reappraisal-normative-adjustment.md)
 - [A sport education model physical education programme significantly reduced adolescents' negative affect, with a medium effect size](sport-education-programme-reduced-negative-affect.md) — related
 - [First Step Next significantly improves pro-social behavior in at-risk preschoolers, with Hedges' g effect sizes from .34 to .91](fsn-prosocial-gains-preschool-rct.md) — related
+- [The sport education model produced higher adjusted health promotion scores than direct instruction in university badminton students](cl-sport-education-health-promotion-gain.md) — related
+- [The sport education model produced higher adjusted interpersonal interaction scores than direct instruction in university badminton students](cl-sport-education-interpersonal-interaction-gain.md) — related
+- [The sport education model produced higher adjusted life satisfaction scores than direct instruction in university badminton students](cl-sport-education-life-satisfaction-gain.md) — related
+- [The sport education model produced higher adjusted overall healthy lifestyle scores than direct instruction in university badminton students](cl-sport-education-overall-healthy-lifestyle-ancova.md) — related

@@ -26,7 +26,8 @@ A five-level rubric developed by Buck et al. for assessing the degree of student
 - [Rubric-guided revisions measurably shifted the inquiry-level composition of the three targeted laboratory classes toward higher levels](../claims/rubric-guided-revision-shifts-inquiry-proportions.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [EnTPACK rubric](entpack-rubric.md)
 
 ## Key Sources
 - Grissom, A. N., Czajka, C. D., and McConnell, D. A. (2015). Revisions of Physical Geology Laboratory Courses to Increase the Level of Inquiry: Implications for Teaching and Learning. Journal of Geoscience Education 63, 285–296. https://doi.org/10.5408/14-050.1

@@ -48,6 +48,7 @@ This strategy pairs a learning cycle with a textbook whose embedded activities m
 ## Related Strategies
 
 - [Assign a language function to each 5E phase (describe, compare and contrast, classify, classify with justification) and align language objectives with science objectives](language-function-per-5e-phase.md)
+- [Implement A-5E-STEM by pairing hands-on 5E phases with evidence-based argumentation in each phase](a5e-stem-classroom-implementation-two-factors.md)
 
 ## Examples
 -

@@ -51,3 +51,5 @@ One-way between-groups ANOVA compared post-test scores of 86 Iranian university 
 - [The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary](df-outperform-paper-flashcards-word-lists.md) — related
 - [Before treatment, the three groups did not differ significantly in receptive knowledge of the 361 target academic words](pretest-equivalence-three-vocabulary-groups.md) — related
 - [Over the semester, the digital flashcard group learned around 126 more items, reaching around 68% mastery (35% improvement) of the 361 target words](df-semester-68-percent-mastery-gains.md) — related
+- [University students learning academic vocabulary with Quizlet digital flashcards outperformed wordlist learners on the academic vocabulary post-test](quizlet-flashcards-outperform-wordlists-academic-vocabulary-posttest.md) — related
+- [Both flashcard and wordlist groups significantly improved academic vocabulary knowledge from pre-test to post-test](both-groups-academic-vocabulary-gains-semester.md) — related

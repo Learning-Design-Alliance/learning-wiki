@@ -52,3 +52,4 @@ Intention-to-treat analysis of the cluster randomized trial (Table 2, adjusted m
 - [Students' Scrum knowledge scores rose significantly from pre-test to post-test, with a large effect size, after playing the ScrumVR virtual reality serious game](vr-serious-game-large-gain-scrum.md) — related
 - [Nursing students using the BAM serious game achieved higher burn-assessment skill scores than students receiving feedback lectures](bam-game-higher-burn-assessment-skills.md) — related
 - [Both the InsuOnline game and a traditional onsite CME session significantly improved primary care physicians' insulin-prescribing competence immediately after and 3 months after the interventions](insuonline-cme-both-improve-competence.md) — related
+- [The Stop and Play intervention significantly increased mothers' screen time knowledge](stop-and-play-increased-maternal-knowledge.md) — related

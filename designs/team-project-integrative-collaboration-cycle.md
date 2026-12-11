@@ -43,7 +43,8 @@ The article describes an organisational process cycle for learners' integrative 
 - [Creative Action Increased Experimental Groups](../claims/creative-action-increased-experimental-groups.md) [+M]
 
 ## Related Designs
-- 
+
+- [Entrepreneurship Learning Model based on Construction Building Project](entrepreneurship-learning-model-construction-building-project.md)
 
 ## Examples
 -

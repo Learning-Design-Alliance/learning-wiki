@@ -53,3 +53,4 @@ Structured case-analysis assessment scored in 4 domains (0–25 each) by trained
 - [PBL-trained kidney transplantation trainees report higher satisfaction with training than traditionally trained trainees](pbl-higher-trainee-satisfaction-kidney-transplant.md) — related
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related
+- [After S-PBL, all post-test clinical reasoning scores were in the higher range of the achieving level (25 to < 35 points)](spbl-posttests-achieving-level.md) — related

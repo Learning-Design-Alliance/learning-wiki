@@ -51,3 +51,4 @@ Reported in the inner model evaluation for the control class taught with PjBL. T
 - [Hybrid-PjBL does not significantly increase learning motivation relative to conventional instruction, though descriptive trends favor it](hybrid-pjbl-motivation-null.md) — related
 - [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers](hybrid-pjbl-higher-learning-outcomes.md) — related
 - [The SciPreneur skill aspects of critical thinking, problem-solving, communication, collaboration, observation, and creativity could be improved through CEL-BaDiS Up activities](scipreneur-aspects-improved-celbadis.md) — related
+- [Entrepreneurship Learning Model based on Construction Building Project produces significantly better vocational achievement than lecture method](construction-project-model-achievement-beats-lecture.md) — related

@@ -46,3 +46,4 @@ Summary of two separate studies conducted across different educational contexts 
 - [Proactive multimodal feedback significantly increases feedback uptake compared to control](propact-feedback-increases-feedback-uptake.md) — related
 - [Elements of both the nature and the reception of feedback are significantly related to receivers' use of that feedback](feedback-nature-and-reception-related-to-use.md) — a broader claim this one bears on
 - [Students' peer feedback predominantly addressed style issues and text clarification, with three feedback types containing more than half of all comments](style-clarification-dominate-peer-feedback.md) — related
+- [Transformative feedback on planning improved next-day planning in exploratory analyses](transformative-planning-feedback-next-day-planning.md) — related

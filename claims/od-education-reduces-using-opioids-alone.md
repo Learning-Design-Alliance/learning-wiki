@@ -46,3 +46,4 @@ Completer analysis of past-30-day risk behaviors collected at baseline and follo
 
 ## Related Claims
 - [Among completers, overdose-response knowledge gains were sustained at 1- and 3-month follow-ups, and opioid and opioid OD knowledge showed group main effects favoring computer-based delivery](completer-knowledge-sustained-followups.md) — related
+- [Planning measurements increased after teaching but fell back toward transfer, with the group difference confined to the post-teaching phase](sti-r-nmes-gain-not-maintained-at-transfer.md) — related

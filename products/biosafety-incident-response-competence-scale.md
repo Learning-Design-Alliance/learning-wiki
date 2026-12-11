@@ -26,7 +26,8 @@ A 29-item, four-dimension, five-point Likert self-report scale developed by Wu C
 - [The biosafety incident response competence network contains 250 edges with weights ranging from -0.141 to 0.407, including 166 cross-community edges, indicating complex interconnection patterns.](../claims/biosafety-competence-network-edge-structure.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Science learning motivation scale (29 items, four dimensions, teacher-answered)](science-learning-motivation-scale-29-items-four-dimensions-teacher-answered.md)
 
 ## Key Sources
 - Wu Chao, Zha Ning, Zhang Kai, He Shuai, He Jing, Fu Mimi, Zhang Xinyan, Lang Hongjuan. (2025). The relationship between components of the biosafety incident response competence for clinical nursing staff: a network analysis. BMC Psychiatry. https://doi.org/10.1186/s12888-025-07438-3
