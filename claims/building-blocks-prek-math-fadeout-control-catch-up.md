@@ -55,3 +55,4 @@ The review describes a randomized evaluation of the Building Blocks pre-K mathem
 - [In a 28-classroom cluster randomized trial, Building Blocks raised end-of-intervention REMA scores with an effect size of 1.07 (improvement index +36)](building-blocks-clements-2008-large-effect.md) — related
 - [During the treatment period, the TRIAD Follow-Through group outperformed both control and pre-K-only groups by end of first grade, while the pre-K-only group no longer differed from control](triad-follow-through-value-added-end-of-first-grade.md) — related
 - [Perry Preschool's IQ impact faded from .75 sd to an insignificant .08 sd by age 8, while the Abecedarian Project's IQ impacts persisted well beyond age 8](perry-iq-fadeout-abecedarian-persistence.md) — related
+- [Early math intervention effects fadeout substantially, with 45% to 79% of original impacts decaying in the first year after end of treatment](early-math-intervention-fadeout-45-79-percent.md) — related

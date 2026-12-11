@@ -84,3 +84,4 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [Simulator access produced no difference in students' self-assessed ACLS knowledge after the Mega Code](simulator-access-no-knowledge-self-assessment-difference.md) — related
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
+- [Both constructivist and teacher-centered groups improved significantly from pre-test to post-test, with a larger mean gain under the constructivist approach](both-groups-significant-gains-critical-reading.md) — related

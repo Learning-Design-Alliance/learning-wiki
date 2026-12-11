@@ -52,3 +52,4 @@ Statewide survey capacity-building items comparing 2014 and 2015 teacher respons
 - [Educators who participated in TPE-related training agree more with positive statements about TPE than those without training or information](tpe-training-linked-to-more-positive-educator-perceptions.md) — related
 - [Educators' positive perceptions of Maryland's TPE system increased year by year from 2013 to 2016 on every measure tracked](maryland-tpe-four-year-perception-gains.md) — related
 - [Educators report insufficient SLO training and scarce SLO quality rating rubrics as key implementation challenges](slo-implementation-challenges-training-and-quality-rubrics.md) — related
+- [The combination of multiple approaches, assessed as a comprehensive 3-year support program, was rated positively on process and outcome indicators](combined-three-year-program-rated-positive.md) — related

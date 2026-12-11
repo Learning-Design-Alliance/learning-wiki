@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 84 claims (47 for, 33 mixed, 4 against) · 67 studies (33 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 9 of 67 report an effect size · 83 claims rest on one study
+> **Evidence** · 85 claims (48 for, 33 mixed, 4 against) · 69 studies (35 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 10 of 69 report an effect size · 83 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -123,6 +123,7 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [A five-week video-mediated Telegram self-study program produced a statistically significant but low-level improvement in EFL students' total critical thinking test score (effect size 0.47)](../claims/cctst-total-score-low-effect-gain.md) [+W] — attached 2026-12-11 from Algouzi S et al. (2023), which proposed "Video-mediated self-study program delivered through Telegram".
 - [Participants' induction and evaluation scores did not change from pre-test to post-test in one group after the video-mediated Telegram program](../claims/no-posttest-gains-induction-evaluation.md) [~W] — attached 2026-12-11 from Algouzi S et al. (2023), which proposed "Video-mediated self-study program delivered through Telegram".
 - [Blended learning produced significantly higher EFL reading comprehension post-test scores than traditional face-to-face teaching among Libyan grade-nine students](../claims/blended-learning-improves-efl-reading-comprehension-posttest-libya.md) [+W] — attached 2026-12-11 from AlManafi et al. (2023), which proposed "Libyan grade-nine blended learning reading intervention package (flipped classrooms, Nearpod, electronic classes, computer lab)"; tests this page's relationship.
+- [In a 16-week college basketball course, MOOC+flipped classroom teaching produced significantly greater improvement in basketball skill level than traditional classroom teaching.](../claims/mooc-flipped-basketball-skill-level.md) [+M] — attached 2026-12-11 from Hu T et al. (2023), which proposed "China University MOOC course with SPOC and WeChat groups as the online teaching platform for the basketball course"; tests this page's relationship.
 
 ## Related Elements
 

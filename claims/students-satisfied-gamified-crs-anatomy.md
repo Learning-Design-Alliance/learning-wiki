@@ -59,3 +59,4 @@ Nine-question five-point Likert questionnaire completed by 87, 71 and 38 student
 - [Task completion rate was higher on gamified platforms than in the non-gamified condition](gamified-higher-task-completion-rate.md) — related
 - [The study cannot confirm or rule out higher teacher professional satisfaction with gamified examinations](gamified-exams-teacher-satisfaction-inconclusive.md) — related
 - [Most physiotherapy students report that the gamified methodology increased their motivation and satisfaction](gamified-methodology-increases-student-motivation-satisfaction.md) — related
+- [Experimental-group students expressed satisfaction with the gamified platform, with CSUQ item means ranging from 5.28 to 6.16 and similar factor means](csuq-satisfaction-gamified-writing-platform.md) — related

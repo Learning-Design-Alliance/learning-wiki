@@ -68,3 +68,4 @@ Theme summary from Section 4.2 of the speed-dating study; teachers reacted negat
 - [Students raised concerns that performance forecasts cannot capture personal circumstances affecting study](forecast-concerns-personal-circumstances.md) — related
 - Only 21.5% of teachers believe the policy of giving each student a computer should extend to all courses and stages of the school system. — related
 - [AI feedback positioned as more objective than human judgment threatens professional identity and power dynamics in supervisory relationships](ai-feedback-professional-identity-power-risk.md) — related
+- [Teacher attitudes toward gamification are context-dependent, ranging from professional-competency gains to concerns about classroom control and exam scores](teacher-attitudes-gamification-context-dependent.md) — related

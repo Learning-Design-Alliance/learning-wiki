@@ -54,3 +54,4 @@ Simulation study in Section 5.1 (K = 3, J = 20, N = 500–2000, ρ = 0–0.25, 5
 - [With dependent attributes, Q-matrix estimation accuracy improves with sample size and with attribute correlation, and SCAD is nearly perfect even at sample size 500](simulation-dependent-attributes-qmatrix-recovery.md) — related
 - [In DINA simulations with independent attributes, the L1 and SCAD regularized estimators recover the Q-matrix almost without error at sample size 4000, with SCAD outperforming L1](simulation-independent-attributes-qmatrix-recovery.md) — related
 - [With a provisional Q-matrix, the stepwise estimation method outperforms the GMDI method across all simulated conditions](stepwise-estimation-outperforms-gmdi-provisional-q.md) — related
+- [In simulation, the CMSE recovers the generating model at better-than-chance levels, with accuracies ranging from .72 to .95](cmse-simulation-recovers-generating-model.md) — related

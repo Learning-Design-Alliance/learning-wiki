@@ -50,3 +50,4 @@ Subgroup moderator analysis within the meta-analysis across grade levels under a
 - [The effect of digital technology-assisted STEM education on academic achievement differs significantly by education level, largest at high school and smallest at primary school](stem-digital-effect-varies-by-education-level.md) — related
 - [School level significantly moderates effects: AI-enabled personalized STEM education is more effective in junior and senior high school than in kindergarten](school-level-moderates-ai-stem-effects.md) — related
 - [Educational level does not significantly moderate the effect of constructivism on attitudes towards lessons](education-level-not-significant-moderator-constructivism-attitudes.md) — related
+- [Developmental stage did not significantly moderate the self-efficacy-academic engagement association](developmental-stage-not-moderate-se-engagement.md) — related

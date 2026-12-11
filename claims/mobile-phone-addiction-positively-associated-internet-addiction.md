@@ -69,3 +69,4 @@ Path analysis of the Chinese sample (n = 710) found internet addiction increased
 - [Grade, only-child status, high-school class-official experience, alexithymia and mobile phone addiction are significant independent predictors of self-directed learning in multiple regression](regression-predictors-of-sdl-nursing-undergraduates.md) — related
 - [Type D personality with self-defeating humor style and problematic mobile phone multitasking during study are risk factors for internet addiction](ia-personality-multitasking-risk-factors.md) — related
 - [Czech students' variables formed a complex interacting network whereas Chinese students' effects on academic achievement were separated into distinct clusters](network-versus-clustered-country-patterns.md) — related
+- [Cell phone addiction risk, anxiety, suicidal ideation, physical activity and peer substance use were associated with life skills in univariate analysis](univariate-correlates-life-skills-lstcp.md) — related

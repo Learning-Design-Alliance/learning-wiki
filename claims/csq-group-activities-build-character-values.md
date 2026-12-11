@@ -48,3 +48,4 @@ Observation of one literary sociology class at each of three universities (3 cla
 - [Students hold positive perceptions of the literary sociology learning model with CSQ approach, reporting the course as contextual, challenging and no longer boring](positive-student-perception-csq-literary-sociology.md) — related
 - [Mandatory in-class group work improves students' respect, honesty and fairness toward assignment guidelines and class ethics compared with individual homework](group-work-improves-respect-for-assignment-guidelines.md) — related
 - [The literary sociology learning model with CSQ approach yields higher post-test achievement than the conventional learning model](csq-model-more-effective-than-conventional.md) — related
+- [The authors report that the textbook effectively led Buddhist college students to develop mutual respect, friendship, and caring](multicultural-textbook-fostered-mutual-respect-friendship-caring.md) — related

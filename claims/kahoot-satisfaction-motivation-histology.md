@@ -57,3 +57,4 @@ Voluntary anonymous end-of-course survey answered by 160 of 215 students (74% re
 - [Student overall satisfaction was high for both gamification activities, with no statistically significant difference between Nanogames (93.7%) and NanoTechStart (76.2%) participants](gamification-activity-satisfaction-nanogames-nanotechstart.md) — related
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — a broader claim this one bears on
 - [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](positive-student-attitudes-gamification-ppe.md) — related
+- [Experimental-group students expressed satisfaction with the gamified platform, with CSUQ item means ranging from 5.28 to 6.16 and similar factor means](csuq-satisfaction-gamified-writing-platform.md) — related

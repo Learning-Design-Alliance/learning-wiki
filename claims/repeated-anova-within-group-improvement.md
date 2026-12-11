@@ -58,3 +58,4 @@ Quasi-experimental study with 90 NICU nurses. Repeated measures ANOVA across thr
 - [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related
 - [Both experimental and control groups improved significantly from pre-test to post-test](eds-prepost-gains-both-groups.md) — related
 - [Performance test scores differed significantly among the post-learning, OSCE and retention timepoints (repeated-measures ANOVA)](repeated-measures-anova-performance-timepoints.md) — related
+- [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related

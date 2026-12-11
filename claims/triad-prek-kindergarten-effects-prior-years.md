@@ -73,3 +73,4 @@ The article's review of its kindergarten-year evaluation, attributed to Sarama, 
 - [Matched control children with similar post-test scores outperform matched treatment children at follow-up](matched-controls-outperform-matched-treatment-at-followup.md) — related
 - [Building Blocks pre-K math impacts faded as control-group children caught up: treatment gains ran about .50 sd faster than controls during the pre-K year but not afterward](building-blocks-counterfactual-catch-up-fadeout.md) — related
 - [A pre-K mathematics curriculum's large end-of-treatment impact faded to about 40% of its initial value by the end of first grade and almost completely by fourth grade](building-blocks-prek-math-fadeout-control-catch-up.md) — related
+- [Early math intervention effects fadeout substantially, with 45% to 79% of original impacts decaying in the first year after end of treatment](early-math-intervention-fadeout-45-79-percent.md) — related

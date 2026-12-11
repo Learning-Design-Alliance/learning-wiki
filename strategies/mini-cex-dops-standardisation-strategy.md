@@ -43,6 +43,7 @@ To address inconsistent standards, the authors recommend uniform instructions: s
 ## Related Strategies
 
 - [Institutionalise Mini-CEX with protected time, faculty development, and a feedback-rich culture](mini-cex-protected-time-faculty-development-strategy.md)
+- [Brief all evaluators with short meetings and a completed example form before mini-CEX observations](evaluator-briefing-standardize-minicex.md)
 
 ## Examples
 -

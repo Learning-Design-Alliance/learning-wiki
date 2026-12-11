@@ -47,3 +47,4 @@ Independent-samples t-test on post-test scores of the two intact classes (n = 15
 ## Related Claims
 - [Teaching vocabulary through semantic mapping significantly improves EFL learners' overall vocabulary achievement compared with usual vocabulary instruction](semantic-mapping-improves-vocabulary-achievement.md) — a broader claim this one bears on
 - [The study's vocabulary gains rest on limited exposure: only three exposures over three consecutive days, below the ten exposures prior work suggests](three-exposures-limitation-vocabulary-retention.md) — related
+- [After three weeks of vocabulary learning strategy training, the Grade 11 experimental group significantly outperformed the control group on vocabulary knowledge achievement at posttest](vls-training-posttest-achievement-advantage-grade11.md) — related

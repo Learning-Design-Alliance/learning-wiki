@@ -52,3 +52,4 @@ ANOVA and chi-square predictor analyses in the same 223-participant study; the l
 - [Sociodemographic and job-related characteristics differ across competence profiles](sociodemographic-differences-across-profiles.md) — reports the opposite
 - [Teachers' SRL competence profiles do not differ by gender, age, or teaching experience](srl-profiles-no-demographic-differences.md) — related
 - [Latent profile analysis identifies three therapist subgroups differing in relative teletherapy versus in-person skill: developing teletherapists, teletherapy experts and teletherapy-challenged therapists](three-latent-profiles-teletherapy-skill-difference.md) — related
+- [Teacher responsiveness and amount of exposure to implementation supports differentiated profiles of high versus low quality of implementation](lpa-responsiveness-support-exposure-differentiate-implementation-profiles.md) — related

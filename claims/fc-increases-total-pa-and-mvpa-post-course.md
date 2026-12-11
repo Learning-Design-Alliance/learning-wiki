@@ -53,3 +53,4 @@ Linear mixed models in the two-arm cluster quasi-experimental study (308 valid c
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — a broader claim this one bears on
 - [Providing students with choice of activities and brief periods of free choice increases physical activity and MVPA during PE lessons](student-choice-increases-pe-physical-activity.md) — related
 - [Physical activity levels improved in both intervention and control groups, suggesting a measurement-related study effect](pa-improved-both-groups-hawthorne.md) — reports the opposite
+- [Wearing Xiaomi 8 smart bracelets during physical education classes improved 50-meter sprint performance in college freshmen (SMD = 0.24)](wearable-iot-sprint-speed-improvement.md) — related

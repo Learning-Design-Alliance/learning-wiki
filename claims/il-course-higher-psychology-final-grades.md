@@ -47,3 +47,4 @@ Quasi-experimental fall 2002 study of eight TRIO SSS students in the IL course l
 ## Related Claims
 - [Students concurrently enrolled in the IL and introductory biology courses outperformed biology-only students, with a mean final grade of 83% versus 70%](il-biology-outperformed-biology-only.md) — related
 - [IL course attendance and grades correlated strongly with biology course attendance and final grades (r = 0.588 to 0.848), and were stronger predictors than preentry AAR scores](il-attendance-grade-correlations-biology.md) — related
+- [Experimental-group students earned higher end-of-semester science report card grades than control-group students](kahoot-report-card-grade-advantage.md) — related

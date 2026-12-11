@@ -56,3 +56,4 @@ A mandatory electronic course evaluation survey administered at the end of the c
 - [Participants rated satisfaction with the e-PBL program content 3.5 out of 5](e-pbl-satisfaction-3-5-of-5.md) — related
 - [Educational interventions designed around assessed participant needs produced greater satisfaction and significant knowledge gains](needs-assessment-nutrition-education-design.md) — related
 - [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](spbl-high-learning-satisfaction.md) — related
+- [Process evaluation found participants satisfied with the SEL training content and sessions and judged the interventions applicable](sel-process-evaluation-high-satisfaction.md) — related

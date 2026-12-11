@@ -44,6 +44,7 @@ Based on their findings, the authors recommend extending conceptual change texts
 
 - [Include case studies, worksheets and conceptual change texts in textbooks, and vary fossil examples beyond animals](include-case-studies-worksheets-conceptual-change-texts-in-textbooks.md)
 - [Implementation recommendations for adopting pictorial teaching at scale](pictorial-teaching-implementation-recommendations.md)
+- [Disseminate the evaluated program to teachers and to undergraduate teaching majors in Thai, English, and Social Studies at both university campuses](disseminate-program-to-teacher-education-students.md)
 
 ## Examples
 -

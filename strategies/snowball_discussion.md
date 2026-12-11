@@ -59,9 +59,11 @@ Snowball discussion is a structured form of [Active Learning](../principles/acti
 5. Debrief whole-class: compare final positions, surface unresolved disagreements, and connect to the upcoming instruction or task.
 
 ## Related Strategies
+
 - [Think-Pair-Share](../patterns/think-pair-share.md) — the two-round precursor; snowball discussion generalizes it by continuing the doubling
 - [Jigsaw](../strategies/jigsaw.md) — alternative cooperative structure that distributes expertise rather than converging on consensus
 - [Debate](../strategies/debate.md) — formalizes the disagreement that snowball discussion asks groups to resolve
+- [Implementation considerations for effective Think–Pair–Share](tps-effective-implementation-considerations.md)
 
 ## Examples
 - **Peer Instruction (Eric Mazur, Harvard Physics)** — the pair-discussion phase of ConcepTests follows the same logic: individual answer, peer persuasion, revote; Smith et al. showed the gains come from the discussion itself, not merely hearing the right answer ([Peer Instruction](https://mazur.harvard.edu/research/peer-instruction)).

@@ -49,3 +49,4 @@ Within-group pre-post comparison of Likert-scale self-assessments (0–10) in th
 - [Simulation-based training with deliberate practice improves residents' ultrasound-guided central venous catheter placement performance regardless of process-oriented supplementation](deliberate-practice-improves-cvc-performance-both-groups.md) — related
 - [Participation in the simulation-based CVC training session significantly increased learner knowledge test scores](sim-cvc-training-increased-knowledge.md) — related
 - [Self-reported confidence progressively increased across the four training steps, from median 2 after the video to median 4 after final evaluation](sbml-probing-confidence-progression.md) — related
+- [Anaesthesiology residents accepted the pork-based CVC model as adequate for training, though a minority reported it did not mimic catheter insertion](pork-cvc-model-acceptability-residents.md) — related

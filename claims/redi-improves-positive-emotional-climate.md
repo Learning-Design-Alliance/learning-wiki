@@ -54,3 +54,4 @@ End-of-year CLASS observations in the REDI randomized controlled trial of 44 Hea
 - [The REDI intervention increases Head Start teachers' child-directed talk, decontextualized utterances, and richness-sensitivity of language.](redi-increases-teacher-talk-quality.md) — related
 - [REDI's effect on high school emotional symptoms was mediated by increased grade school parent involvement.](redi-emotional-symptoms-parent-involvement-mediation.md) — related
 - [Four serial mediation paths linked REDI to reduced high school behavior problems via preschool emotion knowledge, social competence, grade school social adjustment, and parent involvement.](redi-behavior-problems-serial-mediation.md) — related
+- [Professional development improved the observed classroom writing environment and overall classroom quality in Head Start classrooms](pd-improved-head-start-writing-environment-ellco.md) — related

@@ -53,3 +53,4 @@ Post-clerkship questionnaire (71 of 74 returned, 96% response rate, Cronbach's �
 - [Clinical pharmacy trainees gave generally positive evaluations of an AI-assisted multi-advisor BOPPPS teaching model](positive-evaluations-ai-boppps-clinical-pharmacy.md) — related
 - [Students taught with flipped learning reported significantly higher satisfaction with the education method than traditionally taught students](flipped-learning-higher-satisfaction-patient-safety.md) — related
 - [Baccalaureate students taught with a historical-thinking unit plan reported higher post-test perceptions of effectiveness and transfer of learning than control-group students taught traditionally](historical-thinking-unit-posttest-perception-advantage.md) — related
+- [Students taught with BOPPPS plus virtual simulation reported higher learning-method and learning-emotion engagement than traditionally taught students](boppps-virtual-simulation-higher-ses-method-emotion.md) — related

@@ -60,6 +60,7 @@ The article recommends that educational institutions prioritise transparency in 
 - [Design AIED deployments to meet school operational criteria such as support, stability, and availability](aied-deployments-meet-school-criteria.md)
 - [Design AI-mediated cognitive supports with transparency, clear boundaries, and teacher evaluation](ai-supports-transparency-boundaries-evaluation.md)
 - [Tailor active methodologies to the specific educational context and subject matter](tailor-active-methods-to-context-dentistry.md)
+- [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
 
 ## Examples
 -

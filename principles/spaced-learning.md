@@ -71,7 +71,7 @@ sources:
 # Spaced Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 121 claims (74 for, 44 mixed, 3 against) · 83 studies (51 causal, 15 review, 9 quant-synthesis, 3 associational, 3 theoretical, 2 design), `q1`–`q4` · 19 of 83 report an effect size · 113 claims rest on one study
+> **Evidence** · 123 claims (76 for, 44 mixed, 3 against) · 84 studies (52 causal, 15 review, 9 quant-synthesis, 3 associational, 3 theoretical, 2 design), `q1`–`q4` · 20 of 84 report an effect size · 115 claims rest on one study
 
 ## Description
 
@@ -214,6 +214,8 @@ Claims this page cited before it was rewritten as a conditional model, or that w
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](../claims/spacing-retrieval-practice-within-semester-precalc.md) [+M] — attached 2026-12-05 from Keith B. Lyle et al. (2020), which proposed "Increase the spacing of required retrievals in mathematics courses, distributing them across several weeks"; tests this page's relationship.
 - [Increasing the spacing of retrieval practice improves across-semester retention of precalculus knowledge measured at the start of a subsequent calculus course](../claims/spacing-retrieval-practice-across-semester-precalc.md) [+M] — attached 2026-12-05 from Keith B. Lyle et al. (2020), which proposed "Increase the spacing of required retrievals in mathematics courses, distributing them across several weeks"; tests this page's relationship.
 - [Alerts encouraging spaced education produced no significant improvement in clinical knowledge among Family Medicine residents](../claims/spaced-education-alerts-no-significant-clinical-knowledge-gain.md) [~W] — attached 2026-12-10 from Does spaced education improve clinical knowledge among Family Medicine residents? A cluste, which proposed "Co-design spaced education tools and alert content, and run further trials, before deploying spaced education in the Family Medicine residency"; tests this page's relationship.
+- [Spaced lecture produces significantly higher learning outcome and retention than conventional lecture in nurse anesthesia students](../claims/spaced-lecture-higher-outcome-retention-anesthesia.md) [+W] — attached 2026-12-11 from Khalafi A et al. (2024), which proposed "Incorporate spaced learning methods into classrooms to enhance learning outcomes and retention"; tests this page's relationship.
+- [Authors conclude that 10-minute intervals in a lecture seem sufficient to promote knowledge acquisition and retention](../claims/ten-minute-intervals-sufficient-acquisition-retention.md) [+W] — attached 2026-12-11 from Khalafi A et al. (2024), which proposed "Spaced lecture format: three 30-minute sessions separated by 10-minute breaks with summary reviews and distractor activities".
 
 ## Source verification and open tests
 

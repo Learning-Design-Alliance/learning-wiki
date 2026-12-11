@@ -52,3 +52,4 @@ Gender comparison of estimated and actual scores in the cross-sectional study of
 - [Only about a third of students correctly estimated their OSCE performance, and self-assessment correlated only weakly with actual score (r=0.26)](self-assessment-overestimation-osce-r-026.md) — related
 - [Gender-stratified analyses showed only marginal differences: women reported slightly higher significant learning progress only on confidence in approaching new patients (0.8 vs 0.5, p=.032)](gender-differences-marginal-communication-gains.md) — related
 - [Men's overestimation of women's representation predicts lower support for gender equality initiatives](overestimation-predicts-lower-equality-support.md) — related
+- [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — related

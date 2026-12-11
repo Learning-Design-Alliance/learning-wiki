@@ -55,3 +55,4 @@ Simulation study mimicking the real test structure (3 passages, 14 items each, l
 - [Using the structural model g(θ) fully identifies item difficulty parameters, but nontrivial thermodynamic limits require scaling the interaction strength as a decreasing function of n](g-theta-identification-and-scaling.md) — related
 - [Statistical methods based on the nominal model estimate two item parameters per response alternative and recover information from wrong responses](nominal-model-parameters-and-wrong-response-information.md) — related
 - [Simulation results indicate the degree of precision bias is a function of the variability of the testlet effects and of the testlet design](testlet-precision-bias-depends-on-effect-variability-and-design.md) — related
+- [In simulation, the CMSE recovers the generating model at better-than-chance levels, with accuracies ranging from .72 to .95](cmse-simulation-recovers-generating-model.md) — related

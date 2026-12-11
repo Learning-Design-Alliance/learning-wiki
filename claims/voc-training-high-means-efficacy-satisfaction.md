@@ -89,3 +89,4 @@ Reaction data from the posttraining survey showed very high satisfaction and wil
 - [Midwives rated the compact training highly, with 81% rating it excellent and all stating they would recommend it](high-satisfaction-compact-training.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related
+- [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related

@@ -69,3 +69,4 @@ Mann-Whitney test of SRL N-gain for high-MPK students (n = 18: 8 MTL, 10 convent
 - [Chatbot-guided feedback SRL improved university students' meta-cognition tendency and self-regulated learning more than conventional SRL](srl-cgf-improves-metacognition-and-srl.md) — related
 - [Mathematical proof was the most difficult MLTA component for students in both teaching approaches](mathematical-proof-most-difficult-mlta-item.md) — related
 - [Metacognitive teaching-learning produced higher MLTA post-test scores and N-gain than conventional teaching among medium-MPK students, but not among low-MPK students or the total sample](mtl-better-mlta-medium-mpk-only.md) — related
+- [A significant group-by-ability interaction on mathematics learning motivation, with high-ability students reporting higher motivation than medium-ability students](kara-module-motivation-group-ability-interaction.md) — related

@@ -50,3 +50,4 @@ Post-test between-group comparison in the quasi-experiment (30 experimental, 30 
 - [A chatbot-based self-directed learning program raises nursing students' satisfaction with mechanical ventilation nursing education more than video lectures alone](chatbot-sdl-raises-education-satisfaction.md) — related
 - [Fourth-year nursing students who received VR COVID-19 simulation education reported significantly higher learning satisfaction than lecture-educated controls](vr-covid19-simulation-higher-learning-satisfaction.md) — related
 - [A VR mechanical ventilation simulation program produces a significant group-by-time interaction effect on nursing students' self-efficacy for mechanical ventilation nursing](vr-ventilation-self-efficacy-interaction-effect.md) — related
+- [Learning satisfaction was statistically significantly higher in the ECMO VR simulation group than in the control group.](ecmo-vr-higher-learning-satisfaction.md) — related

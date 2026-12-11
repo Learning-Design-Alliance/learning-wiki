@@ -53,3 +53,4 @@ Baseline t-tests (df = 38) in the randomized experiment: takeoff p = 0.30 (d = �
 - SL and traditional groups did not differ significantly in speaking achievement at post-test — related
 - [Before the intervention, the experimental and control groups did not differ significantly in self-efficacy toward science education](pretest-equivalence-self-efficacy-groups.md) — related
 - [No significant performance differences between randomly assigned Groups A and B on any assessment component](group-a-b-no-significant-differences.md) — related
+- [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — related

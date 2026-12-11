@@ -13,7 +13,7 @@ generated:
 # Need for Cognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 14 claims (7 show a difference, 3 mixed, 4 no difference) · 12 studies (6 associational, 4 causal, 1 review, 1 theoretical), `q1`–`q3` · 5 of 12 report an effect size · 14 claims rest on one study
+> **Evidence** · 15 claims (8 show a difference, 3 mixed, 4 no difference) · 13 studies (6 associational, 4 causal, 1 review, 1 qualitative, 1 theoretical), `q1`–`q3` · 5 of 13 report an effect size · 15 claims rest on one study
 
 ## Description
 Need for cognition is a stable disposition to seek out and enjoy cognitively demanding activity, measured by self-report scales (Cacioppo & Petty). Learners high on it invest more effort in demanding material and tend to process information more deeply. It correlates with achievement, with [general cognitive ability](general-cognitive-ability.md), academic self-concept and intrinsic [motivation](motivation.md), and it can moderate how learners respond to tools that reduce effort, such as AI assistance.
@@ -49,6 +49,7 @@ Need for cognition is a stable disposition to seek out and enjoy cognitively dem
 - [Previous need for cognition positively predicts subsequent academic interest in mathematics, German, and English over Grades 5–7](../claims/nfc-predicts-subsequent-academic-interest.md) [+W] — learners who differ on it differ in outcomes
 - [Underreliance is negatively correlated with programming literacy, need for cognition, and programming self-efficacy](../claims/underreliance-negative-literacy-nfc-efficacy.md) [+M] — learners who differ on it differ in outcomes
 - [Interaction quality emerged from dynamic patterns rather than individual traits: pre-session personality measures showed no significant correlations with outcomes, and identical AI behavior produced divergent outcomes](../claims/interaction-quality-emergent-not-individual.md) [-M] — learners who differ on it differ in outcomes
+- [Six of nine interviewed students reported that collaborative activities enhanced their disposition toward critical thinking](../claims/constructivist-disposition-critical-thinking-interviews.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

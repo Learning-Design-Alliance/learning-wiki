@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 249 claims (183 show a difference, 37 mixed, 29 no difference) · 174 studies (90 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 7 qualitative), `q1`–`q3` · 35 of 174 report an effect size · 247 claims rest on one study
+> **Evidence** · 251 claims (184 show a difference, 38 mixed, 29 no difference) · 176 studies (91 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 35 of 176 report an effect size · 249 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -307,6 +307,8 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Semester level does not significantly affect students' critical thinking skills in controversial religious issues learning](../claims/semester-level-no-effect-critical-thinking.md) [-M] — learners who differ on it differ in outcomes
 - [The LoIRQA learning model had a statistically significant overall effect on eleventh graders' critical thinking skills](../claims/loirqa-significant-overall-effect-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
 - [Weak, non-significant correlations between critical and creative thinking skills and dispositions in both cooperative methods](../claims/weak-nonsignificant-cct-ctds-correlations.md) [-M] — learners who differ on it differ in outcomes
+- [Critical thinking skills differed significantly among the inquiry, inquiry-creative, and traditional teaching groups (ANOVA)](../claims/anova-significant-ct-difference-three-groups.md) [+M] — measured as an outcome of the instruction studied
+- [Six of nine interviewed students reported that collaborative activities enhanced their disposition toward critical thinking](../claims/constructivist-disposition-critical-thinking-interviews.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

@@ -60,6 +60,7 @@ A concrete design recipe drawn from the simulation training framework and the tr
 - [Create structured team learning spaces combining case discussion, expert backup and emotional debriefing](malaise-group-case-discussion-space.md)
 - [Use the interactive debriefing interface to valorize hunts: itineraries, safety discussion, alternatives and learner self-explanation](indys-debriefing-valorization-strategy.md)
 - [Design remote and virtual experiments for situational awareness and facilitated in-person social interaction](remote-lab-situational-awareness-recommendations.md)
+- [Enabling practices for remote facilitation: pre-briefing technical checks, technology orientation, rehearsal, and on-site support](remote-facilitation-enabling-practices.md)
 
 ## Examples
 -

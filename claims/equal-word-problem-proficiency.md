@@ -69,3 +69,4 @@ Experiment 2 ANCOVA on word-problem posttest performance with the achievement co
 - [Inventing with contrasting cases before being told produces more spontaneous transfer to semantically unrelated ratio phenomena than being told first](icc-greater-ratio-transfer.md) — related
 - [Invention activities lead to greater mastery-related goal adoption during learning than tell-and-practice activities](invention-activities-increase-mastery-goal-adoption.md) — related
 - [Students who first generated their own variance formulas were better able to evaluate non-standard formulas than students directly taught the standard formula](generate-first-variance-appreciation.md) — related
+- [Conventional-learning outcome gains were better on formula application (C3) and very low on analysis, evaluation and creation (C4-C6)](conventional-learning-n-gain-best-c3-low-c4-c6.md) — related

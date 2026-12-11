@@ -59,3 +59,4 @@ ITT HLM analysis of the CSRP cluster-randomized trial on three preacademic outco
 - [CSRP intervention services significantly reduced preschool teachers' feelings of stress on the job](csrp-reduced-teacher-job-stress.md) — related
 - [End-of-preschool evaluations of CSRP reported reduced behavioral problems (ds = 0.53–0.89) and boosted EF, reading, language, and math skills (ds = 0.20–0.63)](csrp-end-of-preschool-initial-impacts.md) — related
 - [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](bg-model4-positive-impacts.md) — related
+- [Intervention children knew about four more upper case letters than control children by spring](intervention-greater-upper-case-letter-gains.md) — related

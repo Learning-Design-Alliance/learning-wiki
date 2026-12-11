@@ -53,3 +53,4 @@ Content validation study in which five expert nurse judges (two ICU professors, 
 - [Expert review establishes excellent content validity for TAILS (S-CVI/Ave = 0.98; I-CVI 0.86–1.00)](tails-content-validity-cvi.md) — related
 - [Expert content validation rated all rubric items above 0.50 on the item-objective congruence index, ranging from 0.67 to 1.00](ioc-content-validity-acls-rubric.md) — related
 - [Five content specialists rated the application's quality at the highest level overall (4.73, S.D. 0.47)](place-value-app-specialist-quality-highest-level.md) — related
+- [Expert judges rated all 12 evaluation questions on the gamified platform at the High level, with content and instructional-quality items scoring highest](expert-judgment-high-validation-gamified-platform.md) — related

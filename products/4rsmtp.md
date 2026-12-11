@@ -13,7 +13,7 @@ generated:
 # 4Rs+MTP
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 4Rs+MTP is an integrated elementary literacy, conflict-resolution, and social-emotional learning programme supplemented by MyTeachingPartner professional development and video-based teacher coaching.
@@ -24,6 +24,7 @@ generated:
 - **4Rs (Reading, Writing, Respect, and Resolution) social-emotional and literacy curriculum**: The 4Rs program is an integrated SEL and literacy curriculum for grades 3-5 with two primary components: a comprehensive 7-unit, 21 lesson, literacy-based curriculum in conflict resolution and social-emotional learning, and 25 hours of teacher training plus ongoing coaching. Each unit begins with a read-aloud of a children's book, followed by "Book Talk" discussion, writing, and role-playing, then "Applied Learning" lessons taught weekly for 30-45 minutes throughout the academic year. (Downer et al. (2013))
 
 ### Claims
+- [In the 4Rs + MTP trial, teachers with high compliance propensity showed higher classroom emotional support and lower children's school absences than their control counterparts](../claims/4rs-mtp-high-compliance-higher-emotional-support-lower-absences.md) [+M]
 
 ## Related Products and Programmes
 
@@ -33,3 +34,4 @@ generated:
 ## Key Sources
 - Portnow, S., Downer, J., & Brown, J. (2015). An Increase in Emotional Support, A Reduction in Negative Social Emotional Skills, Or Both?: Examining How Universal Social Emotional Programs Achieve Reductions in Aggression. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED555659
 - Downer, J., Brown, J., Jimenez Herrera, M., Stuhlman, M., Bourassa, K., Gologor, B., & Wong, P. (2013). Coaching Quality and Teachers' Implementation of the 4Rs Social-Emotional and Literacy Curriculum: Testing the Link between Two Levels of Intervention Fidelity. SREE Spring 2013 Conference. https://eric.ed.gov/?id=ED563035
+- Gómez JA, Brown JL and Downer JT (2023) High quality implementation of 4Rs + MTP increases classroom emotional support and reduces absenteeism. Front. Psychol. 14:1065749. https://doi.org/10.3389/fpsyg.2023.1065749

@@ -85,3 +85,5 @@ Quasi-experimental baseline check comparing the two intact classes on previous-s
 - [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related
 - [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
 - [Pretest scores did not differ significantly across the three groups before the intervention](pretest-homogeneity-three-groups-surgical-game.md) — related
+- [Prior knowledge did not differ significantly between the AML and CML groups before the intervention](aml-cml-pretest-homogeneity-null.md) — related
+- [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — a narrower finding that bears on this claim

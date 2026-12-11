@@ -50,3 +50,4 @@ Exploratory moderated mediation in the PFL trial comparing indirect-effect sizes
 ## Related Claims
 - [Changes in the home environment did not mediate the PFL program's effects on children's cognitive and emotional development at age 5](home-environment-changes-did-not-mediate-pfl-outcomes.md) — related
 - [PFL effects on learning materials and environmental variety were limited to the early phase: higher at 6 months but faded by 3 years](pfl-learning-material-variety-early-only.md) — related
+- [Exploratory analyses link spring emergent writing to attendance, age, IEP status, and fall code-related skills among intervention children](exploratory-correlates-spring-emergent-writing.md) — related

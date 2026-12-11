@@ -110,3 +110,5 @@ Independent-samples t-test comparing male (n = 388) and female (n = 722) student
 - [No gender, ethnicity, or major differences emerged in pre-post self-efficacy scores in the MI courses](no-gender-ethnicity-major-self-efficacy-differences.md) — related
 - [Alternative midterm exam aggregation methods show no consistent differential benefit for female versus male students, leaving sex grade gaps unchanged](aggregation-methods-no-sex-equity-effect.md) — related
 - [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related
+- [MANCOVA showed no statistically significant effects of sex, age, or grade on scientific awareness and research innovation capabilities, with the independent variables accounting for most outcome variance](mancova-covariates-null-variance-explained.md) — related
+- [Detection rates of >2 h/d screen time differ significantly by gender among left-behind children aged 3–6](screen-time-gender-difference-detection-rate-left-behind-children.md) — related

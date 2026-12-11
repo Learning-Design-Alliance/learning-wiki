@@ -50,3 +50,4 @@ Control-phase interview findings from the experiment among 284 students of four 
 - [At the ascertaining (reproductive) phase, experimental and control groups showed similar percentages on axiological-paradigm criteria](ascertaining-phase-similar-percentages.md) — related
 - [At the innovative and creative levels, value-based axiological development indicators differed significantly between control and experimental groups, favouring the experimental group](innovative-creative-levels-favour-experimental-group.md) — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
+- [The experimental group's overall research innovation capability score was significantly higher than matched controls', with Cohen d>0.8 for thinking and application innovation](slp-coihps-higher-research-innovation.md) — related

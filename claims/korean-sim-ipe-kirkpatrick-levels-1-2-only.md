@@ -77,3 +77,4 @@ The review's Discussion reports satisfaction averages across studies and caution
 - [Most included trials were conducted in simulated settings at Kirkpatrick evaluation level two, which may limit application to routine clinical practice](feedback-trials-mostly-simulated-kirkpatrick-level-two.md) — related
 - [Positive learner attitudes were measured after only one supervised application and may decline with repeated or mandatory use](attitudes-after-one-supervised-use.md) — related
 - [Nursing interns report high satisfaction with the “online–simulation–bedside” team CPR training (Kirkpatrick reaction level)](cpr-three-step-training-high-satisfaction.md) — a narrower finding that bears on this claim
+- [Questionnaire-based evaluation targets attitudes and perceptions and thus reaches only a surface level of the Kirkpatrick model](cbme-evaluation-surveys-surface-level-kirkpatrick.md) — related

@@ -88,3 +88,4 @@ Within-control-group pre–post analysis: the total percentile score improved si
 - [After the intervention period, gender differences in MABC-2 scores decreased in all dimensions except aiming and catching, where boys outscored girls, in both the experimental and control groups](gender-gaps-narrowed-after-intervention-except-aiming-catching.md) — related
 - [Aiming and catching was the only domain with a statistically significant between-group difference at 18 months follow-up](mips-aiming-catching-18-month-advantage.md) — related
 - [Neither martial arts teaching method significantly improves aiming and catching in preschool children](martial-arts-no-aiming-catching-gain.md) — related
+- [Twelve-year-olds in the play-based after-school program improved Flamingo balance test performance relative to regular physical education (group×time interaction, F(1,46) = 9.16, p < 0.01)](play-based-program-improved-flamingo-balance.md) — related

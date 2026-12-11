@@ -54,3 +54,4 @@ Pretest comparison after matching on pretest scores; whole-group means were 47.1
 - The two groups did not differ significantly on the pretest before instruction — related
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [The DwGJ and control groups did not differ in admission theoretical or skill examination scores at baseline](dwgj-trial-baseline-equivalence-admission-scores.md) — related
+- [No significant pre-intervention difference in creative thinking scores between the experimental and control groups](pjbl-tps-pretest-no-significant-difference.md) — related

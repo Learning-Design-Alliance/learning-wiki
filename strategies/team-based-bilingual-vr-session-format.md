@@ -51,6 +51,7 @@ The article's session recipe consists of four components: an introduction and or
 - [Include facilitated social learning opportunities (introduction and debriefing) around individual IVR safety scenarios](facilitated-introduction-and-debriefing-around-ivr-scenarios.md)
 - [Structure VRS sessions as group scenario drills followed by peer discussion and instructor-led debriefing](vrs-group-drills-feedback-debriefing-strategy.md)
 - [Design remote and virtual experiments for situational awareness and facilitated in-person social interaction](remote-lab-situational-awareness-recommendations.md)
+- [Enabling practices for remote facilitation: pre-briefing technical checks, technology orientation, rehearsal, and on-site support](remote-facilitation-enabling-practices.md)
 
 ## Examples
 -

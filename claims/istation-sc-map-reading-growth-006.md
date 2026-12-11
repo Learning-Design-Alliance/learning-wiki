@@ -53,3 +53,4 @@ First quasi-experimental study comparing students in a small-city South Carolina
 - [South Carolina charter students show similar reading growth but weaker math growth than traditional public school peers, with a math disadvantage of 53 fewer days of learning per year](sc-charter-overall-math-weaker-reading-similar.md) — related
 - [Coursemojo use was associated with higher STAAR reading and NWEA MAP scores in a Texas quasi-experiment](coursemojo-tx-reading-gains.md) — related
 - [Zearn Math schools significantly outperformed control schools on NWEA MAP in a large Texas RCT (effect size +0.11 overall)](zearn-rct-nwea-map-effect-011.md) — related
+- [Review reports PBL achieved higher average MAP growth scores in math and reading in a US urban district study](pbl-higher-map-growth-math-reading-review.md) — related

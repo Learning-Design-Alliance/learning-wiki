@@ -48,3 +48,4 @@ Group-gain comparison in the results section of the one-year university ER study
 - [EFL learners in an enhanced extensive reading treatment group significantly outperform a control group on five of six writing subscales](er-treatment-outperforms-control-five-writing-subscales.md) — possibly the same claim (merge candidate)
 - [Both the treatment and control groups achieved significant pre-to-post gains on all six writing subscales](both-groups-significant-gains-all-six-subscales.md) — related
 - [Enhanced extensive reading yields small-to-large effect sizes across writing subscales, with the largest effects in spelling/mechanics and fluency](er-writing-effect-sizes-small-to-large.md) — related
+- [Six of the 10 writing treatments tested in four or more independent comparisons improved students' writing performance](six-of-ten-writing-treatments-effective-grades-6-12.md) — related

@@ -47,6 +47,7 @@ The article recommends opening a youth entrepreneurship curriculum with cultural
 
 - [Year-round integration of Black history, culture, and contributions across curriculum, environment, and programming](year-round-black-history-culture-integration.md)
 - [Advance value-creating-modeled curriculum projects in Africana communities to foster ubuntu, happiness, and contributive lifestyles](value-creating-curriculum-africana-youth.md)
+- [Add personal finance or economic reasoning modules to children's entrepreneurship programs](add-personal-finance-economic-reasoning-modules.md)
 
 ## Examples
 -

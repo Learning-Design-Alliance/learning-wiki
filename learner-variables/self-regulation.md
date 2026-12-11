@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 297 claims (209 show a difference, 53 mixed, 35 no difference) · 219 studies (83 causal, 51 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 43 of 219 report an effect size · 287 claims rest on one study
+> **Evidence** · 300 claims (211 show a difference, 54 mixed, 35 no difference) · 220 studies (84 causal, 51 associational, 41 review, 18 quant-synthesis, 12 theoretical, 11 qualitative, 3 design), `q1`–`q4` · 44 of 220 report an effect size · 290 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -356,6 +356,9 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [The program improved planning but not verbal fluency, partially confirming the executive-function hypothesis](../claims/active-values-improved-planning-not-fluency.md) [+M] — measured as an outcome of the instruction studied
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](../claims/daily-feedback-improves-process-srl.md) [+M] — measured as an outcome of the instruction studied
 - [Self-regulation moderated math gains — only low-self-regulation children improved after mediation — and insertion count significantly predicted math scores while measurements did not](../claims/nins-predicts-math-low-sr-gains.md) [~W] — an instructional effect differs with it
+- [Tailored supportive and procedural information reduced self-monitoring and help-seeking rather than increasing them (exploratory)](../claims/tailored-scaffolding-reduced-self-monitoring-help-seeking.md) [~M] — measured as an outcome of the instruction studied
+- [The presence of the extended checklist increased self-monitoring regardless of whether it was tailored (post hoc)](../claims/extended-checklist-presence-increased-self-monitoring.md) [+M] — measured as an outcome of the instruction studied
+- [The same motor skills intervention accelerated the development of executive function in young children](../claims/motor-intervention-accelerates-executive-function-growth.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

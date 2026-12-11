@@ -53,6 +53,7 @@ Based on their findings, the authors recommend that when designing an adaptive G
 - [Use dynamic user models to recognize non-optimal learning behaviors and redirect students toward more effective behaviors](dynamic-user-models-redirect-non-optimal-behaviors.md)
 - [Use strategy-based evidence models to trigger adaptive scaffolding toward more productive problem-solving strategies](strategy-evidence-models-trigger-adaptive-scaffolding.md)
 - [Move beyond static skill-targeted rewriting toward interaction-aware adaptive error explanations](interaction-aware-adaptive-error-explanations.md)
+- [Provide supportive information as a static scaffold to improve self-monitoring when adaptive scaffolding is not feasible](static-supportive-scaffold-self-monitoring.md)
 
 ## Examples
 -

@@ -57,3 +57,4 @@ Authors' observation (SF4 section) as experienced teacher educators running the 
 - [Rapid shifts to digitally-based learning and instruction are often made without properly preparing instructors or developing support structures for them or for learners](rapid-digital-shifts-lack-instructor-preparation.md) — related
 - [Lack of online-teaching training constrains teachers' ability to apply the framework, per cited literature](teacher-online-training-gap-constrains-framework.md) — related
 - [International organisations UNESCO and ILO identify teacher professional development for online and blended learning as a priority, per this response](unesco-ilo-tpd-online-blended-priority.md) — related
+- [Teachers who had been involved with the Online Self-Training Program evaluated it as effective in accordance with the established criteria](online-self-training-program-rated-effective-by-teachers.md) — related

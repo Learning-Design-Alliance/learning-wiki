@@ -48,3 +48,4 @@ Baseline comparisons via chi-squared test (prior AI use) and t-test (end-of-seme
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](class-level-baseline-equivalence-chatbot-vs-search-engine.md) — related
 - [The experimental group closed the prior-knowledge gap: control started with significantly higher ACT scores, but post-ACT scores showed no significant difference](experimental-closed-prior-knowledge-gap.md) — related
 - The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related
+- [Integrating the emotional intelligence training into the existing course did not come at the cost of academic course performance, with close exam averages between groups](eq-training-integrated-curriculum-academic-unchanged.md) — related

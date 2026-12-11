@@ -51,3 +51,4 @@ Independent-samples t-tests compared the gamified experimental group with the tr
 - [Gamification of web-based learning improves academic achievement among primary school students learning English](gamification-web-learning-improves-primary-achievement.md) — related
 - [Graduate students in a gamified online statistics course scored significantly higher on exams than students in a non-gamified control group](lms-gamification-higher-exam-scores.md) — related
 - [Four weeks post-intervention, midwifery students taught childbirth-protocol topics via gamification showed significantly higher knowledge scores than students taught the same topics by lecture](gamification-higher-childbirth-knowledge-four-weeks.md) — related
+- [Gamified approaches contribute to enhancements in English language skill proficiency and overall linguistic capability](gamification-enhances-english-skill-proficiency.md) — a broader claim this one bears on

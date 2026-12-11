@@ -50,3 +50,4 @@ Participant feedback from the fully online iteration, which matched the positive
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
 - [Participant satisfaction with the tournament was overwhelmingly high in both editions](pharmacotrophy-high-satisfaction.md) — related
 - [Transitioning SATTAA to fully online delivery diversified the astrophysics facilitation team nationally and internationally](sattaa-online-shift-diversified-facilitation-team.md) — related
+- [Teachers who had been involved with the Online Self-Training Program evaluated it as effective in accordance with the established criteria](online-self-training-program-rated-effective-by-teachers.md) — related

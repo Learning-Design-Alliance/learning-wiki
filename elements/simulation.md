@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 752 claims (526 for, 199 mixed, 27 against) · 487 studies (230 causal, 94 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 68 of 487 report an effect size · 739 claims rest on one study
+> **Evidence** · 754 claims (528 for, 199 mixed, 27 against) · 489 studies (232 causal, 94 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 68 of 489 report an effect size · 741 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -819,6 +819,8 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Standardised patient simulation improved SE‐12 communication self-efficacy, maintained at 6 months](../claims/sp-simulation-self-efficacy-improved-maintained-6-months.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Standardised patient simulation programme with trained professional actors for complex care scenarios"; tests this page's relationship.
 - [After standardised patient simulation, HP‐CSS perceived communication skills rose from pre-test to post-test and remained higher at 6 months in nursing students in a single-group pre-post study](../claims/sp-simulation-communication-skills-improved-maintained.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Standardised patient simulation programme with trained professional actors for complex care scenarios"; tests this page's relationship.
 - [Self-practicing ISBAR in desktop VR produced a superior learning outcome on sorting patient information compared with traditional paper-based simulation](../claims/desktop-vr-isbar-superior-sorting-outcome.md) [+W] — attached 2026-12-11 from Eva Mari Andreasen et al. (2023), which proposed "Preoperative ISBAR Desktop VR Application"; tests this page's relationship.
+- [Cognition, attitude, skills, self-efficacy and teamwork scores rose from pre-test to post-test within the total sample of NPGY and pre-clinical nurses after high-realistic dyspnea simulation teaching](../claims/dyspnea-simulation-prepost-gains-all-five-outcomes.md) [+W] — attached 2026-12-11 from Liu Y-H et al. (2023), which proposed "High-realistic situational simulation dyspnea teaching program".
+- [Experimental-group students clustered in the quadrant with better organophosphate poisoning virtual simulation scores, with a stated need to strengthen formaldehyde determination and bulk food sampling](../claims/correspondence-analysis-opi-strong-fcd-bfs-weak.md) [+W] — attached 2026-12-11 from Cai-Yun Chen et al. (2024), which proposed "Virtual simulation platform with scenario-based public health experiments for preventive medicine teaching".
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

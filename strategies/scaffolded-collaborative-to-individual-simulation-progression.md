@@ -66,6 +66,7 @@ The article recommends that collaborative simulation "should not be restricted t
 - [Embed peer simulation with targeted portrayal education as a lower-cost alternative to simulated-patient SBE](embed-peer-simulation-with-portrayal-education-strategy.md)
 - [Use a staged approach to simulated patient practice: start with peer role-play for comfort and feedback, then progress to standardised patients](staged-peer-then-sp-practice-strategy.md)
 - [Hybrid teaching sequence: simulation to introduce concepts, real experiment to manipulate, then simulation to model and generalize](hybrid-simulation-real-experiment-sequence.md)
+- [Implement PBL gradually, from prescriptive approaches in early courses to open-ended projects in later courses](gradual-pbl-implementation-prescriptive-to-open-ended.md)
 
 ## Examples
 -

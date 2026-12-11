@@ -44,6 +44,7 @@ To promote rapid learning, the study conducts two consecutive OBLS implementatio
 - [Conduct a smaller sequence of rapid-cycle studies that build on one another instead of planning a single large confirmatory study](sequence-of-smaller-rapid-cycle-dlp-studies.md)
 - [Phase the intervention through cohorts that move from development to usability/feasibility testing to efficacy testing](phased-cohort-development-usability-efficacy-testing.md)
 - [Use a train-the-trainer faculty development model with rapid-cycle quality improvement and participatory design to implement a longitudinal teamwork curriculum](train-the-trainer-participatory-qi-strategy.md)
+- [Iteratively refine and promote the open-source metaverse immersive teaching approach for emergency medical education](refine-promote-open-source-metaverse-teaching.md)
 
 ## Examples
 -

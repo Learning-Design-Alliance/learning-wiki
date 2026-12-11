@@ -54,3 +54,4 @@ Multivariate interaction analysis in the randomized pretest-posttest study showe
 - [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related
 - [The programme was not effective for the intrapersonal and stress management scales](intrapersonal-stress-scales-not-improved.md) — reports the opposite
 - [The socio-emotional program significantly improved emotional intelligence (EQ-i total, partial η² = 0.57) in third-grade students](socio-emotional-program-improved-eq-i-emotional-intelligence.md) — related
+- [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](eq-training-sel-ancova-large-effect.md) — related

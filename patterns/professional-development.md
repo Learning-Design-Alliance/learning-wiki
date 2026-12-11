@@ -201,6 +201,7 @@ This pattern is scoped to changing one observable teaching practice through enac
 - [Level 1 initial steps: address teacher beliefs through individual conferencing and establish teacher learning communities](../designs/coaching-level-1-initial-steps-beliefs-and-community-establishment.md)
 
 ## Examples
+
 - [Boston Public Schools early learning strategy](../designs/bps-early-learning-uniform-curricula-coaches-naeyc.md) — uniform early math and literacy curricula supported by teacher training and instructional coaches
 - [Multi-phase leadership academy structure](../designs/multi-phase-leadership-academy-structure.md) — summer institute, follow-up days and annual reunions for special education directors
 
@@ -224,6 +225,7 @@ This pattern is scoped to changing one observable teaching practice through enac
 - [Teaching is My Favorite Color: teacher-designed support network for teachers of color](../products/teaching-is-my-favorite-color.md)
 - [Design educator preparation around pedagogical alignment, tightly linked clinical experiences, and a developmental approach to educator learning](../strategies/preparation-program-design-three-strategies.md)
 - [Video-based coaching cycles in which teachers analyze their own discussions, practice talk moves, and reflect on effectiveness](../strategies/video-based-strengths-based-coaching-cycles.md)
+- [MyTeachingPartner video-based coaching cycle for supporting curriculum implementation](../strategies/mtp-video-based-coaching-cycle-strategy.md)
 
 ## Key Sources
 - Darling-Hammond, L., Hyler, M. E., & Gardner, M. (2017). Effective teacher professional development. *Learning Policy Institute*. [doi:10.54300/122.311](https://doi.org/10.54300/122.311)

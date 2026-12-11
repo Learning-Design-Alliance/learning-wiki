@@ -105,3 +105,5 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [The experimental group expressed higher satisfaction than the control group across five learning outcomes, with statistically significant differences](experimental-group-higher-satisfaction-five-outcomes.md) — related
 - [PBL-CBL teaching raised knowledge sharing, storage, application and innovation ability and total questionnaire scores relative to LBL](pbl-cbl-higher-knowledge-processing-ability-scores.md) — related
 - [DPC group rated clinical thinking, satisfaction, and other questionnaire items higher than the traditional group](dpc-higher-self-evaluation-satisfaction.md) — related
+- [Students rated the metaverse course's enhancement of team collaboration skills above 80% across all eight dimensions](metaverse-teamwork-satisfaction-above-80.md) — related
+- [Micro-course plus flipped classroom students reported significantly higher satisfaction than traditionally taught controls on learning interest, theoretical understanding, and communication skills](micro-course-fc-higher-satisfaction-interest-understanding-communication.md) — related

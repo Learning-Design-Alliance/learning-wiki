@@ -53,3 +53,4 @@ Multilevel meta-analysis (null model intercept test) of 180 effect sizes from 98
 - [All visual-spatial working memory task types produced a male advantage except memory for location, where a female advantage emerged](task-moderates-sex-difference-location-female-advantage.md) — a narrower finding that bears on this claim
 - [Visual memory and spatial intelligence scores did not differ significantly between male and female students in either discipline](no-sex-difference-visual-memory-spatial-intelligence.md) — related
 - [Males outperform females on WISC visual processing (gV) with a small advantage (d = 0.21), stable across battery versions](wisc-visual-processing-male-advantage.md) — related
+- [The AEL intervention showed no effect on visual–spatial working memory (d < 0.01, p = .827)](ael-working-memory-null-effect.md) — related

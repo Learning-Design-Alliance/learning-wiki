@@ -129,3 +129,4 @@ Same RCT, Results section, reporting the two examination subsections. Basic theo
 - [Reviewed studies measuring grades or scores concluded online CBL is either equivalent to or superior to traditional face-to-face delivery](cl-001-online-cbl-outcomes-equivalent-or-superior.md) — related
 - [Reviewed pre/post studies reported statistically significant knowledge gains after online CBL, with mixed results at topic level in one study](cl-002-online-cbl-prepost-knowledge-gains.md) — related
 - [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](pbl-cbl-higher-icd-encoding-exam-scores.md) — related
+- [Students taught emergency medicine with micro-course plus flipped classroom scored significantly higher on the final theory examination than students taught with traditional didactic teaching](micro-course-fc-higher-theory-test-scores.md) — related

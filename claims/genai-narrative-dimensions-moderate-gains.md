@@ -89,3 +89,4 @@ Independent-samples t-tests on Generation and Narration: “the experimental gro
 - [No significant difference between generative AI and conventional platforms in the creative identity factor of writing self-efficacy](genai-creative-identity-no-difference.md) — related
 - [SKILL intervention significantly improves oral narrative comprehension and production immediately after treatment in at-risk Grade 1–4 students](skill-improves-oral-narration-posttest.md) — related
 - [Generative AI platforms raised undergraduates’ overall writing self-efficacy (SAWSES) compared with conventional platforms](genai-platforms-writing-self-efficacy-gain.md) — related
+- [All nine components of creative writing skills improved significantly in the experimental group, which was the only group to record significant improvement at post-test](creative-writing-nine-components-improved.md) — related

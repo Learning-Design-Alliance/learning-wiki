@@ -48,3 +48,4 @@ Pre-test ANOVA check before the four-week quasi-experimental intervention found 
 - [Flipped classroom instruction produces higher post-test social connectedness scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-social-connectedness-preparatory-2019.md) — related
 - [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](mbfl-no-change-se-srl.md) — related
 - [Flipped classroom instruction produces higher post-test self-regulation scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-srl-saudi-preparatory-2019.md) — related
+- [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' self-regulated learning ability more than traditional classroom teaching.](mooc-flipped-self-regulated-learning.md) — related

@@ -81,3 +81,4 @@ WWC re-analysis of findings from both studies; corrections for clustering and mu
 - [The intervention had no impact on the control condition of mirror trials for non-alphabetic symbols](training-no-effect-non-alphabetic-symbol-mirror-trials.md) — related
 - [The intervention did not improve letter knowledge relative to the treated control](living-letters-letter-knowledge-null.md) — a narrower finding that bears on this claim
 - [Preschool phonological awareness training produced no durable effects on Grade 6 reading measures relative to control](phoneme-training-no-grade6-effect.md) — related
+- [Intervention children showed large fall-to-spring gains in emergent writing, alphabet knowledge, and phonological awareness, assessed in the intervention group only](intervention-only-gains-emergent-writing-alphabet-phonological.md) — related

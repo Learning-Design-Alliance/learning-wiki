@@ -53,6 +53,7 @@ Based on persistent clinical reasoning and prioritization limitations, the artic
 - [Use multimodal AI chatbots such as ChatGPT-4o as diagnostic support tools in dental education, particularly endodontics](multimodal-ai-chatbot-diagnostic-support-dental-education.md)
 - [Provide expert-written image hints and human oversight when using multimodal LLMs for image-based medical learning or decision support](expert-image-hints-with-human-oversight-strategy.md)
 - [Use ChatGPT 4.0 as a multilingual auxiliary learning-assistance tool for nursing education, with user quality review and institutional regulation](chatgpt-4-nursing-learning-assistance-strategy.md)
+- [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
 
 ## Examples
 -

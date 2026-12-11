@@ -56,3 +56,4 @@ Mixed-model 2 (group) × 2 (time) ANOVA in a quasi-experimental pre–post study
 - [In a TPSR-SEM hybridization quasi-experiment, control-group students improved significantly in standing long jump and speed-agility while the experimental group did not, and large baseline between-group differences diminished by post-test](hybridized-tpsr-sem-control-group-fitness-gains.md) — related
 - [Teaching physical skills produces significant physical changes in preschoolers compared with no physical skills teaching](physical-skills-teaching-significant-physical-changes.md) — related
 - [Each structured 16-week exercise program produced significant pre-to-post improvements on multiple physical fitness tests in preschool children](structured-exercise-programs-prepost-fitness-improvements.md) — related
+- [Seven weeks of adapted versus classic basketball produce no significant differences in physical fitness measures between groups](adapted-pe-fitness-no-difference.md) — related

@@ -54,3 +54,4 @@ Observational analysis of 2011-12 attendance records for 24,854 three- and four-
 - [Attendance in pre-kindergarten and kindergarten is important for young learners](prek-kindergarten-attendance-importance.md) — related
 - [Learning bias in early warning systems over-identifies African American and Hispanic students as at-risk due to biased disciplinary and attendance data](ews-learning-bias-over-identifies-minority-students.md) — related
 - [Neighborhood-disadvantage associations with connectivity change are no longer significant after adjustment for race and ethnicity](neighborhood-findings-nonsignificant-race-adjustment.md) — related
+- [Chilean VI Region preschool children were absent for 14.2% of school days on average and 52.1% were chronically absent between 2011 and 2017](chilean-preschool-high-absenteeism-rates.md) — related

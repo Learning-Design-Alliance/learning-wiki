@@ -143894,5 +143894,645 @@
  "media-design\tword-spaced Chinese text\tnormal unspaced Chinese text": {
   "label": "Word-spaced Chinese text vs unspaced Chinese text",
   "treatment_is_a": true
+ },
+ "active-learning\t1-h active-learning training on psychological safety and trust\tno specific training": {
+  "label": "Psychological-safety and trust training vs no specific training",
+  "treatment_is_a": true
+ },
+ "active-learning\t1-h active-learning training using role-plays and discussions on psychological safety and trust\tno specific training on psychological safety and trust": {
+  "label": "Psychological-safety and trust training vs no specific training",
+  "treatment_is_a": true
+ },
+ "active-learning\t1-h training on psychological safety and trust\tno specific training": {
+  "label": "Psychological-safety and trust training vs no specific training",
+  "treatment_is_a": true
+ },
+ "active-learning\t1-hour active-learning training on psychological safety and trust\tno specific training on psychological safety and trust": {
+  "label": "Psychological-safety and trust training vs no specific training",
+  "treatment_is_a": true
+ },
+ "active-learning\t1-hour training targeting psychological safety and trust\tno specific training on psychological safety and trust": {
+  "label": "Psychological-safety and trust training vs no specific training",
+  "treatment_is_a": true
+ },
+ "active-learning\tKARA module\tconventional lecture method": {
+  "label": "KARA module vs conventional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL-trained teachers\tteachers not trained in PBL": {
+  "label": "PBL teacher training vs no PBL teacher training",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL-trained teachers\tuntrained teachers using traditional methods": {
+  "label": "PBL teacher training vs no PBL teacher training",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL-trained teachers using problem-based learning\tteachers not trained in PBL using traditional methods": {
+  "label": "PBL teacher training vs no PBL teacher training",
+  "treatment_is_a": true
+ },
+ "active-learning\tPjBL combined with Think–Pair–Share\ttraditional teaching": {
+  "label": "Project-based learning vs traditional or teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tPjBL-TPS course model\tpost-course self-assessment reference": {
+  "label": "PjBL-TPS course model vs post-course self-assessment reference",
+  "treatment_is_a": true
+ },
+ "active-learning\tPjBL-TPS course model\ttraditional teaching approach": {
+  "label": "Project-based learning vs traditional or teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tProject-Based Learning (PBL)\tteacher-centered/non-PBL instruction": {
+  "label": "Project-based learning vs traditional or teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tProject-based learning in engineering education\tConventional or non-PBL instruction": {
+  "label": "Project-based learning vs traditional or teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tStudent-centered PBL with the teacher as facilitator\tTeacher-centered instruction with the teacher as knowledge disseminator": {
+  "label": "Project-based learning vs traditional or teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tTransition to PBL implementation\tPre-transition or non-PBL implementation": {
+  "label": "Project-based learning vs traditional or non-PBL implementation",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning heuristic problem solving (ALHPS)\tnon-equivalent control group": {
+  "label": "Active-learning heuristic problem-solving vs control-group instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning heuristic problem-solving approach\tcontrol-group instruction": {
+  "label": "Active-learning heuristic problem-solving vs control-group instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning heuristic problem-solving strategies\tcontrol-group instruction": {
+  "label": "Active-learning heuristic problem-solving vs control-group instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcompetence-oriented instructional strategies\ttraditional didactic instructional strategies": {
+  "label": "Competence-oriented instructional strategies vs traditional didactic instructional strategies",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist approach\ttraditional teacher-centered method": {
+  "label": "Constructivist instruction vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist approach\ttraditional teacher-centered methods": {
+  "label": "Constructivist instruction vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist classroom\ttraditional classroom": {
+  "label": "Constructivist classroom vs traditional classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tconstructivist reading instruction\ttraditional teacher-centered instruction": {
+  "label": "Constructivist instruction vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning instruction\tregular lecture-based instruction": {
+  "label": "Cooperative learning vs regular lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning pedagogies\tregular lecture-based instruction": {
+  "label": "Cooperative learning vs regular lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tguided inquiry-based conceptual tutorial in small groups\ttraditional lecture-based instruction": {
+  "label": "Guided inquiry-based small-group tutorial vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tguided inquiry-based tutorial in small groups\ttraditional lecture-based instruction": {
+  "label": "Guided inquiry-based small-group tutorial vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinquiry learning\ttraditional teaching": {
+  "label": "Inquiry learning vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tmicro-course plus flipped classroom\ttraditional didactic teaching": {
+  "label": "Flipped classroom with a micro-course vs traditional didactic teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based learning\tteacher-centered instruction": {
+  "label": "Project-based learning vs traditional or teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tpsychological-safety and trust training\tno specific training": {
+  "label": "Psychological-safety and trust training vs no specific training",
+  "treatment_is_a": true
+ },
+ "active-learning\tteachers trained to implement PBL\tteachers not trained in PBL using traditional methods": {
+  "label": "PBL teacher training vs no PBL teacher training",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based innovative teaching concept\tconventional teaching concept": {
+  "label": "autonomy-supportive teaching vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based innovative teaching concept\tpreexisting conventional teaching concept": {
+  "label": "autonomy-supportive teaching vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based innovative teaching concept\tpreexisting teaching concept": {
+  "label": "autonomy-supportive teaching vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based psychiatry course with learner choice and supportive methods\tusual psychiatry course with lecturer-assigned interviews and conventional teaching": {
+  "label": "autonomy-supportive teaching vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based teaching with choice, team building, group discussion, and positive feedback\tconventional teaching": {
+  "label": "autonomy-supportive teaching vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based teaching with discussions, team building, choice, and positive feedback\tconventional teaching with assigned cases and critical constructive feedback": {
+  "label": "autonomy-supportive teaching vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based teaching with group support, choice, and positive feedback\tconventional teaching": {
+  "label": "autonomy-supportive teaching vs conventional teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tonline flipped classroom\ttraditional delivery": {
+  "label": "flipped classroom vs traditional delivery",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent choice in distributing topics, patients, time slots, and interviews\tlecturer-assigned interviews": {
+  "label": "student choice vs lecturer-assigned allocation",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tUED Section 1\tBefore Section 1": {
+  "label": "post-section/intervention vs pre-section/intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\teight weeks of explicit audio-visual vocabulary instruction\tpre-test before the intervention": {
+  "label": "explicit audio-visual vocabulary instruction vs pre-intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texperimental group before strategy training\tcontrol group before strategy training": {
+  "label": "experimental group vs control group at pre-intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplanation of scientific-argument criteria and role distribution\tno explanation of scientific-argument criteria or role division": {
+  "label": "explicit scientific-argument criteria-and-role instruction vs no such instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tguessing, keyword, and semantic mapping strategy training\tconventional training": {
+  "label": "vocabulary strategy training vs conventional vocabulary training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tguessing, keyword, and semantic-mapping strategy training\tconventional vocabulary training": {
+  "label": "vocabulary strategy training vs conventional vocabulary training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmotor development-focused exercise training\tfree play or ordinary PE curriculum": {
+  "label": "motor-development-focused exercise vs free play or ordinary physical education",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmotor development-focused exercise training\tfree play or ordinary physical education curriculum": {
+  "label": "motor-development-focused exercise vs free play or ordinary physical education",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tparent training\tpre-training baseline": {
+  "label": "parent training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tparental prosocial-behavior training\tpre-training": {
+  "label": "parental prosocial-behavior training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tparental prosocial-behavior training\tpre-training baseline": {
+  "label": "parental prosocial-behavior training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tparental training through session 1\tpretest before training": {
+  "label": "parent training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tparental training through session 2\tpretest before training": {
+  "label": "parent training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tparental training through session 3\tpretest before training": {
+  "label": "parent training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tparental training through session 4\tpretest before training": {
+  "label": "parent training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tscientific-argument criteria instruction and assigned argumentation roles\tno argumentation-criteria instruction or role division": {
+  "label": "explicit scientific-argument criteria-and-role instruction vs no such instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tscientific-argument criteria instruction and role distribution\tno scientific-argument criteria instruction or role distribution": {
+  "label": "explicit scientific-argument criteria-and-role instruction vs no such instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tscientific-argumentation criteria instruction\tno scientific-argumentation criteria instruction": {
+  "label": "explicit scientific-argument criteria instruction vs no such instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tvocabulary learning strategy training\tbefore training": {
+  "label": "vocabulary strategy training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tvocabulary learning strategy training\tpre-training motivation; no post-training control-group motivation comparison reported": {
+  "label": "vocabulary strategy training vs pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tvocabulary strategy training including the keyword method\tbefore training": {
+  "label": "keyword-method vocabulary strategy training vs pre-training",
+  "treatment_is_a": true
+ },
+ "fading\tsystematically faded CICO supports\tfull CICO": {
+  "label": "faded vs full CICO support",
+  "treatment_is_a": true
+ },
+ "fading\tsystematically faded teacher daily-report-card feedback and coordinator support\tfull CICO implementation": {
+  "label": "faded vs full CICO support",
+  "treatment_is_a": true
+ },
+ "fading\tsystematically reduced teacher feedback during CICO fading\tpre-fading CICO intervention": {
+  "label": "faded vs full CICO support",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback\tno feedback or treatment/control comparison": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfinal instruction sheet after peer assessment\tdraft instruction sheet before peer assessment": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tweb-based immediate feedback\tno facilitation": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tExclusively strengths-based positive feedback\tCritical constructive feedback": {
+  "label": "strengths-based positive feedback vs critical constructive feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thighly informative feedback\tessential feedback as usual": {
+  "label": "highly informative feedback vs essential feedback as usual",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpsychological-safety and trust training\tno specific training": {
+  "label": "psychological-safety and trust training vs no specific training",
+  "treatment_is_a": true
+ },
+ "feedback-type\tstrengths-based positive feedback\tcritical constructive feedback": {
+  "label": "strengths-based positive feedback vs critical constructive feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tFour weekly mini-CEX assessments with direct observation and verbal feedback\tConventional supervision during internship and summative checklist evaluation": {
+  "label": "Mini-CEX formative assessment with feedback vs conventional supervision and summative checklist evaluation",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tclinical skills simulation with multisource formative assessment\ttraditional clinical skills training without formative assessment": {
+  "label": "Multisource formative assessment in clinical-skills simulation vs traditional training without formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tclinical-skills simulation with multisource formative assessment\ttraditional clinical-skills training without formative assessment": {
+  "label": "Multisource formative assessment in clinical-skills simulation vs traditional training without formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tfinal instruction sheet after peer assessment\tinitial draft before peer assessment": {
+  "label": "Final/revised instruction sheet after peer assessment vs initial draft before peer assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative assessment in simulated clinical-skills training\ttraditional training without formative assessment": {
+  "label": "Formative assessment in simulated clinical-skills training vs traditional training without formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative-assessment simulated clinical-skills course\ttraditional clinical-skills training without formative assessment": {
+  "label": "Formative assessment in simulated clinical-skills training vs traditional training without formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tfour weekly mini-CEX formative assessments with direct observation and feedback\tconventional supervision and end-of-course checklist evaluation": {
+  "label": "Mini-CEX formative assessment with feedback vs conventional supervision and summative checklist evaluation",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tfour weekly mini-CEX formative assessments with direct observation and feedback\tconventional supervision during internship plus end-of-course checklist evaluation": {
+  "label": "Mini-CEX formative assessment with feedback vs conventional supervision and summative checklist evaluation",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmultisource formative assessment course\tnegative or indifferent student sentiment": {
+  "label": "Multisource formative-assessment course vs negative or indifferent student sentiment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmultisource formative assessment course\ttraditional training without formative assessment": {
+  "label": "Multisource formative assessment vs traditional training without formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmultisource formative assessment with online and in-class feedback\ttraditional clinical-skills training without formative assessment": {
+  "label": "Multisource formative assessment with online and in-class feedback vs traditional training without formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tsimulated clinical-skills course with multisource formative assessment\ttraditional clinical-skills training without formative assessment": {
+  "label": "Multisource formative assessment in simulated clinical-skills training vs traditional training without formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tsimulated clinical-skills training with multisource formative assessment\ttraditional clinical-skills training without formative assessment": {
+  "label": "Multisource formative assessment in simulated clinical-skills training vs traditional training without formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tweekly mini-CEX formative assessments with verbal feedback\tconventional supervision and end-of-course summative checklist": {
+  "label": "Mini-CEX formative assessment with feedback vs conventional supervision and summative checklist evaluation",
+  "treatment_is_a": true
+ },
+ "gamification\tEdmodo with points system and leaderboard\tnon-gamified Edmodo or comparison condition": {
+  "label": "Gamified Edmodo with points and leaderboard vs non-gamified Edmodo",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! 1–60 min daily-use group\tpre-intervention": {
+  "label": "Kahoot use vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! activities\tconventional pedagogical approaches": {
+  "label": "Kahoot-based instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! activities\ttextbook-only science learning": {
+  "label": "Kahoot-based instruction vs textbook-only instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! activities\ttraditional textbook-based instruction": {
+  "label": "Kahoot-based instruction vs textbook-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! activities at least once a week\ttextbook-only science learning": {
+  "label": "Kahoot-based instruction vs textbook-only instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! activities at least weekly\ttextbook-only instruction": {
+  "label": "Kahoot-based instruction vs textbook-only instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! activities at least weekly\ttextbook-only science instruction": {
+  "label": "Kahoot-based instruction vs textbook-only instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! activities in science lessons\ttextbook-only science instruction": {
+  "label": "Kahoot-based instruction vs textbook-only instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! activities integrated into science curricula\tconventional textbook-based instruction": {
+  "label": "Kahoot-based instruction vs textbook-based instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! digital tool activities\ttextbook-only science learning": {
+  "label": "Kahoot-based instruction vs textbook-only instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! use for more than 60 minutes daily\tpre-intervention scores in the same group": {
+  "label": "Kahoot use vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! use in the more-than-60-min daily-use group\tpre-intervention baseline": {
+  "label": "Kahoot use vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot! use with more than 60 minutes of daily game playing\tpre-intervention baseline": {
+  "label": "Kahoot use vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tKahoot-based gamification CPR education\tconventional lecture/practical CPR education": {
+  "label": "Kahoot-based gamified CPR education vs conventional CPR education",
+  "treatment_is_a": true
+ },
+ "gamification\tOnline course sessions using Kahoot\tSessions without Kahoot": {
+  "label": "Kahoot-based sessions vs sessions without Kahoot",
+  "treatment_is_a": true
+ },
+ "gamification\tPrevina board game\tpre-test": {
+  "label": "Previna board game intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tPrevina board game\tpre-test baseline before the intervention": {
+  "label": "Previna board game intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tPrevina board game\tpre-test before the intervention": {
+  "label": "Previna board game intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tcollaborative gamified virtual dance\tface-to-face dance": {
+  "label": "Collaborative gamified virtual dance vs face-to-face dance",
+  "treatment_is_a": true
+ },
+ "gamification\tcollaborative gamified virtual dance in Zoom\tface-to-face instructional dance": {
+  "label": "Collaborative gamified virtual dance vs face-to-face instructional dance",
+  "treatment_is_a": true
+ },
+ "gamification\tcollaborative gamified virtual dance using an inverted-class approach\tface-to-face instructional dance classes": {
+  "label": "Collaborative gamified virtual dance vs face-to-face instructional dance",
+  "treatment_is_a": true
+ },
+ "gamification\tcollaborative virtual gamified dance\tface-to-face instructional dance": {
+  "label": "Collaborative gamified virtual dance vs face-to-face instructional dance",
+  "treatment_is_a": true
+ },
+ "gamification\tfolkloric gamified dance on Zoom\tno comparison stated": {
+  "label": "Gamified virtual dance vs comparison not stated",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification CPR training using Kahoot\tpre-training baseline": {
+  "label": "Kahoot-based gamified CPR training vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified EFL/ESL instruction\tcontrol or non-gamified instruction": {
+  "label": "Gamified EFL/ESL instruction vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified EFL/ESL instruction\tnon-gamified or conventional instruction": {
+  "label": "Gamified EFL/ESL instruction vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified EFL/ESL instruction\tnon-gamified or traditional instruction": {
+  "label": "Gamified EFL/ESL instruction vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified EFL/ESL instruction\tnot stated": {
+  "label": "Gamified EFL/ESL instruction vs comparison not stated",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified EFL/ESL instruction\ttraditional pedagogical intervention": {
+  "label": "Gamified EFL/ESL instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning\tcontrol group or non-gamified learning": {
+  "label": "Gamified learning vs non-gamified learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning\tcontrol instruction": {
+  "label": "Gamified learning vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified methods\ttraditional pedagogical interventions": {
+  "label": "Gamified instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified platform and gamified course\tconventional course methodology": {
+  "label": "Gamified course/platform vs conventional course methodology",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified platform and gamified course\tconventional methodology": {
+  "label": "Gamified course/platform vs conventional course methodology",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified platform plus gamified course activities\tconventional course methodology": {
+  "label": "Gamified course/platform vs conventional course methodology",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified virtual dance group\tface-to-face dance group": {
+  "label": "Gamified virtual dance vs face-to-face dance",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified virtual dance in Zoom\tface-to-face instructional dance": {
+  "label": "Gamified virtual dance vs face-to-face instructional dance",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified virtual dance in collaborative Zoom environments\tface-to-face instructional dance": {
+  "label": "Collaborative gamified virtual dance vs face-to-face instructional dance",
+  "treatment_is_a": true
+ },
+ "gamification\timmediate post-test\tpost-test 2": {
+  "label": "Immediate post-test vs later post-test",
+  "treatment_is_a": true
+ },
+ "gamification\tpost-intervention conventional teaching\tpre-intervention conventional teaching": {
+  "label": "Post-intervention teaching vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tproblem-based game for English listening comprehension\tconventional instruction": {
+  "label": "Problem-based game instruction vs conventional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\trole-playing CPR education\tKahoot-based gamification CPR education": {
+  "label": "Role-playing CPR education vs Kahoot-based gamified CPR education",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game application\tno comparison group": {
+  "label": "Serious game application vs comparison not stated",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game application\tno comparison reported": {
+  "label": "Serious game application vs comparison not stated",
+  "treatment_is_a": true
+ },
+ "gamification\tserious game application\tnot stated; no comparison condition": {
+  "label": "Serious game application vs comparison not stated",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tconceptual guided-inquiry tutorial in small groups\ttraditional lecture-based instruction": {
+  "label": "guided-inquiry tutorial vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided inquiry-based conceptual tutorial\ttraditional lecture-based instruction": {
+  "label": "guided-inquiry tutorial vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided inquiry-based conductors and insulators tutorial\ttraditional lecture-based instruction": {
+  "label": "guided-inquiry tutorial vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided inquiry-based tutorial in small groups\ttraditional lecture-based instruction": {
+  "label": "guided-inquiry tutorial vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided-inquiry tutorial\tpretest before tutorial instruction": {
+  "label": "guided-inquiry tutorial vs pretest-before-tutorial instruction",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided-inquiry tutorial in small groups\ttraditional lecture-based instruction": {
+  "label": "guided-inquiry tutorial vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "learner-difference\t11-year-old participants\tyounger participants": {
+  "label": "older vs younger participants",
+  "treatment_is_a": true
+ },
+ "learner-difference\t11-year-old participants\tyounger participants aged 8–10": {
+  "label": "older vs younger participants",
+  "treatment_is_a": true
+ },
+ "media-design\tArial font\tother tested fonts": {
+  "label": "Arial font vs other fonts",
+  "treatment_is_a": true
+ },
+ "media-design\tRoboto font\tother tested fonts": {
+  "label": "Roboto font vs other fonts",
+  "treatment_is_a": true
+ },
+ "media-design\tarrow-enriched static pictures\tstatic pictures": {
+  "label": "Arrow-enriched static pictures vs static pictures",
+  "treatment_is_a": true
+ },
+ "media-design\tauditory presentation\tvisual presentation": {
+  "label": "Auditory presentation vs visual presentation",
+  "treatment_is_a": true
+ },
+ "media-design\tdifferent image sets\tother image sets": {
+  "label": "One image set vs other image sets",
+  "treatment_is_a": true
+ },
+ "media-design\tdifferent levels of stimulus naturalness and humanness\tother levels of stimulus naturalness and humanness": {
+  "label": "One stimulus naturalness/humanness level vs other levels",
+  "treatment_is_a": true
+ },
+ "media-design\tdifferent physical modalities, stimulus formats, actor ages, or presentation times\tother physical modalities, stimulus formats, actor ages, or presentation times": {
+  "label": "One physical modality, stimulus format, actor age, or presentation time vs other levels",
+  "treatment_is_a": true
+ },
+ "media-design\tdifferent stimulus intensities or intensity-reduction methods\tother stimulus intensities or intensity-reduction methods": {
+  "label": "One stimulus intensity or intensity-reduction method vs other levels",
+  "treatment_is_a": true
+ },
+ "media-design\teach tested font as a student's best-fitting font\tother tested fonts": {
+  "label": "Student's best-fitting font vs other fonts",
+  "treatment_is_a": true
+ },
+ "media-design\teach tested font as a student's worst-fitting font or font clash\tother tested fonts": {
+  "label": "Student's worst-fitting or clashing font vs other fonts",
+  "treatment_is_a": true
+ },
+ "media-design\tmorning enriched static pictures\tafternoon enriched static pictures": {
+  "label": "Morning vs afternoon for enriched static pictures",
+  "treatment_is_a": true
+ },
+ "media-design\tmorning video\tafternoon video": {
+  "label": "Morning vs afternoon for video",
+  "treatment_is_a": true
+ },
+ "media-design\tnarrow character spacing\tnormal and wide character spacing": {
+  "label": "Narrow character spacing vs normal and wide character spacing",
+  "treatment_is_a": true
+ },
+ "media-design\tnormal character spacing\tnarrow and wide character spacing": {
+  "label": "Normal character spacing vs narrow and wide character spacing",
+  "treatment_is_a": true
+ },
+ "media-design\tvideo\tenriched static-pictures": {
+  "label": "Video vs enriched static pictures",
+  "treatment_is_a": true
+ },
+ "media-design\tvideo\tstatic pictures": {
+  "label": "Video vs static pictures",
+  "treatment_is_a": true
+ },
+ "media-design\tvideo visualization\tenriched static pictures": {
+  "label": "Video visualization vs enriched static pictures",
+  "treatment_is_a": true
+ },
+ "media-design\tvisual presentation\tauditory presentation": {
+  "label": "Auditory presentation vs visual presentation",
+  "treatment_is_a": false
+ },
+ "media-design\twide character spacing\tnarrow and normal character spacing": {
+  "label": "Wide character spacing vs narrow and normal character spacing",
+  "treatment_is_a": true
  }
 }

@@ -77,3 +77,4 @@ Secondary control-model analysis of the same 548-teacher sample; the quote repor
 - [Self-efficacy, but not attitudes towards technology, predicted negative experiences, explaining 23% of variance; openness to change and school support predicted neither outcome.](self-efficacy-predicts-negative-online-teaching-experiences.md) — related
 - [Supportive coaching had no direct impact on technology integration strategies due to standardized testing](coaching-no-direct-impact-tech-integration.md) — related
 - [High school science achievement, but not science interest, directly predicted AI use at age 24 (β = .18, p < .001)](science-achievement-predicts-adult-ai-use.md) — related
+- [The path model explains 53.8% of variance in intention to use frequently, 25.9% in intention to verify information, and 65.0% in responsible use](sem-explained-variance-chatgpt-attitude-constructs.md) — related

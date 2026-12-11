@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 186 claims (121 for, 60 mixed, 5 against) · 140 studies (60 associational, 43 causal, 23 review, 6 design, 5 quant-synthesis, 2 qualitative, 1 theoretical), `q1`–`q4` · 35 of 140 report an effect size · 184 claims rest on one study
+> **Evidence** · 187 claims (122 for, 60 mixed, 5 against) · 141 studies (60 associational, 43 causal, 23 review, 6 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 36 of 141 report an effect size · 185 claims rest on one study
 
 ## Description
 Self-efficacy is "people's beliefs in their ability to perform a course of action required to achieve a specific task" ([Bandura, 1977](https://doi.org/10.1037/0033-295x.84.2.191)). The theory's central claim is specificity: self-efficacy is not a general trait like self-confidence or self-concept, and it is not the same as documented ability. A learner's self-efficacy for "correctly subtracting fractions" is a distinct belief from their self-efficacy for "writing a persuasive essay," even though both might contribute to a broader (and much less predictive) sense of being "good at school" ([Seifert & Sutton, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_on_learning)). Because self-efficacy beliefs are self-constructed rather than measured, they can diverge from true capability in either direction; the most functional level is at or slightly above actual capacity (Bandura, 1997).
@@ -234,6 +234,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [Self-efficacy shows a strong positive pooled correlation with students' mathematics learning ability in Indonesia (M* = 0.65)](../claims/self-efficacy-math-ability-indonesia-pooled-r065.md) [+M] — attached 2026-12-10 from Muhtadi et al. (2022), which proposed "Mathematical self-efficacy as a malleable belief in one's capability to organize and perform actions".
 - [A game-based simulation workshop significantly increased radiology residents' self-efficacy for knowledge assessment and hands-on skills](../claims/se-gains-after-game-based-simulation-radiology.md) [+W] — attached 2026-12-10 from Maria Fatima Ali et al. (2021), which proposed "Bandura's self-efficacy as an outcome measure for simulation-based education".
 - [Marking mathematics tasks as difficult lowers lower secondary students’ self-efficacy for the same tasks](../claims/difficult-marking-lowers-math-self-efficacy.md) [+W] — attached 2026-12-11 from Herset M et al. (2023), which proposed "Bandura’s four sources of self-efficacy as the article’s explanatory framework".
+- [Academic self-efficacy has a moderate positive pooled association with academic engagement (d = 0.54)](../claims/se-academic-engagement-moderate-pooled-effect.md) [+W] — attached 2026-12-11 from Fatimah et al. (2024), which proposed "Academic self-efficacy as confidence in organising and performing actions to achieve academic results".
 
 ## The evidence by question
 

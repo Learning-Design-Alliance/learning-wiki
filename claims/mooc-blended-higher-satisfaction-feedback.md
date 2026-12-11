@@ -49,3 +49,4 @@ Feedback was measured with an 18-item, five-part scale designed for this study (
 - [Teachers report significantly higher satisfaction with the MOOC-HFS blended model across all questionnaire items](mooc-hfs-higher-teacher-satisfaction.md) — related
 - [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related
 - [MOOC-HFS blended model improves course experience across all CEQ subscales with large effect sizes](mooc-hfs-improves-course-experience-ceq.md) — related
+- [Blended learning differs from face-to-face learning in satisfaction with structure rationality and promotion of self-learning, but not on six other satisfaction items](bl-ecg-satisfaction-structure-self-learning.md) — related

@@ -50,3 +50,4 @@ Quasi-experimental pre-test/post-test study of 145 Primary Education students (e
 - [Moral-emotion gains from the intervention appeared in girls but not in boys](cpbl-moral-emotion-gains-girls-not-boys.md) — a narrower finding that bears on this claim
 - [Experimental-group membership predicted literacy competence one year later, while moral emotions, online empathy, and anger management did not](intervention-group-predicts-literacy-longitudinal.md) — related
 - [Moral emotions, online empathy, and anger management related to social and emotional competencies and empathy but not to literacy competence](moral-emotions-online-empathy-anger-not-literacy.md) — related
+- [Post-intervention qualitative evaluation suggested the intervention promoted social competencies and positive identity, plus anger management, family communication and assertiveness](qualitative-evaluation-sel-positive-effects.md) — related

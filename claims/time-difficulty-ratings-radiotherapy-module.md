@@ -73,3 +73,5 @@ Technical-level item from the same evaluation: median 4 with IQR 0 on the six-po
 - [Most PHYS 170 students judge the course's mathematics and calculus level appropriate for their ability](phys170-math-level-judged-appropriate.md) — related
 - [Students evaluated the CPS experience positively, most appreciating group discussion and knowledge sharing](students-evaluate-cps-positively.md) — related
 - [Students judged activity difficulty as balanced overall, but a minority found the topics hard and interest gains were higher for high-energy astrophysics than for solar system work](ssdc-outreach-difficulty-and-interest-patterns.md) — related
+- [The vast majority of module participants consider the module effective, especially for digital skills](educator-satisfaction-competency-module.md) — related
+- [Focus group participants found the game useful in education and everyday life but judged its academic level slightly too low](focus-group-found-game-useful-but-academic-level-too-low.md) — related

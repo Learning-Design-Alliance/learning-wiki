@@ -48,6 +48,7 @@ The article recommends a set of implementable practices drawn from its own exper
 ## Related Strategies
 
 - [Support consistent, compassionate remote communication with relatives of ICU patients using structured aids and teleconferencing](structured-remote-communication-icu-relatives.md)
+- [Enabling practices for remote facilitation: pre-briefing technical checks, technology orientation, rehearsal, and on-site support](remote-facilitation-enabling-practices.md)
 
 ## Examples
 -

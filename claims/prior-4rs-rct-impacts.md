@@ -47,3 +47,4 @@ Background finding the abstract attributes to Brown, Jones, LaRusso & Aber (2010
 ## Related Claims
 - [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](sel-classroom-level-class-effects.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — a broader claim this one bears on
+- [In the 4Rs + MTP trial, teachers with high compliance propensity showed higher classroom emotional support and lower children's school absences than their control counterparts](4rs-mtp-high-compliance-higher-emotional-support-lower-absences.md) — a narrower finding that bears on this claim

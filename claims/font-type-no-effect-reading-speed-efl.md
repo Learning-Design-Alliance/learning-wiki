@@ -53,3 +53,4 @@ Independent t-test comparing Chapman-Cook speed scores for Arial (M = 16.14) and
 - [Font type, font size, and line spacing have no significant effect on EFL learners' reading comprehension](typography-no-effect-comprehension-efl.md) — related
 - [Line spacing (set solid vs. double) has no significant effect on EFL learners' reading speed](line-spacing-no-effect-reading-speed-efl.md) — related
 - [Reading speed (legibility) is more sensitive to typographical factors than comprehension and recall](legibility-more-sensitive-than-comprehension-recall.md) — a broader claim this one bears on
+- [Passages presented in Roboto and Arial fonts were read significantly faster by third- to fifth-graders than passages in the other tested fonts](roboto-arial-faster-group-font-effect.md) — related

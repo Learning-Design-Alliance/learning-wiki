@@ -36,7 +36,7 @@ sources:
 # Adaptive Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 98 claims (55 for, 39 mixed, 4 against) · 92 studies (32 causal, 21 review, 14 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 15 of 92 report an effect size · 90 claims rest on one study
+> **Evidence** · 100 claims (57 for, 39 mixed, 4 against) · 93 studies (33 causal, 21 review, 14 design, 10 quant-synthesis, 7 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 15 of 93 report an effect size · 92 claims rest on one study
 
 ## Conditional relationship
 
@@ -149,6 +149,8 @@ Re-read 2026-10-15: the claims below were read against the model above and do no
 - [The expertise reversal effect is asymmetric: providing novices with assistance has a stronger effect than withholding assistance from experts](../claims/expertise-reversal-asymmetric-provide-assistance.md) [+W] — attached 2026-11-24 from Leonard Tetzlaff et al. (2025), which proposed "Adjust the amount of instructional assistance to learners' domain knowledge, providing more assistance the lower the domain knowledge"; tests this page's relationship.
 - [The adaptive-difficulty steering game induced a high and stable mean level of Flow across all sessions](../claims/adaptive-steering-game-induces-stable-flow.md) [+W] — attached 2026-12-02 from Cowley BU et al. (2019), which proposed "Design Flow-inducing learning tasks by continually adapting challenge to the learner's current skill with clear goals and immediate feedback".
 - [An online-based formative assessment interface with feedback and adaptive assignments helped increase pre-service teachers' performance in a sustainable and flipped STEM course](../claims/formative-assessment-interface-increased-pst-performance.md) [+W] — attached 2026-12-02 from Jin Su Jeong; David González-Gómez; Félix Yllana Prieto (2020), which proposed "Use immediate feedback plus instructor-recalibrated adaptive assignments matched to each PST's capability in flipped STEM formative assessment"; tests this page's relationship.
+- [In-service personnel using an adaptive microlearning system reported significantly lower cognitive load than those using a conventional microlearning system](../claims/aml-lower-cognitive-load-than-cml.md) [+W] — attached 2026-12-11 from Zhu et al. (2024), which proposed "Incorporate adaptive microlearning systems into corporate training programs as an alternative to conventional microlearning"; tests this page's relationship.
+- [In-service personnel using an adaptive microlearning system showed significantly greater learning adaptability than those using a conventional microlearning system](../claims/aml-greater-learning-adaptability-than-cml.md) [+W] — attached 2026-12-11 from Zhu et al. (2024), which proposed "Incorporate adaptive microlearning systems into corporate training programs as an alternative to conventional microlearning"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

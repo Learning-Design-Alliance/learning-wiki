@@ -31,7 +31,7 @@ sources:
 # Flexible Grouping
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 44 claims (20 for, 21 mixed, 3 against) · 48 studies (15 causal, 11 quant-synthesis, 9 review, 4 qualitative, 3 associational, 3 design, 3 theoretical), `q1`–`q4` · 9 of 48 report an effect size · 33 claims rest on one study
+> **Evidence** · 45 claims (21 for, 21 mixed, 3 against) · 49 studies (16 causal, 11 quant-synthesis, 9 review, 4 qualitative, 3 associational, 3 design, 3 theoretical), `q1`–`q4` · 9 of 49 report an effect size · 34 claims rest on one study
 
 ## Conditional relationship
 
@@ -167,6 +167,7 @@ Claims bearing on group work that this page did not cite before, read only for t
 - [In one flipped calculus study, prior achievement level had no significant main effect on self-efficacy, although it interacted with teaching method](../claims/prior-achievement-null-self-efficacy.md) [~W]
 - [Across 11 modules of one ALEKS Algebra 1 class, the within-module grouping method obtained more favorable outer-fringe overlap metrics than random grouping and grouping by course score, on average](../claims/within-module-grouping-beats-random-and-score-metrics.md) [+W] — attached 2026-10-27 from Lechuga et al. (2023), which proposed "Use multidimensional learning data from personalized tutoring systems to form student groups with content recommendations, bridging personalized instruction and classroom pedagogy".
 - [Ability-grouping composition in reciprocal teaching of collaborative learning significantly affects individual achievement, with the high homogeneous group showing the largest mean gain (19.5) and the low homogeneous group the smallest (11.75)](../claims/ability-grouping-affects-individual-achievement-rt.md) [+W] — attached 2026-11-03 from Sumadi et al. (2017), which proposed "Form collaborative-learning groups deliberately, considering ability composition, because grouping type significantly shapes both achievement and social-skill outcomes".
+- [LML-based MECG heterogeneous groups perform significantly better than random groups on 4 of 6 team-performance scales in higher education](../claims/lml-mecg-groups-outperform-random-four-scales.md) [+W] — attached 2026-12-11 from Vallès-Català T (2023), which proposed "Form collaborative groups with a scientific, criterion-based automatic method rather than randomly, by self-selection, or by teacher intuition".
 
 ## Objective and learner-valued goal
 

@@ -74,3 +74,4 @@ Bonferroni post hoc within-group pairwise comparisons of knowledge scores in the
 - [Knowledge gains from the KOP game were maintained over 4 weeks and matched the control group's performance immediately after its own game play](kop-knowledge-maintenance-4-weeks.md) — related
 - [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
 - [Follow-up knowledge scores remained higher in the intervention groups than in the control groups 2 months after the intervention](fcnpe-followup-scores-still-higher.md) — related
+- [Imprisoned women's STI knowledge scores rose from a pre-test mean of 23.62 (± 3.23) to 27.93 (± 2.28) immediately after a single session with the Previna board game, in a single-group pre-post study with no comparison group](previna-board-game-immediate-sti-knowledge-increase.md) — related

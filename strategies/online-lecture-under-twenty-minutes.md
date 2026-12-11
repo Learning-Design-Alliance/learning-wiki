@@ -65,6 +65,7 @@ The article synthesizes FL literature recommendations that online lectures shoul
 - [Combine flipped instruction with video screencasting, collaborative writing, and in-class teacher-learner interaction and negotiation](flipped-writing-active-engagement-techniques.md)
 - [Keep pre-recorded flipped-course video lessons as short as possible](limit-flipped-preview-videos-short.md)
 - [Use a very short (under 5 minutes) instructional video teaching a concrete graphical trend-identification procedure to improve novice teachers' prediction of learning progress](short-video-tukey-tri-split-instruction-strategy.md)
+- [Nursing educators should build their own online micro-video resources matched to their teaching content and learners](educator-built-online-microvideo-resources.md)
 
 ## Examples
 -

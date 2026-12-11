@@ -75,3 +75,4 @@ Course achievement comparison in the quasi-experimental study: clinical skills f
 - [Fourth-year medical students' overall communication performance did not differ significantly across classroom, clinical and OSCE settings](overall-communication-performance-no-difference-across-settings.md) — related
 - [Theoretical knowledge exam scores did not differ significantly between refined Peyton and traditional teaching groups one month after training](refined-peyton-no-theoretical-knowledge-difference.md) — related
 - [Total modified SABS scores did not change significantly after the e-learning, despite significant changes on individual items](elearning-total-sabs-no-significant-change.md) — related
+- [Repeated mini-CEX formative assessment improved nurse anesthesia students' clinical skills more than conventional evaluation](mini-cex-improves-nurse-anesthesia-clinical-skills.md) — related

@@ -46,3 +46,4 @@ Independent sample t-test of pre-test and post-test repeated measures in the con
 - [Cooperative learning signiﬁcantly improves overall learning motivation under both grouping methods](cooperative-learning-improves-motivation-both-groupings.md) — related
 - [Free (self-chosen) cooperative grouping signiﬁcantly improves overall basketball skills, passing and dribbling, but not shooting](free-grouping-improves-basketball-skills-not-shooting.md) — related
 - [Skills-based heterogeneous cooperative grouping signiﬁcantly improves overall learning motivation, but not its ARCS subcomponents](skills-grouping-improves-overall-motivation-only.md) — related
+- [Blended learning produced greater effect sizes than traditional learning in set shots and half-court dribbling and shooting over 16 weeks](blended-learning-greater-basketball-skill-gains.md) — related

@@ -60,3 +60,4 @@ Paired samples t-test on the control group (n=21); means were 4.56 pre-test and 
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — related
 - [Students in labs designed to teach critical thinking score about 0.52 points higher at post-test controlling for pre-score](ctlabs-higher-post-scores.md) — related
 - [S-PBL significantly improved nursing students' critical thinking, while the control group's critical thinking did not change](s-pbl-improves-critical-thinking-nursing.md) — related
+- [Critical thinking scores changed significantly from pre-test to post-test within all three treatment groups (paired t-tests)](paired-t-ct-gains-all-three-groups.md) — related

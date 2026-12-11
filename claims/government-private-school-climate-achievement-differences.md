@@ -48,3 +48,4 @@ Cross-sectional comparison (Rasool & Bhat 2018, N = 240, Srinagar, grades 9–10
 ## Related Claims
 - [Positive school climate characteristics are significantly associated with reduced depression and stress symptoms, improved self-esteem, and better academic performance among Indian secondary school adolescents](school-climate-emotional-health-academic-achievement-india-review.md) — related
 - [School climate correlates positively with academic achievement in included Indian studies, with reported correlations of 0.637 and 0.55 and higher grades in strong learning climates](school-climate-academic-achievement-correlations-india.md) — a broader claim this one bears on
+- [No significant difference in physics classroom practices between Government and Private schools](no-school-ownership-difference-rtop-uganda.md) — related

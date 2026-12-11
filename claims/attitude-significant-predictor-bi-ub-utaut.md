@@ -50,3 +50,4 @@ OSMASEM synthesis of 21 UTAUT studies in educational contexts (N = 21 studies; �
 - [Attitude is the most powerful predictor of behavioral intention to use MALL among higher education learners in Vietnam.](attitude-strongest-predictor-mall-intention.md) — related
 - [When attitude is included as a construct, facilitating conditions is the strongest predictor of use behavior across all three extended UTAUT models](fc-strongest-predictor-ub-with-attitude.md) — related
 - Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
+- [Acceptance and positive emotions are the strongest positive predictors of students' intention to use ChatGPT frequently](acceptance-positive-emotions-predict-chatgpt-use-intention.md) — related

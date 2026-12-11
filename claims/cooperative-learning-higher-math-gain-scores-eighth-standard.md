@@ -72,3 +72,4 @@ Two equivalent-group quasi-experiment with 20 students per group matched on pre-
 - [Cooperative learning produced significantly higher biology post-test scores than lecture teaching among tenth-grade Bhutanese students](cl-raised-grade10-biology-achievement-bhutan.md) — related
 - [Tenth graders' interest, understanding and satisfaction rose and perceived difficulty of biology fell from pre-test to post-test after cooperative learning, in one uncontrolled pre-post study](cl-improved-attitude-toward-biology-eg.md) — related
 - [Cooperative learning signiﬁcantly improves overall learning motivation under both grouping methods](cooperative-learning-improves-motivation-both-groupings.md) — related
+- [In the Management course, students in CL intervention groups reported significantly higher student–teacher relationships than lecture-based control students (d = 0.78)](cl-higher-student-teacher-relationships-management-ethiopia.md) — related

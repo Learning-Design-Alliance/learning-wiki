@@ -49,3 +49,4 @@ Observational evaluation of 900 reports (450 first term, 450 last term; 225 CT a
 - [Improvement in resident reporting skills varies widely across individuals, with larger first-term revision rates predicting greater gains](individual-variation-resident-improvement.md) — related
 - [No significant change over the first year in residents' expression corrections, diagnosis corrections, or proposals of additional tests](no-significant-change-c4-c6.md) — related
 - [All training groups improved repair times with repeated exposure to the simulator](repeated-exposure-improves-durotomy-repair-times.md) — related
+- [Conventional-learning outcome gains were better on formula application (C3) and very low on analysis, evaluation and creation (C4-C6)](conventional-learning-n-gain-best-c3-low-c4-c6.md) — related

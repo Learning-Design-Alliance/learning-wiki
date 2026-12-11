@@ -48,3 +48,4 @@ IPD meta-analysis of German longitudinal probability samples using latent change
 ## Related Claims
 - [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](german-growth-benchmark-heterogeneity.md) — a broader claim this one bears on
 - [Mean foundational-skills scores rise from fall to spring with the largest gains in kindergarten and grade 1, and growth flattens by grades 2-3](spanish-foundational-skills-fall-to-spring-gain-pattern.md) — a broader claim this one bears on
+- [Students' annual academic growth in Germany decreased in all achievement domains from Kindergarten to Grade 12](annual-growth-decreased-kindergarten-to-grade-12-germany.md) — possibly the same claim (merge candidate)

@@ -51,3 +51,4 @@ Within-group paired t-tests in Table 2 of the quasi-experimental study show sign
 - [Within the intervention cohort, workplace-based assessment mini-CEX and FCB-CHOPS scores rose from pre-test to post-test after the curriculum, while 360-degree overall score did not change significantly](wba-mini-cex-fcb-chops-improved-360-null.md) — related
 - [Scores improve over the three assessment stages in both groups, with a significant time-by-group interaction](mini-cex-logbook-time-group-interaction-significant.md) — related
 - [Within the observation group, clinical communication, clinical thinking and mini-CEX ratings rose from pre-test to post-test in a pre-post comparison](sbar-minicex-within-group-prepost-gains.md) — related
+- [Clinical skills scores improved significantly from pre-test to post-test in both the mini-CEX and conventional groups](prepost-clinical-skills-gain-both-groups.md) — related

@@ -67,3 +67,4 @@ Critical thinking was measured with the researcher-built [CTTBE: Critical Thinki
 - [STAD-type cooperative learning with an electronic learning tool significantly improved fifth-graders' critical thinking posttest scores relative to lecture-based instruction](stad-elt-raises-critical-thinking-posttest.md) — related
 - [The STAD-based electronic learning tool group excelled in five of six critical thinking aspects, with the lecture group higher only in interpretation](stad-elt-aspect-level-critical-thinking-differences.md) — related
 - [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](cooperative-methods-raise-cct-skills-over-lecture.md) — related
+- [A 25-week competency-development module enhances educators' critical thinking scores relative to a control group](module-enhances-educator-critical-thinking.md) — related

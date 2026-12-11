@@ -70,3 +70,4 @@ Survey-based subgroup comparison (N = 14 local coach, N = 6 no local coach) show
 - [The SWELL logic model posits medium-term improvements in teachers' literacy instruction and ability to accommodate language learning and embed CLRI](swell-medium-term-teacher-instruction-outcomes.md) — related
 - [Analyzing practical-measure data across student groups helps teachers tailor CRSE instruction](practical-measure-data-tailors-crse-instruction.md) — related
 - [Using CulturAIEd increased K-12 teachers' confidence in identifying opportunities for cultural responsiveness](culturaied-increased-teacher-crp-confidence.md) — related
+- [Student teachers' collaborative activities increased significantly over workplace learning with a medium effect, regardless of student teaching format](collaborative-activities-time-effect-format-null.md) — related

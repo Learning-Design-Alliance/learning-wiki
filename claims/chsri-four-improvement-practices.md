@@ -70,3 +70,4 @@ Cross-case qualitative analysis of three high-performing CHSRI schools based on 
 - [CHSRI small schools lack a shared vision of high-quality instruction, and the link between school themes and curriculum remains weak in year two](chsri-no-shared-vision-quality-instruction.md) — related
 - [Creativity-supportive school climates combine autonomy, psychological safety, teacher encouragement, and rich resources](creativity-supportive-climate-factors.md) — related
 - [Strong leadership, data-informed instruction, positive school culture, and increased expectations were associated with improvement in schools undergoing state intervention](leadership-data-culture-expectations-associated-improvement.md) — related
+- [Positively perceived intervention outcome qualities are associated with improved coordination of leaders' and steering-group actions and more clearly defined roles](outcome-qualities-associated-coordination-and-defined-roles.md) — related

@@ -49,3 +49,4 @@ Null moderator result from the intent-to-treat HLM models (N = 1,079); the artic
 - [Pre-intervention math skill does not moderate first-grade arithmetic intervention effects on any outcome for either contrast](pre-intervention-math-skill-no-moderation-first-grade-intervention.md) — related
 - [During the treatment period, the TRIAD Follow-Through group outperformed both control and pre-K-only groups by end of first grade, while the pre-K-only group no longer differed from control](triad-follow-through-value-added-end-of-first-grade.md) — related
 - [African American identification moderates first-grade effects: TRIAD-FT significantly reduces the negative main effect for African American students (g = .31)](african-american-moderator-triad-ft-first-grade.md) — related
+- [No significant interaction between teaching group and gender on either HOTS or mathematics learning motivation](kara-no-group-gender-interaction-hots-motivation.md) — related

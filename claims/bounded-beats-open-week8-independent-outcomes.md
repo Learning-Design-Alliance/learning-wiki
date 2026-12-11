@@ -60,3 +60,4 @@ Class-clustered analysis with exact Webb six-point wild-cluster inference over s
 - [Open collaboration involved more prompts, greater text incorporation, less self-generated text, and deeper idea and reasoning offloading than bounded support](open-collaboration-process-intensity-profile.md) — related
 - [Role-script support (TAU) during generation led university relearning students to outperform direct instruction in all weeks but the first](tau-role-script-outperformed-di-relearning.md) — related
 - [Open collaboration exceeded bounded support in offloading at all four layers, with the largest differences at the idea and reasoning layers](open-collaboration-deeper-layer-offloading.md) — related
+- [Six of the 10 writing treatments tested in four or more independent comparisons improved students' writing performance](six-of-ten-writing-treatments-effective-grades-6-12.md) — a broader claim this one bears on

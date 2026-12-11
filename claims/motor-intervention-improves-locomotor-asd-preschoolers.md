@@ -51,3 +51,6 @@ Repeated-measures ANCOVA comparing 11 experimental and 9 control children with A
 - [The motor skill intervention does not significantly change accelerometer-measured physical activity levels in young children with ASD](motor-intervention-no-pa-change-asd.md) — related
 - [The review reports, citing Didehbani et al., that young adults with high-functioning autism showed significant increases on social cognitive measures after VR social cognition training](vr-social-cognition-training-autism-significant-gains.md) — related
 - [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related
+- [Exercise training yields a large pooled effect on locomotor skills compared with free play or PE curriculum in preschool children](exercise-training-locomotor-large-effect.md) — related
+- [All three gross motor outcomes show high heterogeneity across included intervention studies](high-heterogeneity-gross-motor-outcomes.md) — related
+- [The motor skills intervention produced no significant effects on locomotor skills, social behaviours, or socioemotional competence](no-motor-intervention-effect-locomotor-social-outcomes.md) — reports the opposite

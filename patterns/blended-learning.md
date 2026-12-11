@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 138 claims (93 for, 42 mixed, 3 against) · 97 studies (52 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 26 of 97 report an effect size · 136 claims rest on one study
+> **Evidence** · 142 claims (96 for, 43 mixed, 3 against) · 100 studies (55 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 27 of 100 report an effect size · 140 claims rest on one study
 
 ## Description and scope
 
@@ -165,6 +165,10 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Student paramedics who followed blended learning made fewer PPE doffing errors, and faster doffing correlated with more errors](../claims/blended-peyton-fewer-doffing-errors.md) [+M] — attached 2026-12-11 from Currat et al. (2022), which proposed "Teaching complex procedures such as PPE doffing requires blended learning including at least a practical skill station"; tests this page's relationship.
 - [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](../claims/no-acquisition-difference-doffing-elearning-vs-blended.md) [~M] — attached 2026-12-11 from Currat et al. (2022), which proposed "Teaching complex procedures such as PPE doffing requires blended learning including at least a practical skill station"; tests this page's relationship.
 - [After one semester, blended teaching produced significant differences from traditional didactic teaching in all six SDL ability factors of medical students (p < 0.05)](../claims/blended-teaching-improves-all-six-sdl-factors.md) [+W] — attached 2026-12-11 from Si Ying Lu et al. (2023), which proposed "Design systematic blended teaching with thinking and discussion activities to cultivate medical students' SDL ability"; tests this page's relationship.
+- [Blended learning with an Edmodo-assisted scientific approach has a significant effect on grade VIII students' independence and science learning outcomes, better than conventional learning](../claims/bl-edmodo-scientific-approach-significant-effect-independence-outcomes.md) [+W] — attached 2026-12-11 from Simanjuntak et al. (2023), which proposed "Alternating offline and online meetings within one blended science unit"; tests this page's relationship.
+- [Online flipped classroom students reported the approach did not motivate students to do their best or provide adequate feedback, compared to traditional delivery students](../claims/ofc-lower-staff-motivation-feedback-satisfaction.md) [~W] — attached 2026-12-11 from Ní Gabhann-Dromgoole J et al. (2023), which proposed "Future curriculum development should blend traditional classroom-based and remote learning with in-person practical elements".
+- [Normalized gains in independence and learning outcomes are higher in the Edmodo blended-learning experiment class than the control class in both schools](../claims/edmodo-bl-n-gain-experiment-higher-than-control.md) [+W] — attached 2026-12-11 from Simanjuntak et al. (2023), which proposed "Implement blended learning only with adequate facilities, teacher technology capability, and preparation of parents and students"; tests this page's relationship.
+- [Two days after teaching, the blended approach produced significantly better skill retention than the traditional 4-step approach for pelvic binder application](../claims/blended-approach-better-two-day-retention-pelvic-binder.md) [+W] — attached 2026-12-11 from Bergmans E et al. (2023), which proposed "Apply blended learning to other technical skills taught on life support courses"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

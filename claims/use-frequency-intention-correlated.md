@@ -52,3 +52,4 @@ Spearman correlation reported in Table 1 of the 468-student survey; the article 
 - [Familiarity with ChatGPT is positively correlated with frequency of academic use](chatgpt-familiarity-correlates-academic-use.md) — related
 - [Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use](students-willing-to-use-genai-correlates.md) — related
 - [Students express strong behavioral intention to continue using GenAI in programming](genai-behavioral-intention-strong.md) — related
+- [Intention to use ChatGPT frequently predicts intention to verify information, which strongly predicts responsible use](intention-predicts-verification-and-responsible-use.md) — related

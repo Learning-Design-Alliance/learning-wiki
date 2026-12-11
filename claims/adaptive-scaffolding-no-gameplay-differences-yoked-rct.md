@@ -72,3 +72,6 @@ Multilevel regression on Paas mental-effort ratings collected after each scenari
 - [System-controlled adaptive instruction does not necessarily yield higher transfer than nonadaptive static approaches](system-control-not-superior-transfer.md) — a broader claim this one bears on
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
+- [Adaptive scaffolding did not significantly change accuracy, scenario completion time, systematicity, cognitive load, self-monitoring, or help-seeking during gameplay](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — possibly the same claim (merge candidate)
+- [Tailored supportive and procedural information predicted faster scenario completion, with opposite effects on time to vital interventions (exploratory)](tailored-scaffolding-faster-scenario-completion.md) — related
+- [Tailored supportive and procedural information reduced self-monitoring and help-seeking rather than increasing them (exploratory)](tailored-scaffolding-reduced-self-monitoring-help-seeking.md) — related

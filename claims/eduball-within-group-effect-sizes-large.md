@@ -52,3 +52,4 @@ Paired-samples t-tests with Cohen's d comparing pre- and post-test scores within
 - [Both BRAINballs and traditional PE groups significantly improved locomotor and object control skills over one school year](both-groups-improved-gross-motor-skills-year.md) — related
 - [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — related
 - [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related
+- [Exercise training yields a large pooled effect on locomotor skills compared with free play or PE curriculum in preschool children](exercise-training-locomotor-large-effect.md) — related

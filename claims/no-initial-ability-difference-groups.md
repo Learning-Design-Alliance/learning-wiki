@@ -54,3 +54,4 @@ Initial-ability screening in the same quasi-experiment: first-year students (N=6
 - [The lecture and academic controversy groups showed no significant difference in TUCE pretest scores, indicating equivalent prior economic knowledge](tuce-pretest-equivalence-controversy-lecture.md) — related
 - [Experimental and control classes were equivalent in mathematical analogical ability before treatment](pretest-equivalence-analogy-groups.md) — related
 - [The SOIE strategy shows large effects on content and epistemic knowledge aspects of chemical literacy](soie-large-effect-content-epistemic.md) — related
+- [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — a narrower finding that bears on this claim

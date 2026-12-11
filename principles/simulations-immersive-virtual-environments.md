@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 606 claims (391 for, 190 mixed, 25 against) · 392 studies (182 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 67 of 392 report an effect size · 600 claims rest on one study
+> **Evidence** · 611 claims (394 for, 192 mixed, 25 against) · 395 studies (185 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 67 of 395 report an effect size · 605 claims rest on one study
 
 ## Conditional relationship
 
@@ -604,6 +604,11 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Simulation Group students retained knowledge significantly better than Lecture Group students on a delayed retention test three weeks after the intervention](../claims/simulation-better-delayed-retention.md) [+W] — attached 2026-12-11 from Fei Gao et al. (2023), which proposed "Adopt simulation-based learning to support both learning and motivation as medical education shifts toward experience-based approaches"; tests this page's relationship.
 - [Simulation-based learning significantly increased medical students' subjective task values, while the online lecture significantly decreased them](../claims/simulation-increased-subjective-task-values.md) [+W] — attached 2026-12-11 from Fei Gao et al. (2023), which proposed "Adopt simulation-based learning to support both learning and motivation as medical education shifts toward experience-based approaches"; tests this page's relationship.
 - [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](../claims/vr-medium-n-gain-medium-vs-control-low.md) [+W] — attached 2026-12-11 from Setyowati et al. (2023), which proposed "Use validated VR video as the contextual learning medium for history lessons when distance learning prevents visits to historical sites"; tests this page's relationship.
+- [Objective scores on the core steps of ultrasound-guided CVC placement rose from 5.79 to 7.64 after the simulation workshop](../claims/ultrasound-cvc-objective-skill-score-gain.md) [+W] — attached 2026-12-11 from Liu Y et al. (2023), which proposed "Use inexpensive animal-tissue simulators to broaden access to simulation-based procedural training, especially in resource-limited institutions"; tests this page's relationship.
+- [Anaesthesiology residents accepted the pork-based CVC model as adequate for training, though a minority reported it did not mimic catheter insertion](../claims/pork-cvc-model-acceptability-residents.md) [~W] — attached 2026-12-11 from Liu Y et al. (2023), which proposed "Use inexpensive animal-tissue simulators to broaden access to simulation-based procedural training, especially in resource-limited institutions".
+- [Metaverse immersive teaching produced higher scores than traditional simulation-based teaching at all four OSCE stations, with statistically significant differences](../claims/metaverse-osce-outperforms-traditional-simulation.md) [+W] — attached 2026-12-11 from Huang H et al. (2024), which proposed "Produce immersive VR teaching content with free open-source software and inexpensive consumer hardware to keep costs far below commercial simulation systems".
+- [VR training was noninferior to face-to-face training on PPE donning and doffing practical skills test scores](../claims/vr-noninferior-face-to-face-ppe-skills.md) [~W] — attached 2026-12-11 from Tsukada Keisuke MD PhD et al. (2024), which proposed "Offer immersive 360° VR as a resource-conserving alternative for PPE donning and doffing training".
+- [VR and face-to-face training each significantly outperformed video training on practical skills test scores](../claims/vr-face-to-face-outperform-video-ppe-score.md) [+W] — attached 2026-12-11 from Tsukada Keisuke MD PhD et al. (2024), which proposed "Offer immersive 360° VR as a resource-conserving alternative for PPE donning and doffing training"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -56,3 +56,4 @@ Systematic review of correlates across 99 studies. The most assessed constructs 
 - [Magnitude of competency change correlated positively with age and job satisfaction and negatively with burnout and complaints](change-magnitude-correlates-sociodemographic-organizational.md) — related
 - [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — related
 - [Teacher wellbeing is positively correlated with desirable outcomes across the entire spectrum of potential outcomes, and negatively with unwanted outcomes](teacher-wellbeing-correlated-desirable-outcomes.md) — related
+- [Baseline burnout correlates with fewer MTP coaching cycles, but the association does not hold in regression models](burnout-bivariate-fewer-coaching-cycles.md) — related

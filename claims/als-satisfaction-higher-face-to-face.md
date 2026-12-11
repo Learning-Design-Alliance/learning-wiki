@@ -69,3 +69,5 @@ Recommendation item scored 0 to 10 in the deferred-phase questionnaire. Means we
 - [Nursing students using the NSTIS-based simulation rated overall classroom teaching effectiveness higher than students using printed materials](nstis-higher-teaching-effect-questionnaire-total.md) — related
 - [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
 - [Remote and face-to-face trainees reported equally high satisfaction with learning and equally positive evaluations of the MTU training](equal-satisfaction-remote-face-to-face-mtu.md) — reports the opposite
+- [Blended learning differs from face-to-face learning in satisfaction with structure rationality and promotion of self-learning, but not on six other satisfaction items](bl-ecg-satisfaction-structure-self-learning.md) — related
+- [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related

@@ -90,3 +90,5 @@ Dimension-level teaching satisfaction results in the same assessor-blinded RCT o
 - [Satisfaction differed significantly between SPOC&TBL and conventionally taught students on five of seven survey dimensions](spoc-tbl-higher-satisfaction-five-dimensions.md) — related
 - [Interns rated the BOPPPS model higher than traditional teaching on course satisfaction, student–teacher interaction, and four self-evaluated abilities](boppps-higher-questionnaire-ratings-thoracic-surgery.md) — related
 - [93.4% of hybrid BOPPPS trainees reported improved case analysis ability versus 79.8% under traditional teaching](boppps-gyn-case-analysis-satisfaction.md) — related
+- [Students taught with BOPPPS plus virtual simulation reported higher learning-method and learning-emotion engagement than traditionally taught students](boppps-virtual-simulation-higher-ses-method-emotion.md) — related
+- [Student satisfaction with the metaverse virtual reality course reached 88.46%, with 100% approval of improved control over learning time and location and comfort lowest at 69.23%](metaverse-emergency-training-student-satisfaction-88.md) — related

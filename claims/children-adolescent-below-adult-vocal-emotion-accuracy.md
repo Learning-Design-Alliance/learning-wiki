@@ -51,3 +51,5 @@ Welch t-test comparing mean percent-correct in the 225 children-adolescents (mea
 - [Female children and adolescents recognize vocal emotions more accurately than males, with no interaction between sex and age](female-advantage-vocal-emotion-recognition-stable.md) — related
 - [Testing procedure (individual computer with headphones vs small-group loudspeaker with paper response) does not affect vocal emotion recognition performance or the developmental trajectory](testing-procedure-no-effect-vocal-emotion.md) — related
 - [Happiness is the easiest vocal emotion to recognize and anger the hardest, with anger and fear showing the greatest age-related improvement](emotion-specific-vocal-recognition-differences.md) — related
+- [No evidence that child sex, sample size, or most stimulus features moderate overall emotion recognition accuracy](no-sex-samplesize-stimulus-moderators-overall-accuracy.md) — related
+- [Overall emotion recognition accuracy varies significantly with children's age and region of study](overall-emotion-recognition-accuracy-varies-with-age-and-region.md) — related

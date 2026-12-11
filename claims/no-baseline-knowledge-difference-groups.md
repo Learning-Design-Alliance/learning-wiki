@@ -55,3 +55,5 @@ Baseline comparison in the quasi-experiment using an independent samples t-test;
 - The two groups did not differ significantly on the pretest before instruction — possibly the same claim (merge candidate)
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — possibly the same claim (merge candidate)
 - [Post-knowledge test scores did not differ significantly between the E-learning group and the traditional teaching group](no-significant-posttest-difference-elearning-vs-traditional.md) — related
+- [Prior knowledge did not differ significantly between the AML and CML groups before the intervention](aml-cml-pretest-homogeneity-null.md) — related
+- [The two groups were equivalent in overall prior knowledge before the experiment, but their baseline component scores differed significantly in knowledge and skills](prior-knowledge-equivalent-overall-component-differences.md) — a narrower finding that bears on this claim

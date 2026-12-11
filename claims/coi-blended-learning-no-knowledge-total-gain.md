@@ -53,3 +53,4 @@ Independent-samples t test on the 43-item SPD knowledge test in the two-group qu
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [CoI-based blended learning students perceived greater support from teaching approaches, learning activities and assignments than controls, but not for learning skills or educational resources](coi-blended-learning-enablers-of-learning.md) — related
+- [Blended learning and face-to-face groups show no significant difference in foundational ECG knowledge scores](bl-ecg-no-foundational-knowledge-difference.md) — related

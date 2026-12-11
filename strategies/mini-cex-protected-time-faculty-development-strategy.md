@@ -57,6 +57,7 @@ The authors recommend that to maximise Mini-CEX's impact, "institutions must add
 - [Multi-level strategy for strengthening EBM implementation: individual workshops and protected time, institutional access and culture, and system-level public awareness](multi-level-ebm-implementation-strategy.md)
 - [Integrate the 3-D skills formative assessment into the main curriculum and pair it with formative tools such as the Mini-CEX](strategy-3d-skills-curriculum-integration-mini-cex.md)
 - [Remove numerical mini-CEX scores from assessment forms and provide narrative feedback only](remove-numerical-mini-cex-scores-narrative-feedback.md)
+- [Brief all evaluators with short meetings and a completed example form before mini-CEX observations](evaluator-briefing-standardize-minicex.md)
 
 ## Examples
 -

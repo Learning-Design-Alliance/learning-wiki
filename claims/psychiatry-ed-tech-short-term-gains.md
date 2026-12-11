@@ -55,3 +55,4 @@ Systematic review per PRISMA searching five databases to May 2025; nine studies 
 - [Confidence gains after brief RaT workshops do not automatically translate into improved teaching performance](confidence-gains-not-translate-performance.md) — related
 - [Virtual patient simulations for SUD training report positive learning outcomes across the 12 included studies](vp-sud-simulations-positive-learning-outcomes.md) — a narrower finding that bears on this claim
 - [Comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking](simulation-skill-transfer-outcomes-lacking.md) — related
+- [Gamification's short-term performance advantages over control groups do not necessarily translate into sustained improvements in final learning outcomes](short-term-gains-not-sustained-outcomes-gamification.md) — a narrower finding that bears on this claim

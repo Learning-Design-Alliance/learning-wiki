@@ -60,3 +60,4 @@ In the univariate LGCMs of the population sample, "a weak negative correlation b
 - [Reading and math both show fan-spread growth in academically at-risk children, with negative proportional change indicating attenuated growth over grades](fan-spread-growth-reading-math-at-risk.md) — reports the opposite
 - [Age negatively predicted improvement in reading and comprehension but not in numeracy](age-predicts-literacy-gains-not-numeracy.md) — related
 - [Preschools whose children started with lower early literacy scores tended to grow more over the year (r = −0.71)](lower-baseline-preschools-grew-more.md) — related
+- [Children with higher initial object control or executive function status showed slower subsequent growth rates](higher-initial-status-slower-skill-growth.md) — a narrower finding that bears on this claim

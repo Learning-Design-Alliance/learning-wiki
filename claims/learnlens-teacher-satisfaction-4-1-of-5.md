@@ -75,3 +75,4 @@ Questionnaire study with 30 participants, all with prior STEM teaching experienc
 - [Beta testers and deployed pilot users gave generally positive recommendation scores, with MR educators rating the games highest](virtual-scanner-games-feedback-scores.md) — related
 - [High learning experience and engagement scores from WBLT questionnaire](gamedevdojo-high-wblt-scores.md) — related
 - [Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150](vrbsg-usability-high-rating.md) — related
+- [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related

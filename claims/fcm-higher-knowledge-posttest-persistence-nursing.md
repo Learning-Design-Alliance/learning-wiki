@@ -69,3 +69,4 @@ Controlled quasi-experiment with 71 first-year nursing students (35 experimental
 - [Trainee nurses taught ECG arrhythmia interpretation with the CRISP method in a flipped classroom scored significantly higher one week after training than nurses taught by lecture-based learning](crisp-flipped-ecg-scores-higher-one-week.md) — related
 - [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
+- [A blended learning ECG programme produces higher ECG interpretation and total knowledge scores than face-to-face lectures in undergraduate nursing education](bl-ecg-higher-interpretation-total-score.md) — related

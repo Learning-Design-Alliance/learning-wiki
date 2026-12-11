@@ -50,3 +50,4 @@ Exploratory six-item Likert questionnaire in the RCT; Table 4 shows "the highest
 - [Post-implementation survey responses after each Socratic Circles implementation cycle trended affirmative toward the team-defined outcomes](socratic-circles-surveys-trended-affirmative-outcomes.md) — related
 - [Rubric-based assessment yields significantly higher total crown preparation scores than conventional evaluation in preclinical dental training](rubric-assessment-higher-crown-preparation-total-scores.md) — related
 - [Peer modelling plus discussion increased positive peer feedback relative to a non-peer modelled example, but not relative to peer modelling without discussion](peer-modelling-discussion-positive-feedback.md) — related
+- [In a randomised controlled trial, highly informative feedback showed positive effects on students' perceived helpfulness and reflection compared with essential feedback](highly-informative-feedback-positive-helpfulness-reflection.md) — related

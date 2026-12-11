@@ -158,3 +158,4 @@ Meta-analysis of 2 studies (162 students) on the critical thinking disposition i
 - [Students rated the online case-study MOOC mode higher than offline teaching for interest, problem solving, communication and clinical thinking, team cooperation, and independent innovation](online-case-mooc-satisfaction-engagement-higher.md) — related
 - [PBL-CBL teaching raised knowledge sharing, storage, application and innovation ability and total questionnaire scores relative to LBL](pbl-cbl-higher-knowledge-processing-ability-scores.md) — related
 - [The most common positive perceptions of online CBL concerned accessibility to advanced multimedia content with interactive activities and developing analytical and critical thinking](cl-006-online-cbl-positive-perceptions.md) — related
+- [Students rated the metaverse course's enhancement of team collaboration skills above 80% across all eight dimensions](metaverse-teamwork-satisfaction-above-80.md) — related

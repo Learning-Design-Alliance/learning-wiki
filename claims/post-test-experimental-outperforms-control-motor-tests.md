@@ -53,3 +53,4 @@ Independent-samples t tests comparing post-test means of the experimental (n=30)
 - [Post-test motor performance differences between the game-education and control groups favoured the experimental group](game-education-outperforms-daily-activity-posttest.md) — possibly the same claim (merge candidate)
 - [Coordination showed the largest improvement from the Kin-Ball program, with a moderate effect size (d = 0.779)](kin-ball-coordination-moderate-effect.md) — related
 - [Post-test between-group comparisons showed significant differences for the experimental group in weekend afterschool physical activity, sedentary time and speed–agility](post-test-group-differences-apa-sedentary-speed-agility.md) — related
+- [Twelve-year-olds in the play-based after-school program improved agility T-test performance relative to regular physical education (group×time interaction, F(1,46) = 28.30, p < 0.01)](play-based-program-improved-agility-t-test.md) — related

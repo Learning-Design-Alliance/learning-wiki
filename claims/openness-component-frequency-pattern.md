@@ -51,3 +51,4 @@ Frequency analysis (Fig. 4) of proportions of the 594 analyzed notes showing ope
 - [Contributions to online knowledge building discourse show moderate socio-cognitive openness, with higher social than cognitive openness](higher-social-than-cognitive-openness.md)
 - [Social openness components transactivity and authority are associated with less follow-up, and dimension-level openness shows no significant association with follow-up](social-openness-components-less-followup.md)
 - [Student blogging supports transactive building and emergent common knowledge in a persistent community blogosphere](blogging-transactive-community-blogosphere.md) — related
+- [The training did not increase elaborated feedback; control students provided more correction and justification feedback than trained students](training-control-group-more-correction-justification-feedback.md) — related

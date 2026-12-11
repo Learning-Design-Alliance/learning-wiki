@@ -72,6 +72,7 @@ Kagan structures operationalize [Active Learning](../principles/active-learning.
 - [Group cooperative think-aloud teams by both academic ability and communication activeness, and use a reminder code to keep students talking](think-aloud-grouping-and-reminder-code-strategy.md)
 - [Gallery walk with seller-buyer role play for product communication](gallery-walk-seller-buyer-product-communication.md)
 - [Small-group sharing discussions in heterogeneous teams to build communication skills and confidence](small-group-sharing-discussion-strategy.md)
+- [Implementation considerations for effective Think–Pair–Share](tps-effective-implementation-considerations.md)
 
 ## Examples
 - **Kagan Publishing & Professional Development** (https://www.kaganonline.com) — the source catalog of structures with training materials.

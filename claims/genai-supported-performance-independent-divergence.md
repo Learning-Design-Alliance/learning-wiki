@@ -68,3 +68,4 @@ Supervised Week 8 independent no-AI near-transfer essay scored blind by two rate
 - [LLMs act as catalysts for collaboration by aiding idea generation, organization and peer feedback, and by democratizing access to knowledge in large-class settings](llms-catalyze-collaboration-idea-generation-peer-feedback.md) — related
 - [Role-script support (TAU) during generation led university relearning students to outperform direct instruction in all weeks but the first](tau-role-script-outperformed-di-relearning.md) — related
 - [Within the bounded condition, stronger coded reflective engagement predicted higher Week 8 independent higher-order thinking](reflective-engagement-predicts-independent-outcomes.md) — related
+- [Six of the 10 writing treatments tested in four or more independent comparisons improved students' writing performance](six-of-ten-writing-treatments-effective-grades-6-12.md) — a broader claim this one bears on

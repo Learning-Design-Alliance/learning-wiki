@@ -51,3 +51,4 @@ Multivariate logistic regression in the Results section of the 1,209-student sur
 - [Health maintenance and stress relief are the main motivators, and lack of time and energy the main barriers, to physical activity among Jordanian medical-field students](pa-motivators-barriers-jordanian-medical-students.md) — related
 - [University attended is associated with high academic performance, with Jordan University of Science and Technology students showing higher odds](university-associated-with-high-cgpa.md) — related
 - [Physical activity is not significantly associated with high academic performance (cGPA > 3.5) among Jordanian medical-field students](physical-activity-not-associated-cgpa-jordanian-medical-students.md) — related
+- [Participants aged 28–37 years had higher odds of high life skills than participants aged 18–27 years](age-28-37-higher-odds-life-skills-lstcp.md) — related

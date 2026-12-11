@@ -49,3 +49,4 @@ Thematic analysis of semi-structured interviews with five industry advisory boar
 - [The competencies industry members require from graduates align with the student outcomes suggested by ABET accreditation](industry-competencies-align-abet-outcomes.md) — a broader claim this one bears on
 - [Industry members outside the advisory board are largely unaware of the ABET accreditation process and its benefits](industry-lack-awareness-accreditation.md) — related
 - [Industry members identify task planning and time management as a needed competence for entry-level engineers](industry-values-task-planning-time-management.md) — related
+- [PBL improves technical competencies and engineer-essential skills such as teamwork and communication in engineering students (review-reported)](review-pbl-improves-engineering-competencies.md) — related

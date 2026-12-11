@@ -23,7 +23,7 @@ sources:
 # Audiobooks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (4 for, 4 mixed) · 18 studies (6 causal, 5 review, 4 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 2 of 18 report an effect size · 2 claims rest on one study
+> **Evidence** · 10 claims (6 for, 4 mixed) · 19 studies (7 causal, 5 review, 4 quant-synthesis, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 2 of 19 report an effect size · 4 claims rest on one study
 
 ## Description
 Audiobooks present written content as narrated audio, giving learners an alternative or complementary channel for accessing the same verbal material. They function both as an accommodation for learners with decoding difficulties and as a general instructional element for building vocabulary, background knowledge, and listening comprehension.
@@ -82,6 +82,8 @@ Listening comprehension and reading comprehension draw on shared language proces
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — guided read-alouds and audio-supported reading work best when instructors respond to confusion with prompts, clarifications, and replay
 - [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](../claims/audio-only-comprehension-preserved-up-to-2-5x.md) [~W]
 - [Interest and familiarity positively predict comprehension of speeded audio clips, but the benefit of familiarity decreases as playback speed increases](../claims/interest-familiarity-predict-speeded-comprehension.md) [~W]
+- [Textbook reading time mediated the effect of audio-learning on exam grades](../claims/reading-time-mediation-audio-learning-exam-grades.md) [+M] — attached 2026-12-11 from Jafarian et al. (2024), which proposed "Anywyse AI-assisted audio-learning modules".
+- [Among students with high listening times, audio-learning mitigated the negative effect of ADHD symptom severity on exam grades](../claims/audio-learning-mitigates-adhd-effect-high-listening.md) [+M] — attached 2026-12-11 from Jafarian et al. (2024), which proposed "Anywyse AI-assisted audio-learning modules".
 
 ## The evidence by question
 - *Does a learner who listens to a text, or reads while listening, lose anything against reading it?* [Reading and listening yield similar proportions of incidental vocabulary learning, with reading ahead only on some immediate posttests](../claims/reading-versus-listening-incidental-vocabulary-gains.md) [+S]

@@ -51,3 +51,4 @@ Descriptive statistics from the cross-sectional survey of 537 parents; total scr
 - [Students used their assigned ed-tech tools far below recommended levels, and usage declined over the summer](low-declining-summer-edtech-usage.md) — related
 - [School children's weekly screen time is positively correlated with their BMI (r = 0.522)](screen-time-positively-correlated-bmi-indian-children.md) — related
 - [Screen time shows no relationship with children's age or outdoor play time in this sample](screen-time-no-relationship-age-play-time.md) — related
+- [Average daily screen time of left-behind children increases with age, with >2 h/d detection rates ranging from 22.43% to 33.73%](screen-time-increases-with-age-left-behind-children.md) — related

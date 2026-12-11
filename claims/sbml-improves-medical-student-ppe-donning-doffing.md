@@ -54,3 +54,4 @@ Prospective pre-test/post-test study of 155 medical students at a university tea
 - [Video training and instructor-led training produce no statistically significant difference in PPE doffing scores one month after training](video-vs-instructor-doffing-no-significant-difference.md) — related
 - [Video training and instructor-led training produce no statistically significant difference in PPE donning scores one month after training](video-vs-instructor-donning-no-significant-difference.md) — related
 - [Observed safety threats during simulated COVID-19 intubation clustered in six domains: PPE donning/doffing, intubation preparation, circuit setup, environmental protection, communication, and drug/equipment access](simulation-safety-threat-domains-covid-intubation.md) — related
+- [VR training was noninferior to face-to-face training on PPE donning and doffing practical skills test scores](vr-noninferior-face-to-face-ppe-skills.md) — related

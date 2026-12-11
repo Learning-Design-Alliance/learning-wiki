@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 99 claims (60 for, 36 mixed, 3 against) · 83 studies (43 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 20 of 83 report an effect size · 91 claims rest on one study
+> **Evidence** · 101 claims (62 for, 36 mixed, 3 against) · 85 studies (45 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 21 of 85 report an effect size · 93 claims rest on one study
 
 ## Conditional relationship
 
@@ -160,6 +160,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Correctly solved math exercises also increased significantly in the intervention group over 2 weeks while the control group showed no significant change](../claims/token-game-improved-math-correctness.md) [+W] — attached 2026-12-11 from Eckert M et al. (2023), which proposed "Use non-digital, analog gamification (token-based games) to raise classroom engagement and performance in elementary math"; tests this page's relationship.
 - [The gamified ORDER anatomy program produced higher autonomy need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-autonomy-satisfaction.md) [+W] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Use rewards as informative feedback and keep competition regulated and self-referential in gamified instruction".
 - [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](../claims/gamified-order-raises-competence-satisfaction.md) [+W] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Use rewards as informative feedback and keep competition regulated and self-referential in gamified instruction".
+- [Engineering students using the gamified platform Call for Papers for Engineers achieved higher scientific-writing knowledge post-test scores than control students, with a large effect size](../claims/gamified-platform-higher-scientific-writing-posttest.md) [+M] — attached 2026-12-11 from Núñez-Pacheco et al. (2023), which proposed "Embed a gamified web platform with real-article examples and a structured writing approach in engineering writing instruction"; tests this page's relationship.
+- [Creative intelligence and most generic capabilities rose significantly from pre-test to post-test in the more-than-60-min daily Kahoot! group](../claims/kahoot-over-60-min-improves-creativity-and-capabilities.md) [+W] — attached 2026-12-11 from Aibar-Almazán A et al. (2024), which proposed "Weekly Kahoot! session structure with topic questionnaires, immediate feedback, and a leaderboard"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -284,6 +286,7 @@ The expectation should weaken if controlled comparisons of the same practice wit
 - [Use a gamified quiz platform (Kahoot!) as a playful learning check after the calculation tasks](../strategies/kahoot-quiz-learning-check-strategy.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](../strategies/gamification-design-for-sustainable-engagement.md)
 - [Design virtual gamified learning apps with points coupled to grouped leaderboards and publicly shareable badges](../strategies/virtual-app-points-grouped-leaderboards-badges-strategy.md)
+- [Kahoot-based gamification added to scenario-based CPR training in teams of four](../strategies/kahoot-team-competition-cpr-gamification-strategy.md)
 
 ### Illustrative
 

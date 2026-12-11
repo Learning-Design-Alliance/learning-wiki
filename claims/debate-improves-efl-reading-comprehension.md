@@ -53,3 +53,4 @@ A two-way ANOVA on RTCRCT pre-post gain scores showed a significant main effect 
 - [Critical discourse-based instruction significantly improves EFL learners' reading comprehension compared with conventional instruction](cda-instruction-improves-efl-reading-comprehension.md) — related
 - [Gender is not a significant factor in EFL learners' reading comprehension gains from debate instruction](gender-no-effect-reading-comprehension-debate.md) — a narrower finding that bears on this claim
 - [Reading comprehension and critical thinking skill gains are positively correlated in EFL learners](reading-comprehension-critical-thinking-correlated.md) — related
+- [A constructivist reading approach outperformed teacher-centered instruction on post-test critical thinking/reading scores in Vietnamese undergraduate EFL learners](constructivist-outperforms-teacher-centered-critical-reading.md) — related

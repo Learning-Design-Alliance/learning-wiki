@@ -62,3 +62,4 @@ Posttest contrasts within the EG by gender on the civic-social scale: women "di�
 ## Related Claims
 - [Participation in service-learning significantly improves students' perception of the connection between the studied subject and real life](sl-eg-improved-subject-real-life-connection.md) — related
 - [Service-learning is associated with teamwork gains in the experimental group only, while leadership improves in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related
+- [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](sl-pathways-attitudes-competences-wellbeing.md) — related

@@ -50,3 +50,4 @@ Two-way ANOVA (Table 4) on normalized gain for the 72-student study: the interac
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — possibly the same claim (merge candidate)
 - [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](ssml-advantage-significant-only-middle-mpk.md) — reports the opposite
 - [The advantage of SCT-Exploration over Direct-Exploration holds in top and middle category schools but not in lower category schools, where both exploration conditions beat expository only](sct-advantage-school-category-mixed.md) — reports the opposite
+- [Mathematics ability differed across initial-ability groups, with lower and middle groups differing from the upper group but not from each other](initial-ability-group-differences-online-math.md) — related

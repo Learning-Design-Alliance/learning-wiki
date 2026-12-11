@@ -54,3 +54,4 @@ Two-way repeated measures ANOVA (2×2) in a randomized trial of 107 adolescents 
 - [Daily physical activity alone improved pre-school children's running, long jump and vertical jump but not stopping, throwing or catching](daily-physical-activity-limited-motor-gains.md) — related
 - [No significant group-by-time interaction effects were found for the 20 m sprint, the 20 m shuttle run, or the medicine ball throw](no-interaction-sprint-shuttle-mbt.md) — related
 - [Cardiorespiratory fitness improved in the CVE and control groups but significantly decreased in the CE group after the 10-week intervention](cve-improves-cardiorespiratory-fitness-ce-decreases.md) — related
+- [Countermovement jump showed no group×time interaction, a result the authors describe as discrepant with previous studies in similar populations](cmj-no-group-time-interaction.md) — related

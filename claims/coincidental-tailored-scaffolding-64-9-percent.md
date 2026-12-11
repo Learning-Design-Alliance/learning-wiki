@@ -50,3 +50,4 @@ Descriptive result from the yoked-control trial: because matched participants di
 - [Tailored supportive information significantly lowered cognitive load in exploratory analyses within the nonadaptive group](tailored-supportive-information-lowered-cognitive-load.md) — related
 - [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](tailored-scaffolding-self-regulation-effects.md) — related
 - [No differences between adaptive and nonadaptive conditions in transfer test performance or game engagement](no-transfer-engagement-differences-adaptive-scaffolding.md) — related
+- [Tailored scaffolding lowered cognitive load in the nonadaptive group (exploratory)](tailored-scaffolding-lowered-cognitive-load-abcdesim.md) — related

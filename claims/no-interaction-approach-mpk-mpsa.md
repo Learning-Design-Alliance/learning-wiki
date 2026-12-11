@@ -72,3 +72,6 @@ Two-way ANOVA on enhancement of MPSA by MPK category (Table 3): interaction F = 
 - [Mathematical initial ability significantly distinguished critical thinking gains, with high-ability students improving more than intermediate- and low-ability students](initial-ability-distinguishes-critical-thinking-gains.md) — related
 - [Higher mathematical prior knowledge was associated with greater increases in problem-solving, communication, and self-proficiency within the TAI class](higher-mpk-greater-gains.md) — related
 - [No interaction between learning model and mathematical prior knowledge level on the increase in mathematical problem-solving ability](no-interaction-model-mpk-problem-solving.md) — possibly the same claim (merge candidate)
+- [Mathematics ability differed across initial-ability groups, with lower and middle groups differing from the upper group but not from each other](initial-ability-group-differences-online-math.md) — related
+- [A significant group-by-ability interaction on mathematics learning motivation, with high-ability students reporting higher motivation than medium-ability students](kara-module-motivation-group-ability-interaction.md) — related
+- [The groups * learningmodel interaction on final-test mathematics ability was not statistically significant](nonsignificant-group-learningmodel-interaction.md) — related

@@ -79,3 +79,5 @@ Paired-samples t-test for related samples (Table 3): experimental pretest-postes
 - [Control-group students showed no improvement in emotional competence over the seven-week period](control-group-no-ei-improvement.md) — related
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — reports the opposite
 - [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
+- [Critical thinking scores changed significantly from pre-test to post-test within all three treatment groups (paired t-tests)](paired-t-ct-gains-all-three-groups.md) — related
+- [Pre–post vocabulary score correlation was significant and positive in the trained experimental group but non-significant in the control group](vls-training-prepost-correlation-experimental-only.md) — related

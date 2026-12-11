@@ -48,3 +48,4 @@ Specialist evaluation (5 content specialists, purposively sampled) using a 5-rat
 ## Related Claims
 - [Expert judges rated the branching virtual simulation's content as valid, with CVI, CVC and CVR above 0.80 and an average score of 4.3](content-validation-branching-simulation-cvi-cvc-cvr.md) — related
 - [Experts rate the model's individual elements as appropriate at the highest level overall (Mean = 4.65, S.D. = 0.27), with learning achievement output rated High](cilm-individual-elements-assessment.md) — related
+- [Expert judges rated all 12 evaluation questions on the gamified platform at the High level, with content and instructional-quality items scoring highest](expert-judgment-high-validation-gamified-platform.md) — related

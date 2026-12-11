@@ -51,6 +51,7 @@ The article's discussion sets out how teachers should enact TPS in EFL speaking 
 
 - [Turn-and-Talk](turn-and-talk.md)
 - [Think-Write-Pair-Share](think-write-pair-share.md)
+- [Implementation considerations for effective Think–Pair–Share](tps-effective-implementation-considerations.md)
 
 ## Examples
 -

@@ -86,3 +86,4 @@ One-month follow-up (face-to-face, phone, or WeChat) in the same study; both gro
 - [Simulation-tool training shortens the detailed teaching and mastery stages of insulin injection learning compared with traditional training](simulation-tool-shortens-insulin-injection-learning-time.md) — related
 - [First subcutaneous injection success rate is higher with simulation-tool training (73.33%) than traditional training (46.67%)](simulation-training-first-injection-success-rate.md) — related
 - [Subcutaneous fat hyperplasia incidence is lower with simulation-tool training (3.3%) than traditional training (15.0%)](simulation-training-lower-fat-hyperplasia.md) — related
+- [In the control group, practical-skill scores showed statistically significant pre/post differences only for subcutaneous and intramuscular injection, not for the two venous techniques](control-group-gains-limited-to-subcutaneous-intramuscular-injection.md) — related

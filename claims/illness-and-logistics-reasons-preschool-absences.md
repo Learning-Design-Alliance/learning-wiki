@@ -69,3 +69,4 @@ Attendance log data comparing reasons for absence across racial/ethnic groups; t
 - Health is the most commonly reported reason preschool children miss school, with more than half of all days missed due to sickness, and logistical obstacles accounting for another 18 percent — possibly the same claim (merge candidate)
 - As family circumstances that strain attendance pile up, preschool attendance gets worse, with children facing no obstacles missing 5.6 percent of school and those facing three or more missing 12.9 percent — related
 - [Race is more strongly associated with preschool chronic absenteeism than neighborhood poverty; African American students are about twice as likely to be chronically absent](race-stronger-than-poverty-preschool-chronic-absence.md) — related
+- [Chilean VI Region preschool children were absent for 14.2% of school days on average and 52.1% were chronically absent between 2011 and 2017](chilean-preschool-high-absenteeism-rates.md) — related

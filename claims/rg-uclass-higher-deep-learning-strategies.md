@@ -66,3 +66,4 @@ The deep learning motivation dimension (13.12 ± 3.01 vs. 13.21 ± 3.33) showed 
 ## Related Claims
 - [Blended teaching does not change total shallow learning scores but reduces shallow learning motivation](rg-uclass-shallow-learning-motivation-reduced.md) — related
 - [Blended teaching students report significantly higher total engagement on the Student Engagement Scale, driven by emotions, engagement, and performance dimensions](rg-uclass-higher-student-engagement-ses.md) — related
+- [Deep learning motivation and total deep learning scores were higher under the combined BOPPPS-virtual simulation model, with no significant difference in shallow learning](boppps-virtual-simulation-higher-deep-learning-motivation.md) — reports the opposite

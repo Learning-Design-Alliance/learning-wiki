@@ -67,3 +67,4 @@ Author's observational interpretation from post-task interviews and observation 
 - Students using physical cards took longer on average to solve the problem than the other groups, but all of them solved it. — related
 - Students using computer-delivered virtual cards gave up at a similar rate to the traditional paper-and-pencil group despite receiving a visual representation. — related
 - [Computer simulations yield a slightly higher achievement effect than pen-and-paper modelling activities](computer-simulations-slightly-higher-effect-than-pen-and-paper.md) — related
+- [Young schoolchildren reasoned rigidly and strictly in sequence on the propositional logic puzzle](rigid-sequential-reasoning-logic-puzzle.md) — related

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-11-05
 sources:
   - id: zennure-elgün-gündüz-2016
     resource: "https://doi.org/10.13189/ujer.2016.040722"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` An independent-samples t-test on pre-test essay scores found no significant difference between groups (t = .481, df = 48, p = .63). [→ Zennure Elgün Gündüz 2016](#zennure-elgun-gunduz-2016)
@@ -82,3 +81,5 @@ Independent-samples t-test on pre-test essay scores of both groups (N = 25 each)
 - [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — related
 - [An ADDIE-designed Blackboard e-learning environment improves EFL freshmen's overall creative writing performance more than traditional face-to-face instruction](addie-blackboard-improves-efl-creative-writing.md) — related
 - [Scenario-based reading and writing education yields a small significant positive effect on VET students' text quality over one semester](scenario-based-reading-writing-improves-vet-text-quality.md) — related
+- [All nine components of creative writing skills improved significantly in the experimental group, which was the only group to record significant improvement at post-test](creative-writing-nine-components-improved.md) — related
+- [Fourth-grade students in the experimental group significantly improved their overall creative writing skills from pre-test to post-test after the educational program](creative-writing-program-overall-gain.md) — related

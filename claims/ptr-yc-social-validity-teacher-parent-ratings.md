@@ -73,3 +73,4 @@ Posttreatment family questionnaire on a 5-point Likert scale completed by 54% of
 - Teacher-to-parent communication did not affect teachers' assessments of student effort or in-class behavior — related
 - Teachers and parents rated the LINK training and materials very positively, and parents reported increased reading time and child engagement — related
 - [General education teachers can implement Tier 1 SRSD with fidelity, and teachers and students view it as socially valid](teacher-implemented-srsd-fidelity-social-validity.md) — related
+- [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related

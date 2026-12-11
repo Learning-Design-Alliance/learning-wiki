@@ -55,6 +55,7 @@ The MTP-S coaching cycle is a specific implementable routine: teachers send in v
 - [Reflection with Others](reflection_with_others.md)
 - [Instructional Coaching](instructional-coaching.md)
 - [Video-based coaching cycles in which teachers analyze their own discussions, practice talk moves, and reflect on effectiveness](video-based-strengths-based-coaching-cycles.md)
+- [MyTeachingPartner video-based coaching cycle for supporting curriculum implementation](mtp-video-based-coaching-cycle-strategy.md)
 
 ## Examples
 -

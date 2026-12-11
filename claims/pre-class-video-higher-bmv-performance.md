@@ -49,3 +49,4 @@ Comparison of BMV performance scores (mean of two blinded assessors) among 5th-y
 - [Students who watched the IVC video before class received fewer peer interventions during triad practice, but intervention count was not correlated with skill performance](pre-class-video-fewer-peer-interventions-ivc.md) — related
 - [Video-debriefing improved bag-mask ventilation skill at immediate post-test, the only individual skill component significant at that time point](video-debriefing-improved-bmv-post-test.md) — related
 - [Nursing students who watched a refresher video performed better on a technique assessment than students who received written information](video-refresher-beats-written-refresher-nursing-technique.md) — possibly the same claim (merge candidate)
+- [Classes that did both pre-and post-test statistically performed significantly more than those who only performed post-test](pretest-posttest-classes-outperformed-posttest-only-rtop.md) — related

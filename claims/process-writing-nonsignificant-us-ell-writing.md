@@ -49,3 +49,4 @@ Weighted mean effect size for the process writing approach, one of the two most 
 - [Strategy instruction significantly improves the writing of US ELL students (g = 0.36)](strategy-instruction-significant-us-ell-writing.md) — related
 - [The pooled effect of writing instruction for US ELL students is robust to sensitivity analyses but funnel plot asymmetry suggests possible missing positive effect sizes](sensitivity-and-bias-checks-ell-writing-meta.md) — a broader claim this one bears on
 - [Writing interventions improve writing quality, the most frequently assessed outcome, with an effect of 0.33 for US ELL students](writing-quality-effect-us-ell.md) — related
+- [The Self-Regulated Strategy Development model for teaching writing strategies yielded ES 0.84, exceeding the ES of 0.51 for other approaches to teaching writing strategies](srsd-writing-es-084-vs-other-strategies-051.md) — related

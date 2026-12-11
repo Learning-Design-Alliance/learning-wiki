@@ -1,0 +1,54 @@
+---
+type: design
+id: srsd-transcription-program-seta-2p2eacaba
+title: "Grade 3 SRSD + transcription program (SETA and 2P2EAcaba! mnemonics with implicit-spelling copying activities)"
+description: A five-week classroom writing program combining SRSD instruction of a written planning strategy with daily five-minute transcription practice.
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-11
+sources:
+  - id: rocha-2024
+    resource: "https://doi.org/10.1007/s11145-023-10455-x"
+    title: "Rocha, R. S., Soeiro, I., Magalhães, S., Castro, S. L., & Limpo, T. (2024). Effects of SRSD writing interventions in grade 3: examining the added value of attention vs. transcription training components. Reading and Writing, 37, 1457–1487. https://doi.org/10.1007/s11145-023-10455-x"
+    author: "Rocha, R. S., Soeiro, I., Magalhães, S., Castro, S. L., & Limpo, T"
+---
+
+# Grade 3 SRSD + transcription program (SETA and 2P2EAcaba! mnemonics with implicit-spelling copying activities)
+
+> **Design** · [All designs](index.md)
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+
+## Description
+A five-week classroom writing program combining SRSD instruction of a written planning strategy with daily five-minute transcription practice. Students learned the SETA self-instruction mnemonic (Silêncio, Esquema, Texto, Avaliar), embedding the 2P2EAcaba! planning mnemonic with graphic organizers of six text boxes. In the short sessions "they performed alphabet and quick sentence copying activities" taken from an evidence-based transcription program, with 40 target words containing alternations providing implicit spelling practice without explicit instruction.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Copying activities include carefully selected words that allow implicit practice of spelling without any kind of explicit instruction
+- Implementation across five weeks with two 60-minute long sessions and three 5-minute short sessions per week
+#### Constraints
+- Students only completed activities targeting inconsistent words, because prior findings showed training benefits on inconsistent but not consistent words
+
+### Target Learners
+- Portuguese third graders
+
+### Learning Goals
+- handwriting fluency
+- spelling accuracy of inconsistent words
+- written planning
+- argumentative writing
+
+### Claims
+- [Srsd Transcription Alphabet Fluency Advantage](../claims/srsd-transcription-alphabet-fluency-advantage.md) [+M]
+- [Srsd Transcription Spelling Weakest Spellers](../claims/srsd-transcription-spelling-weakest-spellers.md) [+M]
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- Rocha, R. S., Soeiro, I., Magalhães, S., Castro, S. L., & Limpo, T. (2024). Effects of SRSD writing interventions in grade 3: examining the added value of attention vs. transcription training components. Reading and Writing, 37, 1457–1487. https://doi.org/10.1007/s11145-023-10455-x

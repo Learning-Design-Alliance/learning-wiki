@@ -53,3 +53,4 @@ Random-effects meta-analyses across four interaction dimensions (k = 7 to 14 stu
 - [Associations with student outcomes are comparable across teacher well-being domains, with no significant differences by domain](no-domain-difference-wellbeing-association.md) — related
 - [Country and school level moderate the relationship between CMSE and many correlates](cmse-country-school-level-moderators.md) — related
 - Quality of Facebook-mediated interactions and relationships is positively correlated with student grades — related
+- [Perceived feasibility moderates the association between job stress and instructional support quality](stress-feasibility-interaction-instructional-support.md) — related

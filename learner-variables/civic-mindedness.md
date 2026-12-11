@@ -13,7 +13,7 @@ generated:
 # Civic Mindedness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 64 claims (45 show a difference, 9 mixed, 10 no difference) · 34 studies (18 causal, 7 associational, 3 qualitative, 3 theoretical, 2 review, 1 quant-synthesis), `q1`–`q4` · 8 of 34 report an effect size · 61 claims rest on one study
+> **Evidence** · 67 claims (47 show a difference, 9 mixed, 11 no difference) · 36 studies (19 causal, 7 associational, 3 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 9 of 36 report an effect size · 64 claims rest on one study
 
 ## Description
 Civic mindedness is a learner's orientation toward their community: seeing themselves as someone who can contribute, being informed about and attentive to the needs and goals of others (including needs that differ from their own), and joining with others to pursue shared aims. It includes thinking critically about civic content and social movements and about the democratic systems that govern communities, including the inequities those systems can produce and how they might be addressed. Prosocial behaviour, acting with others in mind, is described as one of its foundations. It is measured with sets of civic-outcome instruments for elementary classrooms (knowledge, thinking, dispositions and participation) and with critical-consciousness scales for older adolescents and adults.
@@ -107,6 +107,9 @@ It is related to [social awareness and relationship skills](social-awareness-and
 - [Service-learning is associated with teamwork gains in the experimental group only, while leadership improves in both groups and civic-social competences show no between-group differences at posttest](../claims/sl-teamwork-gain-eg-only-leadership-both-groups.md) [-W] — measured as an outcome of the instruction studied
 - [In the EG-PE group, pre-to-post differences were observed in motivation regulations, climate, prosocial behaviour, and the self-determination index, but not in all variables under study](../claims/tpsr-pe-only-limited-improvements.md) [+M] — measured as an outcome of the instruction studied
 - [PROMEHS significantly reduced teacher-rated internalising and externalising difficulties and increased prosocial behaviour relative to control](../claims/promehs-reduces-difficulties-increases-prosocial.md) [+M] — measured as an outcome of the instruction studied
+- [Parent training significantly increases children's prosocial behavior at the public playground from pretest to posttest (Cohen d = 1.13)](../claims/parent-training-increases-childrens-prosocial-behavior-playground.md) [+M] — measured as an outcome of the instruction studied
+- [Parents' own ratings of their children's prosocial behavior show no significant change from before to after the training](../claims/parent-ratings-prosocial-no-prepost-change.md) [-M] — measured as an outcome of the instruction studied
+- [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](../claims/sl-pathways-attitudes-competences-wellbeing.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Civic Outcomes for Elementary School** (Chi et al., 2006): instruments for civic knowledge, thinking, dispositions and participation in elementary classrooms.

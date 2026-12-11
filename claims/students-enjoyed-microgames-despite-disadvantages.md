@@ -51,3 +51,4 @@ Open-ended self-reflection questionnaires completed by 129 elementary school stu
 - [User experience challenges include poor matching, inadequate scaffolding, and suboptimal interface design](user-experience-challenges-srl-recommenders.md) — a broader claim this one bears on
 - [A minority of students (3.9%, n = 4) found the first-week simulation too challenging, and some found the pre-brief too short](minority-found-simulation-too-challenging-prebrief-short.md) — related
 - [Teachers' inadequate English was a salient negative factor, hindering international medical students' understanding of lectures](teacher-english-barrier-mbbs-china.md) — related
+- [Students experienced the serious game as fun, interesting, and educational](students-experienced-health-claims-game-as-educational-and-fun.md) — related

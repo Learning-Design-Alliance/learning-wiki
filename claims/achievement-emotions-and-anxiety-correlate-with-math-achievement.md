@@ -69,3 +69,4 @@ Correlations only, and the authors expect the relationship to run both ways: ach
 - [Boredom shows a moderate negative meta-analytic correlation with academic performance (ρ = -.25)](boredom-negative-correlation-academic-performance-meta-analysis.md) — related
 - [Enjoyment of learning shows a moderate positive meta-analytic correlation with academic performance (ρ = .27)](enjoyment-positive-correlation-academic-performance-meta-analysis.md) — a broader claim this one bears on
 - [Math anxiety correlates negatively with math performance across studies published 2000-2018](meta-analytic-negative-math-anxiety-performance-link.md) — related
+- [Post-intervention science motivation correlated positively with science knowledge scores](motivation-knowledge-positive-correlation.md) — a narrower finding that bears on this claim

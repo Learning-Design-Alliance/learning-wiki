@@ -1,0 +1,50 @@
+---
+type: design
+id: five-stage-mini-company-process
+title: "Five-stage mini-company process for children's practical entrepreneurship education"
+description: "The CESQ program organizes children's mini-company work into five printed stages: selection of the business and entrepreneurial qualities, company initiation and business strategy, product manufacturing or development..."
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-11
+sources:
+  - id: fanny-yumayra-reyes-aceves-2023
+    resource: "https://doi.org/10.3390/educsci13090894"
+    title: "Fanny-Yumayra Reyes-Aceves, Leonardo Ramos-Lopez and Alejandro Mungaray-Lagarda. (2023). Entrepreneurship Education: Examining Long-Term Effects of a Practical Program Implemented in Children. Educ. Sci. 13(9), 894. https://doi.org/10.3390/educsci13090894"
+    author: Fanny-Yumayra Reyes-Aceves, Leonardo Ramos-Lopez and Alejandro Mungaray-Lagarda
+---
+
+# Five-stage mini-company process for children's practical entrepreneurship education
+
+> **Design** · [All designs](index.md)
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+
+## Description
+The CESQ program organizes children's mini-company work into five printed stages: selection of the business and entrepreneurial qualities, company initiation and business strategy, product manufacturing or development, product sales, and evaluation and conclusions. Children form finance, production and marketing departments, and close the cycle by preparing "accounting instruments for the company, such as a balance sheet and income statement", distributing profits and liquidating the company.
+
+## Design Implications
+
+### Context
+#### Requirements
+- An advisor facilitates group discussion, and children select "a product that is easy to handle and produce, without compromising their physical integrity"
+#### Constraints
+- 
+
+### Target Learners
+- primary school children working in classroom mini companies
+
+### Learning Goals
+- business strategy, production, sales and basic accounting skills
+- responsibility and teamwork through department roles
+
+### Claims
+- [Cesq Anova Mindset Skills Significant Labor Market Not](../claims/cesq-anova-mindset-skills-significant-labor-market-not.md) [+M]
+
+## Related Designs
+- Cesq Practical Ee Program
+
+## Examples
+-
+
+## Key Sources
+- Fanny-Yumayra Reyes-Aceves, Leonardo Ramos-Lopez and Alejandro Mungaray-Lagarda. (2023). Entrepreneurship Education: Examining Long-Term Effects of a Practical Program Implemented in Children. Educ. Sci. 13(9), 894. https://doi.org/10.3390/educsci13090894

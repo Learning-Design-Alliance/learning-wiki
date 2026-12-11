@@ -58,3 +58,4 @@ Descriptive CHKS percentages (Table 6) on the suicide-ideation item by gender id
 - [Transgender students are more than twice as likely as non-transgender peers to report bullying, harassment, and fear of physical violence](transgender-students-twice-likely-bullying-fear.md) — related
 - [Equalizing perceived supports and safety would reduce gay/lesbian/bisexual versus straight disparities in connectedness by 90-100 percent and other disparities by half](supports-safety-account-orientation-disparities.md) — related
 - [Over one-third of LGBT respondents to the APS climate survey considered leaving their workplace or school in the past year after experiencing or observing harassment or discrimination](aps-survey-third-considered-leaving.md) — related
+- [Cell phone addiction risk, anxiety, suicidal ideation, physical activity and peer substance use were associated with life skills in univariate analysis](univariate-correlates-life-skills-lstcp.md) — related

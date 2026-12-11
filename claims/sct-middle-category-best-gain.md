@@ -50,3 +50,4 @@ Kruskal-Wallis test comparing MPSA normalized gains among SCT-Exploration studen
 - [SCT-Exploration gains were medium category on understanding problems, planning and solving, but low on the looking-back aspect, though still above the other two conditions](sct-looking-back-aspect-low.md) — related
 - [Post hoc comparisons show SCT-Exploration significantly better than each other condition, and Direct-Exploration better than expository, on MPSA gains](sct-posthoc-pairwise-mpsa.md) — related
 - [In DiffGame the middle tier of students, not the lowest tier, shows the largest learning gain (0.83 vs 0.35 and 0.57)](diffgame-middle-tier-largest-gain.md) — related
+- [Mathematics ability differed across initial-ability groups, with lower and middle groups differing from the upper group but not from each other](initial-ability-group-differences-online-math.md) — related

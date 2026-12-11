@@ -67,6 +67,7 @@ To address scalability, the authors recommend that "future implementations in re
 - [Distribute real-patient video production costs through interschool partnerships and shared digital repositories](shared-repositories-video-production-scalability.md)
 - [Address scalability, instructor engagement, gender participation, localization, and evaluation design when adopting arts-based STEM integration](arts-stem-integration-open-issues-strategy.md)
 - [Provide micro-learning videos through a virtual network as an addition to routine internship training in nursing units](microlearning-supplement-nursing-internships.md)
+- [Nursing educators should build their own online micro-video resources matched to their teaching content and learners](educator-built-online-microvideo-resources.md)
 
 ## Examples
 -

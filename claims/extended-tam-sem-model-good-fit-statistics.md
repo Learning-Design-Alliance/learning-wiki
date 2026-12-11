@@ -48,3 +48,4 @@ Model-fit evaluation in the results section of the SEM analysis of 892 survey re
 ## Related Claims
 - [The hypothesized structural model of environmental factors, psychological health, and GPA fit the data well](sem-model-fit-environmental-psychological-gpa.md) — related
 - [The hypothesized SEM explained 38% of variance in nurses' patient safety competency with good model fit](sem-explained-38-percent-competency-variance.md) — related
+- [Traditional SEM fit indices diverge from causal fit: AR(2) models show very good RMSEA but the highest CMSE and worst forecasting accuracy in all three datasets](statistical-fit-diverges-causal-fit-cmse.md) — related

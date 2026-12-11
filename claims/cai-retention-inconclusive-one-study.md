@@ -52,3 +52,4 @@ Only one included study (Fent et al) assessed retention three months after instr
 - [Subanalyses by training level tend to favour CAI for both medical students and residents, though confidence intervals are imprecise](cai-students-residents-subanalysis.md)
 - [Distributed CAI instruction beats face-to-face teaching, but only when CAI is part of blended learning](distributed-cai-benefit-only-blended.md)
 - [Unrestricted 24/7 access to CAI materials is associated with better ECG outcomes, while restricted access is not](unrestricted-cai-access-benefit.md)
+- [Blended learning and face-to-face groups show no significant difference in foundational ECG knowledge scores](bl-ecg-no-foundational-knowledge-difference.md) — related

@@ -49,3 +49,4 @@ Reaction-level evaluation using a researcher-devised feedback measure via Survey
 - [The STP significantly increased physiotherapists' confidence in carer education, outcome measures, goal-setting and telerehabilitation, but not in supporting patients prior to discharge](stp-confidence-gains-four-of-five-items.md) — related
 - [The STP was highly acceptable and satisfying: the online format was rated 9.12/10 and 69.2% of participants were very satisfied](stp-high-satisfaction-acceptability.md) — related
 - [Physiotherapists trained via E-SOLAS delivered the SOLAS intervention with high content fidelity and in a needs-supportive, self-determination theory-consistent manner](e-solas-trained-physios-high-fidelity-needs-supportive-delivery.md) — related
+- [Process evaluation found participants satisfied with the SEL training content and sessions and judged the interventions applicable](sel-process-evaluation-high-satisfaction.md) — related

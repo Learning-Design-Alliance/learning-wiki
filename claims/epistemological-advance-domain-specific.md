@@ -53,3 +53,4 @@ McNemar tests on the Kuhn et al. (2000) epistemological-understanding items admi
 - [Preservice teachers with placements promoting successful constructivist science teaching were more likely to report evaluativist personal epistemologies](constructivist-placements-evaluativism-preservice.md) — related
 - [Participants with evaluativist epistemic beliefs are more likely to write two-sided reports than those with absolutist or multiplist epistemic beliefs](evaluativist-beliefs-two-sided-reports.md) — related
 - [65% of codable WoW forum posts display an evaluative epistemology, contrasting with Kuhn's finding that only 15% of interviewed Americans held one](wow-forum-evaluative-epistemology-65-percent.md) — related
+- [Evaluativist students had significantly better scientific argumentation skills than absolutist students and a higher chance of solving problems correctly](evaluativist-higher-problem-solving-chance-than-absolutist.md) — related

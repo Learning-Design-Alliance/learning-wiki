@@ -68,3 +68,5 @@ The article attributes to Lowenthal et al. (2020) the report that "asynchronous 
 - [Human connections with instructors and peers were the factors most tied to student satisfaction and performance in pandemic online courses](human-connection-tied-to-online-satisfaction.md) — related
 - [Socratic teaching can be accomplished virtually via combined video and audio conferencing](socratic-teaching-virtually-zoom.md) — related
 - [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related
+- [Learner preferences shifted from favouring on-site facilitation before COVID-19 to satisfaction with remote facilitation afterwards](remote-facilitation-preferences-shifted-after-covid.md) — related
+- [Students infected with Covid-19 report positive affection toward folkloric gamified dance, describing it as fun, connective and supportive](student-affection-toward-folkloric-gamified-dance.md) — related

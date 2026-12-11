@@ -47,3 +47,4 @@ Process report from the first implementation year. The article states these meet
 ## Related Claims
 - [Sheridan implemented a first-year CDIO-ILB integrating a design course with programming and physics courses, run as twelve three-student design teams choosing among three projects](first-year-cdio-ilb-twelve-teams-three-projects.md) — related
 - [The authors report that first-year students in the CDIO-ILB showed professional skills such as project and time management, critical thinking, creativity, and innovation](cdio-ilb-first-year-professional-skills-observation.md) — related
+- [The CDIO approach is complementary to and extends PBL implementation in engineering programs](cdio-complementary-extends-pbl-implementation.md) — related

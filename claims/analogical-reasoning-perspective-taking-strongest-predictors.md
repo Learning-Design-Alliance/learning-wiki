@@ -55,3 +55,4 @@ Same regression model as H1 (Model 1, Table 4). The article prints the ordering 
 - [Uncertainty in challenging tasks was linked to meta-reflexive deliberation about improving one's own learning](task-uncertainty-triggers-meta-reflexivity.md) — related
 - [Epistemological beliefs relate to tolerance of uncertainty: evaluativist approaches pair better with uncertainty in problem-solving than absolutist ones](epistemological-beliefs-uncertainty-tolerance.md) — related
 - [Lack of tolerance of ambiguity impedes textual and situational context analysis](ambiguity-intolerance-impedes-context-analysis.md) — related
+- [Evaluativist students had significantly better scientific argumentation skills than absolutist students and a higher chance of solving problems correctly](evaluativist-higher-problem-solving-chance-than-absolutist.md) — related

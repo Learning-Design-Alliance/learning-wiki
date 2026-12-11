@@ -51,3 +51,4 @@ ANCOVA on post-test scores of the randomized two-group experiment (n = 50, 25 pe
 - [The post-test advantage of generative AI-supported instruction persists after controlling for pre-test performance (ANCOVA)](genai-geometry-ancova-group-effect.md) — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
 - [AI-generated explanations show no significant effect on overall physics performance-test scores](ai-explanations-no-overall-performance-effect.md) — related
+- [AI-application use significantly lowers total academic procrastination across all academic domains](ai-apps-total-procrastination-reduction.md) — related

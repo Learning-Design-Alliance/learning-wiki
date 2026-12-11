@@ -66,3 +66,4 @@ Interview excerpt from the boy subject in the results section, illustrating the 
 ## Related Claims
 - [Boys and girls in the study followed different thinking steps when representing cube nets](gender-differences-cube-net-representation.md) — related
 - [Novices and experts differ in problem representation: novices segment the problem and use surface analogies, while experts apply general underlying principles](novices-segment-experts-generalize-problem-representation.md) — related
+- [Interviewed treatment-group students showed excellent understanding of cube surface area and volume and motivation to learn with the KARA approach](kara-qualitative-interview-support.md) — related

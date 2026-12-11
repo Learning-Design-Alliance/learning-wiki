@@ -85,3 +85,4 @@ The regression also found "WtHR > 0.5 represented a variable associated with a l
 ## Related Claims
 - [Twelve weeks of athletics improved semantic fluency (F2) whereas handball improved inhibition (IN) in schoolchildren](handball-inhibition-athletics-semantic-fluency-12-weeks.md) — related
 - [A gain of ≥0.50 PAQ-C points was associated with significant increases in several executive function sten scores, especially in the handball group](paq-c-gain-050-associated-ef-sten-increases.md) — related
+- [Twelve-year-olds in the play-based after-school program improved right-handgrip strength relative to regular physical education (group×time interaction, F(1,46) = 6.59, p < 0.01)](play-based-program-improved-right-handgrip.md) — related

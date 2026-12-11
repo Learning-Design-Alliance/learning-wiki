@@ -50,6 +50,7 @@ The article describes developing the simulation through the Contextualized Instr
 - [Integrate validated virtual simulation scenarios into nursing curricula and continuing education for Standard Precautions training](integrate-validated-virtual-scenarios-nursing-curricula-strategy.md)
 - [Adopt validated clinical simulation scenarios as a perioperative nursing training resource](adopt-validated-simulation-scenarios-perioperative-training.md)
 - [Future direction: integrate large language models into branching virtual simulations for realistic dialogue generation and adaptive feedback](llm-integration-branching-simulation-future-strategy.md)
+- [Develop VR simulation education programs through the five-step ADDIE model with expert content validation](addie-based-vr-simulation-development.md)
 
 ## Examples
 -

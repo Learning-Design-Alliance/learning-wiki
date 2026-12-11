@@ -47,3 +47,4 @@ Intent-to-treat mixed effects regression from the 2:1 RCT of ABG among 394 Nativ
 ## Related Claims
 - [ABG intervention participants made significantly greater gains in total entrepreneurship knowledge than control participants at 6 and 12 months follow-up](abg-total-entrepreneurship-knowledge-gains-6-12-months.md) — related
 - [Personal finance/business planning knowledge improved in both study groups with no significant between-group trajectory differences](abg-personal-finance-knowledge-no-between-group-difference.md) — related
+- [Program participants differ significantly in entrepreneurial mindset and business competences, but not in entrepreneurship's relationship with the labor market](cesq-anova-mindset-skills-significant-labor-market-not.md) — related

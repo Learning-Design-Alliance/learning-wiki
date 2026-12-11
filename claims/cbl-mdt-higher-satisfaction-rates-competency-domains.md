@@ -67,3 +67,4 @@ Anonymous dichotomous-response questionnaire developed for this study, pilot-tes
 - [M-learning group rates learning process items more positively than control group](m-learning-group-higher-process-ratings.md) — related
 - [Experimental-group students overwhelmingly endorsed the case-based social media–assisted cariology teaching method in an anonymous end-of-term survey](students-endorse-wechat-cbl-cariology-survey.md) — related
 - [Students rated the online case-study MOOC mode higher than offline teaching for interest, problem solving, communication and clinical thinking, team cooperation, and independent innovation](online-case-mooc-satisfaction-engagement-higher.md) — related
+- [Students rated the metaverse course's enhancement of team collaboration skills above 80% across all eight dimensions](metaverse-teamwork-satisfaction-above-80.md) — related

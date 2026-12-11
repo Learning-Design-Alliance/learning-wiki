@@ -58,3 +58,4 @@ Instrument development reported in the Method section: a 10-item essay basic sci
 - [Students responded positively to using recycle materials in science practicum (questionnaire mean 2.82 of 3)](recycle-materials-practicum-positive-student-feedback.md) — related
 - [The European Prescribing Exam demonstrates adequate reliability and content validity in pilot administration](european-prescribing-exam-psychometric-quality.md) — related
 - [IAFEE-ECS® demonstrated high internal consistency with Cronbach's alpha of 0.993](iafee-ecs-cronbach-alpha-reliability.md) — related
+- [SSKT items showed internal consistency, with Cronbach's alpha of 0.701 in the study's reliability test](sskt-cronbach-alpha-0701.md) — related

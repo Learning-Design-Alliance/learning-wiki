@@ -51,3 +51,4 @@ Semi-experimental unbalanced pre-test post-test control group study with 44 expe
 - [The control group also improved significantly from pre-test to post-test under direct instruction, but less than the experimental group](control-group-smaller-significant-gain-direct-instruction.md) — related
 - [Integrated STEM education raised academic achievement post-test means above constructivist teaching but not significantly in 6th-grade science](integrated-stem-aat-posttest-no-significant-difference.md) — related
 - [Supplementing classroom instruction with e-learning raises post-test achievement more than classroom-only instruction](blended-elearning-raises-esp-posttest-scores.md) — related
+- [Both constructivist and teacher-centered groups improved significantly from pre-test to post-test, with a larger mean gain under the constructivist approach](both-groups-significant-gains-critical-reading.md) — related

@@ -57,6 +57,7 @@ The article recommends that PE programs attend to emotions, not only motor conte
 - [Implement social-emotional skills training inside regular physical education classes rather than as a separate program](embed-sel-training-in-pe-classes-strategy.md)
 - [Introduce active and emerging programs in physical education to generate a motivational state and healthier lifestyles](introduce-active-emerging-pe-programs.md)
 - [Develop SEM-based physical education programs in school settings as effective socio-emotional learning and emotional education](sem-pe-emotional-education-pathway.md)
+- [Adapt physical education session content to the profiles of students with obesity to build empathic capacity and inclusion](adapt-pe-sessions-for-students-with-obesity.md)
 
 ## Examples
 -

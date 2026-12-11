@@ -57,3 +57,4 @@ Independent samples t-tests on TTCT Figural Form A subcomponent post-test scores
 - [The combined escape room intervention significantly improved figural creative thinking across all four TTCT dimensions versus control, including elaboration](escape-room-improves-figural-creative-thinking.md) — related
 - [A STEM-based curriculum did not significantly change TTCT elaboration relative to a traditional curriculum](stem-curriculum-no-elaboration-gain.md) — related
 - [A STEM-based physics curriculum produced significantly higher TTCT fluency, flexibility, and originality than a traditional curriculum in UAE high-school students](stem-curriculum-higher-fluency-flexibility-originality.md) — related
+- [The PjBL-TPS group outperformed the control group on the fluency, flexibility, and elaboration post-tests](pjbl-tps-fluency-flexibility-elaboration-gains.md) — related

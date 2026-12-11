@@ -49,3 +49,4 @@ Descriptive analysis of school poverty levels (Figure 14) for students experienc
 - [Student homelessness disproportionately affects Black students, LGBT youth, English learners, and students with disabilities](homelessness-disproportionate-groups.md) — related
 - [Black, Latino/a, Native American, English learner, and special education students are disproportionately represented among students experiencing homelessness](racial-disproportionality-student-homelessness.md) — related
 - [Fewer than 24% of LEAs receive McKinney-Vento grants, and over one third of students experiencing homelessness attend districts receiving none](mckinney-vento-uneven-distribution.md) — related
+- [School-level student poverty (FARMS eligibility) is associated with more PAX GBG games played](school-farms-percent-more-pax-gbg-games.md) — related

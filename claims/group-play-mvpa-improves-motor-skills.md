@@ -50,3 +50,4 @@ Repeated measures ANOVAs on six motor skill tests in the pilot cluster RCT; the 
 - [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related
 - [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
 - [Standing long jump improved significantly more in the multiple activities group than in every other group after intervention](ma-standing-long-jump-exceeds-all-groups.md) — related
+- [Twelve-year-olds in the play-based after-school program improved standing long jump performance relative to regular physical education (group×time interaction, F(1,46) = 5.30, p = 0.03)](play-based-program-improved-standing-long-jump.md) — related

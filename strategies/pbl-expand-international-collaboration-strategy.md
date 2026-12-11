@@ -43,7 +43,8 @@ The article recommends that the PBL research community pursue greater global col
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](../claims/cbl-highest-ranked-theoretical-test-scores-nma.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Strengthen SL impact through motivated teachers, transdisciplinary local problem projects, community involvement, and inter-institutional collaboration](sl-impact-drivers-motivated-teachers-local-projects.md)
 
 ## Examples
 -

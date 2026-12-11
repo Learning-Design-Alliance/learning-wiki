@@ -52,6 +52,7 @@ The article compiles strategies from the literature and its own findings for man
 - [Cross-stakeholder policy, research, and practice actions for collaborative AI initiatives in education](cross-stakeholder-ai-education-action-recommendations.md)
 - [Media plans for children should consider the type and timing of media exposure, with cumulative heavy television and computer use as a focus](media-plans-type-timing-exposure-strategy.md)
 - [School-based health programs and physical education courses should inform parents and guardians about the risk of excess leisure screen time for academic performance](school-programs-inform-parents-screen-time-risk.md)
+- [Guardians of left-behind children should limit screen time and provide at least 60 minutes of daily moderate physical activity](guardian-screen-limits-daily-physical-activity-left-behind.md)
 
 ## Examples
 -

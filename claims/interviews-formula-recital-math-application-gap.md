@@ -48,3 +48,4 @@ Qualitative interviews with two of the 92 students, each asked three questions; 
 - [Students may interpret and apply a given Taylor series yet be unable to generate an appropriate expansion in a novel context](interpret-given-taylor-series-but-cannot-generate-novel.md) — related
 - [Procedural math fluency is often not the primary barrier; upper-division students struggle to interpret and generate mathematical expressions in physics](interpretation-not-procedural-fluency-barrier.md) — a broader claim this one bears on
 - [Both case-study students distinguished sign meanings and had sound algebra, so their struggles stemmed from the physical meaning embodied in signs rather than missing mathematical tools](struggles-not-from-missing-math-tools.md) — reports the opposite
+- [Conventional-learning outcome gains were better on formula application (C3) and very low on analysis, evaluation and creation (C4-C6)](conventional-learning-n-gain-best-c3-low-c4-c6.md) — related

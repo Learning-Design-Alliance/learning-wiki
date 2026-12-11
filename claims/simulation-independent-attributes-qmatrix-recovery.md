@@ -92,3 +92,4 @@ Inspection of simulation misses; rows requiring 'three attributes or four attrib
 - [With dependent attributes, Q-matrix estimation accuracy improves with sample size and with attribute correlation, and SCAD is nearly perfect even at sample size 500](simulation-dependent-attributes-qmatrix-recovery.md) — related
 - [In exploratory simulations, truncated L1 estimation outperforms L1-regularized (Lasso) estimation in recovering the Q-matrix in most cases](tlp-outperforms-lasso-exploratory-q-matrix-recovery.md) — related
 - [The truncated L1-penalized likelihood estimator consistently recovers the Q-matrix with an exponential convergence rate](tlp-q-matrix-estimator-consistency.md) — related
+- [In simulation, the CMSE recovers the generating model at better-than-chance levels, with accuracies ranging from .72 to .95](cmse-simulation-recovers-generating-model.md) — related

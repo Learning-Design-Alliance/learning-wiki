@@ -48,3 +48,4 @@ Quasi-experimental comparison of 21 remote-coached and 7 on-site-coached trainee
 - [Trainees rate simultaneous remote laparoscopic training favorably, with remote-coached trainees rating self-practice proficiency higher](favorable-ratings-remote-training.md) — related
 - [Trainees' suture ligation times fell across three remote training sessions in a single-group pre-post study](suture-time-improves-across-sessions.md) — related
 - [PGY 3–5 trainees suture faster initially but show lower improvement rates than PGY 1–2 trainees](pgy-experience-faster-times-lower-rtr.md) — related
+- [Remote facilitation produced knowledge improvement with no significant difference from on-site facilitation in most comparison studies](remote-facilitation-knowledge-equivalent-to-onsite.md) — related

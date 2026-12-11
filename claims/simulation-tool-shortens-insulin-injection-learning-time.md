@@ -70,3 +70,4 @@ Same 120-patient two-group study; mastery time favored the simulation group, wit
 - [Subcutaneous fat hyperplasia incidence is lower with simulation-tool training (3.3%) than traditional training (15.0%)](simulation-training-lower-fat-hyperplasia.md) — related
 - [Simulator training substantially shortened the total time novices needed to complete the 16-view simulated TEE examination](tee-simulator-training-shortens-examination-time.md) — a broader claim this one bears on
 - [Simulation-trained residents complete the 11-view pediatric TEE protocol significantly faster than apprenticeship-trained residents](simulation-training-shorter-tee-examination-duration.md) — a broader claim this one bears on
+- [In the control group, practical-skill scores showed statistically significant pre/post differences only for subcutaneous and intramuscular injection, not for the two venous techniques](control-group-gains-limited-to-subcutaneous-intramuscular-injection.md) — related

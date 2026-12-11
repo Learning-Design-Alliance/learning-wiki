@@ -57,3 +57,5 @@ The playbook cites Robinson, Lee, Dearing, & Rogers (2018), an intervention targ
 - [Community schools are associated with positive student outcomes including reduced absenteeism, improved academics, and more positive school climates](community-schools-positive-outcomes.md) — a broader claim this one bears on
 - [EWIMS reduced the percentage of students who were chronically absent after one year of implementation](ewims-reduced-chronic-absence-one-year.md) — related
 - Teacher-to-parent communication reduces student absenteeism — related
+- [Interrupted time series analyses suggest absence reductions in UBC attendance-priority schools can be attributed to UBC participation](its-attributes-absence-reductions-to-ubc.md) — related
+- [Chronic absenteeism decreased from 54.2% to 35% in UBC schools that prioritized attendance](ubc-attendance-priority-chronic-absenteeism-decrease.md) — related

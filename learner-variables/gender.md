@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 750 claims (399 show a difference, 198 mixed, 153 no difference) · 533 studies (297 associational, 149 causal, 29 review, 21 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 533 report an effect size · 739 claims rest on one study
+> **Evidence** · 751 claims (399 show a difference, 199 mixed, 153 no difference) · 534 studies (297 associational, 149 causal, 29 review, 22 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 534 report an effect size · 740 claims rest on one study
 
 ## How to read this page
 
@@ -882,6 +882,7 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [No significant gender differences in News English learning performance were found in either group at pretest or post-test](../claims/no-gender-difference-in-news-english-performance.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [No significant sex differences in reading competence or emotional intelligence across groups and evaluations](../claims/no-significant-sex-differences-rc-ei.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Post-test Y Balance Test reach distances did not differ significantly between boys and girls, although all descriptive averages favored girls](../claims/no-significant-gender-difference-ybt-girls-descriptively-higher.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Female students outperformed male students in verbal skills and ICT in lower secondary education in Germany, while gender differences increased in favor of male students in upper secondary mathematics, ICT, and science](../claims/german-gender-achievement-gaps-domain-and-stage-patterns.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

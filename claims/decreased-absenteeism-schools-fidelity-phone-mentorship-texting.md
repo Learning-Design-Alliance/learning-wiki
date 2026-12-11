@@ -73,3 +73,4 @@ Figure 3 comparison of text-messaging fidelity between the decrease group (n = 8
 - [CCSPP community schools reduced suspension rates by roughly 15% (0.5 percentage point) relative to matched comparison schools](ccspp-suspension-reduction-15-percent.md) — related
 - Schools implemented the Lesson Study programme with high fidelity, attending training and completing roughly one cycle per term — related
 - [In Botswana piloting, a text message followed by a call yielded the highest pick-up rates, while about 70% answered calls alone and few replied to texts alone](text-then-call-highest-pickup-rates.md) — related
+- [Chronic absenteeism decreased from 54.2% to 35% in UBC schools that prioritized attendance](ubc-attendance-priority-chronic-absenteeism-decrease.md) — related

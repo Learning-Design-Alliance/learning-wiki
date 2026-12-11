@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 112 claims (83 show a difference, 15 mixed, 14 no difference) · 85 studies (25 associational, 15 causal, 15 qualitative, 11 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 13 of 85 report an effect size · 110 claims rest on one study
+> **Evidence** · 116 claims (86 show a difference, 16 mixed, 14 no difference) · 89 studies (25 associational, 19 causal, 15 qualitative, 11 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 13 of 89 report an effect size · 112 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -147,6 +147,10 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [Digital literacy skills correlate with learning outcomes (r = .505) and predict 25.5% of their variance](../claims/digital-literacy-predicts-learning-outcomes-regression.md) [+M] — learners who differ on it differ in outcomes
 - [Students' learning outcomes differ across digital literacy levels, with higher literacy categories showing better outcomes](../claims/learning-outcomes-differ-by-digital-literacy-level.md) [+M] — learners who differ on it differ in outcomes
 - [Online reading activities affect digital reading literacy in both directions: information-seeking activities predict better literacy while social entertainment activities do not benefit it](../claims/online-reading-activities-dual-effect-digital-literacy.md) [~M] — measured as an outcome of the instruction studied
+- [Daily Kahoot! use of 1–60 min was associated with significant improvements only in adaptability and computer literacy](../claims/kahoot-1-60-min-adaptability-computer-literacy.md) [+M] — measured as an outcome of the instruction studied
+- [Gamified virtual dance favors information literacy, digital content creation and problem resolution posttest, but not communication or digital security](../claims/gamified-dance-digital-competence-dimensions-mixed-effects.md) [~M] — measured as an outcome of the instruction studied
+- [The competency-development module produces a substantial improvement in educators' digital literacy skills](../claims/module-enhances-educator-digital-literacy.md) [+S] — measured as an outcome of the instruction studied
+- [The vast majority of module participants consider the module effective, especially for digital skills](../claims/educator-satisfaction-competency-module.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners who differ in digital literacy differ in learning, engagement and later outcomes?* [Digital skills gaps span demographic groups and shape e-learning, job performance, and earnings](../claims/digital-literacy-gaps-span-demographics.md) [+M]

@@ -46,6 +46,7 @@ For international outreach events where oral English is challenging, the report 
 
 - [Provide targeted language support and debriefing clarification opportunities for CALD students in SBL](language-support-and-debriefing-clarification.md)
 - [Translate ready-made science outreach material into under-served languages using local professional astronomers](translate-outreach-material-into-underserved-languages.md)
+- [Give students a starter pack of topic-specific guiding questions plus a prompting guide with role assignment before pre-class ChatGPT use](chatgpt-starter-pack-guiding-questions-prompting-guide.md)
 
 ## Examples
 -

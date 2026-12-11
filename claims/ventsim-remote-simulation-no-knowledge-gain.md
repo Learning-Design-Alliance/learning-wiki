@@ -51,3 +51,4 @@ Randomized controlled trial of 183 residents randomized by strata based on previ
 - [A chatbot-based self-directed learning program raises nursing students' satisfaction with mechanical ventilation nursing education more than video lectures alone](chatbot-sdl-raises-education-satisfaction.md) — related
 - [A chatbot-based self-directed learning program raises nursing students' self-confidence in mechanical ventilation nursing more than video lectures alone](chatbot-sdl-raises-ventilation-self-confidence.md) — related
 - [A single VR mechanical ventilation session does not yield a significant group-by-time interaction effect on knowledge of mechanical ventilation nursing](vr-ventilation-knowledge-no-interaction-effect.md) — related
+- [Learner confidence and comfort improved after remotely facilitated simulation without significant differences between facilitation types](remote-facilitation-confidence-improves.md) — related

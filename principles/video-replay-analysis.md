@@ -194,6 +194,7 @@ Noticing in a recording, explaining it, the next performance and lasting change 
 - [Use video-recorded simulation sessions followed by instructor-led structured self-reflection and peer review to enable reflection-on-action](../strategies/video-feedback-structured-reflection-strategy.md)
 - [Use best-practice video review with instructor explanation as formative feedback between simulation runs](../strategies/best-practice-video-formative-feedback-strategy.md)
 - [Use video-recorded practical teaching episodes, selected by the pre-service teachers themselves, to stimulate reflection on inclusive teaching experiences and feelings](../strategies/video-stimulated-reflection-inclusive-pe-practicum.md)
+- [MyTeachingPartner video-based coaching cycle for supporting curriculum implementation](../strategies/mtp-video-based-coaching-cycle-strategy.md)
 
 ## Key Sources
 - Baecher, L., & McCormack, B. (2015). The impact of video review on supervisory conferencing. *Language and Education, 29*(2), 153-167. [https://doi.org/10.1080/09500782.2014.992905](https://doi.org/10.1080/09500782.2014.992905)

@@ -52,3 +52,4 @@ Adolescent follow-up (10–11 years post-treatment) of the cluster-randomized CS
 - [CSRP improved low-income children's executive function and pre-academic skills from fall to spring of the Head Start year, with effect sizes ranging from .34 to .63](csrp-improved-executive-function-and-preacademic-skills.md) — related
 - [CSRP-treated adolescents showed faster reaction times to angry and sad faces, suggesting heightened sensitivity to negative emotional stimuli](csrp-heightened-emotional-sensitivity.md) — related
 - [CSRP showed no long-run effects on adolescent internalizing or externalizing behavioral problems](csrp-no-long-term-behavior-effects.md) — related
+- [Regression models controlling for a strong set of baseline covariates produce more accurate forecasts of long-run intervention effects than regression models without controls](baseline-covariates-improve-long-run-forecasts.md) — related

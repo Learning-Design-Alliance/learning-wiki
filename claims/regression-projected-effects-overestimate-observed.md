@@ -48,3 +48,4 @@ Control-group regression estimates of grade-1 skills on grade-3 outcomes were mu
 - [Regression-adjusted longitudinal correlations imply much larger long-run skill-building effects than experimental impacts show, with TRIAD experimental impacts non-significant by fourth grade](correlational-estimates-overstate-skill-building-effects.md) — a narrower finding that bears on this claim
 - [A latent state-trait model with unmeasured persistent factors reproduces the exponential decay of experimental treatment effects that regression models miss](state-trait-model-reproduces-experimental-decay.md) — related
 - [Posttest effect sizes significantly predict long-term effect sizes for both prelinguistic and linguistic outcomes](posttest-effects-predict-long-term-effects.md) — related
+- [Regression, AR(1), and AR(2) models consistently overestimate the long-run treatment impacts of early math interventions](ar-models-overestimate-long-run-impacts.md) — related

@@ -55,3 +55,4 @@ Qualitative thematic analysis of the open-ended question at the end of the satis
 - [Integrated teaching raises satisfaction with the teaching approach on learning interest, disease comprehension, and clinical reasoning, but not on research awareness or communication](integrated-teaching-approach-survey-mixed.md) — related
 - [The authors propose that MDT-CBL's primary pilot-phase value lies in process benefits — engagement and exposure to interdisciplinary dialogue — rather than measured knowledge gains](mdt-cbl-process-benefits-interpretation.md) — related
 - [The authors report that first-year students in the CDIO-ILB showed professional skills such as project and time management, critical thinking, creativity, and innovation](cdio-ilb-first-year-professional-skills-observation.md) — related
+- [The CDIO approach is complementary to and extends PBL implementation in engineering programs](cdio-complementary-extends-pbl-implementation.md) — related

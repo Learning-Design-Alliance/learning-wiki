@@ -3,6 +3,7 @@ type: claim
 title: "Biology faculty produced experimental designs in UED that the study's scoring algorithms rated as perfect, validating the scoring interpretation"
 description: "Biology faculty produced experimental designs in UED that the study's scoring algorithms rated as perfect, validating the scoring interpretation"
 id: faculty-designs-validate-ued-scoring
+aliases: [ued-faculty-design-scoring-validation]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -28,7 +29,12 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
+
 `q2 i?` Four of five biology faculty produced UED experimental designs that the scoring algorithms would rate as perfect, supporting expert-like interpretation of the Experimental and Biology Scores. [→ Meir Eli 2024](#meir-eli-2024)
+
+`q2 i?` Five biology faculty with expert knowledge of experimental design completed UED's design tasks to validate the scoring interpretation. [→ Meir Eli 2024](#meir-eli-2024)
+
+`q2 i?` Faculty generally produced designs the algorithms scored as perfect, so student designs were analyzed as perfect versus nonperfect on the Experimental and Biology Scores. [→ Meir Eli 2024 (2)](#meir-eli-2024)
 
 ## Evidence
 
@@ -42,10 +48,36 @@ Validation exercise in which five biology faculty completed UED's experimental d
 
 > "Four of the faculty-produced experimental designs we would have scored as perfect."
 
+<!-- merged 2026-12-11 from ued-faculty-design-scoring-validation: that page's entry for this study, which differed from the one above, kept verbatim.
+### Meir Eli 2024 (2)
+
+Meir Eli, Pope Denise, Abraham Joel K., Kim Kerry J., Maruca Susan, Palacio Jennifer. (2024). Designing Activities to Teach Higher-Order Skills: How Feedback and Constraint Affect Learning of Experimental Design. CBE—Life Sciences Education 23(1). https://doi.org/10.1187/cbe.22-08-0158
+
+`q2 · i?`
+
+Faculty designs served as the expert benchmark: faculty "generally produced designs that our algorithms scored as perfect", motivating analysis of student scores as perfect versus nonperfect on the Experimental and Biology Scores.
+
+> "Given that faculty (our "experts") generally produced designs that our algorithms scored as perfect, we performed statistics on the Experimental Score and the Biology Score by comparing students who received a perfect score versus students who didn't"
+-->
+
+<!-- merged 2026-12-11 from ued-faculty-design-scoring-validation: that page's entry for this study, which differed from the one above, kept verbatim.
+### Meir Eli 2024
+
+Meir Eli, Pope Denise, Abraham Joel K., Kim Kerry J., Maruca Susan, Palacio Jennifer. (2024). Designing Activities to Teach Higher-Order Skills: How Feedback and Constraint Affect Learning of Experimental Design. CBE—Life Sciences Education 23(1). https://doi.org/10.1187/cbe.22-08-0158
+
+`q2 · i?`
+
+Validation check for the UED design scoring: "we asked five biology faculty, who we assume have relatively expert knowledge of the experimental design process" to complete UED including its design tasks.
+
+> "To validate our interpretation of scoring the UED experimental designs, we asked five biology faculty, who we assume have relatively expert knowledge of the experimental design process (especially relative to students) to go through UED, including the experimental design tasks."
+-->
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Faculty calibration with instructional rubrics yields high inter-rater reliability, rising after repeated calibration](faculty-calibration-icc-rises-with-repeated-calibration.md) — related
 - [o1-preview achieved a near-perfect TOSLS score surpassing all human cohorts including biology experts](o1-preview-tosls-near-perfect.md) — related
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related

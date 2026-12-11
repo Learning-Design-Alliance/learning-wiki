@@ -81,3 +81,4 @@ Post-task questionnaire with 25 items (21 Likert-scale) completed by 30 students
 - [High learning experience and engagement scores from WBLT questionnaire](gamedevdojo-high-wblt-scores.md) — related
 - [Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale](workshop-high-satisfaction-kirkpatrick-level-1.md) — related
 - [Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning](students-rated-video-intervention-beneficial.md) — related
+- [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related

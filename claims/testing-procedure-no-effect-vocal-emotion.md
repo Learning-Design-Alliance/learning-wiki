@@ -51,3 +51,4 @@ Mixed-model comparison in the children-adolescents sample (133 paper-tested, 92 
 - [Confusion patterns between vocal emotions are broadly stable across development: children miscategorize anger as fear, adolescents as sadness](vocal-emotion-confusion-patterns-development.md) — related
 - [Happiness is the easiest vocal emotion to recognize and anger the hardest, with anger and fear showing the greatest age-related improvement](emotion-specific-vocal-recognition-differences.md) — related
 - [Children's average vocal emotion recognition performance is significantly below the adult group's average](children-adolescent-below-adult-vocal-emotion-accuracy.md) — related
+- [No evidence that child sex, sample size, or most stimulus features moderate overall emotion recognition accuracy](no-sex-samplesize-stimulus-moderators-overall-accuracy.md) — related

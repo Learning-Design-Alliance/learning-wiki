@@ -60,6 +60,7 @@ The article recommends integrating gamification platforms such as Kahoot® into 
 - [Use a prepared Kahoot! quiz as a playful learning check with per-question and per-student answer visibility](kahoot-quiz-learning-control.md)
 - [Use a gamified web platform to teach pain neurophysiology in health science curricula](gamified-web-platform-pain-education-strategy.md)
 - [Use a serious game with immediate post-quiz feedback as a complementary learning strategy for oral histology](serious-game-immediate-feedback-complementary-strategy.md)
+- [Kahoot-based gamification added to scenario-based CPR training in teams of four](kahoot-team-competition-cpr-gamification-strategy.md)
 
 ## Examples
 -

@@ -48,6 +48,7 @@ Because some students prefer passive learning or have difficulties in self-learn
 - [Enhance digital training platforms with interactivity, supervision, and expanded content coverage](optimize-digital-platforms-engagement-supervision-content.md)
 - [Schedule virtual simulation training before the flipped classroom course rather than after it](oscrs-training-before-class-strategy.md)
 - [Compress lengthy lectures into brief, to-the-point micro videos rather than converting lectures wholesale to online video](compress-lectures-into-brief-micro-videos.md)
+- [Adjust teaching content based on virtual simulation platform results and give struggling and high-achieving students targeted follow-up](adjust-teaching-per-platform-results-strategy.md)
 
 ## Examples
 -

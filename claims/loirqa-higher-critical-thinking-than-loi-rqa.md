@@ -55,3 +55,4 @@ LSD post hoc test at the 0.05 significance level compared adjusted critical thin
 - [The RANDAI learning model has a statistically significant effect on pre-service biology teachers' critical thinking skills.](randai-ancova-effect-critical-thinking.md) — related
 - [The LoIRQA learning model had a statistically significant overall effect on eleventh graders' creative thinking skills](loirqa-significant-overall-effect-creative-thinking.md) — related
 - [Pre-service teachers taught with the QASEE model achieve higher critical thinking scores than those taught with RQA or conventional learning](qasee-higher-critical-thinking-than-rqa-conventional.md) — related
+- [Inquiry-creative learning produced substantially higher critical thinking skills than inquiry learning and traditional teaching among prospective STEM teachers](inquiry-creative-outperforms-inquiry-traditional-ct.md) — related

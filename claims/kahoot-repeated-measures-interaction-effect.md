@@ -46,3 +46,4 @@ Quasi-experimental comparison of two academic-year cohorts using the general lin
 - [Team-based Kahoot® quizzes yield significantly higher quiz scores than individual play in histology teaching sessions](team-based-kahoot-quiz-scores-higher-than-individual.md) — related
 - [Adding Kahoot and TikTok to traditional teaching raised final exam scores by 12.9% in a radiation oncology course for third-year medical students](kahoot-tiktok-raised-radiotherapy-exam-scores.md) — related
 - [Playing the Kahoot® quiz twice per teaching session further enhanced team-based quiz performance](repeated-kahoot-quiz-enhances-team-scores.md) — related
+- [Kahoot-integrated sessions produced notably higher student engagement, with no significant differences in perceived impact across ages, genders, and social backgrounds](kahoot-engagement-demographic-invariance-almusharraf.md) — related

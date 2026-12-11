@@ -43,6 +43,7 @@ Drawing on complex learning theory and whole-task approaches, the article recomm
 - [Sequence case questions from simple to complex, emphasizing molecular-mechanism questions](simple-to-mechanistic-question-sequencing.md)
 - [Use worked cases, part task practice, hints and gradually increasing task complexity to prepare novices for open cases](scaffold-open-cases-worked-examples-hints.md)
 - [Teachers should guide material selection to prevent students being overwhelmed by online information](teacher-guidance-material-selection-blog.md)
+- [Implement PBL gradually, from prescriptive approaches in early courses to open-ended projects in later courses](gradual-pbl-implementation-prescriptive-to-open-ended.md)
 
 ## Examples
 -

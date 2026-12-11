@@ -51,3 +51,4 @@ Authors' thematic alignment in the Findings section of the qualitative case stud
 - [Industry advisory board members in a developing-country context identify effective workplace communication as essential for teamwork performance in recent engineering graduates](industry-values-communication-teamwork-graduates.md) — a narrower finding that bears on this claim
 - [Industry members outside the advisory board are largely unaware of the ABET accreditation process and its benefits](industry-lack-awareness-accreditation.md) — related
 - [ABET engineering criteria (2015-2016) fail to include ill-defined problem solving skills, system skills, and time/resource/knowledge management skills](abet-criteria-missing-stem-competencies.md) — related
+- [PBL improves technical competencies and engineer-essential skills such as teamwork and communication in engineering students (review-reported)](review-pbl-improves-engineering-competencies.md) — related

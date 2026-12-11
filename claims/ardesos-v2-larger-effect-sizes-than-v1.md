@@ -46,3 +46,4 @@ Comparison of Cohen's d effect sizes between the v.1 sample (Saiz & Rivas 2011) 
 
 ## Related Claims
 - [The ARDESOS v.2 program significantly improved pre-to-post performance on the PENCRISAL critical thinking test across the whole scale and all factors except decision making](ardesos-v2-significant-pre-post-gains-except-decision-making.md) — related
+- [The module's largest critical-thinking gains occur in the argument-assessment and deduction subtests](largest-gains-argument-deduction-subtests.md) — related

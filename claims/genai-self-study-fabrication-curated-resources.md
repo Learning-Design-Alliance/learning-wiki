@@ -89,3 +89,4 @@ The review reports this comparison among negative and null results showing the r
 - [Students' first choice for resolving learning problems in e-learning was searching the Internet, followed by asking peers and then asking teachers](exploration-internet-first-then-peers-then-teachers.md) — related
 - [Confabulation risk is highest for AI tutoring and lowest for AI-as-student use](confabulation-risk-varies-by-ai-use-case.md) — related
 - [Across 230 distinct topics explored with ChatGPT, five errors with the potential to induce misconceptions were detected, concerning types of goods, economic principles, and economies of scope.](five-misconception-errors-230-topics.md) — related
+- [Students had no strategy for assessing the reliability of health news other than to google it](students-assess-health-claims-only-via-google-searches.md) — related

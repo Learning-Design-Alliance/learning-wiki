@@ -61,3 +61,5 @@ One-way ANCOVA on posttest cognitive engagement with pretest covariate in the qu
 - Both DS-integrated and traditional writing instruction significantly improved narrative writing scores from pre-test to post-test — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — a broader claim this one bears on
 - [Generative AI platforms raised undergraduates’ overall writing self-efficacy (SAWSES) compared with conventional platforms](genai-platforms-writing-self-efficacy-gain.md) — related
+- [AI-application use produces significant gains on each engagement dimension, with cognitive engagement showing the strongest effect](ai-apps-engagement-dimensions-ancova.md) — a broader claim this one bears on
+- [Use of AI-empowered educational applications significantly raises EFL learners' overall classroom engagement after controlling for pretest scores](ai-apps-multivariate-engagement-effect.md) — related

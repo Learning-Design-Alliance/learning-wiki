@@ -51,3 +51,4 @@ Questionnaire survey of both groups, designed from information processing theory
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [Knowledge acquisition ability did not differ significantly between the PBL-CBL and LBL groups](no-difference-knowledge-acquisition-ability-icd.md) — related
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
+- [The experimental group's overall research innovation capability score was significantly higher than matched controls', with Cohen d>0.8 for thinking and application innovation](slp-coihps-higher-research-innovation.md) — related

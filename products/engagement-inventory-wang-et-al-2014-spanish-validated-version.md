@@ -20,7 +20,7 @@ A self-report assessment developed by Wang et al. and validated by Rodríguez-Fe
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
-- **Engagement Inventory measuring behavioral, cognitive, and emotional engagement**: The Engagement Inventory (Wang et al., 2014) measures student engagement with "items that measure behavioral, cognitive, and emotional engagement." It was validated for Spanish-speaking populations through confirmatory factor analysis and used in this study as the pre-post measure of engagement, administered alongside the classroom climate scale before and after the 12-session workshop. (Rodríguez-Ferrer JM et al. (2023))
+- **Engagement Inventory measuring behavioral, cognitive, and emotional engagement**: The Engagement Inventory ([Wang et al., 2014](https://doi.org/10.1007/978-3-319-07221-0_61)) measures student engagement with "items that measure behavioral, cognitive, and emotional engagement." It was validated for Spanish-speaking populations through confirmatory factor analysis and used in this study as the pre-post measure of engagement, administered alongside the classroom climate scale before and after the 12-session workshop. (Rodríguez-Ferrer JM et al. (2023))
 
 ### Claims
 

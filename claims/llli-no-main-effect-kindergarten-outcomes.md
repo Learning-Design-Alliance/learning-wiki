@@ -52,3 +52,4 @@ HLM analysis of the RCT follow-up (247 children nested in 49 classrooms) tested 
 ## Related Claims
 - [The kindergarten benefits of the LLLI intervention on decoding and reading comprehension were conditional on children's initial preschool language skill, favoring children with high language skill](llli-moderated-by-initial-language-skill.md) — related
 - [Initial preschool language skill did not moderate the LLLI intervention effect on kindergarten expressive vocabulary](no-moderation-expressive-vocabulary.md) — related
+- [The AEL intervention improved preschoolers' expressive vocabulary (d = 0.24)](ael-expressive-vocabulary-improvement.md) — related

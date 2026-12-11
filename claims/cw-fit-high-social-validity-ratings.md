@@ -74,3 +74,4 @@ Anonymous post-study questionnaires from 83 intervention teachers averaged 1.3 t
 - [Teachers implement CW-FIT with high procedural fidelity when supported by coaching](cw-fit-high-fidelity-implementation.md) — related
 - [Teachers and students report high satisfaction with CW-FIT, but fewer than half of teachers maintain it after the study](cw-fit-satisfaction-and-maintenance.md) — related
 - [Teachers and students reported high satisfaction with CW-FIT, and 45% of teachers reported continued use the next school year](cw-fit-teacher-student-satisfaction.md) — related
+- [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related

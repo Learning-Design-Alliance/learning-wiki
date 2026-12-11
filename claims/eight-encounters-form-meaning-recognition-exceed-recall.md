@@ -53,3 +53,4 @@ One-way within-groups ANOVA on the three vocabulary tests of 23 L2 participants 
 - [Reading times for unknown words decrease significantly after three to four encounters, and by eight encounters unknown words are read like known words](reading-times-drop-three-four-encounters.md) — related
 - [Form Recognition scores exceed Form and Meaning Recall scores for all three groups on both post-tests](recognition-exceeds-recall-formulaic-sequences.md) — a narrower finding that bears on this claim
 - [Subjects consistently fail to recognize many target words they can recall with input cues (recognition failure of recallable words)](recognition-failure-of-recallable-words.md) — related
+- [Learning new vocabulary was the highest-rated perception item and improving recognition and recall the lowest-rated item](perception-item-ranking-audio-visual-input.md) — related

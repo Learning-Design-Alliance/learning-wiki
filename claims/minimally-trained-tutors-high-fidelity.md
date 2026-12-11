@@ -56,3 +56,4 @@ Fidelity observations of 13.5% of tutoring sessions, twice each semester, by res
 - [Paraprofessional facilitators trained for 4.5 days plus weekly phone supervision adhered to over 90% of prescribed session content in a community pediatric weight control program](paraprofessional-high-content-adherence-community-weight-control.md) — related
 - [Implementation fidelity of the programme was high, with a global fidelity index of 98% across one third of sessions observed](program-fidelity-index-98-percent.md) — related
 - [One-to-one and small-group tutoring programs improve reading outcomes for secondary struggling readers](secondary-tutoring-reading-programs-effective.md) — related
+- [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related

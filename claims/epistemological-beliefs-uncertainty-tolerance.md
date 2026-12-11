@@ -52,3 +52,5 @@ Narrative synthesis statement in the Epistemological section, attributed by the 
 - [Analogical reasoning and perspective taking are the strongest predictors of knowledge integration, followed by tolerance of ambiguity and uncertainty and reflexivity](analogical-reasoning-perspective-taking-strongest-predictors.md) — related
 - [Distress tolerance and intolerance of uncertainty are consistently associated with mental health problems](distress-tolerance-uncertainty-intolerance-associations.md) — related
 - [Lack of tolerance of ambiguity impedes textual and situational context analysis](ambiguity-intolerance-impedes-context-analysis.md) — related
+- [Evaluativist students had significantly better scientific argumentation skills than absolutist students and a higher chance of solving problems correctly](evaluativist-higher-problem-solving-chance-than-absolutist.md) — a narrower finding that bears on this claim
+- [Evaluativist students displayed more ideas differing from their partner than absolutist students](evaluativist-more-different-ideas-than-absolutist.md) — related

@@ -49,3 +49,5 @@ Parallel-group randomized triple-blind superiority trial in first-year student p
 - [Blended learning improved PPE doffing skill retention and contaminated-zone knowledge retention four to eight weeks after training](blended-peyton-better-doffing-skill-retention.md) — related
 - [Student paramedics who followed blended learning made fewer PPE doffing errors, and faster doffing correlated with more errors](blended-peyton-fewer-doffing-errors.md) — related
 - [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](no-acquisition-difference-doffing-elearning-vs-blended.md) — related
+- [Video training produced significantly lower accuracy than VR and face-to-face training on four doffing steps](video-group-inferior-doffing-accuracy.md) — related
+- [VR training was noninferior to face-to-face training on PPE donning and doffing practical skills test scores](vr-noninferior-face-to-face-ppe-skills.md) — related

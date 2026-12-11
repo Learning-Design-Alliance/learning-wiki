@@ -52,6 +52,7 @@ The author recommends that the developed materials be adapted beyond the origina
 - [Adapt the blended online-PBL-CBL framework to other surgical disciplines and incorporate AI-assisted learning](adapt-blended-framework-other-disciplines-ai-future.md)
 - [Extend sequencing activities with AI-generated personalized puzzles to other subjects and higher-order skills](extend-sequencing-activities-beyond-programming-strategy.md)
 - [Use multimedia assisted teaching activities when teaching science subjects learners find difficult](multimedia-assisted-teaching-activities-strategy.md)
+- [Extend the MOOC+flipped classroom mode to the teaching of different sports, with teachers improving their information literacy](mooc-flipped-other-sports-application.md)
 
 ## Examples
 -

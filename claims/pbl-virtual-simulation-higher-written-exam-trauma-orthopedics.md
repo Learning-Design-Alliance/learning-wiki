@@ -81,3 +81,4 @@ Assessor-blinded RCT of 50 clinical medical students interning at the First Affi
 - [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
 - [The MF + CBL group outperformed the LBL group on both final-examination components, fundamental knowledge and case study](mf-cbl-exam-subcomponent-scores.md) — related
 - [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
+- [Integrating the emotional intelligence training into the existing course did not come at the cost of academic course performance, with close exam averages between groups](eq-training-integrated-curriculum-academic-unchanged.md) — related

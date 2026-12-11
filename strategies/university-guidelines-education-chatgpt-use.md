@@ -54,6 +54,7 @@ The article concludes that institutions should clarify regulations and teach stu
 - [Use the classification tool to shape AI-in-education guidelines, professional development, and teacher adaptation of ChatGPT activities](use-classification-tool-policy-pd.md)
 - [Rather than prohibiting ChatGPT, educators can allow classroom use and facilitate dialogue about its benefits and drawbacks](chatgpt-classroom-dialogue-not-prohibition.md)
 - [Teach students AI literacy and critical evaluation skills for productive genAI use in STEM coursework](ai-literacy-critical-evaluation-genai-strategy.md)
+- [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
 
 ## Examples
 -

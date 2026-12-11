@@ -105,3 +105,4 @@ Spearman correlation analysis of continuous factors in the survey. Training dura
 - [Problem Project scores show moderate positive correlations with final exam scores across all demographic subgroups](problem-project-correlates-with-final-exam.md) — related
 - [Effects of LP-based personalization are robust to individual characteristics such as school satisfaction, technology experience, gender and age](personalization-effects-robust-to-individual-characteristics.md) — related
 - [Final test performance did not significantly correlate with age and did not significantly differ by word length](final-test-unrelated-age-word-length.md) — related
+- [Kahoot-integrated sessions produced notably higher student engagement, with no significant differences in perceived impact across ages, genders, and social backgrounds](kahoot-engagement-demographic-invariance-almusharraf.md) — a narrower finding that bears on this claim

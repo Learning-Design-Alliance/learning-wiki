@@ -57,3 +57,4 @@ Year-to-year comparison of the 2013 and 2014 Maryland TPE surveys (Table 2). The
 - [Instructionally focused TPE implementation is seen as more valuable, while compliance-driven implementation increases teacher stress](instructional-versus-compliance-tpe-implementation.md) — related
 - [Most states adopted and most principals and teachers reported implementing college- and career-readiness-focused state standards in 2013-14](most-states-adopted-college-career-readiness-standards-2013-14.md) — related
 - [Among SLO districts the most frequently reported benefit was increased collaboration, while alternative assessment-based value-added models were perceived as fairer than SLOs](collaboration-benefit-versus-vam-fairness.md) — related
+- [The combination of multiple approaches, assessed as a comprehensive 3-year support program, was rated positively on process and outcome indicators](combined-three-year-program-rated-positive.md) — related

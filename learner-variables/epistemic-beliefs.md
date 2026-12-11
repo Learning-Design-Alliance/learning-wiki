@@ -13,7 +13,7 @@ generated:
 # Epistemic Beliefs
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 104 claims (70 show a difference, 23 mixed, 11 no difference) · 73 studies (20 causal, 16 qualitative, 11 design, 9 review, 9 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 6 of 73 report an effect size · 102 claims rest on one study
+> **Evidence** · 107 claims (73 show a difference, 23 mixed, 11 no difference) · 75 studies (22 causal, 16 qualitative, 11 design, 9 review, 9 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q3` · 6 of 75 report an effect size · 105 claims rest on one study
 
 ## Description
 Epistemic (or epistemological) beliefs are what a learner takes knowledge and knowing to be. Learners who see knowledge as certain, simple and given by authority tend to read conflicting sources less critically and to expect quick answers; learners who see it as tentative and evidence-based integrate sources and argue more. Beliefs are measured by questionnaires and interviews and vary by domain. They predict comprehension of conflicting texts and argumentation, moderate inquiry-based designs, and are an outcome that instruction in the nature of science or in sourcing can change.
@@ -140,6 +140,9 @@ Epistemic (or epistemological) beliefs are what a learner takes knowledge and kn
 - [Evaluativism increases in a condition-specific pattern: without sensitization the general approach yields the larger increase, with sensitization only the infusion approach fosters evaluativism, via a disordinal interaction](../claims/evaluativism-increase-condition-specific.md) [~M] — measured as an outcome of the instruction studied
 - [Multiplicism declines significantly in all four conditions, but the reduction is smaller with an epistemological sensitization and most effective without sensitization under the general approach](../claims/multiplicism-declines-all-conditions-sensitization-hampers.md) [~M] — measured as an outcome of the instruction studied
 - [Presenting resolvable scientific controversies significantly increases absolutism only in the NG condition (no sensitization, general approach) and the SI condition (sensitization, infusion approach), via a disordinal interaction](../claims/absolutism-increases-ng-si-conditions.md) [~M] — measured as an outcome of the instruction studied
+- [Evaluativist students had significantly better scientific argumentation skills than absolutist students and a higher chance of solving problems correctly](../claims/evaluativist-higher-problem-solving-chance-than-absolutist.md) [+M] — learners who differ on it differ in outcomes
+- [Relativist students showed lower argument ability and lower pair interaction scores than the other epistemic groups](../claims/relativist-lower-argument-interaction-ability.md) [+M] — learners who differ on it differ in outcomes
+- [SIWI PD strengthened deaf education teachers' belief that writing develops through effort and process, with a significant group difference and large effect size](../claims/siwi-pd-effort-process-belief-growth.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Can instruction shift learners' views of how scientific knowledge is made and judged, and do the shifts last?* [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](../claims/both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) [+M]

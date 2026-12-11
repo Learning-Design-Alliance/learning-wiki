@@ -82,3 +82,5 @@ The review reports, citing Yu (2023), a mixed-methods study of university studen
 - [The researcher observed greater interaction, motivation and satisfaction among role playing students](role-playing-student-motivation-satisfaction-observation.md) — related
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — a broader claim this one bears on
 - [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — related
+- [Gamification augments student engagement and motivation in EFL/ESL learning and diminishes English learning anxiety, per the review's synthesis](gamification-augments-engagement-motivation-efl-esl.md) — a broader claim this one bears on
+- [Gamified approaches contribute to enhancements in English language skill proficiency and overall linguistic capability](gamification-enhances-english-skill-proficiency.md) — a broader claim this one bears on

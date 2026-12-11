@@ -54,3 +54,4 @@ Inductive content analysis of one open question on EQ content, answered by 75% (
 - [Sentiment analysis shows interviewees overwhelmingly used positive emotions when describing their SRL strategies and the ALT feedback](sentiment-analysis-positive-emotion-dominance.md) — related
 - [Sentiment analysis of open-ended SALG responses showed positive sentiments more abundant than negative in all years, with a higher positive proportion in the latter two years](ibis-sentiment-positive-trigrams-increased.md) — related
 - [GenAI-generated question-specific and overall test feedback is rated 98-99% positive, helpful, and accurate by both model and expert evaluators](genai-feedback-high-quality-ratings.md) — related
+- [Students trained with formative assessment reported positive course experiences, with 81.4% of open-ended responses expressing positive sentiment](positive-student-satisfaction-formative-assessment-course.md) — related
