@@ -16,7 +16,7 @@ sources:
     author: "Bedard, K., & Dhuey, E."
     q: 2
     i: "?"
-    n: "British Columbia grade-9 entrants n=106,917; US NELS n=10,200 (SAT/ACT) and n=7,644 (college enrolment)"
+    n: 106,917 British Columbia students; US NELS 10,200 and 7,644
     kind: causal
     rigour: 2
 ---

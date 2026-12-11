@@ -58,3 +58,4 @@ A single-group pretest-posttest study of 57 nursing students. Paired-samples t-t
 - [The training intervention significantly increases participants' confidence to consult with and communicate with adolescents](gp-adolescent-health-workshop-confidence-communicating-increase.md) — related
 - [The training intervention significantly increases participants' confidence to teach and facilitate small groups](gp-adolescent-health-workshop-confidence-teaching-increase.md) — related
 - [Tutors' self-reported confidence in responding to students experiencing potential inequities increased significantly from pretest to posttest](tutor-confidence-increase-equity-training.md) — related
+- [Educators' self-rated confidence in simulation, scenario teaching, and peer teaching and support rose from pre-test to post-test after the workshop, in one uncontrolled pre-post study](workshop-increased-confidence-participatory-pedagogies.md) — related

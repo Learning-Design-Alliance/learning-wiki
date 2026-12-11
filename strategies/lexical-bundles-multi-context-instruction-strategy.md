@@ -49,6 +49,7 @@ The article's instructional recipe embeds target bundles in several communicativ
 ## Related Strategies
 
 - [Teach lexical chunks through a reading-into-speaking cycle combining underlining, sentence production, paragraph writing, discussion, and role play](reading-into-speaking-lexical-chunks-cycle.md)
+- [Reading-into-speaking lexical chunk routine: highlight chunks, build sentences and cohesive paragraphs, then deliver, debate and role-play them](reading-into-speaking-lexical-chunk-routine.md)
 
 ## Examples
 -

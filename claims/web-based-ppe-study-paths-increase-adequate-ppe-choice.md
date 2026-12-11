@@ -48,3 +48,4 @@ Randomized controlled web-based trial of 176 completers (of 291 randomized) amon
 - [The gamified e-learning module showed no statistically significant added value over guidelines alone for improving adequate PPE choice](gamified-e-learning-no-added-value-ppe-choice.md) — related
 - [Most prehospital personnel could not accurately reconstruct PPE donning or doffing sequences despite improved PPE choice](donning-doffing-sequence-reconstruction-failure.md) — related
 - [Confidence in the ability to use PPE was maintained in the e-learning group but significantly decreased in the control group](e-learning-preserved-ppe-confidence.md) — related
+- [A gamified web platform significantly increases physiotherapy students' knowledge of pain neurophysiology (d = 0.76)](gamified-platform-increases-pain-neurophysiology-knowledge.md) — related

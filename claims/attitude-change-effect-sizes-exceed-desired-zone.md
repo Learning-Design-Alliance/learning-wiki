@@ -48,3 +48,4 @@ Authors' interpretive discussion applying Cohen's (1988) equivalence and Hattie'
 - [Students' BSDS attitudes toward marginalized target groups become more positive from pretest to posttest and remain stable at a delayed posttest](bsd-scores-improve-and-stable-over-time.md) — related
 - [Students' self-reported attitudes warmed over time while perceptions of campus difficulty and safety for target-group members worsened](attitude-perception-changes-over-time.md) — related
 - [Students held more positive attitudes toward homosexuals than toward atheists on the BSDS and feeling thermometers, but attitude change was similar for both targets](homosexuals-rated-more-positively-than-atheists.md) — related
+- [A gamified web platform significantly increases physiotherapy students' knowledge of pain neurophysiology (d = 0.76)](gamified-platform-increases-pain-neurophysiology-knowledge.md) — related

@@ -66,3 +66,4 @@ Narrative review of Bahrick (1984) and Bahrick and Hall (1991) very long-term re
 ## Related Claims
 - [Higher ability students learn and remember more than lower ability students, but there is no evidence for differential forgetting by ability](ability-no-differential-forgetting.md) — related
 - [Most instructional strategies that promote higher original learning do not produce differentially better retention, though mastery conditions retained an advantage at interval end](instructional-strategies-little-retention-benefit.md) — a broader claim this one bears on
+- [Students' degree of certainty increases over the course of learning but decreases between the two learning sessions four months apart](certainty-increases-within-decreases-between-sessions.md) — related

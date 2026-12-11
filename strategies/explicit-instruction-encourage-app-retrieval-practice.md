@@ -45,7 +45,8 @@ Because one-third of surveyed students never used the optional study app, the au
 - [The study's applicability is limited by its optional app positioning and single-course, single-university setting](../claims/optional-app-single-course-limitations.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Provide training and scaffolding (tutorial or partially in-person course) alongside self-directed MALL app use](training-scaffolding-for-mall-app-use.md)
 
 ## Examples
 -

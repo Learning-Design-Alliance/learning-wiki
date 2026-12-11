@@ -27,7 +27,7 @@ sources:
 # Personalization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 126 claims (73 for, 43 mixed, 10 against) · 127 studies (37 causal, 34 review, 13 theoretical, 12 qualitative, 11 associational, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 127 report an effect size · 120 claims rest on one study
+> **Evidence** · 127 claims (74 for, 43 mixed, 10 against) · 128 studies (38 causal, 34 review, 13 theoretical, 12 qualitative, 11 associational, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 128 report an effect size · 121 claims rest on one study
 
 ## Conditional relationship
 
@@ -192,6 +192,7 @@ Claims this page cited that were re-read against the model (on 2026-10-15, and a
 - [EFL workers' study materials disconnected from work context undermined sustained learning: most current learners could not sustain practice](../claims/efl-materials-disconnected-work-unsustainable.md) [+W] — attached 2026-11-21 from LingoQ: Bridging the Gap between EFL Learning and Work through AI-Generated Work-Related Q, which proposed "Leverage workers' AI-assisted language queries as authentic source material for generating personalized EFL practice".
 - [Catch Up Numeracy produced significantly greater numeracy gains than business-as-usual teaching but not than matched-time individualized teaching](../claims/catch-up-numeracy-beats-business-as-usual-not-matched-time.md) [~M] — attached 2026-12-02 from Dowker A (2016), which proposed "Structured individualized one-to-one numeracy teaching can produce significant improvement without high intensity"; tests this page's relationship.
 - [Instructional model interacts with interpersonal intelligence in affecting social studies learning outcomes](../claims/instruction-model-interpersonal-intelligence-interaction.md) [+W] — attached 2026-12-02 from Abas et al. (2019), which proposed "Match the instructional model to students' interpersonal intelligence when designing social studies learning"; tests this page's relationship.
+- [Learning-style-matched teaching strategies during a 4-week nursing graduation internship significantly improved holistic clinical competence (total score 114.35 ± 13.54 before vs 133.23 ± 20.54 after)](../claims/learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) [+W] — attached 2026-12-11 from Cong Li et al. (2022), which proposed "Match clinical internship teaching strategies to each student's Kolb experiential learning style".
 
 ## Objective and learner-valued goal
 

@@ -62,6 +62,7 @@ Provide learners with a short instructional video available for flexible, repeat
 - [Demonstration-Based Flipped Classroom](demonstration-based_flipped_classroom.md)
 - [Deliver flipped-learning pre-simulation briefing materials (short online videos plus a theory-based briefing form) before simulation practice](flipped-pre-simulation-briefing-strategy.md)
 - [Bedside hands-on training combining lectures, pelvic model practice, and supervised clinical application](hands-on-bpst-bedside-training-strategy.md)
+- [Use pre-class procedure videos with repeated viewing to build clinical skill and self-efficacy](preclass-procedure-videos-repeated-viewing-strategy.md)
 
 ## Examples
 -

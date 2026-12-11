@@ -142074,5 +142074,477 @@
  "gamification\tvirtual escape room\tlecture": {
   "label": "gamified instruction vs conventional instruction",
   "treatment_is_a": true
+ },
+ "active-learning\tPhilosophy for Children (P4C) dialogic enquiry\tlessons as normal": {
+  "label": "dialogic enquiry vs conventional lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tPhilosophy for Children dialogic enquiry\tlessons as normal": {
+  "label": "dialogic enquiry vs conventional lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tPhilosophy for Children dialogic sessions\tlessons as normal": {
+  "label": "dialogic enquiry vs conventional lessons",
+  "treatment_is_a": true
+ },
+ "active-learning\tPositive Peer Culture peer-group meetings\tcontrol classes": {
+  "label": "peer-group meetings vs control classes",
+  "treatment_is_a": true
+ },
+ "active-learning\tSandwich teaching\ttraditional lecture teaching": {
+  "label": "sandwich teaching vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tSandwich teaching\ttraditional teaching": {
+  "label": "sandwich teaching vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tassisted active learning sequence\tregular instruction lecture": {
+  "label": "guided active learning vs conventional lecture instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tassisted active learning sequence with moderated instructor guidance\tregular lecturer-centered instruction": {
+  "label": "guided active learning vs conventional lecture instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tassisted active learning with guided simulation\tregular lecturer-centered instruction": {
+  "label": "guided active learning vs conventional lecture instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tassisted active learning with guided simulation and scaffolding\tregular directed lecture": {
+  "label": "guided active learning vs conventional lecture instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tassisted active learning with guided virtual experimentation and scaffolding\tregular lecturer-centered instruction": {
+  "label": "guided active learning vs conventional lecture instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tassisted active learning with the instructor as guide\tregular instruction": {
+  "label": "guided active learning vs conventional lecture instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom plus modified Peyton four-step simulation\tsingle-modality procedural simulation": {
+  "label": "multimodal active learning vs single-modality procedural simulation",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with demonstration, discussion, practice and debriefing\tpre-intervention baseline": {
+  "label": "flipped active learning vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with pre-class materials and active face-to-face learning\tpre-intervention baseline": {
+  "label": "flipped active learning vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tfour-day capacity-strengthening training\tbefore training": {
+  "label": "capacity-strengthening training vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tintermediate assessment after 10 sessions of online peer tutoring\tpre-test before intervention": {
+  "label": "online peer tutoring vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tmultimodal active learning\tsingle-modality procedural simulation": {
+  "label": "multimodal active learning vs single-modality procedural simulation",
+  "treatment_is_a": true
+ },
+ "active-learning\tmultimodal active learning with flipped classroom and modified Peyton method\tsingle-modality procedural simulation": {
+  "label": "multimodal active learning vs single-modality procedural simulation",
+  "treatment_is_a": true
+ },
+ "active-learning\tmultimodal active-learning training\tpre-training baseline": {
+  "label": "active-learning training vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tpost-test after 20 sessions of online peer tutoring\tpre-test before intervention": {
+  "label": "online peer tutoring vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-oriented learning methodology\tpre-test before working with POL": {
+  "label": "project-oriented learning vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam project-based learning producing an educational video\tindividual reflection report": {
+  "label": "team project-based learning vs individual reflective assignment",
+  "treatment_is_a": true
+ },
+ "active-learning\tvirtual fishbowl\tvirtual seminar": {
+  "label": "virtual fishbowl vs virtual seminar",
+  "treatment_is_a": true
+ },
+ "active-learning\tvirtual fishbowl teaching\tvirtual seminar teaching": {
+  "label": "virtual fishbowl vs virtual seminar",
+  "treatment_is_a": true
+ },
+ "active-learning\tworkshops featuring self-reflection, exchange with other teams, interaction with colleagues, skills training and practical demonstrations\timplementation barriers and less supportive conditions": {
+  "label": "supportive implementation workshops vs less supportive conditions",
+  "treatment_is_a": true
+ },
+ "autonomy-support\t10-week multimodal intervention\tpre-intervention baseline at T1": {
+  "label": "autonomy-supportive intervention vs no intervention",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tMMI phase from T2 to T3\tMMI phase at T1 to T2": {
+  "label": "later intervention phase vs earlier intervention phase",
+  "treatment_is_a": true
+ },
+ "autonomy-support\thybrid Active Breaks plus TPSR\tconventional direct-command teaching": {
+  "label": "autonomy-supportive teaching vs controlling/direct-command teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\thybrid TPSR and active-break programme\tconventional direct-command teaching": {
+  "label": "autonomy-supportive teaching vs controlling/direct-command teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tmultimodal intervention\twaiting control group": {
+  "label": "autonomy-supportive intervention vs no intervention",
+  "treatment_is_a": true
+ },
+ "case-comparison\tasthma scenario\tCOPD scenario": {
+  "label": "asthma scenario vs COPD scenario",
+  "treatment_is_a": true
+ },
+ "debriefing\tjoint documentation and reflection on difficult project situations\tmeasurement after the first workshop": {
+  "label": "debriefing vs no debriefing",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t16 hours of word part strategy instruction\tno teaching on word part instruction": {
+  "label": "word-part strategy instruction vs no word-part strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t16 hours of word part strategy instruction\tno word part instruction/general instruction": {
+  "label": "word-part strategy instruction vs no word-part strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t16 hours of word part strategy instruction\tno word part strategy instruction": {
+  "label": "word-part strategy instruction vs no word-part strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t16 hours of word part strategy instruction\tno word-part instruction": {
+  "label": "word-part strategy instruction vs no word-part strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t16 hours of word part strategy instruction\tno word-part instruction/general instruction": {
+  "label": "word-part strategy instruction vs no word-part strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t16 hours of word-part strategy instruction\tno word-part instruction": {
+  "label": "word-part strategy instruction vs no word-part strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t20-minute BTSF mental skills training plus refresher\tno mental skills training": {
+  "label": "mental-skills training vs no mental-skills training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t7-minute diagnostic-approach video before SPE-1\tvideo provided between SPE-1 and SPE-2": {
+  "label": "video before the first simulation vs video between simulations",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t7-minute video before SPE-1\tvideo between SPE-1 and SPE-2": {
+  "label": "video before the first simulation vs video between simulations",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t7-minute video before SPE-1\tvideo between SPE-1 and SPE-2, so no video before SPE-1": {
+  "label": "video before the first simulation vs video between simulations",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tCR plus REWARDS word-recognition instruction\tCorrective Reading Decoding alone": {
+  "label": "supplemental REWARDS word-recognition instruction plus corrective reading vs corrective reading alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tCRD plus supplemental REWARDS\tCRD alone": {
+  "label": "supplemental REWARDS word-recognition instruction plus corrective reading vs corrective reading alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tMCQ post-test after video-between intervention and simulations\tMCQ pre-test before simulation-1": {
+  "label": "post-test after instruction and simulations vs pre-test before the intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tMCQ post-test after video-prior intervention and simulations\tMCQ pre-test before simulation-1": {
+  "label": "post-test after instruction and simulations vs pre-test before the intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPeyton face-to-face teaching plus gamified e-learning\tgamified e-learning alone": {
+  "label": "Peyton face-to-face teaching plus gamified e-learning vs gamified e-learning alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tProject GIFT professional development\tcontrol-school teachers": {
+  "label": "professional development vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tbrief BTSF mental skills training\tno mental skills training": {
+  "label": "mental-skills training vs no mental-skills training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tbrief stress-inoculation didactic training\tno stress-inoculation training": {
+  "label": "stress-inoculation training vs no stress-inoculation training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdistal external-focus instruction on table targets\tinternal-focus instruction on the paddle hand": {
+  "label": "distal external-focus instruction vs internal-focus instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdistal external-focus instruction on table targets\tpre-test baseline without attentional-focus instruction": {
+  "label": "distal external-focus instruction vs no attentional-focus instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit instruction of lexical chunks\tcontrol group": {
+  "label": "lexical-chunk instruction vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit lexical-chunk instruction\texperimental group pre-test": {
+  "label": "lexical-chunk instruction vs pre-test",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit lexical-chunk instruction\ttraditional grammar-translation instruction without lexical-chunk training": {
+  "label": "lexical-chunk instruction vs traditional grammar-translation instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit lexical-chunk instruction\ttraditional instruction without lexical-chunk training": {
+  "label": "lexical-chunk instruction vs traditional instruction without lexical-chunk training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfive-module online communication training\tpre-training confidence": {
+  "label": "online communication training vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tfocused lexical-chunk instruction\ttraditional grammar-translation instruction": {
+  "label": "lexical-chunk instruction vs traditional grammar-translation instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tgamified e-learning plus Peyton face-to-face teaching\tgamified e-learning only": {
+  "label": "Peyton face-to-face teaching plus gamified e-learning vs gamified e-learning alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tlexical chunks instruction\tcontrol group": {
+  "label": "lexical-chunk instruction vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tlexical-chunk instruction\texperimental group pre-test": {
+  "label": "lexical-chunk instruction vs pre-test",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tlexical-chunk instruction\ttraditional grammar-translation instruction without specialized lexical-chunk exposure": {
+  "label": "lexical-chunk instruction vs traditional grammar-translation instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpost-test after peri-simulation educational instruction and simulations\tpre-test before the intervention": {
+  "label": "post-test after instruction and simulations vs pre-test before the intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tproximal external-focus instruction on the ball\tpre-test baseline without attentional-focus instruction": {
+  "label": "proximal external-focus instruction vs no attentional-focus instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tvideo administered between SPE-1 and SPE-2\tsame groups before receiving the video in SPE-1": {
+  "label": "video before the first simulation vs video between simulations",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\tvideo before SPE-1\tvideo between SPE-1 and SPE-2": {
+  "label": "video before the first simulation vs video between simulations",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tvideo before first simulation\tvideo between simulations": {
+  "label": "video before the first simulation vs video between simulations",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tvideo between first and second simulations\tbefore-video first simulation": {
+  "label": "video before the first simulation vs video between simulations",
+  "treatment_is_a": false
+ },
+ "feedback-type\tautomatic feedback after CBM\tnot reported": {
+  "label": "automatic feedback vs not reported",
+  "treatment_is_a": true
+ },
+ "feedback-type\tconstructive, facilitatory feedback\toverloading, contradictory or overly directive feedback": {
+  "label": "constructive/facilitatory feedback vs overloading/contradictory/directive feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tmentor knowledge, additional perspectives, critical analysis and facilitatory feedback\toverloading or contradictory feedback and lack of relationship": {
+  "label": "constructive/facilitatory feedback vs overloading/contradictory feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tCBM revision exam\tnot stated": {
+  "label": "Formative assessment vs no formative assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tPapua self-evaluation feature\tno comparison condition stated": {
+  "label": "Self-evaluation vs no self-evaluation",
+  "treatment_is_a": true
+ },
+ "gamification\tThe Legends of Elendor gamification\tdirective teaching methodology": {
+  "label": "gamified learning vs directive teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tThe Legends of Elendor gamification program\tpre-intervention baseline": {
+  "label": "gamified program vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tThe Legends of Elendor gamified cooperative learning\tdirective teaching methodology": {
+  "label": "gamified learning vs directive teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tThe Legends of Elendor gamified program\tdirective teaching with textbook exercises": {
+  "label": "gamified learning vs directive teaching",
+  "treatment_is_a": true
+ },
+ "gamification\tfour themes of life board game\troutine community center activities": {
+  "label": "gamified activity vs routine activities",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification linked to practice tests\tpractice tests only": {
+  "label": "gamified practice tests vs practice tests only",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification linked to practice tests\tpractice tests without gamification": {
+  "label": "gamified practice tests vs practice tests only",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified ICT course\tnon-gamified ICT course": {
+  "label": "gamified learning vs non-gamified learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified course\tnon-gamified control": {
+  "label": "gamified learning vs non-gamified learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified practice tests\tpractice tests with simple feedback": {
+  "label": "gamified practice tests vs practice tests with simple feedback",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified practice tests\tpractice tests without gamification": {
+  "label": "gamified practice tests vs practice tests only",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified web platform\tpre-intervention": {
+  "label": "gamified program vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified web platform\tpre-intervention baseline": {
+  "label": "gamified program vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tmagnitude comparison number card game\tshape and color matching card game": {
+  "label": "magnitude-comparison number game vs shape-and-color matching game",
+  "treatment_is_a": true
+ },
+ "gamification\tnumber comparison card game\tshape and color matching card game": {
+  "label": "magnitude-comparison number game vs shape-and-color matching game",
+  "treatment_is_a": true
+ },
+ "gamification\tshape and color matching card game\tmagnitude comparison number card game": {
+  "label": "magnitude-comparison number game vs shape-and-color matching game",
+  "treatment_is_a": false
+ },
+ "gamification\tshape and color matching card game\tnumber magnitude comparison card game": {
+  "label": "magnitude-comparison number game vs shape-and-color matching game",
+  "treatment_is_a": false
+ },
+ "guided-discovery\tInstructor guidance to predict experimental data and plan its interpretation\tNo such instructor guidance": {
+  "label": "guided discovery vs unguided discovery",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tassisted active learning with guided virtual experimentation\tregular lecturer-centered instruction": {
+  "label": "guided discovery vs direct instruction",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided virtual experimentation with simulation\ttextbook-based direct lecture": {
+  "label": "guided discovery vs direct instruction",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided virtual experimentation with the Newtondreams simulation\tdirect instruction lecture": {
+  "label": "guided discovery vs direct instruction",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tguided virtual experimentation with the Newtondreams simulation\ttextbook-based regular lecture and exercises": {
+  "label": "guided discovery vs direct instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tanimation type\tcontrol drawing condition": {
+  "label": "animation vs drawing control",
+  "treatment_is_a": true
+ },
+ "media-design\tcaptioned text only video\tsign language plus captions video": {
+  "label": "sign language plus captions vs captions only",
+  "treatment_is_a": false
+ },
+ "media-design\tcaptions alone\tsign language with captions": {
+  "label": "sign language plus captions vs captions only",
+  "treatment_is_a": false
+ },
+ "media-design\tcaptions only\tsign language and captions combined": {
+  "label": "sign language plus captions vs captions only",
+  "treatment_is_a": false
+ },
+ "media-design\tcaptions only\tsign language only": {
+  "label": "sign language only vs captions only",
+  "treatment_is_a": false
+ },
+ "media-design\tdemonstration videos\tPowerPoint text and images": {
+  "label": "demonstration videos vs PowerPoint text and images",
+  "treatment_is_a": true
+ },
+ "media-design\tentertainment animation\tdrawing control": {
+  "label": "entertainment animation vs drawing control",
+  "treatment_is_a": true
+ },
+ "media-design\tentertainment animation\teducational animation": {
+  "label": "entertainment animation vs educational animation",
+  "treatment_is_a": true
+ },
+ "media-design\tentertainment animation\tfree drawing control": {
+  "label": "entertainment animation vs drawing control",
+  "treatment_is_a": true
+ },
+ "media-design\tmultimodal phrase materials with text, audio, pictures, and video\tunimodal paper-based phrase materials": {
+  "label": "multimodal phrase materials vs unimodal paper-based phrase materials",
+  "treatment_is_a": true
+ },
+ "media-design\tmultimodal three-dimensional input\tunimodal paper-based input": {
+  "label": "multimodal three-dimensional input vs unimodal paper-based input",
+  "treatment_is_a": true
+ },
+ "media-design\tsegmented demonstration videos\tPowerPoint text and images": {
+  "label": "segmented demonstration videos vs PowerPoint text and images",
+  "treatment_is_a": true
+ },
+ "media-design\tsequential multimodal phrase materials\tpaper-based unimodal phrase materials": {
+  "label": "sequential multimodal phrase materials vs unimodal paper-based phrase materials",
+  "treatment_is_a": true
+ },
+ "media-design\tsequential multimodal phrase materials\tunimodal paper-based phrase materials": {
+  "label": "sequential multimodal phrase materials vs unimodal paper-based phrase materials",
+  "treatment_is_a": true
+ },
+ "media-design\tsign language alone\tsign language with captions": {
+  "label": "sign language with captions vs sign language only",
+  "treatment_is_a": false
+ },
+ "media-design\tsign language and captions combined\tsign language only": {
+  "label": "sign language with captions vs sign language only",
+  "treatment_is_a": true
+ },
+ "media-design\tsign language only\tcaptions only": {
+  "label": "sign language only vs captions only",
+  "treatment_is_a": true
+ },
+ "media-design\tsign language only\tsign language and captions combined": {
+  "label": "sign language with captions vs sign language only",
+  "treatment_is_a": false
+ },
+ "media-design\tsign language only video\tcaptioned text only video": {
+  "label": "sign language only vs captions only",
+  "treatment_is_a": true
+ },
+ "media-design\tsign language only video\tsign language plus captions video": {
+  "label": "sign language plus captions vs sign language only",
+  "treatment_is_a": false
+ },
+ "media-design\ttext-and-image PowerPoint\tdemonstration videos": {
+  "label": "demonstration videos vs PowerPoint text and images",
+  "treatment_is_a": false
+ },
+ "media-design\tthree animation-type conditions\teach other": {
+  "label": "different animation types vs each other",
+  "treatment_is_a": true
  }
 }

@@ -50,3 +50,4 @@ Rasch analysis of a 2×2 crossover experiment in which 298 students from four Du
 - [Excluding dysfunctional items raised person reliability and left no item with infit or outfit above 2.0](dysfunctional-item-exclusion-improves-fit-and-reliability.md) — related
 - [Number-right scoring better differentiates student ability because item difficulty varies more widely than under formula scoring](number-right-wider-difficulty-range-better-differentiation.md) — related
 - [Fit parameters and local independence assumptions were satisfied in both scoring conditions](rasch-fit-parameters-optimal-both-conditions.md) — related
+- [The vector representation and critical thinking essay test fits the PCM, with INFIT MNSQ 0.83-1.20, item difficulty from -2 to +2, and reliability coefficients of 0.64 and 0.46](benthik-vector-critical-thinking-test-fit-pcm.md) — related

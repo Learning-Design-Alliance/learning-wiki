@@ -53,3 +53,4 @@ ANOVA on the personal and social skills questionnaire post-test showed a large e
 - [Teacher pre-training enhanced program effects on most measures but not on the cognitive situation test](teacher-pretraining-enhances-program-effects-except-cognitive.md) — related
 - [Pupils' life skills and language learning strategies improved significantly from pre-test to post-test within both experimental groups](within-group-pre-post-gains-life-skills-strategies.md) — related
 - [The Peaceful Life Skills Education Program produced higher posttest social adaptation and skills scores than the conventional curriculum in 5-year-old kindergartners](peaceful-life-skills-program-higher-posttest-social-adaptation.md) — related
+- [Interpersonal relations of experimental students were not enhanced despite cooperative learning embedded in the programs](gift-interpersonal-relations-not-enhanced.md) — related

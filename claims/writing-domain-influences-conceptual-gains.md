@@ -49,3 +49,4 @@ Authors' interpretation of the domain-level results in the discussion: the treat
 - [Writing quality correlates strongly with conceptual mastery but only weakly with critical thinking skills](writing-quality-correlates-conceptual-mastery.md) — related
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
 - [Multiple representation ability scores rose from pre-test to post-test in one group, with mixed gains: medium for waves and optics (d = 0.97) and low for electromagnetism (d = 0.80)](multiple-representation-mixed-gains-by-topic.md) — related
+- [The effect size of smartphone-based experimental exercises strongly depends on the topic and the task itself](smartphone-exercise-effect-depends-on-topic.md) — related

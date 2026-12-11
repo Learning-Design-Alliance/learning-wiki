@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 88 claims (49 show a difference, 17 mixed, 22 no difference) · 52 studies (32 causal, 9 quant-synthesis, 6 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 28 of 52 report an effect size · 85 claims rest on one study
+> **Evidence** · 89 claims (50 show a difference, 17 mixed, 22 no difference) · 53 studies (32 causal, 9 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 28 of 53 report an effect size · 86 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -129,6 +129,7 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [Null fluency effects in some teacher-led interventions were attributed to insufficient decoding instruction or unmastered foundational skills](../claims/decoding-support-null-fluency-findings.md) [-W] — an instructional effect differs with it
 - [Fine motor-enriched 'b'/'d' training improved first-grade children's letter recognition accuracy more than non-motor training, immediately and at one-day retention](../claims/fine-motor-enriched-letter-recognition-better-than-control.md) [+M] — measured as an outcome of the instruction studied
 - [BSLA Tier 1 teaching significantly improved letter-sound knowledge, with younger children scoring higher than older children](../claims/bsla-tier1-letter-sound-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Preschool unexpected phonological awareness and unexpected print knowledge longitudinally predict unexpected decoding through second grade (Study 3)](../claims/longitudinal-unexpected-predictors-decoding.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.

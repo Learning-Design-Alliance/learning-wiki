@@ -54,6 +54,7 @@ The article describes a multi-year professional development model for teachers i
 - [Phased SIM professional development plan: initial planning days, monthly site PD and coaching, monthly leadership-team sessions, and annual program-specific training with coaching](sim-phased-professional-development-plan.md)
 - [Use a full-time program facilitator plus multi-mode professional development to sustain comprehensive reform implementation](sfa-facilitator-and-pd-implementation-strategy.md)
 - [Provide comprehensive professional development and ongoing coaching when implementing a structured literacy program](spellread-professional-development-support.md)
+- [Two-phase teacher professional development for model-based programs](two-phase-teacher-training-tpsr-cbpa.md)
 
 ## Examples
 -

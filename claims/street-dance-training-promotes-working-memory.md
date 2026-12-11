@@ -52,3 +52,4 @@ The 2×2 repeated-measures ANOVA over the two classes (n = 30 each) on backward 
 - [Music training RCTs show improved verbal working memory (backward digit span), but not visuospatial or forward-span tasks](music-training-verbal-working-memory-backward-span.md) — related
 - [The integrated program was associated with improved Digit Span Backward (working memory) performance but not Digit Span Forward performance](breakfast-morning-sport-improves-digit-span-backward-not-forward.md) — related
 - [Memory of digits improved over time for both trained groups with no group difference or interaction](mt-memory-of-digits-time-effect.md) — related
+- [Twelve weeks of pom cheerleading training improves preschool children's inhibitory control and working memory but not cognitive flexibility](pom-cheerleading-improves-inhibitory-control-working-memory.md) — related

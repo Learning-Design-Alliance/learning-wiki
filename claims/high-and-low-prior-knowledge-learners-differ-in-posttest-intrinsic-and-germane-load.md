@@ -93,3 +93,4 @@ Same experiment, prior-knowledge contrast on the CLM extraneous subscale: "no si
 - [Prior-knowledge groups differ in reported intrinsic cognitive load, decreasing with prior knowledge](prior-knowledge-groups-intrinsic-load.md) — a broader claim this one bears on
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
 - [Higher self-perceived learning scores predict higher posttest performance, independent of context condition](self-perceived-learning-predicts-performance.md) — related
+- [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](smartphone-exercises-lower-extrinsic-load.md) — related

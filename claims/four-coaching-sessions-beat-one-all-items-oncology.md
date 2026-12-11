@@ -49,3 +49,4 @@ Table 8 reports the mixed-model comparison of the difference IG minus CG at t2 f
 - [Workshop plus coaching produced significant improvements in oncologists' rated communication with real patients between t0 and t2](workshop-plus-coaching-changes-oncologist-behavior.md) — related
 - [The workshop alone produced no significant changes in oncologists' rated communication in real consultations](workshop-alone-no-significant-change-real-consultations.md) — related
 - [Training effects differed across domains: the control group caught up with the intervention group on structure and checking-understanding items, while change in dealing with emotions was small or non-significant](domain-heterogeneous-training-effects-coaching-oncology.md) — related
+- [Both groups reported high satisfaction and high perceived usefulness of the training for future practice, with no between-group differences](high-satisfaction-both-training-groups.md) — related

@@ -95,3 +95,4 @@ Station-level results show significant advantages for the AI-assisted group on m
 - [Students taught with the integrated module achieved higher OSCE total scores than control-module students (68.6 vs 59.3, p = 0.001)](integrated-module-higher-osce-scores.md) — related
 - [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
 - [Long-term retention of clinical reasoning skills, measured by OSCE approximately one year after clerkship, does not differ between flipped and online-only groups](osce-retention-no-group-difference.md) — related
+- [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](dst-flipped-classroom-improved-physics-achievement.md) — related

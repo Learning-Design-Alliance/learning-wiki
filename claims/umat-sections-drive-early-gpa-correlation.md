@@ -48,3 +48,4 @@ Section-level correlational analysis across institutions and year levels (Table 
 ## Related Claims
 - [UMAT scores correlate positively with early-year medical school GPA, most strongly at Institution A (r up to 0.48)](umat-correlates-early-year-medical-gpa.md) — related
 - [UMAT total and dimension scores did not significantly predict any performance outcome in the integrated selection process](umat-not-predictive-of-medical-program-outcomes.md) — related
+- [Improvement in language was significantly correlated with improvement in general cognition, verbal analogical thinking, and logical reasoning, but not with non-verbal analogical thinking or sequential thinking](language-gains-correlate-with-thinking-gains.md) — related

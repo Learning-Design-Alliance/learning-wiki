@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 337 claims (243 show a difference, 53 mixed, 41 no difference) · 232 studies (99 causal, 64 associational, 23 review, 21 design, 12 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 56 of 232 report an effect size · 331 claims rest on one study
+> **Evidence** · 342 claims (246 show a difference, 53 mixed, 43 no difference) · 234 studies (101 causal, 64 associational, 23 review, 21 design, 12 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 57 of 234 report an effect size · 336 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -382,6 +382,11 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Pretest individual interest positively predicted situational interest while early course performance did not](../claims/pretest-individual-interest-predicts-situational-interest.md) [+M] — learners who differ on it differ in outcomes
 - [The intervention effect interacted with pretest individual interest but not with experimental period](../claims/uvr-by-pretest-interest-interaction-tendency.md) [~M] — an instructional effect differs with it
 - [Utility-value reflections improved situational interest only for students with low pretest individual interest](../claims/uvr-gains-limited-to-low-pretest-interest.md) [~M] — an instructional effect differs with it
+- [After exposure, intervention residents rated stress-inoculation training as more relevant and important than control residents did](../claims/post-survey-relevance-importance-btsf.md) [+M] — measured as an outcome of the instruction studied
+- [Engaging with texts about the usefulness of educational sciences raises student teachers' perceived utility value of educational sciences, regardless of variant](../claims/treatment-raises-perceived-utility-value-educational-sciences.md) [+M] — measured as an outcome of the instruction studied
+- [Neither form of educational reasoning (empirical findings vs. reflection example) differentially affected utility value ratings](../claims/educational-reasoning-type-no-effect-utility-value.md) [-M] — measured as an outcome of the instruction studied
+- [Student teachers with an epistemic aim of understanding rate the perceived utility value of educational sciences higher](../claims/epistemic-aim-understanding-higher-utility-value.md) [+M] — measured as an outcome of the instruction studied
+- [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](../claims/utility-value-essay-intervention-no-additional-effect.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

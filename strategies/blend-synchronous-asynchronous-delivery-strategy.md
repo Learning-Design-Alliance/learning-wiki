@@ -52,6 +52,7 @@ Based on the finding that about half of students preferred a combination of deli
 - [Examine learners' attitudes toward CALL and blend synchronous with face-to-face speaking tasks](examine-call-attitudes-blend-synchronous-face-to-face.md)
 - [Blended Learning](blended_learning.md)
 - [Implement PBL through e-learning with asynchronous preparation, synchronous discussion, and monitored group work](pbl-elearning-async-sync-implementation-strategy.md)
+- [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
 
 ## Examples
 -

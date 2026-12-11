@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 224 claims (157 show a difference, 47 mixed, 20 no difference) · 158 studies (35 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 15 of 158 report an effect size · 218 claims rest on one study
+> **Evidence** · 226 claims (159 show a difference, 47 mixed, 20 no difference) · 160 studies (37 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 15 of 160 report an effect size · 220 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -265,6 +265,8 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [Prototype match shows a significant main effect on anticipated belonging, with mixed-match students reporting lower belonging than full-match and no-match students](../claims/prototype-match-main-effect-belonging-mixed-lowest.md) [+W] — measured as an outcome of the instruction studied
 - [Students in BASE classrooms experience more supportive peer cultures, belonging, positive peer affiliations, and less peer support for bullying](../claims/base-classrooms-student-social-outcomes.md) [+W] — measured as an outcome of the instruction studied
 - [Online PBL students reported a stronger sense of connectedness than traditional online students on the Classroom Community Scale](../claims/online-pbl-connectedness-higher.md) [+M] — measured as an outcome of the instruction studied
+- [Greater sense of community and higher age significantly influenced the change in job satisfaction](../claims/sense-of-community-predicts-job-satisfaction-change.md) [+M] — learners who differ on it differ in outcomes
+- [The program improved autonomy, relatedness and the psychological mediators index, but not competence](../claims/active-values-improved-bpn-except-competence.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

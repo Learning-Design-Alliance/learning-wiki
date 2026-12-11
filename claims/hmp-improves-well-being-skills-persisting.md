@@ -94,3 +94,4 @@ Follow-up (T6) estimates from the same N=662 models: "all significant HMP group 
 - [The elaboration intervention increases self-reported mindfulness during learning with worked examples](elaboration-intervention-increases-mindfulness.md) — related
 - CALM participants improved in mindful observation compared to controls — related
 - [The mindfulness-based SEL program had no detectable effect on teachers' mindfulness, mental well-being, or professional life satisfaction, with low statistical power](mindfulness-sel-no-teacher-wellbeing-effect.md) — related
+- [Curriculum-embedded interventions showed non-significant improvements versus controls in mental wellbeing, loneliness, self-compassion and burnout](curriculum-embedded-wellbeing-interventions-null-wellbeing-outcomes.md) — related

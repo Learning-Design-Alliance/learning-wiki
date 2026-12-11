@@ -49,3 +49,4 @@ Qualitative analysis of the episode. Explicitly the students debate whether more
 - [A student's unspoken warrant that mathematics should fit the physical system signals a Physical Mapping framing of math use](physical-mapping-warrant-episode.md) — a narrower finding that bears on this claim
 - [Citing a recalled theorem as justification signals an Invoking Authority framing of mathematics use](invoking-authority-framing-warrant.md) — a narrower finding that bears on this claim
 - [Debate Mode: two students argue conflicting understandings with dissonant interaction style and argumentation discourse](debate-mode-dissonant-argumentation.md) — related
+- [Argumentative scaffolding did not provoke more disagreement or evidence provision](argumentative-scaffolding-did-not-provoke-more-debates.md) — related

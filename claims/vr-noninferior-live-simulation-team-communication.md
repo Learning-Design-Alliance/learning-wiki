@@ -88,3 +88,4 @@ The review attributes this to Liaw et al.'s 2020 integration of computer-based V
 - [Teamwork attitudes rose from baseline to immediately after virtual reality or live simulation team training, in within-group pre-post comparisons](team-training-increases-teamwork-attitudes-both-modalities.md) — related
 - [Virtual reality team training produced communication performance posttest scores not significantly different from live simulation training](vr-live-simulation-no-difference-communication-performance.md) — related
 - [Simulation problem-based learning significantly increased health profession undergraduates' team efficacy](spbl-increased-team-efficacy.md) — related
+- [Neither the virtual art-based nor the conventional program changed participants' handling of uncertainty](no-effect-on-uncertainty-competence.md) — related

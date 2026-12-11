@@ -76,3 +76,4 @@ Table 1 prints theoretical-assessment means of "82.54 ± 8.08" versus "77.58 ± 
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — related
 - [A practical exam assessing experimental skills yields usually good scores for first-year students](practical-exam-good-scores-first-year-optics.md) — related
 - [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
+- [Interaction and cognitive engagement-based blended teaching produced higher OB-GYN nursing course exam scores than usual teaching](blended-teaching-higher-obgyn-exam-scores.md) — related

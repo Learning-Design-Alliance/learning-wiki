@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 161 claims (102 show a difference, 30 mixed, 29 no difference) · 99 studies (52 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 26 of 99 report an effect size · 159 claims rest on one study
+> **Evidence** · 166 claims (106 show a difference, 30 mixed, 30 no difference) · 101 studies (54 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 28 of 101 report an effect size · 164 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -213,6 +213,11 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Text-reading speed gains after ICT were 494.4% higher than the expected natural improvement rate](../claims/ict-exp1-gains-exceed-natural-rate.md) [+M] — measured as an outcome of the instruction studied
 - [Core5 supplementation produced no significant difference in oral reading fluency relative to business-as-usual supplemental instruction](../claims/core5-null-oral-reading-fluency.md) [-M] — measured as an outcome of the instruction studied
 - [Pretest scores significantly predicted posttest scores on both MAP and oral reading fluency outcomes](../claims/pretest-predicts-posttest-both-outcomes.md) [+M] — learners who differ on it differ in outcomes
+- [CRD+REWARDS students showed significantly greater oral reading fluency growth than CRD-only students, with a small effect size](../claims/rewards-oral-reading-fluency-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Online peer tutoring significantly improved reading accuracy in elementary students compared to a waitlist control group](../claims/online-peer-tutoring-improves-reading-accuracy.md) [+M] — measured as an outcome of the instruction studied
+- [Online peer tutoring significantly improved reading fluency in elementary students compared to a waitlist control group](../claims/online-peer-tutoring-improves-reading-fluency.md) [+M] — measured as an outcome of the instruction studied
+- [Reading accuracy and fluency did not change significantly during the no-intervention waiting period in control classes](../claims/no-intervention-period-no-reading-gains.md) [-M] — measured as an outcome of the instruction studied
+- [Students starting at the frustration level of reading accuracy showed greater accuracy gains from peer tutoring than higher-performing students](../claims/frustration-level-students-greater-accuracy-gains.md) [+M] — an instructional effect differs with it
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

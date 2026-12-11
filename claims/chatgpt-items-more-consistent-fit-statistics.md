@@ -69,3 +69,4 @@ Outfit statistics comparison (Fig. 3) of the same assessment; the article report
 - [Adjusting MAP Growth K–2 item difficulties in the 2020 scale alignment study improved item fit, with the largest gains in outfit statistics for difficult Mathematics items](map-k2-2020-difficulty-adjustment-improved-item-fit.md) — related
 - [Instructor-developed items showed higher person reliability than ChatGPT items](instructor-items-higher-person-reliability.md) — related
 - [Excluding dysfunctional items raised person reliability and left no item with infit or outfit above 2.0](dysfunctional-item-exclusion-improves-fit-and-reliability.md) — related
+- [The vector representation and critical thinking essay test fits the PCM, with INFIT MNSQ 0.83-1.20, item difficulty from -2 to +2, and reliability coefficients of 0.64 and 0.46](benthik-vector-critical-thinking-test-fit-pcm.md) — related

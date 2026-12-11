@@ -1,0 +1,49 @@
+---
+type: claim
+title: Both the video-preparation and text-and-image groups showed statistically significant conceptual knowledge gains with moderate effect sizes after the flipped newborn resuscitation skills lab
+description: Both the video-preparation and text-and-image groups showed statistically significant conceptual knowledge gains with moderate effect sizes after the flipped newborn resuscitation skills lab
+id: both-groups-ck-gains-flipped-skills-lab
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2022
+sources:
+  - id: yoosoof-f-2022
+    resource: "https://doi.org/10.1186/s12909-022-03926-2"
+    title: "Yoosoof F, Liyanage I, de Silva R, Samaraweera S. (2022). Videos of demonstration versus text and image-based material for pre-skill conceptualisation in flipped newborn resuscitation training for medical students: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-022-03926-2"
+    author: Yoosoof F, Liyanage I, de Silva R, Samaraweera S.
+    q: 2
+    i: 3
+    kind: causal
+    rigour: 1
+---
+
+# Both the video-preparation and text-and-image groups showed statistically significant conceptual knowledge gains with moderate effect sizes after the flipped newborn resuscitation skills lab
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i3` Conceptual knowledge increased significantly in both groups following the flipped skills lab, with moderate effect sizes in each group (TG r = 0.45; IG r = 0.40). [→ Yoosoof F 2022](#yoosoof-f-2022)
+
+## Evidence
+
+### Yoosoof F 2022
+
+Yoosoof F, Liyanage I, de Silva R, Samaraweera S. (2022). Videos of demonstration versus text and image-based material for pre-skill conceptualisation in flipped newborn resuscitation training for medical students: a pilot study. BMC Medical Education. https://doi.org/10.1186/s12909-022-03926-2
+
+`q2 · i3` · `causal · r1`
+
+Within-group pre/post sub-score comparison in the quasi-experimental flipped skills lab study, where conceptual knowledge was taught with identical reading material to both groups. The article reports a 'significant increase with moderate effect sizes' in both groups.
+
+> "the gain in CK in both groups showed significant increase with moderate effect sizes (TG; p < 0.01, r = 0.45, IG; p < 0.01, r = 0.40)"
+
+## Discussion
+
+
+## Related Claims
+- [After a flipped newborn resuscitation skills lab, the gain in procedural knowledge reached statistical significance only in the group that prepared with demonstration videos, not in the text-and-image group](pk-gain-significant-only-video-group.md) — related
+- [In flipped newborn resuscitation training, medical students who prepared with demonstration videos for procedural knowledge performed better in a simulated integrated scenario than students who prepared with text-and-image slides](video-prep-better-nr-skill-performance.md) — related

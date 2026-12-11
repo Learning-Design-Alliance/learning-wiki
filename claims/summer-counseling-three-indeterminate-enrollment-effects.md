@@ -89,3 +89,4 @@ This RCT across five sites compared a text-messaging campaign (2,524 interventio
 - [A 7-week summer text-message nudge campaign increased fall reenrollment among first-year community college students by 7 percentage points relative to control](summer-nudge-campaign-increases-community-college-reenrollment.md) — related
 - The summer outreach study uses a pretest-posttest randomized design with 40 percent of each graduating class assigned to treatment, analyzed via intent-to-treat models of fall enrollment — related
 - Intensive summer advising by uAspire increased on-time college enrollment by five percentage points over control — related
+- [Text-message information nudging did not statistically significantly increase higher education applications in the pooled two-trial RCT](text-nudge-null-effect-he-applications-pooled.md) — related

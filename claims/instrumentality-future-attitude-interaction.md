@@ -50,3 +50,4 @@ The review reports, citing Van Calster et al. (1991), a study of Grade 11 and 12
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Students perceiving high task value exert greater effort and achieve more than students perceiving low value](high-task-value-effort-achievement.md) — related
 - [Students with positive perceptions of the instrumentality of schoolwork for future goals are more motivated, use more effective learning strategies, and perform better in school](positive-instrumentality-enhances-motivation-learning.md) — a broader claim this one bears on
+- [Activating future identities produced significantly more positive socioeconomic outlook trajectories (Study 2)](future-identity-activation-study2-positive-socioeconomic-outlook.md) — related

@@ -74,3 +74,4 @@ Same questionnaire, knowledge-and-skills items: the clinical reasoning item aver
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
 - [Users of the interactive clinical avatar perceived clinical reasoning skill development to a greater extent than problem-solving or decision-making skill development](avatar-clinical-reasoning-over-lower-skills.md) — related
 - [eCREST was highly acceptable to students, with acceptability higher in the integrated cohort](ecrest-high-student-acceptability.md) — related
+- [Pilot participants rated the online training highly acceptable, with most agreeing the information was practical and useful (81.8%), that it prompted reflection (75%) and taught additional skills (72.7%)](pilot-high-acceptability-online-training.md) — related

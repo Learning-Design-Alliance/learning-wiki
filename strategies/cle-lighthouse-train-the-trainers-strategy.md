@@ -52,6 +52,7 @@ The lighthouse strategy spreads CLE literacy programs by training key personnel 
 - [Deliver a three-day in-service critical care training using existing hospital structures, local facilitators, and supervised skill practice with return demonstrations](three-day-in-service-critical-care-training-strategy.md)
 - [Teacher in-service seminars built around the four reasoning tools, sequenced by participant requests](milq-teacher-seminar-sequence-trieste.md)
 - [Implement annual local multi-professional intrapartum emergency training via in-house trainers trained at a central train-the-trainers programme](in-house-train-the-trainers-local-implementation.md)
+- [Two-phase teacher professional development for model-based programs](two-phase-teacher-training-tpsr-cbpa.md)
 
 ## Examples
 -

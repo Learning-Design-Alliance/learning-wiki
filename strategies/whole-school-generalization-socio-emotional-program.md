@@ -50,6 +50,7 @@ The program is not delivered by an isolated teacher: the entire educational team
 - [Family Engagement Supporting Children With Disabilities](family_engagement-supporting_children_with_disabilities.md)
 - [Deliver parenting guidance through structured Tip Sheets during home visits, using role modeling, coaching, discussion, encouragement, and feedback](pfl-tip-sheets-home-visit-strategy.md)
 - [Embed whole-class computerized SEL activities as a universal, cost-effective supplement to PSHE provision](whole-class-computerized-sel-universal-provision.md)
+- [Review the number and content of sessions so activities target specific constructs, and involve families and other community stakeholders](focused-sessions-family-involvement-strategy.md)
 
 ## Examples
 -

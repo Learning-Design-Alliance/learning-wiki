@@ -89,3 +89,4 @@ Chi-square test on the 2×4 contingency table of group by van Hiele level (VHL 0
 - [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related
 - [The experimental and control groups did not differ significantly in paragraph writing before the intervention](no-pretest-difference-between-groups.md) — related
 - [Before the intervention, the majority of students in both treatment groups were at the lowest van Hiele geometry thinking levels, with 83.3% of the GLS-MvH group and 90.0% of the GLS-vH group at *L0 or L0.](low-initial-van-hiele-levels-both-groups.md) — related
+- [Students in the experimental group responded at heuristic, innovative and creative levels while control-group students repeated lecture content](experimental-group-independent-thinking-beyond-lectures.md) — related

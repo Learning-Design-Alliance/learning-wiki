@@ -40,6 +40,7 @@ The authors recommend designing and dividing knowledge points so that lengthy te
 ## Related Strategies
 
 - [Supervise and score pre-class self-learning through the learning management system to support students who struggle with autonomy](platform-supervised-scored-pre-class-self-learning.md)
+- [Adapt the health literacy module into themed micro-teaching activities or divided sessions to streamline class time](micro-teaching-adaptation-health-literacy-module.md)
 
 ## Examples
 -

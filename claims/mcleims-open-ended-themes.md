@@ -74,3 +74,4 @@ Thematic analysis of open-ended responses from 97 students (response rate 89.8%)
 - [Free-text responses highlighted realistic physical sensations from the 3D space and psychological closeness to the lecturer as key differences from face-to-face and conventional online events](vrchat-realism-and-closeness-themes.md) — related
 - [Students cite prior knowledge, peer support, instructor support, and clear instructions as the main factors contributing to lab comfort](lab-comfort-factors-themes.md) — related
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
+- [Students' open-ended reports most frequently cited collaboration and teamwork, perseverance and intrinsic motivation, and community and global citizenship as program learnings](qualitative-learning-themes-collaboration-perseverance.md) — related

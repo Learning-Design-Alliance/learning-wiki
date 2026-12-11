@@ -51,6 +51,7 @@ From their experience scaling the course to 25–30 students in six groups, the 
 - [Implementation recommendations for WeChat-based PBL: small teams, 1-week advance materials, active facilitation, and workload refinements](wechat-pbl-implementation-recommendations.md)
 - [Secure managerial commitment, train collaborators on PBL and collaboration skills, use a memorandum of agreement, and monitor and evaluate the collaboration](pbl-collaboration-implementation-recommendations.md)
 - [Guide students through hypothesis-testing discussions instead of providing experimental recipes](st-guided-discussion-hypothesis-testing-questions.md)
+- [Implementation conditions for effective POL: early team formation, alternating experiential and project days, climate of trust, facilitator role, report and defence, continuous rubric-based evaluation](pol-implementation-conditions-strategy.md)
 
 ## Examples
 -

@@ -55,3 +55,4 @@ One-way ANOVA on writing pre-test scores reported in Table 2 (Between Groups F=1
 - [Before implementation, the experimental and control groups showed no statistically significant difference in academic achievement pre-test scores](absl-social-studies-pretest-equivalence.md) — related
 - [Treatment and comparison groups showed no prior differences in physics and chemistry achievement before the intervention](absi-groups-equivalent-prior-achievement.md) — related
 - [Medical record writing scores do not differ between TSP, spRP, and non-spRP groups](no-difference-medical-record-writing.md) — related
+- [At pre-test the control group scored higher than the experimental group on object control, with no other baseline differences between groups](pretest-object-control-favored-control.md) — related

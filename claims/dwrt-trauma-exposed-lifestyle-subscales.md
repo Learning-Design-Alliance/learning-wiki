@@ -68,3 +68,4 @@ Subscale mixed ANOVAs in the trauma-exposed subsample for Spiritual Growth and I
 - [DWRT participants improve significantly more than waitlist controls on physical activity, spiritual growth, and stress management subscales](dwrt-improves-activity-growth-stress-management-subscales.md) — related
 - [Disaster workers randomly assigned to the DWRT workshop report significantly greater increases in overall healthy lifestyle behaviors over 3 months than waitlist controls](dwrt-increases-healthy-lifestyle-behaviors.md) — a broader claim this one bears on
 - [In the full sample, DWRT participation shows no significant effect on perceived stress, PTSD symptoms, or depression symptoms](dwrt-no-effect-symptoms-full-sample.md) — related
+- [PjBL video-clip production decreased practicum-related stress more than individual reflection tasks in a NICU practicum](pjbl-video-clip-decreases-practicum-stress.md) — related

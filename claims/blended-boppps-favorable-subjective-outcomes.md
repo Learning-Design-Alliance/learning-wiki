@@ -95,3 +95,4 @@ Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for 
 - [The FC with TBL blended learning group reported higher learning satisfaction than the traditional lecture group](fc-tbl-improved-learning-satisfaction.md) — related
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — related
 - [Students in the micro-video flipped classroom reported significantly higher satisfaction, learning interest, efficiency, and autonomous learning and problem-solving abilities than traditional-class students](micro-video-flipped-classroom-higher-student-satisfaction.md) — related
+- [Students rated the online case-study MOOC mode higher than offline teaching for interest, problem solving, communication and clinical thinking, team cooperation, and independent innovation](online-case-mooc-satisfaction-engagement-higher.md) — related

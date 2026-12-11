@@ -46,6 +46,7 @@ Based on participants' improvement suggestions from the qualitative interviews, 
 - [Before disseminating an e-learning program, condense already-known content, keep statistically grounded explanations, and offer a face-to-face alternative](condense-elearning-content-offer-face-to-face-alternative.md)
 - [Future e-learning developments should add practical exercises, an interactive forum, and more practical examples based on learner feedback](add-practical-exercises-forum-and-examples-to-e-learning.md)
 - [Offer fewer modules per course with more courses over a longer period, plus ancillary materials and indexing, based on participant feedback](fewer-modules-more-courses-e-curriculum-strategy.md)
+- [Future practice-team training projects should offer more skills training, less theoretical content and more intensive on-site coaching](more-skills-training-less-theory-strategy.md)
 
 ## Examples
 -

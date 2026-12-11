@@ -70,3 +70,4 @@ Supplement 1 reasons for incomplete preparedness; additionally, 85 (36%) unprepa
 - [In the first inverted Higher Mathematics session, most students had watched all videos beforehand and could reproduce key points from them](icm-pilot-most-students-watched-videos.md) — related
 - [All interviewed students found the pre-class videos beneficial, mainly because they could repeat them, but some found scheduling time for them difficult](pre-class-videos-beneficial-interview-flipped-efl.md) — related
 - [Flipped group accessed preparation materials more often while session attendance was similar between groups](flipped-group-more-online-accesses-similar-attendance.md) — related
+- [Adherence to the flipped classroom pre-reading was 83% (40/48), and non-readers were not excluded](flipped-classroom-adherence-83-percent.md) — related

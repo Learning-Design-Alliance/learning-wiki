@@ -47,6 +47,7 @@ The article's treatment had learners study units of Collocations in Use plus ten
 - [Teach lexical bundles through multiple use contexts: conversation, role play, paragraph writing, and discussion](lexical-bundles-multi-context-instruction-strategy.md)
 - [Use embodied role-play and picture-based story writing with humour devices to teach difficult grammar distinctions](humour-roleplay-and-picture-story-grammar-activities.md)
 - [Vocabulary Meaning Through Context](vocabulary_meaning_through_context.md)
+- [Reading-into-speaking lexical chunk routine: highlight chunks, build sentences and cohesive paragraphs, then deliver, debate and role-play them](reading-into-speaking-lexical-chunk-routine.md)
 
 ## Examples
 -

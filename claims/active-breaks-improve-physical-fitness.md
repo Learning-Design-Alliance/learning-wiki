@@ -52,3 +52,5 @@ Post hoc paired comparisons in the 100-student trial following significant Time 
 - [A 12-week classroom-based physical activity break program with nutritional education reduces BMI in adolescents, with the percentage of overweight children falling from 46% to 28% in the experimental group](active-breaks-reduce-bmi-adolescents.md) — related
 - [A 12-week classroom-based physical activity break program significantly increases scholastic self-efficacy in adolescents compared with regular lessons](active-breaks-increase-scholastic-self-efficacy.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [The active-break program improved the physical competence domain of physical literacy except the plank test](active-breaks-improve-physical-competence-not-plank.md) — related
+- [A 4-week recreational active-break program based on playful games improves overall physical literacy in schoolchildren aged 8–12 compared with a control group](active-breaks-improve-physical-literacy-schoolchildren.md) — related

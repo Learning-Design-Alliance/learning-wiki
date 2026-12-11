@@ -51,3 +51,4 @@ Two-tailed t-test comparing surgeon rubric scores (1–25 scale) in the randomiz
 - [Clinician training level shows no clear correlation with subacromial injection accuracy](training-level-no-accuracy-correlation.md) — related
 - [First subcutaneous injection success rate is higher with simulation-tool training (73.33%) than traditional training (46.67%)](simulation-training-first-injection-success-rate.md) — reports the opposite
 - [Training on cadavers produced the best OSCE skill scores for infiltrations, followed by training on anatomical models, for proficiency, systematics and completeness in the glenohumeral joint, subacromial space and lateral epicondyle](cadaver-training-best-osce-skill-scores.md) — related
+- [Mean OSCE performance scores did not differ significantly between the simulation video and control groups after the intervention](osce-simulation-video-no-performance-difference.md) — related

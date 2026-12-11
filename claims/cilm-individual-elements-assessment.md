@@ -58,3 +58,4 @@ Expert assessment of the model's individual elements on a five-level rating scal
 - [Students rated their opinions of learning with the CoBl model at the high agreed level (overall mean 4.23)](cobl-student-opinions-high.md) — related
 - Expert audit rated the developed model good to very good across appropriateness, possibility, correctness, usefulness and innovation — related
 - [Five content specialists rated the application's quality at the highest level overall (4.73, S.D. 0.47)](place-value-app-specialist-quality-highest-level.md) — related
+- [Experts rated the MEAs using cloud technology learning model as most suitable overall, with the highest scores for supporting tools and flexibility in application](meas-cloud-model-expert-rated-most-suitable.md) — related

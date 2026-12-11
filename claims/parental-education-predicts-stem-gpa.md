@@ -51,3 +51,4 @@ Two regressions on STEM GPA in the cognitive sample (N=303 for education; N=104 
 - [Parental SES context significantly and simultaneously predicts youth verbal ability in Add Health, with mother's education the largest SES coefficient](ses-context-predicts-verbal-ability-add-health.md) — related
 - [AA-group students more often have mothers with a bachelor's degree or higher, but this association disappears in the multivariate model](mother-education-association-disappears-multivariate.md) — related
 - [Participants from homeowner families scored higher in Mathematics, Physics, and English than participants from rented accommodation](housing-status-grade-differences-qpic-cohort.md) — related
+- [The three animation groups did not differ significantly in sex, family income, or mother's education](animation-groups-equivalent-background-variables.md) — related

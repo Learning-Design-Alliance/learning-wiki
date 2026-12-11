@@ -66,3 +66,4 @@ Anonymous dichotomous-response questionnaire developed for this study, pilot-tes
 - [More students in the combined CBL and clinical pathway group reported improved learning interests, clinical skills, case analysis, communication, theoretical understanding, and clinical thinking (P < 0.05)](cbl-clinical-pathway-perceived-skill-improvements.md) — related
 - [M-learning group rates learning process items more positively than control group](m-learning-group-higher-process-ratings.md) — related
 - [Experimental-group students overwhelmingly endorsed the case-based social media–assisted cariology teaching method in an anonymous end-of-term survey](students-endorse-wechat-cbl-cariology-survey.md) — related
+- [Students rated the online case-study MOOC mode higher than offline teaching for interest, problem solving, communication and clinical thinking, team cooperation, and independent innovation](online-case-mooc-satisfaction-engagement-higher.md) — related

@@ -51,6 +51,7 @@ The article recommends that kindergartens and society support early childhood te
 ## Related Strategies
 
 - [Integrate resilience-building strategies into teacher training programs, prioritizing psychosocial facets of academic success and pairing them with study-skill instruction when grade improvement is the goal](resilience-building-teacher-training-strategy.md)
+- [Include block play skills and theories in preservice and inservice early childhood teacher education](block-play-teacher-training-strategy.md)
 
 ## Examples
 -

@@ -67,3 +67,4 @@ Single-center prospective before–after study in Tanzania with 9708 newborns ac
 - [Multidisciplinary obstetric simulation team training with human factors components is associated with reduced maternal mortality and obstetric adverse outcomes](obstetric-simulation-team-training-outcomes-review.md) — related
 - [LDHF/m-mentoring trainees reported reductions in maternal and neonatal morbidity and mortality and improved knowledge and skills in qualitative follow-up](qualitative-trainee-reported-outcome-improvements.md) — related
 - [Resuscitation skills deteriorate after one-day HBB workshops, and ongoing low-dose high-frequency practice maintains skills and is associated with reduced mortality](skills-decay-after-workshop-low-dose-high-frequency-practice.md) — a broader claim this one bears on
+- [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related

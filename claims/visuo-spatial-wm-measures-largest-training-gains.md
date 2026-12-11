@@ -56,3 +56,4 @@ Within-treatment-group Cohen's d comparisons across T1, T2 and T3 (no control-gr
 - [Only working-memory training improved children's verbal working-memory span, in both Chinese and English, with no significant gains in the metalinguistic or control groups](wm-training-verbal-span-gains.md) — reports the opposite
 - [ASTM significantly improves digit span performance in preschool children with SLI while controls show no such increase](astm-improves-digit-span-sli.md) — related
 - [8 weeks of street-dance training significantly promotes working memory in preschool children on the backward digit span task](street-dance-training-promotes-working-memory.md) — related
+- [In older adults, the multimodal intervention group improved working memory significantly more than the cognitive training and waiting control groups during the first intervention phase](mmi-working-memory-better-than-ct-and-wcg.md) — related

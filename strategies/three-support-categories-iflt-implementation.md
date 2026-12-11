@@ -51,6 +51,7 @@ Based on convergent questionnaire and interview findings, the article concludes 
 ## Related Strategies
 
 - [Provide teacher-centered implementation support: training, clear student instructions, and inclusive materials](teacher-centered-implementation-support-strategy.md)
+- [Produce concrete, innovative teaching materials for communication, collaboration, and self-direction in higher education](bakay-produce-teaching-materials-21cs.md)
 
 ## Examples
 -

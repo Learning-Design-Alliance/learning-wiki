@@ -13,7 +13,7 @@ generated:
 # Academic and Critical Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 99 claims (68 show a difference, 23 mixed, 8 no difference) · 76 studies (27 causal, 17 associational, 8 quant-synthesis, 8 review, 7 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 14 of 76 report an effect size · 96 claims rest on one study
+> **Evidence** · 102 claims (71 show a difference, 23 mixed, 8 no difference) · 77 studies (28 causal, 17 associational, 8 quant-synthesis, 8 review, 7 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 14 of 77 report an effect size · 99 claims rest on one study
 
 ## Description
 This page brings together two related factors from the Learner Variability Navigator; its third, Core Academic Literacies (general fluency across the core subjects), is on [prior knowledge](prior-knowledge.md). Disciplinary literacy is the ability to read, write, speak and present in the ways each discipline uses (proofs, lab reports, historical arguments) and, for adults, in real-world domains such as health and finance. Critical literacy is the ability to identify a text's purpose, motives and possible biases, which supports comprehension and critical thinking and prepares learners for civic participation.
@@ -149,6 +149,9 @@ They are assessed through performance tasks rather than a single test: argumenta
 - [Web media outperforms traditional media for students with high learning independence](../claims/web-media-benefits-high-independence-students.md) [+M] — measured as an outcome of the instruction studied
 - [Web media produces higher scientific literacy than traditional media in chemistry learning of molecule shapes](../claims/web-media-higher-scientific-literacy-than-traditional.md) [+M] — measured as an outcome of the instruction studied
 - [Financial literacy increased in both groups while control-group problem-solving and decision-making scores significantly decreased](../claims/financial-literacy-rose-control-problem-solving-decreased.md) [~M] — measured as an outcome of the instruction studied
+- [A three-hour innovative health literacy instructional module improved fifth-year medical students' health literacy knowledge more than no treatment (12% greater progress margin)](../claims/health-literacy-module-knowledge-gain.md) [+M] — measured as an outcome of the instruction studied
+- [The module improved medical students' attitudes toward health literacy more than no treatment (0.27 points per question greater progress margin)](../claims/health-literacy-module-attitude-gain.md) [+M] — measured as an outcome of the instruction studied
+- [The module improved medical students' health literacy communication skill confidence more than no treatment (0.35 points per question greater progress margin)](../claims/health-literacy-module-skill-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Functional Health Literacy in Adults (TOFHLA)** (Parker et al., 1995): This test measures the reading comprehension and numeracy skill components of health literacy in adults using real-life health situations.

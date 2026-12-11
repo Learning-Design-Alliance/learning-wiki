@@ -49,3 +49,4 @@ Logistic regression odds ratios from 2017/2018 admissions records of five univer
 - [The set of significant and important features changes with the P-GRE cut-off, though institutional features contribute at every cut-off](feature-significance-varies-with-cutoff.md) — related
 - [Odds ratios between racial groups were only statistically significant for some cut-offs, contributing less than anticipated](race-odds-ratios-only-some-cutoffs.md) — related
 - [Attending a most competitive institution, one with highest research activity, or one with a large physics bachelor program is statistically significant for a majority of P-GRE cut-offs](institutional-features-significant-majority-cutoffs.md) — related
+- [Gender was positively associated with higher education applications only in specifications without institution fixed effects](gender-associated-he-applications-no-institution-fe.md) — related

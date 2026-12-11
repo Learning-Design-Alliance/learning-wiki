@@ -78,6 +78,7 @@ The article describes a standardized simulation-based training protocol structur
 - [Standardized small-group skills-lab course structure: theory, demonstration, and hands-on practice with teacher feedback](small-group-demo-practice-feedback-skills-course.md)
 - [Sequence small-group tutorials from supervised peer examination to independent peer examination to supervised patient examination](three-step-peer-to-patient-tutorial-sequence.md)
 - [Provide sufficient pre-briefing time and question-and-answer feedback sessions to maximize learning transfer in simulation and demonstration](sufficient-prebriefing-qa-feedback-learning-transfer.md)
+- [Lead caregiver skills training with an expert-demonstration video before booklet and bedside practice](video-first-caregiver-skills-training-strategy.md)
 
 ## Examples
 -

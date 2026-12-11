@@ -64,3 +64,4 @@ Semi-structured interview with 5 randomly selected EG students, recorded, transc
 - [Most students held favorable attitudes toward pictorial-aids instruction](positive-student-attitudes-pictorial-aids.md) — related
 - [Students held positive attitudes toward the use of PowerPoint in vocabulary lessons](positive-student-attitudes-ppt-vocabulary.md) — related
 - [Multimodal input showed no significant advantage over monomodal input on the immediate vocabulary meaning post-test](multimodal-no-advantage-immediate-vocabulary-posttest.md) — related
+- [EG learners held generally positive attitudes toward multimodal phrase-learning materials](positive-attitudes-multimodal-phrase-materials.md) — related

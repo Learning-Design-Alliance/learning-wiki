@@ -56,3 +56,4 @@ Quasi-experimental pre-post study: twenty experimental-group students taught via
 - [Blended Blackboard CMC instruction using discussion boards, blogs and wikis significantly improves integrated reading/writing performance in EFL college students](blackboard-cmc-improves-integrated-reading-writing.md) — related
 - Student teachers' teaching implementation skills were higher at posttest than pretest after blended e-learning, with a statistically significant difference in one uncontrolled pre-post study. — related
 - [Normalized gain was low in both the e-learning and face-to-face groups, with <g> = .116 for the experimental group and .043 for the control group](el-sociolinguistic-normalized-gain-low.md) — related
+- [EFL students who took a grammar course remotely via Blackboard during the COVID-19 pandemic scored higher on the same grammar test than a control group taught the same course in person](virtual-grammar-blackboard-outperformed-face-to-face.md) — related

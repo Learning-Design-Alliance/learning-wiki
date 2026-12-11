@@ -48,3 +48,4 @@ Randomized parallel-groups experiment in Polish first-grade classes comparing PE
 - [Both classes improved at rewriting text on lined paper, with greater gains in the Eduball class (d = 1.58 vs d = 0.96)](eduball-rewriting-lined-paper-greater-gains.md) — a narrower finding that bears on this claim
 - [Both classes improved at rewriting text on unlined paper, with greater gains in the Eduball class (d = 1.74 vs d = 0.98)](eduball-rewriting-unlined-paper-greater-gains.md) — a narrower finding that bears on this claim
 - [The Eduball and control classes showed no significant baseline differences in graphomotor skills](no-baseline-graphomotor-differences-eduball-study.md) — related
+- [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related

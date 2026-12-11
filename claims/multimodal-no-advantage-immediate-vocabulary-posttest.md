@@ -50,3 +50,4 @@ Immediate post-test (Chinese translation of eight target words within 2 min) for
 - [University freshmen learning academic vocabulary via SMS show no significant short-term advantage over freshmen learning the same words with a dictionary](sms-vs-dictionary-no-posttest-difference.md) — related
 - [Reading and listening yield similar proportions of incidental vocabulary learning, with reading ahead only on some immediate posttests](reading-versus-listening-incidental-vocabulary-gains.md) — related
 - [Delayed vocabulary retention did not differ significantly between incidental and intentional groups, with the incidental group slightly ahead](delayed-retention-no-significant-difference-incidental-ahead.md) — related
+- [Multimodal input produces significantly better L2 phrase learning than unimodal paper-based input in EFL secondary learners](multimodal-input-beats-unimodal-phrase-learning.md) — related

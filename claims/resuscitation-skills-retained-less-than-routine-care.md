@@ -48,3 +48,4 @@ Item-level analysis of the skills checklist for all 53 participants (Table 1). T
 - [Healthcare workers' written knowledge scores rose from 44% to 89% immediately after EENC coaching in Solomon Islands hospitals, in one uncontrolled pre-post study](eenc-coaching-increased-written-knowledge-scores.md) — related
 - [Healthcare workers who used newborn care skills routinely (nurse aides, midwives) retained skills better than those who did not (doctors, nurses)](routine-skill-use-associated-with-better-retention.md) — related
 - [Prior newborn-care training did not improve skill retention and was associated with poorer retention in the Non-Breathing Baby scenario](prior-training-did-not-improve-retention.md) — related
+- [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related

@@ -56,6 +56,7 @@ An implementable professional-development recipe for preschool playground progra
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)
 - [Pair Tier 2 intervention delivery with professional development workshops and in-class coaching visits](pd-workshops-plus-in-class-coaching-tier2.md)
 - [Deliver childcare-centre health interventions as on-site educator training plus resources and ongoing support](hsds-educator-training-support-strategy.md)
+- [Train preschool educators in managing children's groups and modelling pro-social behaviours before implementing a social-emotional program](teacher-training-effective-group-management-deco-se.md)
 
 ## Examples
 -

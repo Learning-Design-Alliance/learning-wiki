@@ -127,6 +127,7 @@ Pre-class video works only when paired with accountability and application: stud
 - [Use instructional multimedia as pre-class preparation to improve classroom efficiency in psychomotor skill courses](../strategies/multimedia-preclass-preparation-efficiency-strategy.md)
 - [Assign effective, guidance-rich science simulations as unsupervised home activities to free class time and widen access](../strategies/assign-simulations-as-home-homework.md)
 - [Implement flipped learning via pre-class audiovisual content, in-class practical activities, and post-class digital reinforcement](../strategies/flipped-learning-three-phase-implementation-strategy.md)
+- [Deliver DST-based video lectures through a flipped classroom sequence of pre-test, self-paced video viewing, and post-test](../strategies/dst-flipped-pretest-video-posttest-strategy.md)
 
 ## Key Sources
 - Guo, P. J., Kim, J., & Rubin, R. (2014). How video production affects student engagement: An empirical study of MOOC videos. *Proceedings of the First ACM Conference on Learning @ Scale*, 41–50. [doi:10.1145/2556325.2566239](https://doi.org/10.1145/2556325.2566239)

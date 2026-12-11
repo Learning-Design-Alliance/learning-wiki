@@ -71,6 +71,7 @@ Short activity bouts acutely improve on-task attention and classroom behavior, p
 - [Embed brief HIIT-style vigorous activity bursts into regular PE lessons as a scalable school physical activity approach](hiit-style-vpa-bursts-in-pe-strategy.md)
 - [Offer seated and low-amplitude gesture alternatives so embodied learning systems remain accessible to all participants](seated-low-amplitude-gesture-alternatives.md)
 - [Implement short (under 15-minute) cooperative games at the beginning of physical education lessons, selecting games that build positive interdependence and individual accountability](short-cooperative-games-start-of-pe-lessons.md)
+- [Embedding active breaks in the school day via between-class minutes, lesson-start activations, and outdoor activity routes](embed-active-breaks-school-day-strategy.md)
 
 ## Examples
 - **TAKE 10!** (International Life Sciences Institute) — published curriculum embedding 10-minute activity bouts into academic lessons for grades K–5.

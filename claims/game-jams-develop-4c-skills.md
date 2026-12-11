@@ -56,3 +56,4 @@ Thematic analysis (Atlas.ti, hermeneutic approach) of pre/post surveys, 40 inter
 - [Designing and creating demonstrations for outreach contributed to enhancing students' physics knowledge through constructionist creation activities (disciplinary development cluster)](outreach-demonstration-design-enhances-physics-knowledge.md) — a narrower finding that bears on this claim
 - [The article proposes expanding the 4Cs framework of 21st-century skills to include curiosity](expanding-4cs-to-include-curiosity.md) — related
 - [STEM education is the most frequently documented educational proposal for developing future-work skills, promoting critical thinking, teamwork, and creativity](stem-education-proposal-future-skills.md) — related
+- [Four of the five targeted competencies (critical thinking, communication, collaboration, curiosity) increased significantly, while ethics did not](targeted-competencies-four-significant-ethics-null.md) — related

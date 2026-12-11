@@ -52,6 +52,7 @@ A forward-looking implementation strategy the authors derive from their mixed su
 - [Develop online courses with fixed timeframes, individual feedback, and a minimum of personal interaction (blended forms)](blended-online-fixed-timeframes-feedback-interaction-strategy.md)
 - [Design recommendations for immersive flipped learning courses](immersive-flipped-design-recommendations.md)
 - [Provide instructors a suitable curriculum and sufficient preparation time, and give students information and time for pre-class self-directed learning before adopting TBL](tbl-adoption-support-strategy.md)
+- [Adapt the health literacy module into themed micro-teaching activities or divided sessions to streamline class time](micro-teaching-adaptation-health-literacy-module.md)
 
 ## Examples
 -

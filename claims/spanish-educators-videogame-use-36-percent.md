@@ -49,3 +49,4 @@ Secondary statistic reported from the aDeSe industry study and cited by the arti
 - Videogame training improves non-native speech categorization in adult learners — related
 - [Younger male gamers report more anti-social motivations; pro-social gaming is more prevalent in older gamers](younger-male-gamers-antisocial-motivations.md) — related
 - [Trainee teachers shift toward agreement that videogames help develop the curriculum crosswise after experiencing one](videogame-experience-shifts-trainee-teacher-acceptance.md) — related
+- [Younger adult generational cohorts (GenZer and GenYer) approach information mainly through digital ICTs and appear to learn best that way](younger-generations-learn-through-digital-icts.md) — related

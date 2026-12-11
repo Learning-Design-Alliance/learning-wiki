@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 253 claims (180 show a difference, 44 mixed, 29 no difference) · 151 studies (83 causal, 29 associational, 16 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 45 of 151 report an effect size · 248 claims rest on one study
+> **Evidence** · 254 claims (180 show a difference, 44 mixed, 30 no difference) · 152 studies (84 causal, 29 associational, 16 review, 13 quant-synthesis, 5 design, 4 theoretical, 1 qualitative), `q1`–`q4` · 46 of 152 report an effect size · 249 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -323,6 +323,7 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes](../claims/explicit-instruction-indirect-effect-via-integration.md) [+W] — measured as an outcome of the instruction studied
 - [One year of Eduball PE produces greater progress in reading and writing skills than traditional PE, with a trend for mathematical skills](../claims/eduball-improves-reading-writing-vs-traditional-pe.md) [+M] — measured as an outcome of the instruction studied
 - [Scenario-based reading and writing education yields a small significant positive effect on VET students' text quality over one semester](../claims/scenario-based-reading-writing-improves-vet-text-quality.md) [+M] — measured as an outcome of the instruction studied
+- [A persuasive communicative purpose produces longer average pauses at the end of writing than an informative purpose, and this persists regardless of writer competence](../claims/persuasive-purpose-longer-end-stage-pauses.md) [-M] — an instructional effect differs with it
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

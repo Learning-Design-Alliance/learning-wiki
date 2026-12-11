@@ -47,7 +47,8 @@ The authors recommend that EFL instructors motivate learners to use vision-expan
 - [The trained test group's average reading speed rose 39 percent, from 73.6 to 102.3 wpm, while the control group's stayed near 75 wpm](../claims/wpm-gain-39-percent-vision-span.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Incorporate teacher-identified training needs into ongoing training processes and replicate the research in other contexts](incorporate-teacher-needs-into-training.md)
 
 ## Examples
 -

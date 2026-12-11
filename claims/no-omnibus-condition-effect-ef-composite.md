@@ -48,3 +48,4 @@ Repeated-measures mixed ANOVA on the EF composite found "a highly signiﬁcant l
 - [Across the seven EF performance tasks, the omnibus MANOVA showed a large main effect of Time but no main effect of Treatment condition and only a non-significant trend toward a Treatment x Time interaction](bgb-performance-omnibus-time-effect.md) — related
 - [High-intensity digital users show lower EF and reappraisal than moderate and low users, suggesting a threshold rather than linear dose-response pattern](digital-use-threshold-pattern-ef-er.md) — related
 - [Main effect of time was significant while main effect of condition was not in the linear mixed model](time-main-effect-significant-condition-not-online-chemistry.md) — related
+- [No significant intergroup differences in reading performance were found between the high-intensity coached and low-intensity uncoached PD groups at post-test](no-intergroup-difference-pd-intensity-coaching-reading.md) — related

@@ -63,3 +63,4 @@ Mann-Whitney U comparison of post-intervention cognitive load in the cluster-ran
 - [Badges alone significantly raised cognitive load compared to the challenges group and the all-elements group, contrary to the hypothesis that gamification reduces load](badges-alone-increase-cognitive-load.md) — related
 - [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related
 - [Chatbot use showed mixed effects on SRL processing and learning performance, with several non-significant results](chatbot-srl-effects-mixed.md) — a broader claim this one bears on
+- [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](smartphone-exercises-lower-extrinsic-load.md) — related

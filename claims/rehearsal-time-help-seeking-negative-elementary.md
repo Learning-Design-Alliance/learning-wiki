@@ -68,3 +68,4 @@ Initial behavioral-strategy HLM on math; the article also reports time-regulatio
 - [Metacognitive strategy use positively predicts 6th-graders' literacy and math achievement both within and between schools](metacognition-predicts-elementary-literacy-math.md) — related
 - [Help-seeking's within-school effect on literacy varies by school location: positive in urban and suburban schools, negative in rural schools](help-seeking-literacy-varies-by-location.md) — related
 - [Help seeking negatively predicts goal attainment in MOOCs](help-seeking-negative-predictor-mooc-goal-attainment.md) — related
+- [CBM achievement did not differ significantly by self-reported rehearsal times or learning start](cbm-no-study-effort-differences.md) — reports the opposite

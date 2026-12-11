@@ -54,3 +54,4 @@ Paired-samples t-test in the experimental group (n = 24) comparing posttest conf
 - [Writing self-efficacy typically improves over a single academic term but fluctuates and drops when students enter new writing contexts](writing-self-efficacy-change-over-time.md) — related
 - [An editorial describes a study of peer-to-peer prompts on collaborative argumentation, consensus and perceived efficacy as having promising results, without reporting its effects](peer-prompts-argumentation-consensus-efficacy.md) — related
 - [Student confidence in writing about a new scientific discovery increased, with 9 students feeling more confident post-course](sciwri-increased-confidence-writing-discovery.md) — related
+- [Argumentative scaffolding increased self-reported comprehensive understanding of the topic](argumentative-scaffolding-increased-self-reported-comprehensive-understanding.md) — related

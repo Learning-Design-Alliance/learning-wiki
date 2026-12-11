@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 192 claims (110 show a difference, 53 mixed, 29 no difference) · 158 studies (63 causal, 36 associational, 27 review, 17 quant-synthesis, 9 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 33 of 158 report an effect size · 183 claims rest on one study
+> **Evidence** · 199 claims (115 show a difference, 54 mixed, 30 no difference) · 165 studies (68 causal, 37 associational, 27 review, 17 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 34 of 165 report an effect size · 190 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -238,6 +238,13 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Working memory capacity predicted classification performance in blocked but not interleaved schedules (Experiment 1)](../claims/wmc-predicts-blocked-not-interleaved-performance.md) [~M] — learners who differ on it differ in outcomes
 - [Brain Games showed no significant impacts on teacher-reported teacher–student relationships or on direct assessments of inhibitory control, short-term and working memory, or an alternative global EF measure](../claims/bg-no-impacts-direct-assessments-teacher-relationship.md) [-M] — measured as an outcome of the instruction studied
 - [Working memory capacity shows a small pooled correlation with L2 reading (r = .300)](../claims/wm-l2-reading-pooled-correlation-small.md) [+M] — learners who differ on it differ in outcomes
+- [Animation type showed no significant short-term effect on children's working memory](../claims/animation-type-no-effect-children-working-memory.md) [-M] — measured as an outcome of the instruction studied
+- [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](../claims/smartphone-exercises-lower-extrinsic-load.md) [~M] — measured as an outcome of the instruction studied
+- [Sequencing multimodal information avoided cognitive overload in phrase learning, per learner reports](../claims/sequenced-multimodal-avoids-cognitive-overload.md) [+M] — measured as an outcome of the instruction studied
+- [Students in the virtual fishbowl format reported feeling time pressure and being overloaded with information because too much content was shared within the limited time frame.](../claims/fishbowl-time-pressure-overload.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught with the virtual simulation platform reported significantly lower cognitive load than students taught by traditional teaching](../claims/virtual-simulation-platform-lower-cognitive-load.md) [+M] — measured as an outcome of the instruction studied
+- [Working memory training raises working memory scores of students with dyscalculia](../claims/wm-training-raises-working-memory-scores.md) [+M] — measured as an outcome of the instruction studied
+- [Working memory updating is positively related to text comprehension in seventh graders](../claims/working-memory-updating-positively-related-comprehension.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

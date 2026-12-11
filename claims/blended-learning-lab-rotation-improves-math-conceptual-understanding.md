@@ -47,3 +47,4 @@ One-way ANOVA of post-test MCUT scores in a non-equivalent pre-test/post-test qu
 ## Related Claims
 - Eighth graders taught with the Herrmann Whole Brain Teaching Method significantly outperformed conventionally taught peers on conceptual understanding of simple electric circuits — related
 - Prospective teachers taught with an activity-based blended learning strategy scored significantly higher on post-test achievement than those taught with conventional blended learning — related
+- [Infusion learning strategy produces significantly higher mathematical argumentation post-test scores than conventional instruction among prospective mathematics teachers](infusion-strategy-improves-mathematical-argumentation.md) — related

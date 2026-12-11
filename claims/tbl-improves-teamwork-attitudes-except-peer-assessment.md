@@ -78,3 +78,4 @@ Null result from the same ATL pre-post comparison in the results section: satisf
 - [Post-course, NE290 students reported gains toward the ethical-responsibility and new-knowledge ABET outcomes but rated the teamwork outcome lowest](ne290-abet-outcomes-survey-results.md) — related
 - [Nursing students in TBL show higher classroom engagement, more positive attitudes, and higher satisfaction than LBL students](tbl-higher-engagement-satisfaction-nursing.md) — related
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](tbl-engagement-not-better-outcomes.md) — related
+- [P4C pupils were behind comparators on self-reported teamwork (effect size −0.12) and showed no advantage on communication, with all 11 attitude items the same or worse](p4c-attitude-items-no-advantage.md) — related

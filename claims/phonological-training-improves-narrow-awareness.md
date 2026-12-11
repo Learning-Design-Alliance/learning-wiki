@@ -52,3 +52,4 @@ Planned contrasts on gain scores from t3 to t4 in the N = 424 quasi-experimental
 - [The phonological training is the best predictor of narrow phonological awareness at t4, with the combined training significant but smaller](phonological-training-best-predictor-narrow-t4.md) — related
 - [Children with weak initial phonological awareness benefited from the phonological training on broad awareness, but the musical training had no effect](weak-initial-skills-benefit-phonological-training-broad.md) — related
 - [Music training improves phonological awareness (pseudoword repetition and phonemic blending) more than painting training](music-training-phonological-awareness-dyslexia.md) — reports the opposite
+- [Post-test intergroup differences were significant only in the phonological awareness task (PPA), with a medium effect size](post-ppa-intergroup-difference-medium-effect.md) — related

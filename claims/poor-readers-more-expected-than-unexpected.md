@@ -48,3 +48,4 @@ Simulation of 5,000 observations built from meta-analytic correlations, reported
 ## Related Claims
 - [Individuals with dyslexia (unexpected poor readers) occur across the reading spectrum, not only at the lower tail of reading performance](dyslexia-across-reading-spectrum.md) — related
 - [The prevalence of dyslexia is better represented as a distribution that varies as a function of severity than as any single-point estimate](dyslexia-prevalence-severity-distribution.md) — related
+- [Cases of unexpected poor reading make up less than half of cases of poor reading and occur across the reading spectrum](unexpected-poor-reading-less-than-half-of-poor-reading.md) — related

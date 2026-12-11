@@ -71,7 +71,7 @@ sources:
 # Cultural & Life Experiences Connections
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 64 claims (53 for, 11 mixed) · 60 studies (17 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 3 of 60 report an effect size · 58 claims rest on one study
+> **Evidence** · 66 claims (55 for, 11 mixed) · 61 studies (18 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 3 of 61 report an effect size · 60 claims rest on one study
 
 ## Conditional relationship
 
@@ -207,6 +207,8 @@ Read 2026-10-19 and moved into the model above: the gateway-mathematics, story-p
 - [Musical culture shapes whether an educational sonification feels relatable and understandable to its audience](../claims/musical-culture-shapes-sonification-relatability.md) [+W] — attached 2026-11-21 from Chris M. Harrison et al. (2025), which proposed "Design educational sonifications with the target audience's musical culture in mind to increase reach, accessibility, and relatability".
 - [Eleventh-grade chemistry students taught with a local culture-based 7E learning cycle model show higher critical thinking skills than students taught with discovery learning (overall sample).](../claims/culture-based-7e-higher-critical-thinking-overall.md) [+W] — attached 2026-12-02 from Suardana et al. (2018), which proposed "Integrate learning cycles with relevant local cultural phenomena as media and learning stimuli"; tests this page's relationship.
 - [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](../claims/home-related-science-activities-improve-basic-science-performance.md) [+W] — attached 2026-12-04 from B.J. Obomanu (2012), which proposed "Domesticate science teaching by citing relevant examples from students' home background"; tests this page's relationship.
+- [SS2 chemistry students taught distillation with cultural resources scored higher on chemistry achievement than students taught with conventional methods](../claims/cultural-resources-improve-chemistry-achievement.md) [+W] — attached 2026-12-11 from Nja CO et al. (2022), which proposed "Use cultural resources familiar to learners when teaching chemistry"; tests this page's relationship.
+- [Academic self-concept of chemistry students rose significantly from pre-test to post-test in one group with no comparison group taught with cultural resources](../claims/cultural-resources-increase-academic-self-concept.md) [+W] — attached 2026-12-11 from Nja CO et al. (2022), which proposed "Use cultural resources familiar to learners when teaching chemistry".
 
 ## Objective and learner-valued goal
 

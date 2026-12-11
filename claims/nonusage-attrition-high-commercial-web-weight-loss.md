@@ -70,3 +70,4 @@ Observational analysis of website-use logs among the 2051 subscribers who comple
 - Among 52 week subscribers, eating breakfast is associated with reduced nonusage risk while drinking tea or coffee with sugar increases it — related
 - [Users of the HWA were healthier and more knowledgeable about healthy behavior than nonusers at baseline, and differed in insight into their behavior](users-healthier-more-knowledgeable-than-nonusers.md) — related
 - Exploratory analyses found that only nonusers' dietary behavior rose significantly from pre-test to post-test, while only users' physical activity behavior rose significantly from pre-test to post-test — related
+- [Attrition was high between screening and group assignment but quite low once participants began the 8-week intervention](remote-intervention-attrition-pattern.md) — related

@@ -84,3 +84,4 @@ Resource utilization showed "no statistically significant difference", which the
 - [Satisfaction with practical teaching was significantly higher in the combined CBL and clinical pathway group (4.80 ± 0.61) than in the traditional teaching group (3.69 ± 0.82)](cbl-clinical-pathway-higher-satisfaction.md) — related
 - [Experimental evaluations of educational chatbots primarily point to improved learning and subjective satisfaction](chatbot-experiments-improved-learning.md) — related
 - [SDL_BC raises clinical practice satisfaction overall and for content and self-reflection, but not homework](sdl-bc-raises-practice-satisfaction.md) — related
+- [Self-evaluated practical ability in clinical trials scored lower than knowledge mastery, with case report form the weakest knowledge dimension and data management and statistical analysis the weakest practical dimension](practical-ability-lower-than-knowledge-clinical-trials.md) — related

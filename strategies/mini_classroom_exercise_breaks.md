@@ -76,6 +76,9 @@ Brief aerobic activity acutely improves subsequent attention and executive funct
 - [Integrate structured physical activity programs into the daily school curriculum to sustain MVPA](structured-daily-school-physical-activity-programs.md)
 - [Advise three 90-minute weekly low-aerobic-intensity swimming sessions for students whose ADHD is negatively impacting learning and class engagement](three-90min-weekly-swimming-sessions-adhd-support.md)
 - [Embed brief HIIT-style vigorous activity bursts into regular PE lessons as a scalable school physical activity approach](hiit-style-vpa-bursts-in-pe-strategy.md)
+- [Integrate short daily rhythm routines into the kindergarten classroom day to improve students' rhythmic skills](daily-rhythm-routine-classroom-strategy.md)
+- [Embedding active breaks in the school day via between-class minutes, lesson-start activations, and outdoor activity routes](embed-active-breaks-school-day-strategy.md)
+- [Deploy three types of classroom active breaks: Tabata routines, engaging videos, and cognitively engaging activities](three-active-break-types-classroom-strategy.md)
 
 ## Examples
 - **[Take 10!®](https://www.take10.net)** — Classroom-based physical activity program with 10-minute curriculum-linked activity routines for K–5; evaluated in multiple school studies.

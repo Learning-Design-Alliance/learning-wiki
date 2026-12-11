@@ -48,3 +48,4 @@ Same multivariate generalized linear model on the 198-resident retrospective dat
 - [Each point lower on the MEQ-SA morningness scale was associated with higher odds of better training grades](meq-sa-score-lower-grades-association.md) — related
 - [Evening chronotype residents were more likely to achieve higher standardized training grades, with morning types less likely](evening-chronotype-higher-residency-grades.md) — related
 - [Loneliness level mediated approximately 55.66% of the association between chronotype and training achievements](loneliness-mediation-chronotype-grades.md) — related
+- [Wellbeing measures overlap: connectedness with loneliness and SWEMWBS with flourishing, supporting a reduced Time 2 battery](wellbeing-measure-overlap-factor-analysis.md) — related

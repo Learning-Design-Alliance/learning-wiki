@@ -52,3 +52,4 @@ Pearson correlation and gender comparison on the 206-student survey data; the pr
 - [Both educators' evaluations and students' self-assessments correlate weakly but significantly with first-year OSCE communication scores](weak-osce-correlations-self-and-educator-ratings.md) — related
 - Age shows a moderate positive correlation with MEQ scores, while high school graduation grade and self-efficacy show no significant correlation — related
 - [Tenacity and self-composure scores increase with age in university students in both studies](buss-age-related-trend-tenacity.md) — a narrower finding that bears on this claim
+- [Gender (feminine) correlated significantly with perceived level of linguistic communication, while age showed no significant correlations](gender-age-correlates-papua-attitudes.md) — related

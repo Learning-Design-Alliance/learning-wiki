@@ -58,3 +58,4 @@ Mixed-factors ANOVA of proportion correct in Experiment 1 with 32 college studen
 - [The retention-interval main effect shows forgetting occurred over one week in both experiments](one-week-forgetting-main-effect-both-experiments.md) — related
 - [Individuals differ less in retention than in learning ability](retention-differences-smaller-than-learning-differences.md) — related
 - [A 4-second gap between word presentations is identified as a balanced option—neither too short to be unnoticed nor too long to break word connections](four-second-gap-balanced-option.md) — related
+- [Sequencing multimodal information avoided cognitive overload in phrase learning, per learner reports](sequenced-multimodal-avoids-cognitive-overload.md) — related

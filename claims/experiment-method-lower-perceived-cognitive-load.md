@@ -46,3 +46,4 @@ One-way analysis of variance on subjective cognitive-load ratings (Likert scale 
 
 ## Related Claims
 - [Students learning with the software showed higher learning motivation at post-test than students taught by traditional method](motion-vector-software-raises-learning-motivation.md) — related
+- [Students taught with the virtual simulation platform reported significantly lower cognitive load than students taught by traditional teaching](virtual-simulation-platform-lower-cognitive-load.md) — related

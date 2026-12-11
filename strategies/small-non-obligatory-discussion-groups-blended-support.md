@@ -51,6 +51,7 @@ The article recommends structuring online collaborative activities as small grou
 - [Mix It Up](mix_it_up.md)
 - [Advise teachers to use Twitter learning activities in blended courses integrating face-to-face and online discussion](advise-twitter-activities-blended-courses.md)
 - [Precede non-obligatory e-learning with face-to-face education that explains the subject's importance to enhance autonomous motivation and participation](face-to-face-rationale-before-elearning.md)
+- [Use online discussion and autonomous learning tasks as the highest-engagement blended activities, with early detection of declining enthusiasm](online-discussion-autonomous-learning-engagement-strategy.md)
 
 ## Examples
 -

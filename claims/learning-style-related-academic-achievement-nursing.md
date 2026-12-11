@@ -51,3 +51,4 @@ Cross-sectional survey; Kolb's Learning Styles Inventory and previous-semester G
 - [Critical thinking skills are not significantly related to the academic achievement of nursing students](critical-thinking-not-related-academic-achievement-nursing.md) — related
 - [Diverging is the most common learning style among nursing students, and critical thinking does not differ across style groups](diverging-dominant-style-ct-similar-across-styles.md) — related
 - [Senior nursing students earn higher critical thinking total scores than lower-grade peers](critical-thinking-total-score-increases-educational-level.md) — related
+- [Among the 78 nursing interns, assimilators were the majority (58.9%) and accommodators the minority (6.4%)](nursing-interns-majority-assimilators.md) — related

@@ -53,3 +53,4 @@ Thematic analysis of three focus group discussions, each with five faculty membe
 - [Trainee focus groups identified that simulation training built a stronger, more confident team and created a space for communication and decision-making](ecmo-sim-qualitative-confidence-themes.md) — related
 - [Anonymous peer review supports perceived competence: students perceived improved work quality, critical thinking and workplace skills, with noted difficulties](anonymous-peer-review-perceived-competence.md) — related
 - [STEM education is the most frequently documented educational proposal for developing future-work skills, promoting critical thinking, teamwork, and creativity](stem-education-proposal-future-skills.md) — related
+- [Students attending ASSC reported collaboration and teamwork, including leading collaborative activities, as a dominant acquired skill](assc-collaboration-teamwork-skill.md) — related

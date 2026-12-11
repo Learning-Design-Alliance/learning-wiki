@@ -49,3 +49,4 @@ Baseline and secondary analysis in the randomized case-control study; a sociodem
 - [Univariable differences across competency profiles concentrate in career-stage and psychological variables, while sex, education and specialist nurse status show no significant differences](profile-differences-career-stage-psychological-variables.md) — reports the opposite
 - [No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables](no-demographic-differences-baseline-nursing-engagement-emotions.md) — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
+- [Program participants showed no sociodemographic differences from controls but worse initial teacher-reported adjustment](la-classe-enchantee-worse-initial-teacher-reported-adjustment.md) — related

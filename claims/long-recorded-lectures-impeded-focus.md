@@ -74,3 +74,4 @@ Case study data: a biology student described retaining little across 20-minute v
 - [Segmentation breaks tasks into serial steps that each stay within processing capacity](segmentation-serial-steps-within-capacity.md) — related
 - [Interviewed students rated micro-lectures highly but online exercises poorly, and most preferred traditional face-to-face teaching](mbfl-interviews-lectures-vs-exercises.md) — related
 - [Nearly all students appreciate instructor-generated videos, mainly because they perceive improved understanding](students-appreciate-instructor-generated-videos.md) — related
+- [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](interviews-confirm-video-preference-deaf.md) — related

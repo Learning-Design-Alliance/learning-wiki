@@ -54,3 +54,4 @@ Post-shift 20-item STAI state-anxiety surveys were collected from 81 physicians 
 - [No significant difference in pre-course anxiety levels between e-learning and written material groups](no-anxiety-difference-elearning-preparation.md) — related
 - [Mean physics anxiety scores do not change significantly from pre to post in the active-learning course, though individual students shift](no-mean-anxiety-change-pre-post.md) — related
 - [Anxiety-state levels increased significantly in the experimental group — an unexpected, unfavorable result](happy-12-16-anxiety-state-increase.md) — reports the opposite
+- [Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation](stai6-change-no-difference-btsf-em-residents.md) — related

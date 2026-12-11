@@ -54,3 +54,4 @@ Participation analysis in the five-week field period: weekly completion of the 2
 - [Offering technology support enhanced motivational access: 9 patients joined after learning support was available](offering-support-enhanced-motivational-access.md) — related
 - [Only 14.2% of students offered the course GPT-4 interface chose to use it](low-gpt4-adoption-rate-14-percent.md) — related
 - [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — related
+- [Attrition was high between screening and group assignment but quite low once participants began the 8-week intervention](remote-intervention-attrition-pattern.md) — related

@@ -47,3 +47,4 @@ Reported in Results alongside satisfaction (mean ETELM-LP-S score 86.2, SD 11.8)
 ## Related Claims
 - [AI-tutored students spend less time on task than the 60-minute in-class lesson, with no correlation between time and scores](ai-tutor-less-time-on-task.md) — related
 - [Adherence to the AI-driven virtual patient simulator intervention was lower than to actor-based simulation, with mean AI-CST completion time under the nominal 3 hours](ai-cst-adherence-and-time-on-task.md) — related
+- [Grade points correlated positively with the number of course materials studied, and were higher when material opening time was shorter](grade-points-correlate-material-engagement.md) — related

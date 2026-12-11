@@ -47,7 +47,8 @@ The chapter presents seven criteria for effective professional development ident
 - [Reading Apprenticeship active-learning PD produced a year's reading growth and better state assessment results for students](../claims/reading-apprenticeship-student-gains.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Eight key actions for a code-focused reading PD project](eight-key-actions-pd-reading-project.md)
 
 ## Examples
 -

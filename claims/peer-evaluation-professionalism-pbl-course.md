@@ -49,3 +49,4 @@ Peer-to-peer Goldilocks surveys (1–7 scale, desired score 4) of student profes
 - [International medical students receiving peer role-play and peer assessment report significantly higher course satisfaction across all measured dimensions than students in traditional collaborative group learning](peer-roleplay-higher-course-satisfaction-gynecology.md) — related
 - [AI-supported PBL cohorts produced sixteen student-authored peer-reviewed publications and consistently high peer evaluations](pbl-ai-sixteen-publications-high-peer-evaluations.md) — related
 - [Evaluation systems including alternative student growth measures showed a wider range of teacher performance than previous systems lacking growth measures](growth-measures-widen-teacher-performance-range.md) — related
+- [Teachers and pupils reported improved respect, behaviour, communication and thinking skills during P4C, though these are perception-based](p4c-teacher-pupil-perceived-gains.md) — related

@@ -51,3 +51,4 @@ Quasi-experimental comparison of 24 experimental and 20 control fourth-graders u
 - Adding web-assisted alternative assessment activities to a flipped classroom produces significantly higher unit achievement than video lessons alone in 7th-grade science — related
 - [GPA-based interdisciplinary science instruction produced significantly higher science achievement than regular instruction after five weeks](gpa-interdisciplinary-science-posttest-advantage.md) — related
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](smart-board-higher-posttest-achievement-electricity-unit.md) — related
+- [Assisted active learning with a web simulation yields significantly higher normalized learning changes than direct instruction for novice students learning the electric force](assisted-active-learning-higher-normalized-change-electric-force.md) — related

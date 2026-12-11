@@ -65,6 +65,8 @@ Movement breaks leverage the link between acute physical activity and subsequent
 - [Incorporate a 3-minute low-intensity exercise break about 20 minutes into university lessons](three-minute-slow-aerobics-class-break.md)
 - [Incorporate 20+ minutes of daily curricular physical activity breaks tied to academic content in elementary classrooms](daily-curricular-pa-breaks-tied-to-content.md)
 - [Deliver PAL as short (about 10-minute) moderate-intensity movement bursts embedded in normal lessons, using simple, randomly presented movements](short-simple-random-pal-lesson-strategy.md)
+- [Embedding active breaks in the school day via between-class minutes, lesson-start activations, and outdoor activity routes](embed-active-breaks-school-day-strategy.md)
+- [Deploy three types of classroom active breaks: Tabata routines, engaging videos, and cognitively engaging activities](three-active-break-types-classroom-strategy.md)
 
 ## Examples
 - **GoNoodle** (https://www.gonoodle.com) — short guided movement and mindfulness videos widely used for K–5 classroom breaks.

@@ -50,3 +50,4 @@ Psychometric meta-analysis of MAT correlations with other ability tests (Table 1
 - [The MAT's largest academic validity is for comprehensive examination scores (ρ = .58), consistent with the test's verbal content](mat-largest-validity-comprehensive-exams.md) — related
 - [The MAT generalizably predicts graduate academic performance, with corrected validities of .39 for graduate GPA, .41 for first-year GPA, and .37 for faculty ratings](mat-predicts-graduate-academic-criteria.md) — related
 - [The Unbroken comprehension test showed construct validity and strong test–retest reliability](unbroken-test-validity-reliability.md) — related
+- [Improvement in language was significantly correlated with improvement in general cognition, verbal analogical thinking, and logical reasoning, but not with non-verbal analogical thinking or sequential thinking](language-gains-correlate-with-thinking-gains.md) — related

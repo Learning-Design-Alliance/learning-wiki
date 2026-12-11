@@ -1,0 +1,51 @@
+---
+type: design
+id: stress-inoculation-three-phase-framework
+title: "Stress inoculation: a three-phase cognitive-behavioral technique for optimizing performance under stress"
+description: Stress inoculation is a multistep, cognitive-behavioral technique the article describes as effective across numerous high-performance domains.
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-11
+sources:
+  - id: aronson-matthew-2022
+    resource: "https://doi.org/10.5811/westjem.2021.10.53892"
+    title: "Aronson Matthew, Henderson Timothy, Dodd Kenneth W., Cirone Michael, Putman Margaret, Salzman David, Lovell Elise O., Williamson Kelly. (2022). Effects of Brief Mental Skills Training on Emergency Medicine Residents' Stress Response During a Simulated Resuscitation: A Prospective Randomized Trial. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.2021.10.53892"
+    author: Aronson Matthew, Henderson Timothy, Dodd Kenneth W., Cirone Michael, Putman Margaret, Salzman David, Lovell Elise O., Williamson Kelly
+---
+
+# Stress inoculation: a three-phase cognitive-behavioral technique for optimizing performance under stress
+
+> **Design** · [All designs](index.md)
+> **Evidence** · no claims cited
+
+## Description
+Stress inoculation is a multistep, cognitive-behavioral technique the article describes as effective across numerous high-performance domains. It proceeds in "three phases": learning about the effects of acute stress on performance; acquiring and rehearsing specific mental skills and coping strategies to optimize performance under stress; and applying these skills to real-world, high-stress environments. The study tested a brief, didactic version of this approach with EM residents.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Learners must first learn about the effects of acute stress on performance, then acquire and rehearse specific mental skills and coping strategies, before applying them in real-world, high-stress environments.
+#### Constraints
+- The article notes that while military, aviation, athletics, and business have adopted mental skills techniques, similar programs have been "notably absent in medical training", and no ACGME recommendations address educating residents about acute stress impacts on performance.
+
+### Target Learners
+- Emergency medicine residents
+- Physicians and trainees in high-stress clinical settings
+
+### Learning Goals
+- Understanding the effects of acute stress on performance
+- Acquiring and applying mental skills and coping strategies to optimize performance under stress
+
+### Claims
+- 
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- Aronson Matthew, Henderson Timothy, Dodd Kenneth W., Cirone Michael, Putman Margaret, Salzman David, Lovell Elise O., Williamson Kelly. (2022). Effects of Brief Mental Skills Training on Emergency Medicine Residents' Stress Response During a Simulated Resuscitation: A Prospective Randomized Trial. Western Journal of Emergency Medicine. https://doi.org/10.5811/westjem.2021.10.53892

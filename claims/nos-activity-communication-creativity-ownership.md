@@ -52,3 +52,4 @@ Author's qualitative report from the single-class application; the conclusion ad
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [Students report the exercise enhanced creative problem-solving (80% agree or strongly agree)](pbl-enhanced-problem-solving-perceptions.md) — related
 - [Staff observed increased student engagement, independence, and communication skills during the AI-supported project](staff-observed-increased-engagement-independence.md) — related
+- [Two non-targeted competencies, creativity and leadership, increased significantly from pre-test to post-test in one group with no comparison group](unexpected-creativity-leadership-gains.md) — related

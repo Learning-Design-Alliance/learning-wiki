@@ -54,3 +54,4 @@ Multilevel modeling on SCARED anxiety, CATS-N/P automatic thoughts, and RSES sel
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
 - [The BCLT program did not significantly improve youth participants' self-esteem compared to controls](bclt-self-esteem-not-significant.md) — related
 - [Effects of PSC programs persist between six months and four years after the intervention ends](psc-program-effects-persist-long-term.md) — related
+- [An IMB-based health education module significantly reduced anxiety scores among boarding-school adolescents compared with standard care](imb-module-reduces-adolescent-anxiety-boarding-schools.md) — related

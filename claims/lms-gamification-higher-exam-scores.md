@@ -49,3 +49,4 @@ Quasi-experiment with 80 graduate students randomly assigned to gamified (n = 44
 - [Gamified activities did not significantly change students' perceived engagement in the online course](gamification-no-engagement-change.md) — related
 - No statistically significant differences among the three sections on mid-term exam, online journal entries, or combined totals — related
 - [Individual reviewed studies reported statistically significant knowledge and skill gains from e-learning interventions compared with controls](elearning-significant-gains-individual-studies.md) — a broader claim this one bears on
+- [Redesigning an ICT course with achievement- and socialization-based gamification yielded moderately higher course performance than the non-gamified version (d = 0.73)](ict-course-gamified-redesign-higher-exam-performance.md) — related

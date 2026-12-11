@@ -56,3 +56,4 @@ Inductive content analysis of the 10 interviews identified drawback themes: slow
 - [Flipped classrooms depend on student participation and home technology access, limiting applicability](flipped-classroom-participation-and-access-barriers.md) — a broader claim this one bears on
 - Technical problems with computers and networks are a downside of e-learning implementation — related
 - [Students reported negative experiences when the flipped classroom lacked adequate infrastructure such as internet connection](flipped-classroom-internet-infrastructure-difficulty.md) — possibly the same claim (merge candidate)
+- [Students found the flipped classroom and DST technique difficult due to non-availability of tech gadgets and limited understanding of technology, and group work proved difficult](dst-flipped-implementation-difficulties.md) — related

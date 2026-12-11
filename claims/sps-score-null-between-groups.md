@@ -52,3 +52,4 @@ In the same quasi-experimental OSCE assessment of 100 Taiwanese nurses, standard
 - [The examiner-rated SDMA scale scores are significantly and positively correlated with SDMA global, SPS, and SPS global scores](sdma-sps-scales-positive-correlations.md) — related
 - [Standardized patients rated the experimental group's post-test OSCE communication performance significantly higher than pre-test on all questions (p < 0.001)](osce-sp-rated-performance-gains.md) — related
 - [Self-rated attitudes towards communication did not change significantly from pre-test to post-test in one group after the SP simulation programme](sp-simulation-no-attitude-improvement.md) — possibly the same claim (merge candidate)
+- [Mean OSCE performance scores did not differ significantly between the simulation video and control groups after the intervention](osce-simulation-video-no-performance-difference.md) — related

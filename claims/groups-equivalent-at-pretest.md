@@ -84,3 +84,4 @@ Mann-Whitney test on questionnaire pretest scores; mean ranks were 42.04 (experi
 - [No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence](no-pretest-tadi-differences-groups.md) — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — a broader claim this one bears on
 - [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
+- [The control and experimental groups were equivalent in academic achievement at pretest](sags-groups-equivalent-pretest.md) — related

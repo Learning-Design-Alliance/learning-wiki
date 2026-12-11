@@ -51,6 +51,7 @@ Participants stressed "ensuring that items on the checklists and the global rati
 - [Design OSCE scenarios that measure examinees' responses to pre-specified emotional cues, using validated frameworks such as VRCoDES](osce-scenarios-emotional-cues-strategy.md)
 - [Combine a validated global rating scale (GOALS) with a specific suture checklist for scored video assessment and individualized feedback](goals-plus-checklist-combined-assessment-strategy.md)
 - [Provide immediate formative feedback from faculty and embedded participants after each OSCE station](immediate-formative-feedback-after-each-osce-station.md)
+- [Evaluate procedural training with a combination of a specific checklist and a Global Rating Scale applied to blinded video assessment](checklist-plus-grs-video-assessment-strategy.md)
 
 ## Examples
 -

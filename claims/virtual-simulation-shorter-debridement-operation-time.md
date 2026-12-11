@@ -54,3 +54,4 @@ Results-section behavioral measure from the debridement animal experiment class:
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related
 - [The feedback group takes significantly longer total operative time than the control group](feedback-group-longer-operative-time.md) — related
+- [Safety engineering students taught with the virtual simulation platform scored significantly higher on the post-test than students taught by traditional teaching](virtual-simulation-platform-higher-post-test-scores.md) — related

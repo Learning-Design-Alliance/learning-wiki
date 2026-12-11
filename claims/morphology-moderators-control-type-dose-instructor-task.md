@@ -57,3 +57,4 @@ Moderator analyses across 172 effect sizes. Against passive controls the effect 
 - [Control-group type (active vs. passive) slightly but significantly moderates n-back training transfer, with passive-control estimates higher](control-group-type-moderates-nback-transfer.md) — related
 - [Active embodied learning has a greater effect than passive embodied learning](embodied-learning-active-vs-passive.md) — related
 - [Moderator analyses show no effects of age, training dose, training type (single vs. dual), or transfer task content on n-back training transfer](no-moderator-effects-nback-training.md) — related
+- [Teachers' mediation skills at the 10th session correlated moderately with children's language improvement, suggesting a dose–response relation](mediation-dose-response-language-gains.md) — related

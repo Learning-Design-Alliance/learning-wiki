@@ -53,3 +53,4 @@ Self-reported confidence in communication skills was a secondary outcome in the 
 - [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related
 - [SOPHIE participants reported significantly greater perceived improvement in their communication skills than controls (4.31 vs 3.83 on a 5-point scale)](sophie-higher-perceived-skill-improvement.md) — related
 - [In a randomized controlled trial, SOPHIE training produced significantly greater pre-post gains in serious illness communication skills than a written reading module, with large effect sizes for the SOPHIE arm](sophie-rct-greater-sic-gains-than-reading-control.md) — related
+- [The module improved medical students' health literacy communication skill confidence more than no treatment (0.35 points per question greater progress margin)](health-literacy-module-skill-gain.md) — related

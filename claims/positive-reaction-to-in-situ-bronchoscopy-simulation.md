@@ -57,3 +57,4 @@ Kirkpatrick level 1 questionnaire completed by the 13 participating nurses and p
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related
 - [Participants report that realism and fidelity in SBTT are important for learning outcome and transfer of learning](sbtt-realism-fidelity-learning-outcome.md) — related
 - [Participants rated the simulation training as highly relevant, with relevance to shortening DNT rated 90% by physicians versus 72% by nurses](participant-reaction-ratings-simulation-stroke-training.md) — related
+- [After exposure, intervention residents rated stress-inoculation training as more relevant and important than control residents did](post-survey-relevance-importance-btsf.md) — related

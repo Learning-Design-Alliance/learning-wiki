@@ -54,3 +54,4 @@ The same Figure 5 results comparison across outcome domains prints HRV d = 1.13 
 - [Heart rate and heart rate variability analysis is the most used physiological stress monitoring tool in surgical educational environments](hr-hrv-most-used-surgical-stress-monitoring.md) — related
 - [In a 16-week three-group study, the AI-personalized intervention group was associated with larger GPA improvements than standardized intervention and control groups](ai-personalized-larger-gpa-improvements.md) — related
 - [The AI-personalized group was associated with larger stress reduction than standardized and control groups (PSS d = 1.42)](ai-personalized-stress-reduction-pss.md) — related
+- [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](hrv-hr-no-difference-btsf-em-residents.md) — related

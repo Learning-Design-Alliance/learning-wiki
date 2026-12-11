@@ -48,3 +48,4 @@ Cohort-level analysis of graduating classes 2009–2014 comparing normalized MCA
 - [MSM students' Step 1 scores exceeded those predicted from their MCAT scores by 22.6 points on average](msm-step1-exceeds-mcat-prediction.md) — related
 - [Five institutions showed above-predicted and three below-predicted institutional USMLE performance relative to a GPA/MCAT regression model](institutions-above-below-predicted-usmle.md) — related
 - [Correlations between individual students' MCAT and Step 1 scores were low (averaging 0.17)](low-mcat-step1-correlation-msm.md) — related
+- [CBM roughly preserves the score distribution but reorders students within the group](cbm-reorders-students-within-group.md) — related

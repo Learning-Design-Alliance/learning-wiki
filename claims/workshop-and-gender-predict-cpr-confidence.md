@@ -79,3 +79,4 @@ Same regression model predicting CPR confidence; gender was entered with female 
 - [Male medical students report higher confidence in anatomy knowledge than female students](male-gender-anatomy-confidence.md) — related
 - [Workshop attendance was predominantly male: 131 male and 34 female attendees, with women 21% of attendance](astrobvi-attendance-gender-21-percent-female.md) — related
 - [Gender, interest in nursing, satisfaction and learning difficulties were associated with metacognition alongside the intervention](demographic-factors-metacognition-nursing.md) — related
+- [Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop](educators-lacked-recent-emonc-training.md) — related

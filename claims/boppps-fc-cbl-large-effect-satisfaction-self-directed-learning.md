@@ -81,3 +81,4 @@ Randomised trial of 38 general-practice residents (19 per group) in one hospital
 - [MPH students reported high overall satisfaction with the FC+CBL format in Introduction to Environmental Health Science](mph-high-satisfaction-fc-cbl-environmental-health.md) — related
 - [Trainees who assessed peer performance during simulation training were more satisfied with the training format than those who did not](peer-assessment-raises-training-satisfaction.md) — related
 - [Trainee nurses in the CRISP flipped-classroom group reported significantly higher self-learning enthusiasm, understanding of teaching content, satisfaction with teaching mode and effectiveness, and interest in learning ECG than the LBL group](crisp-flipped-attitudes-higher.md) — related
+- [Adherence to the flipped classroom pre-reading was 83% (40/48), and non-readers were not excluded](flipped-classroom-adherence-83-percent.md) — related

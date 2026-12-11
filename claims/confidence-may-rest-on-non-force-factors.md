@@ -50,3 +50,4 @@ Author interpretation in the discussion section, not a tested result. The articl
 - [There is substantial variability in students' SMT force–time characteristics, which may have implications for adverse events and patient satisfaction](substantial-variability-smt-force-time-characteristics.md) — related
 - [Time spent practising in the force-sensing table laboratory increased students' confidence but did not translate into higher competence in SMT force–time characteristics](fstt-practice-time-confidence-not-competence.md) — related
 - [The confidence–performance association is not moderated by year of study or time spent in the FSTT laboratory](confidence-performance-association-not-moderated-by-experience.md) — related
+- [Teacher attitude, motivation and coherence are proposed as factors modulating PD intensity](teacher-attitude-motivation-moderate-pd-intensity.md) — related

@@ -51,3 +51,4 @@ Post-course satisfaction questionnaire in the RCT; the article also reports 61.5
 - [Both eLearning and blended MHFA courses produce greater-than-large improvements in mental health first aid knowledge relative to a first aid control, with no significant difference between modes](mhfa-elearning-blended-knowledge-gains.md) — related
 - [Both MHFA delivery modes improve confidence in helping a co-worker with depression or PTSD by medium effect sizes, with no significant difference between modes](mhfa-confidence-improvement.md) — related
 - [eLearning MHFA reduces desire for social distance from people with depression or PTSD relative to control; the blended mode's reduction did not significantly exceed control](mhfa-social-distance-reduction.md) — related
+- [Satisfaction and confidence in using PPE were significantly higher after blended learning](blended-higher-satisfaction-confidence-ppe.md) — related

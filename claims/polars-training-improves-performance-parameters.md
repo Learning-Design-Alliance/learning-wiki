@@ -50,3 +50,4 @@ Randomized controlled trial with 38 medical students; the test group (n = 18) pe
 - [Simulator performance improved significantly from pre-test to post-tests and retention test on all measures except wall collisions](bronchoscopy-simulator-improvement-across-tests.md) — related
 - [After VR training, improvements in number of collisions (p = 0.07) and probe path length were not statistically significant versus untrained controls](vr-training-collision-and-probe-improvements-nonsignificant.md) — related
 - [Participants' welding execution time decreased as the number of trials increased in VR welding training systems](vr-welding-execution-time-decreases-with-trials.md) — related
+- [Applying the trained skills did not increase consultation length, and consultation length decreased significantly when making a referral post-training (g = 1.17)](consultation-length-not-increased-referral-decreased.md) — related

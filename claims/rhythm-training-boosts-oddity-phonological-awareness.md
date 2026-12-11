@@ -52,3 +52,4 @@ Non-parametric longitudinal analysis of children without reading difficulties; T
 - [Stress awareness improved to a greater extent in the rhythm-trained groups in readers with and without difficulties](stress-awareness-improves-with-rhythm-training.md) — related
 - [Post-test mediation analyses indicate word reading is related to rhythm (stress awareness and non-linguistic rhythm) through phonological awareness](rhythm-word-reading-mediated-by-phonological-awareness.md) — related
 - [Word reading improved in all three training groups among children without reading difficulties, with no group-by-time interaction](word-reading-improved-all-training-groups.md) — related
+- [Post-test intergroup differences were significant only in the phonological awareness task (PPA), with a medium effect size](post-ppa-intergroup-difference-medium-effect.md) — related

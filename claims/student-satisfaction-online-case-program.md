@@ -56,3 +56,4 @@ Anonymous voluntary 11-item 5-point Likert survey run by the RCSI Quality Enhanc
 - [Students reported high satisfaction with the practice tool (M = 4.1/5 ease of use), and 76.3% said they would use it again, validated by a 76% voluntary adoption rate](high-satisfaction-voluntary-adoption-practice-tool.md) — related
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related
 - [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related
+- [Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning](students-rated-video-intervention-beneficial.md) — related

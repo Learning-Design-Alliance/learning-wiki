@@ -50,3 +50,4 @@ Cross-sectional comparison of matched pre-instruction PLIC scores across 584 FY,
 - [Beyond-first-year students and first-year physics majors score significantly more expert-like than their comparison groups, supporting concurrent validity](eclass-concurrent-validity-course-level-major.md) — a narrower finding that bears on this claim
 - [PLIC pre-survey scores increase strongly with physics maturity (FY students, BFY students, experts)](plic-pre-survey-scores-rise-with-physics-maturity.md) — possibly the same claim (merge candidate)
 - [Students show a small statistically significant pre-to-post gain on the PLIC in matched samples](plic-small-prepost-gain.md) — related
+- [On the PLIC, only three of 53 comparison items differed across versions, with small effect sizes](plic-three-items-differ-small-effect.md) — related

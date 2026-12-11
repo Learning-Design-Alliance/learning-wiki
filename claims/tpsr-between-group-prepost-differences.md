@@ -73,3 +73,4 @@ Eta-squared effect sizes (eTa) for the same between-group analysis of 257 studen
 - [Selected STEM adolescents report slightly more internalizing and externalizing problems and less prosocial behaviour than unselected peers, with negligible effect sizes (partial η² = .006–.007)](small-behavioural-difficulty-differences-gifted.md) — related
 - [After the waiting-list classes received Quiet Time, their emotional and behavioral difficulties stabilized or improved despite end-of-year exam stress](qt-waiting-list-crossover-stabilization.md) — related
 - [Girls improved intrinsic motivation to experience, autonomy, and all climate-related variables under TPSR, with additional gains in the whole-context group](tpsr-female-students-broader-improvements.md) — related
+- [The program improved autonomy, relatedness and the psychological mediators index, but not competence](active-values-improved-bpn-except-competence.md) — related

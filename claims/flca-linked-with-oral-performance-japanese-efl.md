@@ -88,3 +88,4 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 - [NITARP educators report feeling more comfortable talking with scientists and speaking the language of science because of the experience](nitarp-educators-comfortable-with-scientists.md) — related
 - [Students in three courses reported generally positive reactions to oral exams after initial anxiety](oral-exam-student-feedback-positive.md) — related
 - [The researcher observed reduced speaking anxiety and free expression in the voice-message chat rooms](reduced-anxiety-voice-chat-rooms.md) — related
+- [University EFL students perceived that the Papua app improved oral competences more than other competences and dimensions of learning English](papua-improved-oral-competences-most.md) — related

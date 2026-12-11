@@ -63,6 +63,7 @@ The article recommends a staged approach to simulation training for paediatric s
 - [Adopt practical training scenario simulation teaching in teaching-hospital internships while managing preparation burden via standardized case templates or digital platforms](adopt-scenario-simulation-manage-preparation-burden.md)
 - [Phased co-production and cascade training model for developing and implementing new nursing education content](phased-coproduction-cascade-training-strategy.md)
 - [Adopt simulation-based training in nursing education, particularly high-fidelity simulations, to develop students' essential skills](adopt-simulation-based-training-nursing-education-strategy.md)
+- [Structure the internship with a simple and progressive weekly learning task list of technical operations and teaching hours](progressive-weekly-internship-task-list.md)
 
 ## Examples
 -

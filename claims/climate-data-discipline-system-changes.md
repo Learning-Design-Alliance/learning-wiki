@@ -55,3 +55,4 @@ Cross-case qualitative finding reported in the executive summary and case chapte
 - [Evidence suggests RJ improves school climate, including student connectedness and staff-perceived climate gains](rj-improves-school-climate-evidence-limited.md) — related
 - [Case-study community schools reported classroom practice shifts—including space arrangement, inclusive curricula, and restorative practices—that they attributed to CSI professional learning](lausd-csi-case-study-practice-shifts.md) — related
 - [Strategies not linked to a problem behavior's specific context are associated with increases in the occurrence of that behavior](context-unlinked-strategies-increase-problem-behavior.md) — related
+- [A restorative justice plan in secondary education is associated with a decrease in the frequency and severity of hazing incidents and a change in the school's hazing culture](restorative-justice-plan-decreases-hazing.md) — related

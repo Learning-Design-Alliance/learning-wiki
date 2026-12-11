@@ -73,3 +73,4 @@ In the same study, extrinsic cognitive load was measured with three adapted item
 - [Learning with AI-generated explanations raises self-efficacy expectations compared with textbook materials](ai-explanations-raise-self-efficacy.md) — related
 - [ADA produces directional but non-significant trends toward more positive-activating and less negative-deactivating emotions versus conventional materials](ada-emotions-directional-non-significant.md) — related
 - [Both AI chatbot and tiered support significantly reduce intrinsic and extraneous cognitive load compared with static textbook-style support in ninth-grade physics problem solving](chatbot-tiered-support-reduce-cognitive-load-vs-textbook-physics.md) — related
+- [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](smartphone-exercises-lower-extrinsic-load.md) — related

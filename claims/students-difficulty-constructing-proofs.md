@@ -51,3 +51,4 @@ The review reports Senk's large-scale study asking 1520 high school geometry stu
 - [Students and researchers gave systematically different types of explanatory comments about the visual argument, with students rejecting pictures as proofs](student-visual-argument-norm-comments.md) — related
 - [Students struggle with constructing axiomatic proofs substantially more than with semantic tableaux in the same logic course](axiomatic-proofs-harder-than-semantic-tableaux-homework.md) — a narrower finding that bears on this claim
 - [Proof construction was more difficult than mathematical understanding tasks, with students showing seven recurring proof difficulties](proof-construction-harder-than-understanding.md) — related
+- [A preliminary study of 30 prospective teachers found low mathematical argumentation ability, with 40% able to express some statements but unable to argue](preliminary-study-low-argumentation-30-students.md) — related

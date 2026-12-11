@@ -73,3 +73,4 @@ Anonymous questionnaire based on the California Critical Thinking Disposition In
 - [Case-based learning significantly improves critical thinking dispositions among Chinese nursing students (pooled MD = 26.39 on CTDI-CV)](cbl-improves-ctdi-cv-chinese-nursing.md) — related
 - [S-PBL significantly improved nursing students' critical thinking, while the control group's critical thinking did not change](s-pbl-improves-critical-thinking-nursing.md) — related
 - [Simulation problem-based learning produced significantly greater post-intervention gains in self-confidence, learner satisfaction, and critical thinking than demonstration among nursing students](spbl-greater-gains-than-demonstration-pap-smear.md) — related
+- [Sandwich teaching significantly improved nursing students' total critical thinking disposition, with significant gains in systematization ability and cognitive maturity](sandwich-teaching-improved-critical-thinking-nursing.md) — related

@@ -50,7 +50,8 @@ The article recommends that leaders of learner-driven PD deliberately reduce the
 - [Teachers co-constructed their own shared definition of inquiry in a teacher-driven 1.5-hour conversation with minimal researcher facilitation](../claims/teacher-coconstructed-inquiry-definition.md) [+W]
 
 ## Related Strategies
-- 
+
+- [School administrators foster PLC by sharing value, mission, vision and reducing bureaucratic practice](administrator-shared-vision-less-bureaucracy-plc-strategy.md)
 
 ## Examples
 -

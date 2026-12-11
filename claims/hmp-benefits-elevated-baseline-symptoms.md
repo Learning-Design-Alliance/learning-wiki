@@ -51,3 +51,4 @@ Exploratory (not preregistered) subsample mixed effects models on participants w
 - [The meditation app showed no evidence of elevated adverse events, with lower odds of symptom worsening at post-test](hmp-no-elevated-adverse-events.md) — related
 - [Attrition was significantly higher in the app group than in the wait-list control group](hmp-trial-higher-attrition-treatment-group.md) — related
 - [A five-week P4C intervention lowered anxiety symptoms in elementary students compared to a wait-list control group](p4c-decreased-anxiety-elementary-cluster-trial.md) — related
+- [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related

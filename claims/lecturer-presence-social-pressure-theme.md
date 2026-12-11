@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-11
 sources:
   - id: battista-simone-2023
     resource: "https://doi.org/10.1186/s12909-023-04528-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Synchronous students found the lecturer's presence stimulating and reassuring; asynchronous students missed the familiarity but felt at ease without the social performance of attending in person (theme 'To Be or Not To Be (Present)?'). [→ Battista Simone 2023](#battista-simone-2023)
@@ -57,3 +58,4 @@ Reflexive thematic analysis of the 30 interviews; theme 3. Synchronous students 
 - [Synchronous discussions foster social presence while asynchronous communication supports higher levels of thinking in online courses](synchronous-social-presence-asynchronous-higher-thinking.md) — related
 - [Students are less likely to prefer faculty presence after experiencing a faculty-absent case discussion](preference-for-faculty-declines-after-absence.md) — related
 - [Adding synchronous communication to asynchronous online courses is associated with greater social presence and, in some contexts, improved learning outcomes](synchronous-communication-social-presence-online.md) — related
+- [Qualitative interviews identified five themes in learners' workshop experiences: relevance, familiar environment, synchronous interaction, ease of access, and flexibility](five-themes-ot-workshop-learning-experiences.md) — related

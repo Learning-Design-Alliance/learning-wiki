@@ -50,3 +50,4 @@ Multivariate generalized estimating equations (N = 600) modelling each exam type
 - [TMGs trained under the revised curriculum scored significantly higher than initial-curriculum peers on clinical case scenarios and physical exam 10 months post-graduation, but not on the knowledge test](revised-curriculum-higher-cases-physical-exam-followup.md) — related
 - [Workplace characteristics, including availability of TB smear microscopy and referral-hospital placement, were associated with higher clinical case and physical exam scores](workplace-factors-associated-with-scores.md) — related
 - [Training institute (HTI) significantly influenced clinical case and physical exam scores at follow-up](hti-influences-assessment-scores.md) — related
+- [The intervention effect on all three competence aspects was carried by the group-by-time interaction, not by baseline group differences](health-literacy-gee-interaction-effect.md) — related

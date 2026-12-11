@@ -66,7 +66,7 @@ Renkl and Atkinson argue that instructional design should not stop at example st
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do novices learn more from studying worked examples than from solving the same problems unaided?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **21 distinct studies** (8 causal, 5 review, 3 theoretical, 3 qualitative, 2 quant-synthesis), `q1`–`q4`, 4 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do novices learn more from studying worked examples than from solving the same problems unaided?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **21 distinct studies** (8 causal, 5 review, 3 theoretical, 3 qualitative, 2 quant-synthesis), `q1`–`q4`, 5 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -86,7 +86,7 @@ Renkl and Atkinson argue that instructional design should not stop at example st
 | [Dawit T. Tiruneh 2014](https://doi.org/10.5539/hes.v4n1p1) | q2 · review · r3 | i? | [Direct CT instruction combined with modeling, coaching, and discussion yields more consist](direct-ct-instruction-outperforms-implicit-strategies.md) (supports) |
 | [Benjamin Lira 2025](https://doi.org/10.48550/arxiv.2502.02880) | q4 · causal · r3 | i0 | [Merely viewing an AI-generated writing example improved writing skill as much as actively ](viewing-ai-example-as-effective-as-ai-practice.md) (supports) |
 | [Sinha & Kapur 2021](https://doi.org/10.3102/00346543211019105) | q4 · quant-synthesis · r? | i1 · small effect, g=0.36 | [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) (qualifies) |
-| [Kapur 2014](https://doi.org/10.1111/cogs.12107) | q3 · causal · r? | i? | [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) (qualifies) |
+| [Kapur 2014](https://doi.org/10.1111/cogs.12107) | q3 · causal · r2 | i3 · large effect, d=2.00 and 2.25 conceptual, 1.52 and 1.29 transfer | [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) (qualifies) |
 | Mario Brcic 2026 | q2 · theoretical · r2 | i1 | [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) (qualifies) |
 | [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q3 · theoretical · r3 | i? | [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) (qualifies) |
 | [Klahr & Nigam 2004](https://doi.org/10.1111/j.0956-7976.2004.00737.x) | q3 · causal · r? | i? | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |

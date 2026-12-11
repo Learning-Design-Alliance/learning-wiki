@@ -51,3 +51,4 @@ ANCOVA of grade 10 expository-text comprehension (73 students, 4 with dyslexia, 
 - [Combined strategy instruction under inclusion is effective for narrative texts but not for expository texts](narrative-effective-expository-not.md) — a broader claim this one bears on
 - [No gender differences in reading comprehension appeared in any grade level under inclusive combined strategy instruction](no-gender-differences-all-grades.md) — related
 - [No statistically significant gender difference or gender-by-method interaction in postponed achievement](no-gender-difference-postponed-achievement-modules-study.md) — related
+- [Type of school affected CCI-21 and GC scores, with private-paid and public-free schools differing significantly on CCI-21 post-test](school-type-effect-competency-scores.md) — related

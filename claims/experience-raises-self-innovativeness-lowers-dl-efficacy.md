@@ -71,3 +71,4 @@ One-way MANCOVA comparing teachers with less than 10 years vs 10 or more years o
 - [Teachers rated fostering student engagement as the most difficult DL teaching practice, below class management and teaching strategies](student-engagement-hardest-dl-practice.md) — related
 - [Teacher experience and STEM major predict content knowledge but not implementation of the intervention](teacher-characteristics-predict-knowledge-not-implementation.md) — related
 - [Class mean difference scores on MRQ dimensions indicated no significant difference based on years of teaching experience.](no-experience-difference-mrq.md) — related
+- [Active learning and collaboration scores were higher among more work-experienced students, while diverse ways of learning and high expectations were not significantly affected](active-learning-collaboration-higher-experienced-nurses.md) — related

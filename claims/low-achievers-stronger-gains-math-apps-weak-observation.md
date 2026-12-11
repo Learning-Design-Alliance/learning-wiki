@@ -55,3 +55,4 @@ Post-hoc subgroup observation from the RCT, not a randomized subgroup comparison
 - [Children using an interactive maths app make significantly greater mathematics gains than peers using a non-maths app or standard teacher-led practice](maths-app-greater-math-gains-than-placebo-and-control.md) — related
 - [Both study arms showed large learning gains of about 30% above pretest scores from using the LIFE app](large-learning-gain-both-arms-life-app.md) — related
 - [Children in both trial arms improved their arithmetic fluency significantly, with the support arm improving to a greater extent](safmeds-both-arms-fluency-improvement.md) — related
+- [Training with four digital learning app games improved preschoolers' mathematical competence gains compared to a control group](app-training-improves-tema3-gains-preschoolers.md) — related

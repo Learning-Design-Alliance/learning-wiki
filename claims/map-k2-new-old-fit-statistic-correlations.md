@@ -52,3 +52,4 @@ Pearson correlation coefficients between new and old fit statistics (Table 2.1) 
 - [Mathematics items showed more variation in fit statistics than Reading items, and outfit statistics varied more than infit statistics](math-outfit-more-variable-than-reading-infit.md) — related
 - [Point measure correlations were unchanged by the difficulty adjustment because the new person ability estimates are linear transformations of the old ones](map-k2-point-measure-correlations-unchanged.md) — related
 - [Adjusting MAP Growth K–2 item difficulties improved item fit, with old infit and outfit statistics more scattered than new ones in both samples](rit-adjustment-improves-k2-item-fit.md) — related
+- [The vector representation and critical thinking essay test fits the PCM, with INFIT MNSQ 0.83-1.20, item difficulty from -2 to +2, and reliability coefficients of 0.64 and 0.46](benthik-vector-critical-thinking-test-fit-pcm.md) — related

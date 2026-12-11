@@ -50,3 +50,4 @@ GEE analysis of pre- and post-intervention SECC scores in a quasi-experimental s
 - [A flipped classroom approach produces greater pre-to-post gains than traditional teaching in overall self-directed learning readiness, including the active learning subscale](flipped-classroom-self-directed-learning-readiness-gain.md) — related
 - [Students in the flipped classroom adult-health nursing course report high satisfaction approaching agreement at semester end](flipped-classroom-high-satisfaction-nursing-students.md) — related
 - [The self-awareness metacognition subscale improved more in the traditionally taught control group than in the flipped classroom group](self-awareness-gain-greater-in-control-group.md) — related
+- [Blended teaching raised overall nursing core competence (CINS) relative to usual teaching](blended-teaching-raises-cins-core-competence.md) — related

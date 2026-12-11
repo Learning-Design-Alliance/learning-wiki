@@ -63,3 +63,4 @@ Paired-samples t test within the experimental group (n=36) comparing pre- and po
 - Ten weeks of MMB instruction for L2 listening comprehension produces a statistically significant difference between pre- and post-test in primary schools, per the study's main hypothesis — related
 - [The experimental group's total score increased 510 points (32.58%) under CIRC versus 225 points (16.69%) for the control group](circ-larger-score-gain-than-classical-method.md) — related
 - [Experimental-group students' mean knowledge scores rose from 54.78 to 81.69 after using the interactive e-book](ebook-within-group-gain-26-91.md) — related
+- [Assisted active learning develops better comprehension than regular instruction, measured by score and concentration factor changes](active-learning-better-comprehension-concentration-factor.md) — related

@@ -75,3 +75,4 @@ The same basic model included FG, URM, and their interactions with the UVI. The 
 - [CUREs improve learning, motivation, and retention, and are particularly beneficial for under-represented minorities (reported from prior literature)](cures-improve-motivation-retention-urms.md) — reports the opposite
 - [FG-URM students became particularly engaged with utility-value writing, and essay length partially mediated the intervention's effect on their course grades](uv-essay-engagement-mediates-fg-urm-grade-benefit.md) — related
 - [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) — related
+- [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](utility-value-essay-intervention-no-additional-effect.md) — related

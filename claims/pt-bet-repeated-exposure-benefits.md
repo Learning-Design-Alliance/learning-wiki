@@ -68,3 +68,5 @@ Subgroup analysis of paired individual changes between T1 and T2. Students with 
 - [PT-BET increased students' intention to prepare for future exams in peer groups.](pt-bet-increased-peer-group-intention.md) — related
 - [PT-BET is associated with reduced perceived exam stress among participating medical students.](pt-bet-reduced-exam-stress.md) — related
 - [Tutors observed considerable improvement in the quality of students' oral exam presentations after the second training round.](pt-bet-tutor-rated-improvement.md) — related
+- [Perceived stress decreased significantly in all groups during the first intervention phase and increased again in all groups during the shared multimodal intervention phase](stress-decreased-then-increased-across-groups.md) — related
+- [Self-reported simulation stress was lower on the second simulation day, suggesting desensitization with repeated exposure](stress-decreases-second-simulation.md) — related

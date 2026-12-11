@@ -67,3 +67,4 @@ ANOVA of resistance scores by the course in which the teacher teaches found "res
 - [Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders](educational-background-limited-ai-perception-effect.md) — related
 - [Higher formal education was not associated with better nutritional knowledge; Bachelor's degree holders scored significantly worse than university‐diploma holders](education-not-linked-to-nutrition-knowledge.md) — related
 - [Nurses with master's or doctoral degrees scored significantly lower in infectious disease emergency response competence than nurses with diploma or associate degrees](higher-degree-lower-competence.md) — related
+- [No overall differences between primary and secondary/baccalaureate teachers, though secondary teachers valued the student-centred model more highly](stage-differences-model-s-secondary-higher.md) — related

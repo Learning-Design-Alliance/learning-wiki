@@ -50,3 +50,4 @@ Random effects meta-analysis of five RCTs evaluating self-efficacy, using only p
 - [VR medical education does not significantly improve knowledge overall (g = 0.29, ns)](vr-education-knowledge-not-significant.md) — related
 - [IVR simulation significantly improves nursing students' self-efficacy but not satisfaction or confidence](ivr-improves-self-efficacy-not-satisfaction-confidence.md) — reports the opposite
 - [IVR simulation does not significantly improve nursing students' skill performance](ivr-no-significant-skill-performance-effect.md) — related
+- [No significant difference between the hands-on and simulation-only groups in LMS Effort or Self-Efficacy](no-lms-difference-effort-self-efficacy.md) — related

@@ -50,3 +50,4 @@ Comparative analysis across 11 regulatory documents found a discernible tension:
 - [US AI regulation shifted dramatically in early 2025: the AI Bill of Rights and Executive Order 14110 were revoked and replaced by a deregulation-focused executive order](us-ai-policy-shift-deregulation-2025.md) — related
 - [The EU and China have adopted the most comprehensive AI regulations, each covering four of the five OECD classification dimensions](eu-china-most-comprehensive-ai-regulations-oecd.md) — related
 - [The EU AI Act's ban on emotion recognition in education restricts an area of potential application for learning analytics](eu-emotion-recognition-ban-limits-la-applications.md) — a narrower finding that bears on this claim
+- [The authors caution that results of virtual versus face-to-face grammar instruction may differ across countries because each country has its own educational policy](grammar-outcomes-context-dependent.md) — related

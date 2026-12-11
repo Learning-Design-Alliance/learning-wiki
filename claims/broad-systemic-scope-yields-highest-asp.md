@@ -76,3 +76,5 @@ Authors' interpretive conclusion (type e) drawn from the activity coding, explic
 - [Contextually sensitive programs combining structural change with community participation have improved educational and well-being outcomes](contextual-structural-community-programs-improved-outcomes.md) — related
 - [The article claims the ownership principle immediately generates rich school structures and selection criteria for new elements](ownership-principle-generates-structures.md) — related
 - [Whole-school approaches with organizational elements improve reading outcomes; those without do not](whole-school-organizational-elements-reading.md) — related
+- [Restorative group conferencing in secondary education eases tensions and prevents expulsion, but formal conferencing showed no effect on happiness or school engagement](conferencing-eases-tensions-null-wellbeing.md) — related
+- [A restorative justice plan in secondary education is associated with a decrease in the frequency and severity of hazing incidents and a change in the school's hazing culture](restorative-justice-plan-decreases-hazing.md) — related

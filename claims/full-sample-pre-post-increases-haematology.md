@@ -56,3 +56,4 @@ In the quasi-experiment's full-sample analysis, pre-to-post change scores were t
 - [Students’ prompt self-efficacy increased significantly after the scaffolded GenAI course (t = 3.729, p < .001)](prompt-self-efficacy-significant-increase.md) — related
 - [A retracted study examined the effectiveness of using a flipped classroom strategy on academic achievement and self-efficacy among education students of Princess Nourah bint Abdulrahman University](retracted-flipped-classroom-achievement-self-efficacy-study.md) — related
 - [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](mbfl-no-change-se-srl.md) — related
+- [Nursing students' self-efficacy scores for urinary catheterization rose from pre-test to post-test after a flipped classroom intervention, in one single-group pre-post study with no comparison group](fc-increases-catheterization-self-efficacy.md) — related

@@ -51,3 +51,4 @@ Linear mixed model with critical-thinking disposition as dependent variable, tim
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related
 - [Modified team-based learning in a flipped classroom increases nursing students' team approach scores across a course, particularly after the second and third cases](mtbl-flipped-increases-team-approach-nursing.md) — related
+- [A flipped classroom intervention increases nursing students' knowledge of urinary catheterization from pre-test to post-test](fc-increases-catheterization-knowledge.md) — related

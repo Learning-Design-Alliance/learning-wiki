@@ -48,3 +48,4 @@ Authors' discussion of the pilot RCT's feasibility, in which 57 trainees were ra
 - [Eye-tracking-based VR feedback with simulated ED interruptions was feasible to implement in a pilot trial](eye-tracking-vr-feedback-feasibility-pilot.md) — related
 - [The e-learning intervention was feasible and acceptable to Japanese overseas workers, with most completers reporting behaviour change and positive evaluations](oral-health-elearning-feasible-acceptable-overseas-workers.md) — related
 - [The authors report the feasibility and potential of a remotely available educational website on laser interferometry for heat transfer experiments](remote-interferometry-website-feasibility.md) — related
+- [A fully remote RCT language intervention recruited a socioeconomically diverse sample comparable to pre-pandemic in-person studies that relied on in-school recruitment](remote-rct-ses-diverse-sample-comparable-in-lab.md) — related

@@ -51,3 +51,4 @@ The authors report as a stated limitation of the pilot that "COVID-19 restrictio
 - [Observed COVID-19 achievement declines were more substantial than declines during other recent disruptions such as natural disasters](covid-declines-exceed-natural-disaster-declines.md) — related
 - [Instructors widely relaxed deadlines and adjusted grading to accommodate pandemic circumstances, while balancing compassion with academic rigor](instructors-flexible-deadlines-grading-covid.md) — related
 - [In a DGE limit-definition activity sequence, most students completed introduction and main activities but only one group (5.3%) completed the closure activity](dge-limit-activity-participation-pattern.md) — related
+- [The COVID-19 pandemic was the main barrier to implementing intervention content in general practices](covid-pandemic-main-barrier-implementation.md) — related

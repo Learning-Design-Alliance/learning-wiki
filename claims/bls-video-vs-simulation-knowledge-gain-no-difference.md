@@ -53,3 +53,4 @@ Mann–Whitney U comparison of knowledge gain between the video and simulation g
 - [Observer tool use improved theoretical knowledge scores on an end-of-day MCQ](observer-tool-improves-cpr-knowledge-mcq.md) — related
 - [BLS and ALS knowledge scores rose significantly from pre-test to post-test after KSS training in one uncontrolled pre-post study, with BLS rising 15 points](kss-training-improves-bls-als-scores.md) — related
 - [Theoretical knowledge (MCQ) showed no statistical difference between students of trained and untrained teachers](mcq-no-difference-trained-untrained.md) — related
+- [Post-training knowledge improvement was larger in the video-enhanced group (median 1.0 vs 0.5 points) but not statistically significant](video-training-knowledge-gain-not-significant.md) — related

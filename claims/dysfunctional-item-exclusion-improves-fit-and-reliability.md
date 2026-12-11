@@ -52,3 +52,4 @@ Rasch re-analysis after removing the dysfunctional items identified in the respo
 - [Fit parameters and local independence assumptions were satisfied in both scoring conditions](rasch-fit-parameters-optimal-both-conditions.md) — related
 - [Formula scoring produces around three times more dysfunctional items than number-right scoring](formula-scoring-more-dysfunctional-items.md) — related
 - [Number-right scoring yields higher person reliability coefficients than formula scoring in Rasch analysis of progress-test MCQs](number-right-higher-person-reliability-rasch.md) — related
+- [The vector representation and critical thinking essay test fits the PCM, with INFIT MNSQ 0.83-1.20, item difficulty from -2 to +2, and reliability coefficients of 0.64 and 0.46](benthik-vector-critical-thinking-test-fit-pcm.md) — related

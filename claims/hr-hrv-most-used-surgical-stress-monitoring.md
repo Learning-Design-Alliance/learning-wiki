@@ -58,3 +58,4 @@ Systematic review synthesis of 61 included articles retrieved from Web of Scienc
 - [Physiotherapy students show significant differences in time-domain HRV across OSCE scenarios, indicating a large anticipatory stress response maintained during the entire evaluation](osce-anticipatory-stress-response-physiotherapy-hrv.md) — a narrower finding that bears on this claim
 - [Most students raised their HRV during biofeedback-assisted mindfulness sessions, with immediate on-screen feedback of physiological change](students-raised-hrv-during-biofeedback-sessions.md) — related
 - [The AI-personalized group was associated with larger HRV improvement than standardized and control groups (HRV d = 1.13)](ai-personalized-hrv-improvement.md) — related
+- [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](hrv-hr-no-difference-btsf-em-residents.md) — related

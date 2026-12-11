@@ -56,3 +56,4 @@ Within-group t-tests (Table 2) on 43 physicians per group: attitudes rose from 3
 - [Neither attitudes nor practice differences between the smartphone-application and conventional CME groups were statistically significant.](smartphone-not-superior-attitudes-practice.md) — related
 - [The smartphone application group's knowledge improvement did not differ significantly from the conventional CME group's (difference 0.84, 95% CI −0.35 to 2.02).](smartphone-not-superior-knowledge.md) — related
 - [Both role playing and lecture significantly increased nursing students' knowledge and attitude within their own groups](both-methods-increase-triage-knowledge-attitude-within-group.md) — related
+- [The intervention effect on all three competence aspects was carried by the group-by-time interaction, not by baseline group differences](health-literacy-gee-interaction-effect.md) — related

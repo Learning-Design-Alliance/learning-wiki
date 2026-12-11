@@ -46,6 +46,7 @@ The article recommends that "mental state theories and mental state talk should 
 ## Related Strategies
 
 - [Use stories, conversations, and role play with mental state terms such as guess, feel, know, think, believe, and plan to foster young children's ToM](embed-mental-state-terms-in-preschool-activities.md)
+- [Include block play skills and theories in preservice and inservice early childhood teacher education](block-play-teacher-training-strategy.md)
 
 ## Examples
 -

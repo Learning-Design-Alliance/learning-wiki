@@ -56,6 +56,7 @@ The authors recommend that VR simulation "could complement legacy mannequin simu
 - [Implement E-learning in pharmacology as a blended complement to didactic teaching, attending to self-directed learning dimensions, IT access and user support](blended-elearning-complement-didactic-pharmacology.md)
 - [Add an online computer-based ACLS simulator as a supplement to high-fidelity mannequin-based ACLS training](online-simulator-supplement-to-hfmb-acls-training.md)
 - [Position ExR-HMD training as a complement to traditional surgical teaching rather than a replacement](exr-complement-not-replacement.md)
+- [Use replayable virtual simulation with integrated feedback as independent repetition and a distance-learning alternative](replayable-virtual-simulation-repetition-strategy.md)
 
 ## Examples
 -

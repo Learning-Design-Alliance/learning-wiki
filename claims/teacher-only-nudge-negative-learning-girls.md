@@ -49,3 +49,4 @@ Subgroup analysis by child sex in the school-randomized trial (2246 observations
 - [Parents-only SMS/audio nudges produced statistically non-significant learning gains of d = 0.081 in rural Cote d'Ivoire](ivorian-parents-only-nudge-nonsignificant-learning-gains.md) — related
 - [Parents-only nudges marginally significantly increased child-reported child labor (d = 0.113), contrary to intervention goals](parents-only-nudge-increased-child-labor.md) — related
 - [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related
+- [No evidence of a heterogeneous nudge effect on application rates by target student status or gender](no-heterogeneity-text-nudge-gender-target-status.md) — related

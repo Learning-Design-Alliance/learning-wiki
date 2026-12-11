@@ -55,3 +55,4 @@ In the same randomized controlled trial, the State Anxiety Inventory was adminis
 - [Personalized video feedback does not produce a significant difference in BCLS knowledge scores compared with in-person feedback alone](pvf-no-significant-bcls-knowledge-difference.md) — related
 - [First-year nursing students report higher satisfaction with traditional skill demonstration than with video-assisted teaching](demonstration-higher-satisfaction-than-video.md) — related
 - [Interactive educational video is as effective as traditional demonstration for nursing students' skill competency in oral medication administration](interactive-video-as-effective-as-demonstration-skill.md) — related
+- [Mobile video online learning reduced nursing staff's PPE-related learning anxiety more than lecture-based teaching (d = 0.60)](mvola-reduces-ppe-learning-anxiety.md) — related

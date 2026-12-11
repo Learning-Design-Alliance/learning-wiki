@@ -51,3 +51,4 @@ Primary endpoint assessment: seven days after training, all students took a simu
 - [High-fidelity simulation training produced larger immediate MCQ knowledge gains than interactive video-case training for acute asthma management in final-year medical students](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
 - [Prior exposure to simulation training improves checklist completion in a subsequent asthma exacerbation simulation for novice medical students](prior-sbt-exposure-improves-checklist-completion.md) — related
 - [Nursing student groups whose education included vSim showed larger knowledge gains than the HFS-only group in pediatric asthma care](vsim-groups-larger-knowledge-gains-than-hfs-only-asthma.md) — related
+- [No significant performance differences between the asthma and COPD scenarios, and no within-scenario change across the two encounters](asthma-copd-scenario-null-differences.md) — related

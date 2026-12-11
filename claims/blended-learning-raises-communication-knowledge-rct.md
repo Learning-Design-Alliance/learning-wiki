@@ -65,3 +65,4 @@ Randomized controlled trial of 164 second-year medical students, gender-matched 
 - [Blended learning with online discussion seminars yields higher posttest scores in dermatology than face-to-face teaching alone for second-year medical students](blended-elearning-higher-posttest-dermatology.md) — related
 - [Within-group knowledge, confidence, and skills improve significantly after the blended training in each group when it receives the intervention](within-group-pivc-gains-after-training.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](blended-beats-elearning-knowledge-records-module.md) — related
+- [The module improved medical students' health literacy communication skill confidence more than no treatment (0.35 points per question greater progress margin)](health-literacy-module-skill-gain.md) — related

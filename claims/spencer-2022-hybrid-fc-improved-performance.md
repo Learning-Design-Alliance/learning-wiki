@@ -9,6 +9,7 @@ generated:
   at: 2026-10-29
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-11
 sources:
   - id: yan-shen-2025
     resource: "https://doi.org/10.1007/s11423-025-10485-y"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In Spencer et al.'s (2022) college calculus course, student learning performances and perceptions in the FC format improved significantly from the traditional lecture format. [→ Yan Shen 2025](#yan-shen-2025)
@@ -71,3 +72,4 @@ Review's account of Spencer et al.'s (2022) blended/hybrid FC implementation in 
 - [Students found the flipped classroom approach more motivating because it allowed greater differentiation of instruction](flipped-classroom-motivating-differentiation.md) — related
 - [Blended discovery learning with a digital classroom produced significantly higher cognitive learning outcomes than face-to-face discovery learning in grade-12 biotechnology](blended-discovery-digital-class-higher-learning-outcomes.md) — related
 - [The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-achievement-shs.md) — a narrower finding that bears on this claim
+- [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](dst-flipped-classroom-improved-physics-achievement.md) — related

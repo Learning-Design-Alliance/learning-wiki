@@ -49,6 +49,7 @@ The article recommends that the NPHS start web-based distance education in an as
 - [Implement PBL through e-learning with asynchronous preparation, synchronous discussion, and monitored group work](pbl-elearning-async-sync-implementation-strategy.md)
 - [For online lectures, decide between synchronous streaming and asynchronous delivery, and always post recordings for equity](online-lecture-synchronous-asynchronous-recordings-equity.md)
 - [Virtual Flipped Classroom](virtual_flipped_classroom.md)
+- [Add synchronous in-person-like interactions to web-based continuing education](add-synchronous-interaction-web-based-continuing-education.md)
 
 ## Examples
 -

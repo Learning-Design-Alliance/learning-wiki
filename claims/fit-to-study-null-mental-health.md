@@ -54,3 +54,4 @@ ITT analysis of the cluster RCT using the Strength and Difficulties Questionnair
 - [A 6-month school-based leadership training and service learning programme did not significantly improve overall self-esteem or self-efficacy among secondary school adolescents](leadership-training-programme-no-overall-self-esteem-self-efficacy-gain.md) — related
 - [The intervention did not significantly reduce anxiety symptoms, negative automatic thoughts, or improve self-esteem immediately or at 6 months](doremifa-no-anxiety-negative-thoughts-self-esteem-effect.md) — related
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
+- [No change in self-esteem for intervention versus control groups](curriculum-embedded-interventions-no-self-esteem-change.md) — related

@@ -49,3 +49,6 @@ ANCOVA of the one-year experiment comparing the combined Eduball groups against 
 - [A five-month BRAINballs PE program produced significantly better locomotor and object control skills than traditional PE in seven-year-old Vietnamese pupils](brainballs-improve-gross-motor-skills-ancova.md) — related
 - [Minor subscale differences favour the classroom-teacher-led Eduball group in sliding and catching](eduball-subscale-differences-sliding-catching.md) — related
 - [Within all Eduball groups, cognitive-skill effect sizes over the year were huge or very large and locomotor effect sizes very large or large](eduball-within-group-effect-sizes-large.md) — related
+- [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — reports the opposite
+- [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related
+- [Object control skills worsened in the non-Eduball control group while remaining stable in the Eduball group](object-control-worsened-non-eduball-group.md) — related

@@ -54,3 +54,4 @@ Motor tests (countermovement jump, 15m straight sprint, modified agility T-test)
 - [Differential learning training produces greater skill development than traditional training in Illinois agility, creative speed and ball-dribbling performance in young football players](differential-learning-beats-traditional-training-ill-cst-dt.md) — related
 - [Vertical jump improved after SSV training but without significant differences between groups](ssv-cmj-no-group-difference.md) — related
 - [Post-test between-group comparisons showed significant differences for the experimental group in weekend afterschool physical activity, sedentary time and speed–agility](post-test-group-differences-apa-sedentary-speed-agility.md) — related
+- [Twelve weeks of pom cheerleading training improves preschool children's speed and agility more than routine exercise](pom-cheerleading-improves-speed-agility-preschool.md) — related

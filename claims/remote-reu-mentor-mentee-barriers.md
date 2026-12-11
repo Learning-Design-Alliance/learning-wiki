@@ -52,3 +52,5 @@ Interview analysis of mentor-mentee pairs in the remote REU study; the authors r
 - [Remote REU mentees had a hard time accessing the right technologies while working from home](remote-reu-technology-access-challenges.md) — related
 - [REU mentors' expectations for students varied widely, from appropriately scoped projects to tasks mismatched with students' skill levels](reu-mentor-expectations-varied.md) — related
 - [Students new to research did not know how to approach their REU mentors with questions or needs, hindered by the mentor–mentee power dynamic](reu-students-unsure-approaching-mentors.md) — related
+- [Mentee barriers to mentored clinical practice: defensive attitude, lack of pre-requisite knowledge, routine working, people-pleasing, and fear of exposure](mentee-barriers-defensiveness-fear-mcp.md) — related
+- [Mentor barriers to mentored clinical practice: overloading or overly directive feedback, differing emphases across mentors, and lack of relationship with the mentee](mentor-barriers-overload-directive-feedback-mcp.md) — related

@@ -51,6 +51,7 @@ The authors recommend that IPV communication training should not remain a one-of
 - [Prioritize regular, context-specific communication training with conversation guides and available technologies to embed GoPC conversations in practice](regular-context-specific-gopc-training-embedding.md)
 - [Layered professional development for curriculum implementation (webinars, workshops, coaching)](stemscopes-layered-professional-development.md)
 - [Implement structured cognitive tools such as PEST repeatedly across training using a spiral curriculum with spaced repetition and successive deepening](spiral-curriculum-repeated-pest-implementation.md)
+- [Implement wellbeing-supporting curriculum change at programme level rather than single-module level](programme-level-wellbeing-change-strategy.md)
 
 ## Examples
 -

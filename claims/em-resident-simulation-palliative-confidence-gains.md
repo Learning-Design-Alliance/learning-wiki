@@ -52,3 +52,4 @@ Paired anonymous pre/post surveys of 40 EM residents (95% of 42) at a single aca
 - [Simulation-based learning at the start of a psychiatric rotation increases house officers' self-reported confidence in managing a medical emergency in a psychiatric hospital](simulation-training-increases-house-officer-confidence-psychiatric-emergencies.md) — a broader claim this one bears on
 - [Simulation training in VR or HFS significantly improves medical interns' self-reported confidence in managing oxygen desaturation](vr-hfs-desaturation-confidence-gain.md) — a broader claim this one bears on
 - [Online palliative care training significantly increased primary care physicians' confidence in symptom management compared with control](online-pc-training-confidence-symptom-management.md) — related
+- [After exposure, intervention residents rated stress-inoculation training as more relevant and important than control residents did](post-survey-relevance-importance-btsf.md) — related

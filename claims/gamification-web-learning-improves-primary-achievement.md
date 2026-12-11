@@ -51,3 +51,4 @@ Quasi-experiment with 60 primary students (30 experimental, 30 control) learning
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
 - [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — related
 - [Gamification effects do not differ significantly between participation-level and test-score outcomes](gamification-effect-similar-across-outcome-measures.md) — related
+- [Gamification improved academic achievement in the Spanish language more than directive teaching, with a large effect size](gamification-improves-spanish-academic-achievement-znts.md) — related

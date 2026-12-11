@@ -47,3 +47,4 @@ Authors' interpretation of the delayed post-test in the Vietnam experiment: skil
 ## Related Claims
 - [Both BRAINballs and traditional PE groups significantly improved locomotor and object control skills over one school year](both-groups-improved-gross-motor-skills-year.md) — related
 - [A five-month BRAINballs PE program produced significantly better locomotor and object control skills than traditional PE in seven-year-old Vietnamese pupils](brainballs-improve-gross-motor-skills-ancova.md) — related
+- [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — related

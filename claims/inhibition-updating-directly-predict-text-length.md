@@ -55,3 +55,4 @@ Hierarchical regression on 102 fourth graders' written narratives; EF entered la
 - [Sixth-grade syntactic complexity of narrative writing is predicted by fourth-grade oral grammar, inhibition, and planning in addition to initial syntactic complexity](oral-grammar-inhibition-planning-predict-later-syntactic-complexity.md) — related
 - [Working memory is a foundational cognitive skill for language and transcription skills, but its relation to writing is primarily mediated by other component skills](working-memory-foundational-but-mediated-in-writing.md) — reports the opposite
 - [Text length explains additional variance in expert text quality ratings beyond English language proficiency](text-length-incremental-variance-beyond-proficiency.md) — related
+- [Working memory updating is positively related to text comprehension in seventh graders](working-memory-updating-positively-related-comprehension.md) — related

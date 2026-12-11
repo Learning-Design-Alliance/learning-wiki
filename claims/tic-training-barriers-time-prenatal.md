@@ -54,3 +54,4 @@ Thematic analysis of interviews with 23 prenatal clinicians found that "a key ch
 - [Stakeholders identified an educational-support gap: LEDs stabilise the workforce but receive less structured teaching than HEE trainees, with lack of protected time a key barrier](led-education-support-gap-protected-time.md) — related
 - [Clinical educators lacked specific training in teaching telehealth competencies and relied on assumed workplace knowledge](educator-lack-telehealth-training-simulation.md) — related
 - [Competing organisational priorities, timing conflicts and intervention design features were the main barriers to staff participation in the training](impetus-d-barriers-staff-participation-cfir.md) — possibly the same claim (merge candidate)
+- [Staff interviews identified preference for face-to-face training and lack of protected time during work hours as barriers to uptake of the online modules](barriers-protected-time-face-to-face-preference.md) — related

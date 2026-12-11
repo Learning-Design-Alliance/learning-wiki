@@ -47,3 +47,4 @@ Comparison of the same 2015 cohort's written responses on a mid-semester pretest
 ## Related Claims
 - [On the magnetization question, the vast majority of students used only super-atomic resources and reached saturation, while the two students using sub-atomic resources incorrectly concluded breakdown](b-field-super-atomic-saturation.md) — related
 - [Upper-division E&M students who activate sub-atomic resources about internal atomic structure when explaining polarization are very likely to reach dielectric breakdown](sub-atomic-resources-predict-breakdown.md) — related
+- [The third cluster differentiates a digital-resources sub-group from an other-teaching-resources sub-group](third-cluster-digital-vs-traditional-subgroups.md) — related

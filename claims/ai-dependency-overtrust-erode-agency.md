@@ -73,3 +73,4 @@ The review reports, citing [3], that explicitly teaching students about the stat
 - [Learning Quality & Cognitive Dependency discourse is heavily faculty-driven (Fac% 82.3), concentrated in K-12 and professor communities](cognitive-dependency-discourse-faculty-driven.md) — related
 - [Faculty members and students anticipate AI will transform education and professions, sharing concerns that excessive dependence could weaken cognitive skills](long-term-ai-transformation-cognitive-skill-weakening-concerns.md) — related
 - [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — possibly the same claim (merge candidate)
+- [Restorative conversations empower students to solve their own problems constructively and provide a safe place for communication](restorative-conversations-empower-problem-solving.md) — related

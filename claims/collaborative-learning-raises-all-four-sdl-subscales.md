@@ -54,3 +54,4 @@ Subscale analysis of the Self-Directed Learning Skills Scale in the experimental
 - [Case-based instruction significantly raises extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, but not intrinsic goal orientation or test anxiety](cbl-gains-four-motivation-subscales-not-two.md) — related
 - [Baseline self-confidence moderates knowledge gains, with somewhat confident and neutral nurses improving most and very confident nurses least](baseline-confidence-moderates-sdl-ecg-gains.md) — related
 - [Scores on all four SDL dimensions rose from pre-survey to post-survey after Tronclass combined with team-based learning, in one uncontrolled pre-post study](tronclass-tbl-improved-four-sdl-subscales.md) — related
+- [Sandwich teaching significantly improved nursing students' self-learning ability, with learning cooperation significantly higher than the control group post-test](sandwich-teaching-improved-self-learning-ability.md) — related

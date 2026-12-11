@@ -57,3 +57,4 @@ Post-hoc Tukey comparison from the RCT Results section, comparing the combined-e
 - [Assessment attributes were the most common game attributes used, most often combined with conflict/challenge](assessment-conflict-challenge-most-common-attributes.md) — related
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — related
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — related
+- [Gamified practice tests produced an initial total-point advantage at the start of the semester that diminished over time and eventually turned over](ba-gamified-practice-test-initial-point-advantage-faded.md) — related

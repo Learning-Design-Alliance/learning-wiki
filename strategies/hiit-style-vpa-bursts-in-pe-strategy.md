@@ -55,6 +55,7 @@ The article describes a pragmatic, scalable intervention format: PE teachers inc
 - [Mini Classroom Exercise Breaks](mini_classroom_exercise_breaks.md)
 - [Embed short vigorous activity bursts into existing PE lessons to raise adolescent activity without disrupting curriculum delivery](embed-vpa-bursts-within-pe-lessons-strategy.md)
 - [Incorporate vigorous intensity activity when possible and schedule muscle- and bone-strengthening activities on at least 3 days of the week](vigorous-and-muscle-bone-strengthening-youth-strategy.md)
+- [Deploy three types of classroom active breaks: Tabata routines, engaging videos, and cognitively engaging activities](three-active-break-types-classroom-strategy.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Second RM-ANOVA in the same 164-child control-group experiment, with total corre
 - [Children who receive graduated prompts dynamic training show larger gains in series-completion accuracy than untrained controls](dynamic-training-larger-irt-gain-scores.md) — related
 - [In Study 1, correct responses increased after training in every case, with most children reaching the 80% criterion within 8 to 20 sessions](bst-study1-all-cases-improved-8-20-sessions.md) — related
 - [By the qualitative criterion of at least one standard deviation improvement, more experimental than control children improved on every measured parameter](qualitative-change-experimental-outperforms-control-all-parameters.md) — related
+- [Cognitive training in arithmetical problem solving produces larger metacognition gains than a waitlist control in potentially gifted children](cognitive-training-metacognition-gains-gifted-children.md) — related

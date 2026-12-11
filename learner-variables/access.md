@@ -13,7 +13,7 @@ generated:
 # Access
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 147 claims (109 show a difference, 26 mixed, 12 no difference) · 111 studies (40 associational, 17 causal, 17 design, 16 review, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 111 report an effect size · 142 claims rest on one study
+> **Evidence** · 149 claims (111 show a difference, 26 mixed, 12 no difference) · 113 studies (40 associational, 18 causal, 18 design, 16 review, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 113 report an effect size · 144 claims rest on one study
 
 ## Description
 Whether a learner can perceive and operate the material at all: device, bandwidth, screen reader, captions, motor demands. Distinct from [digital literacy](digital-literacy.md), which is whether they can *drive* it. Access is binary in a way the other dimensions are not — a design that cannot be perceived does not teach less, it teaches nothing — which is why it is checked rather than optimised.
@@ -199,6 +199,8 @@ Whether a learner can perceive and operate the material at all: device, bandwidt
 - [The authors interpret the hemsball training program as improving manual dexterity more than fine motor precision and fine motor integration](../claims/hemsball-manual-dexterity-greatest-gain.md) [+W] — measured as an outcome of the instruction studied
 - [The effect of hemsball shooting techniques on motor proficiency did not differ significantly according to gender, with positive effects on both girls and boys](../claims/hemsball-motor-gains-no-gender-difference.md) [+M] — measured as an outcome of the instruction studied
 - [The interaction between groups and time was not significant in the repeated-measures two-way ANOVA on motor proficiency](../claims/hemsball-group-time-interaction-not-significant.md) [-M] — measured as an outcome of the instruction studied
+- [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](../claims/interviews-confirm-video-preference-deaf.md) [+M] — an instructional effect differs with it
+- [Staff who accessed the training during the ADAPT CRCT perceived it acceptable, appropriate and informative, with access continuing across the 12-month implementation period](../claims/real-world-acceptability-among-accessing-staff.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

@@ -53,3 +53,4 @@ Pilot quasi-experimental study of all 9 EM interns in one academic Midwestern ED
 - [Just-in-time e-learning boosters immediately before procedures improved neonatal intubation knowledge and some performance measures](jit-elearning-booster-improves-intubation-knowledge-performance.md) — related
 - [The just-in-time coaching benefit on first attempt success was significant with video laryngoscopy but not with direct laryngoscopy](jit-coaching-video-laryngoscopy-subgroup.md) — related
 - [Just-in-time training videos before procedures yield faster learning and more successful performance than reading textbooks (Level 1b, Grade B)](jitt-videos-faster-learning-procedural-skills.md) — related
+- [Caregivers trained with a video-enhanced NGT feeding package performed more steps correctly at their first hands-on practice attempt than caregivers receiving standard education](video-enhanced-training-more-correct-steps-first-attempt.md) — related

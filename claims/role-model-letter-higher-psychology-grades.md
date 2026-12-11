@@ -51,3 +51,4 @@ Randomized experiment in an introductory psychology course: 258 female students 
 - [The role model letter raised course grades for women in introductory chemistry with a medium-to-large effect (d = .66)](role-model-letter-higher-chemistry-grades.md) — related
 - [The role model letter lowered the DEW (fail/withdraw) rate for women in introductory psychology (OR = .38)](role-model-letter-lower-psychology-dew.md) — related
 - [The role model letter lowered the DEW rate for women in introductory chemistry (OR = .23)](role-model-letter-lower-chemistry-dew.md) — related
+- [A future identity course activity raised final course grades by an average of eight percentage points in online university math courses (Study 1)](future-identity-activity-study1-higher-course-grades.md) — related

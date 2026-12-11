@@ -68,6 +68,7 @@ Aerobic activity acutely improves executive function and attention in children, 
 - [Integrate structured active breaks into academic curricula to support student well-being and performance](integrate-active-breaks-into-curricula.md)
 - [Integrate escape room-inspired physical activity challenges with curriculum content in progressive phases](escape-room-physical-activity-curriculum-integration-strategy.md)
 - [Advise three 90-minute weekly low-aerobic-intensity swimming sessions for students whose ADHD is negatively impacting learning and class engagement](three-90min-weekly-swimming-sessions-adhd-support.md)
+- [Embedding active breaks in the school day via between-class minutes, lesson-start activations, and outdoor activity routes](embed-active-breaks-school-day-strategy.md)
 
 ## Examples
 - **[Physical Activity Across the Curriculum (PAAC)](https://doi.org/10.1016/j.ypmed.2011.01.027)** — a 3-year cluster-randomized trial in 17 elementary schools delivering math and reading through physically active lessons; academic achievement was maintained or improved.

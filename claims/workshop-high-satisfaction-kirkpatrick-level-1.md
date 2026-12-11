@@ -54,3 +54,4 @@ Kirkpatrick Level 1 (Reaction) evaluation via a workshop feedback form completed
 - [Students rated the peer-assisted simulation workshops highly, with mean satisfaction scores above 4 of 5](high-satisfaction-peer-simulation-workshops.md) — related
 - [Students rated the 2-day mCLEIMS course very highly, with global satisfaction of 4.93 on a 5-point scale and item scores from 4.79 to 4.96](mcleims-high-satisfaction-ratings.md) — related
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
+- [The IMPROVEjob workshops were highly accepted, with the highest ratings given by practice leaders](improvejob-workshops-high-acceptance-leaders.md) — related

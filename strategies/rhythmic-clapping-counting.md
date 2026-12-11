@@ -63,6 +63,7 @@ Rhythmic clapping is a form of embodied, multimodal encoding: representing a pat
 - [Act It Out](act_it_out.md) — the broader embodied- enactment family; clapping is its rhythmic subset
 - [Choral Counting](choral-counting.md) — pairs naturally: counting aloud with rhythm reinforces number sequences
 - [Combine early phonological awareness training with training of the precise number-word sequence to prevent math difficulties](combine-pa-training-with-number-word-sequence-training.md)
+- [Integrate short daily rhythm routines into the kindergarten classroom day to improve students' rhythmic skills](daily-rhythm-routine-classroom-strategy.md)
 
 ## Examples
 - A kindergarten teacher claps "clap-clap-pause, clap-clap-clap" and students echo it, then count the claps to connect the pattern to the numbers 2 and 3.

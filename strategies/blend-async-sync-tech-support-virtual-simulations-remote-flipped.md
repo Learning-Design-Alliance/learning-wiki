@@ -71,6 +71,8 @@ The article recommends that institutions delivering remote education mix asynchr
 - [Pair asynchronous online modules with synchronous recitations and monitored discussion forums to support interaction in blended training](recitations-and-discussion-forums-blended-support.md)
 - [Blend synchronous and asynchronous delivery and shift some face-to-face content online post-pandemic](blend-synchronous-asynchronous-delivery-strategy.md)
 - [Implement PBL through e-learning with asynchronous preparation, synchronous discussion, and monitored group work](pbl-elearning-async-sync-implementation-strategy.md)
+- [Add synchronous in-person-like interactions to web-based continuing education](add-synchronous-interaction-web-based-continuing-education.md)
+- [Combine asynchronous individual sessions with synchronous facilitated group sessions, with human support available on demand, in online competency programs](combine-async-sync-human-support-online-programs.md)
 
 ## Examples
 -

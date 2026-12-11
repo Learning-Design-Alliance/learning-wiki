@@ -52,3 +52,4 @@ NLN Student Satisfaction and Self-Confidence in Learning Scale (13 items, five-p
 - [Students rate clinical reasoning skills and overall satisfaction highest among self-reported outcomes](cataract-vsim-highest-rated-outcomes.md) — related
 - [Simulation training in VR or HFS significantly improves medical interns' self-reported confidence in managing oxygen desaturation](vr-hfs-desaturation-confidence-gain.md) — related
 - [Students reported significantly higher overall satisfaction after the simulator session than after the self-study session](simulator-session-higher-satisfaction-labour-delivery.md) — related
+- [RN-BSN students reported high satisfaction and self-confidence after a comprehensive nursing skills course with simulation](simulation-course-high-satisfaction-self-confidence.md) — related

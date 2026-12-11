@@ -104,3 +104,4 @@ An intact group of 37 four-year-olds at a play-oriented preschool was rated on b
 - No evidence that experience with metal building outfits or Tinker Toy blocks improves constructive ability test performance — related
 - [Not all spatial interventions are equivalent: concrete-material training yields larger math gains than computer-based training, and effects increase with age](spatial-training-moderators-concrete-materials-and-age.md) — related
 - [Playing MATHERIAL improved math achievement](matherial-improved-math-achievement.md) — related
+- [A 12-week theme-based block play intervention significantly improved Chinese preschoolers' overall language capacity relative to free block play, controlling for pretest scores](theme-based-block-play-improves-language-ancova.md) — related

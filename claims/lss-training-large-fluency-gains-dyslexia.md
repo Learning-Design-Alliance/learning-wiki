@@ -56,3 +56,4 @@ ANCOVA comparing the two dyslexic groups at post-test with pre-test as covariate
 - [In children with dyslexia, reading accuracy for text and non-words rose from pre-test to post-test after ICT, but word-reading accuracy did not change, in a single-group pre-post study](ict-exp1-reading-accuracy-gains.md) — related
 - [Reading speed for text, words and non-words rose from pre-test to post-test after seven months of Integrated Cognitive Training in children with dyslexia, in one uncontrolled pre-post study](ict-exp1-reading-speed-gains.md) — related
 - [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonological awareness, non-word reading and spelling](bsla-tier2-additional-benefit.md) — related
+- [Reading accuracy and fluency did not change significantly during the no-intervention waiting period in control classes](no-intervention-period-no-reading-gains.md) — related

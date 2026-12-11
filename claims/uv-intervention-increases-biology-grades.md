@@ -52,3 +52,4 @@ Randomized double-blind experiment with 577 students in three sections of introd
 - [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) — a narrower finding that bears on this claim
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — possibly the same claim (merge candidate)
 - [Brief written utility-value reflections tended to improve situational interest in introductory animal science students](uvr-tended-improve-situational-interest.md) — related
+- [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](utility-value-essay-intervention-no-additional-effect.md) — related

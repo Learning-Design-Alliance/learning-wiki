@@ -50,3 +50,4 @@ Authors' discussion of observed advantages during the study, citing Yildiz and A
 - [VR-trained radiography students made significantly fewer incorrect X-ray equipment movements than physical-simulation-trained students](vr-simulation-fewer-incorrect-movements.md) — related
 - [VR and physical simulation produced no significant difference in radiographic exposure-setting errors](vr-physical-simulation-no-exposure-error-difference.md) — related
 - [The blended UBE course was delivered at a fraction of typical commercial training cost](blended-ube-course-low-cost-efficiency.md) — related
+- [In operation-skill training, experimental group students correctly controlled the status of 47 facilities and equipment across working conditions while control group students made mistakes](experimental-group-correct-47-equipment-control.md) — related

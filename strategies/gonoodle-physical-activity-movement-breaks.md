@@ -64,6 +64,7 @@ Physical activity breaks leverage the link between aerobic movement and subseque
 - [Active Recess](../strategies/active-recess.md) — extends structured movement to unstructured time; complements rather than replaces in-class breaks
 - [Act It Out](../strategies/act_it_out.md) — movement in service of content encoding rather than attention restoration
 - [Deliver classroom-based physical activity with an academic focus to potentially support both academic performance and overall physical activity levels](classroom-based-pa-academic-focus-strategy.md)
+- [Deploy three types of classroom active breaks: Tabata routines, engaging videos, and cognitively engaging activities](three-active-break-types-classroom-strategy.md)
 
 ## Examples
 - **[GoNoodle](https://www.gonoodle.com)** — Free classroom platform with channels such as *Moose Tube* (energizing dance), *Flow* and *Think About It* (mindfulness and breathing), and *Maximo* (stretching with vocabulary), used in the majority of U.S. elementary schools.

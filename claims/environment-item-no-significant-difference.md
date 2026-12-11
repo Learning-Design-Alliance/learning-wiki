@@ -50,3 +50,4 @@ Course-evaluation item comparison between flipped (N=43) and traditional (N=34) 
 - [Students in flipped college algebra rated the course overall significantly lower than lecture-based students (p = .04)](flipped-course-lower-overall-rating.md) — related
 - Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability. — related
 - [An ARS creates a more interactive, positive learning atmosphere even when it does not raise exam scores](ars-positive-learning-atmosphere.md) — related
+- [DST-based instruction was reported to facilitate a conducive flipped-classroom learning environment in which student academic performance was enhanced](dst-facilitated-flipped-environment-performance.md) — reports the opposite

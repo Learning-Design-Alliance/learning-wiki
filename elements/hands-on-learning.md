@@ -13,7 +13,7 @@ generated:
 # Hands-on Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 44 claims (39 for, 5 mixed) · 37 studies (17 causal, 12 design, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 2 of 37 report an effect size · 43 claims rest on one study
+> **Evidence** · 46 claims (40 for, 6 mixed) · 38 studies (18 causal, 12 design, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 3 of 38 report an effect size · 45 claims rest on one study
 
 ## Description
 Hands-on learning is the element in which learners manipulate materials, tools, or environments directly while applying ideas in practice. It is useful when understanding depends on doing, making, testing, or experiencing rather than only discussing.
@@ -84,6 +84,8 @@ Hands-on learning is the element in which learners manipulate materials, tools, 
 - [Practical integrated STEM workshops favour STEM content learning of trainee primary teachers more than traditional expository teaching](../claims/stem-workshops-improve-trainee-teacher-knowledge.md) [+W] — attached 2026-12-10 from Guadalupe Martínez-Borreguero et al. (2022), which proposed "Integrated STEM workshop projects designed and built by trainee primary teachers"; tests this page's relationship.
 - [Practical STEM workshops raise trainee primary teachers' teaching self-efficacy more than traditional expository teaching](../claims/stem-workshops-raise-trainee-teacher-self-efficacy.md) [+W] — attached 2026-12-10 from Guadalupe Martínez-Borreguero et al. (2022), which proposed "Integrated STEM workshop projects designed and built by trainee primary teachers".
 - [Practical STEM workshops significantly increase positive emotions and decrease negative emotions towards STEM in trainee primary teachers](../claims/stem-workshops-improve-trainee-teacher-emotions.md) [+W] — attached 2026-12-10 from Guadalupe Martínez-Borreguero et al. (2022), which proposed "Integrated STEM workshop projects designed and built by trainee primary teachers".
+- [Smartphone-based experimental exercises yield significantly higher learning achievement than paper–pencil tests for the dynamics of rigid bodies topic, with a medium effect size of d = 0.42](../claims/smartphone-exercises-rigid-bodies-learning-gain.md) [+M] — attached 2026-12-11 from A Kaps et al. (2022), which proposed "Smart physics lab (SPL): smartphone-based experimental homework exercises in an introductory university mechanics course".
+- [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](../claims/smartphone-exercises-lower-extrinsic-load.md) [~W] — attached 2026-12-11 from A Kaps et al. (2022), which proposed "Smart physics lab (SPL): smartphone-based experimental homework exercises in an introductory university mechanics course".
 
 ## The evidence by question
 - *Does a concrete stage help at all over abstract symbols alone?* [Manipulatives Improve Math Learning](../claims/manipulatives-improve-math-learning.md) [+M]

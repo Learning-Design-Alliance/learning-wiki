@@ -58,6 +58,7 @@ The program's professional development model combines an intensive Summer Instit
 - [Five-day teacher workshop for WRD curriculum framework training](five-day-wrd-teacher-workshop.md)
 - [Support teacher adoption through compensated training workshops and focusing on one course stream initially](qc-module-teacher-training-workshop-strategy.md)
 - [Teacher professional development as the vehicle for transferring an advanced quantum curriculum into regular school practice](teacher-pd-transfer-quantum-curriculum.md)
+- [Two-phase teacher professional development for model-based programs](two-phase-teacher-training-tpsr-cbpa.md)
 
 ## Examples
 -

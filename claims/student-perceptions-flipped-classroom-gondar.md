@@ -62,3 +62,4 @@ Descriptive survey of the 50 flipped classroom students using a validated 5-poin
 - [Most students in a large numerical analysis class reported that clicker questions helped them better understand lecture material](clickers-improve-perceived-understanding-numerical-analysis.md) — related
 - [Students valued the flipped classroom positively (6.2) and the follow-up sessions (6.4) but preferred traditional teaching](student-satisfaction-flipped-physics.md) — reports the opposite
 - [Experimental-group students reported that the flipped classroom advanced self-efficacy and supported learner engagement](fc-students-report-engagement-self-efficacy.md) — related
+- [More students in the video-preparation group strongly agreed the pre-session material was easy to understand, and all of them reported reviewing the preparatory material in full](video-group-material-easier-and-fully-reviewed.md) — related

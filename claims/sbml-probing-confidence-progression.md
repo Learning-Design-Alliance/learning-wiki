@@ -56,3 +56,4 @@ Confidence was rated on a 0–4 Likert scale at each of four training stages (Ta
 - [Emergency physicians' slit-lamp exam checklist scores increased significantly from pre- to post-SBML curriculum (median 12.0 to 19.0)](sbml-slitalmp-checklist-score-increase.md) — related
 - [Participation in the simulation-based CVC training session significantly increased learner confidence in CVC placement](sim-cvc-training-increased-confidence.md) — related
 - [Self-reported pre/post feedback on a Docker training event showed a perceived improvement in knowledge, but the measure only probes self-reported learning](docker-training-self-reported-knowledge-gain.md) — related
+- [Learners' self-perceived theoretical and practical knowledge of CVC placement roughly doubled after training in both groups (p < 0.001), without between-group differences](self-perceived-knowledge-doubled-after-training.md) — related

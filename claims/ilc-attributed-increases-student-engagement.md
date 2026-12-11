@@ -61,3 +61,4 @@ Cross-case findings from interviews and classroom observations at four sites. Du
 - [Guided inquiry in chemistry actively involves students, increases learning independence, and is associated with higher learning achievement](guided-inquiry-advantages-achievement.md) — related
 - [Nearly all students reported increased disciplinary self-efficacy, describing greater confidence, curiosity and motivation to engage with advanced physics](disciplinary-self-efficacy-gain-quantum-course.md) — related
 - [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](working-problems-stage-flexibility-finding.md) — related
+- [Restorative conversations empower students to solve their own problems constructively and provide a safe place for communication](restorative-conversations-empower-problem-solving.md) — related

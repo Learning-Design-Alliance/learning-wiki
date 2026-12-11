@@ -51,3 +51,4 @@ Productive word meaning test adapted from Laufer and Goldstein (2004), requiring
 - [Thai grade-six EFL students held very positive attitudes toward using digital flashcards for vocabulary learning](thai-primary-students-positive-attitudes-digital-flashcards.md) — related
 - [The digital flashcard group outperformed the paper flashcard and word-list groups, and paper flashcards outperformed the word list, on post-test academic vocabulary](df-outperform-paper-flashcards-word-lists.md) — related
 - [Digital flashcards on mobile devices improve receptive vocabulary knowledge more than paper-based word lists (review citing Rahmani et al., 2022)](digital-flashcards-receptive-vocabulary-rahmani.md) — related
+- [Word part strategy instruction produced higher posttest L1 Translation Test scores than control instruction among Thai primary school learners](l1tt-posttest-word-part-instruction-effect.md) — related

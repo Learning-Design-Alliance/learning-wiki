@@ -71,3 +71,4 @@ Waiting-list comparison group of 171 children and adolescents (46.2% boys, mean 
 ## Related Claims
 - [Boys in the intervention group improved in emotional regulation, interpersonal relationships and goal definition from pre to post, and teachers perceived greater impact for boys than girls](isc-program-gender-differences-boys-improve-more.md) — related
 - [School-based mindfulness interventions produce small-to-moderate significant pre-post improvements in youth mental health and well-being compared to control groups](school-mindfulness-small-moderate-effect-youth-mental-health.md) — a broader claim this one bears on
+- [Interpersonal relations of experimental students were not enhanced despite cooperative learning embedded in the programs](gift-interpersonal-relations-not-enhanced.md) — related

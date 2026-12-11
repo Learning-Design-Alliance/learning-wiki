@@ -35,7 +35,7 @@ sources:
 # Explicit Instruction: Vocabulary
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 64 claims (48 for, 12 mixed, 4 against) · 64 studies (34 causal, 15 quant-synthesis, 11 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 15 of 64 report an effect size · 52 claims rest on one study
+> **Evidence** · 68 claims (51 for, 13 mixed, 4 against) · 66 studies (36 causal, 15 quant-synthesis, 11 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 15 of 66 report an effect size · 56 claims rest on one study
 
 ## Conditional relationship
 
@@ -172,6 +172,10 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Intervention students used more correctly spelled forms of instructed words in extended writing, with no difference in general vocabulary or writing fluency](../claims/morphological-instruction-extended-writing-transfer-limited.md) [+W] — attached 2026-12-01 from McCutchen et al. (2014), which proposed "Embed morphological instruction in content-area vocabulary rather than teaching isolated roots and affixes"; tests this page's relationship.
 - [The oral+written repetition group achieved the highest delayed post-test scores while the oral group was least effective at six weeks](../claims/oral-written-superior-oral-least-effective.md) [+W] — attached 2026-12-05 from Altalhab (2018), which proposed "Prefer combined oral+written or written repetition over oral-only repetition for long-term vocabulary retention".
 - [Oral, written, and oral+written repetition strategies each produce significant vocabulary retention at one-week and six-week delayed post-tests](../claims/repetition-strategies-significant-delayed-retention.md) [+W] — attached 2026-12-05 from Altalhab (2018), which proposed "Prefer combined oral+written or written repetition over oral-only repetition for long-term vocabulary retention".
+- [Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction](../claims/lexical-chunk-instruction-prepost-fluency-gain.md) [~W] — attached 2026-12-11 from Albelihi HHM (2022), which proposed "Prioritize communicative proficiency over core language knowledge for intermediate and lower-level EFL learners, and familiarize teachers and students with reference corpora"; tests this page's relationship.
+- [Sixteen hours of word part strategy instruction produced higher posttest Word Segmentation Test scores than no word part instruction among Thai primary school learners](../claims/wst-posttest-word-part-instruction-effect.md) [+W] — attached 2026-12-11 from Bubchaiya et al. (2022), which proposed "Teach word part strategies explicitly in EFL primary classrooms to improve vocabulary knowledge"; tests this page's relationship.
+- [Word part strategy instruction produced higher posttest L1 Translation Test scores than control instruction among Thai primary school learners](../claims/l1tt-posttest-word-part-instruction-effect.md) [+W] — attached 2026-12-11 from Bubchaiya et al. (2022), which proposed "Teach word part strategies explicitly in EFL primary classrooms to improve vocabulary knowledge"; tests this page's relationship.
+- [Word part strategy instruction produced higher posttest Test of Word Part use scores than control instruction among Thai primary school learners](../claims/twp-posttest-word-part-instruction-effect.md) [+W] — attached 2026-12-11 from Bubchaiya et al. (2022), which proposed "Teach word part strategies explicitly in EFL primary classrooms to improve vocabulary knowledge"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

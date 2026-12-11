@@ -55,3 +55,4 @@ Baseline survey of the 37 randomized nurses (Table 2). "aproximadamente, 30% dos
 - [Exploratory post hoc subgroup analysis suggests the postpartum haemorrhage e-learning module outperformed the preeclampsia module](pph-elearning-outperformed-pe-explorative.md) — related
 - [A majority of respondents (19 of 31) reported being able to solve a clinical problem after the simulator course, with midwives and residents citing real hemorrhage, dystocia, and perineal repair cases](simulator-training-reported-real-world-problem-solving.md) — related
 - [At baseline, nurse knowledge was very poor despite most having SBA training, with no difference between trained and untrained staff](baseline-knowledge-poor-despite-sba-training.md) — related
+- [Virtual simulation did not produce better knowledge of the PPH management algorithm than usual supervised work](virtual-simulation-knowledge-no-difference-pph.md) — related

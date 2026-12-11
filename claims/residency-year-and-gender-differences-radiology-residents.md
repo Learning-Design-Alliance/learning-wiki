@@ -71,3 +71,4 @@ Same ANOVA, gender contrast. "Males reported experiencing more work stress than 
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related
 - [Resilience is positively associated with competency among Chinese radiology residents](resilience-positive-competency-radiology-residents.md) — related
 - [Physicians' work experience associated with self-rated psychosocial competencies, with only the lowest and highest experience groups differing significantly](work-experience-associated-psychosocial-competencies.md) — related
+- [Support and problem-solving design-feature scores were higher among more work-experienced students, with feedback scoring highest and fidelity lowest](support-problem-solving-higher-experienced-nurses.md) — related

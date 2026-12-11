@@ -56,3 +56,4 @@ Satisfaction questionnaire (pooled intervention and control data, N=44) reported
 - [An online oncogenetics CPD module produces a statistically significant immediate knowledge gain of almost moderate effect size in general practitioners](online-oncogenetics-cpd-immediate-knowledge-gain.md) — related
 - [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related
 - [GPs rated the supportive genetics website highly and most often consulted basic-genetics pages such as family tree drawing](website-satisfaction-family-tree-pages.md) — related
+- [In-person workshop participants reported statistically significantly higher satisfaction than web-based participants at posttest](in-person-dlw-workshop-higher-satisfaction.md) — related

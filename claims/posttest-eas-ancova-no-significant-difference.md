@@ -71,3 +71,4 @@ ANCOVA on post-test EAS with RT as covariate in the same quasi-experimental stud
 - [No statistically significant difference in learning gains between the AI and Excel groups at the overall level or in any domain after controlling for pre-test scores](no-learning-gain-difference-ai-vs-excel-ancova.md) — related
 - [Reading-skill gains after WM training were not attributable to group differences in motivation or attitude](wm-training-gains-not-motivation-artifact.md) — related
 - [Knowledge, attitude, and practice improvements were independent of physician background factors in each study group.](cme-gains-independent-of-background.md) — related
+- [Teachers' sustainability attitudes increased after GE activities, reaching statistical significance only on the environmental and economic dimensions](ge-sustainability-attitudes-environmental-economic.md) — reports the opposite

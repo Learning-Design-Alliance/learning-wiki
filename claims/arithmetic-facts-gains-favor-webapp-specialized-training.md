@@ -55,3 +55,4 @@ Repeated-measures ANOVA on AC-MT arithmetic facts scores of children with MD ran
 - [Children using interactive math apps made significantly greater math learning gains over 12 weeks than children receiving standard math practice only](math-apps-greater-gains-than-standard-practice.md) — related
 - [Both an effective-instruction intervention and the same intervention plus alternative AC grouping produce significant pre-to-post gains in multiplication and division fact fluency for students with LD or MID](effective-instruction-improves-ac-fluency-ld-mid.md) — related
 - [Written calculation gains were greater in the experimental than the control group, with a modest group-by-time interaction](written-calculation-modest-interaction-favoring-experimental.md) — related
+- [Training with four digital learning app games improved preschoolers' mathematical competence gains compared to a control group](app-training-improves-tema3-gains-preschoolers.md) — related

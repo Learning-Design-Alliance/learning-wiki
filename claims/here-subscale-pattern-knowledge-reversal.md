@@ -68,3 +68,4 @@ Same between-country subscale comparison; the knowledge score ran opposite to pr
 - [Spanish health professionals scored significantly higher on total LGBT-DOCSS than Polish health professionals](here-spain-higher-total-lgbt-docss.md) — related
 - [In the Spanish cohort, no analyzed variable significantly predicted knowledge scores](here-spain-knowledge-no-predictors.md) — related
 - [Participation in LGBT-related training was associated with higher clinical preparedness and total competency in both countries, with the largest increases among frequent attendees in Spain](here-training-frequency-preparedness.md) — related
+- [Prior participation in clinical research and self-study were associated with higher total scores, while gender, grade, education system, systematic training and attitude showed no significant differences](participation-and-self-study-higher-clinical-research-scores.md) — related

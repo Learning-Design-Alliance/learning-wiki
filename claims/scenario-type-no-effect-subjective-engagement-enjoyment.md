@@ -51,3 +51,4 @@ Chi-square analysis of the 191 post-session questionnaires tested scenario effec
 
 ## Related Claims
 - [Students report significantly higher enjoyment of VR simulation than desktop simulation, but subjective engagement does not differ significantly](vr-enjoyment-significant-engagement-not-significant.md) — related
+- [No significant performance differences between the asthma and COPD scenarios, and no within-scenario change across the two encounters](asthma-copd-scenario-null-differences.md) — related

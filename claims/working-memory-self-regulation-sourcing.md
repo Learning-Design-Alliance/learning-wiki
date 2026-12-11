@@ -89,3 +89,4 @@ In the single reviewed study of argumentative reasoning (Mason et al., 2014), ni
 - [Self-regulation scores correlate with functional coupling between the right striatum and left motor cortex during reactive inhibition, but not frontostriatal coupling during proactive inhibition](self-regulation-striatal-motor-coupling-reactive.md) — related
 - [Group-level physiological state transitions in heart rate are positively correlated with on-track sequences during collaboration](physiological-state-transitions-correlate-on-track-sequences.md) — related
 - [Prior knowledge relates to sourcing in fewer than half of reviewed studies, with the relationship varying by how knowledge is measured](prior-knowledge-sourcing-mixed-measurement.md) — related
+- [Working memory updating is positively related to text comprehension in seventh graders](working-memory-updating-positively-related-comprehension.md) — related

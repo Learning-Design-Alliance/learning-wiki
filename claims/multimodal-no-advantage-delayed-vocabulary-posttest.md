@@ -48,3 +48,4 @@ Delayed post-test one week later on the same 60 participants; delayed scores wer
 - [Vocabulary meaning scores declined significantly from immediate to delayed post-test in both input groups](vocabulary-meaning-declines-week-both-input-modes.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — reports the opposite
 - [The advantage of dual coding elucidation for correct lexical usage persists over a four-week delay](dual-coding-lexical-effects-persist-four-weeks.md) — reports the opposite
+- [Multimodal input produces significantly better L2 phrase learning than unimodal paper-based input in EFL secondary learners](multimodal-input-beats-unimodal-phrase-learning.md) — related

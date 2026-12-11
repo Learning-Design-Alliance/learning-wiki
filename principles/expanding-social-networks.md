@@ -23,7 +23,7 @@ sources:
 # Expanding Social Networks
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 37 claims (25 for, 11 mixed, 1 against) · 42 studies (17 qualitative, 8 causal, 5 associational, 4 review, 3 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 1 of 42 report an effect size · 32 claims rest on one study
+> **Evidence** · 39 claims (27 for, 11 mixed, 1 against) · 43 studies (17 qualitative, 9 causal, 5 associational, 4 review, 3 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 1 of 43 report an effect size · 34 claims rest on one study
 
 ## Conditional relationship
 
@@ -130,6 +130,8 @@ Claims the earlier page cited that are not part of the model above, each with wh
 - [Coaching support was not always perceived as needed or accessible: some students relied on supportive mentors, and others could not engage due to time constraints and infrequent group meetings](../claims/coaching-support-not-always-accessible.md) [~W] — attached 2026-11-09 from Williams et al. (2017), which proposed "Coached diverse peer group model for supplementary career support"; tests this page's relationship.
 - [For students with intermediate final grades, out-of-class network centrality—not grade or in-class centrality—is the statistically significant predictor of persistence](../claims/out-of-class-network-predicts-persistence-intermediate-grades.md) [+W] — attached 2026-11-18 from Justyna P. Zwolak et al. (2017), which proposed "Promote out-of-class interactions to increase students' persistence in STEM majors"; tests this page's relationship.
 - [An out-of-class closeness threshold of about 0.14 separates intermediate-grade students with about 63% versus about 92% chances of persisting](../claims/closeness-threshold-0-14-persistence-chance.md) [+W] — attached 2026-11-18 from Justyna P. Zwolak et al. (2017), which proposed "Promote out-of-class interactions to increase students' persistence in STEM majors"; tests this page's relationship.
+- [LC participation marginally increased friendship network size and significantly increased segmentation (share of friends in the LC) among first-year biological sciences majors](../claims/lc-size-composition-rd-effects.md) [+W] — attached 2026-12-11 from Jeffrey et al. (2022), which proposed "Manipulating coursework is powerful network engineering that requires attentiveness to social as well as academic consequences"; tests this page's relationship.
+- [Shared classes and sections mediated the LC's friendship effects, supporting a foci mechanism of structured interaction opportunities](../claims/foci-mediate-lc-friendship-effect.md) [+W] — attached 2026-12-11 from Jeffrey et al. (2022), which proposed "Manipulating coursework is powerful network engineering that requires attentiveness to social as well as academic consequences"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

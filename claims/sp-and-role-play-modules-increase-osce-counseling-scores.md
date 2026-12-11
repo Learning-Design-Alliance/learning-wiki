@@ -56,3 +56,5 @@ Group-randomized trial of 113 fourth-year medical students randomized by clerksh
 - [Attitude and practice scores also improved significantly within each group from baseline to post-intervention (p < 0.001).](smartphone-cme-attitude-practice-gains.md) — related
 - [Both role playing and lecture significantly increased nursing students' knowledge and attitude within their own groups](both-methods-increase-triage-knowledge-attitude-within-group.md) — related
 - [OSCE-LBP scores increased within both the simulated-patient and role-playing simulation groups after the pedagogic process](osce-lbp-scores-increased-both-simulation-groups.md) — related
+- [In peer role plays, students who play the parent show a higher learning gain in the Medical Expert role than those playing physician or observer](parent-role-higher-medical-expert-gain.md) — related
+- [Medical students' self-rated competency in all seven CanMEDS roles rose significantly from pre-test to post-test after role plays in a preclinical biochemistry seminar, in a within-group analysis](role-play-biochemistry-canmeds-self-appraisal-gain.md) — related

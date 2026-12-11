@@ -103,3 +103,4 @@ Table 2 of the same ANCOVA marks the hop, leap, jump, slide, dribble, catch and 
 - [Motor-skill advantages of the BRAINballs program persisted five months after the intervention ended, which the authors interpret as a possible sustainable effect](brainballs-effects-persist-post-intervention.md) — related
 - [The table tennis program improved object control skills in both sexes, with post-test advantages over control in striking a stationary ball, overarm throw, and underhand roll](table-tennis-improved-object-control-skills.md) — related
 - [Eduball PE produces greater progress in total locomotor skills (galloping, hopping) than traditional PE, with only a trend for object control skills](eduball-improves-locomotor-skills-vs-control.md) — related
+- [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — reports the opposite

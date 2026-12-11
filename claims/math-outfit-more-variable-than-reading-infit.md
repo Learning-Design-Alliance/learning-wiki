@@ -52,3 +52,4 @@ Descriptive observation from the plotted fit statistics in Figures 2.1–2.4 for
 - [Adjusting MAP Growth K–2 item difficulties improved item fit, with old infit and outfit statistics more scattered than new ones in both samples](rit-adjustment-improves-k2-item-fit.md) — related
 - [New and old fit statistics are moderately correlated, with Pearson coefficients mostly between 0.50 and 0.79](new-old-fit-statistics-moderately-correlated.md) — related
 - [Person and item fit statistics were similar across pilot and comparison groups, with items showing overfitting in both](pilot-person-item-fit-similar.md) — related
+- [The vector representation and critical thinking essay test fits the PCM, with INFIT MNSQ 0.83-1.20, item difficulty from -2 to +2, and reliability coefficients of 0.64 and 0.46](benthik-vector-critical-thinking-test-fit-pcm.md) — related

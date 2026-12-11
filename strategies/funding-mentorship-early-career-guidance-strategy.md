@@ -48,6 +48,7 @@ The article recommends that medical schools and professional bodies address extr
 ## Related Strategies
 
 - [Provide targeted support and resources (mentorship programmes, greater flexibility, grants and bursaries) to candidate groups at increased risk of failing MRCS](targeted-support-at-risk-mrcs-groups.md)
+- [Coordinate with school staff to recruit children from immigrant backgrounds into extracurricular activities](school-coordinated-non-selective-eca-recruitment.md)
 
 ## Examples
 -

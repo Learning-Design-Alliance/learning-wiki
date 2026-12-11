@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 742 claims (520 for, 195 mixed, 27 against) · 480 studies (224 causal, 93 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 66 of 480 report an effect size · 729 claims rest on one study
+> **Evidence** · 744 claims (521 for, 196 mixed, 27 against) · 481 studies (225 causal, 93 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 66 of 481 report an effect size · 731 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -809,6 +809,8 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Fourth-year stomatology students trained on the virtual simulation pulpotomy platform scored significantly higher on the one-week-delayed theoretical examination than conventionally taught controls, mainly on operative points of pulpotomy](../claims/virtual-simulation-pulpotomy-higher-delayed-theoretical-scores.md) [+W] — attached 2026-12-10 from Jiaxuan Lu et al. (2022), which proposed "Virtual simulation experimental platform for teaching pulpotomy"; tests this page's relationship.
 - [The experimental group scored significantly higher than the control group on the virtual platform's experimental (test mode) assessment](../claims/virtual-simulation-pulpotomy-higher-experimental-assessment-scores.md) [+W] — attached 2026-12-10 from Jiaxuan Lu et al. (2022), which proposed "Virtual simulation experimental platform for teaching pulpotomy".
 - [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](../claims/virtual-simulation-pulpotomy-positive-student-feedback.md) [+W] — attached 2026-12-10 from Jiaxuan Lu et al. (2022), which proposed "Virtual simulation experimental platform for teaching pulpotomy".
+- [Student midwives report significantly higher satisfaction with virtual simulation than with usual supervised work for learning PPH management](../claims/virtual-simulation-higher-satisfaction-pph.md) [+W] — attached 2026-12-11 from Sandrine Voillequin et al. (2022), which proposed "Perinatsims virtual simulation for PPH management training".
+- [Virtual simulation did not produce better knowledge of the PPH management algorithm than usual supervised work](../claims/virtual-simulation-knowledge-no-difference-pph.md) [~W] — attached 2026-12-11 from Sandrine Voillequin et al. (2022), which proposed "Perinatsims virtual simulation for PPH management training"; tests this page's relationship.
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

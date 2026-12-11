@@ -48,3 +48,4 @@ Quasi-experiment in an operations research course: 50 students in the TAI experi
 - [Higher mathematical prior knowledge was associated with greater increases in problem-solving, communication, and self-proficiency within the TAI class](higher-mpk-greater-gains.md) — related
 - [TAI cooperative learning produced a greater increase in mathematical communication ability than conventional lecturing at all prior-knowledge levels](tai-improves-mathematical-communication.md) — related
 - [TAI cooperative learning produced a greater increase in self-proficiency than conventional lecturing at each prior-knowledge level](tai-improves-self-proficiency.md) — related
+- [Undergraduate students' mathematical problem-solving ability after learning with the MEAs-cloud model significantly exceeded the 50% criterion at the .05 level](meas-cloud-problem-solving-exceeds-50-criterion.md) — related

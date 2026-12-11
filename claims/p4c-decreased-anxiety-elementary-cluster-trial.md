@@ -56,3 +56,4 @@ In the same randomized cluster trial with a wait-list control, ANCOVAs controlli
 - [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
 - [The P4C intervention showed no significant effect on self-esteem or life satisfaction](p4c-no-effect-self-esteem-life-satisfaction.md) — related
 - [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — a broader claim this one bears on
+- [P4C pupils chose the empathy/generosity vignette response more often than comparator pupils after 18 months (odds ratio 1.56)](p4c-improves-empathy-vignette-or-1-56.md) — related

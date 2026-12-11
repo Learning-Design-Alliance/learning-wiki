@@ -54,3 +54,4 @@ Narrative review of a Minnesota restorative conferencing pilot study (McMorris e
 - [Exclusionary discipline is ineffective at improving school safety and harms both suspended students and their non-suspended peers](suspension-ineffective-harms-peers.md) — related
 - [School climate data supported changes to the three schools' discipline systems](climate-data-discipline-system-changes.md) — related
 - [Experts report there is neither a clear definition nor a widely accepted model of restorative justice in schools](no-clear-definition-or-accepted-model-of-school-rj.md) — related
+- [Restorative group conferencing in secondary education eases tensions and prevents expulsion, but formal conferencing showed no effect on happiness or school engagement](conferencing-eases-tensions-null-wellbeing.md) — related

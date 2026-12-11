@@ -72,3 +72,4 @@ Summary statistics in Table 2.2 for both samples: mean absolute distances of out
 - [Item fit findings were the same regardless of whether the AllYr or LatestYr response sample was used](map-k2-fit-findings-sample-invariant.md) — related
 - [ChatGPT items showed more consistent infit and outfit statistics, while human-developed items fluctuated more](chatgpt-items-more-consistent-fit-statistics.md) — related
 - [Excluding dysfunctional items raised person reliability and left no item with infit or outfit above 2.0](dysfunctional-item-exclusion-improves-fit-and-reliability.md) — a narrower finding that bears on this claim
+- [The vector representation and critical thinking essay test fits the PCM, with INFIT MNSQ 0.83-1.20, item difficulty from -2 to +2, and reliability coefficients of 0.64 and 0.46](benthik-vector-critical-thinking-test-fit-pcm.md) — related

@@ -50,3 +50,4 @@ Secondary outcomes in the randomised trial (OT+ n = 33, OT- n = 30): satisfactio
 - [The decision-making sub-item of the ANTS score was significantly better in the observer-tool group than in the control group](observer-tool-decision-making-better.md) — related
 - [Observer tool use lowered student satisfaction and showed no benefit for non-technical skills or perceived improvement](observer-tool-lower-satisfaction-no-nts-benefit.md) — related
 - [Observer tools may be more effective when technical and non-technical skills are trained together, per the reviewed literature](observer-tools-mixed-skills-training-context.md) — related
+- [Both groups reported high satisfaction and high perceived usefulness of the training for future practice, with no between-group differences](high-satisfaction-both-training-groups.md) — related
