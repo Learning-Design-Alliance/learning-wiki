@@ -64,3 +64,4 @@ The same narrated quasi-experiment's moderator finding, quoted from Hwang et al.
 - [Multimedia application is more effective than conventional media for sixth-semester students' listening comprehension, per a t-test comparison](multimedia-more-effective-than-conventional-media-listening.md) — related
 - [Game-based vocabulary tasks improve young elementary-level EFL learners' vocabulary achievement compared with traditional instruction](game-based-tasks-improve-young-learner-vocabulary-achievement.md) — related
 - [Traditional classroom listening instruction produced significantly higher post-test achievement than online learning after one month](traditional-classroom-outperformed-online-listening-post-test.md) — related
+- [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — related

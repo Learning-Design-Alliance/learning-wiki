@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 42 claims (30 for, 11 mixed, 1 against) · 23 studies (17 causal, 4 quant-synthesis, 2 design), `q1`–`q3` · 8 of 23 report an effect size · 42 claims rest on one study
+> **Evidence** · 43 claims (31 for, 11 mixed, 1 against) · 24 studies (18 causal, 4 quant-synthesis, 2 design), `q1`–`q3` · 9 of 24 report an effect size · 43 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.
@@ -89,6 +89,7 @@ Problem-based learning, as an element, refers to the use of an authentic or ill-
 - [Virtual problem-based learning improved fourth-year nursing students' CPR performance in chest compressions and airway management compared with control training](../claims/virtual-pbl-improves-cpr-performance-nursing-students.md) [+W] — attached 2026-12-11 from Seyedeh Nayereh Falahan et al. (2024), which proposed "WhatsApp-based virtual problem-based learning intervention for CPR training"; tests this page's relationship.
 - [CPR performance gains in the virtual PBL group persisted from baseline to one month after the intervention, while the control group showed no significant improvement](../claims/virtual-pbl-cpr-gain-persisted-one-month.md) [+W] — attached 2026-12-11 from Seyedeh Nayereh Falahan et al. (2024), which proposed "WhatsApp-based virtual problem-based learning intervention for CPR training"; tests this page's relationship.
 - [Virtual problem-based learning increased fourth-year nursing students' teaching satisfaction compared with control, with gains maintained at one month](../claims/virtual-pbl-raises-teaching-satisfaction.md) [+W] — attached 2026-12-11 from Seyedeh Nayereh Falahan et al. (2024), which proposed "WhatsApp-based virtual problem-based learning intervention for CPR training".
+- [STEM-PBL advanced mathematics instruction produced significantly higher post-test problem-solving scores than traditional teaching in higher vocational engineering students](../claims/stem-pbl-advanced-math-improves-psa-post-test.md) [+M] — attached 2026-12-12 from Wang J et al. (2025), which proposed "STEM-PBL advanced mathematics course integrating GeoGebra and MATLAB with major-based problem contexts"; tests this page's relationship.
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

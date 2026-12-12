@@ -93,3 +93,4 @@ Section-level post-course ratings in the intervention cohort: flipped-learning c
 - [Course activities challenged students to engage critically with responsible AI from multiple perspectives, yielding one of the highest survey ratings (mean = 4.65)](re-ai-course-judgment-oriented-engagement.md) — related
 - [Students report stronger perceived improvement in efficient GenAI task execution than in evaluating GenAI outputs](efficiency-growth-exceeds-evaluation-growth.md) — related
 - [Residents show no significant preference between formats and rate the formats similarly on motivation, efficiency, and effectiveness](no-format-preference-evaluation.md) — related
+- [ChatGPT and DeepSeek show complementary pedagogical strengths in higher education: ChatGPT in creative ideation and motivation, DeepSeek in analytical accuracy](chatgpt-deepseek-complementary-strengths.md) — related

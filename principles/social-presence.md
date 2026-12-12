@@ -13,7 +13,7 @@ generated:
 # Social Presence
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 54 claims (38 for, 15 mixed, 1 against) · 44 studies (9 causal, 9 review, 8 qualitative, 7 associational, 6 design, 3 theoretical, 2 quant-synthesis), `q1`–`q3` · 5 of 44 report an effect size · 51 claims rest on one study
+> **Evidence** · 55 claims (39 for, 15 mixed, 1 against) · 45 studies (10 causal, 9 review, 8 qualitative, 7 associational, 6 design, 3 theoretical, 2 quant-synthesis), `q1`–`q3` · 6 of 45 report an effect size · 52 claims rest on one study
 
 ## Conditional relationship
 
@@ -128,6 +128,7 @@ Claims and sources this page touches that have not been read against the model a
 - [Proposed course provides highest human interaction among compared courses](../claims/proposed-course-highest-human-interaction.md) [+W] — attached 2026-10-31 from El Ansari Walid et al. (2025), which proposed "Embrace the human factor through synchronous and asynchronous communication in online courses".
 - [Social isolation was a recurring experience for hybrid students attending live-streamed lectures, including unawareness of remote students by some lecturers](../claims/hybrid-student-social-isolation.md) [+W] — attached 2026-11-07 from Joyce P et al. (2025), which proposed "Sustain ongoing, responsive programme engagement with hybrid students and build lecturer capacity for inclusive synchronous delivery, because hybrid learning alone does not guarantee an inclusive environment".
 - [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](../claims/instructor-presence-positive-affective-outcomes.md) [+W] — attached 2026-12-01 from Hamza Polat (2023), which proposed "Include instructor presence in videos primarily for affective benefits, not cognitive gains".
+- [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](../claims/video-feedback-outperforms-written-academic-achievement.md) [+W] — attached 2026-12-12 from Máñez et al. (2025), which proposed "Deliver generic feedback to large cohorts in digital courses as video-feedback featuring the instructor’s audible or visual presence"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

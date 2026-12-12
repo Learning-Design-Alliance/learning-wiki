@@ -60,3 +60,4 @@ Multivariate repeated-measures analysis of the three basic psychological needs i
 - [No intervention effect on perceived autonomy or relatedness; both groups increased perceived autonomy over time](no-intervention-effect-autonomy-relatedness.md) — possibly the same claim (merge candidate)
 - [Teacher-implemented SRL intervention produced a significant multivariate group × time interaction on classroom engagement](srl-intervention-multivariate-engagement-interaction.md) — related
 - [Teacher-implemented SRL intervention increased fourth-graders' perceived competence relative to the comparison group](srl-intervention-increased-perceived-competence.md) — related
+- [ChatGPT-integrated reading instruction was associated with larger gains in perceived reading autonomy than traditional instruction](chatgpt-integrated-reading-larger-autonomy-gains.md) — related

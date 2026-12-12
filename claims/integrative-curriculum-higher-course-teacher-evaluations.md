@@ -49,3 +49,4 @@ XY scatter-diagram comparison of Teacher Performance Evaluation Scale ratings (f
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [MDT-CDIO integrated teaching yields higher student satisfaction across all five evaluated dimensions than traditional teaching](mdt-cdio-higher-satisfaction-all-dimensions.md) — related
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
+- [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related

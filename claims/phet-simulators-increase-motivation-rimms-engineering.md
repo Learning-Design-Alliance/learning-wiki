@@ -48,3 +48,4 @@ Within-group pretest–posttest comparison in the quasi-experimental study's exp
 - [PhET simulator-based laboratory practices did not significantly change first-year engineering students' self-efficacy (MSLQ)](phet-simulators-no-significant-self-efficacy-change.md) — related
 - [Traditional laboratory practices produced no statistically significant pretest–posttest change in motivation or self-efficacy](traditional-labs-no-motivation-self-efficacy-change.md) — related
 - [Spanish-translated RIMMS and MSLQ self-efficacy scales demonstrated high internal consistency in Mexican engineering students](spanish-rimms-mslq-reliability-validation.md) — related
+- [PhET simulation-based learning of oscillations and waves promoted higher motivation and better academic performance than traditional active methods without simulations in Secondary Education](phet-simulations-secondary-physics-motivation-performance.md) — related

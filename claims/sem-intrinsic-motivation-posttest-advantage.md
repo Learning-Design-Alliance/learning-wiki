@@ -1,0 +1,55 @@
+---
+type: claim
+title: The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention
+description: The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention
+id: sem-intrinsic-motivation-posttest-advantage
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-12
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: tang-j-2026
+    resource: "https://doi.org/10.3389/fpsyg.2026.1756123"
+    title: "Tang J, Chen X and Wang H. (2026). Effects of the sport education model on table tennis skills, sport motivation, and social adaptation in high school students. Front. Psychol. 17:1756123. https://doi.org/10.3389/fpsyg.2026.1756123"
+    author: Tang J, Chen X and Wang H.
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` At post-test the SEM group scored significantly higher than the control group on all three intrinsic motivation dimensions (interest in learning, achievement, excitement and enjoyment). [→ Tang J 2026](#tang-j-2026)
+
+## Evidence
+
+### Tang J 2026
+
+Tang J, Chen X and Wang H. (2026). Effects of the sport education model on table tennis skills, sport motivation, and social adaptation in high school students. Front. Psychol. 17:1756123. https://doi.org/10.3389/fpsyg.2026.1756123
+
+`q2 · i?` · `causal · r2`
+
+Between-group independent-samples t-tests on the Sport Motivation Scale in the quasi-experimental intact-class design. The SEM group "scored significantly higher on all three intrinsic motivation dimensions and selected extrinsic motivation dimensions"; Table 4 reports the dimension-level comparisons.
+
+> "In terms of sport motivation, the experimental group scored significantly higher on all three intrinsic motivation dimensions and selected extrinsic motivation dimensions."
+
+## Discussion
+
+
+## Related Claims
+- [No significant between-group difference in amotivation after the Sport Education Model intervention](sem-amotivation-no-between-group-difference.md) — related
+- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes showed no improvement](se-motivation-gains-kuwaiti-students.md) — related
+- [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related
+- [The sports education model raises students' perceived competence in physical education more than the direct teaching model](sem-raises-perceived-competence-over-direct-teaching.md) — related
+- [The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
+- [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
+- [After 20 lessons, high school students taught table tennis through the Sport Education Model performed significantly better than traditionally taught peers on all four skill indicators](sem-table-tennis-posttest-skill-advantage.md) — related
+- [Within the Sport Education Model group, skills, sport motivation, and social adaptation all improved significantly from pretest to posttest](sem-within-group-gains-all-outcomes.md) — related

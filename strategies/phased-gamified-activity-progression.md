@@ -51,6 +51,7 @@ The approach sequences gamified activities in phases: opening games (Kahoot, Jeo
 - [Classroom Games](classroom_games.md)
 - [Use team-based gamified quizzes at the start and end of teaching sessions to complement traditional histology teaching](team-based-gamified-quiz-strategy.md)
 - [Sequence course quests and gamified GamiChallenges through the planning, composition, and revision phases of scientific writing](quest-gamichallenge-writing-sequence.md)
+- [Integrate gamified approaches such as Kahoot! into nursing curricula and ongoing professional development](integrate-gamification-cme-recommendation.md)
 
 ## Examples
 -

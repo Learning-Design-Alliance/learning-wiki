@@ -54,3 +54,4 @@ Exploratory moderator analyses splitting 34 participants into Female/Male (17 ea
 - [Gender had no significant main or interaction effect on post-test scores](gender-no-effect-post-test.md) — related
 - [Gender was not a determining factor in FACT efficacy, although only males showed a significant pre-to-post gain](gender-not-determining-factor-facts.md) — related
 - [Gender was not a significant moderator of the HGC intervention effect on mental-maths gains](gender-no-moderating-effect-hgc-intervention.md) — related
+- [Gender does not moderate the effect of video quality on state anxiety](gender-does-not-moderate-video-quality-anxiety.md) — related

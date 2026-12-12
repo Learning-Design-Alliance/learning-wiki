@@ -94,6 +94,7 @@ Flashcards work because they force retrieval rather than restudy; the act of pul
 - [Implement the Leitner system to skew flashcard exposure toward unknown diagnoses](leitner-system-spaced-repetition-strategy.md)
 - [Target retrieval practice at fundamental equations and prompt coherence-seeking rather than rote recall of complex formulas](retrieval-practice-fundamental-equations-coherence.md)
 - [After a learner errs on a drill item, schedule the next test at a lag long enough to produce many errors](long-lag-rescheduling-after-errors-in-drill-systems.md)
+- [Semi-automatic workflow for generating contextual flashcards with AI and scheduling them in Anki](semi-automatic-ai-flashcard-generation-workflow.md)
 
 ## Examples
 - **[Anki](https://apps.ankiweb.net)** — open-source spaced-repetition system using the SM-2 algorithm; widely used in medical education for high-volume factual material.

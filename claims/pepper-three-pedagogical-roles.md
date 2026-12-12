@@ -58,3 +58,4 @@ Thematic categorical analysis of the 13 included studies, reported in the review
 - [Robot-assisted language learning is a rapidly developing field with increasing implementation of robots as language tutors](rall-field-rapid-development.md) — related
 - [Edutainment, entertainment, programming instruction, and psychological support are the most prevalent functions of educational social robots](prevalent-functions-edutainment-entertainment-programming-psychological-support.md) — related
 - [In special education, robots most often act as teachers delivering lessons, with psychological support the most relevant function](special-education-robots-as-teachers-psychological-support.md) — related
+- [Passive methods remain predominant in classrooms despite being considered less effective for learning](passive-methods-remain-predominant-classrooms.md) — related

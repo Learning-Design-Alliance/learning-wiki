@@ -52,3 +52,4 @@ Mixed ANOVA in the same RCT found "No significant differences were found between
 - [Structured sports games produce significantly higher post-intervention locomotor motor competence than psychomotricity activities and control in 5-year-old children](sg-greater-locomotor-mc-post-intervention.md) — related
 - [Structured sports games produce significantly higher post-intervention manipulative motor competence than psychomotricity activities and control in 5-year-old children](sg-greater-manipulative-mc-post-intervention.md) — related
 - [Significant time-by-group interactions emerged for all six individual motor tests in the randomized trial](time-group-interactions-individual-motor-tests.md) — related
+- [Open physical games improve children's overall FMS more than closed games, but not stability skills](open-games-improve-fundamental-motor-skills.md) — related

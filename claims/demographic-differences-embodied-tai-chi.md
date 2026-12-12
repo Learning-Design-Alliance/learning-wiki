@@ -56,3 +56,4 @@ One-way ANOVA, t-tests, and Scheffé post-hoc tests on the 518-student survey. T
 - [ANOVA by demographic subgroups (sex, residence, year of study, monthly allowance, ethnicity, location) indicated significant group differences at post-test and follow-up](ree-stress-effects-across-demographic-subgroups.md) — related
 - [Problem Project scores show moderate positive correlations with final exam scores across all demographic subgroups](problem-project-correlates-with-final-exam.md) — related
 - [Learned student embeddings are organized and sometimes well-clustered by demographic subgroup](subgroup-clustered-embeddings.md) — related
+- [Confidence and task motivation differ significantly across demographic subgroups in non-parametric comparisons](confidence-motivation-differences-familiar-word-problems.md) — related

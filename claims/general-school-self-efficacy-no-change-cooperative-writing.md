@@ -67,3 +67,4 @@ Pre-post Wilcoxon comparisons in the control class (N = 18) found that "no stati
 - [Cooperative learning significantly increased 6th graders' self-efficacy in Portuguese](cooperative-learning-raises-portuguese-self-efficacy.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — a broader claim this one bears on
 - [Maths self-efficacy showed a statistically significant pre-to-post change in the experimental group, with the printed mean declining slightly](maths-self-efficacy-declines-cooperative-writing.md) — related
+- [The Objectivity subscale showed no statistically significant pre–post change](six-hats-objectivity-subscale-no-significant-change.md) — related

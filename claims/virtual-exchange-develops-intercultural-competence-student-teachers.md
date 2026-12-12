@@ -52,3 +52,4 @@ A quasi-experimental pre-/post-test design with control group across 25 virtual 
 - [Course participants scored higher on social awareness than controls at the end of the course, though the pre-post interaction was not significant](sis-course-social-awareness-endpoint-difference.md) — related
 - [Foreign language competence development through virtual exchange is contextual and not measured by standardised tests](virtual-exchange-foreign-language-gains-contextual.md) — related
 - [Virtual exchange participation develops student teachers' digital-pedagogical competence (TPACK)](virtual-exchange-develops-tpack-student-teachers.md) — related
+- [The experimental group showed significant pre-to-post gains in cultural sensitivity and intercultural empathy, with Cohen's d = 0.844 for the CSQ and 0.691 for the IRI](experimental-group-prepost-gains-csq-iri.md) — related

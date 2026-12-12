@@ -51,3 +51,4 @@ Covariance analysis of physical fitness in the 12-week basketball quasi-experime
 - [The multisport group had significantly larger gains in sit-ups, bent-arm hang, and 4 × 10 m shuttle run performance than the control group](muscular-endurance-agility-larger-gains-msg.md) — related
 - [Significant time-by-group interactions emerged for all six individual motor tests in the randomized trial](time-group-interactions-individual-motor-tests.md) — related
 - [Experimental-group children significantly improved balance beam, 10-m turnback run, and standing long jump performance after the innovative course](cl-experimental-group-motor-skill-gains.md) — related
+- [Control-group students gained hand grip strength more than TPSR-based basketball students](cl-control-greater-grip-strength-gain.md) — related

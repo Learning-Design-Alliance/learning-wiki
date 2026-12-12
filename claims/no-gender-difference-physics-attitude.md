@@ -59,3 +59,4 @@ Nonparametric Mann-Whitney U tests on VASS scores (pre-test n = 239, post-test n
 - [No evidence that female students or statistically underrepresented ethnicities have lower or higher pre-course, post-course, or shift scores on the CLASS in UMI sections](umi-no-gender-ethnic-attitude-gaps.md) — related
 - [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related
 - [PBL did not significantly change 10th-grade students' attitudes and beliefs toward physics measured by the CLASS](pbl-no-significant-class-attitude-change.md) — related
+- [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related

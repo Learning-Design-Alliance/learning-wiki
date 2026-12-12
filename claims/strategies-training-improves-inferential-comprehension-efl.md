@@ -55,3 +55,4 @@ Same quasi-experiment (N=71, ANCOVA with mid-semester covariate). Inferential co
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](nlp-instruction-improves-esp-reading-comprehension.md) — related
 - [Question-generation strategy significantly improves Iranian male EFL learners' reading comprehension](question-generation-improves-male-efl-reading-comprehension.md) — related
 - [Intervention-group students also performed better than control-group students on a learning test after the intervention](ig-better-learning-test-postintervention.md) — related
+- [The VWM intervention significantly improved reading comprehension in students with SLD compared with the control group](vwm-intervention-improves-reading-comprehension-sld.md) — related

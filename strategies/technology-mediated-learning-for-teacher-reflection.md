@@ -49,6 +49,7 @@ The article recommends computer-facilitated learning and activities to foster re
 - [Provide teachers with training periods on how, when, and where to use language-learning technologies](teacher-training-periods-for-language-technology.md)
 - [Train L2 teachers in social media and digital literacy through pre- and in-service teacher education](l2-teacher-social-media-digital-literacy-training.md)
 - [Train language instructors in L2 digital literacy within pre- and in-service teacher education](instructor-l2-digital-literacy-training.md)
+- [Shift teachers from knowledge transmitters to learning facilitators and strengthen PBL teacher training](teacher-facilitator-role-pbl-legal.md)
 
 ## Examples
 -

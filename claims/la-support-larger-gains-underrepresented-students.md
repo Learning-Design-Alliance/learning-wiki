@@ -51,3 +51,4 @@ Markov-model subgroup analysis (Figure 3b) of AALANA science majors in high-attr
 - [Exposure to Learning Assistants in high-attrition science courses is associated with a 9 percentage point higher six-year graduation rate](la-support-9pp-sygr-increase.md) — a broader claim this one bears on
 - [Learning Assistant support is associated with higher year-to-year persistence throughout students' time at RIT](la-support-year-to-year-persistence-gains.md) — related
 - [LA support is associated with larger predicted DFW-rate decreases for BIPOC students than for their White peers, achieving equity of individuality](la-support-larger-dfw-decreases-bipoc.md) — related
+- [White and continuing-generation students showed significantly higher STEM course grades than BIPOC and first-generation peers in preliminary descriptive comparisons](stem-grade-gaps-race-generational-descriptive.md) — related

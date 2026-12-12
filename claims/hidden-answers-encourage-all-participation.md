@@ -50,3 +50,4 @@ Descriptive results from the 61-webinar residency program. The digital platform 
 - [Students report a far higher likelihood of answering questions in class when handsets are used than when responding by raising hands or verbally](evs-raises-participation-likelihood-vs-hands-verbal.md) — related
 - [Hiding task solutions by default is argued to promote active learning in interactive notebooks](hidden-solutions-promote-active-learning.md) — related
 - [Lecturers found EVS lectures difficult to prepare but reported that EVS encouraged student participation and helped identify where students were having difficulty](lecturers-report-evs-preparation-burden-and-participation-benefits.md) — related
+- [74% of experimental-group students reported that the platform encouraged more active engagement than traditional methods](74-percent-motivation-ai-platform.md) — related

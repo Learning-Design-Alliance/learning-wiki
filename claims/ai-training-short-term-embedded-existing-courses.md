@@ -54,3 +54,4 @@ Systematic review synthesis of 11 studies answering research question 1 on train
 - [PreK-12 and higher education differ in AI curriculum focus: AI literacy courses in PreK-12 versus incorporation of AI in teaching methodologies in higher education, and dropout prediction is concentrated in higher education](prek12-higher-ed-ai-focus-differences.md) — related
 - [Teachers Feel Confident to Teach AI but Many Not in the Short-Term Without Specific Training](teachers-confident-but-need-training.md) — related
 - [Current SEL implementations are frequently fragmented into short weekly sessions or standalone modules separated from the academic curriculum](sel-implementations-fragmented-weekly-modules.md) — related
+- [Pre-service teachers in the intervention strategically embedded AI in instructional activities to achieve specific pedagogical goals](pst-strategic-ai-instructional-embedding.md) — related

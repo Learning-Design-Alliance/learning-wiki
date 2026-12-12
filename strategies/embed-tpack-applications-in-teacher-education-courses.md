@@ -49,7 +49,8 @@ The article recommends that universities give prospective teachers opportunities
 - [Before the intervention, the experimental and control groups did not differ significantly in self-efficacy toward science education](../claims/pretest-equivalence-self-efficacy-groups.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Map the progression of Intelligent-TPACK dimensions onto SQD-model pillars with curated AI tools, and embed self-efficacy sources in teacher training](map-itpack-onto-sqd-pillars.md)
 
 ## Examples
 -

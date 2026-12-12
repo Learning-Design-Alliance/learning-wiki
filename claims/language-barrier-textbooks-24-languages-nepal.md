@@ -51,3 +51,4 @@ Narrative review citing Ministry of Education, Science and Technology (2017) and
 - [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with gains in French on skills that were not explicitly taught.](haitian-creole-instruction-french-gains.md) — related
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related
 - [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](mother-tongue-fundamental-years-detrimental-impact.md) — a broader claim this one bears on
+- [Trilingual reform and English-medium professional training are a specific focus of educational capacity development in Kazakhstan](trilingual-reform-education-capacity-kazakhstan.md) — related

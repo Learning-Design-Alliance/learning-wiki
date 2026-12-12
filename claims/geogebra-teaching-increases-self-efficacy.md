@@ -51,3 +51,4 @@ Because Lilliefors normality sig. was smaller than α = 0.05 for both classes, t
 - [GeoGebra based teaching produces greater increases in students' self-regulated learning than conventional learning](geogebra-teaching-increases-self-regulated.md) — related
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related
+- [Students taught with GeoGebra-integrated instruction reported high motivation and positive perceptions toward learning quadratic functions](geogebra-instruction-raises-quadratic-motivation.md) — related

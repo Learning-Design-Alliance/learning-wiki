@@ -47,3 +47,4 @@ Item-level pretest-posttest comparison for the experimental group (Table 7): ite
 ## Related Claims
 - [In a quasi-experiment with pretest-posttest and control group, intercultural sensitivity development activities integrated with a scientific research methods course produced a significantly greater pretest-posttest change in intercultural sensitivity than the standard course](integrated-intercultural-activities-greater-sensitivity-gain.md) — a broader claim this one bears on
 - [Experimental-group students reported larger cultural gains than control-group students, including respect for values and beliefs (92% vs 80%) and awareness of social issues (88% vs 71%)](song-education-cultural-gains.md) — related
+- [The experimental group showed significant pre-to-post gains in cultural sensitivity and intercultural empathy, with Cohen's d = 0.844 for the CSQ and 0.691 for the IRI](experimental-group-prepost-gains-csq-iri.md) — related

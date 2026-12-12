@@ -150,3 +150,5 @@ Open questions include how effects scale in online and hybrid settings, where in
 - [Personalized assignments promoted student collaboration and discussion while making mechanical copying much less likely](personalized-assignments-promote-collaboration-reduce-copying.md) — related
 - [Inquiry-oriented elementary science programs emphasizing professional development without science kits improve achievement (weighted ES=+0.36 in 10 studies)](inquiry-pd-without-kits-positive-effect.md) — related
 - [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related
+- [Collaborative gains from active methodologies rely on structured roles, clear goals, shared rubrics, and teacher guidance](collaborative-gains-rely-on-structure-and-teacher-guidance.md) — related
+- [Team-based competitive–collaborative setups outperform pure competition on behavioural indicators](team-competitive-collaborative-beats-pure-competition.md) — a narrower finding that bears on this claim

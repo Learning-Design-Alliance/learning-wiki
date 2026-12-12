@@ -66,3 +66,4 @@ The grade-separated ANCOVAs on Classroom Peer Context Questionnaire dimensions f
 - [Formative self- and peer-assessment interventions improved sixth graders' self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — related
 - [The ISI intervention shows no main effect on first graders' self-regulation gains from fall to spring](isi-no-main-effect-self-regulation-gains.md) — related
 - [Third-grade students in the program gained in child-reported assertiveness and teacher-reported sociability](third-grade-assertiveness-sociability-gains.md) — reports the opposite
+- [Six of nine social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — related

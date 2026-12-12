@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: gohar-rahman-2025
     resource: "https://doi.org/10.53761/srkt0510"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Students and the analysis identified fabricated AI outputs, digital literacy gaps, and cultural biases as challenges pointing to risks of over-reliance and superficial engagement. [→ Gohar Rahman 2025](#gohar-rahman-2025)

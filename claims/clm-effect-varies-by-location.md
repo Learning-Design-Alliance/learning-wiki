@@ -73,3 +73,4 @@ Authors' interpretation (type e) offered in the Discussion to explain the locati
 - [Country of residence is the strongest moderator, explaining 45% of variance, with China, Indonesia and the UK differing significantly](country-moderator-45-percent.md) — related
 - [Educational level and study location do not significantly moderate the effectiveness of informal PjBL](level-and-location-no-moderating-effect.md) — related
 - [Between-school differences and covariate-explained variance vary widely across countries and educational outcomes](design-parameters-vary-widely-across-countries-outcomes.md) — related
+- [AI intervention effects vary significantly by country, with Palestine (g = 6.538), Ethiopia (g = 2.559), and the UAE (g = 2.182) showing the highest impacts](ai-effect-country-moderator-preservice-teachers.md) — related

@@ -54,6 +54,7 @@ The article's pedagogical approach sequences comprehensive genAI instruction bef
 - [Train teachers in prompt engineering, evaluating AI-generated responses, ethical and privacy considerations, and integrating AI outputs into pedagogical decision-making](teacher-training-ai-tools-prompt-evaluation-ethics.md)
 - [Train instructional designers in prompt engineering, articulating prompt objectives, context, and example outputs to improve GenAI-assisted design](prompt-engineering-training-for-instructional-designers.md)
 - [Sequenced skillfulness assessment and ethics sign-off across the training pathway](pat-sequenced-assessment-ethics-pathway.md)
+- [Four-phase AI-integrated programming curriculum moving from novelty trigger to collaborative co-creation](four-phase-ai-integrated-programming-curriculum.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Analysis of the TRIAD evaluation of the Building Blocks curriculum in 42 low-res
 - [Teacher-induced learning has low persistence, with three-quarters or more fading out within one year](teacher-induced-learning-low-persistence.md) — reports the opposite
 - [Building Blocks pre-K math impacts faded as control-group children caught up: treatment gains ran about .50 sd faster than controls during the pre-K year but not afterward](building-blocks-counterfactual-catch-up-fadeout.md) — related
 - [The rescaling artifact cannot by itself explain the majority of fadeout of early interventions or of teacher effects](rescaling-artifact-cannot-explain-majority-of-fadeout.md) — related
+- [Chemical kinetics learning gains persisted to the final exam but diminished in magnitude, with a 28.4% decrease in experimental-group mean scores](kinetics-concept-retention-diminished-final-exam.md) — a narrower finding that bears on this claim

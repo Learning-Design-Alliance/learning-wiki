@@ -58,3 +58,4 @@ Authors' discussion of implementation barriers: they state "a majority of univer
 - [The author identifies five barriers to teaching climate change: knowledge pollution, inter/transdisciplinarity, psychological barriers, onto-epistemological barriers, and faculty/institutional barriers](five-barriers-climate-pedagogy.md) — related
 - [Majorities of flipped-classroom students reported increased workload and fragmented knowledge delivery](flipped-workload-fragmented-concerns.md) — related
 - [PBL implementation challenges include increased workload, larger-than-recommended group sizes, and need for specialized training (review-reported)](pbl-implementation-challenges-workload-group-size.md) — related
+- [The review identifies educator resistance and resource constraints as PBL implementation challenges in legal education, with advocacy and partnerships as countermeasures](pbl-legal-implementation-challenges-countermeasures.md) — related

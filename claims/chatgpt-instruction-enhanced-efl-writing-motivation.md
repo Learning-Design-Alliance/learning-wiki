@@ -63,3 +63,4 @@ Independent-samples t-test comparing the ChatGPT-integrated experimental group w
 - [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related
 - [AI-integrated instruction yields moderate-to-large gains in undergraduate EAP students’ metacognitive strategy use compared with conventional instruction](ai-integrated-instruction-metacognitive-strategy-gains.md) — related
 - [More than 70% of ChatGPT-feedback students reported positive affective engagement in English academic writing](chatgpt-positive-affective-engagement-efl-writing.md) — related
+- [STEM undergraduates in a DeepSeek-assisted scientific writing condition reported higher post-task scientific writing self-efficacy than students in a traditional-support condition](deepseek-assisted-writing-higher-writing-self-efficacy.md) — related

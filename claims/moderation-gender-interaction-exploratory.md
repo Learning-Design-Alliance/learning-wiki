@@ -74,3 +74,4 @@ Exploratory gender interaction (n=328), robust to permutation testing and baseli
 - [Across confirmatory analyses, motivation depended on fewer user characteristics under personalization, and subject and usage interval did not moderate its effect](personalization-fewer-moderators-subject-interval-null.md) — related
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related
 - [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related
+- [Gender differences in belonging-to-achievement effect estimates: no clear significance by IV confidence intervals, but significant under KLS and in OLS](gender-differences-belonging-effect-estimates-mixed.md) — related

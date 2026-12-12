@@ -93,3 +93,4 @@ In the same series of planned models, the pre-test sound deletion effect "was no
 - [Type of additional training (PA, LSK, or decoding) had no effect on post-test dynamic reading scores in struggling beginner readers](training-condition-no-effect-dynamic-decoding.md) — related
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — related
 - [Poorer baseline letter-speech sound mapping fluency predicts lower reading fluency gains in untrained dyslexics, but not in trained dyslexics](baseline-mapping-fluency-predicts-gains-untrained-only.md) — related
+- [MSA elements can be beneficial in specific task conditions: participants performed better with MSA words in deletion tasks, and MSA phoneme isolation moderately predicted reading fluency](msa-advantage-deletion-tasks-fluency-prediction.md) — related

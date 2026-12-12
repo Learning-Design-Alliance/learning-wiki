@@ -66,3 +66,4 @@ The same synthesis section reports previous studies "in diminishing the anxiety 
 - [Gamified approaches contribute to enhancements in English language skill proficiency and overall linguistic capability](gamification-enhances-english-skill-proficiency.md) — related
 - [Reward techniques show positive meta-analytic effects for gamification and personalization, but perceptual fluency did not directly affect learning outcomes](reward-techniques-meta-analytic-effects-mixed.md) — a broader claim this one bears on
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
+- [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — a narrower finding that bears on this claim

@@ -44,6 +44,7 @@ The article recommends that reflection upon practical experiences, and especiall
 - [Guided reflection sessions built on video-recorded teaching with smart-ring arousal episodes (critical incident technique and stimulated recall)](arousal-episode-guided-reflection-strategy.md)
 - [Use MET video feedback with novice-led think-aloud discourse in teacher education, prompting trainees to also identify positive aspects of their teaching](met-feedback-novice-led-discourse-strategy.md)
 - [Analyzing Video Replays](analyzing_video_replays.md)
+- [Embed a timestamped three-step annotation heuristic with theory-aligned prompts in practicum seminars](timestamped-three-step-annotation-heuristic-strategy.md)
 
 ## Examples
 -

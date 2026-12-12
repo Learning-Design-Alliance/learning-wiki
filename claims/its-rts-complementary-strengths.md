@@ -51,3 +51,4 @@ Comparative analysis section of the systematic review of 86 studies, contrasting
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related
 - [Reviewed literature identifies personalisation, adaptive support, rapid feedback, and teacher-facing automation as recurring pedagogical opportunities of AI in mathematics education](ai-math-pedagogical-opportunities-personalisation-feedback.md) — related
 - [ID and LS have complementary strengths that together can support research-integrated instructional design](id-ls-complementary-strengths.md) — related
+- [ChatGPT and DeepSeek show complementary pedagogical strengths in higher education: ChatGPT in creative ideation and motivation, DeepSeek in analytical accuracy](chatgpt-deepseek-complementary-strengths.md) — related

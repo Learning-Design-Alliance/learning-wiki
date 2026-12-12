@@ -55,3 +55,4 @@ Quasi-experimental case-control study of 63 second-year medical students at Al-N
 - [Flipped learning did not produce a significantly greater knowledge gain than traditional lectures in the haematology course, though the increase was significant within the flipped group](flipped-learning-knowledge-gain-not-significant-haematology.md) — related
 - [Post-test achievement did not differ significantly between the two flipped course groups](no-posttest-difference-between-flipped-course-groups.md) — related
 - [Flipped-classroom ACLS instruction produces no statistically significant difference in simulation-based competency scores versus lecture-based instruction among senior medical students](flipped-classroom-acls-simulation-competency-null.md) — related
+- [Cognitive learning gains from pre-test to post-test were statistically significant only in the flipped classroom group, not in the traditional classroom group](cl-fcm-cognitive-gain-within-group-only.md) — related

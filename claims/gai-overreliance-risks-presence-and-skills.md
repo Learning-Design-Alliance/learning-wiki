@@ -79,3 +79,4 @@ Authors' conceptual interpretation in the framework development section, not a t
 - [GAI use interacted positively with critical thinking skills in predicting in-depth learning, amplifying effects for students with high critical thinking](gai-amplifies-critical-thinking-interaction-in-depth-learning.md) — related
 - [The review reports concerns that inappropriate use of emerging technologies can decrease social interaction and critical thinking](inappropriate-tech-use-social-interaction-critical-thinking.md) — related
 - [Extensive reliance on self-paced AI tools was perceived to reduce peer interaction opportunities in ESL classrooms](self-paced-ai-reduces-peer-interaction-esl.md) — a narrower finding that bears on this claim
+- [GAI use in higher education raises risks of student overreliance, diminished metacognitive engagement, and demotivation for independent study](gai-overreliance-reduces-metacognitive-engagement.md) — related

@@ -48,3 +48,4 @@ Secondary outcome in the same crossover study, measured with a 6-item postinterv
 - [Adherence to the AI-driven virtual patient simulator intervention was lower than to actor-based simulation, with mean AI-CST completion time under the nominal 3 hours](ai-cst-adherence-and-time-on-task.md) — related
 - [The self-reported communication skills attainment increase was lower for AI-driven virtual patient simulator training than for actor-based simulation](ai-cst-attainment-gain-lower-than-ab-cst.md) — related
 - [Post hoc analysis suggests OSCE equivalence and non-inferiority of AI-VSP for other learning outcomes and satisfaction](ai-vsp-equivalence-non-inferiority-post-hoc.md) — reports the opposite
+- [Students in the ActivAI pilot reported high satisfaction with AI-driven personalization (M = 4.49), with lower dispersion in Civil Engineering than in Nutrition](activai-pilot-satisfaction-m449-disciplinary-variation.md) — related

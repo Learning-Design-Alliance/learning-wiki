@@ -75,7 +75,7 @@ Learning communities work because knowledge is socially constructed and because 
 - [Structure positive interdependence through goal, role, and reward interdependence in cooperative base groups](structure-positive-interdependence-goal-role-reward.md)
 - [Use small groups of well-known co-students with rotating roles as simulator and respondent to foster psychological safety and peer learning](small-familiar-groups-rotating-roles-vr-simulation-strategy.md)
 - [Structure in-class peer-discussion activities purposefully to promote equitable participation](structure-peer-discussions-for-equity.md)
-- [Promote cooperation strategies from the early stages of schooling: clear group roles, responsibilities, open communication and a supportive environment](early-group-cooperation-strategies.md)
+- [Promote cooperation strategies from the early stages of schooling: clear group roles, responsibilities, open communication and a supportive environment](early-group-cooperation-strategies-strategy.md)
 - [Structure class time around interactive group work with rotating group assignments to break down barriers between students of different backgrounds](rotating-group-work-class-structure-strategy.md)
 - [Crowd-sourcing content from a whole research group distributes workload and sustains an outreach account over time](crowd-sourced-outreach-content-strategy.md)
 - [Use online discussion and autonomous learning tasks as the highest-engagement blended activities, with early detection of declining enthusiasm](online-discussion-autonomous-learning-engagement-strategy.md)

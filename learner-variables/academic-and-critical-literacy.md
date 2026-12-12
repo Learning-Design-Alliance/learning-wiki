@@ -13,7 +13,7 @@ generated:
 # Academic and Critical Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 105 claims (74 show a difference, 23 mixed, 8 no difference) · 79 studies (29 causal, 17 associational, 9 review, 8 quant-synthesis, 7 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 14 of 79 report an effect size · 102 claims rest on one study
+> **Evidence** · 107 claims (76 show a difference, 23 mixed, 8 no difference) · 81 studies (31 causal, 17 associational, 9 review, 8 quant-synthesis, 7 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 15 of 81 report an effect size · 104 claims rest on one study
 
 ## Description
 This page brings together two related factors from the Learner Variability Navigator; its third, Core Academic Literacies (general fluency across the core subjects), is on [prior knowledge](prior-knowledge.md). Disciplinary literacy is the ability to read, write, speak and present in the ways each discipline uses (proofs, lab reports, historical arguments) and, for adults, in real-world domains such as health and finance. Critical literacy is the ability to identify a text's purpose, motives and possible biases, which supports comprehension and critical thinking and prepares learners for civic participation.
@@ -155,6 +155,8 @@ They are assessed through performance tasks rather than a single test: argumenta
 - [A four-session media literacy intervention improved eleventh-graders’ conceptual, attitudinal, and critical media literacy about weight-control product digital marketing](../claims/media-literacy-intervention-improves-adolescent-advertising-literacy.md) [+M] — measured as an outcome of the instruction studied
 - [Intervention-group students improved significantly from baseline to follow-up on conceptual and critical media literacy and persuasion resistance efficacy, while the comparison group did not change](../claims/intervention-group-significant-prepost-gains-comparison-unchanged.md) [+M] — measured as an outcome of the instruction studied
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](../claims/structured-ai-integration-critical-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [AI-GBP produced a strong multivariate effect on the three AI literacy subconstructs, with the largest gain in critical appraisal and only modest gain in technical understanding](../claims/aigbp-subconstruct-mancova-critical-appraisal-largest.md) [+M] — measured as an outcome of the instruction studied
+- [All three information and information literacy mini-competency scores rose from pre-test to post-test after the MOOC, in one group with no comparison group](../claims/all-three-information-literacy-mini-competencies-improved.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Functional Health Literacy in Adults (TOFHLA)** (Parker et al., 1995): This test measures the reading comprehension and numeracy skill components of health literacy in adults using real-life health situations.

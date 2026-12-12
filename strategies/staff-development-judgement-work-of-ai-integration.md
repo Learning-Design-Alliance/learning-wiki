@@ -48,6 +48,7 @@ For the shift from teacher-centric delivery to AI-augmented facilitation, the ar
 - [Use technology-mediated learning to shift the trainer's role from knowledge provider to facilitator and foster reflection](technology-mediated-learning-for-teacher-reflection.md)
 - [Refocus education from reckoning skills towards judgement skills and problem formulation](prioritise-judgement-skills-and-problem-formulation-curriculum.md)
 - [Differentiate GenAI training by students' likely work function and integrate GenAI literacy across courses with faculty development](differentiated-genai-training-by-function.md)
+- [Map the progression of Intelligent-TPACK dimensions onto SQD-model pillars with curated AI tools, and embed self-efficacy sources in teacher training](map-itpack-onto-sqd-pillars.md)
 
 ## Examples
 -

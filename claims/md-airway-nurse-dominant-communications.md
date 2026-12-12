@@ -85,3 +85,4 @@ Same descriptive communication analysis across 30 sessions. The article reports 
 
 ## Related Claims
 - [Alpha-band communication TI deviates more from baseline than all-frequency-band TI, suggesting greater informational value for synchronization](alpha-band-ti-deviates-more-from-baseline.md) — related
+- [The authors attribute significantly increased utterance duration among core team members to more detailed information sharing and verification](cl-utterance-duration-information-sharing.md) — related

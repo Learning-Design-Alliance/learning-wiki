@@ -106,3 +106,4 @@ Post-hoc comparison following the ANCOVA on post-test AT scores in the quasi-exp
 - [Overall performance post-test scores did not differ significantly between groups unadjusted (P-value = 0.16), but the covariate-adjusted ANCOVA showed a significant difference in post-test performance](eportfolio-performance-posttest-ns-ancova-significant.md) — related
 - [Students using GMCLMS scored significantly higher than Moodle controls on the post-test total achievement score in an OOP course](gmclms-post-achievement-total-score-significant.md) — related
 - [Skills learned from examples and problems were retained well over one year, with some advantage for the experimental groups](one-year-retention-example-learned-factoring-geometry.md) — related
+- [A seven-week soft skills program produced statistically significant large group effects on all four soft skills outcomes in gifted high school students](soft-skills-program-large-group-effects-gifted.md) — related

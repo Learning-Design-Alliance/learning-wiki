@@ -57,3 +57,4 @@ The review's synthesis of the automated assessment literature identifies bias ag
 - [Automated AI assessment systems reduce grading time and improve evaluation consistency in nursing education](automated-ai-assessment-reduces-grading-time-bias.md) — related
 - [Explicit prompt-level anti-bias instructions fail to prevent style-based grading bias in LLMs](prompt-instructions-fail-to-debias-llm-grading.md) — a narrower finding that bears on this claim
 - [AI writing platforms frequently misflag locally appropriate Pakistani English expressions as errors](ai-flags-pakistani-english-as-errors.md) — a narrower finding that bears on this claim
+- [Generative AI models trained predominantly on Western corpora risk reproducing and amplifying cultural biases in LMIC educational settings](western-corpora-cultural-bias-risk-lmic-ai.md) — possibly the same claim (merge candidate)

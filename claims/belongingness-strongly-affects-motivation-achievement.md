@@ -79,3 +79,4 @@ In its What Does the Research Say? section, the primer attributes this synthesis
 - [The hypothesized mediated moderation was not supported because motivation did not increase](mediated-moderation-not-supported.md) — related
 - [Sense of belonging significantly predicts intent to persist among physics and astronomy graduate students](sb-significantly-predicts-ip-physics-grad.md) — a narrower finding that bears on this claim
 - [Sense of belonging to math predicts intent to pursue math beyond other predictors](sense-of-belonging-predicts-math-intent.md) — a narrower finding that bears on this claim
+- [First-year students taught by intervention-group tutors showed significantly greater increases in academic motivation and academic self-efficacy than control students](pal-fa-student-motivation-self-efficacy.md) — related

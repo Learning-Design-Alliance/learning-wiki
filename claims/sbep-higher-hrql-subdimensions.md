@@ -50,3 +50,4 @@ Between-group Mann Whitney U comparison of Kid-KINDL scores after 4 months (Tabl
 - [Four months of school-based exercise practices significantly reduced body weight and BMI in 9-11 year old girls compared with a control group](sbep-reduced-weight-bmi-girls.md) — related
 - [School-based exercise practices reduced obesity and overweight prevalence in 9-11 year old girls over 4 months, while the control group's change was not significant](sbep-reduced-obesity-overweight-prevalence.md) — related
 - [Cognitive activity training significantly improved quality of life (PedsQL total and subdomains) in refugee children](cat-improves-pedsql-quality-of-life.md) — related
+- [Only cognitive reconstruction, alternative activities, and self-comfort showed significant between-group differences among the strategy sub-dimensions](picture-book-positive-strategy-subdimension-differences.md) — related

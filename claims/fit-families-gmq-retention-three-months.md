@@ -49,3 +49,4 @@ Wilcoxon Signed Rank Tests from post-test to follow-up for both groups in the pi
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [In the Fit Families pilot, the home-based group showed a significant pre-to-post increase in GMQ scores while the workshop group did not](fit-families-home-group-significant-gmq-gain.md) — related
 - [No significant differences between workshop and home-based groups in GMQ scores at any time point](fit-families-no-between-group-gmq-differences.md) — related
+- [Environmental knowledge scores did not change significantly from post-test to the four-month retention measurement in either group](outdoor-pe-knowledge-retention-four-months.md) — related

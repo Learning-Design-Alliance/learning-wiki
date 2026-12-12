@@ -52,3 +52,4 @@ Mapping of the 100 identified tools in the scoping review. The review reports va
 - [Mental health nursing assessment overemphasizes knowledge and attitudes relative to practical skills, risking theoretically knowledgeable but hands-on incompetent clinicians](mhn-assessment-overemphasizes-knowledge-attitudes-over-skills.md) — related
 - [PHASe and ACMQ are the most frequently used scales in mental health nursing competence assessment](phase-and-acmq-most-used-mhn-scales.md) — related
 - [Lack of ID training carries clinical costs including diagnostic overshadowing, mis-diagnosis, off-label antipsychotic prescribing and over-use of physical restraint](untrained-psychiatrists-id-diagnostic-overshadowing-costs.md) — related
+- [Where fairness evidence exists it mostly addresses clusters 4 and 1, and only ISTOF provided evidence for all four fairness clusters](fairness-evidence-clusters-istof-only-all-four.md) — related

@@ -56,3 +56,4 @@ Repeated-measures ANOVA (Group × Time) in the 16-week quasi-experimental study.
 - [From pre-test to post-test, the experimental group improved significantly in all physical fitness variables, afterschool physical activity and sedentary time](eg-prepost-gains-fitness-pa-sedentary.md) — related
 - [Cardiorespiratory fitness improved in the CVE and control groups but significantly decreased in the CE group after the 10-week intervention](cve-improves-cardiorespiratory-fitness-ce-decreases.md) — related
 - [Cardiorespiratory endurance showed no significant pre-post change in either the control or the experimental group](cardiorespiratory-endurance-unchanged-both-groups.md) — reports the opposite
+- [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related

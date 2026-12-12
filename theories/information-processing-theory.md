@@ -18,7 +18,7 @@ sources:
 # Information Processing Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 178 claims (109 for, 67 mixed, 2 against) · 117 studies (58 causal, 29 associational, 18 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 25 of 117 report an effect size · 173 claims rest on one study
+> **Evidence** · 179 claims (110 for, 67 mixed, 2 against) · 118 studies (59 causal, 29 associational, 18 review, 6 quant-synthesis, 4 theoretical, 2 design), `q1`–`q4` · 26 of 118 report an effect size · 174 claims rest on one study
 
 ## Description
 Information Processing Theory treats learning as the movement and transformation of information through attention, working memory, encoding, storage, and retrieval. In broad terms, the theory asks what learners notice, how much they can actively process at once, how they organize new information, and how it becomes retrievable later.
@@ -242,6 +242,7 @@ Information processing models are often criticized as overly linear and serial, 
 - [Access to earlier examples depends on relative similarity: similar story lines aid access when principles are confusable but have little effect when principles are distinctive](../claims/relative-similarity-determines-example-access.md) [+W] — attached 2026-12-12 from Ross (1987), which proposed "Framework of remindings: noticing an earlier problem via relative similarity, then analogical use by mapping"; tests this page's relationship.
 - [Learning two interfering picture lists produces retroactive interference followed by significant absolute recovery of target-list free recall over a 16-36 min delay](../claims/spontaneous-recovery-picture-free-recall.md) [+W] — attached 2026-12-12 from Wheeler (1995), which proposed "Retrieval inhibition account of spontaneous recovery: retroactive interference inhibits access to target memories, and recovery reflects dissipation of the inhibition over time".
 - [With categorized word lists and a within-subjects test split, interfering-list learning significantly reduced target recall immediately, and target recall showed significant absolute recovery by the 30-min delayed test](../claims/spontaneous-recovery-categorized-lists-within-subjects.md) [+W] — attached 2026-12-12 from Wheeler (1995), which proposed "Retrieval inhibition account of spontaneous recovery: retroactive interference inhibits access to target memories, and recovery reflects dissipation of the inhibition over time".
+- [The VWM intervention significantly improved reading comprehension in students with SLD compared with the control group](../claims/vwm-intervention-improves-reading-comprehension-sld.md) [+W] — attached 2026-12-12 from Okur et al. (2025), which proposed "Verbal working memory as a cognitive bottleneck coordinating decoding and comprehension"; tests this page's relationship.
 
 ## The evidence by question
 - *How large should a unit be, and does grouping static material help?* [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S]

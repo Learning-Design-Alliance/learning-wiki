@@ -56,6 +56,7 @@ The review recommends a three-part practice response to its synthesis: treat LLM
 - [Strategies for integrating GenAI in STEAM teaching: outcome-anchored lesson planning, differentiation, inquiry and project variants, assessment redesign, and integrity as pedagogy](genai-steam-integration-strategies.md)
 - [Adapt non-invigilated written assessments and their marking criteria in response to Gen-AI susceptibility](adapt-non-invigilated-assessments-marking-criteria-for-genai.md)
 - [Adopt a differentiated integration strategy for GenAI in undergraduate medical education rather than uniform adoption](differentiated-genai-integration-strategy.md)
+- [Replace prohibition with transparent declaration of GAI use and redesign assessment tasks toward deep reflection and critical analysis](transparency-declaration-gai-use-strategy.md)
 
 ## Examples
 -

@@ -105,3 +105,4 @@ Random-effects meta-analysis of randomized trials comparing virtual patients wit
 - [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — reports the opposite
 - [Virtual simulation improves applied knowledge (clinical reasoning know-how) compared with control groups](virtual-simulation-improves-applied-knowledge-clinical-reasoning.md) — related
 - [VR medical education significantly improves skills of current and prospective health personnel (g = 0.72)](vr-education-improves-health-personnel-skills.md) — related
+- [Participants rated CBT Trainer moderately favorably against traditional peer role-play (mean 5.90/10)](cbt-trainer-moderate-favorability-vs-role-play.md) — related

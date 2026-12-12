@@ -114,3 +114,4 @@ Summary of adherence, dosage, and satisfaction data across the three Developing 
 - [Implementation fidelity across the 19 study schools was relatively high, with fidelity index scores ranging from 12 to 22 on an index with a maximum of 23.](high-fidelity-implementation-across-19-schools.md) — related
 - [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — related
 - [Teachers implemented SEE Learning with high completion and fidelity and minimal preparation time](see-learning-high-implementation-fidelity-feasibility.md) — related
+- [Fidelity observations found movement assessment and individual feedback in fewer than half of lessons, while class engagement increased over the intervention](mogba-fidelity-observation-adherence.md) — a narrower finding that bears on this claim

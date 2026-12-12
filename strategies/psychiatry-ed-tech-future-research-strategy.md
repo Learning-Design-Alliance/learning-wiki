@@ -69,6 +69,7 @@ The review recommends that future research focus on large-scale, well-controlled
 - [Develop and adopt standardized guidelines for implementing and reporting LLM assessments in medical domains](standardized-llm-medical-reporting-guidelines.md)
 - [Prioritize methodologically sound research on long-term effectiveness, other outcomes, cost-effectiveness, and untested forms of digital education for communication skills training](future-research-needs-communication-digital-education.md)
 - [Evaluate low‐cost instructional approaches such as DVD tutorials and stand‐alone video presentations for short‐term certification courses](explore-dvd-video-low-cost-instructional-methods.md)
+- [Standardize implementation reporting (duration, assessment alignment, teacher preparation, collaboration structures) in reviews and primary studies of active methodologies](standardize-implementation-reporting-active-methodologies.md)
 
 ## Examples
 -

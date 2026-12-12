@@ -68,3 +68,4 @@ Pearson correlation analysis (N = 733, Table 2). Locomotor skills showed only a 
 - [IQ and working memory are reliable predictors of academic achievement at the beginning of school when domain knowledge is not controlled](iq-and-wm-predict-early-academic-achievement.md) — related
 - [In latent-variable SEM models, intelligence — not working memory — is the significant direct predictor of academic outcomes in both childhood and early adulthood](sem-iq-only-significant-predictor.md) — related
 - [Locomotor skill gains plateau after about 4 weeks of the high-dosage intervention, while object control gains continue between weeks 4 and 8](motor-intervention-dosage-plateau-pattern.md) — related
+- [FMS, attention, and social emotional skills show selective positive partial correlations after the intervention](fms-attention-social-emotional-correlations.md) — related

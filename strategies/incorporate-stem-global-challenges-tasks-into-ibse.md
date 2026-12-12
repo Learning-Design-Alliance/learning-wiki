@@ -48,6 +48,7 @@ The article's forward-looking recommendation is to enrich inquiry-based teaching
 ## Related Strategies
 
 - [Design empirical feedback in digital inquiry environments to explicitly prompt interpretation and strategic revision](feedback-designs-prompting-interpretation-revision.md)
+- [Incorporate STEM projects, hands-on scientific investigations, and play-based STEM activities to enrich students' conceptions of science and scientific careers](stem-projects-hands-on-activities-scientist-conceptions.md)
 
 ## Examples
 -

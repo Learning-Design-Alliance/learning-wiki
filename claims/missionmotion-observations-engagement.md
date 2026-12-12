@@ -49,3 +49,4 @@ Qualitative classroom observation during the pilot sessions corroborated the que
 - [A pilot with five ninth-grade groups showed strong engagement and positive usability with MissionMotion](missionmotion-pilot-engagement-usability.md) — related
 - [Open-ended responses and classroom observations showed students valued real-time feedback and competition, with previously passive students becoming involved](missionmotion-student-perceptions-observations.md) — a broader claim this one bears on
 - [With the rotation-compensated apps, no student group results were entirely inconsistent with measured motion](no-inconsistent-results-with-rotation-compensated-apps.md) — related
+- [In the ActivAI pilot, the Participation dimension (M = 4.43) was corroborated by instructor-observed increases in voluntary questioning and time on task](activai-pilot-participation-engagement-m443.md) — related

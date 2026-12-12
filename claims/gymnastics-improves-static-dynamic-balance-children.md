@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: yu-q-2025
     resource: "https://doi.org/10.3389/fpsyg.2025.1549741"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After a 12-week gymnastics intervention, children aged 3–6 showed significant improvement in static balance (one-foot standing with eyes open and closed) and dynamic balance (balance beam walking) (p < 0.01). [→ Yu Q 2025](#yu-q-2025)

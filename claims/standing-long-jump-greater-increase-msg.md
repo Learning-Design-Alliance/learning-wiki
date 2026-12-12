@@ -54,3 +54,5 @@ Results-section mixed ANOVA of the primary standing long jump outcome in the qua
 - [Significant time-by-group interactions emerged for all six individual motor tests in the randomized trial](time-group-interactions-individual-motor-tests.md) — related
 - [HPECM students showed significantly lower waist-to-hip ratio and significantly higher lung capacity, 20-meter shuttle run, grip strength, and standing long jump scores than control students](hpecm-improves-physical-fitness-mixed.md) — related
 - [Structured PE (HS and OPE) produced significantly greater improvements than free play in standing long jump, 10-m shuttle run, and balance beam walking in preschoolers](hs-ope-greater-fitness-gains-than-free-play.md) — related
+- [The MOGBA group showed declining muscular fitness relative to control, with negative effect sizes for standing jump and plank](mogba-rct-muscular-fitness-decline.md) — related
+- [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related

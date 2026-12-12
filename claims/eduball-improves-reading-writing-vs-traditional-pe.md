@@ -51,3 +51,4 @@ One-way ANCOVA (post-test as dependent variable, pre-test as covariate) comparin
 - [Cognitive and motor gains from Eduball do not differ depending on whether classes are led by a classroom teacher, a PE specialist, or both collaboratively](eduball-effective-regardless-of-teacher-type.md) — related
 - [Within all Eduball groups, cognitive-skill effect sizes over the year were huge or very large and locomotor effect sizes very large or large](eduball-within-group-effect-sizes-large.md) — related
 - [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related
+- [Two weekly Eduball PE sessions improved eye-hand coordination (Piórkowski apparatus) relative to one weekly session and to traditional PE](eduball-pe-piorkowski-coordination-eg2-advantage.md) — related

@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 107 claims (62 for, 41 mixed, 4 against) · 92 studies (65 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 24 of 92 report an effect size · 101 claims rest on one study
+> **Evidence** · 108 claims (63 for, 41 mixed, 4 against) · 93 studies (66 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 25 of 93 report an effect size · 102 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.
@@ -162,6 +162,7 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Audio-visual input significantly improved Thai EFL primary school students' production of form-meaning links](../claims/audio-visual-input-productive-form-meaning-gain.md) [+W] — attached 2026-12-11 from Chowarat Lampai et al. (2023), which proposed "Audio-visual word-presentation format (picture, spelling, pronunciation, example sentence)"; tests this page's relationship.
 - [Multimedia-assisted teaching raised university badminton students' perceived PE teaching quality on all four PETQ factors and the overall scale relative to traditional teaching](../claims/mat-improves-petq-all-factors.md) [+W] — attached 2026-12-11 from Mei-Ling Lin et al. (2024), which proposed "Author-produced badminton multimedia video materials based on BWF rules".
 - [Concurrent animation with narration improved problem-solving transfer over all other presentation formats in the pump lesson](../claims/mayer-anderson-1992-concurrent-problem-solving-pumps.md) [+W] — attached 2026-12-12 from Mayer et al. (1992), which proposed "Macintosh animation-and-narration programs for pump and brake lessons".
+- [Online digital storytelling improved Grade 7 EFL learners' comprehension of authentic listening materials more than conventional instruction](../claims/odst-authentic-listening-comprehension-gains.md) [+W] — attached 2026-12-12 from Weiwei Wang et al. (2026), which proposed "ODST intervention materials built in Story Jumper with narrated audio, captions, visuals, and sound effects"; tests this page's relationship.
 
 ## The evidence by question
 - *Do words with a relevant picture beat words alone?* [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]

@@ -62,6 +62,7 @@ The article recommends integrating gamification platforms such as Kahoot® into 
 - [Use a serious game with immediate post-quiz feedback as a complementary learning strategy for oral histology](serious-game-immediate-feedback-complementary-strategy.md)
 - [Kahoot-based gamification added to scenario-based CPR training in teams of four](kahoot-team-competition-cpr-gamification-strategy.md)
 - [Phase gamified activities from simple knowledge-retrieval games to complex platform-integrated tasks](phased-gamified-activity-progression.md)
+- [Integrate gamified approaches such as Kahoot! into nursing curricula and ongoing professional development](integrate-gamification-cme-recommendation.md)
 
 ## Examples
 -

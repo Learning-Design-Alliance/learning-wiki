@@ -45,6 +45,7 @@ To bridge the digital divide, the article proposes two deployment paths for the 
 - [Deploy offline SLMs as virtual tutors with native-language localization for physics and photonics education in low-connectivity regions](slm-offline-native-language-tutors.md)
 - [Deploy quantized adapted small models offline with a teacher in the loop rather than as autonomous graders](teacher-in-the-loop-offline-small-model-deployment.md)
 - [Deploy smartphone-based labs as flexible, low-cost complements to traditional labs across classroom, home, and remote settings](smartipl-flexible-low-cost-deployment-strategy.md)
+- [Adapt teacher digital-literacy training to low-connectivity contexts using offline or hybrid modalities and expand to new regions and levels](offline-hybrid-adaptation-rural-teacher-training.md)
 
 ## Examples
 -

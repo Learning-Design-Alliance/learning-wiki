@@ -51,3 +51,4 @@ Student perceptions were assessed through a validated questionnaire (N = 200) in
 - [Questionnaire data may capture learners' perceptions rather than the strategies they actually performed](questionnaires-measure-perception-not-performed-strategies.md) — related
 - [AI multimodal feedback is rated higher than educator feedback on specificity, clarity, simplicity, motivation, satisfaction, and lower mental effort, with comparable correctness, trust, and acceptance](ai-feedback-higher-perceived-quality-value.md) — reports the opposite
 - [Student satisfaction is similarly high for AI voice cloning and traditional audio recording](ai-voice-cloning-similar-satisfaction.md) — related
+- [Students rate the perceived effectiveness of their assigned feedback format (VFV, VFA, or WF) similarly, with no significant differences across conditions](no-difference-perceived-effectiveness-feedback-format.md) — related

@@ -49,3 +49,4 @@ Quasi-experimental non-equivalent control group pretest–posttest study of 50 f
 - [Polya and Dahmus methods do not differ on the problem solution criterion](no-treatment-difference-problem-solution-criterion.md) — related
 - Blogging improved academic performance in problem-based learning in one experimental study — related
 - [Undergraduate students' mathematical problem-solving ability after learning with the MEAs-cloud model significantly exceeded the 50% criterion at the .05 level](meas-cloud-problem-solving-exceeds-50-criterion.md) — related
+- [Experimental-group test scores rose 15.3% over the semester versus 5.8% in the control group](cl-pbl-cloud-test-score-gains.md) — related

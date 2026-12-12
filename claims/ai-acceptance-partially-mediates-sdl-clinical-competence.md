@@ -54,3 +54,4 @@ SEM mediation analysis using AMOS with a 95% confidence interval for the indirec
 - [AI trust partially mediates the relationship between AI uncertainty and AI competence among nurses](ai-trust-partially-medaiates-aiu-aic-nurses.md) — related
 - [Professional recognition partially mediates the relationship between psychological quality and entrepreneurial competence](professional-recognition-partial-mediation.md) — related
 - [SDL_BC does not significantly change perceived clinical competency compared with offline self-directed learning](sdl-bc-no-clinical-competency-gain.md) — related
+- [Digital citizenship competency mediated the relationship between AI engagement and character development, accounting for 47.4% of the total effect](digital-citizenship-mediation-ai-character-development.md) — related

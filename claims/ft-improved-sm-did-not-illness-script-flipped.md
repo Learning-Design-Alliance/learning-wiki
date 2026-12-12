@@ -48,3 +48,4 @@ Dependent t-tests on the 36 students' pre- and post-DTI subscale scores. The art
 - [An eight-week illness script worksheet approach in flipped learning significantly improved preclinical students' total diagnostic thinking inventory scores](illness-script-worksheet-flipped-learning-improved-total-dti.md) — related
 - [Diagnostic Thinking Inventory for Optometry scores improved significantly after studying for the Clinical Diagnosis Assessment](dti-o-significant-improvement-after-cda.md) — related
 - [Students rated the flipped illness script worksheet course positively overall (3.11 of 4), valuing peer learning and reasoning gains but citing time constraints](positive-learning-experience-illness-script-course.md) — related
+- [The Objectivity subscale showed no statistically significant pre–post change](six-hats-objectivity-subscale-no-significant-change.md) — related

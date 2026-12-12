@@ -50,3 +50,4 @@ Mann–Whitney U-tests of median NCEA achievement points by food security status
 - [Male sex predicted 0.60 more years of education and each 1 SD higher household economic status predicted 0.82 more years, with no sex-by-HES interaction in phenotypic regression](hes-and-sex-predict-ea-multilevel-regression.md) — related
 - [Highest-qualification attainment differed by sex: more females achieved University Entrance while more males achieved NCEA level 1 or 2](highest-qualification-sex-differences-ncea.md) — related
 - [Female sex is independently associated with higher odds of achieving University Entrance than male sex in the Pacific Islands Families cohort](female-sex-higher-university-entrance-odds.md) — related
+- [Sex, family economic status, and college entrance exam scores are significant predictors of learning outcomes under the personalized learning mode](pal-covariate-sex-income-entrance-exam-effects.md) — related

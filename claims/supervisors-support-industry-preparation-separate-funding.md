@@ -69,3 +69,4 @@ Supervisor responses from the Snowmass survey (Figure 7 context). The authors re
 - [Voluntary external supervisors were critical to sustaining the program, requiring ethical and career incentives when economic resources are scarce](voluntary-supervisor-incentives-scarce-resources.md) — related
 - [Respondents rated their graduate preparation for industry and K-12 teaching careers significantly lower than for academia or laboratory careers](preparedness-lower-industry-k12-than-academia-lab.md) — reports the opposite
 - [Career paths at the intersection of physics and machine learning remain tenuous, with few physics-department ML courses and thesis work in ML often not accepted as physics](physics-ml-career-path-tenuous.md) — related
+- [Weak industry–academia links and bureaucracy are the main barriers to rapid HES development in Kazakhstan](weak-industry-academia-links-barrier-kazakhstan.md) — related

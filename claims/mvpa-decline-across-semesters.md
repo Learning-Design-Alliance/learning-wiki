@@ -49,3 +49,4 @@ Descriptive analysis of accelerometer data from 4,936 students across three seme
 - [The Health Empowers You! intervention increased intervention students' school-day MVPA relative to control by 3 to over 5 minutes daily across semesters](health-empowers-you-increased-school-day-mvpa.md) — related
 - [Within-semester school-day MVPA shows small negative cross-sectional associations with Grade 4 course grades, strongest in Grade 4 Fall](mvpa-cross-sectional-negative-grade-associations.md) — related
 - [A 10-minute increase in daily school-day MVPA has a significant positive indirect association with math, writing, and spelling grades through cardiorespiratory fitness](mvpa-indirect-positive-cardiorespiratory-fitness.md) — related
+- [The TPSR-based basketball program increases students' average daily steps while usual physical education does not](cl-tpsr-increases-daily-steps.md) — related

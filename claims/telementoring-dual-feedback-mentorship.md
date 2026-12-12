@@ -48,3 +48,4 @@ Qualitative finding from the same thematic analysis, drawing on interviews, obse
 - [There is a limit to adaptability and competency development via telementoring when task complexity is high: mediastinal POCUS was less responsive to telementored feedback than lung POCUS](telementoring-complexity-ceiling-mediastinal-pocus.md) — related
 - [Effective telementoring requires trainees and mentors to actively cultivate situational and socio-cultural awareness beyond the POCUS probe](telementoring-situational-sociocultural-awareness.md) — related
 - [Mentorship was important to apprentices, but mentor quality and time with mentors varied across programs](rtap-mentorship-value-and-variability.md) — related
+- [The review interprets mentorship as a catalyst for surgical skill development and performance improvement](mentorship-catalyst-surgical-skill-development.md) — related

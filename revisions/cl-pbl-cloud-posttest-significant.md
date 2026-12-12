@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/cl-pbl-cloud-posttest-significant.md
+---
+
+# Revision history: [claims/cl-pbl-cloud-posttest-significant](../claims/cl-pbl-cloud-posttest-significant.md)
+
+### 2026-12-12 · ingest · process:wiki-ingest
+Ingested from oa-w4413803670 (Effectiveness of project-based learning with cloud tools for developing professional competencies in IT education) via eval_harness.py + ingest_extractions.py

@@ -75,3 +75,4 @@ Structural model path coefficient from the same SEM of 717 students. The article
 - [Student engagement partially mediates the association between positive affective teacher–student relationships and achievement](engagement-partially-mediates-positive-tsr-achievement.md) — related
 - [Achievement motivation partially mediates the effect of teacher expectations on academic achievement](achievement-motivation-partially-mediates-expectations-achievement.md) — related
 - [Teacher expectations positively and significantly affect junior high school students' academic achievement](teacher-expectations-raise-junior-high-academic-achievement.md) — related
+- [Academic engagement partially mediated the relationship between feedback format and academic performance](engagement-mediation-feedback-format-achievement.md) — related

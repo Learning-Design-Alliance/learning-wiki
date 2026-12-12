@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: küçükuncular-a-2025
     resource: "https://doi.org/10.3389/feduc.2025.1716353"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The author argues that student overreliance on AI can make learning passive by bypassing the cognitive processes underlying deep learning and scientific reasoning. [→ Küçükuncular A 2025](#kucukuncular-a-2025)
@@ -52,3 +53,4 @@ Opinion-piece argument in the section on challenges for science educators. The a
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Unstructured LLM use risks cognitive offloading that displaces effortful thought and weakens argument construction](unstructured-llm-use-cognitive-offloading.md) — a narrower finding that bears on this claim
 - [Immediate LLM explanations risk bypassing the generative processes required for durable understanding](genai-offloading-bypasses-desirable-difficulties.md) — a narrower finding that bears on this claim
+- [Overreliance on AI-generated content could attenuate learners' critical thinking and deep cognitive engagement if not carefully scaffolded](ai-overreliance-attenuates-critical-thinking.md) — possibly the same claim (merge candidate)

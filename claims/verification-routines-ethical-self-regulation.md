@@ -85,3 +85,4 @@ Qualitative thematic analysis of the same reflections (Theme 4, metacognitive re
 - [Reflective journals show experimental-group students integrated AI routinely into study habits and used it as a metacognitive scaffold](reflective-journals-ai-routine-metacognitive-scaffold.md) — related
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — a broader claim this one bears on
 - [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
+- [AI-generated educational content may be imprecise, distorted, or fabricated and should be treated as preliminary drafts requiring verification and refinement](ai-outputs-require-teacher-verification.md) — related

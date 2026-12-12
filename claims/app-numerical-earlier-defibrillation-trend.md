@@ -58,3 +58,4 @@ Ventricular fibrillation scenario with 10 teams per arm. "Time to first defibril
 - [Intervention teams initiated cardiac compressions 41 seconds faster than Control teams at the end of the first simulation week](cleims-resuscitation-compressions-year3.md) — related
 - [Medical students with access to an online computer-based ACLS simulator defibrillated ventricular fibrillation significantly faster in a Mega Code assessment than students without access](online-acls-simulator-faster-defibrillation.md) — reports the opposite
 - [Access to the online ACLS simulator did not significantly reduce time to initiate chest compressions in the Mega Code](online-acls-simulator-no-compression-time-effect.md) — related
+- [No significant differences between mixed reality and manikin groups in compression rate, optimal-rate percentage, time to call for a defibrillator, or no-flow time](no-difference-cc-rate-defibrillator-time-noflow.md) — related

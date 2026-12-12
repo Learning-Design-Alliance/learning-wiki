@@ -51,3 +51,4 @@ Wilcoxon signed-rank pre–post analysis of SIAQ and SERE scores from seven yout
 - [Before the intervention, alpine skiers' imagery was stronger for the optimization-of-abilities factor than for the maximum-performance factor](baseline-imagery-optimization-factor-higher.md) — related
 - [Slalom control-training performance showed a positive trend after the intervention, but the increase in mean performance was not statistically significant](slalom-performance-gain-not-significant.md) — related
 - [The authors interpret the results as showing a notable association between imagery, physical self-efficacy, and athletic performance](imagery-self-efficacy-performance-association-interpretation.md) — related
+- [Slalom time differences improved significantly between the second and third control training sessions during the guided imagery intervention](guided-imagery-improves-slalom-performance.md) — related

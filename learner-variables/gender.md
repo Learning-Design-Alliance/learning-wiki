@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 759 claims (401 show a difference, 202 mixed, 156 no difference) · 542 studies (300 associational, 154 causal, 29 review, 22 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 542 report an effect size · 748 claims rest on one study
+> **Evidence** · 760 claims (401 show a difference, 203 mixed, 156 no difference) · 543 studies (300 associational, 155 causal, 29 review, 22 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 543 report an effect size · 749 claims rest on one study
 
 ## How to read this page
 
@@ -891,6 +891,7 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Female students scored higher in open-mindedness than male students](../claims/female-students-higher-open-mindedness.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Girls showed a marginal, non-significant trend toward higher residual scientific thinking scores than boys](../claims/marginal-girls-trend-scientific-thinking-residual.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Urban boys reported significantly higher achievement motivation than rural boys, with no significant urban-rural difference among girls](../claims/urban-boys-higher-achievement-motivation.md) [~M] — an instructional effect differs by group
+- [The SSIBL redesign was more beneficial for girls than boys, while some BAU comparisons favored boys](../claims/ssibl-gender-equity-gains.md) [~W] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

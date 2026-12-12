@@ -58,3 +58,4 @@ Repeated-measures ANOVA (Group × Time) in the same 16-week quasi-experimental s
 - [8 weeks of street-dance training significantly promotes working memory in preschool children on the backward digit span task](street-dance-training-promotes-working-memory.md) — related
 - [Memory of digits improved over time for both trained groups with no group difference or interaction](mt-memory-of-digits-time-effect.md) — related
 - [The program improved planning but not verbal fluency, partially confirming the executive-function hypothesis](active-values-improved-planning-not-fluency.md) — related
+- [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](vwm-intervention-greater-vwm-capacity-gains-sld.md) — related

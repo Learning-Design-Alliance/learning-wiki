@@ -53,3 +53,4 @@ In the same quasi-experimental study of 82 seventh graders, the executive functi
 - [Working memory relates to sourcing in a minority of studies, while psychophysiological self-regulation shows a positive relationship](working-memory-self-regulation-sourcing.md) — related
 - [Working memory, processing speed, and verbal comprehension weaknesses are shared across reading and math deficits](shared-wm-speed-verbal-comprehension-rd-md.md) — related
 - [Induced worry, the cognitive component of anxiety, plays a role in text comprehension as a fundamental learning activity](worry-plays-role-text-comprehension.md) — related
+- [A computerized cognitive training embedding executive function activities in text comprehension exercises enhanced processes relevant for reading comprehension, verbal updating working memory, and nonverbal reasoning in primary school children](computerized-ef-training-enhanced-comprehension-relevant-processes.md) — related

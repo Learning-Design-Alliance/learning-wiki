@@ -69,3 +69,4 @@ Group-comparison analysis (Table 2) of the 54 participants (39 female, 15 male) 
 - [QualityIQ scores differed by sex, specialty, practice type, region, and number of participation rounds](qualityiq-score-subgroup-and-dose-differences.md) — related
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — related
 - [Female graduating medical students had significantly higher clinical competence scores than male students](female-medical-students-higher-competence-ethiopia.md) — related
+- [Gender differences in self-assessed sustainability competences: women scored significantly higher on valuing sustainability, cultural openness, political agency and individual initiative, while men scored significantly higher on critical evaluation of information](greencomp-gender-differences-sustainability-competences.md) — related

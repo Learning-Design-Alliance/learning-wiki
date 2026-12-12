@@ -53,3 +53,4 @@ RCT with 88 five-year-olds in SG (n = 30), PCM (n = 30), and CG (n = 28); mixed 
 - [An 8-week intensive motor skill intervention produces significantly greater locomotor skill gains than no intervention in young children with ASD](motor-intervention-improves-locomotor-asd-preschoolers.md) — related
 - [Significant time-by-group interactions emerged for all six individual motor tests in the randomized trial](time-group-interactions-individual-motor-tests.md) — related
 - [Twelve weeks of structured game education significantly improved pre-school children's running, ball throwing, ball catching, long jump and vertical jump, but not stopping](game-education-improves-preschool-motor-skills.md) — related
+- [Open physical games improve children's overall FMS more than closed games, but not stability skills](open-games-improve-fundamental-motor-skills.md) — related

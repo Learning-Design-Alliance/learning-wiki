@@ -51,3 +51,4 @@ Frequency synthesis of suggested solutions across the reviewed articles in this 
 - [The most frequently mentioned consequence of micromanagement in clinical supervision is organizational dysfunction threatening patient care](mm-consequences-organizational-dysfunction-trainee-harm.md) — related
 - [The review's attribution of micromanagement to supervisor factors conflicts with evidence that entrustment is most influenced by trainee factors](mm-supervisor-factor-attribution-vs-trainee-entrustment-discrepancy.md) — related
 - [Entrustment of student supervision to GP trainees is influenced by factors related to the trainee, the GP, their relationship, the teaching task, the context, and perceived risks](teaching-entrustment-factor-categories-gp-practice.md) — related
+- [Empowering leadership behaviours of school headteachers significantly predict teachers' organizational happiness](empowering-leadership-predicts-teacher-happiness.md) — related

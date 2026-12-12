@@ -44,6 +44,7 @@ The article's forward-looking recommendations are to enhance staff capacity to e
 - [Concentrate AI-edtech adoption priorities through collaborative networks that share tools, policies, and evaluation practices](collaborative-networks-responsible-ai-edtech-adoption.md)
 - [Develop professional learning communities as a strategy for building capacity for sustainable improvement](develop-plcs-to-build-capacity.md)
 - [Support deep CI implementation through capacity inventories, gradual-release coaching, structured collaboration opportunities, and student voice](nsi-implementation-support-strategies.md)
+- [Engage students as co-authors, co-researchers, and co-designers of educational praxis with staff](students-as-co-authors-co-researchers-co-designers.md)
 
 ## Examples
 -

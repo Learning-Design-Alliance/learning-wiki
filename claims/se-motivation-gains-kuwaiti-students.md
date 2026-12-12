@@ -103,3 +103,4 @@ Follow-up paired t-tests showed a significant change in pressure/tension for Kuw
 - [The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
 - [The direct teaching group shows higher (more negative) work perception scores than the sports education group](sem-lower-work-perception-scores-than-direct-teaching.md) — related
 - [Kuwaiti and American students perceived SE positively, preferring it to traditional PE across five themes including social aspects and peer tutoring](se-student-perceptions-five-themes.md) — related
+- [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related

@@ -53,3 +53,4 @@ The review reports, citing Navío-Inglés et al. (2025), a mixed-methods study i
 - [Pre-service teachers anticipated ChatGPT would support questioning (16/29), individualized learning support (9/29), formative evaluation (8/29), critical thinking (5/29), and digital literacy (4/29)](anticipated-benefits-chatgpt-science-learning.md) — related
 - [The co-designed health education unit is anticipated to increase preservice teachers’ HL and eHL levels (anticipated, not yet tested)](anticipated-hl-ehl-increase-pilot-unit.md) — related
 - [LLMs show a critical lack of introspection, failing to predict their own limitations](llm-lack-of-introspection-own-limitations.md) — related
+- [Evaluators frequently fail to identify ChatGPT-generated texts, with only 23% and 19% correct identification in undergraduate and graduate courses](evaluators-fail-identify-chatgpt-texts.md) — related

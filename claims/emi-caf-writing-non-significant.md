@@ -50,3 +50,4 @@ Wilcoxon signed-ranks results on compositions coded in CLAN for the SIM group: f
 ## Related Claims
 - [Full-immersion EMI students show no statistically significant gains in any measured language domain over one year, despite descriptive improvement trends](full-immersion-emi-no-significant-gains.md) — a broader claim this one bears on
 - [Strategic pre-task planning has a clear positive influence on the complexity of learners' task performance](strategic-planning-enhances-complexity.md) — related
+- [The experimental group's gains exceeded the control group's on each CAF measure — fluency, accuracy, and complexity (between-group d = 0.93, 0.94, and 0.96)](ai-flashcards-caf-gains-exceed-control.md) — related

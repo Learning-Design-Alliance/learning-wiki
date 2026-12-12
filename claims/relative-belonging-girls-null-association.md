@@ -52,3 +52,4 @@ Gender-stratified two-level HLM fitted to the girls-only PISA 2018 sample (n = 5
 - [Among Chinese adolescents, higher relative sense of belonging is significantly associated with higher math, reading, and science achievement](relative-belonging-predicts-achievement-chinese-adolescents.md) — reports the opposite
 - [Grit, sense of belonging, and motives for attending college showed no significant direct associations with academic achievement in this sample](grit-belonging-motives-no-achievement-association.md) — related
 - [Relative sense of belonging does not always align with individual belonging, including a gender-specific pattern among high-belonging girls](relative-belonging-misaligns-with-individual-belonging.md) — related
+- [Sense of school belonging is strongly endogenous while achievement score exogeneity is not rejected in the male sample](belonging-endogenous-achievement-exogenous-male.md) — related

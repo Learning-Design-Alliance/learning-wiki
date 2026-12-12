@@ -69,3 +69,4 @@ Mann-Whitney U test on the Effort/Importance dimension in the same 12-week quasi
 - [The direct teaching group shows higher (more negative) work perception scores than the sports education group](sem-lower-work-perception-scores-than-direct-teaching.md) — related
 - [No significant difference between the models in perceived option or pressure/tension dimensions](sem-no-difference-perceived-option-pressure-tension.md) — related
 - [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence, effort/importance, and pressure/tension, while the traditional classes showed no improvement](se-motivation-gains-kuwaiti-students.md) — related
+- [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related

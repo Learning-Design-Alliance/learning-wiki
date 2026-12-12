@@ -59,6 +59,7 @@ Based on nurses' feedback and the authors' recommendations, digital training pla
 - [Use CME platforms and NTP training to train both public and private doctors on standard TB diagnosis and management guidelines](cme-ntp-training-for-private-providers.md)
 - [Supervise and score pre-class self-learning through the learning management system to support students who struggle with autonomy](platform-supervised-scored-pre-class-self-learning.md)
 - [Use a gamified web platform to teach pain neurophysiology in health science curricula](gamified-web-platform-pain-education-strategy.md)
+- [Strengthen metaverse-based teaching by adding gamified, simulation, and collaborative activities, extending exposure, and using objective assessments](matosh-future-enhancement-strategies.md)
 
 ## Examples
 -

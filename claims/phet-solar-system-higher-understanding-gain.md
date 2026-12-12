@@ -51,3 +51,4 @@ Quasi-experiment with matching pretest-posttest design; two classes of 8th grade
 - [A science learning video integrated with a local MHP plant improves junior high students' concept mastery more than PowerPoint images-narration](mhp-video-improves-concept-mastery-gain.md) — related
 - [Students learning with PhET simulation reported slightly higher motivation than the PowerPoint control group on computer-attitude and self-determination aspects](phet-solar-system-motivation-gain.md) — related
 - [The exploratory simulation task produced a higher average normalized gain than the traditional laboratory experiment in Study I](exploratory-task-higher-normalized-gain.md) — related
+- [PhET simulation-based learning of oscillations and waves promoted higher motivation and better academic performance than traditional active methods without simulations in Secondary Education](phet-simulations-secondary-physics-motivation-performance.md) — related

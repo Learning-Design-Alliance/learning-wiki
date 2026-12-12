@@ -98,6 +98,7 @@ Self-assessment against explicit criteria is the specific form that works, becau
 - [Peer assessment of student research presentations to teach assessment criteria](peer-assessment-research-presentations.md)
 - [Fade explicit comparison-cycle support across the course (instructions first, then marks, then instructor support)](fading-comparison-cycle-support-strategy.md)
 - [Weekly self-assessment, reflection and SKS-model feedback cycle within an e-portfolio](weekly-sks-reflection-feedback-cycle-eportfolio.md)
+- [Integrate the assessment rubric into course regulations and run short-cycle feedback loops in every class](strategy-rubric-course-regulation-feedback-loops.md)
 
 ## Examples
 

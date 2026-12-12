@@ -49,6 +49,7 @@ The article's program ran "8 weeks with frequency twice per week for 50 minutes 
 - [Deliver gymnastics training accompanied by non-verbal rhythmic music in 16-week sessions for children with ASD and DS](gymnastics-with-nonverbal-music-program-strategy.md)
 - [Deliver therapeutic gymnastic training in 50-75 minute sessions twice weekly for ten weeks](twice-weekly-50-75-minute-movement-sessions-ten-weeks.md)
 - [Implement a 12-week structured game education program of 40-minute sessions twice weekly to develop pre-school motor skills](twelve-week-game-education-program-strategy.md)
+- [Tiered auditory intervention strategy: structured music for skill acquisition, weekly rotation, and no high-arousal music during complex tasks](tiered-auditory-intervention-strategy.md)
 
 ## Examples
 -

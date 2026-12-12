@@ -61,3 +61,4 @@ Management competency results from the same three-timepoint study of 91 interns;
 - [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim
 - [Knowledge gains from the blended program partially decay at two-month follow-up, though scores remain above baseline](pivc-knowledge-decay-follow-up.md) — related
 - [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — related
+- [Mozart K448's flow-enhancing effect diminished after 30 days of daily familiarization](mozart-flow-effect-habituation-30-days.md) — a narrower finding that bears on this claim

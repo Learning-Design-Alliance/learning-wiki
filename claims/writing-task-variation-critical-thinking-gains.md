@@ -56,3 +56,5 @@ Same quasi-experiment; Table 4 reports normalized gains for critical thinking, e
 - [Experimental class writing quality exceeded control class writing quality across both assignments](writing-quality-experimental-exceeds-control.md) — related
 - [A larger share of experimental-class students improved (73%) than control-class students (53%), while fewer experimental students declined (27% vs 42%)](student-change-proportions-rubric-pbl.md) — related
 - [Within-group improvement effect sizes (Cohen's d) from pre- to post-test were larger for the Think Bright group than the control group on every outcome measure](think-bright-larger-within-group-gains.md) — related
+- [The experimental group's gains exceeded the control group's on each CAF measure — fluency, accuracy, and complexity (between-group d = 0.93, 0.94, and 0.96)](ai-flashcards-caf-gains-exceed-control.md) — related
+- [Normalized gain scores on the meta-subject skills assessment revealed a highly significant difference between the classes (p < 0.001)](ngain-highly-significant-difference.md) — related

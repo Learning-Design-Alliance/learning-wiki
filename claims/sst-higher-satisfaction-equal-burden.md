@@ -69,3 +69,4 @@ Null result from the same satisfaction survey: learning burden ratings were 4.16
 - Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability. — related
 - [SST's advantage over conventional teaching holds across undergraduate, postgraduate, emergency-specialty, and non-emergency-specialty resident subgroups](sst-advantage-holds-across-strata.md) — related
 - [The intervention group reported significantly higher perceived learning burden (Cohen's d = 1.90)](boppps-cbl-higher-perceived-learning-burden.md) — related
+- [OMP/FC residents report significantly higher satisfaction with course content, classroom interaction and teaching method, but not with course resources or learning burden](omp-fc-satisfaction-higher-three-areas.md) — related

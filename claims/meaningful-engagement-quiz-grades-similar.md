@@ -52,3 +52,4 @@ Descriptive comparison of formative reading quiz grades from Moodle records acro
 - [The gamified class achieved a higher average final grade (61% vs 53%), with correlation to gamification unconfirmed](gamification-higher-final-grades-python-course.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [High-gaming students scored substantially lower on the post-test than never-gaming students with equally low pre-test scores (44% vs 68%).](high-gaming-lower-posttest-than-matched-low-pretest.md) — related
+- [Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing](leaderboard-gains-taper-repeated-use-wear-out.md) — related

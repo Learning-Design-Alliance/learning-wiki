@@ -48,6 +48,7 @@ The article supports a blended preparation strategy in which students watch shor
 - Tihovideos Youtube Channel Element
 - [Faux-Flipped Classroom](faux-flipped_classroom.md)
 - [Assign interactive video pre-class viewing to reduce in-person laboratory hours](video-preclass-viewing-reduce-lab-hours-strategy.md)
+- [Use virtual labs to prepare students for wet lab work rather than interleaving virtual and hands-on work in a single session](virtual-lab-preparation-for-wet-lab-work.md)
 
 ## Examples
 -

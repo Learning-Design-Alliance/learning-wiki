@@ -48,6 +48,7 @@ The page prescribes an implementation support package: "The developers offer 2 d
 - [Sustained teacher professional development with coaching and professional learning communities](sustained-pd-coaching-plc-teacher-training.md)
 - [Implement ITSS twice weekly for about 30 minutes per session over 7 months to 1 year, with teacher professional development and coaching](itss-dosage-and-pd-implementation-strategy.md)
 - [Provide various forms of follow-up to sustain new practices learned in PD](follow-up-supports-sustain-pd-practices.md)
+- [Support CBLMM-style blended learning with structured schedules, progress tracking, mentorship, faculty training, and offline materials](cblmm-implementation-support-strategy.md)
 
 ## Examples
 -

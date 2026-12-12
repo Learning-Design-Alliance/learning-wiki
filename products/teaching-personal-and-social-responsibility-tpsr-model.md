@@ -13,7 +13,7 @@ generated:
 # Teaching Personal and Social Responsibility (TPSR) model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 16 claims (16 for) · 9 studies (8 causal, 1 qualitative), `q2`–`q3` · 2 of 9 report an effect size · 15 claims rest on one study
+> **Evidence** · 18 claims (18 for) · 10 studies (9 causal, 1 qualitative), `q2`–`q3` · 3 of 10 report an effect size · 17 claims rest on one study
 
 ## Description
 Donald Hellison's curriculum model uses responsibility levels and structured physical-activity sessions to develop personal responsibility, social responsibility, self-direction, leadership, and transfer beyond the activity setting.
@@ -46,6 +46,8 @@ Donald Hellison's curriculum model uses responsibility levels and structured phy
 - [Effort, self-direction and respect each showed significant pre-test to post-test differences in the TPSR intervention group](../claims/tpsr-first-order-effort-selfdirection-respect-gains.md) [+M]
 - [Overall personal and social responsibility scores differed from pre-test to post-test in the intervention group of institutionalized youngsters during a six-week TPSR-based football program, significant at 90% confidence](../claims/tpsr-football-psr-increase-institutionalized.md) [+M]
 - [The SEL intervention group scored significantly higher than the control group in all three skills at the final session](../claims/sel-pe-intervention-outperformed-control.md) [+M]
+- [A 12-week TPSR-based basketball program increases primary school students' total physical literacy more than usual physical education](../claims/cl-tpsr-improves-physical-literacy-total.md) [+M]
+- [A 12-week TPSR-based basketball program increases primary school students' total social responsibility more than usual physical education](../claims/cl-tpsr-improves-social-responsibility-total.md) [+M]
 
 ## Related Products and Programmes
 
@@ -62,3 +64,4 @@ Donald Hellison's curriculum model uses responsibility levels and structured phy
 - Martins P, Gonzalez A-J, de Lima MP, Faleiro J and Preto L (2022) Positive Development Based on the Teaching of Personal and Social Responsibility: An Intervention Program With Institutionalized Youngsters. Front. Psychol. 13:792224. https://doi.org/10.3389/fpsyg.2022.792224
 - Quiñonero-Martínez AL, Cifo-Izquierdo MI, Sánchez-Alcaraz Martínez BJ and Gómez-Mármol A (2023). Effect of the hybridization of social and personal responsibility model and sport education model on physical fitness status and physical activity practice. Front. Psychol. 14:1273513. https://doi.org/10.3389/fpsyg.2023.1273513
 - Sindiani M, Schroeder HB and Dunsky A (2025) Social-emotional learning in physical education classes at elementary schools. Front. Psychol. 16:1499240. https://doi.org/10.3389/fpsyg.2025.1499240
+- Bin Xie, Siman Lei, Yiren Wu, Infong Chang, Mengyun Zhao, Fangyuan Ju. (2025). Cultivating physical literacy and prosocial behavior through basketball: a quasi-experimental study on the Teaching Personal and Social Responsibility (TPSR) model. BMC Public Health 25:3505. https://doi.org/10.1186/s12889-025-23801-1

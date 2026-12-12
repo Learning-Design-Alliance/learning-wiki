@@ -47,3 +47,4 @@ Theoretical argument from the model-selection section. The authors contrast the 
 ## Related Claims
 - [Mento's model was chosen over Kotter's because it addresses stakeholder preparation, informal leadership, progress measurement, and resistance](mento-over-kotter-rationale.md) — related
 - [Teacher leaders can play a valuable role in supporting the professional learning of their colleagues](teacher-leaders-support-colleague-professional-learning.md) — related
+- [Teachers report being happier working with transformational leaders than with laissez-faire and transactional leaders](transformational-leadership-teacher-happiness.md) — related

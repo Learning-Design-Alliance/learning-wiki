@@ -55,3 +55,5 @@ Quasi-experimental pre-test/post-test two-group study of 60 grade-8 students in 
 - [The one-size-fits-all method produced no statistically significant change in the control group's achievement from pre-test to post-test](one-size-fits-all-no-significant-change.md) — related
 - [Tiered differentiated teaching in sixth-grade algebra raises corrected posttest achievement more than existing teaching](tiered-differentiated-teaching-algebra-posttest-advantage.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
+- [Differentiated instruction significantly increased overall empowered learning scores from pre-test to post-test in the experimental group](di-boosts-empowered-learning-experimental-group.md) — related
+- [Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group](di-post-test-empowered-learning-exceeds-control.md) — related

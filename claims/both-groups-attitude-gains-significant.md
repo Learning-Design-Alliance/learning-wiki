@@ -53,3 +53,4 @@ Paired-samples t-tests on Mathematics Attitude Questionnaire scores (n=30 per gr
 - [Peer education and traditional teaching both improved attitudes toward physical education, with no significant difference between the two groups.](peer-education-no-group-difference-pe-attitudes.md) — related
 - [Consistent and knowledgeable use of manipulatives improves students' mathematical achievement and attitudes toward mathematics](manipulatives-improve-math-achievement-and-attitudes.md) — related
 - [The astronomy curriculum improved scientific ability in both EG and CG, with larger gains in EG](astronomy-curriculum-improves-scientific-ability-both-groups.md) — related
+- [Pre-to-post score gains were significant in both groups but significantly greater in the STEM-PBL group (d ≈ 1.02) than in the control group](stem-pbl-greater-prepost-gain-than-traditional.md) — related

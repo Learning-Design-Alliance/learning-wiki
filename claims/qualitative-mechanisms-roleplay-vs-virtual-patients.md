@@ -58,3 +58,4 @@ Semi-structured interviews with six students (four virtual patient group, two ro
 - [‘Being in the patient's shoes’ is the only learning feature particularly linked to a specific modality: role-play](being-patient-role-play-empathy.md) — related
 - [Empathy development is a perceived gain of dramatization-based simulation, measured during role play in some studies](empathy-gain-role-play-simulation.md) — related
 - [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](empathy-least-developed-sel-pe.md) — related
+- [Interviewed students reported empathy development through role-playing and enhanced cooperation awareness and skills](larp-qualitative-empathy-cooperation-themes.md) — related

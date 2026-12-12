@@ -60,3 +60,4 @@ From the same multilevel regression model (Model 1, N = 2,225 after exclusions, 
 - [Professional well-being and pedagogical competence differ by age and teaching experience, but not by gender or training participation](demographic-differences-teacher-wellbeing-competence.md) — related
 - [Teachers adopting the first e-textbooks were experienced practice teachers, not teacher specialists](experienced-practice-teachers-adopted-first-e-textbooks.md) — related
 - [Age, teaching experience, education level, and school sector did not significantly influence teachers' AI use for pronunciation teaching](age-experience-education-sector-no-effect-ai-use.md) — related
+- [Age and teaching experience relate to small differences in teachers' digital competence](age-seniority-small-effect-digital-competence.md) — related

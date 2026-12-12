@@ -51,3 +51,4 @@ Pre/post-test evaluation of the escape room across four higher education courses
 - [Remote educational escape rooms appear effective for learning databases, but a recent meta-analysis found remote escape rooms less effective than face-to-face ones, and comparison to other remote activities remains untested](remote-escape-rooms-effectiveness-open-questions.md) — a broader claim this one bears on
 - [Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment](escape-room-knowledge-gain-medical.md) — related
 - [Higher pre-test scores were associated with lower knowledge gain from pre-test to post-test after an escape room, in one single-group pre-post study](escape-room-lower-prior-knowledge-greater-gain.md) — related
+- [Each analysed Escape Room platform produced significant pre-to-post improvements with large effect sizes](per-platform-er-improvements.md) — related

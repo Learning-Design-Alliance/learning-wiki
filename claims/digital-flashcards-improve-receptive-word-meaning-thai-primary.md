@@ -52,3 +52,4 @@ Quasi-experiment with 60 experimental and 60 control grade-six students taught o
 - [Digital flashcards on mobile devices improve receptive vocabulary knowledge more than paper-based word lists (review citing Rahmani et al., 2022)](digital-flashcards-receptive-vocabulary-rahmani.md) — related
 - [Gains in receptive and productive vocabulary did not differ significantly between the paper-flashcard-with-VLS group and the digital-flashcard group](no-significant-difference-pf-vls-vs-df.md) — related
 - [Thai grade-six EFL students held very positive attitudes toward using digital flashcards for vocabulary learning](thai-primary-students-positive-attitudes-digital-flashcards.md) — related
+- [Six weeks of AI-generated contextual flashcards via Anki produced significantly larger within-group sentence-level fluency gains than traditional instruction](ai-flashcards-anki-larger-within-group-gains.md) — related

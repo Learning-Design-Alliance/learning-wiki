@@ -72,3 +72,4 @@ Descriptive statistics from the same quasi-experiment: "the average gain in the 
 - [Integrated STEM education raised academic achievement post-test means above constructivist teaching but not significantly in 6th-grade science](integrated-stem-aat-posttest-no-significant-difference.md) — related
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](jigsaw-and-control-both-gain-significantly-pre-to-post.md) — related
 - [Constructivist simulation-based training produces higher immediate ACLS performance scores than traditional lecture-based simulation training](csbt-higher-immediate-acls-performance-than-tsbt.md) — related
+- [Pre-test to post-test score gains were larger in chess-instruction groups than in controls under both the classroom integration and interest class models](chess-prepost-gains-both-teaching-models.md) — related

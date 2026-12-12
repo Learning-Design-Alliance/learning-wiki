@@ -135,3 +135,4 @@ Contrast finding from the same reflection analysis: when staff assumed too much 
 - [In the highly open online format, students viewed other teams' work, learned adaptively, chose high-interest customized content, and collaborated in teams](open-online-format-adaptive-collaborative-learning.md) — related
 - [Emerged and distributed leadership appeared alongside assigned leadership, taking the forms of substitution and distribution](emerged-distributed-leadership-substitution-distribution.md) — related
 - [Collaboration between colleges and hospital staff promoted effective training and learning](school-hospital-collaboration-emonc-training.md) — related
+- [JUTLP scholarship shifted from studying students as passive objects of research toward students as active, agentic participants, partners and leaders](jutlp-shift-passive-objects-to-agentic-partners.md) — related

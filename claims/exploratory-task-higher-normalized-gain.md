@@ -47,3 +47,4 @@ Study I: normalized gains (h) computed from percent-correct pre and post respons
 ## Related Claims
 - [Undergraduates using an exploratory wave simulation outperformed a traditional-laboratory control group on retention of the medium-speed relationship eleven weeks later](exploratory-simulation-retention-outperforms-traditional-lab.md) — related
 - [Learning the Solar System with PhET simulation produced significantly higher normalized-gain improvement in conceptual understanding than learning with PowerPoint slides](phet-solar-system-higher-understanding-gain.md) — related
+- [PhET simulation-based learning of oscillations and waves promoted higher motivation and better academic performance than traditional active methods without simulations in Secondary Education](phet-simulations-secondary-physics-motivation-performance.md) — related

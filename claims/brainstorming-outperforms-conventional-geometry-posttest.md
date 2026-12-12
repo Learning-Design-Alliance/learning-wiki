@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` After adjusting for pretest scores, the experimental (brainstorming) group scored significantly higher than the control group on the geometry posttest, with a printed partial eta squared of 0.514. [→ Danlami KB 2025](#danlami-kb-2025)

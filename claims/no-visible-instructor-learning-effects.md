@@ -56,3 +56,4 @@ Across three field studies, the abstract states they "show no effects on extrane
 - [A visible instructor increased well-being in Study 3 (d = 1.01)](visible-instructor-wellbeing-study3.md) — related
 - [Temporary instructor presence on lecture slides did not enhance retention or transfer learning outcomes across two preregistered experiments](temporary-instructor-presence-no-learning-benefit.md) — a narrower finding that bears on this claim
 - [Instructor visibility in video is mixed: a visible talking head may add distraction and lower retention, though brief on-camera introductions may increase engagement](talking-head-mixed-evidence.md) — related
+- [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](video-feedback-outperforms-written-academic-achievement.md) — related

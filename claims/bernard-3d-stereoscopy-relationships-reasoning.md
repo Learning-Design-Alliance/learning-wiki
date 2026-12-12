@@ -62,3 +62,4 @@ Prospective controlled study of 3D vs 2D stereoscopic neuroanatomy video (175 ba
 - [Oral placement therapists viewing unmodified 2D lecture video scored higher on a knowledge test than those viewing modified stereoscopic 3D VR video (92.00% vs 77.80% average)](vr-video-lower-knowledge-test-than-2d-lecture.md) — reports the opposite
 - [Interactive photorealistic 3D visualization produces a significantly greater pre-to-post learning effect than flyover video across THA tasks](iv-greater-learning-effect-than-flyover-video.md) — related
 - [Both VR and lecture groups improved clinical reasoning capacity pre-to-post, with no significant difference between groups](vr-covid19-clinical-reasoning-gains-no-group-difference.md) — related
+- [Students in the experimental group achieved higher post-test scores than those in the control group in the 3D modeling course](experimental-group-higher-posttest-than-control.md) — related

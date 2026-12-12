@@ -52,3 +52,4 @@ Meta-analysis of nine studies reporting excellence rates (scores ≥80), using a
 - [Combining PBL with LBL does not produce superior teaching effectiveness compared with exclusive PBL application](pbl-lbl-combination-not-superior-to-exclusive-pbl.md) — related
 - [Integrated histology course participants had higher pass and excellence rates than traditionally taught students](integrated-histology-pass-excellence-rates.md) — related
 - [Students taught with PBL have significantly higher theoretical test pass rates than LBL students (pooled OR = 2.88)](pbl-higher-pass-rate-preventive-medicine.md) — related
+- [Dictionary-integrated PBL produced a far higher excellence rate than traditional PBL (22.9% vs 2.9%)](mcd-pbl-higher-excellence-rate.md) — related

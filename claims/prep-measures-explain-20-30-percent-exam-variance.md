@@ -52,3 +52,4 @@ Regression models predicting final exam scores using only the two incoming prepa
 - [Structural equation modeling confirms that incoming preparation mediates the demographic gaps in final exam scores at all three institutions](sem-mediation-of-demographic-gaps.md) — related
 - [Physics exam scores correlate with math SAT scores and prior physics experience, both tied to family income](math-sat-correlates-physics-exam-scores.md) — related
 - [A predictive model using four classroom variables accounts for 49% of the variance in concept-inventory effect sizes across 69 undergraduate science courses](copus-predictive-model-49-percent-variance.md) — related
+- [Incoming knowledge moderated the impact of the activities: Concept Inventory scores correlated with assessments only in the experimental group (r = 0.20–0.35), and high-Concept-Inventory students appeared to benefit more](incoming-knowledge-moderates-simulation-activities.md) — related

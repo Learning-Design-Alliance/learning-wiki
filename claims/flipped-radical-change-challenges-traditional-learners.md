@@ -48,3 +48,4 @@ The study's findings, from the survey of 40 learners and interviews with 8 parti
 - [Students rated the flipped-learning component highest and the GenAI module lower, with GenAI rated stronger for ideation than for time saving or direct output use](genai-rated-for-ideation-not-time-saving.md) — related
 - [In one flipped calculus study, prior achievement level had no significant main effect on self-efficacy, although it interacted with teaching method](prior-achievement-null-self-efficacy.md) — related
 - [Learners reported mostly positive attitudes toward flipped learning in the learner-generated-materials pronunciation course](positive-attitudes-flipped-pronunciation.md) — related
+- [The variable concept poses significant challenges for students accustomed to arithmetic reasoning](variable-concept-challenges-arithmetic-students.md) — related

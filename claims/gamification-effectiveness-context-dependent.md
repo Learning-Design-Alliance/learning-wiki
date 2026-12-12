@@ -80,3 +80,4 @@ The discussion attributes this null result to Kirsch & Spreckelsen (2023), citin
 - [The gamified e-learning module showed no statistically significant added value over guidelines alone for improving adequate PPE choice](gamified-e-learning-no-added-value-ppe-choice.md) — a narrower finding that bears on this claim
 - [The 7-week cooperative-games program worked better than the 14-week program](short-program-outperformed-long-program.md) — a narrower finding that bears on this claim
 - [Cooperative-only versus mixed cooperative-and-competitive game mechanics showed no statistically significant difference in classroom climate or engagement outcomes](game-mechanics-no-differential-effect.md) — related
+- [Team-based competitive–collaborative setups outperform pure competition on behavioural indicators](team-competitive-collaborative-beats-pure-competition.md) — related

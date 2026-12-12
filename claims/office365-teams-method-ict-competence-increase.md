@@ -50,3 +50,4 @@ Pedagogical experiment at Kamyanets-Podilskyi National University with masters o
 - [Pre-service teachers' attitudes towards ICT (in education) and ease of use positively impact their ICT competence for educational practice](attitudes-ease-of-use-impact-ict-competence.md) — related
 - [Using the developed CoCalc method produced statistically significant differences in professional competency formation levels between experimental and control groups of pre-service mathematics teachers after the forming stage](cocalc-method-significant-competency-gains.md) — related
 - [CoCalc use in pre-service mathematics teacher training affects first of all the formation of special professional competencies](cocalc-affects-special-professional-competencies.md) — related
+- [Experimental students’ knowledge of professional cloud services for collaborative project work expanded after the experiment (2.36 to 3.72)](cl-pbl-cloud-services-knowledge-gains.md) — related

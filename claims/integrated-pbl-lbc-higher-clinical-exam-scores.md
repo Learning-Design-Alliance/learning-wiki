@@ -59,3 +59,4 @@ Randomized comparison of 118 undergraduates (experimental n = 60, control n = 58
 - [No pooled performance differences between curricula in internal medicine, pediatrics, surgery, or obstetrics and gynecology](no-pooled-differences-clinical-areas.md) — related
 - [PBL graduates achieved better average grades in the final written national board examination than conventional graduates](pbl-graduates-better-board-exam-grades.md) — related
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — reports the opposite
+- [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related

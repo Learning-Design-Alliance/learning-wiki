@@ -67,3 +67,4 @@ In the cooperation regression models (5-6), grade level had a positive effect on
 - [Students in self-selected groups keep more of their original teammates when given the option to change groups](affinity-groups-more-stable-membership.md) — related
 - [Small gaps in AVID experiences by gender, achievement, and grade, with girls, lower achievers, and tenth graders more positive](avid-small-gaps-gender-achievement-grade.md) — related
 - [Self-selected (affinity-based) groups show more within-group friendship ties at the end of the semester than randomly assigned groups](self-selected-groups-more-friendship-ties.md) — related
+- [Randomly assigned groups showed higher within-team cooperation than self-selected groups after a semester of group work](randomly-assigned-groups-higher-within-team-cooperation.md) — related

@@ -62,3 +62,4 @@ Focus-group finding about a high school that created a virtual parent group with
 - [Social-support strategies are the most generalised technology-based SRL strategies, with most students interacting via instant messaging and sharing material via the cloud](social-support-strategies-most-generalised-with-technology.md) — related
 - [Families' geoscience sense-making during learning-on-the-move was shaped by the immersive qualities of a mobile AR app](mobile-ar-families-immersive-geoscience-lotm.md) — related
 - [Smartphone access among informal caregivers ranges from 61% to 99% depending on country](caregiver-smartphone-access-61-99-percent.md) — related
+- [Children's adaptation to ECEC is a long process co-created with peers, parents, and professional caregivers rather than an event at drop-off](transition-long-co-created-process.md) — related

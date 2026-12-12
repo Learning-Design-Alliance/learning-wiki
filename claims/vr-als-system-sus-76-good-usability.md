@@ -57,3 +57,4 @@ Standardized SUS questionnaire administered to the 101 participants (Fig. 4 dist
 - [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](ar-lorentz-force-sus-80-excellent-usability.md) — related
 - [The tangible Engineering Toolkit was rated significantly more usable than Mixed Reality on the System Usability Scale, d = 1.58](et-higher-usability-than-mr.md) — related
 - [Perceived usability of desktop VR on the System Usability Scale was non-inferior to paper-based simulation with no significant difference](desktop-vr-sus-non-inferior.md) — related
+- [CBT Trainer achieved excellent usability with a mean System Usability Scale score of 82.2](cbt-trainer-sus-excellent-usability.md) — related

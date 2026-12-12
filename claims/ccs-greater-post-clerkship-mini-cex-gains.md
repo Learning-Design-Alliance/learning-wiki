@@ -57,3 +57,4 @@ Cluster-randomized controlled study; Mini-CEX administered pre- and post-clerksh
 - [SOM-PBL improves clinical reasoning performance overall and specifically diagnostic cognitive rigor, but not integrative history analysis or time-critical decision-making](som-pbl-clinical-reasoning-gains.md) — related
 - [Clinical competence measured by Mini-CEX did not differ significantly between AI-PBL and traditional PBL groups despite numerically higher scores in the AI-PBL group](mini-cex-no-significant-group-difference.md) — reports the opposite
 - [The ADDIE-based flipped classroom group outperformed the traditional-teaching group on all seven Mini-CEX clinical competence domains](addie-flipped-classroom-mini-cex-all-domains-neurology-residents.md) — related
+- [Intervention-group tutors scored significantly higher than control tutors on post-test performance measures PES-TBL, Mini-CEX, and DOPS](pal-fa-tutor-performance-measures-post-test.md) — related

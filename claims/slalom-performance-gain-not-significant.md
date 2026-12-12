@@ -70,3 +70,4 @@ Comparison of timed control training sessions before and after the intervention,
 - [Slalom dribbling improves equally with basketball mathematics and basketball-only PE, and not in regular PE](slalom-dribbling-improves-bm-and-bcon-equally.md) — related
 - [Quantitative Likert-scale attitude data showed no trends significant at the p<0.05 level using a Wilcoxon signed rank test](sciwri-quantitative-nonsignificant-wilcoxon.md) — related
 - [Gains from end of training to 24–60 months post-training were statistically marginal for both trained and comparison teams](lethho-post-training-sustainability-marginal.md) — related
+- [Slalom time differences improved significantly between the second and third control training sessions during the guided imagery intervention](guided-imagery-improves-slalom-performance.md) — related

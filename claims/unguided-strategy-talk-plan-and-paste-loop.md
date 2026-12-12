@@ -73,3 +73,4 @@ Epistemic network analysis of group chat logs from the Week 2 unguided task (13 
 - [AI-mediated dialogue was most traceable to assessed reports when students used it around concrete artefacts and local decisions, as in the V0536 Peg observing-plan case](genai-traceability-concrete-artefacts.md) — related
 - [Epistemic prompting differs from prompt engineering in evaluative orientation: epistemic adequacy versus output quality](epistemic-prompting-vs-prompt-engineering-distinction.md) — related
 - [Collaborative and iterative GenAI use correlates with better learning outcomes than supplementary or passive use](collaborative-genai-use-better-outcomes.md) — related
+- [AI benefits higher-order learning only within metacognitively scaffolded pedagogy; without scaffolds students use AI passively](ai-benefits-require-metacognitive-scaffolding.md) — a broader claim this one bears on

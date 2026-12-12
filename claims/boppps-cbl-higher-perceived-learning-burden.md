@@ -52,3 +52,4 @@ Single-item burden measure (not reverse-coded) from the post-course questionnair
 - [A majority of students reported that the BOPPPS teaching model increased their learning burden](boppps-his-increased-learning-burden.md) — related
 - [EIL raises students' active-learning ratings without increasing their perceived academic burden](eil-active-learning-no-added-burden.md) — reports the opposite
 - [The majority of BOPPPS-CBL students reported an increase in study load](boppps-cbl-increased-study-load.md) — related
+- [OMP/FC residents report significantly higher satisfaction with course content, classroom interaction and teaching method, but not with course resources or learning burden](omp-fc-satisfaction-higher-three-areas.md) — related

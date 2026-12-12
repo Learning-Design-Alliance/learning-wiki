@@ -41,7 +41,8 @@ The report's forward-looking recommendation is that ongoing solution implementat
 - [Inclusive Innovation Framework](../products/digital-promises-inclusive-innovation-model.md)
 
 ## Related Strategies
-- 
+
+- [Engage students as co-authors, co-researchers, and co-designers of educational praxis with staff](students-as-co-authors-co-researchers-co-designers.md)
 
 ## Examples
 -

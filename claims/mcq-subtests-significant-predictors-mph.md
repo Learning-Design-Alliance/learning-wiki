@@ -51,3 +51,4 @@ Multiple linear regression on 605 students' data. All five subtests were signifi
 - [MCQ entrance exam reliability measured by Cronbach's alpha ranged from 0.530 to 0.747 across recruitment years](mcq-exam-reliability-range.md) — related
 - [Part-time study mode is a significant negative predictor of academic success in the Master of Public Health program](part-time-mode-negative-predictor.md) — related
 - [Academic foundation has a significant total effect on postgraduate entrance exam success (B = 0.265)](academic-foundation-total-effect-exam-success.md) — related
+- [Sex, family economic status, and college entrance exam scores are significant predictors of learning outcomes under the personalized learning mode](pal-covariate-sex-income-entrance-exam-effects.md) — a narrower finding that bears on this claim

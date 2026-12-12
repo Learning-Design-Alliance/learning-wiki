@@ -52,3 +52,4 @@ Student's t-test for independent samples compared self-efficacy post-tests of CG
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
 - [Learning mechanisms are triggered to a greater extent for non-STEM-background students in the narrative condition and for STEM-background students in the expository condition](learning-mechanisms-moderated-by-educational-background.md) — related
 - [Trainee primary teachers rate practical STEM workshops as useful for their training as future teachers](trainee-teachers-rate-stem-workshops-useful.md) — related
+- [STEM-PBL advanced mathematics instruction produced significantly higher post-test problem-solving scores than traditional teaching in higher vocational engineering students](stem-pbl-advanced-math-improves-psa-post-test.md) — related

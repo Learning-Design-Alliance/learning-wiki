@@ -54,3 +54,4 @@ Multiple regression analyses in the survey of 1,045 undergraduates tested social
 - [Interpersonal factors — family, peers, and society — are perceived reasons for nursing students' exam cheating](interpersonal-factors-nursing-exam-cheating.md) — related
 - [Nursing students' intrapersonal factors — knowledge, attitude, skill, personality, experience, and motivation — are perceived reasons for exam cheating](intrapersonal-factors-nursing-exam-cheating.md) — related
 - [Academic dishonesty in credentialed professions risks the unfounded illusion of professional competence and undermines expected expertise and trust](cheating-undermines-professional-competence-trust.md) — related
+- [Ethical awareness positively predicted behavioral intention but showed a non-significant, slightly negative relationship with habit, supporting a cognitive brake mechanism](ethical-awareness-cognitive-brake-divergent-paths.md) — related

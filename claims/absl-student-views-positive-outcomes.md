@@ -96,3 +96,4 @@ Interview question on effects on success in social studies; permanent learning w
 - [Students found learning with the computer models fun, interesting and extending beyond the syllabus, and expressed appreciation](ejs-simulations-fun-beyond-syllabus-appreciation.md) — related
 - [Students reported the Korbit dialogue chat was at least as fun as learning alone and often helped them learn](korbit-chat-fun-and-learning-help-questionnaire.md) — related
 - [Focus-group students valued the ball activities as their favorite part of class and related them to the theory](cps-ball-focus-group-favorite-activities.md) — related
+- [Most students agreed the strategy encouraged creative ideas and better lesson understanding, and 71.3% held a satisfactory attitude toward six hats](six-hats-student-opinions-satisfactory.md) — related

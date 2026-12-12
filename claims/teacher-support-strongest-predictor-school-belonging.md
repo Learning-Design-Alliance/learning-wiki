@@ -121,3 +121,4 @@ In the Belonging and Collaboration in Practice section, the primer attributes th
 - [Graduate-entry students showed higher self-efficacy and more positive tutor-relationship responses than school-leavers](graduate-entry-higher-self-efficacy.md) — related
 - [Sense of belonging is best predicted by self-efficacy in every model except year 2 majors, with peer interaction the next best predictor except in year 4](belonging-best-predicted-by-self-efficacy.md) — related
 - [Relationship-enhancing interventions appear to be effective for students with EBPs](relationship-enhancing-interventions-effective-ebp.md) — related
+- [School happiness is promoted by a sense of belonging, interpersonal relationships, academic self-efficacy and teachers' personal and pedagogical skills](school-happiness-dimensions-synthesis.md) — related

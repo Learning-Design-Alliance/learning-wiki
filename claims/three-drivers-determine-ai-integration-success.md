@@ -58,3 +58,5 @@ This is the review's culminating synthesis, naming three drivers whose combined 
 - [Institutional environment — leadership, policy debate, and school culture — significantly affects success in developing teachers' digital literacy](institutional-environment-affects-digital-literacy-development.md) — related
 - [Successful AI feedback adoption is conditional on teacher preparedness, institutional support and governance, pedagogical fit, and infrastructure](conditional-ai-feedback-implementation-conditions.md) — a narrower finding that bears on this claim
 - [Teacher training, with special emphasis on initial training, stands out as the determining variable to strengthen for classroom integration of digital technologies](teacher-training-determining-factor-dt-integration.md) — related
+- [No single leadership style is effective for all contexts; combining leadership styles is necessary to promote happy school environments](leadership-style-combination-school-happiness.md) — related
+- [Political commitment at the national level is the major driver of HES development in Kazakhstan](political-commitment-driver-hes-kazakhstan.md) — related

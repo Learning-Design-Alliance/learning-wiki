@@ -58,6 +58,7 @@ For CFTs, the article recommends assigning students to small groups of two or th
 - [Assign complementary roles within small groups (prompt specialist, data analyst, group representative), with three members as the recommended maximum](nova-group-role-division-strategy.md)
 - [Use heterogeneous grouping with formative and summative observation to target individual student needs after class](heterogeneous-grouping-formative-observation-strategy.md)
 - [Form heterogeneous collaborative groups of five students with varied academic skills during scientific-approach learning](heterogeneous-academic-skill-groups-of-five.md)
+- [Form student groups from complementary knowledge backgrounds, ability levels, and personality traits, with clearly defined task roles](heterogeneous-grouping-task-assignment-pbl-legal.md)
 
 ## Examples
 -

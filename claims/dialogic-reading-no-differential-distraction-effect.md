@@ -52,3 +52,4 @@ In the Experiment 2 comparison of the girl protagonist (simple text) and dialogi
 - [In Experiment 1, picture book content (distraction-modelling vs. unrelated) did not significantly change 3-year-olds' distraction from the first to the second waiting situation](exp1-no-significant-picture-book-effect-distraction.md) — related
 - [The age of the book protagonist (child vs. adult) did not significantly affect 3-year-olds' distraction behavior in Experiment 1](protagonist-age-no-significant-distraction-effect.md) — related
 - [The waiting situations reliably induced negative affect in 3-year-olds relative to baseline in both experiments](waiting-situations-induce-negative-affect-toddlers.md) — related
+- [A structured picture-book intervention produced significantly greater gains in emotion-regulation ability than passive exposure in 4–5-year-old preschoolers](picture-book-intervention-ability-gain-advantage.md) — related

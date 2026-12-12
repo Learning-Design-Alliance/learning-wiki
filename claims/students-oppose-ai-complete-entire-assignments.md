@@ -51,3 +51,4 @@ Descriptive survey analysis of the AI allowability items in the 2023-24 six-scho
 - [Random assignment to AI access produces a strong first stage: about 70 percent of treated students use AI, most often to explain concepts](genai-first-stage-usage-patterns.md) — related
 - [More than 90% of students report knowing about or having used an AI chatbot, a substantial increase in exposure compared to the prior year](ai-chatbot-exposure-over-90-percent-second-year.md) — related
 - [Students regard reduced critical thinking and originality as the biggest threat of ChatGPT use in academia](students-see-reduced-critical-thinking-as-biggest-chatgpt-threat.md) — related
+- [University students largely oppose whole-essay ChatGPT use and demand institutional AI policies](student-ethical-boundaries-chatgpt-essays.md) — related

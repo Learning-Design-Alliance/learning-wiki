@@ -53,3 +53,4 @@ Logistic regression on 649 cohort members with females (27.4% achieving UE) comp
 - [Food insecurity in the study year preceding birth was highly prevalent in the Pacific cohort and did not differ by offspring sex](pif-household-food-insecurity-prevalence.md) — related
 - [Food-secure youths more often achieved University Entrance as their highest qualification while food-insecure youths more often topped out at NCEA level 1 or 2](food-security-highest-qualification-distribution.md) — related
 - [Higher achievement points at each NCEA level in food-secure households reached statistical significance only in females, not males](ncea-points-food-security-females-only.md) — related
+- [Sex, family economic status, and college entrance exam scores are significant predictors of learning outcomes under the personalized learning mode](pal-covariate-sex-income-entrance-exam-effects.md) — related

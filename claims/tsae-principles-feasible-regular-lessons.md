@@ -86,3 +86,4 @@ The results section concludes that the perceived-instruction findings "addressed
 - [SRL instruction raised students' self-efficacy and intrinsic motivation in classical Chinese reading while teacher-centered instruction did not](srl-instruction-raises-reading-motivation.md) — related
 - [Teachers in the SRL-AIDE program showed greater pre-to-post gains than a comparison group in both the explicitness and duration of their in-class SRL practices](srl-aide-greater-gains-explicitness-duration.md) — related
 - [Two years of SRL instruction increased classical Chinese reading strategy use more than teacher-centered instruction, with no additional benefit from out-of-class eLearning](srl-instruction-strategy-use-classical-chinese.md) — related
+- [ChatGPT-integrated reading instruction was associated with larger gains in perceived reading autonomy than traditional instruction](chatgpt-integrated-reading-larger-autonomy-gains.md) — related

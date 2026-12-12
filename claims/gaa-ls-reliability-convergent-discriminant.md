@@ -87,3 +87,4 @@ Study 2 reliability and validity analysis. "AVE values ranged from .60 to .66, s
 - [The knowledge section of the liberal birthing position questionnaire shows good reliability and structural validity, with four factors explaining 41.0% of variance and Cronbach's alpha of 0.890](knowledge-section-28-items-reliable-valid.md) — related
 - [The ECAQ total score correlates highly with related socioemotional measures and negatively with emotional lability, supporting convergent and discriminant validity](ecaq-convergent-discriminant-validity.md) — related
 - [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related
+- [Pre- and post-test scores correlated strongly (r = 0.791), and the instruments showed adequate internal consistency and content validity](pre-post-instrument-reliability-validity-stem-pbl-study.md) — related

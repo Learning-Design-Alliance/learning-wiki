@@ -52,3 +52,4 @@ Secondary analysis comparing male and female posttest SPS scores in both groups 
 - [No statistically significant gender differences in pretest or posttest mathematics anxiety in either group](peer-tutoring-anxiety-no-gender-differences.md) — related
 - [Boys and girls in both groups developed fitness similarly, showing no significant gender differences in pre-to-post developmental slopes on any component](tgfu-fitness-gender-similar-slopes.md) — related
 - [No significant gender difference in posttest scores within the virtual laboratory group](vlabs-gender-null-virtual-group.md) — related
+- [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related

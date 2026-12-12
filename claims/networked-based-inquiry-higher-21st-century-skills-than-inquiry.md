@@ -50,3 +50,4 @@ Two-way ANOVA (SPSS 26, 5% significance level) on 21st-century skills data from 
 - [No interaction between learning model and school category in determining 21st-century skills](no-model-school-interaction-21st-century-skills.md) — related
 - [Structured inquiry instruction produces significantly higher geometry concept understanding than conventional instruction in a quasi-experiment](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related
+- [Attention to students and their education experiences became increasingly important in the 21st century](attention-to-student-education-experiences-increasing-21st-century.md) — related

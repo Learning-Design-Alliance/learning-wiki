@@ -51,3 +51,4 @@ Repeated-measures ANOVA on the Emotion dimension of the SSRL Questionnaire in th
 - [MIRACLE significantly improves fifth-graders' Planning and Monitoring SSRL abilities relative to a general GPT assistant in a 120-minute collaborative project](miracle-improves-planning-monitoring-ssrl.md) — related
 - [MIRACLE improves fifth-graders' Reflection abilities, with a marginal rather than significant Time × Group interaction](miracle-improves-reflection-marginal-interaction.md) — related
 - [Groups using MIRACLE produce significantly higher-quality collaborative artifacts than groups using a general GPT assistant](miracle-higher-quality-collaborative-artifacts.md) — related
+- [The ability-gain advantage of the picture-book intervention held in all four emotion-regulation ability dimensions, with a significant dimensions × group interaction](picture-book-ability-dimension-group-interaction.md) — related

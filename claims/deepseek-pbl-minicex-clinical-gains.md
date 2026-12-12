@@ -82,3 +82,5 @@ Mini-CEX rated independently by three faculty raters (mean Cohen's κ = 0.74) fo
 - [The ADDIE-based flipped classroom group outperformed the traditional-teaching group on all seven Mini-CEX clinical competence domains](addie-flipped-classroom-mini-cex-all-domains-neurology-residents.md) — related
 - [Across all 53 trainees, mean Mini-CEX ratings were highest in communication skills (7.26 ± 1.20) and lowest in organization and efficiency (6.79 ± 1.16)](mini-cex-mean-ratings-communication-highest.md) — related
 - [PBL produced significantly higher FCI mechanics achievement than traditional instruction in Group Two and Overall, but not in Group One after Bonferroni correction](pbl-fci-achievement-gain-high-school-physics.md) — related
+- [PBL with professional cloud tools produced significantly higher post-test programming scores than traditional instruction](cl-pbl-cloud-posttest-significant.md) — related
+- [DeepSeek's detailed explanations yielded higher social science post-test gains than ChatGPT (25.9% vs 17.7%)](deepseek-social-science-posttest-advantage.md) — related

@@ -51,3 +51,4 @@ Authors' design rationale in the equity discussion section, not an empirical tes
 - [A three-round Delphi study with 17 experts from education, industry, and cultural expertise produced the SAIL AI literacy framework](sail-framework-produced-by-three-round-delphi-study.md) — a broader claim this one bears on
 - [Do-it-yourself digital learning alone can exacerbate digital inequalities because learners hit a wall requiring direct guided instruction](diy-digital-learning-hits-wall.md) — related
 - [Health equity competencies emphasize inclusivity, cultural safety, and elimination of digital divides](health-equity-digital-health-competencies.md) — related
+- [Master's students with elementary baseline digital skills showed the largest competence gains](elementary-baseline-students-largest-dc-gains.md) — related

@@ -54,3 +54,4 @@ Cross-sectional comparison of socio-demographic characteristics with scale score
 - [Seven of ten LASSI scales show significant mean-score differences between male and female medical students](gender-differences-seven-lassi-scales-medical-students.md) — related
 - [Males score higher on Anxiety, Information Processing, Selecting Main Ideas, Self-Testing, and Test Strategies, while females score higher on Attitude and Using Academic Resources](males-higher-anxiety-test-strategies-females-higher-attitude-resources.md) — related
 - [Female students reported significantly higher satisfaction with the course's online resources than male students](gender-gap-online-resource-satisfaction.md) — a narrower finding that bears on this claim
+- [Gender does not moderate the effect of video quality on state anxiety](gender-does-not-moderate-video-quality-anxiety.md) — related

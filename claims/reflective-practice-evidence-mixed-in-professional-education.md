@@ -129,3 +129,4 @@ A meta-analysis of controlled experiments testing reflective interventions inten
 - [Reflection can be assessed and levels discerned, but validity of measuring reflective activity from text remains questionable](reflection-assessment-validity-issues.md) — related
 - [Reflection did not affect academic writing performance and did not interact with instructional method](reflection-no-effect-academic-writing-performance.md) — reports the opposite
 - [Entering medical students already hold an adequate view of medical professionalism but still need to present a deeper level of self-reflection](entrants-hold-professionalism-view-need-deeper-reflection.md) — related
+- [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](pal-fa-group-time-interactions-all-outcomes.md) — related

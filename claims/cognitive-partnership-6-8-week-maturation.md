@@ -50,3 +50,4 @@ Analysis of six intermediate writing assessments over the 15-week intervention (
 - [Vocabulary gains from the didactic model emerged only at post-test, supported by contextual-clue strategies](didactic-model-vocabulary-delayed-gains.md) — related
 - [Lexical chunks instruction significantly improved the speaking fluency of Iranian EFL intermediate learners compared with a control group](lexical-chunks-instruction-improves-efl-speaking-fluency.md) — related
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Six weeks of AI-generated contextual flashcards via Anki produced significantly larger within-group sentence-level fluency gains than traditional instruction](ai-flashcards-anki-larger-within-group-gains.md) — related

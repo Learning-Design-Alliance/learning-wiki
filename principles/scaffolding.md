@@ -27,7 +27,7 @@ sources:
 # Scaffolding
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 103 claims (34 for, 58 mixed, 11 against) · 77 studies (43 causal, 11 review, 7 design, 6 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative), `q1`–`q4` · 23 of 77 report an effect size · 95 claims rest on one study
+> **Evidence** · 104 claims (35 for, 58 mixed, 11 against) · 78 studies (44 causal, 11 review, 7 design, 6 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative), `q1`–`q4` · 23 of 78 report an effect size · 96 claims rest on one study
 
 ## Conditional relationship
 
@@ -151,6 +151,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Among sixth grade participants, supported drawing conditions outperformed control and the most supported condition outperformed unsupported drawing on problem solving](../claims/sixth-grade-supported-drawing-problem-solving-advantage.md) [+W] — attached 2026-12-12 from Van Meter et al. (2006), which proposed "Provide external support when learners draw from challenging content area text"; tests this page's relationship.
 - [Fourth grade participants showed no significant condition differences on the problem solving posttest](../claims/fourth-grade-no-drawing-condition-effect-problem-solving.md) [~W] — attached 2026-12-12 from Van Meter et al. (2006), which proposed "Provide external support when learners draw from challenging content area text"; tests this page's relationship.
 - [Scaffolding improves recall of learning content but not comprehension or transfer](../claims/scaffolding-improves-recall-not-comprehension-transfer.md) [~W] — attached 2026-12-12 from Herold A et al. (2025), which proposed "Provide scaffolding hints after learning-unit tests in digital learning environments to support recall and self-efficacy"; tests this page's relationship.
+- [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](../claims/odst-interview-perception-themes.md) [+W] — attached 2026-12-12 from Weiwei Wang et al. (2026), which proposed "Scaffold authenticity rather than avoid it for novice listeners".
 
 ## Objective and learner-valued goal
 

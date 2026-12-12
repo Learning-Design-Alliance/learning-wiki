@@ -60,3 +60,5 @@ The review reports, citing Leary et al. (2020), a comparison of an AR CPR traini
 - [Feedback is essential for learning from simulation-based training](feedback-essential-for-simulation-based-training.md) — related
 - [High-fidelity simulation training produced higher compression fraction than standard low-fidelity manikin training](sim-training-higher-compression-fraction.md) — related
 - [Three minutes of slow-paced breathing before simulated pediatric CPR does not improve recall, compression rate, depth, or cognitive appraisal versus a control video](short-spb-no-cpr-performance-benefit.md) — related
+- [Manikin-based training produced greater and more guideline-aligned chest compression depth than mixed reality at 1 month](manikin-greater-compression-depth-than-mr.md) — reports the opposite
+- [No significant differences between mixed reality and manikin groups in compression rate, optimal-rate percentage, time to call for a defibrillator, or no-flow time](no-difference-cc-rate-defibrillator-time-noflow.md) — related

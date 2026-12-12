@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 150 claims (92 for, 55 mixed, 3 against) · 115 studies (61 causal, 19 quant-synthesis, 18 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 34 of 115 report an effect size · 143 claims rest on one study
+> **Evidence** · 151 claims (93 for, 55 mixed, 3 against) · 117 studies (62 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 36 of 117 report an effect size · 143 claims rest on one study
 
 ## Conditional relationship
 
@@ -213,6 +213,7 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Public symptom awareness scores rose from pre-test to post-test after playing a co-designed pancreatic cancer awareness serious game, in one single-group pre-post study with no comparison group; statistically significant, with a large effect size (d = 1.43).](../claims/serious-game-increased-pancreatic-symptom-awareness.md) [+W] — attached 2026-12-11 from Anderson et al. (2024), which proposed "Use serious games rather than passive traditional media to actively engage the public in health awareness learning"; tests this page's relationship.
 - [In-game productive responses to negativity predicted misconception resolution in the GBL group alone, with no relationship in the SIM group and none at one-year follow-up](../claims/cl-pn-quality-predicts-change-gbl.md) [~W] — attached 2026-12-11 from Gauthier (2024), which proposed "Implement productive negativity within simulations through game design elements that create negativity states and delay advancement".
 - [Playing Blue Yeti significantly improved immediate improper-integral test scores among first-year computer science students, with Cohen’s d = 0.78](../claims/blue-yeti-short-term-effectiveness-improper-integrals.md) [+W] — attached 2026-12-12 from Szilágyi et al. (2025), which proposed "Staff game-based learning sessions with a more knowledgeable other (MKO) player who verifies pairs and answers questions"; tests this page's relationship.
+- [Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)](../claims/chess-teaching-improves-math-scores.md) [+W] — attached 2026-12-12 from Yuhan Ye (2025), which proposed "Integrate chess into early childhood education as a supplement to traditional methods, with teacher training, parental involvement, and individualized programs"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

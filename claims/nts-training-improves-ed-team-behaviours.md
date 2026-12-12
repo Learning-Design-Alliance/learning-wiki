@@ -102,3 +102,4 @@ The review reports behavioural improvement "across study designs", with ratings 
 - [Adverse safety events were more likely in teams with lower scores in communication, situational awareness, decision-making and leadership/followership, but not patient-friendliness](cts-domain-scores-error-association.md) — related
 - [Construct-based tools (NOTECHS, OTAS) are the most commonly used construct-type team performance measures and showed moderate validity evidence (8–10 of 15) in this setting](construct-based-tools-moderate-validity-mis.md) — related
 - [Strong leadership and teamwork improve processes of care in trauma resuscitation, including completion of primary and secondary surveys](leadership-improves-trauma-resuscitation-processes.md) — related
+- [Self-rated teamwork skills increased far more in the experimental group (2.04 to 3.4) than in the control group (2.0 to 2.14)](cl-pbl-cloud-teamwork-self-assessment-gains.md) — related

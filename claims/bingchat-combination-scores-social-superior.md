@@ -50,3 +50,4 @@ Section 4.3 analyzes combination scores from Table 2 over 2019–2023, finding C
 - [The best-case combination of ChatGPT and BingChat (Max) outperformed both individual LLMs and Vietnamese students' average score](max-combination-beats-llms-and-student-average.md) — related
 - [ChatGPT outperforms BingChat specifically in literature on the VNHSGE](chatgpt-outperforms-bingchat-literature.md) — related
 - [Neither ChatGPT nor BingChat can reliably answer physics questions at the high application level](llms-fail-high-application-physics-questions.md) — related
+- [Neither ChatGPT nor DeepSeek is universally superior; model performance across educational contexts is task-contingent](no-universal-model-superiority-task-contingency.md) — related

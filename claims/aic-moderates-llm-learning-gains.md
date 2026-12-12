@@ -92,3 +92,4 @@ Three-way interaction analysis including Treatment, pre-intervention exam score,
 - [Harder practice questions disproportionately benefit students with prior Python skill but do not help beginners (pilot study)](difficulty-interaction-prior-python-pilot.md) — related
 - [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — related
 - [More experienced employees derive greater benefits from adaptive training, contrary to a compensatory pattern](experience-moderates-adaptive-training-benefit.md) — related
+- [Post-task motivation and self-efficacy differences between DeepSeek-assisted and traditional-support conditions were larger among low-achieving than high-achieving students](ai-writing-support-benefits-larger-for-low-achievers.md) — related

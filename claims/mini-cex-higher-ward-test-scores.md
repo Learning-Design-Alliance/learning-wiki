@@ -51,3 +51,4 @@ Quasi-experimental study of 143 final-year MBBS students in a two-month paediatr
 - [AI-Mentor pilot improves overall clinical competence on Mini-CEX from pretest to posttest](ai-mentor-pilot-improves-overall-mini-cex.md) — related
 - [Clinical competence measured by Mini-CEX did not differ significantly between AI-PBL and traditional PBL groups despite numerically higher scores in the AI-PBL group](mini-cex-no-significant-group-difference.md) — related
 - [Mini-CEX intervention shows no statistically significant advantage on OSCE or written test performance, though observed means are marginally higher](mini-cex-no-significant-summative-test-effect.md) — reports the opposite
+- [Intervention-group tutors scored significantly higher than control tutors on post-test performance measures PES-TBL, Mini-CEX, and DOPS](pal-fa-tutor-performance-measures-post-test.md) — related

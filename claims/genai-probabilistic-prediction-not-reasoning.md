@@ -78,3 +78,4 @@ Theoretical argument in the article's introduction framing generative AI tools l
 - [Syntactic rather than semantic processing of input is essential for correcting incomprehensible output](syntactic-processing-corrects-incomprehensible-output.md) — related
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Students' ability to gauge the trustworthiness of ChatGPT's answers during physics lab work is closely linked to their prior knowledge of the underlying physics](prior-knowledge-gauging-chatgpt-answers-trustworthiness.md) — related
+- [Teachers developed conceptual awareness of generative AI's probabilistic modeling and shifted from viewing AI as a static black box](teachers-conceptual-awareness-genai-probabilistic-modeling.md) — related

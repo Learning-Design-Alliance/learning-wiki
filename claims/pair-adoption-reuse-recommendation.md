@@ -70,3 +70,4 @@ Spearman correlation between the reuse item (B4) and the peer-recommendation ite
 - [Tutors held positive attitudes towards medical education, strongly recommending the program and expressing a desire to continue improving teaching skills](junior-doctor-tutors-positive-attitudes-medical-education.md) — related
 - [In a recent survey, 100 percent of polled Academy graduates said they would recommend participation to a colleague](academy-graduates-recommend-survey.md) — related
 - [Trainees report high satisfaction with simulation-based training and willingness to continue using simulators](trainees-satisfied-sbt-lapsim.md) — related
+- [85% of experimental-group students expressed overall satisfaction with the AI-integrated platform's learning experience](85-percent-satisfaction-ai-platform.md) — related

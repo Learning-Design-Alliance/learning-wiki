@@ -52,3 +52,4 @@ Thematic analysis of student surveys: qualitative findings 'highlighted ethical 
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
+- [Teachers' diaries reported student improvement in critical thinking and metacognitive skills, while contradictions in texts were often missed by students](teacher-diaries-engagement-and-missed-contradictions.md) — related

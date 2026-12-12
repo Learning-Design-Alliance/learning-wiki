@@ -55,3 +55,4 @@ Omnibus mixed ANOVA on final test scores (learning condition between-subject, qu
 - [No significant differences in learning gains between feedback conditions, including no interaction between feedback type and slide presence](slideitright-no-significant-condition-differences.md) — related
 - [The test-type by learning-condition interaction on delayed performance was significant in Experiment 1 but not in Experiment 2](test-condition-interaction-mixed-across-experiments.md) — related
 - [Transfer accuracy showed a condition by transfer phase interaction, qualifying main effects of condition and transfer phase](condition-transfer-phase-interaction-transfer-accuracy.md) — related
+- [Process competence grew significantly in both video conditions but not in the control group, with a trend-level interaction](stage3-process-video-gains-control-null-trend-interaction.md) — related

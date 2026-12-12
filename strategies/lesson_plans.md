@@ -75,6 +75,7 @@ Well-structured lessons support learning because they manage the learner's cogni
 - [Implement the EBM obesity session using a presession meta-analysis reading, ARS questions, group whiteboard presentations, and debate](ebm-obesity-session-implementation-strategy.md)
 - [Implement macro-scaffolding through teacher-planned support materials within scenario-based reading and writing lessons](macro-scaffolding-scenario-reading-writing.md)
 - [Have teachers master the game's rules and co-plan lessons before deploying game-based learning](teacher-game-familiarity-lesson-planning-gbl.md)
+- [Sequence teaching methods from the most passive at the base to the most active and engaging GBL method at the top](pyramidal-passive-to-active-gbl-sequence.md)
 
 ## Examples
 - **[Success for All](../products/success-for-all.md)** reading program — tightly scripted daily lesson plans with built-in regrouping based on assessment data; one of the most extensively evaluated structured-planning interventions in K–12 research

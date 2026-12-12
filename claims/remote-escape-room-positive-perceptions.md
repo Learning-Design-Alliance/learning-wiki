@@ -51,3 +51,4 @@ Post-activity survey of N=247 students using closed-ended questions and 5-point 
 - [Students rated the interdisciplinary escape room positively, with the highest ratings for recommendation to peers, fun, relevance, and learning atmosphere](escape-room-student-satisfaction.md) — related
 - [Remote educational escape rooms appear effective for learning databases, but a recent meta-analysis found remote escape rooms less effective than face-to-face ones, and comparison to other remote activities remains untested](remote-escape-rooms-effectiveness-open-questions.md) — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
+- [ICU new nurses were satisfied with escape room training and mostly willing to repeat it](escape-room-satisfaction-willingness-icu-new-nurses.md) — related

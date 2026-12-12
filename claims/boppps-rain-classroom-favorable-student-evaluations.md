@@ -77,3 +77,4 @@ Survey of all 72 students with a 100% response rate, rated on five-point Likert 
 - [Perceived learning pressure, course comprehension and time spent showed no significant difference between the experimental and control groups](boppps-no-difference-pressure-comprehension-time.md) — reports the opposite
 - [Community pharmacist trainees reported a better learning experience in the BOPPPS-based workshop than in lecture-based training](boppps-workshop-better-trainee-experience.md) — related
 - [SEEQ teaching quality evaluation scores showed no statistically significant differences between the segmented and traditional teaching groups](segmented-teaching-no-seeq-difference.md) — related
+- [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related

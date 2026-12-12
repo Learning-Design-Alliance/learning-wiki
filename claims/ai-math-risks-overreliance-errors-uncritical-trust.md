@@ -249,3 +249,4 @@ Review synthesis on uncritical trust in AI outputs. The authors conclude that "u
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — a narrower finding that bears on this claim
 - [Outsourcing too much thinking to AI risks bypassing the cognitive processes by which deep learning and scientific reasoning develop](ai-overreliance-bypasses-deep-learning.md) — related
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related
+- [Overreliance on AI-generated content could attenuate learners' critical thinking and deep cognitive engagement if not carefully scaffolded](ai-overreliance-attenuates-critical-thinking.md) — related

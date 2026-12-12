@@ -49,3 +49,4 @@ Within-group paired-samples t-tests in the same parallel-groups experiment (Edub
 
 ## Related Claims
 - [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related
+- [Two weekly Eduball PE sessions improved eye-hand coordination (Piórkowski apparatus) relative to one weekly session and to traditional PE](eduball-pe-piorkowski-coordination-eg2-advantage.md) — related

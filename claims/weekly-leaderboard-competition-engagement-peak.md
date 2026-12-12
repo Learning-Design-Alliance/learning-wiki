@@ -51,3 +51,4 @@ Figure 13 illustrates the temporal dynamics of engagement over the 4-week interv
 - Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged — related
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — related
 - [In one uncontrolled pre-post study, performance among previously top-performing students fell by 1.93 from before to after the leaderboard introduction date, and no placebo date showed as large a change](placebo-tests-leaderboard-date-unique.md) — related
+- [Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing](leaderboard-gains-taper-repeated-use-wear-out.md) — related

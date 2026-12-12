@@ -73,3 +73,4 @@ Same experimental pre–post study, control condition (161 teachers). The articl
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — related
 - [A sport education model physical education programme significantly improved adolescents' trait emotional intelligence, with a medium effect size](sport-education-programme-improved-trait-emotional-intelligence.md) — related
 - [The animation-assisted 5E application produced a significant pre-to-post attitude change in the experimental group while the control group's attitudes did not change](animation-5e-attitude-change-experimental-only.md) — related
+- [Teachers' MAIT scores significantly improved after the Teacher Training Program, while control teachers' scores did not change significantly](teacher-mait-improved-after-training.md) — related

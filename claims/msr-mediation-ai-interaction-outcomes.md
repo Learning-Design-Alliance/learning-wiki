@@ -85,3 +85,4 @@ Mediation testing used bias-corrected bootstrapping with 5,000 resamples and 95%
 - [Metacognition mediates the relationship between EF and SRL](metacognition-mediation-ef-srl.md) — related
 - [Computer self-efficacy mediates the relationship between technological literacy attained through the Contextualized-OLPC project and functional literacy](computer-self-efficacy-mediation-olpc-functional-literacy.md) — related
 - [Metacognitive competencies did not moderate the effects of regulation agency and scaffolding on learning performance](no-metacognitive-moderation.md) — related
+- [AI benefits higher-order learning only within metacognitively scaffolded pedagogy; without scaffolds students use AI passively](ai-benefits-require-metacognitive-scaffolding.md) — a narrower finding that bears on this claim

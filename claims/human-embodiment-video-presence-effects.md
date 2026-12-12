@@ -123,3 +123,4 @@ Narrative review attributing to Li, Kizilcec, Bailenson, and Ju (2016) an examin
 - [Video preference correlated positively with total academic scores and especially with the oral presentation component](video-preference-positive-correlation-scores.md) — related
 - [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — related
 - [The majority of students prefer instructor-only videos over instructor–tutee videos](students-prefer-instructor-only-videos.md) — related
+- [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](video-feedback-outperforms-written-academic-achievement.md) — related

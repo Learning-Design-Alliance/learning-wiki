@@ -1,0 +1,52 @@
+---
+type: claim
+title: "Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)"
+description: "Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)"
+id: chess-teaching-improves-math-scores
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-12
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: yuhan-ye-2025
+    resource: "https://doi.org/10.3389/fpsyg.2025.1592247"
+    title: "Yuhan Ye (2025). Research on the application of chess teaching in the intellectual development of young children: analysis of educational models and strategies. Frontiers in Psychology 16:1592247. https://doi.org/10.3389/fpsyg.2025.1592247"
+    author: Yuhan Ye
+    q: 2
+    i: 3
+    kind: causal
+    rigour: 1
+---
+
+# Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i3` Children receiving chess instruction scored significantly higher than controls on mathematics achievement, with a printed effect size of d = 0.90. [→ Yuhan Ye 2025](#yuhan-ye-2025)
+
+## Evidence
+
+### Yuhan Ye 2025
+
+Yuhan Ye (2025). Research on the application of chess teaching in the intellectual development of young children: analysis of educational models and strategies. Frontiers in Psychology 16:1592247. https://doi.org/10.3389/fpsyg.2025.1592247
+
+`q2 · i3` · `causal · r1`
+
+Independent samples t-test of academic performance in the quasi-experimental experimental-versus-control comparison; the mathematics contrast gave a t-value of 4.51 and a printed effect size of 0.90 with a 95% confidence interval of [0.70, 1.10].
+
+> "For mathematics scores, the t-value was 4.51 with a p < 0.001, and the effect size was 0.90 with a 95% confidence interval of [0.70, 1.10]."
+
+## Discussion
+
+
+## Related Claims
+- [Chess instruction significantly improved young children's attention compared with no-instruction controls (Cohen's d = 0.85)](chess-teaching-improves-attention-young-children.md) — related
+- [Chess instruction significantly improved young children's patience compared with no-instruction controls (Cohen's d = 0.80)](chess-teaching-improves-patience-self-discipline.md) — related
+- [Chess, music, and working memory training show small to moderate overall far-transfer effect sizes in typically developing children and young adolescents](chess-music-wm-training-small-moderate-overall-effects.md) — a broader claim this one bears on
+- [Chess instruction shows a moderate overall positive effect on children's academic and cognitive skills (g = 0.338)](chess-instruction-moderate-overall-effect.md) — a broader claim this one bears on
+- [Pre-test to post-test score gains were larger in chess-instruction groups than in controls under both the classroom integration and interest class models](chess-prepost-gains-both-teaching-models.md) — related

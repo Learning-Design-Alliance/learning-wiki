@@ -57,3 +57,4 @@ Subgroup meta-regression across intervention duration levels (K=12, 12, 38, 15 e
 - [Reporting accuracy is not significantly moderated by medium or use category](no-significant-moderators-of-reporting-accuracy.md) — related
 - [Interventions lasting longer than half a year show a non-significantly higher effect than shorter interventions](cbl-duration-subgroup-non-significant.md) — reports the opposite
 - [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related
+- [AI intervention effects vary by duration: under three weeks largest (g = 6.538), over six weeks strong (g = 1.535), three to six weeks smallest (g = 0.605)](ai-intervention-duration-moderator.md) — related

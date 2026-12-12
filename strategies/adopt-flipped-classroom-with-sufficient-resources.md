@@ -55,6 +55,7 @@ The authors' forward-looking recommendation for instructors choosing between tea
 - [Instructional design suggestions for MIM- and AOD-supported discussion activities](mim-aod-instructional-design-suggestions.md)
 - [Adopt online blended flipped case-study teaching when distance delivery is required](online-flipped-case-study-blended-recommendation-pandemic.md)
 - [Use blended designs to optimize classroom time in practical courses by delivering theory through self-paced online modules](blended-pe-classroom-time-optimization.md)
+- [Adopt theory-driven flipped frameworks with targeted digital-pedagogy training in music curriculum design](strategy-theory-driven-flipped-adoption.md)
 
 ## Examples
 -

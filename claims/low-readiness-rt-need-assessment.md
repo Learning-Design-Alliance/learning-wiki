@@ -66,3 +66,4 @@ Subject-level analysis of RT correct-answer percentages (Table 5). "The highest 
 
 ## Related Claims
 - [Some achievement-test items on ecosystem elements, biodiversity, and pollution causes were answered correctly by low percentages of experimental students](low-percentage-at-items-remaining-gaps.md) — related
+- [The control group's knowledge changed significantly between initial and final measurements only on the food chain and soil questions](control-group-gains-limited-food-chain-soil.md) — related

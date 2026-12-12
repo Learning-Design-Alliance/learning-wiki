@@ -68,3 +68,4 @@ Same HLM analysis of the full PISA 2018 Chinese sample, final random-slope model
 - [The association between relative sense of belonging and achievement varies across schools](relative-belonging-effect-varies-across-schools.md) — related
 - [For girls, relative sense of belonging shows no statistically significant association with math, reading, or science achievement](relative-belonging-girls-null-association.md) — reports the opposite
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
+- [Sense of school belonging is strongly endogenous while achievement score exogeneity is not rejected in the male sample](belonging-endogenous-achievement-exogenous-male.md) — related

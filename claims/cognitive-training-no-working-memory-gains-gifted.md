@@ -51,3 +51,4 @@ Univariate RM MANOVA results for the 92-child sample show no significant conditi
 - [Placebo effects on far transfer occur in working memory training (about 0.15–0.20 SMD) but not in video-game training](placebo-effects-wm-training.md) — related
 - [Game-based digital interventions significantly improve visuospatial working memory in children and adolescents with ADHD](game-based-interventions-improve-visuospatial-working-memory-adhd.md) — related
 - [Intelligence predicts verbal and visual working memory at pre- and post-test, but not metacognitive knowledge, in potentially gifted children](intelligence-predicts-wm-not-metacognition-gifted.md) — related
+- [Open physical games did not improve the other three dimensions of attention quality relative to closed games](open-games-no-effect-other-attention-dimensions.md) — related

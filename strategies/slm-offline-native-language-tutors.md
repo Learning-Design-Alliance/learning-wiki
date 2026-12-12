@@ -59,6 +59,7 @@ The article recommends using SLMs as on-demand, offline virtual tutors on laptop
 - [Partner ARISS-style contact programs with digital citizen-science platforms to overcome infrastructural barriers to STEM outreach in underrepresented regions](citizen-science-platform-partnership-stem-outreach-strategy.md)
 - [Distribute prerecorded multilingual tutorials to mitigate internet cost and language barriers in online citizen science](pacselab-prerecorded-multilingual-tutorials.md)
 - [Expand AI access in underserved STEM environments through open-source models, low-cost platforms, and inconsistency auditing](ai-access-strategies-underserved-environments.md)
+- [Adapt teacher digital-literacy training to low-connectivity contexts using offline or hybrid modalities and expand to new regions and levels](offline-hybrid-adaptation-rural-teacher-training.md)
 
 ## Examples
 -

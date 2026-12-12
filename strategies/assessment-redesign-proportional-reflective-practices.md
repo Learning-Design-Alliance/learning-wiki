@@ -56,6 +56,7 @@ The article recommends that institutions govern generative AI use by redesigning
 - [Redesign assessment toward progressive, authentic, and reflective methods rather than intensive paperwork](redesign-assessment-authentic-progressive-methods.md)
 - [Redesign assessment so AI-generated text cannot substitute for student work: reflective, contextualised and project-based assignments](assessment-redesign-reflective-contextualised-assignments.md)
 - [Redesign assessment toward process- and performance-based, synchronous, and interpersonal formats rather than output-based detection](process-performance-assessment-redesign-strategy.md)
+- [Replace prohibition with transparent declaration of GAI use and redesign assessment tasks toward deep reflection and critical analysis](transparency-declaration-gai-use-strategy.md)
 
 ## Examples
 -

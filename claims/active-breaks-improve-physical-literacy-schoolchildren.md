@@ -51,3 +51,4 @@ Quasi-experimental pilot with pre/post CAPL-2 assessments; 57 schoolchildren (29
 - [Classroom-based physical activity interventions improve attention and/or on-task behavior in most reviewed studies of schoolchildren aged 4–18](cbpa-improves-attention-on-task-schoolchildren.md) — related
 - [A 12-week classroom-based physical activity break program significantly improves physical fitness on standing long jump, Harvard step, push-up and sit-and-reach tests](active-breaks-improve-physical-fitness.md) — related
 - [Classroom active breaks show no statistically significant effect on attention in schoolchildren](active-breaks-no-significant-effect-attention.md) — related
+- [A 12-week TPSR-based basketball program increases primary school students' total physical literacy more than usual physical education](cl-tpsr-improves-physical-literacy-total.md) — related

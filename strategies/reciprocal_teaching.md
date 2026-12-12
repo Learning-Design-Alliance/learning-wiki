@@ -70,6 +70,7 @@ Reciprocal Teaching works because it combines explicit strategy instruction with
 - [Train students to serve as discussion leaders within small online discussion groups](train-student-discussion-leaders.md)
 - [Use reciprocal teaching having students summarize, predict, and clarify learned content](reciprocal-teaching-summarize-predict-clarify.md)
 - [Small-group turn-taking metacognitive questioning routine within biology lessons](small-group-metacognitive-questioning-procedure.md)
+- [Gradually reduce teacher guidance of AI use to hand regulation over to learners](gradual-fading-teacher-ai-guidance.md)
 
 ## Examples
 - **Palincsar & Brown (1984)** — seventh-grade poor comprehenders improved from roughly 30% to 70–80% on comprehension assessments after ~20 sessions of reciprocal teaching dialogue.

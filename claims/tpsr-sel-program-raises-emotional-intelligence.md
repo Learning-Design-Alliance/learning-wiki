@@ -58,3 +58,5 @@ Quasi-experimental pre-test/post-test control-group study of 162 9th-graders in 
 - [Descriptive gains in emotional intelligence are largest in Sports High School, medium in VTAS, and lowest in Anatolian High School](tpsr-sel-gains-largest-sports-high-school.md) — related
 - [A 15-session socio-emotional competencies program significantly reduced school violence among third-grade primary students relative to a regular-curriculum control group](socio-emotional-program-reduced-school-violence-third-grade.md) — related
 - [The SEL intervention group scored significantly higher than the control group in all three skills at the final session](sel-pe-intervention-outperformed-control.md) — related
+- [A 12-week TPSR-based basketball program increases primary school students' total physical literacy more than usual physical education](cl-tpsr-improves-physical-literacy-total.md) — related
+- [An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions](larp-significant-gains-three-sec-dimensions.md) — related

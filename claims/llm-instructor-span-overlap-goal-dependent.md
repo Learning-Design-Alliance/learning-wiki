@@ -95,3 +95,4 @@ Descriptive analysis of highlighted-span percentages per feedback giver (§4.1, 
 - [Bayesian plan recognition worked poorly in a goal-free interface because students often had no recognizable plan](plan-recognition-fails-goal-free-interface.md) — related
 - [Expert-judged sentence selection by a tuned rhetorical parser succeeded, but student reactions to key-sentence highlighting were mixed](awa-sentence-highlighting-mixed-student-response.md) — related
 - [Pairwise essay similarity was low across the whole sample, with a median Jaccard similarity index of 0.002](low-pairwise-essay-similarity-jaccard.md) — related
+- [GPT-3.5 and GPT-4 produce more readable and consistent feedback observations than human instructors on open-ended writing tasks](gpt-feedback-more-readable-consistent-than-human.md) — related

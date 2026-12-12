@@ -61,3 +61,4 @@ The review's Research Question 7 synthesis across included studies. It concludes
 - [Hybrid models combining SDVT with real-time feedback may enhance learner autonomy while maintaining instructional oversight](hybrid-sdvt-rt-feedback-benefits.md) — related
 - [ITS and RTS occupy complementary strengths: software-based systems excel in cognitive adaptability and scalability while robot-based systems excel in emotional and social engagement](its-rts-complementary-strengths.md) — related
 - [ID and LS have complementary strengths that together can support research-integrated instructional design](id-ls-complementary-strengths.md) — related
+- [ChatGPT and DeepSeek show complementary pedagogical strengths in higher education: ChatGPT in creative ideation and motivation, DeepSeek in analytical accuracy](chatgpt-deepseek-complementary-strengths.md) — related

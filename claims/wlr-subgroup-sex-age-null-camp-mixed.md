@@ -54,3 +54,4 @@ Exploratory pre-registered mixed ANOVAs in the RCT tested treatment interactions
 - [ANOVA by demographic subgroups (sex, residence, year of study, monthly allowance, ethnicity, location) indicated significant group differences at post-test and follow-up](ree-stress-effects-across-demographic-subgroups.md) — related
 - [The intervention effect did not differ across sex, province, language, or urban/rural location of centres](hsds-no-subgroup-interaction-differences.md) — related
 - [No significant differences in students' learning or self-efficacy scores by gender, academic year, or age](no-gender-year-age-differences-learning-self-efficacy.md) — related
+- [A five-day camp intervention produced a significant Time × Group interaction, with camp participants improving more than controls in life skills and subjective wellbeing](camp-time-group-interaction-life-skills-wellbeing.md) — related

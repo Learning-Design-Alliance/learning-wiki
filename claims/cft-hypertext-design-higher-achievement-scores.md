@@ -56,3 +56,4 @@ Comparison of two groups of 73 students each, formed by splitting each pretest a
 - [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — related
 - [Medium and large achievement effects are confounded by combined interventions or non-controlled designs](lad-achievement-effects-confounded.md) — related
 - [Most Experimental 2 students passed the Adobe Illustrator and Photoshop certification exams](adobe-certification-pass-rates-exp2.md) — related
+- [Hypertext-based acquisition of scientific content is associated with higher student motivation and academic performance and increased use of cognitive and metacognitive strategies](hypertext-science-learning-motivation-strategies.md) — related

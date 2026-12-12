@@ -52,3 +52,4 @@ Quasi-experimental control group pretest-posttest study; 105 third-year nursing 
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [PBL teaching produced significantly higher post-intervention critical thinking ability scores than traditional teaching among nursing interns (P = 0.002)](pbl-higher-critical-thinking-nursing-interns.md) — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related
+- [Post-test total satisfaction and self-confidence in learning is higher in the FCBS group than the SBE group among third-year nursing students](fcbs-cpr-higher-satisfaction-self-confidence.md) — related

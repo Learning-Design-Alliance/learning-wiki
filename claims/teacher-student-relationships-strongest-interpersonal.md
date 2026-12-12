@@ -50,3 +50,4 @@ Results on interpersonal predictors: "the strongest effect size with hedonic (ρ
 - [Hope is the strongest positive predictor of eudaimonic and overall teacher wellbeing (ρ = .75 and .76)](hope-strongest-positive-predictor-teacher-wellbeing.md) — related
 - [Neuroticism and disengagement coping are the strongest negative predictors of teacher wellbeing](neuroticism-disengagement-coping-negative-predictors.md) — related
 - [Occupational commitment is the strongest positive consequence and turnover intentions the strongest negative consequence of teacher wellbeing](wellbeing-consequences-commitment-turnover.md) — related
+- [In the post-test regression, coping with emotions and stress (β = 0.259) and communication and interpersonal relationship skills (β = 0.334) significantly predicted subjective wellbeing, while the other three life skills dimensions did not](coping-communication-predict-subjective-wellbeing.md) — related

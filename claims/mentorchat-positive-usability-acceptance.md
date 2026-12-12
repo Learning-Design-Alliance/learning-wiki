@@ -83,3 +83,4 @@ Post-task questionnaire with 25 items (21 Likert-scale) completed by 30 students
 - [Most students who completed the feedback survey rated the peri-simulation educational intervention as beneficial to their learning](students-rated-video-intervention-beneficial.md) — related
 - [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related
 - [Students reported highly positive attitudes toward chatbot-assisted learning, rating speaking confidence and ease of use highest](positive-student-attitudes-chatbot-efl.md) — related
+- [First-year students evaluated the DETerminator learning experience positively, with interest in learning mathematics averaging 3.64 and enjoyment of mathematics 3.26 on a 5-point scale](determinant-gbl-student-attitudes-questionnaire.md) — related

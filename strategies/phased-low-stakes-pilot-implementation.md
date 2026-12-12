@@ -53,6 +53,7 @@ The article recommends a pragmatic institutional model: "begin with low-stakes p
 - [Adopt a step-wise approach to technology integration in clinical skills teaching, starting with simple familiar tools matched to learning outcomes](stepwise-technology-integration-clinical-skills.md)
 - [Plan ICM evaluations with multiple proximal outcome criteria, multiple data sources and time points, capture of unintended effects, moderators and process data](icm-evaluation-planning-strategy.md)
 - [Institutional adoption strategy for ABCD assessments: infrastructure, policy, faculty development, audits, and hybrid human-AI grading](abcd-assessment-institutional-adoption-strategy.md)
+- [Adopt multimodal teaching through faculty workshops, offline micro-lesson alternatives, and incremental pilot implementation](phased-implementation-multimodal-neurology-teaching.md)
 
 ## Examples
 -

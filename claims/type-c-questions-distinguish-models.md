@@ -51,3 +51,5 @@ Descriptive comparison across models on Type C shared-option questions, reported
 - [Across all question types and languages, Doubao-1.5-pro achieved the highest accuracy (92.0% ± 1.3%) and ChatGPT-4o the lowest (82.8% ± 3.7%) among six LLMs benchmarked](doubao-highest-chatgpt4o-lowest-accuracy.md) — related
 - [DeepSeek-R1 and Qwen2.5-32B significantly outperformed GPT-4o on both question-level and case-level accuracy](deepseek-qwen32b-outperform-gpt4o-clinical-cases.md) — related
 - [Chinese-language optimization gives DeepSeek no measurable advantage over ChatGPT on the Chinese-language audiologist examination](deepseek-no-chinese-advantage-taqe.md) — related
+- [DeepSeek's detailed explanations yielded higher social science post-test gains than ChatGPT (25.9% vs 17.7%)](deepseek-social-science-posttest-advantage.md) — related
+- [Neither ChatGPT nor DeepSeek is universally superior; model performance across educational contexts is task-contingent](no-universal-model-superiority-task-contingency.md) — a broader claim this one bears on

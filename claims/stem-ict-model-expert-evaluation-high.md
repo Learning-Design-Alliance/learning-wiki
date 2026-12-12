@@ -51,3 +51,4 @@ Phase II expert evaluation by eleven experts using a rating-scale questionnaire.
 - [Experts rate the constructionism imagineering learning process via metaverse as appropriate at the highest level (Mean = 4.82, S.D. = 0.40)](cilm-process-expert-assessment-highest.md) — related
 - [Experts rate the constructionism imagineering learning model via metaverse as appropriate at the highest level (Mean = 4.74, S.D. = 0.05)](cilm-metaverse-expert-assessment-highest.md) — related
 - [The TEFA-T model and its supporting products are rated Very Practical by instructors and students](tefa-t-very-practical-rating.md) — related
+- [Nine experts rated the CBLMM highly on feasibility, usefulness, appropriateness, and accuracy via a connoisseurship evaluation](cblmm-expert-connoisseurship-ratings.md) — related

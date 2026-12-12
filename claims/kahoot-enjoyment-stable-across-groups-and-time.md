@@ -65,3 +65,4 @@ A 2x8 mixed ANOVA on post-Kahoot enjoyment ratings (LC n = 18, HC n = 27) found 
 - [Individual interest remained stable from pretest to posttest across the semester](individual-interest-stable-pre-to-post.md) — related
 - [Kahoot! use raised post-intervention general motivation, self-efficacy, and interest and enjoyment, but not connection to daily life or importance to the student](kahoot-post-motivation-self-efficacy-interest-gains.md) — related
 - [Integrating weekly Kahoot! activities improved elementary students' post-test science knowledge compared with textbook-only instruction](kahoot-post-science-knowledge-gains.md) — related
+- [Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing](leaderboard-gains-taper-repeated-use-wear-out.md) — reports the opposite

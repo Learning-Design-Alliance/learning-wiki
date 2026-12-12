@@ -48,6 +48,7 @@ The review recommends that healthcare organisations foster integrative conflict 
 
 - [Design structured, competency-based, stage-specific transition programmes for new nurse managers with mentoring by experienced managers](structured-stage-specific-nurse-manager-transition-programmes.md)
 - [Promote continuous ethics education and professional development for nurse managers to maintain high ethical standards](continuous-ethics-education-nurse-managers.md)
+- [Establish mentor training programmes covering communication, feedback, goal setting, conflict resolution, and cultural competence](mentor-training-programmes-surgical-education-strategy.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Reanalysis of six experiments (1A-F) with middle school and undergraduate sample
 - [Observed performance-resolution slopes in the mathematics data were not greater than those produced by guessing in simulation](observed-slopes-not-greater-than-simulated.md) — reports the opposite
 - [In simulations, resolution metrics become strongly positively related to knowledge once guessing is possible, even when true resolution is constant](simulation-guessing-biases-resolution-metrics.md) — related
 - [Metacognitive strategies correlate strongly with problem-solving skills, and behavioural metrics correlate with task performance](metacognition-problem-solving-correlation.md) — related
+- [Teachers' ratings of students' metacognitive skills were statistically significantly correlated with students' scores on the pre-test inconsistency tasks](teacher-ratings-correlate-student-monitoring-scores.md) — related

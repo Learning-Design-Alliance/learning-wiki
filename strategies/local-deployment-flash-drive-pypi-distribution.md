@@ -48,6 +48,7 @@ To make the materials accessible where internet is slow or geographically limite
 - [Deploy quantized adapted small models offline with a teacher in the loop rather than as autonomous graders](teacher-in-the-loop-offline-small-model-deployment.md)
 - [Platform Agnostic Design](platform_agnostic_design.md)
 - [Use board games rather than web-based games for health promotion in communities with limited internet or computer access.](board-games-for-low-connectivity-health-promotion.md)
+- [Adapt teacher digital-literacy training to low-connectivity contexts using offline or hybrid modalities and expand to new regions and levels](offline-hybrid-adaptation-rural-teacher-training.md)
 
 ## Examples
 -

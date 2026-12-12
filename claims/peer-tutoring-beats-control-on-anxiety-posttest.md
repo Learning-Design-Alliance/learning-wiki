@@ -52,3 +52,4 @@ Between- and within-group t-tests (Tables 3–4) in the results section; for lea
 - [Music-based CBT significantly reduces test anxiety of primary school children in basic science at posttest compared with a control group](cbt-music-reduces-test-anxiety-posttest.md) — related
 - [Reciprocal peer tutoring reduces mathematics evaluation anxiety with a moderate effect (Hedges' g = 0.42)](peer-tutoring-evaluation-anxiety-moderate-effect.md) — related
 - [Reciprocal peer tutoring reduces middle school students' mathematics learning anxiety with a large effect (Hedges' g = 0.84)](peer-tutoring-learning-anxiety-large-effect.md) — related
+- [Peer tutors receiving structured formative assessment reported significantly lower teaching anxiety than control tutors (η2 = 0.14)](pal-fa-tutor-teaching-anxiety-reduced.md) — related

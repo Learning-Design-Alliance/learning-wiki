@@ -49,3 +49,4 @@ Repeated measures analysis of the three quizzes (weeks 5, 7 and 13) in the same 
 - [The embedded design and applied experience groups did not differ significantly on the pretest of pedagogical content knowledge](no-pretest-difference-between-conditions.md) — related
 - [Accuracy differs significantly among the three intervention groups on the quiz, with graded values across groups](puzzle-intervention-groups-graded-quiz-accuracy.md) — related
 - [The cohort scored a mean quiz grade of 78.0 ± 12.4 out of 100](quiz-mean-grade-78-out-of-100.md) — related
+- [Pre-service teachers in the intervention strategically embedded AI in instructional activities to achieve specific pedagogical goals](pst-strategic-ai-instructional-embedding.md) — related

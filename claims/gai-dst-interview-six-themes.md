@@ -95,3 +95,5 @@ Qualitative thematic analysis of 30-minute semi-structured interviews with 10 ra
 - [Focus groups revealed four themes: greater instructional confidence, professional identity and commitment, real-world teaching challenges, and collaborative reflection](cop-ls-qualitative-confidence-themes.md) — related
 - [Pre-service teachers' perceptions of GAI in instructional training are dual-edged: two-thirds intend to continue use while one-third is reluctant](gai-interviews-dual-edged-perceptions.md) — related
 - [Interview themes also included challenges and limitations and the perceived value of gamification in language learning](interview-themes-challenges-and-gamification-value.md) — related
+- [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — related
+- [Experimental-group students reported improved efficiency, reduced stress and stronger engagement with the integrated model](mcd-pbl-student-feedback-benefits.md) — related

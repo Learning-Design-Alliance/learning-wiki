@@ -67,3 +67,4 @@ ANOVA and t-tests on the same sample; the article reports significant demographi
 - [Older age is associated with higher probability of adequate academic performance among medical students in Lima](older-age-higher-adequate-performance-medical-students.md) — related
 - [Demotivation correlates negatively with social well-being, and motivation differs by gender and age while achievement differs by gender, school, level, and field](demotivation-and-demographic-differences.md) — related
 - [Academic performance correlates significantly with academic identity, positive and negative academic excitement, and academic enthusiasm among Iranian medical-sciences students](performance-correlates-identity-emotions-enthusiasm-jiroft.md) — related
+- [Confidence and task motivation differ significantly across demographic subgroups in non-parametric comparisons](confidence-motivation-differences-familiar-word-problems.md) — related

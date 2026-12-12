@@ -48,3 +48,4 @@ Secondary gender-stratified analysis of the T0–T1 self-assessment and T1 metho
 - [Men rate their emergency surgical self-competence significantly higher than women across indication, laparoscopic and open surgery items](gender-differences-emergency-surgery-self-assessed-competence.md) — related
 - [Men estimated higher performance than women on both examinations, yet women outperformed men, particularly on the OSCE](gender-gap-in-estimates-favours-men-women-outperform.md) — related
 - [SDG-related knowledge ratings did not differ significantly by gender on any item](no-gender-differences-sdg-knowledge.md) — related
+- [Gender differences in self-assessed sustainability competences: women scored significantly higher on valuing sustainability, cultural openness, political agency and individual initiative, while men scored significantly higher on critical evaluation of information](greencomp-gender-differences-sustainability-competences.md) — related

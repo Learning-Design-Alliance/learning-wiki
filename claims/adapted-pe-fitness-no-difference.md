@@ -51,3 +51,4 @@ Null result from the randomized trial's fitness testing (standing long jump, sit
 - [The innovative course produced significantly larger motor skill gains than traditional teaching on balance beam, 10-m turnback run, and standing long jump](cl-innovative-course-superior-motor-change.md) — related
 - [The multisport group showed a significantly larger increase in standing long jump performance than the control group over nine months](standing-long-jump-greater-increase-msg.md) — related
 - [The multisport group had significantly larger gains in sit-ups, bent-arm hang, and 4 × 10 m shuttle run performance than the control group](muscular-endurance-agility-larger-gains-msg.md) — related
+- [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related

@@ -55,3 +55,4 @@ Reliability analysis of valid closed-response responses (median completion 16.0 
 - [CMR and FR CUE show similar discrimination and internal consistency](cmr-reliability-discrimination-consistency.md) — related
 - [On the PLIC, only three of 53 comparison items differed across versions, with small effect sizes](plic-three-items-differ-small-effect.md) — related
 - [Removing individual evaluation questions substantially shortens assessment completion time](removing-individual-questions-shortens-completion-time.md) — related
+- [Pre- and post-test scores correlated strongly (r = 0.791), and the instruments showed adequate internal consistency and content validity](pre-post-instrument-reliability-validity-stem-pbl-study.md) — related

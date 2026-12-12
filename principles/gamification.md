@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 110 claims (69 for, 38 mixed, 3 against) · 92 studies (52 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 24 of 92 report an effect size · 102 claims rest on one study
+> **Evidence** · 110 claims (69 for, 38 mixed, 3 against) · 93 studies (52 causal, 17 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 25 of 93 report an effect size · 101 claims rest on one study
 
 ## Conditional relationship
 

@@ -49,3 +49,4 @@ Paired subscale analysis (n = 61) in the pretest–posttest study: professional 
 - [Self-reported unpaired modified R‐DAQ posttest scores were significantly higher than pretest scores in one group with no comparison group after the interprofessional PPD simulation](interprofessional-ppd-simulation-unpaired-rdaq-increase.md) — a broader claim this one bears on
 - [No significant differences in modified R‐DAQ scores between PMHNP and midwifery/WHGRNP students on pretest, posttest, or change scores](no-specialty-differences-rdaq-scores.md) — related
 - [Religiosity perceptions do not change after spiritual care simulation, while the Religiosity subscale stays flat (p = 0.4862)](religiosity-subscale-unchanged-after-simulation.md) — related
+- [The Objectivity subscale showed no statistically significant pre–post change](six-hats-objectivity-subscale-no-significant-change.md) — related

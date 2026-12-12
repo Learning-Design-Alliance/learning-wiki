@@ -68,3 +68,4 @@ Prosodic feature analysis of a single demonstrator's utterances in three Atari g
 - [Human teachers give significantly more positive than negative feedback when teaching agents in both interactive RL and demonstration settings](positive-feedback-bias-teaching-agents.md) — related
 - [Prosodic features of teacher feedback correlate with the advantage function at the individual level but not at the population level](prosody-advantage-correlation-individual-level.md) — related
 - [Prosody-augmented TAMER statistically significantly outperformed speech-content-only TAMER for three of four participants in offline evaluation](prosody-augmented-tamer-outperforms-baseline.md) — related
+- [Nursing students spoke with significantly increased pitch and loudness after TeamSTEPPS virtual simulation training](cl-nursing-students-pitch-intensity-increase.md) — related

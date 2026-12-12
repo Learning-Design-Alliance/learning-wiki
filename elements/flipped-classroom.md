@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 103 claims (62 for, 34 mixed, 7 against) · 64 studies (44 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 18 of 64 report an effect size · 101 claims rest on one study
+> **Evidence** · 104 claims (63 for, 34 mixed, 7 against) · 67 studies (47 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 18 of 67 report an effect size · 101 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -129,6 +129,7 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Flipped classroom students scored higher than traditional classroom students on average OSCE puncture skill scores](../claims/fc-group-higher-average-puncture-osce-score.md) [+W] — attached 2026-12-11 from Zhang W et al. (2024), which proposed "Flipped classroom combining instructional videos with group learning for puncture skills".
 - [No statistically significant difference between flipped classroom and traditional classroom groups in lumbar puncture scores](../claims/lumbar-puncture-fc-tc-no-significant-difference.md) [~W] — attached 2026-12-11 from Zhang W et al. (2024), which proposed "Flipped classroom combining instructional videos with group learning for puncture skills".
 - [Instructors preferred the flipped classroom to the traditional classroom and agreed to continue using it](../claims/instructors-preferred-fc-and-supported-continuation.md) [+W] — attached 2026-12-11 from Zhang W et al. (2024), which proposed "Flipped classroom combining instructional videos with group learning for puncture skills".
+- [A MOOC based on flipped classroom methodology significantly improved primary teachers' information and information literacy competence (pretest 2.68 to posttest 3.59)](../claims/mooc-flipped-classroom-improved-teacher-information-literacy.md) [+W] — attached 2026-12-12 from Fernández-Otoya F et al. (2025), which proposed "MOOC on information and information literacy built on flipped classroom methodology".
 
 ## Examples
 

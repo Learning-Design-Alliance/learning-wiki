@@ -61,3 +61,4 @@ Pre–post OLS by gender (Table 3) on npost = 136 students. Female career-intere
 - [After the MICB 301 EDUCE module, computer science interest remained constant while computer science experience gained, and statistics showed no significant changes in interest or experience](educe-micb301-cs-constant-statistics-null.md) — related
 - [A single-day workshop increases STEM career interest only with small effect sizes, suggesting one-off interventions are insufficient to shift long-term career trajectories](one-day-workshop-small-career-interest-effects.md) — related
 - [One-day AI literacy workshops significantly increase secondary students' recognition of AI in algorithmic recommendation platforms such as Netflix, TikTok and Spotify](workshops-increase-ai-recognition-recommendation-platforms.md) — related
+- [MATOSH engagement gains were confined to female students, while understanding improved in both genders](matosh-engagement-gains-female-only.md) — related

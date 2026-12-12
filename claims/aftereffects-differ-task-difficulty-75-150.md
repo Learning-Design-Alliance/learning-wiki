@@ -51,3 +51,4 @@ Post hoc bootstrap t-tests with FDR correction after the pooled RM-ANOVAs, contr
 - [Gender and baseline performance show no significant main effects or interactions with time on long-term training aftereffects, though descriptively the sustainability of effects was higher in the male group](gender-baseline-no-significant-moderation.md) — related
 - [Mental rotation training significantly increases P300 GFP, which peaks at 20 days post-training and remains elevated at 90 days](p300-gfp-elevated-20-and-90-days.md) — related
 - [Ten-day mental rotation training improves accuracy and response time, with behavioral benefits maintained up to 90 days post-training](mr-training-accuracy-rt-gains-90-days.md) — reports the opposite
+- [Mozart K448's flow-enhancing effect diminished after 30 days of daily familiarization](mozart-flow-effect-habituation-30-days.md) — a narrower finding that bears on this claim

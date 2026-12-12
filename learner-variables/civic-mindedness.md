@@ -13,7 +13,7 @@ generated:
 # Civic Mindedness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 68 claims (48 show a difference, 9 mixed, 11 no difference) · 37 studies (20 causal, 7 associational, 3 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 9 of 37 report an effect size · 65 claims rest on one study
+> **Evidence** · 69 claims (49 show a difference, 9 mixed, 11 no difference) · 40 studies (23 causal, 7 associational, 3 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 11 of 40 report an effect size · 65 claims rest on one study
 
 ## Description
 Civic mindedness is a learner's orientation toward their community: seeing themselves as someone who can contribute, being informed about and attentive to the needs and goals of others (including needs that differ from their own), and joining with others to pursue shared aims. It includes thinking critically about civic content and social movements and about the democratic systems that govern communities, including the inequities those systems can produce and how they might be addressed. Prosocial behaviour, acting with others in mind, is described as one of its foundations. It is measured with sets of civic-outcome instruments for elementary classrooms (knowledge, thinking, dispositions and participation) and with critical-consciousness scales for older adolescents and adults.
@@ -111,6 +111,7 @@ It is related to [social awareness and relationship skills](social-awareness-and
 - [Parents' own ratings of their children's prosocial behavior show no significant change from before to after the training](../claims/parent-ratings-prosocial-no-prepost-change.md) [-M] — measured as an outcome of the instruction studied
 - [Service-Learning in higher education is reported to foster pro-social attitudes, civic engagement, well-being, and competences beyond mastery of a body of knowledge](../claims/sl-pathways-attitudes-competences-wellbeing.md) [+M] — measured as an outcome of the instruction studied
 - [Social justice was a notable exception among the constructs, with significant differences both pretest–post-test in the experimental group and between groups at post-test](../claims/social-justice-exception-significant-gains.md) [+M] — measured as an outcome of the instruction studied
+- [AI-enhanced civic character education outperformed traditional instruction on civic character and digital citizenship over an 18-session semester](../claims/ai-civic-character-education-outperforms-traditional.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Civic Outcomes for Elementary School** (Chi et al., 2006): instruments for civic knowledge, thinking, dispositions and participation in elementary classrooms.

@@ -78,3 +78,4 @@ Table 1 of the cluster-randomized trial reports baseline prerequisite (Human Ana
 - [No significant difference between DPC and traditional groups in basic knowledge mastery ratings](dpc-basic-knowledge-mastery-no-difference.md) — related
 - [Experimental-group students scored significantly higher than controls on the first (midterm) exam](srl-lms-higher-midterm-exam-score.md) — related
 - [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related
+- [Experimental-group students outperformed control-group students on midterm exam determinant tasks, with a small effect size (means 3.14 vs 2.5 out of 7, r = 0.16)](determinant-gbl-medium-term-midterm-advantage.md) — related

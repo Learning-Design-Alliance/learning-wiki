@@ -50,3 +50,4 @@ Benchmark evaluation of ChatGPT and BingChat on the VNHSGE dataset (2019–2023 
 - [BingChat matches ChatGPT in the natural combination and exceeds it in the social combination](bingchat-combination-scores-social-superior.md) — related
 - [Neither ChatGPT nor BingChat can reliably answer physics questions at the high application level](llms-fail-high-application-physics-questions.md) — related
 - [LLMs match or beat Vietnamese students in language-oriented subjects but lag in mathematics](llms-vs-vietnamese-students-subject-pattern.md) — related
+- [Neither ChatGPT nor DeepSeek is universally superior; model performance across educational contexts is task-contingent](no-universal-model-superiority-task-contingency.md) — related

@@ -51,6 +51,7 @@ The article recommends creating professional development opportunities for in-se
 - [Provide pre-service training and professional development in CAI for teachers](pre-service-and-pd-training-in-cai.md)
 - [Train L2 teachers in social media and digital literacy through pre- and in-service teacher education](l2-teacher-social-media-digital-literacy-training.md)
 - [Train language instructors in L2 digital literacy within pre- and in-service teacher education](instructor-l2-digital-literacy-training.md)
+- [Integrate digital cultural detective games into teacher training curricula to build cultural competency](integrate-detective-games-teacher-training-curricula.md)
 
 ## Examples
 -

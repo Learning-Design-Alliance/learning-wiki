@@ -50,3 +50,4 @@ Phase II assessment by five professionals using an evaluate form. Table 2 report
 - [Experts rate the model's individual elements as appropriate at the highest level overall (Mean = 4.65, S.D. = 0.27), with learning achievement output rated High](cilm-individual-elements-assessment.md) — related
 - [Experts rate the constructionism imagineering learning model via metaverse as appropriate at the highest level (Mean = 4.74, S.D. = 0.05)](cilm-metaverse-expert-assessment-highest.md) — related
 - [Experts rate the constructionism imagineering learning process via metaverse as appropriate at the highest level (Mean = 4.82, S.D. = 0.40)](cilm-process-expert-assessment-highest.md) — related
+- [Nine experts rated the CBLMM highly on feasibility, usefulness, appropriateness, and accuracy via a connoisseurship evaluation](cblmm-expert-connoisseurship-ratings.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: p-spangenberger-2025
     resource: "https://doi.org/10.1007/s11423-024-10409-2"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Apprentices learning with the iVR game embedded in a hybrid teaching session showed significantly greater pre-to-post factual knowledge increases than the control group (ηp² = .295). [→ P. Spangenberger 2025](#p-spangenberger-2025)

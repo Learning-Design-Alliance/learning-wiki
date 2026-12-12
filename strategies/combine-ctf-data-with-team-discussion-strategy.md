@@ -51,6 +51,7 @@ The article recommends adding a CTF exercise so that teams gain "an additional d
 ## Related Strategies
 
 - [Assign complementary roles within small groups (prompt specialist, data analyst, group representative), with three members as the recommended maximum](nova-group-role-division-strategy.md)
+- [Form student groups from complementary knowledge backgrounds, ability levels, and personality traits, with clearly defined task roles](heterogeneous-grouping-task-assignment-pbl-legal.md)
 
 ## Examples
 -

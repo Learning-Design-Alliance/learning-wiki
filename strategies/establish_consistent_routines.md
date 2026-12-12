@@ -68,6 +68,7 @@ Routines convert recurring procedural decisions into automatic behaviors, freein
 - [Classroom Space and Procedural Design](../principles/classroom-space-and-procedural-design.md) — the broader principle distinguishing procedures (which routines implement) from rules
 - [Implement clear, consistently enforced rules and routines, including a uniform schoolwide discipline plan](posted-observable-rules-and-consistent-discipline-implementation.md)
 - [Train teachers to organize, plan, and manage the classroom to support self-regulation in students with weak initial self-regulation](teacher-organizing-planning-supports-weak-self-regulation.md)
+- [Standardize intervention delivery by digitalizing the activities and using videotaped explanations and demonstrations](standardize-training-digitalization-videotaped-explanations.md)
 
 ## Related Elements
 - [Modeling](../elements/modeling.md) — each routine is modelled explicitly before learners rehearse it (Instructions, step 3)

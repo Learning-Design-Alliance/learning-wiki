@@ -50,3 +50,4 @@ In the Solomon four-group study, DOPS checklists assessed five core procedural s
 - [The intervention produced a large effect on clinical experience scores (partial η² = 0.41) attributable to the reflective intervention](large-effect-partial-eta-squared-041.md) — related
 - [Integrated model improves six of seven DOPS domains but not humanistic literacy](microskills-cptm-dops-mixed.md) — related
 - [Feedback-integrated reflection produced significantly higher higher-order MCQ post-test scores than reflection alone in final-year medical students](feedback-integrated-reflection-higher-posttest-mcq.md) — related
+- [Intervention-group tutors scored significantly higher than control tutors on post-test performance measures PES-TBL, Mini-CEX, and DOPS](pal-fa-tutor-performance-measures-post-test.md) — related

@@ -184,6 +184,7 @@ Completion, achievement at the end of the course, self-reported autonomy or moti
 - [Support adult self-directed learning by enabling self-paced, self-styled access rather than only removing barriers to taught classes](../strategies/support-self-paced-access-over-barrier-removal.md)
 - [Embed self-directed learning in project-based learning carried out on Edmodo over 12 weeks with 5 hours per week.](../strategies/embed-sdl-in-pbl-on-edmodo.md)
 - [Have students generate specific learning objectives from resource material and compare them with facilitator-generated objectives during the SDL session](../strategies/student-generated-slos-compared-with-facilitator-objectives.md)
+- [Gradually reduce teacher guidance of AI use to hand regulation over to learners](../strategies/gradual-fading-teacher-ai-guidance.md)
 
 ### Illustrative
 

@@ -49,3 +49,4 @@ Intergroup Mann–Whitney comparisons in the quasi-experimental study: at post-t
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
 - [No significant difference in theoretical knowledge between mobile app and control groups](no-theoretical-knowledge-difference-mobile-app.md) — related
 - [The experimental group started with lower pre-test scores but achieved a higher average than the control group in the post-test](qmp-lower-pretest-higher-posttest-descriptive.md) — related
+- [Post-test graphic digital competence scores were higher in the experimental group than the control group, but the between-group difference was only marginally significant](cl-between-group-posttest-marginal.md) — reports the opposite

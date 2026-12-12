@@ -45,6 +45,7 @@ Based on the qualitative boundary condition that students sometimes doubted the 
 ## Related Strategies
 
 - [In-class peer tutoring structured as 30 minutes of note comparison, feedback and doubt clarification after the teacher's explanation](in-class-peer-tutoring-session-structure.md)
+- [Select and train high-achieving senior students to full skill proficiency before they serve as peer teachers](peer-teacher-selection-proficiency-training.md)
 
 ## Examples
 -

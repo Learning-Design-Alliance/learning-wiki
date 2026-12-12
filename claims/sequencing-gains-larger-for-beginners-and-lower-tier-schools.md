@@ -69,3 +69,4 @@ School-tier subgroup analysis within the same RCT, classifying schools by Compre
 - [Harder practice questions disproportionately benefit students with prior Python skill but do not help beginners (pilot study)](difficulty-interaction-prior-python-pilot.md) — related
 - [The spacing incentive benefits lower-GPA students more, nearly equalizing exam performance across prior GPA levels](counting-days-benefits-lower-gpa-students.md) — related
 - [AI Interaction Competence, not GPA or prior knowledge, is the decisive moderator of LLM-assisted learning gains](aic-moderates-llm-learning-gains.md) — related
+- [Language proficiency moderates the cultural familiarity effect, with benefits amplified among students with higher language skills](language-proficiency-moderates-cultural-familiarity-effect.md) — related

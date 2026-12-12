@@ -67,3 +67,5 @@ Trends and comments from the Job or Graduate/Professional School Application ass
 - [Participants praise the platform's feedback reports for code quality and incremental learning but find them lacking depth and sometimes inconsistent](feedback-reports-praised-lack-depth.md) — related
 - [LLM grading produced multi-sentence diagnostic feedback where human grader comments were typically two to three words](llm-grading-feedback-depth-advantage.md) — related
 - [Interview participants reported that low-stakes AI speaking practice improved communicative confidence, though automated feedback was sometimes too general for academic content](eap-talk-low-stakes-confidence-theme.md) — related
+- [AI-assisted peer feedback achieved higher median TGAP scores than self-generated feedback on the Task, Gap, and Action criteria](ai-assisted-peer-feedback-higher-tgap-medians.md) — related
+- [A significantly larger proportion of AI-assisted feedback provided specific comments on strengths, areas for improvement, and gaps than self-generated feedback](ai-feedback-larger-proportion-specific-comments.md) — related

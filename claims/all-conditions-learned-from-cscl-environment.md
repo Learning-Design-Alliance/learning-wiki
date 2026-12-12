@@ -55,3 +55,4 @@ Paired-samples t-tests comparing pre- and posttest domain knowledge (12 open-end
 - [Interacting with Clair had no significant effect on secondary-school students' post-test knowledge acquisition](clair-no-effect-knowledge-acquisition.md) — reports the opposite
 - [Meta-analysis finds collaboration, computer use, and learning environments/tools/scaffolds each have significantly positive effects on knowledge acquisition in CSCL](chen-2018-meta-analysis-cscl-positive-effects.md) — related
 - [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](significant-within-group-knowledge-gain-all-three-video-groups.md) — related
+- [Analysis competence improved significantly from pretest to posttest across all three reflection formats](global-analysis-competence-gains-praxissemester.md) — related

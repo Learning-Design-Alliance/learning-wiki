@@ -63,3 +63,4 @@ Self-reported dietary behaviors by food group from the quasi-experimental study,
 - [No between-group behavioral changes occurred, while physical activity decreased and dietary behavior improved over time in both groups](kop-no-behavioral-group-changes.md) — related
 - [Behavior changes concentrated in easily adjusted behaviors: breakfast and egg intake rose while fast food and sugary drink intake declined](board-game-behavior-change-easy-types.md) — related
 - [The board game significantly increased food intake frequency and reading food labels but not balanced intake of nutrients](board-game-behavior-gains-easy-to-adjust.md) — related
+- [Dietary behavior scores improved significantly in the intervention group after the Happy Teeth intervention, but the between-group difference was not statistically significant](happy-teeth-diet-score-improved-intervention-only.md) — related

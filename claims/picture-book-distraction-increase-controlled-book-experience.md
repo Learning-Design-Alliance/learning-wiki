@@ -67,3 +67,4 @@ As a more conservative check, Sidak post-hoc comparisons were calculated on an A
 - [Dialogic picture book reading did not produce larger increases in distraction than simple text reading in 3-year-olds](dialogic-reading-no-differential-distraction-effect.md) — related
 - [In Experiment 1, picture book content (distraction-modelling vs. unrelated) did not significantly change 3-year-olds' distraction from the first to the second waiting situation](exp1-no-significant-picture-book-effect-distraction.md) — related
 - [The age of the book protagonist (child vs. adult) did not significantly affect 3-year-olds' distraction behavior in Experiment 1](protagonist-age-no-significant-distraction-effect.md) — related
+- [A structured picture-book intervention produced significantly greater gains in emotion-regulation ability than passive exposure in 4–5-year-old preschoolers](picture-book-intervention-ability-gain-advantage.md) — related

@@ -121,3 +121,4 @@ Meta-analysis of 13 randomized controlled trials with 2030 students pooling tota
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related
 - [Reviewed studies measuring grades or scores concluded online CBL is either equivalent to or superior to traditional face-to-face delivery](cl-001-online-cbl-outcomes-equivalent-or-superior.md) — related
 - [A blended learning ECG programme produces higher ECG interpretation and total knowledge scores than face-to-face lectures in undergraduate nursing education](bl-ecg-higher-interpretation-total-score.md) — a narrower finding that bears on this claim
+- [Online feedback practice yielded higher average final exam scores than face-to-face practice in engineering laboratory courses](online-feedback-practice-higher-final-scores.md) — related

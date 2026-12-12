@@ -55,3 +55,4 @@ Focus-group finding with middle school teachers discussing family night and lite
 - [Family Math Night participants reported the events were worthwhile and improved understanding of STEM](rmep-fmn-positive-evaluations.md) — related
 - [CPC families participated in far more school events than comparison families in year 1 of the Midwest expansion](cpc-parent-involvement-events-12-4-vs-2-7.md) — related
 - [Families interacted with their children around science at home and shared their explorations with teachers, which parents found valuable for learning](sistem-family-home-science-explorations.md) — related
+- [Children's adaptation to ECEC is a long process co-created with peers, parents, and professional caregivers rather than an event at drop-off](transition-long-co-created-process.md) — related

@@ -13,7 +13,7 @@ generated:
 # Role-Playing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 33 claims (22 for, 8 mixed, 3 against) · 25 studies (13 causal, 5 qualitative, 3 review, 2 associational, 1 design, 1 theoretical), `q1`–`q3` · 6 of 25 report an effect size · 33 claims rest on one study
+> **Evidence** · 34 claims (23 for, 8 mixed, 3 against) · 26 studies (14 causal, 5 qualitative, 3 review, 2 associational, 1 design, 1 theoretical), `q1`–`q3` · 7 of 26 report an effect size · 34 claims rest on one study
 
 ## Description
 Role-playing is the element in which learners adopt roles and act through a scenario, interaction, or decision process from that perspective. It is useful when learning depends on situational judgment, empathy, communication, or applied decision-making.
@@ -69,6 +69,7 @@ Role-playing is the element in which learners adopt roles and act through a scen
 - [Participation in the counseling talk simulations improved overall counseling competence, problem-solving and coping skills, knowledge, and professional self-concept, but not communication skills, diagnostic skills, or experience](../claims/simulations-as-intervention-effects.md) [+M] — attached 2026-12-02 from Gerich et al. (2016), which proposed "Counseling talk simulations with standardized parents as assessment and intervention instrument".
 - [Medical students' self-rated competency in all seven CanMEDS roles rose significantly from pre-test to post-test after role plays in a preclinical biochemistry seminar, in a within-group analysis](../claims/role-play-biochemistry-canmeds-self-appraisal-gain.md) [+W] — attached 2026-12-11 from Schneider Achim et al. (2022), which proposed "Scripted physician–parent role play with feedback discussion embedded in an inverted biochemistry seminar"; tests this page's relationship.
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](../claims/sp-role-play-rated-more-realistic-motivating.md) [+M] — attached 2026-12-11 from Schneider Achim et al. (2022), which proposed "Scripted physician–parent role play with feedback discussion embedded in an inverted biochemistry seminar".
+- [An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions](../claims/larp-significant-gains-three-sec-dimensions.md) [+M] — attached 2026-12-12 from Zhang J et al. (2025), which proposed "Eight-week educational LARP co-curricular program with themed scripts for Chinese college students".
 
 ## Related Elements
 - [Decision-Making](decision-making.md)

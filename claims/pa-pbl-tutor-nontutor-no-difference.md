@@ -53,3 +53,4 @@ Mann-Whitney U comparison of final examination scores between PA-PBL tutors (n =
 - [No significant performance difference between EMERGE and PBL groups on key feature cases discussed in both instructional formats](no-difference-shared-content-cases.md) — related
 - [Non-facilitative tuition shows a non-significant trend toward larger knowledge gain in PBL, while both groups improve significantly from pre- to post-test](nonfacilitative-tuition-knowledge-gain-trend-pbl.md) — related
 - [Students who authored MCQs scored significantly higher on the exam's student-question-based MCQ test than a traditionally taught control group](mcq-authoring-higher-exam-mcq-score.md) — related
+- [First-year students taught by intervention-group peer tutors showed significantly larger knowledge-score gains than control students (partial η2 = 0.18)](pal-fa-student-knowledge-gains.md) — related

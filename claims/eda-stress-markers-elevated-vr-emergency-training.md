@@ -16,6 +16,8 @@ sources:
     author: Lindner Marco, Leutritz Tobias, Backhaus Joy, König Sarah, Mühling Tobias
     q: 3
     i: "?"
+    kind: causal
+    rigour: 2
   - id: lindner-marco-2025-2
     resource: "https://doi.org/10.2196/67412"
     title: "Lindner Marco, Leutritz Tobias, Backhaus Joy, König Sarah, Mühling Tobias. (2025). Knowledge Gain and the Impact of Stress in a Fully Immersive Virtual Reality–Based Medical Emergencies Training With Automated Feedback: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/67412"
@@ -51,7 +53,7 @@ sources:
 
 Lindner Marco, Leutritz Tobias, Backhaus Joy, König Sarah, Mühling Tobias. (2025). Knowledge Gain and the Impact of Stress in a Fully Immersive Virtual Reality–Based Medical Emergencies Training With Automated Feedback: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/67412
 
-`q3 · i?`
+`q3 · i?` · `causal · r2`
 
 EDA recording with the Empatica E4 wristband during VR scenarios for all 72 participants, baseline-corrected per phase: "SCL and nsSCR exhibited increases from baseline values" (1.39 µs; 3.05 per min) "to higher levels during the LP" (3.63 µs; 4.81 per min).
 

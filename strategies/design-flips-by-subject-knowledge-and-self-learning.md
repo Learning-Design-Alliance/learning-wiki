@@ -54,6 +54,7 @@ The article's Implications section recommends designing flipped classroom teachi
 - [Propose a liberal arts course on mathematical modeling for sustainability for students from diverse academic backgrounds](liberal-arts-course-modeling-sustainability.md)
 - [Support flipped pre-learning with advance plans, infrastructure checks, monitoring, and in-class feedback linking to offline activities](flipped-prelearning-support-strategies.md)
 - [Adopt the flipped classroom approach to teach studio-based Visual Art subjects and supplement it with virtual simulations](adopt-fc-studio-visual-art-strategy.md)
+- [Train mathematics teachers through workshops and ongoing professional development before flipped classroom implementation](fcs-teacher-training-workshops-recommendation.md)
 
 ## Examples
 -

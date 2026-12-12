@@ -54,3 +54,5 @@ ANCOVA of the one-year experiment comparing the combined Eduball groups against 
 - [Object control skills worsened in the non-Eduball control group while remaining stable in the Eduball group](object-control-worsened-non-eduball-group.md) — related
 - [Exercise training yields a large pooled effect on locomotor skills compared with free play or PE curriculum in preschool children](exercise-training-locomotor-large-effect.md) — related
 - [Video feedback supported students' motor skill progress, and exergame use produced notable improvements in locomotor skills in physical education](video-feedback-exergames-motor-skills.md) — related
+- [Two weekly Eduball PE sessions improved eye-hand coordination (Piórkowski apparatus) relative to one weekly session and to traditional PE](eduball-pe-piorkowski-coordination-eg2-advantage.md) — related
+- [Structured courses improve preschoolers' locomotor skills in all groups with no total-score group differences, but gallop and skip improved significantly only in the basketball and physical training groups](locomotor-time-gains-all-groups-gallop-skip-limited-rs.md) — a narrower finding that bears on this claim

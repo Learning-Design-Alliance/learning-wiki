@@ -56,6 +56,7 @@ In this interview's account, the ZPD is what the instrumental method becomes whe
 ## Examples
 
 - [Pursue SCT-L2 research on L2 as a psychological tool, the teaching-learning dialectic, Dynamic Assessment, and comparative theory work](../strategies/sct-l2-research-avenues-strategy.md)
+- [Sequence GeoGebra lessons through the four ZPD levels, from teacher-led introduction to independent problem solving](../strategies/four-level-zpd-geogebra-lesson-sequencing.md)
 
 ## Key Sources
 - Karimi-Aghdam, S., & Lantolf, J. P. (2020). Dialectical Emergence of Language and Consciousness in Society: An Interview with Professor James P. Lantolf. The Journal of Applied Linguistics and Applied Literature: Dynamics and Advances, 8(2), 3-21. https://eric.ed.gov/?id=ED610078

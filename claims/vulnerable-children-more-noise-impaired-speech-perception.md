@@ -72,3 +72,4 @@ The review reports, citing Crandell and Smaldino, that "A stronger noise effect 
 - [Most children with emotional and behavioral disorders have undiagnosed language impairment](ebd-undiagnosed-language-impairment.md) — related
 - [Children with specific language impairment show reduced selective attention to and integration of audiovisual speech](sli-reduced-audiovisual-speech-attention-integration.md) — related
 - [Attention and speech perception in noise predict which children are most disadvantaged by open-plan classrooms](attention-and-speech-in-noise-predict-environment-sensitivity.md) — a narrower finding that bears on this claim
+- [Students with Speech and Language Impairments showed increased difficulties in phonological memory attributed to diglossia compared with typically developing counterparts](sli-phonological-memory-diglossia-difficulties.md) — related

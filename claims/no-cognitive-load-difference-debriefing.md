@@ -53,3 +53,4 @@ Workload outcome (NASA-TLX, 0–100) in the pilot trial; group means were 47.3 (
 - [Self-directed AI training produced no additional perceived cognitive workload compared with expert tutor instruction on the NASA-TLX](ai-training-no-extra-cognitive-workload-nasa-tlx.md) — related
 - [Self-reported cognitive load (NASA TLX) is high and does not differ between expert and resident anesthetists in simulated PPH](nasa-tlx-no-group-difference-pph.md) — related
 - [Perceived cognitive load did not differ between VR and slideshow learning conditions](no-cognitive-load-difference-vr-slideshow.md) — related
+- [The game group reported higher perceived cognitive load (NASA-TLX 59 vs 50), with no significance test reported](serious-game-higher-cognitive-load-untested.md) — related

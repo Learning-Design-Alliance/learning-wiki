@@ -53,3 +53,4 @@ Phase 2 quality examination of the tentative model by seven experts in a focus g
 - [Teachers rated current student critical thinking as moderate and need for the model as highest](teacher-needs-survey-critical-thinking.md) — related
 - [A needs analysis finds expert and student support for an imaginative activity-based model to develop innovation in Chinese medical students](needs-analysis-supports-imaginative-model-medical-innovation.md) — related
 - [Expert judges rated all 12 evaluation questions on the gamified platform at the High level, with content and instructional-quality items scoring highest](expert-judgment-high-validation-gamified-platform.md) — related
+- [Nine experts rated the CBLMM highly on feasibility, usefulness, appropriateness, and accuracy via a connoisseurship evaluation](cblmm-expert-connoisseurship-ratings.md) — related

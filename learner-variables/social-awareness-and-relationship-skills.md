@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 352 claims (227 show a difference, 71 mixed, 54 no difference) · 250 studies (104 causal, 49 associational, 47 review, 20 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 67 of 250 report an effect size · 340 claims rest on one study
+> **Evidence** · 354 claims (229 show a difference, 71 mixed, 54 no difference) · 252 studies (105 causal, 49 associational, 48 review, 20 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 68 of 252 report an effect size · 342 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -407,6 +407,8 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](../claims/empathy-least-developed-sel-pe.md) [~W] — measured as an outcome of the instruction studied
 - [Active gamification improved social-skill subdomains in primary students, including appropriate social skills, impulsiveness, and overconfidence](../claims/gamification-improves-social-skill-subdomains.md) [+M] — measured as an outcome of the instruction studied
 - [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ empathy scores over eight weeks, while control-group empathy did not change significantly](../claims/gibbs-narrative-writing-empathy-increase.md) [+M] — measured as an outcome of the instruction studied
+- [In the post-test regression, coping with emotions and stress (β = 0.259) and communication and interpersonal relationship skills (β = 0.334) significantly predicted subjective wellbeing, while the other three life skills dimensions did not](../claims/coping-communication-predict-subjective-wellbeing.md) [+M] — learners who differ on it differ in outcomes
+- [School happiness is promoted by a sense of belonging, interpersonal relationships, academic self-efficacy and teachers' personal and pedagogical skills](../claims/school-happiness-dimensions-synthesis.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

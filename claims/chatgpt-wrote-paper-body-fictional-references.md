@@ -9,7 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-10-20
+source_checked: 2026-12-12
 recheck_by: 2027
 sources:
   - id: debby-r-e-cotton-2024
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2024 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
+> **Currency** · newest study 2024 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` The authors disclose that everything up to the discussion was written by ChatGPT except sub-headings and references, and that ChatGPT's inserted references were plausible but entirely fictional. [→ Debby R. E. Cotton 2024](#debby-r-e-cotton-2024)

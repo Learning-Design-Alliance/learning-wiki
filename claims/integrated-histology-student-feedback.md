@@ -54,3 +54,4 @@ Online questionnaire (Sojump) of all 24 integrated-course participants; descript
 - [Students in the cross-campus international histology project reported positive collaboration and transferable skills, with accommodating different time zones reported as the main difficulty.](cross-campus-project-skills-and-time-zone-difficulty.md) — related
 - [Students in RTP labs report a stronger perceived connection between lab experiment concepts and lecture theory than students in traditional labs](rtp-students-report-lab-lecture-connection.md) — related
 - [Most respondents reported QuCS enhanced their understanding of basic concepts and helped them find collaboration partners](qucs-perceived-impact-understanding-collaboration.md) — related
+- [Teachers reported reduced teaching pressure and interest in extending the integrated model](mcd-pbl-teacher-reduced-pressure.md) — related

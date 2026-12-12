@@ -47,6 +47,7 @@ This strategy uses students' own feedback to guide iterative refinement of a gam
 - [Iteratively add complex clinical content and refine difficulty level before a full trial](add-complex-clinical-content-next-iteration-strategy.md)
 - [Iterate PAL programs toward interactive, teacher-configurable serious games with home and cross-grade variants](pal-future-serious-game-iteration-strategy.md)
 - [Use structured think-aloud sessions with a semi-structured moderator guide to capture student feedback for iterative AI tool refinement](think-aloud-moderator-guide-ai-refinement.md)
+- [Refine gamified health apps with gender-inclusive design features such as customizable avatars, cooperative missions, and story-driven quests](gender-inclusive-game-design-refinements.md)
 
 ## Examples
 -

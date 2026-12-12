@@ -52,6 +52,7 @@ The article recommends that AI literacy education be built into first-year curri
 - [Mitigation strategy: AI-literacy curricula with fact-checking modules, comprehensive educator training, and transparent documentation of AI use](ai-literacy-fact-checking-mitigation-strategy.md)
 - [Embed resilience and coherence-strengthening interventions into existing curricular structures rather than standalone courses](embed-soc-interventions-existing-frameworks.md)
 - [Use student reflection on subject-related datasets and AI model behavior to address both common core standards and AI competencies](reflection-prompts-ai-integration.md)
+- [Embed project-based AI modules targeting both techno-mathematical literacy and AI self-efficacy in engineering curricula](project-based-ai-modules-tml-ai-self-efficacy.md)
 
 ## Examples
 -

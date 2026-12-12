@@ -47,3 +47,4 @@ Bootstrap SEM mediation test in the same 931-student sample. The learning engage
 ## Related Claims
 - [Emotional intelligence partially mediates the relationship between digital technology use and English academic performance](ei-partial-mediation-digital-technology-english-performance.md) — related
 - [Emotional intelligence and learning engagement jointly serially mediate digital technology use and English performance, with a modest and marginally stable distal effect](serial-mediation-ei-engagement-digital-technology-english.md) — related
+- [Digital citizenship competency mediated the relationship between AI engagement and character development, accounting for 47.4% of the total effect](digital-citizenship-mediation-ai-character-development.md) — related

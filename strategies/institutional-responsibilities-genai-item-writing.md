@@ -47,6 +47,7 @@ The CCSD framework assigns institutions four interconnected responsibilities: fo
 - [Institutional governance should establish practical conditions supporting AI literacy, learner agency, and critical evaluation rather than relying on prohibition and detection](governance-beyond-prohibition-detection.md)
 - [Combine bottom-up co-design with top-down executive sponsorship, cross-unit collaboration and dedicated R&D capacity to embed institutional GenAI](bottom-up-codesign-top-down-sponsorship-genai-embedding.md)
 - [Strengthen institutional policies, ethics education, verification, disclosure, and data protection to support ethical GenAI use](institutional-strategies-ethical-genai-use.md)
+- [Use a faculty-vetted, partially completed AI prompt aligned with TGAP to scale high-quality peer feedback in large classes](faculty-vetted-ai-prompt-peer-feedback-strategy.md)
 
 ## Examples
 -

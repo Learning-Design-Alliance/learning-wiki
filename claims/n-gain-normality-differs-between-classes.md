@@ -49,3 +49,4 @@ Normality testing (Shapiro-Wilk) of N-gain scores in the quasi-experiment: exper
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related
 - The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related
 - [Assumption tests gave significance values of 0.69 and 0.284 (normality) and 0.447 (homogeneity) for the experimental class's short story writing scores](short-story-normality-homogeneity-significance-values.md) — related
+- [Normalized gain scores on the meta-subject skills assessment revealed a highly significant difference between the classes (p < 0.001)](ngain-highly-significant-difference.md) — related

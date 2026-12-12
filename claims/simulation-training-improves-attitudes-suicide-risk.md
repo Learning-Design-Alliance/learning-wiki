@@ -52,3 +52,4 @@ Meta-analysis of 12 RCTs (n = 2,000) assessing attitudes in the review. The pool
 - [Normalized learning gain is comparable immediately after the exercise (51.46% SP vs 49.1% VP) and at one month (38.01% SP vs 40.12% VP)](vp-sp-learning-gain-percentages.md) — related
 - [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
 - [Self-rated attitudes towards communication did not change significantly from pre-test to post-test in one group after the SP simulation programme](sp-simulation-no-attitude-improvement.md) — reports the opposite
+- [Meta-analysis of interventions to foster motivation in Natural Sciences learning shows a significant favorable effect for experimental groups](motivation-smd-meta-analysis-natural-sciences.md) — related

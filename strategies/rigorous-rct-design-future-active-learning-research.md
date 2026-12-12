@@ -74,6 +74,7 @@ The review recommends that future research adopt more rigorous methodologies, in
 - [Report control-condition context fully and adapt comparative methods to information completeness](report-control-context-recommendations.md)
 - [Design critical procedure simulation studies with larger samples, evidence-based benchmarks, and translational outcomes](design-recommendations-procedure-retention-research.md)
 - [Future cultural safety training initiatives should include patient-related outcomes and use designs less prone to contamination, such as cluster RCTs](patient-related-outcomes-cluster-rcts-future-cultural-safety.md)
+- [Standardize implementation reporting (duration, assessment alignment, teacher preparation, collaboration structures) in reviews and primary studies of active methodologies](standardize-implementation-reporting-active-methodologies.md)
 
 ## Examples
 -

@@ -66,3 +66,4 @@ Same dependent t-test analysis across the scale's five subscales, all favoring t
 ## Related Claims
 - [Preservice teachers reported that close reading improved respect for differences, critical thinking, self-awareness, and leading new ideas](close-reading-qualitative-life-skills-innovativeness-gains.md) — related
 - [Preservice teachers reported that close reading most improved their in-depth text analysis skills](close-reading-qualitative-reading-skill-gains.md) — related
+- [In the post-test regression, coping with emotions and stress (β = 0.259) and communication and interpersonal relationship skills (β = 0.334) significantly predicted subjective wellbeing, while the other three life skills dimensions did not](coping-communication-predict-subjective-wellbeing.md) — related

@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 263 claims (195 show a difference, 38 mixed, 30 no difference) · 184 studies (99 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 35 of 184 report an effect size · 261 claims rest on one study
+> **Evidence** · 264 claims (196 show a difference, 38 mixed, 30 no difference) · 185 studies (100 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 36 of 185 report an effect size · 262 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -321,6 +321,7 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Critical thinking partially mediates the relationship between creative thinking and problem-solving ability in GAI-supported teacher training](../claims/gai-critical-thinking-partial-mediation.md) [+M] — learners who differ on it differ in outcomes
 - [Metacognitive thinking positively moderates the effect of creative thinking on critical thinking among pre-service teachers using GAI](../claims/gai-metacognitive-moderation-creative-critical.md) [+M] — measured as an outcome of the instruction studied
 - [The positive effect of creative thinking on critical thinking is stronger at higher levels of metacognitive thinking](../claims/gai-metacognition-simple-slopes.md) [+M] — measured as an outcome of the instruction studied
+- [AI dependency level positively moderates the relationship between critical thinking and creative thinking](../claims/ai-dependency-moderates-critical-thinking-creativity-link.md) [+W] — learners who differ on it differ in outcomes
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

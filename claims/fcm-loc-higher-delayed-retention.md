@@ -51,3 +51,4 @@ Quasi-experiment with intact undergraduate classes in a Turkish Language course 
 - [Medical students' test scores improved substantially from pre-test to immediate and delayed post-tests after the flipped-classroom session](flipped-session-overall-score-gains.md) — related
 - [Vocational high school students taught with flipped teaching scored higher on the electronics post-test than traditionally taught controls (49.14 vs 29.67)](flipped-electronics-posttest-effectiveness.md) — related
 - [The FCM group scored significantly higher than the control group on the general science academic achievement test at post-test](fcm-academic-achievement-improvement-psts.md) — related
+- [Undergraduate music theory students taught with the flipped classroom module achieved significantly higher post-test cognitive ability scores than traditional-classroom peers](cl-fcm-post-cognitive-advantage.md) — related

@@ -46,6 +46,7 @@ In their limitations and recommendations section, the authors propose concrete n
 - [Plan multi-institutional evaluation and extend the curriculum with more simulations, collaborative activities and conceptual diagnostics](quantum-curriculum-future-development-strategy.md)
 - [Future work: replicate with larger populations and assess retention time of knowledge gained under the two preparation methods](virtual-lab-replication-and-retention-future-work.md)
 - [Future flipped-classroom research should diversify samples, extend outcomes, include female students, and lengthen the study period](jdaitawi-2019-future-flipped-research-recommendations.md)
+- [Standardize implementation reporting (duration, assessment alignment, teacher preparation, collaboration structures) in reviews and primary studies of active methodologies](standardize-implementation-reporting-active-methodologies.md)
 
 ## Examples
 -

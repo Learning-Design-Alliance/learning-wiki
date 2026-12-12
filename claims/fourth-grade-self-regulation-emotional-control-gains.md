@@ -66,3 +66,4 @@ The same fourth-grade ANCOVAs showed "Effects favoring the CG were found on soci
 - [Teacher-implemented SRL intervention increased fourth-graders' perceived competence relative to the comparison group](srl-intervention-increased-perceived-competence.md) — related
 - [The Calmamente SEL program improved family-reported assertiveness in the overall elementary sample](calmamente-family-reported-assertiveness-gain.md) — related
 - [In the overall sample the intervention group showed lower peer conflict and isolation and an interactive advantage in conflict and cooperation, while comfort and mutual affection favored the comparison group](overall-peer-conflict-cooperation-improvement.md) — related
+- [Six of nine social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — related

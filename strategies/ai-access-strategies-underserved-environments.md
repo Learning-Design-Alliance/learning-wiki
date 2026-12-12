@@ -49,6 +49,7 @@ The review proposes strategies to expand AI access in underserved STEM learning 
 - [Deploy offline SLMs as virtual tutors with native-language localization for physics and photonics education in low-connectivity regions](slm-offline-native-language-tutors.md)
 - [Pair technology access with targeted investments in infrastructure, staffing, and support, and pilot initiatives with dedicated budgets](pair-access-with-infrastructure-investment.md)
 - [Implement a coordinated set of safeguards: data-protection policies, fairness-oriented algorithms, assessment redesign, teacher professional development, subsidised tools, and infrastructure investment](ai-math-safeguard-strategy-set.md)
+- [Adapt teacher digital-literacy training to low-connectivity contexts using offline or hybrid modalities and expand to new regions and levels](offline-hybrid-adaptation-rural-teacher-training.md)
 
 ## Examples
 -

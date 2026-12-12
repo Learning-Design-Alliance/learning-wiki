@@ -78,3 +78,4 @@ Cross-study challenge analysis (Table 6). The review reports "the explainability
 - [Effective AI use in nursing education depends on prompting skills, which participants identify as critical for obtaining accurate and reliable outputs](prompting-skills-shape-ai-output-quality.md) — related
 - [ITS adoption is limited by instructors' lack of programming skills and high outsourcing costs](its-barriers-programming-skills-and-cost.md) — related
 - [Students found it challenging to formulate measurable, realistic learning outcomes, especially for affective goals such as empathy](famuplus-measurable-outcomes-challenge-affective.md) — related
+- [Pre-service teachers struggled with prompt crafting, AI tool selection, and critical adaptation of AI-generated content](pst-prompt-critical-adaptation-challenges.md) — possibly the same claim (merge candidate)

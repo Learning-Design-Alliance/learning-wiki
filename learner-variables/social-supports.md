@@ -13,7 +13,7 @@ generated:
 # Social Supports
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 202 claims (153 show a difference, 36 mixed, 13 no difference) · 156 studies (58 associational, 32 qualitative, 24 causal, 18 review, 10 theoretical, 9 quant-synthesis, 5 design), `q1`–`q3` · 20 of 156 report an effect size · 201 claims rest on one study
+> **Evidence** · 203 claims (153 show a difference, 36 mixed, 14 no difference) · 157 studies (58 associational, 32 qualitative, 25 causal, 18 review, 10 theoretical, 9 quant-synthesis, 5 design), `q1`–`q3` · 20 of 157 report an effect size · 202 claims rest on one study
 
 ## Description
 Social supports are the people available to help a learner if needed, and the learner's perception that they are there: parents and family, friends and classmates, teachers and other school staff, and the wider community. The support they give can be emotional (care and compassion), appraisal (useful feedback), instrumental (time, money, resources) and informational (advice). The LVN stresses perception: feeling that support would be there, even if it is never called on, contributes to well-being and academic success, and help that is actually received can strengthen that perception and a learner's sense of efficacy. Effective support looks different across families and cultures and can be provided across income levels; what matters is what the people around a learner do. Supports can be eroded by family separation, bereavement, parental imprisonment, substance misuse or illness, by bullying and discrimination, and by moving schools, and a relationship with another trusted adult can partly make up for that. It is measured with perceived-support scales for children, adolescents and adults. It overlaps with [belonging](belonging.md) and with the [home learning environment](home-learning-environment.md).
@@ -251,6 +251,7 @@ Social supports are the people available to help a learner if needed, and the le
 - [Perceived parental support and competence to help with homework are positively related to educational outcomes](../claims/parental-support-competence-positive-outcomes.md) [+M] — learners who differ on it differ in outcomes
 - [Teacher and peer support negatively predict work avoidance, while parent support is not a significant predictor](../claims/teacher-peer-support-buffer-work-avoidance.md) [~M] — learners who differ on it differ in outcomes
 - [Pre-service teachers in the FCM group described a supportive in-class environment built on teacher support, peer support, and complementarity between pre-class and in-class phases](../claims/fcm-supportive-environment-theme-psts.md) [+M] — measured as an outcome of the instruction studied
+- [Peer support and classroom participation are not statistically significant predictors of outcomes under the personalized learning mode](../claims/pal-peer-support-classroom-participation-null.md) [-M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Social Support Questionnaire, Short Form** (Sarason et al., 1987): self-report of the number of supportive relationships an adult has and satisfaction with them.

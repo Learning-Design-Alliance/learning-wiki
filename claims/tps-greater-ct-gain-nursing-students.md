@@ -73,3 +73,4 @@ Because CT scores slightly deviated from normal distribution, the researcher ran
 - No significant pretest differences existed between TPS and Non-TPS groups on any of the five CT subscales — related
 - [TPS students scored significantly higher than Non-TPS students on posttest CT subscale scores](tps-posttest-subscale-significant.md) — related
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — a broader claim this one bears on
+- [ACBL participants increased critical thinking test scores significantly more than controls over five-year follow-up](acbl-critical-thinking-gains.md) — related

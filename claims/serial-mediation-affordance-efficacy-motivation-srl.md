@@ -74,3 +74,4 @@ Bootstrapping mediation analysis (10,000 subsamples, bias-corrected 95% CIs) in 
 - [Motivation towards learning indirectly improves personal well-being via optimal best practice, social relationship, and self-efficacy](motivation-indirect-effects-well-being.md) — related
 - [Perceived usefulness of feedback was unexpectedly unrelated to self-efficacy and to achievement](usefulness-unrelated-to-self-efficacy-and-achievement.md) — related
 - [Student–content interaction affects learning satisfaction through simple mediations of task value and self-regulated learning and through their chain mediation](sc-mediation-task-value-srl.md) — related
+- [Path analysis confirmed an integrated framework in which technology-enhanced pedagogy influenced digital competence, which subsequently affected motivation, self-efficacy, engagement, and academic achievement](path-analysis-confirmed-integrated-framework.md) — related

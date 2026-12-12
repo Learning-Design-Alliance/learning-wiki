@@ -53,3 +53,4 @@ Independent-samples t-test in the same two-group comparison; the Results report 
 - [Genai Narrative Dimensions Moderate Gains](genai-narrative-dimensions-moderate-gains.md)
 - [Generative AI platforms raised undergraduates’ overall writing self-efficacy (SAWSES) compared with conventional platforms](genai-platforms-writing-self-efficacy-gain.md) — related
 - [Writing essentials and reflective writing factors of writing self-efficacy improved significantly under generative AI platforms](genai-writing-essentials-reflective-gains.md) — related
+- [The experimental group's gains exceeded the control group's on each CAF measure — fluency, accuracy, and complexity (between-group d = 0.93, 0.94, and 0.96)](ai-flashcards-caf-gains-exceed-control.md) — related

@@ -71,6 +71,7 @@ The paper proposes a concrete process-oriented assessment model in which "Studen
 - [Assess reasoning, design, and judgment through design critiques, audit reports, POP documentation, and stakeholder communication exercises rather than correct final answers](assessment-formats-evaluate-reasoning-not-answers.md)
 - [Trajectory-oriented assessment using prompt histories as process evidence](prompt-trajectory-assessment-rubric.md)
 - [Sampled oral code interviews over accepted solutions](sampled-oral-code-interviews.md)
+- [Replace prohibition with transparent declaration of GAI use and redesign assessment tasks toward deep reflection and critical analysis](transparency-declaration-gai-use-strategy.md)
 
 ## Examples
 -

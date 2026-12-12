@@ -49,3 +49,4 @@ Exploratory post-randomisation analysis of platform-log engagement among interve
 - [Allocation to Medly improved post-test GCSE science attainment relative to business-as-usual self-directed revision (Hedges' g = 0.33)](medly-micro-rct-improves-gcse-science-attainment.md) — related
 - [Progressively larger treatment estimates among intervention students crossing engagement thresholds are hypothesis-generating only](medly-engagement-threshold-estimates-hypothesis-generating.md) — related
 - [Positive subject-specific effects of Medly in Physics, Chemistry and Biology, with no evidence the effect differed across subjects](medly-positive-effects-all-three-science-subjects.md) — related
+- [Within the ODST group, gains in listening comprehension were positively associated with increases in overall engagement (r = .47)](odst-listening-engagement-gain-correlation.md) — related

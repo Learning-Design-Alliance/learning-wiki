@@ -49,3 +49,4 @@ Theoretical argument in the Emotion-Control section: negative emotions consume a
 - [Emotion regulation variables predict academic outcomes (GPA and academic honors) beyond Big Five personality traits and gender in high school students](era-predicts-academic-outcomes-beyond-big-five.md) — related
 - [Trait test anxiety predicts performance-based goals, and in a path model state anxiety and worry, but not emotionality, link performance-avoidance goals to lower exam performance](test-anxiety-goal-complex-mediation.md) — related
 - [State math anxiety decreases linearly from pre- to post-task, with a stronger decrease for individuals with higher trait math anxiety](state-math-anxiety-decreases-pre-to-post.md) — related
+- [Higher trait anxiety predicted lower postintervention state anxiety in the mixed-effects model](trait-anxiety-negative-predictor-state-anxiety-lmm.md) — related

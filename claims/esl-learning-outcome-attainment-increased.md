@@ -50,3 +50,4 @@ Case-study comparison of four course iterations (2017–2020) using student-base
 - [Participation-grade differences across the four course iterations were not statistically significant](esl-participation-grade-not-significant.md) — related
 - [Qualitative feedback indicated instructor guidance and flexibility benefits of e-service learning, alongside reported challenges with workload, online interactivity, and remote communication for some students](esl-qualitative-feedback-benefits-challenges.md) — related
 - [In Fall 2020, most students completed the self-paced lessons and online activities, achieving high forum scores and an average participation grade of 83 under the Karma Participation system](esl-fall2020-engagement-kp-metrics.md) — related
+- [Instructors rated the online feedback practice model mostly Excellent or Very Good for attaining AUN-QA-standard course learning outcomes](instructor-survey-clo-attainment-aun-qa.md) — related

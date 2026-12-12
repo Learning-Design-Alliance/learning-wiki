@@ -95,3 +95,4 @@ Qualitative thematic analysis of open-ended responses independently coded by two
 - [Qualitative data revealed student resistance to the flipped classroom across three themes: struggling with new roles, hesitance to collaborate, and mixed responses to online activities](qualitative-student-resistance-three-themes.md) — related
 - [Focus group participants described the hybrid training's effectiveness through three themes: educational achievement, dynamic learning experiences, and satisfaction and suggestion](qualitative-three-theme-effectiveness.md) — related
 - [Thematic analysis of student free-text comments yields four themes, with the TEM's unrealistic tooth-bone attachment the most reported difficulty](tem-fidelity-and-four-comment-themes.md) — related
+- [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — related

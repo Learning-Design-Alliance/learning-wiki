@@ -19,7 +19,7 @@ sources:
 # GeoGebra
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 qualitative), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (2 causal, 1 qualitative), `q1`–`q2` · 1 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 GeoGebra is a free dynamic mathematics software platform developed and maintained by GeoGebra for interactive work across algebra, geometry, calculus, and spreadsheets.
@@ -33,11 +33,13 @@ GeoGebra is a free dynamic mathematics software platform developed and maintaine
 - **GeoGebra dynamic mathematics software as visualization tool in geometry teaching**: GeoGebra is open source software created by Markus Hohenwarter in 2001, described as "a dynamic mathematics software combining Geometry, Algebra, and Calculus". It can be used both for solving mathematical problems and for creating virtual learning media or drawing geometrical objects and functional graphs, and gives clear information through figures and graphs essential for understanding mathematical concepts. In this study it served as the visualization tool in the Experiencing step of the REACT strategy, letting students see directly and instantly the relationship between analytic and visual representations of mathematical concepts. (Jelatu et al. (2018))
 - **GeoGebra dynamic mathematics software for geometry learning**: GeoGebra is freely available software for teaching and learning mathematics; the article describes it as "a dynamic software that addresses the concepts of Geometry, Algebra, and Calculus". It serves as interactive media allowing students to explore mathematical concepts, visualize abstract geometry concepts, and construct new concepts. In this study it was used as the experimental treatment for three-dimensional geometry learning, including step-by-step construction of cubes, fields, perpendicular lines, and point-to-plane distances. (Kusumah et al. (2020))
 - **GeoGebra-supported representation of geometric solids in the Inquiry and Explanation phases**: In the experimental class the teacher used GeoGebra to represent geometric objects during the Inquiry phase, and students used the media to explain findings about cube nets in the Explanation phase. The article states that "learning with GeoGebra could improve students' abilities to understand geometric concepts and geometrical spatial, both in students whose spatial abilities were high and low", attributing this to Jelatu et al. (2018). (Pujawan et al. (2020))
+- **GeoGebra dynamic mathematics software as the intervention tool for quadratic functions**: GeoGebra is dynamic, user-friendly, open-source software that connects geometry and algebra by displaying each mathematical object once in a geometry window and once in an algebra window, with immediate updates in both. In this study it served as the intervention tool: "Functions can be defined algebraically and then modified dynamically," letting Grade 9 students manipulate quadratic functions and see the effect of parameter changes instantly. (Sebsibe AS et al. (2025))
 
 ### Claims
 - [A geometry-software model of the quilt problem helped an informal educator understand its spatial relations, by her own report](../claims/geometry-software-model-helped-informal-educator-understand-spatial-relations.md) [+W]
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](../claims/geogebra-react-higher-geometry-concept-understanding.md) [+M]
 - [No interaction between learning strategy and spatial ability on understanding of geometry concepts: the GeoGebra-aided REACT advantage holds for both high and low spatial ability students](../claims/no-strategy-spatial-ability-interaction-geometry.md) [+M]
+- [GeoGebra-integrated instruction produced significantly higher Grade 9 post-test achievement in quadratic functions than traditional chalk-and-talk instruction](../claims/geogebra-instruction-improves-quadratic-achievement.md) [+M]
 
 ## Related Products and Programmes
 
@@ -53,6 +55,7 @@ GeoGebra is a free dynamic mathematics software platform developed and maintaine
 - Jelatu, S., Sariyasa, & Ardana, I. M. (2018). Effect of GeoGebra-Aided REACT Strategy on Understanding of Geometry Concepts. International Journal of Instruction, 11(4), 325-336. https://doi.org/10.12973/iji.2018.11421a
 - Kusumah, Y. S., Kustiawati, D., & Herman, T. (2020). The Effect of GeoGebra in Three-Dimensional Geometry Learning on Students' Mathematical Communication Ability. International Journal of Instruction, 13(2), 895-908. https://doi.org/10.29333/iji.2020.13260a
 - Pujawan, I. G. N., Suryawan, I. P. P., & Prabawati, D. A. A. (2020). The Effect of Van Hiele Learning Model on Students' Spatial Abilities. International Journal of Instruction, 13(3), 461-474. https://doi.org/10.29333/iji.2020.13332a
+- Sebsibe AS and Abdella NM. (2025). The effect of GeoGebra integrated instruction on students' learning of the quadratic function concept. F1000Research 14:671. https://doi.org/10.12688/f1000research.163113.1
 
 # GeoGebra as the dynamic mathematics environment for function art creation and data collection
 

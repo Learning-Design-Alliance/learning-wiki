@@ -56,3 +56,4 @@ Conceptual synthesis comparing ethical-dimension coverage of FERPA, GDPR, DELICA
 - [The most reported risks of AI tools in science and chemistry education are ethical issues, including gender and racial bias, hallucinations, copyright infringement, and plagiarism](ethical-issues-most-reported-ai-risk.md) — related
 - [No framework, guidelines, policies or regulations have been devised to address the specific ethical issues raised by the use of AI in education](no-aied-ethics-framework-or-policy.md) — reports the opposite
 - [Existing instruments cover justice and beneficence but show gaps regarding nonmaleficence and student autonomy](ethics-instruments-gaps-nonmaleficence-student-autonomy.md) — related
+- [Where fairness evidence exists it mostly addresses clusters 4 and 1, and only ISTOF provided evidence for all four fairness clusters](fairness-evidence-clusters-istof-only-all-four.md) — related

@@ -55,3 +55,4 @@ Pretest equivalence check in the 40-participant quasi-experiment; participants w
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — related
 - [Groups did not differ significantly in general pedagogical knowledge, classroom management knowledge items, self-efficacy, or practical experience](group-comparability-null-gpk-cm-knowledge.md) — related
 - [No difference revealed between groups on standard computation items at posttest](moss-case-standard-computation-no-difference.md) — related
+- [Pre-service teachers in the intervention strategically embedded AI in instructional activities to achieve specific pedagogical goals](pst-strategic-ai-instructional-embedding.md) — related

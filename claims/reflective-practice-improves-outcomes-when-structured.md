@@ -174,3 +174,4 @@ Meta-analysis of school-based writing-to-learn task assignments including inform
 - [Students wanted a clear explanation of the portfolio's purpose plus written guidance and support](students-want-clear-portfolio-information-and-support.md) — related
 - [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [Guided LLM use produced significantly higher academic writing quality than both unguided LLM use and no-LLM control in a randomized undergraduate experiment](guided-llm-use-writing-quality-advantage.md) — related
+- [AI benefits higher-order learning only within metacognitively scaffolded pedagogy; without scaffolds students use AI passively](ai-benefits-require-metacognitive-scaffolding.md) — a narrower finding that bears on this claim

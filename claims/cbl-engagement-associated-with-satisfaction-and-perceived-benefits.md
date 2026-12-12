@@ -95,3 +95,4 @@ Chi-squared tests on survey data from 327 students compared perceptions across f
 - [Students rated the metaverse course's enhancement of team collaboration skills above 80% across all eight dimensions](metaverse-teamwork-satisfaction-above-80.md) — related
 - [DDBOO students rated learning interest, motivation, self-learning skill, knowledge mastery, teamwork, problem-solving and innovation higher than LBL students](ddboo-higher-self-perceived-competence.md) — related
 - [Most experimental-group students perceived the design thinking project as positively impacting their academic training and the practical applicability of mathematics](dt-project-positive-student-perception.md) — related
+- [71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability](cbl-student-perception-favorable.md) — related
