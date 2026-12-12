@@ -77,3 +77,4 @@ Grade-moderated transfer from the same summarized laboratory study: third and fo
 - [Probe questions without direct instruction did not improve children's ability to design unconfounded experiments.](probes-alone-no-cvs-improvement.md) — possibly the same claim (merge candidate)
 - [Explicit instruction plus practice in controlling variables transfers to new materials seven months later, with stronger transfer in older children](control-of-variables-instruction-transfers-seven-months.md) — related
 - [Strategy probes provide a valid index of underlying strategy use during skill acquisition](strategy-probe-validity.md) — related
+- [Concept-only instruction produced the greatest procedural transfer in a laboratory equivalence study](concept-only-instruction-greatest-procedural-transfer.md) — related

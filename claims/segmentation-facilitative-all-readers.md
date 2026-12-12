@@ -48,3 +48,4 @@ From the discussion of the quasi F' first passage analysis (Table 1): no Text Se
 - [Poor readers reading phrased passages comprehend at the level typical of average readers reading prose, and average readers approach good readers' prose level](phrasing-raises-readers-one-level.md) — related
 - [The segmentation advantage is maintained across repeated readings and is widespread across participants](segmentation-effect-maintained-repeated-readings.md) — related
 - [Reading passages segmented along phrase boundaries (pausal or syntactic) yields higher comprehension scores than standard prose format in elementary students](text-segmentation-improves-comprehension.md) — a broader claim this one bears on
+- [The summary advantage generalizes across students of varying abilities](summary-advantage-generalizes-ability-levels.md) — a narrower finding that bears on this claim

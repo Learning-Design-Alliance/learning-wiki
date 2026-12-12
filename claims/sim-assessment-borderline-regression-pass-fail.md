@@ -50,3 +50,4 @@ Consequences-domain analysis generating per-station pass scores via borderline r
 - [The eight-station simulation-based assessment produced a significant difference in mean station score between junior (ST2–ST4) and senior (ST5–ST8) trainees](sim-assessment-junior-senior-score-difference.md) — related
 - [An 80% benchmark distinguishes pass from fail participants, with 63.82% passing the summative curriculum exam](m-gears-benchmark-80-percent-pass-mark.md) — related
 - [Year-1 medical students under a compensatory higher-stakes, higher-standard assessment policy earn significantly higher average grades than students under a conjunctive lower-stakes policy](higher-stakes-policy-higher-average-grades.md) — related
+- [The conjunctive strategy produced higher fail rates and lower decision agreement than either compensatory strategy](conjunctive-strategy-higher-fail-rates.md) — related

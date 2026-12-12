@@ -50,3 +50,6 @@ The chapter classifies help seeking as a behavioral regulation strategy that als
 - [Learning-oriented intentions did not significantly predict enacted in-chat behavior; only selecting final solutions predicted executive and answer-seeking requests](intent-enactment-gap-genai-help-seeking.md) — related
 - [Performance goals increase maladaptive, noninquisitive help seeking among sixth graders but not third graders](performance-goals-maladaptive-help-seeking-sixth-graders.md) — a narrower finding that bears on this claim
 - [Task goal orientation positively predicts academic efficacy and self-regulated learning and negatively predicts avoiding help-seeking](task-goals-predict-adaptive-outcomes.md) — related
+- [Dependent help-seeking was rare among the sixth graders, with almost 90% rated below 2 by their teachers](dependent-help-seeking-rare-in-middle-school.md) — related
+- [Help-seeking tendencies predict third-quarter grades controlling for first-quarter grades](help-seeking-predicts-quarter3-grades.md) — related
+- [Academic self-efficacy predicts teacher-rated help-seeking tendencies above and beyond prior achievement](self-efficacy-unique-predicts-help-seeking.md) — related

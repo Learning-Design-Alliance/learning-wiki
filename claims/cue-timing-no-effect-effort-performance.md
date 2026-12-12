@@ -72,3 +72,4 @@ Experiment 1 ANOVA on problem-solving performance (rated solutions to four probl
 - [The predictive value of cognitive load ratings for problem performance was mixed: mental effort predicted performance in Experiment 1, perceived difficulty in Experiment 2, but never both at once](mixed-performance-prediction-effort-versus-difficulty.md) — related
 - [Prompted cue type and timing of cue prompt do not interact in their effect on self-assessment accuracy (Experiment 1)](cue-type-timing-no-interaction-accuracy.md) — related
 - [Feedback type (metacognitive cues, expert map review, both, or scores only) produced no statistically significant difference in mean accuracy change on either technical problem](concept-map-feedback-type-no-effect-diagnostic-accuracy.md) — related
+- [Externally and mentally relating information did not significantly improve learning over only mentally relating in Experiment 1](external-relating-not-significant-exp1.md) — related

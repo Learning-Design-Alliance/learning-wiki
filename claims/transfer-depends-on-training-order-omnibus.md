@@ -67,3 +67,4 @@ One-way ANOVA comparing transfer indices of Experiments 1-4 with Experiment 1 as
 - [Sequential double training reduces location specificity when II category learning precedes the irrelevant task](category-task-first-enables-transfer.md) — a narrower finding that bears on this claim
 - [Information-integration category learning is retinotopically specific: accuracy drops at an untrained opposite-hemifield location](ii-category-learning-retinotopically-specific.md) — related
 - [Simultaneous double training with an interleaved irrelevant task reduces location specificity in II category learning](simultaneous-double-training-reduces-location-specificity.md) — a narrower finding that bears on this claim
+- [Transfer accuracy showed a condition by transfer phase interaction, qualifying main effects of condition and transfer phase](condition-transfer-phase-interaction-transfer-accuracy.md) — related

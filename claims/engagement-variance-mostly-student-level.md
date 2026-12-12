@@ -55,3 +55,4 @@ Fully unconditional three-level HLM run to justify multilevel modeling. The auth
 - [Course-level features explain 29% of variance in student physics performance, student-level features 71%](course-features-explain-29-percent-variance.md) — related
 - [Content knowledge gains, but not research skills gains, varied significantly by course section (intraclass correlation 0.21).](pathways-over-time-section-variation-content-gains.md) — related
 - [Real-time motivation and engagement of Year 7 students varies mostly between students (average 67%) and between lessons (average 29%), with little variance between days and weeks (average 2%)](between-student-between-lesson-variance-real-time-me.md) — related
+- [Academic measures show more within-day variance than non-academic measures, which instead show more between-student variance](academic-more-intraday-variance-than-nonacademic.md) — related

@@ -50,3 +50,4 @@ The review reports a large-class study in which one group solved only a conceptu
 - [The fraction of expert-like teams (early qualitative analysis) roughly doubles from problem 1 but does not keep rising, and early analysis does not significantly affect correctness](expert-like-teams-double-but-correctness-unchanged.md) — related
 - [Andes guides students through expert-like qualitative problem analysis but lacks metacognitive practice opportunities](andes-structures-qualitative-analysis-lacks-metacognition.md) — related
 - [Correctly solving the familiar water problem immediately before the abstract ball problem did not significantly enhance performance on the abstract problem](no-transfer-water-to-ball-experiment-1.md) — reports the opposite
+- [Children in combined-instruction conditions were more likely to solve manipulation-check problems correctly immediately after instruction](combined-instruction-better-manipulation-check-performance.md) — related

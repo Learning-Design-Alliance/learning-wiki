@@ -84,3 +84,4 @@ Test-set evaluation of three classifiers trained on 104 Coh-Metrix indicators pl
 - [The random forest classifier exhibited poor performance for abstract classification (recall 0.60, precision 0.13, F score 0.21)](random-forest-poor-abstract-classification.md) — related
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
 - [A QUEST classification tree predicted team strategic conduct with 64.1% correctly classified, with outcome and role as explanatory variables and decision risk not explanatory](marro-quest-tree-predicts-strategic-conduct.md) — related
+- [A classifier built on noisy B-score labels separates students predicted to benefit from learner control (median B 0.66) from those predicted to be hurt by it (median B 1.23)](classifier-separates-learner-control-beneficiaries.md) — related

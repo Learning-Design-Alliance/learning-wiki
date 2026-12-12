@@ -13,7 +13,7 @@ generated:
 # Worked Examples
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 42 claims (21 for, 17 mixed, 4 against) · 48 studies (25 causal, 12 review, 5 theoretical, 4 quant-synthesis, 1 associational, 1 design), `q1`–`q4` · 12 of 48 report an effect size · 32 claims rest on one study
+> **Evidence** · 43 claims (22 for, 17 mixed, 4 against) · 49 studies (26 causal, 12 review, 5 theoretical, 4 quant-synthesis, 1 associational, 1 design), `q1`–`q4` · 13 of 49 report an effect size · 33 claims rest on one study
 
 ## Description
 Worked examples are the element in which learners study complete or partial solutions before attempting similar problems independently.
@@ -77,6 +77,7 @@ Worked examples are the element in which learners study complete or partial solu
 - [Prior knowledge moderated the effect of incorrect worked examples: students with low prior knowledge benefited most, and prior knowledge no longer predicted post-test scores in the incorrect examples group](../claims/prior-knowledge-moderates-incorrect-examples.md) [+W] — attached 2026-11-01 from Barbieri et al. (2016), which proposed "Incorrect worked examples worksheets with self-explanation prompts for systems of equations"; tests this page's relationship.
 - Freshmen high school students taught programming with self-explanation supported by worked examples achieved significantly better programming knowledge than students taught by the traditional method [+W] — attached 2026-11-01 from Riyadh Alhassan (2017), which proposed "Instructional units in Visual Basic Studio integrating self-explanation prompts with worked examples".
 - [Students taught programming with self-explanation supported by worked examples significantly outperformed traditionally taught students on the technical skills posttest of writing program code](../claims/self-explanation-worked-examples-improve-programming-skills.md) [+W] — attached 2026-11-01 from Riyadh Alhassan (2017), which proposed "Instructional units in Visual Basic Studio integrating self-explanation prompts with worked examples".
+- [Self-explanation and analogical comparison of worked examples each improved multiple-choice conceptual understanding beyond the traditional worked example (reading) condition in classroom physics](../claims/self-explanation-analogy-conceptual-gains-classroom-physics.md) [+M] — attached 2026-12-12 from Timothy J. Nokes (2003), which proposed "Rotational kinematics worked-example learning booklets with principle booklet"; tests this page's relationship.
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

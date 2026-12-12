@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 205 claims (92 for, 102 mixed, 11 against) · 143 studies (59 causal, 25 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 35 of 143 report an effect size · 192 claims rest on one study
+> **Evidence** · 206 claims (93 for, 102 mixed, 11 against) · 144 studies (60 causal, 25 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 36 of 144 report an effect size · 193 claims rest on one study
 
 ## Conditional relationship
 
@@ -168,6 +168,7 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](../claims/metacognitive-questioning-metacognition-gains.md) [+W] — attached 2026-12-11 from Sadykova A et al. (2024), which proposed "Integrate metacognitive guidance into biology teaching to enhance learning experiences and outcomes"; tests this page's relationship.
 - [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](../claims/srl-intervention-increased-srl-efl-undergraduates.md) [+W] — attached 2026-12-11 from Oportus-Torres R et al. (2024), which proposed "Design EFL courses with SRL instruction as a backbone intertwined with speaking practice"; tests this page's relationship.
 - [Two years of SRL instruction increased classical Chinese reading strategy use more than teacher-centered instruction, with no additional benefit from out-of-class eLearning](../claims/srl-instruction-strategy-use-classical-chinese.md) [+W] — attached 2026-12-11 from Kit-Ling Lau et al. (2025), which proposed "Embed SRL instruction in subject-specific intervention designs rather than delivering generic SRL training"; tests this page's relationship.
+- [Metacognitive instruction improved eighth graders' near-transfer problem solving across both intervention rounds](../claims/metacognitive-instruction-near-transfer-packet-problems.md) [+M] — attached 2026-12-12 from Zepeda et al. (2015), which proposed "Teach planning, monitoring, and evaluation together with conditional knowledge of how they interrelate"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

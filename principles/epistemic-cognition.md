@@ -40,7 +40,7 @@ sources:
 # Epistemic Cognition
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 40 claims (23 for, 15 mixed, 2 against) · 48 studies (19 causal, 6 review, 6 qualitative, 6 theoretical, 5 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 5 of 48 report an effect size · 32 claims rest on one study
+> **Evidence** · 41 claims (24 for, 15 mixed, 2 against) · 49 studies (20 causal, 6 review, 6 qualitative, 6 theoretical, 5 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 5 of 49 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -148,6 +148,7 @@ Re-read against the model on 2026-10-19. Of the thirteen claims listed here then
 - [A student's epistemological wall between formal and everyday reasoning is associated with between-type reconciliation in only 13% of opportunities versus 46% within type](../claims/epistemology-wall-between-type-reconciliation.md) [+W] — attached 2026-11-22 from Lising et al. (2005), which proposed "Curriculum materials and teaching become more effective when they explicitly attend to students' epistemologies".
 - [Explaining scientific argumentation criteria made experimental students use more thought experiments, more alternative ideas, and produce more qualified arguments](../claims/argument-criteria-instruction-improves-argument-quality.md) [+W] — attached 2026-12-11 from Rohayati et al. (2023), which proposed "Use epistemic-belief role division and argumentation-criteria instruction as a scaffold for critical discussion"; tests this page's relationship.
 - [Evaluativist students had significantly better scientific argumentation skills than absolutist students and a higher chance of solving problems correctly](../claims/evaluativist-higher-problem-solving-chance-than-absolutist.md) [+W] — attached 2026-12-11 from Rohayati et al. (2023), which proposed "Use epistemic-belief role division and argumentation-criteria instruction as a scaffold for critical discussion".
+- [Evaluativism increases in a condition-specific pattern: without sensitization the general approach yields the larger increase, with sensitization only the infusion approach fosters evaluativism, via a disordinal interaction](../claims/evaluativism-increase-condition-specific.md) [+W] — attached 2026-12-12 from Eric Klopp et al. (2022), which proposed "Tailor epistemological-change interventions to the specific targeted belief, since no single configuration reduces absolutism and multiplicism while raising evaluativism"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

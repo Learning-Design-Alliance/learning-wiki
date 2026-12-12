@@ -75,3 +75,4 @@ Narrative review attributing this to Gentner et al. (2003): college students lea
 - [Better schema abstraction is associated with greater transfer of the principle to a novel problem](schema-quality-predicts-transfer.md) — related
 - [Self-explanation prompts were associated with more accurate encoding of problem structure and possible mental model revision, with caution advised](self-explanation-structure-encoding-mental-model-revision.md) — related
 - [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](self-explanation-improves-transfer-performance.md) — related
+- [Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related

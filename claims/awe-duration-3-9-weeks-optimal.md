@@ -51,3 +51,4 @@ Meta-analytic moderator analysis of intervention duration. The article reports "
 - [RME effects are greater when treatment lasts 3-4 meetings and are reduced when treatment continues beyond four meetings](rme-effect-reduced-beyond-four-meetings.md) — related
 - [ITS effect sizes decrease as intervention duration increases](its-effects-decrease-longer-duration.md) — related
 - Tokenizer vocabulary size exhibits a concave-down (Goldilocks) relationship with LLM scoring agreement, with diminishing returns beyond moderate sizes — a narrower finding that bears on this claim
+- [Practice length optimization: optimal study duration found by maximizing LE weight per unit time under diminishing marginal returns](practice-length-optimization-diminishing-returns.md) — related

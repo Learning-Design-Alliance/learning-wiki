@@ -52,3 +52,4 @@ The authors' expert observation from teaching experience in Italian high schools
 - [Students conceive electric current as a material substance rather than a process, which creates an ontological obstacle and blocks the voltage concept](current-as-substance-ontological-obstacle.md) — related
 - [Students confuse heat and temperature in process conceptions related to thermal energy](apos-heat-temperature-conflation.md) — related
 - [Faulty ontological beliefs lead students to make theory-preserving responses to anomalous data](ontological-beliefs-theory-preserving-responses.md) — related
+- [The protocol study revealed a poor mental model of recursion leading to poor learning strategies that hindered understanding of iteration](poor-mental-model-of-recursion-hinders-iteration.md) — a narrower finding that bears on this claim

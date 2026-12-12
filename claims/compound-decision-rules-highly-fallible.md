@@ -46,3 +46,5 @@ Analytical illustration in the warning on compound decision rules: with an avera
 
 ## Related Claims
 - [Measurement error can compound under conjunctive rules, so more information does not always increase decision accuracy](measurement-error-compounds-conjunctive-rules.md) — a narrower finding that bears on this claim
+- [For individual pass-fail decisions, the standard error matters through the minimum passing and maximum failing scores at a given confidence level](standard-error-focus-pass-fail-decisions.md) — related
+- [The level of confidence and generalizability needed depends on the assessment purpose and the breadth of the domain covered](needed-generalizability-purpose-and-domain-breadth.md) — related

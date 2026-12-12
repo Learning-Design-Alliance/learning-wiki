@@ -48,3 +48,5 @@ Experiment 1 asked half the participants to report after each trial whether they
 - [Execution of both repeated addition and retrieval became faster and more accurate over the year](strategy-execution-efficiency-gains-multiplication.md) — related
 - [Participants respond faster to happy go trials than neutral go trials, and happy faces are rated as rewarding](faster-responses-rewarding-happy-faces.md) — related
 - [On retest, performance on previously failed words shifts between methods, with combination again advantaged](aphasic-retest-method-shift-combination-advantage.md) — related
+- [Trials on which participants reported using the rule were faster than trials on which they reported using an example](rule-reports-faster-than-example-reports.md) — possibly the same claim (merge candidate)
+- [Participants answered the originally studied examples faster than other examples, consistent with retrieval of the study example](study-example-retrieval-advantage.md) — related

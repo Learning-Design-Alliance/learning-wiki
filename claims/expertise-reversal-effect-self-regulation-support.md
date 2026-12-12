@@ -58,3 +58,4 @@ The review cites established research on the expertise-reversal effect: "student
 - [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — related
 - [Low variability materials enhanced learning regardless of guidance; expertise reversal found for variability in Experiment 2](variability-effect-expertise-reversal-two-experiments.md) — related
 - [Feedback benefits are stronger for children with low prior knowledge, resembling an expertise-reversal effect](feedback-stronger-for-low-prior-knowledge-children.md) — related
+- [Instructional procedures effective for novices become less effective, and may reverse, as expertise increases (expertise reversal effect)](expertise-reversal-element-status-change.md) — related

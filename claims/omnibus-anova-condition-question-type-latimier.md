@@ -54,3 +54,4 @@ Omnibus mixed ANOVA on final test scores (learning condition between-subject, qu
 - [Learning groups differ significantly in change of anatomy test scores over one month (group × time × question type interaction)](retention-group-by-time-interaction-significant.md) — related
 - [No significant differences in learning gains between feedback conditions, including no interaction between feedback type and slide presence](slideitright-no-significant-condition-differences.md) — related
 - [The test-type by learning-condition interaction on delayed performance was significant in Experiment 1 but not in Experiment 2](test-condition-interaction-mixed-across-experiments.md) — related
+- [Transfer accuracy showed a condition by transfer phase interaction, qualifying main effects of condition and transfer phase](condition-transfer-phase-interaction-transfer-accuracy.md) — related

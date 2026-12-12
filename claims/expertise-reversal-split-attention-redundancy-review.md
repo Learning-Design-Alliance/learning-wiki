@@ -120,3 +120,10 @@ The discussion cites Kalyuga et al. (1998), reported in the article as finding t
 - [In an industrial training setting, integrated instructions produced superior written test performance to conventional split-source instructions over a 3-month period when material required mental integration to be understood](integrated-instructions-superior-written-tests-exp1.md) — related
 - [Physical integration of text and diagrams yields no benefit when the sources of information are independently intelligible (redundant)](integration-no-benefit-redundant-sources-exp2.md) — related
 - [The same simulation game that improved residents' skills showed no benefit for novice students, illustrating the expertise reversal effect](expertise-reversal-simulation-game-novices-residents.md) — related
+- [Actively integrating symbolic and pictorial representations in the external environment improved learning in Experiment 2](active-integration-improves-learning-exp2.md) — related
+- [Diagram alone was studied faster than text alone despite equivalent comprehension](diagram-alone-studied-faster-equivalent-comprehension.md) — related
+- [Isolated-interacting elements instruction produced superior high-element interactivity test performance for novices (Experiment 1)](exp1-high-element-interactivity-superiority.md) — related
+- [With conceptual material, the isolated-interacting elements condition was superior only at phase 2 for novices (Experiment 3)](exp3-conceptual-material-phase2-superiority.md) — related
+- [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](exp4-no-benefit-expert-learners.md) — related
+- [An integrated format facilitated understanding more than a split-source format in Experiment 1](integrated-format-beats-split-source-exp1.md) — related
+- [Diagram type did not interact with learner background knowledge in Experiment 1](no-knowledge-diagram-interaction-exp1.md) — related

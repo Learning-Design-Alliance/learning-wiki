@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 222 claims (121 show a difference, 66 mixed, 35 no difference) · 96 studies (41 associational, 30 causal, 11 review, 10 quant-synthesis, 4 theoretical), `q1`–`q4` · 34 of 96 report an effect size · 218 claims rest on one study
+> **Evidence** · 224 claims (123 show a difference, 66 mixed, 35 no difference) · 98 studies (42 associational, 31 causal, 11 review, 10 quant-synthesis, 4 theoretical), `q1`–`q4` · 35 of 98 report an effect size · 220 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).
@@ -261,6 +261,8 @@ Achievement goal theory distinguishes mastery goals (developing competence and u
 - [MPOWER decreased adolescents’ performance-approach goal orientation compared to control](../claims/mpower-decreases-performance-approach-orientation.md) [+W] — measured as an outcome of the instruction studied
 - [MPOWER decreased adolescents’ performance-avoidance goal orientation compared to control](../claims/mpower-decreases-performance-avoidance-orientation.md) [+W] — measured as an outcome of the instruction studied
 - [MPOWER did not significantly change mastery goal orientation](../claims/mpower-no-effect-mastery-orientation.md) [-W] — measured as an outcome of the instruction studied
+- [Mastery orientation negatively predicted support device use in the Obesity study, while self-regulation did not influence tool use](../claims/obesity-study-mastery-orientation-negative-tool-use.md) [+M] — learners who differ on it differ in outcomes
+- [The Direct Solution strategy was negatively predicted by mastery avoidance goals and positively predicted by performance avoidance goals.](../claims/direct-solution-predicted-by-mastery-and-performance-avoidance.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

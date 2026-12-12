@@ -49,3 +49,4 @@ Observational findings from the play-based intervention: after daily new-app exp
 - [Serious apps are the third most frequently used category more often among elite than general students](serious-apps-third-choice-elite.md) — related
 - [Learning gains correlate with in-app progression and motivation only under LP-based personalization conditions, most fully when choice is added](learning-progress-motivation-correlations-lp-conditions.md) — related
 - [In gamers' interview reports, sustained gaming engagement appeared closely related to controlling an optimal level of challenge: games too hard were often abandoned and games too easy lost their interest](optimal-challenge-sustains-gaming-engagement.md) — related
+- [Fantasy contextualization increased preference for the more challenging game version, while personalization and choice did not](cordova-lepper-1996-challenge-preference.md) — related

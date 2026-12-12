@@ -50,3 +50,4 @@ Executive functions were coded as a distinct outcome construct (inhibitory contr
 - [Aerobic exercise improves executive functioning, most notably inhibitory control, in typically developing children, though evidence is tentative and one week-long study found no main effect](aerobic-exercise-improves-executive-function-children.md) — related
 - [Chronic exercise significantly improves working memory, inhibitory control, and cognitive flexibility in children and adolescents](chronic-exercise-improves-executive-function-children.md) — related
 - [Executive functions, especially working memory, inhibition, and cognitive flexibility, are consistently associated with core SRL activities](executive-functions-associated-with-core-srl-activities.md) — related
+- [Metacognitive instruction improved performance on a novel self-guided learning activity (preparation for future learning)](metacognitive-instruction-preparation-future-learning.md) — related

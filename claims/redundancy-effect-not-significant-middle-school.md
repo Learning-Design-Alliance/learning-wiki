@@ -81,3 +81,5 @@ Independent-sample t-test comparing spoken-text-only versus written-plus-spoken 
 - [Video with concurrent narration and on-screen text yields higher immediate macrostructure comprehension than text alone or narration with text](video-narration-text-improves-immediate-macs-comprehension.md) — related
 - [Video with concurrent narration and on-screen text yields higher immediate microstructure comprehension than text alone or narration with text](video-narration-text-improves-immediate-mics-comprehension.md) — related
 - [Redundancy effect on comprehension: TP and TO conditions outperformed the TPO condition in a mobile learning experiment](redundancy-effect-comprehension-mobile-learning.md) — related
+- [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related
+- [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](narration-beats-on-screen-text-exp1.md) — related

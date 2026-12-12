@@ -42,7 +42,7 @@ sources:
 # Prompted Self-Explanation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 77 claims (42 for, 28 mixed, 7 against) · 46 studies (31 causal, 8 review, 3 theoretical, 2 quant-synthesis, 2 associational), `q2`–`q4` · 17 of 46 report an effect size · 74 claims rest on one study
+> **Evidence** · 85 claims (48 for, 30 mixed, 7 against) · 51 studies (34 causal, 9 review, 3 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q2`–`q4` · 18 of 51 report an effect size · 82 claims rest on one study
 
 ## Conditional relationship
 
@@ -165,6 +165,14 @@ Claims in the wiki that bear on prompted self-explanation and have not yet been 
 - [Future-self explanations gave the closest calibration, with underconfidence](../claims/future-self-explanations-calibrated-underconfidence.md) [~M]
 - [SE-Coach interventions stimulated self-explanation](../claims/se-coach-interventions-stimulate-self-explanation.md) [+M]
 - [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](../claims/prompt-elaboration-quality-large-effect-posttest.md) [+M] — attached 2026-12-06 from Klopp et al. (2020), which proposed "Provide instructional support (prompts referring to the error and avoidance strategy, plus elaborated feedback) when learning from advocatory errors or erroneous examples"; tests this page's relationship.
+- [Automatic prompting was as effective as human prompting for learning with the computer interface](../claims/automatic-prompting-equivalent-to-human-prompting.md) [~W] — attached 2026-12-12 from Hausmann et al. (2002), which proposed "Incorporate automated content-free prompting into computer learning environments to elicit typed self-explanation".
+- [Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies](../claims/prompting-increases-typed-self-explanation-and-learning.md) [+W] — attached 2026-12-12 from Hausmann et al. (2002), which proposed "Incorporate automated content-free prompting into computer learning environments to elicit typed self-explanation"; tests this page's relationship.
+- [Computer-delivered content-free prompts elicited effective self-explanations, with human and automatic prompting equally effective](../claims/computer-prompted-self-explanation-human-automatic-equivalent.md) [+W] — attached 2026-12-12 from Gholson et al. (2006), which proposed "Prompt vicarious learners to self-explain using content-free prompts during computer-based instruction"; tests this page's relationship.
+- [Pilot evaluations found that one-at-a-time SE-Coach hints rarely triggered additional self-explanations beyond the hinted item](../claims/one-at-a-time-hints-pilot-failure.md) [~W] — attached 2026-12-12 from Cristina Conati (2000), which proposed "Provide incremental support to self-explanation, giving each student the minimum intervention sufficient to trigger constructive self-explanations"; tests this page's relationship.
+- [Prompting eighth-graders to self-explain a biology text produced larger learning gains than reading the same text twice.](../claims/prompted-self-explanation-outperforms-rereading-biology.md) [+W] — attached 2026-12-12 from Chi (2000), which proposed "Prompt learners to self-explain studied material and steer their explanations toward knowledge inferences."; tests this page's relationship.
+- [Across the physics and biology studies, students who generated more self-explanations learned more.](../claims/more-self-explanations-correlate-with-better-learning.md) [+W] — attached 2026-12-12 from Chi (2000), which proposed "Prompt learners to self-explain studied material and steer their explanations toward knowledge inferences.".
+- [Prompted self-explanation produced greater learning gains than prompted talking aloud.](../claims/self-explaining-beats-talking-aloud.md) [+W] — attached 2026-12-12 from Chi (2000), which proposed "Prompt learners to self-explain studied material and steer their explanations toward knowledge inferences."; tests this page's relationship.
+- [Self-explanation and analogical comparison of worked examples each improved multiple-choice conceptual understanding beyond the traditional worked example (reading) condition in classroom physics](../claims/self-explanation-analogy-conceptual-gains-classroom-physics.md) [+W] — attached 2026-12-12 from Timothy J. Nokes (2003), which proposed "Prompt students to self-explain the relations between principles and worked-example steps before giving them expert explanations"; tests this page's relationship.
 
 ## Key Sources
 

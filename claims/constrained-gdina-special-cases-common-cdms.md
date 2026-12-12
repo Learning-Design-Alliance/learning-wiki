@@ -46,3 +46,4 @@ Analytical result reported for the G-DINA framework: with appropriate constraint
 
 ## Related Claims
 - [In its saturated form, the G-DINA model is equivalent to other general models for cognitive diagnosis based on alternative link functions](saturated-gdina-equivalent-general-cdm-models.md) — related
+- [Saturated general CDMs under identity, logit, and log links fit identically, but their additive cases cannot be used interchangeably](saturated-general-cdms-equivalent-additive-not.md) — related

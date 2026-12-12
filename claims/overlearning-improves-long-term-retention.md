@@ -50,3 +50,4 @@ Narrative review of Krueger's (1929) experiment in which an overlearning group r
 ## Related Claims
 - [Degree of overlearning showed only limited differences in skill decay in the meta-analysis, constrained by the narrow range of overlearning manipulations in primary studies](overlearning-moderator-limited-support.md) — related
 - [Greater prior experience (overlearning) is associated with less skill decay during time out of training](overlearning-reduces-skill-decay.md) — related
+- [Overlearning of associative structures reduced contextual recollection, with remember responses declining over 302 days](overlearning-declines-remember-responses-decontextualization.md) — related

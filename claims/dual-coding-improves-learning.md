@@ -189,3 +189,4 @@ Open questions: how durable the recall advantage is over long retention interval
 - [A pictorial 'images' method allows teleportation to be explained to laypeople using only the simplest mathematics](pictorial-images-method-explains-teleportation-laypeople.md) — a narrower finding that bears on this claim
 - [Open-ended responses identified four themes, with bolded words reported as helpful and pictures as distracting for both textbook types](open-ended-textbook-perception-themes.md) — related
 - [Mental imagery benefits are limited to imagery-friendly material, though for willing students and suitable materials it likely does not hurt learning](imagery-benefits-limited-to-imagery-friendly-material.md) — related
+- [Actively integrating symbolic and pictorial representations in the external environment improved learning in Experiment 2](active-integration-improves-learning-exp2.md) — related

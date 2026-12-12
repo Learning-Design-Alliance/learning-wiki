@@ -101,3 +101,5 @@ Descriptive analysis of retention-test performance as a function of number of co
 - [Effects of instructions on some measures were inconsistent across experiments, and instructed students did not recall all items to criterion](mixed-effects-across-experiments-criterion-failures.md) — related
 - [Completing more skill levels is associated with higher Checkpoint Quiz post-test accuracy, with positive coefficients for Levels 1, 2, and 4](leveling-up-associated-checkpoint-quiz-accuracy.md) — related
 - Number of correctly retrieved and acquired Word Engine items each correlated moderately with VST score gains — related
+- [Errors of commission on the first test predicted better final-test recall than errors of omission](commission-errors-better-final-recall-than-omission.md) — related
+- [The number of reflection questions a student answered correctly predicted posttest performance and recall of the examples](question-answering-quality-predicts-learning.md) — related

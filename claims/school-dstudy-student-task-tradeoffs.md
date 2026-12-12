@@ -49,3 +49,5 @@ A series of decision (D) study designs on the CAP school-level data, with one ra
 - [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — related
 - [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-source-of-error.md) — related
 - [At the school level, person-within-school x task interaction (41%) and within-school student variance (22%) dwarf between-school variance (7%)](school-level-task-sampling-error.md) — related
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — a broader claim this one bears on
+- [The level of confidence and generalizability needed depends on the assessment purpose and the breadth of the domain covered](needed-generalizability-purpose-and-domain-breadth.md) — a broader claim this one bears on

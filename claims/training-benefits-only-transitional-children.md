@@ -52,3 +52,4 @@ Theoretical argument (divergence-of-linear-response flag applied to training exp
 - [The exam benefit of the TQ assignment was significant only for low-transition reasoners, with no significant interaction between reasoning ability and treatment](tq-benefit-low-transition-reasoners.md) — related
 - [Gesture-speech mismatch distinguishes children on the threshold of learning a concept from those who are not](gesture-speech-mismatch-index-of-readiness.md) — related
 - [Gesture–speech mismatches on mathematical tasks signal readiness to learn and targeting them yields stronger gains](gesture-speech-mismatch-readiness-math-review.md) — related
+- [Bimodality, inaccessible region, hysteresis, and sudden jump were clearly observed in the Rule I to Rule II transition; divergence was not observed](catastrophe-flags-rule-i-rule-ii-transition.md) — related

@@ -75,3 +75,4 @@ The review reports, citing Jordan (1984), that small group learning improved Haw
 - [In one experiment with undergraduate business majors in asynchronous online small groups, reward interdependence raised agreement that group work was beneficial and generated better ideas](reward-interdependence-benefit-attitudes.md) — related
 - [Classroom research primarily supports the motivational perspective on cooperative learning effects](classroom-research-supports-motivational-perspective.md) — related
 - [Individualized instruction shows low effects compared to cooperative and collaborative learning](individualized-instruction-low-effects-versus-collaborative.md) — a narrower finding that bears on this claim
+- [In 25 of 28 studies, children in cooperative learning with group rewards fared significantly better than individuals](tudge-slavin-group-rewards-25-of-28.md) — a narrower finding that bears on this claim

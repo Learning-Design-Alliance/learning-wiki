@@ -53,3 +53,5 @@ This article reports, citing McNeil and Fyfe (2012), an experiment in which unde
 - [Learners learned most about those principles that were faded](learners-learn-most-about-faded-principles.md) — related
 - [Concreteness fading studies in mathematics show mixed transfer results, with some studies favoring fading and others favoring generic symbols or reversed sequences](math-concreteness-fading-mixed-transfer-results.md) — related
 - [A concreteness fading progression that becomes more idealized produced more correct transfer problems than the reverse order in Fyfe et al. (2015), per the review](fading-order-more-idealized-better-transfer.md) — related
+- [Undergraduates who learned via concreteness fading exhibited the best transfer performance across immediate, one-week, and three-week tests](concreteness-fading-best-transfer-undergraduates.md) — possibly the same claim (merge candidate)
+- [In a nonparametric analysis, the fading condition was more likely to achieve the maximum transfer score, and the concrete–generic difference was not significant at any time point](fading-max-score-logistic-regression.md) — a narrower finding that bears on this claim

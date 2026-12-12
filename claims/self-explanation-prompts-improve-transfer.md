@@ -3,6 +3,7 @@ type: claim
 title: Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time
 description: Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time
 id: self-explanation-prompts-improve-transfer
+aliases: [self-explanation-prompts-tutored-practice-transfer]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -27,7 +28,10 @@ sources:
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q3 i?` Adding self-explanation prompts to tutored problem solving produced greater explanation ability and conceptual transfer to novel problems while maintaining performance on isomorphic problems. [→ Koedinger 2012](#koedinger-2012)
+
+`q2 i?` Citing Aleven and Koedinger (2002), the article reports that self-explanation prompts added to tutored problem solving practice, without extra instructional time, produced greater explanation ability and conceptual transfer to novel problems while maintaining performance on isomorphic problems. [→ Koedinger 2012](#koedinger-2012)
 
 ## Evidence
 
@@ -41,10 +45,24 @@ The article describes the Aleven and Koedinger (2002) experiment in KLI terms: c
 
 > "They found that adding prompts for self-explanation to tutored problem solving practice (without adding extra instructional time) produced greater explanation ability and conceptual transfer to novel problems while maintaining performance on isomorphic problems."
 
+<!-- merged 2026-12-12 from self-explanation-prompts-tutored-practice-transfer: that page's entry for this study, which differed from the one above, kept verbatim.
+### Koedinger 2012
+
+Koedinger, K. R., Corbett, A. T., & Perfetti, C. (2012). The Knowledge-Learning-Instruction Framework: Bridging the Science-Practice Chasm to Enhance Robust Student Learning. Cognitive Science, 36, 757-798. https://doi.org/10.1111/j.1551-6709.2012.01245.x
+
+`q2 · i?`
+
+The article reports, citing Aleven and Koedinger (2002), an instructional variation in tutored problem solving in which self-explanation prompts "produced greater explanation ability and conceptual transfer to novel problems" while isomorphic-problem performance was maintained; KLI interprets this as engaging additional verbally mediated learning.
+
+> "They found that adding prompts for self-expla- nation to tutored problem solving practice (without adding extra instructional time) produced greater explanation ability and conceptual transfer to novel problems while main- taining performance on isomorphic problems"
+-->
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](self-explanation-prompts-geometry-tutor-robust-learning.md) — related
 - [Self-explanation effects hold on far-transfer but not near-transfer questions in a geometry classroom study](self-explanation-far-transfer-geometry-classroom.md) — related
 - [Self-explanation support did not change Answer-item performance even though the explanation condition completed only half as many problems](answer-items-no-difference-self-explanation-tutor.md) — related
@@ -56,3 +74,5 @@ The article describes the Aleven and Koedinger (2002) experiment in KLI terms: c
 - [In Experiment 1, geometry students required to explain their steps with a Cognitive Tutor improved significantly more from pretest to post-test than students in a Problem-Solving condition](self-explanation-cognitive-tutor-experiment1-gains.md) — related
 - [In Experiment 2, with time on task controlled by a 7-hour limit, the Explanation condition showed a marginally significant learning-gain advantage, concentrated on Reason and Not Enough Info items](self-explanation-cognitive-tutor-experiment2-time-controlled.md) — a narrower finding that bears on this claim
 - [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](self-explanation-improves-transfer-performance.md) — related
+- [Incorrect solutions in worked examples did not affect near transfer in either experiment](incorrect-solutions-no-near-transfer-effect.md) — reports the opposite
+- [No condition differences at posttest on problem-solving skills practiced in the tutor](no-condition-differences-practiced-skills-posttest.md) — related

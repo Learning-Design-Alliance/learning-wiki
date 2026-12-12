@@ -74,3 +74,4 @@ Three trained content specialists scored anonymized physics exam questions from 
 - [LLM-derived rubric scores show strong agreement with expert judgments in a field study of middle school students](llm-rubric-scores-agree-with-expert-judgments.md) — related
 - [Four leading LLM-based AI systems all achieve mean scores above 82% on algebra-based AP Physics free-response questions scored with official rubrics](llms-exceed-82-percent-ap-physics-frq.md) — related
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related
+- [Rater reliability varies widely with scoring rubric specificity, scale points, and administrative conditions](claim-rater-reliability-varies-with-rubrics-and-conditions.md) — related

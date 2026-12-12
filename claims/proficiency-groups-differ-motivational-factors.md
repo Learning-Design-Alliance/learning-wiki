@@ -82,3 +82,4 @@ Independent-samples t-tests comparing 67 lower-proficiency (L) and 30 higher-pro
 - [SRL interventions can be successful in improving language proficiency, language learning strategies, motivation, and self-efficacy in tertiary foreign language learning](srl-interventions-improve-fll-outcomes-tertiary.md) — related
 - [Writing self-efficacy is negatively correlated with both state and trait anxiety, but anxiety does not change over a discipline-specific writing course](wse-negatively-correlated-anxiety-stable.md) — related
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
+- [Task-oriented students value and use deeper processing study strategies more than ego-oriented students](task-orientation-deep-processing-strategies-lepper-1988.md) — related

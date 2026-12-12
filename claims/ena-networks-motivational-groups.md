@@ -88,3 +88,4 @@ Mann-Whitney U tests on ENA centroid coordinates found no significant group diff
 - [Self-directed learning in postgraduate PBL develops along a trajectory from initially triggered motivation to sustained reinforcement through reflection](pbl-self-directed-learning-trajectory.md) — related
 - [Dashboard use shifts learner-GenAI dialogue toward reflective, evaluative questioning rather than transactional information-seeking](srl-lad-shifts-dialogue-reflective-evaluative.md) — related
 - [Social comparison feedback shifted group-regulated focus toward task-related codes in online asynchronous collaboration](scf-enhances-group-task-regulation-focus.md) — related
+- [Intrinsically motivated students use more efficient and more logical strategies than extrinsically motivated students on complex tasks](intrinsically-motivated-students-more-logical-strategies.md) — related

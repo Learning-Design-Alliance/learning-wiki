@@ -51,3 +51,4 @@ First of two experiments by Leahy and Sweller (2011), replicating the reverse mo
 - [The transient information effect states that learning from transient presentations leads to inferior learning compared to permanent presentations](transient-information-effect-definition.md) — a broader claim this one bears on
 - [The modality effect may disappear or reverse for lengthy, complex spoken text](modality-effect-reversal-complex-spoken-text.md) — possibly the same claim (merge candidate)
 - Early research on audio-visual materials in teacher training was repeated in 1958 and 1968, providing a 30-year view — related
+- [The modality effect is an exception among cognitive load effects: it is not caused by alterations in element interactivity](modality-effect-not-element-interactivity.md) — related

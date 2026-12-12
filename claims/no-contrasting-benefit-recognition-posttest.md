@@ -48,3 +48,4 @@ Experiment 1 recognition posttest mixed-effects regression found main effects of
 - [Contrasting orthographically similar words makes incorrect recall answers more target-like (more specific representations)](contrasting-increases-error-specificity-orthographic.md) — related
 - [Contrasting orthographically similar L2 words during multiple-choice learning improves their subsequent recall in the productive direction](contrasting-orthographically-similar-l2-words-improves-recall.md) — related
 - [Contrasting cases without explicit guidance on their use showed no significant effect on conceptual understanding or solution-attempt quality](unguided-contrasting-cases-no-learning-effect.md) — related
+- [Drawing with or without support produced no significant effects on the multiple-choice recognition posttest](no-drawing-effect-recognition-posttest.md) — related

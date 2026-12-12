@@ -71,3 +71,4 @@ Longitudinal structural equation modeling with 1,685 sixth-grade students in the
 - [Parental involvement declines as students move from eighth to tenth grade in Chicago and nationally](parental-involvement-declines-high-school-transition.md) — related
 - [No significant interaction between the quality and quantity of parental homework involvement on achievement](no-quality-quantity-interaction-homework-involvement.md) — related
 - [Parental homework help perceived as supportive positively predicts reading achievement and German grades after controls](supportive-homework-help-positive-prediction.md) — related
+- [Perceived homework conflict and parental interference are negatively related to students' educational outcomes](homework-conflict-interference-negative-outcomes.md) — related

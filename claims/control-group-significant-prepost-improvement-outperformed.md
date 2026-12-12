@@ -52,3 +52,4 @@ Matched t test on the control group's pretest and posttest vocabulary scores (me
 - The suggestopedia-based storytelling teaching model produced a larger pretest-to-posttest gain in storytelling skill than conventional teaching in the effectiveness test — related
 - [MAPLE-CR produced greater pretest-to-posttest score gains than case-matched self-study, while the control group also improved significantly](maple-cr-greater-gain-control-also-improved.md) — related
 - [Both the experimental and control groups improved significantly from pretest to posttest on the study's second vocabulary measure, and the experimental group scored significantly higher at posttest](multimodal-vocabulary-posttest-advantage-thai-primary.md) — a broader claim this one bears on
+- [Strong treatment-by-prepost interaction in the predicted direction on overall Rational Number Test scores](moss-case-treatment-prepost-interaction-rational-number-test.md) — related

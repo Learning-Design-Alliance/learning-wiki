@@ -50,3 +50,4 @@ The review reports a series of studies by Sommet and Elliot (2017) linking achie
 ## Related Claims
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [For effective self-regulators, mastery goals have a large positive and performance-avoidance goals a small negative effect on metacognition](mastery-goals-large-positive-avoidance-negative-metacognition.md) — related
+- [Mastery orientation negatively predicted support device use in the Obesity study, while self-regulation did not influence tool use](obesity-study-mastery-orientation-negative-tool-use.md) — related

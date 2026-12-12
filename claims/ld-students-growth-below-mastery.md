@@ -48,3 +48,4 @@ Descriptive comparison of LD subgroup means (n too low for reliable statistical 
 - [Spelling Mastery has potentially positive effects on writing for students with learning disabilities, based on two RCTs with a small extent of evidence](spelling-mastery-potentially-positive-writing-ld.md) — related
 - [Mastery learning is feasible for USG-PVC training without extra time, and overtraining beyond mastery criteria does not improve performance](mastery-learning-feasible-usg-pvc-no-extra-time.md) — related
 - [The modified problem-solving intervention group improved at a significantly higher rate than the comparison group during the first phase of the school year (d = .43)](modified-intervention-first-phase-significant-growth.md) — related
+- [In a 10-day classroom mastery experiment, achievement reached mastery levels but learning-time trends did not decrease as mastery theory predicts](study1-achievement-mastery-without-time-variability-reduction.md) — related

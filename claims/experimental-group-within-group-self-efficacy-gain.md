@@ -69,3 +69,4 @@ Single-factor repeated-measures ANOVA for the 32 experimental-group students; me
 - [Experimental science teachers showed significantly greater self-efficacy gains than control science teachers across all test comparisons](trails-science-experimental-vs-control-self-efficacy-differences.md) — related
 - [PACE physical activity levels rose descriptively in both groups, significantly only in the control group for punctual activity, with no between-group differences](pace-physical-activity-control-significant-experimental-null.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
+- [Metacognitive instruction raised adolescents' task value and self-efficacy for science](metacognitive-instruction-task-value-self-efficacy.md) — related

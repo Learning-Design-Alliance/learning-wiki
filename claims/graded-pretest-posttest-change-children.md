@@ -46,4 +46,4 @@ Analysis of individual children's pretest and posttest score transitions in Jans
 
 
 ## Related Claims
--
+- [In Experiment 1's pretest, 43% of children matched Rule I exactly and 13% matched Rule II exactly](experiment1-pretest-rule-distribution.md) — related

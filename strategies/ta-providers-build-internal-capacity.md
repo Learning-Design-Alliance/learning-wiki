@@ -48,6 +48,7 @@ This strategy directs external providers and districts to design partnerships so
 - [Provide schools with resources, technical assistance, and well-validated measurement tools to support SEL](state-support-and-technical-assistance-for-sel.md)
 - [Design curriculum with decreasing levels of support across semesters to foster transfer](decreasing-support-across-semesters-strategy.md)
 - [Provide an ongoing remote image-uploading gateway so experts can continue supporting trained non-cardiologists after formal training ends](remote-image-uploading-gateway-support.md)
+- [School-researcher partnerships enabling well-controlled in vivo experiments in real courses](school-researcher-partnerships-in-vivo-experiments.md)
 
 ## Examples
 -

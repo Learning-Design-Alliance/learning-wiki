@@ -47,6 +47,7 @@ As a planned future development, students display their final course project in 
 - [Structure poster presentations around the claim-evidence-reasoning formulation to build communication skills](claim-evidence-reasoning-poster-presentations.md)
 - [Racial Equity in PBL - Create Beautiful Spaces](racial_equity_in_pbl_-_create_beautiful_spaces.md)
 - [Have CURE students disseminate their findings through conference poster presentations](cure-conference-poster-dissemination.md)
+- [Organize a teaching activities exchange as a symposium-style session at regional psychology conventions, open across topic areas](regional-convention-teaching-activities-exchange.md)
 
 ## Examples
 -

@@ -53,6 +53,7 @@ The article recommends that educators prompt self-explanation of content known t
 
 - [Clear Structure](../principles/clear-structure.md)
 - [Consider alternatives to self-explanation — instructional explanations, sequenced problem solving, retrieval practice — given its time demands](weigh-alternatives-to-self-explanation-time-demands.md)
+- [Prompt students to self-explain while studying worked examples in authentic classroom settings](hausmann-vanlehn-prompt-self-explanation-examples.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ ANCOVA on conceptual understanding in the randomized 2×2 experiment (N = 181). 
 - Most students did not fully understand staging and grading until the attendance-phase case discussions, and 79.6% invested more than one day of self-study — related
 - [The I-PS group did not outperform a no-instruction baseline, and its gains appeared only after Phase 2](i-ps-no-better-than-no-instruction-baseline.md) — related
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](solve-before-instruct-better-conceptual-knowledge.md) — reports the opposite
+- [Order of instruction (before vs. after problem-solving) did not affect knowledge outcomes and did not interact with instruction type](instruction-order-no-effect-math-equivalence-second-grade.md) — related

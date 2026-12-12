@@ -66,3 +66,4 @@ Exploratory mixed-effects analysis of log-data practice opportunities in the cro
 ## Related Claims
 - [The redesigned condition completed more backward circle and square area items while the control completed more forward items, a significant condition-by-item-type interaction](condition-item-type-practice-interaction.md) — a narrower finding that bears on this claim
 - [Students using the Redesigned Tutor mastered more total knowledge (more skills) but not more average mastery per skill than Original Tutor students](redesigned-tutor-total-knowledge-mastery.md) — related
+- [LFA analysis of 1997 Cognitive Tutor log data identified over-practiced easy KCs and under-practiced difficult KCs](lfa-identified-over-and-under-practiced-kcs.md) — related

@@ -54,3 +54,4 @@ Main nap experiment: 12 participants learned 50 object-location associations wit
 - [In awake participants, the same sound cues presented after learning did not reliably influence recall accuracy](awake-sound-cues-no-reliable-recall-effect.md) — related
 - [Nap onset time was not associated with overall post-nap spatial recall accuracy or with the size of the cued-object memory advantage](nap-onset-time-unrelated-spatial-recall.md) — related
 - [Participants were unaware of which sounds were presented during their sleep, performing near chance in a forced recognition test](participants-unaware-sleep-sound-cues.md) — related
+- [Environmental sounds did not help students cue the recall of narration idea units in Experiment 1](sounds-no-cued-recall-benefit.md) — reports the opposite

@@ -77,3 +77,4 @@ Chi-squared difference test comparing the constrained equal-paths model to the s
 - [Prior motivation weakly but significantly predicts subsequent academic achievement in primary and secondary students (pooled standardised beta b = 0.096)](motivation-predicts-subsequent-achievement-pooled.md) — related
 - [Qualitative synthesis of all 47 studies corroborates the meta-analytic reciprocity, with achievement-to-motivation the stronger pathway](qualitative-review-corroborates-reciprocity.md) — related
 - [Academic self-efficacy has the strongest positive meta-analytic effect on high school students' academic achievement](academic-self-efficacy-strongest-predictor-high-school-achievement.md) — related
+- [Procedural knowledge longitudinally predicts later conceptual knowledge in mathematics as much as vice versa](procedural-predicts-conceptual-longitudinally-math.md) — a narrower finding that bears on this claim

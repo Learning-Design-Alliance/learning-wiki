@@ -9,6 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-12
 sources:
   - id: emily-grass-2024
     resource: "https://doi.org/10.1186/s12909-024-06481-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants' confidence in addressing microaggressions, measured on a 5-point Likert scale, rose significantly from pre- to post-intervention. [→ Emily Grass 2024](#emily-grass-2024)

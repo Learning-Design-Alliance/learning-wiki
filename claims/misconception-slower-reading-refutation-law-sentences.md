@@ -50,3 +50,4 @@ Reading-time experiment (Experiment 2) with 69 undergraduates (9 excluded), 30 p
 - [Readers with misconceptions recall less textual information than readers without misconceptions, regardless of text structure](misconceptions-reduce-recall-regardless-of-structure.md) — related
 - [The frequency of associations produced during think-aloud reading predicts sentence reading times during silent reading](associations-predict-reading-times.md) — related
 - [Readers with misconceptions generate more incorrect and fewer correct knowledge-based inferences than readers without misconceptions, in both text structures](misconceptions-inference-content-during-reading.md) — related
+- [Eyetracking pilot: argument-condition readers showed a second reading phase and spent more total time on inference-relevant sentences](eyetracking-argument-selective-rereading.md) — related

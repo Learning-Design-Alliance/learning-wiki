@@ -106,3 +106,4 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 - [Undergraduate students receiving an SRL strategies intervention achieve greater academic performance than control students](srl-intervention-greater-academic-performance.md) — related
 - [The increase in self-regulation after online learning is not statistically significant](online-learning-self-regulation-non-significant-increase.md) — related
 - [SRL competency improved more in the textbook group than in the AR group after a four-week SRL-based anatomy intervention](srl-competency-textbook-beats-ar-pilot-rct.md) — related
+- [Metacognitive instruction improved performance on a novel self-guided learning activity (preparation for future learning)](metacognitive-instruction-preparation-future-learning.md) — related

@@ -50,3 +50,4 @@ Experiment with N = 62 learners studying probability theory from multi-represent
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [The assisting self-explanation prompt effect: assisting prompts elicit high-quality self-explanations and deep understanding](assisting-self-explanation-prompt-effect.md) — related
 - [Generated self-explanations mediate the immediate posttest advantage of open-book over closed-book prompts](self-explanations-mediate-open-book-immediate-advantage.md) — related
+- [Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies](prompting-increases-typed-self-explanation-and-learning.md) — related

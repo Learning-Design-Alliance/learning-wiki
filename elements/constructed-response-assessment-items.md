@@ -149,6 +149,7 @@ The central disadvantage of extended-response items is unreliable scoring: diffe
 - [Use open-ended self-assessment with graded recall to drive content prioritization](../strategies/open-ended-self-assessment-drives-prioritization.md)
 - [Use automated assessment across MCQs, short free-text answers, and essay marking to increase feedback during learning](../strategies/automated-assessment-three-approaches-strategy.md)
 - [Use appropriately prompted LLMs to assess students' written explanations at scale in large-enrollment courses](../strategies/llm-written-explanation-assessment-at-scale-strategy.md)
+- [Use multiple prompts across several writing types in accountability writing assessments](../strategies/strategy-multiple-prompts-writing-types-accountability.md)
 
 ## Key Sources
 - Linn, R. L., & Miller, M. D. (2005). *Measurement and assessment in teaching* (9th ed.). Pearson.

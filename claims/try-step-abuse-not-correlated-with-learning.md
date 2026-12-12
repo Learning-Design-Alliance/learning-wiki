@@ -73,3 +73,4 @@ Descriptive comparison within the Angles-unit log data, where fast attempts are 
 - [Help Abuse and Miscellaneous Bugs correlate negatively with learning, whereas Try-Step Abuse and Help Avoidance do not](help-abuse-misc-bugs-correlate-learning.md) — a broader claim this one bears on
 - [Mean solution time almost perfectly predicts item-level Suddenness and Certainty, and fast performance signals easy items while deliberation signals hard ones](solution-time-predicts-insight-like-ratings.md) — related
 - [Correct RAPM solutions yield higher Suddenness and Certainty and lower Intuition than incorrect solutions, with a Certainty-by-difficulty interaction](correctness-effects-rapm-ratings.md) — related
+- [Five help-seeking strategies were identified in an intelligent tutoring system: Little Help, Click Through Help, Direct Solution, Step By Step, and Quick Solution.](five-help-seeking-strategies-functional-programming-tutor.md) — related

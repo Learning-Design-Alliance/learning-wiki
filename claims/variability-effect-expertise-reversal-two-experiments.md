@@ -56,3 +56,4 @@ Two experiments investigating variability in instructional task features combine
 - [Students with lower cognitive abilities and prior knowledge are less capable of self-regulating their learning and require more instructional support, known as the expertise-reversal effect](expertise-reversal-effect-self-regulation-support.md) — related
 - [The expertise reversal effect: a significant knowledge-by-instructional-format disordinal interaction detected using the rapid test](expertise-reversal-interaction-rapid-test.md) — related
 - [The expertise reversal effect is a strong overall interaction effect (d = 0.971)](expertise-reversal-strong-interaction-effect.md) — related
+- [Solving source problems produced more learning than studying source examples in the scaffolded environment (Experiment 2)](experiment2-solving-sources-beats-studying-examples.md) — related

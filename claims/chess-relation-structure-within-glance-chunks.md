@@ -86,3 +86,4 @@ Within-glance probability patterns were similar for subjects of very different s
 ## Related Claims
 - [Chess masters' advantage lies in rapidly encoding board structure and chunks, not in superior general memory or deeper search](chess-masters-encode-chunks-not-deeper-search.md) — related
 - [Long pauses between successively placed pieces mark perceptual chunk boundaries in both tasks](two-second-pause-marks-chunk-boundary.md) — related
+- [Pauses in the Memory task and glances in the Perception task converge on the same underlying perceptual structures](memory-perception-task-convergence-chunks.md) — a broader claim this one bears on

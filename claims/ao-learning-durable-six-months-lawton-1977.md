@@ -66,3 +66,4 @@ Far-distant transfer test replicating the "Quantification of Classes" counters t
 ## Related Claims
 - [Children taught advance organizer lessons perform significantly better than controls on hierarchical classification and quantification-of-inclusion posttests](ao-facilitates-classification-posttest-lawton-1977.md) — related
 - [High-order subject-matter and process concepts taught in the first advance organizer lesson generalized to meaningfully related materials in phase 2](ao-generalization-related-materials-lawton-1977.md) — related
+- [Advance organizers facilitated retention of unfamiliar but meaningful verbal material in college students](advance-organizers-retention-college-students.md) — related

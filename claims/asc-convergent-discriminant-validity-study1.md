@@ -88,3 +88,4 @@ Among the ASC factor intercorrelations in Study 1, "the correlation between math
 - [Math and German self-concepts correlate moderately to strongly in early elementary school, indicating undifferentiated ability self-concepts](undifferentiated-self-concepts-early-elementary.md) — reports the opposite
 - [Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects](moller-2020-dimensional-comparisons-path-coefficients.md) — related
 - [Self-concept relations align with a verbal–mathematical continuum ordering the sciences from physics (most mathematical) to chemistry to biology (most verbal)](verbal-mathematical-continuum-science-order.md) — related
+- [Academic self-concept factors are weakly intercorrelated despite substantially correlated achievements across domains (Study 1)](asc-uncorrelated-achievements-correlated-study1.md) — related

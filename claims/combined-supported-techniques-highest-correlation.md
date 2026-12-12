@@ -46,3 +46,4 @@ In the same correlational analysis of the techniques survey against average grad
 
 ## Related Claims
 - [Research-supported study techniques (high elaboration, retrieval practice, focusing) correlate positively with secondary school grades, while spacing and low elaboration do not](supported-techniques-correlate-grades-secondary.md) — related
+- [Synthesis of nine principle lists yields 30 independent instructional techniques, and combining techniques, dosage, and timing yields a space of about 205 trillion options](instructional-design-space-205-trillion-options.md) — related

@@ -47,3 +47,4 @@ Linear mixed models with random intercepts for student and topic predicted share
 ## Related Claims
 - [Students tested immediately after learning a topic score higher than students tested on the same items after a delay](delayed-midterm-items-lower-scores.md) — reports the opposite
 - [In a course with frequent assessment, cumulative versus non-cumulative midterm format has no effect on final exam performance in introductory biology](cumulative-midterms-no-final-exam-effect-frequent-testing.md) — related
+- [Topic order in introductory psychology made no significant difference in achievement on the same 150-item cumulative multiple-choice examination](topic-order-no-final-exam-difference-intro-psych.md) — related

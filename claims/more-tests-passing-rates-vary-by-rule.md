@@ -50,3 +50,5 @@ Simulation study for Research Question 1 applied simple and compound decision ru
 - [Under conjunctive logic, the reliability of a high-stakes decision is that of the least reliable measure](conjunctive-reliability-weakest-measure.md) — related
 - [Measurement error can compound under conjunctive rules, so more information does not always increase decision accuracy](measurement-error-compounds-conjunctive-rules.md) — related
 - [Allowing multiple attempts to pass raises passing rates but misclassifies more true non-masters as masters](retest-opportunities-accuracy-tradeoff.md) — related
+- [Total-score reliability and rater consistency were higher than trait-score values, favoring the compensatory strategy over conjunctive trait decisions](compensatory-total-score-reliability-advantage.md) — related
+- [The conjunctive strategy produced higher fail rates and lower decision agreement than either compensatory strategy](conjunctive-strategy-higher-fail-rates.md) — related

@@ -49,3 +49,4 @@ Log-based analysis of manipulations in the simulations; due to technical reasons
 - [Learning with tree diagrams increased experienced cognitive load across intrinsic, extraneous, germane, and overall measures](tree-diagrams-increase-cognitive-load.md) — related
 - [Adding equations to tree diagrams reduced cognitive load but did not improve learning outcomes](adding-equations-to-diagrams-reduced-load-not-outcomes.md) — related
 - [The Text + Arithmetic format specifically improved procedural knowledge (executing action sequences to solve problems)](text-arithmetic-improved-procedural-knowledge.md) — related
+- [Tutor log data show no condition differences in answer or reason entry times, arguing against extraneous cognitive load as the main explanation for diagram interaction benefits](tutor-log-no-extraneous-load-time-differences.md) — related

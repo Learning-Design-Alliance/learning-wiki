@@ -48,3 +48,4 @@ The article reports, citing early inter-rater reliability studies of K-12 teache
 - [Human inter-rater reliability with a single rubric exceeded the ±5-point equivalence margin used for rubric-source comparisons](human-inter-rater-disagreement-exceeds-margin.md) — related
 - [LLM-generated 7C collaboration assessment scores fall within the range of human expert variability across ten discussions](llm-7c-scores-within-expert-variability.md) — related
 - [Human inter-rater agreement for FRISCO essay scoring was reliable, with mean kappa 0.78–0.84 and percentage of agreement above 75% in all six dimensions](frisco-rater-agreement-reliable.md) — related
+- [Rater reliability varies widely with scoring rubric specificity, scale points, and administrative conditions](claim-rater-reliability-varies-with-rubrics-and-conditions.md) — related

@@ -54,3 +54,4 @@ Results section, RQ2: empirical Bayes estimates and variance components from the
 - [Summer learning loss is common but not inevitable among K-12 students](summer-slide-common-but-not-inevitable.md) — a broader claim this one bears on
 - [The reality of summer learning loss is more complex than the long-standing gap-widening account](summer-loss-more-complex-than-gap-account.md) — related
 - [On average, students lose between 17% and 28% of their school-year ELA gains and between 25% and 34% of their school-year math gains during the following summer](mean-summer-losses-17-28-percent-ela-25-34-percent-math.md) — related
+- [Across four years of school arithmetic mastery learning, the slowest 25 percent of students took increasingly longer relative to the fastest 25 percent](study2-slow-fast-time-ratio-increased.md) — related

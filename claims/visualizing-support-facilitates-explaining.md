@@ -103,3 +103,11 @@ Narrative review attributing this to Fiorella and Kuhlmann (2020): college stude
 - [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [In Study 1, self-explanation alone did not improve critical reading comprehension relative to reading-only control](self-explanation-alone-no-comprehension-gain.md) — related
 - [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related
+- [Self-explanations were negatively correlated with transfer when learning with molecular-level diagrams](diagram-condition-self-explanations-negatively-correlated-with-transfer.md) — related
+- [Diagram interaction improves posttest transfer on diagram application items, especially when diagram application explanations were not practiced](diagram-interaction-posttest-diagram-application-transfer.md) — a narrower finding that bears on this claim
+- [Adding diagrams to text improved students' mental models of the heart and circulatory system](diagrams-with-text-improved-mental-models.md) — related
+- [Conjoining text and diagram particularly facilitated comprehension of pulley-system kinematics](text-diagram-conjunction-facilitates-kinematics.md) — related
+- [Adding diagram application explanations to practice showed no additive learning benefits over diagram interaction alone](diagram-application-explanations-no-additive-benefit.md) — related
+- [Diagram condition did not affect scores on inference questions in Experiment 1](no-diagram-effect-inference-questions-exp1.md) — related
+- [Simplified diagrams best supported factual learning: simplified-diagram learners outperformed detailed-diagram and text-only learners on general knowledge and memory](simplified-diagrams-best-factual-learning.md) — a narrower finding that bears on this claim
+- [Textbook-style molecular-level diagrams failed to enhance equilibrium learning beyond text-only instruction](textbook-molecular-diagrams-failed-to-enhance-equilibrium-learning.md) — related

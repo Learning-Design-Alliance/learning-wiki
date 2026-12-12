@@ -53,3 +53,4 @@ Multiple regression analyses on the 42-pupil QUADRATIC log data (§3.1). The mod
 - [A combination of specific mathematical cognition measures predicts subsequent mathematics achievement better than prior mathematics achievement scores alone](cognition-measures-beat-prior-achievement.md) — related
 - [Frequency of meta-cognitive bugs strongly predicts lower post-test scores (partial r = -0.65), but the relation is correlational](bug-rate-correlates-with-learning-partial-r-065.md) — a narrower finding that bears on this claim
 - [Home tutoring matched to the individual learner eliminated the aptitude-achievement relationship in one algebra course](home-tutoring-zero-aptitude-achievement-link.md) — related
+- [Instructional effectiveness is contingent on student population, prior achievement, and content, so techniques are not universally effective](instructional-effectiveness-contingent-population-content.md) — related

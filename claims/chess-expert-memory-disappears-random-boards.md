@@ -71,3 +71,7 @@ The same memory paradigm repeated with a random board. The article concludes the
 - [First-trial recall on nine new positions taken from master games replicated de Groot's skill ordering](puzzle-positions-replicate-de-groot-recall.md) — a narrower finding that bears on this claim
 - [On random unstructured positions, memory performance showed no relation to playing strength](random-positions-eliminate-chess-skill-recall-advantage.md) — a narrower finding that bears on this claim
 - [Skilled activity stores relevant information in LTM incidentally: chess players recall positions after move selection as well as when warned of a memory test](incidental-ltm-storage-during-skilled-activity.md) — related
+- [Chess players recall more pieces from coherent middle-game positions as skill increases, while recall of randomized positions is uniformly poor](chess-skill-recall-coherent-positions-gradient.md) — related
+- [EPAM simulation with about 1,000 patterns recalls chess positions about as well as the Class A player but significantly poorer than the Master](epam-simulation-matches-human-chunk-recall.md) — related
+- [Chess masters show a small recall advantage over novices even for random positions when studies are pooled](chess-random-positions-masters-slight-advantage.md) — reports the opposite
+- [Letter-diagram stimuli, but not response mode, sharply disrupt chess position recall initially, and the effect washes out with practice](letter-diagrams-disrupt-chess-perception-initially.md) — related

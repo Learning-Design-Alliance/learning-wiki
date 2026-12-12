@@ -42,7 +42,8 @@ The article recommends a rectifier demonstration as an application experiment: "
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](../claims/manipulatives-require-connection-to-concept.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Visually segregate and name components via labeling, highlighting, or concretizing](labeling-highlighting-concretizing-component-segregation.md)
 
 ## Examples
 -

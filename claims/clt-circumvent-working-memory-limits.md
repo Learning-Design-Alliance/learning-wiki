@@ -56,3 +56,4 @@ Theoretical statement in the editorial's abstract, presented as the theory's acc
 - [The modality effect may disappear or reverse for lengthy, complex spoken text](modality-effect-reversal-complex-spoken-text.md) — related
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — related
 - [83% of schema-trained students reported independently using the schematic coding strategy at post-test](83-percent-schematic-coding-self-report.md) — related
+- [The modality effect is an exception among cognitive load effects: it is not caused by alterations in element interactivity](modality-effect-not-element-interactivity.md) — a narrower finding that bears on this claim

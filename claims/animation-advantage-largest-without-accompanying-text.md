@@ -62,3 +62,4 @@ Moderator analysis within the random-effects meta-analysis of animated vs. stati
 - [Popular YouTube instructional videos share fast pace, text highlights, static images, animations, and high-definition production (as reported by the review)](popular-instructional-video-characteristics.md) — related
 - [NEA-funded evaluation finds presenting astronomy via animation highly attractive to audiences, but specific science learning benefits from an additional scientific presentation alongside the screening](astro-animation-screening-attractive-science-learning-needs-support.md) — related
 - [Screening animations alone may raise scientific awareness, but additional context is essential for science learning](animation-alone-insufficient-context-needed.md) — related
+- [Animation without concurrent narration was no more effective than no instruction for meaningful learning](animation-alone-no-better-than-no-instruction.md) — related

@@ -50,3 +50,4 @@ Phase 2 sequential-transfer test: new farming communities replaced phase 1 conte
 - [Adding a subsequent factual lesson to the advance organizer lesson did not further enhance concept learning](extra-subsequent-lesson-no-added-gain-lawton-1977.md) — related
 - [Phase 2 cross-classification performance was lower than phase 1 additive-classification posttest performance within the experimental groups](no-transfer-cross-classification-task-complexity-lawton-1977.md) — related
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — a broader claim this one bears on
+- [Advance organizers facilitated retention of unfamiliar but meaningful verbal material in college students](advance-organizers-retention-college-students.md) — related

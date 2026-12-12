@@ -66,3 +66,4 @@ Same propensity score weighted regression analysis of the Tulsa cohort's high sc
 ## Related Claims
 - [Subgroup analyses by race/ethnicity showed some differences in the pattern of pre-K and Head Start associations, favoring students of color](tulsa-ece-subgroup-race-ethnicity-differences.md) — related
 - [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — a broader claim this one bears on
+- [CAP Head Start attendance showed essentially no significant high school outcomes, with only marginally better attendance](tulsa-head-start-high-school-null-outcomes.md) — related

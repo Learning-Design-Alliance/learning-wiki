@@ -50,3 +50,4 @@ ANOVA on drawing quality across the three drawing conditions, F(2,114) = 31.26, 
 - [Drawing conditions that were compared to control outperformed the read-only control condition on transfer performance](drawing-outperforms-control-transfer.md) — related
 - [Drawing provided no benefit for lower-order recognition knowledge, and the local support condition scored significantly lower than control](drawing-no-recognition-benefit-local-worse.md) — related
 - [Instructional drawing support does not significantly improve students' comprehension or transfer compared with unsupported drawing overall](drawing-support-no-overall-effect.md) — related
+- [Prompted illustration comparison participants constructed more accurate drawings than draw-only or unprompted comparison participants](pic-most-accurate-drawings.md) — related

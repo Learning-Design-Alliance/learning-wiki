@@ -72,3 +72,4 @@ Learning-strategy level results from the same laboratory study: guided-invention
 - [The inventing group showed more metacognitive regulation during future learning, contrary to hypothesis, without benefiting transfer](inventing-group-more-metacognitive-regulation.md) — related
 - [Worked-example preparation leads to more application of canonical criteria during future learning, which mediates higher transfer](canonical-criteria-application-mediates-transfer-advantage.md) — related
 - [Third-grade students' criteria for a good measurement shifted from socially defined (class vote) to sociomathematically defined (mathematical accuracy) after the heel-to-toe convention failed](step-size-norm-social-to-sociomathematical-shift.md) — related
+- [Metacognitive instruction improved performance on a novel self-guided learning activity (preparation for future learning)](metacognitive-instruction-preparation-future-learning.md) — related

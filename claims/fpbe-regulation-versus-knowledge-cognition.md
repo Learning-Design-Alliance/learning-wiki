@@ -68,3 +68,4 @@ Independent-samples t test on declarative knowledge at post-test (Table 6); the 
 - [A larger share of FPBE students reached a high post-test metacognition level (83.6%) than control students (46.1%)](fpbe-high-metacognition-proportion.md) — related
 - [Nursing students taught via FPBE scored significantly higher on overall post-test metacognition than students taught by conventional instruction](fpbe-higher-posttest-metacognition.md) — related
 - [FPBE students scored significantly higher on all five regulation-of-cognition aspects at post-test, with the largest gap in information management strategies](fpbe-regulation-subdomains-higher.md) — related
+- [Metacognitive instruction increased students' declarative knowledge of the taught metacognitive skills](metacognitive-instruction-declarative-knowledge-gains.md) — related

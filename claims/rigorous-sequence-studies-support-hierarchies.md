@@ -84,3 +84,5 @@ Resnick, Siegel, and Kresh (1970) taught double-classification skills to two gro
 
 ## Related Claims
 - [Correlations among T2 variables support the hypothesized ability-motivation-behavior sequence, with SDL ability positively correlated with autonomous motivation and motivation with physical activity.](t2-correlations-support-ability-motivation-behavior-sequence.md) — related
+- [The EGL group reached criterion on all three set relations on criterion test Form D after direct instruction on only \"equivalence\" and \"greater than\"](egl-sequence-criterion-all-three-relations.md) — a narrower finding that bears on this claim
+- [Preschoolers have the capacity to acquire the set relations \"equivalence,\" \"greater than,\" and \"less than\" for the numbers three, four, five, and six](preschoolers-capacity-three-set-relations.md) — related

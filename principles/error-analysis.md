@@ -26,7 +26,7 @@ sources:
 # Error Analysis
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (17 for, 7 mixed, 1 against) · 29 studies (14 causal, 5 theoretical, 4 quant-synthesis, 3 review, 2 associational, 1 qualitative), `q1`–`q4` · 7 of 29 report an effect size · 19 claims rest on one study
+> **Evidence** · 26 claims (18 for, 7 mixed, 1 against) · 30 studies (15 causal, 5 theoretical, 4 quant-synthesis, 3 review, 2 associational, 1 qualitative), `q1`–`q4` · 8 of 30 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -121,6 +121,7 @@ The earlier page also cited the erroneous-examples claim `[-M]` for novice overl
 - [Written self-diagnosis interventions reduce the gap between low and high prior-knowledge students on a subsequent transfer problem](../claims/self-diagnosis-reduces-prior-knowledge-gap.md) [+W] — attached 2026-11-18 from Mason et al. (2012), which proposed "Reward students for written self-diagnoses of their quiz mistakes so that problem solving becomes a learning opportunity"; tests this page's relationship.
 - [Introductory physics students given a diagnosis rubric and solution outline during in-class self-diagnosis performed significantly better on a subsequent isomorphic midterm problem than a control group](../claims/rubric-outline-self-diagnosis-better-midterm-physics.md) [+W] — attached 2026-11-18 from E. Yerushalmi et al. (2008), which proposed "Teach students how to diagnose their own mistakes, since struggling with minimal support during in-class self-diagnosis can trigger additional out-of-class self-diagnosis"; tests this page's relationship.
 - [Error analysis-based learning produced a statistically significant improvement in seventh-grade students' proportional reasoning post-test scores, with a large effect](../claims/error-analysis-proportional-reasoning-gain.md) [+M] — attached 2026-12-10 from Khasawneh AA et al. (2022), which proposed "Proportion unit rebuilt around activities combining correct solutions and erroneous examples"; tests this page's relationship.
+- [Highlighting the specific error enhanced near transfer for low-prior-knowledge learners but not for high-prior-knowledge learners, and did not foster far transfer](../claims/error-highlighting-helps-low-prior-knowledge-near-transfer.md) [+M] — attached 2026-12-12 from Große et al. (2007), which proposed "Highlight the specific error in incorrect worked examples for learners with low prior knowledge".
 
 ## Objective and learner-valued goal
 
@@ -161,6 +162,7 @@ Correct procedures, conceptual understanding, recall of a correction and comfort
 - [After instruction, have students practice designing deliberately invalid experiments, explain and correct their own errors, and optionally exchange designs with peers for spot-explain-fix discussion](../strategies/practice-designing-deliberately-invalid-experiments-strategy.md)
 - [Use VSA error analysis to derive learning points for clinical teachers, such as teaching judicious, step-wise use of investigations](../strategies/vsa-error-analysis-learning-points-strategy.md)
 - [Design multiple-choice self-training questions with at least six answers, distractor groups based on common mistakes, and negative points for wrong answers](../strategies/sst-question-design-six-answers-negative-points.md)
+- [Prompt learners to identify the error, explain it, correct the solution, and reformulate the problem](../strategies/error-identification-correction-reformulation-prompts.md)
 
 ## Key Sources
 - Metcalfe, J. (2017). Learning from errors. *Annual Review of Psychology, 68*, 465–489. [https://doi.org/10.1146/annurev-psych-010416-044022](https://doi.org/10.1146/annurev-psych-010416-044022)

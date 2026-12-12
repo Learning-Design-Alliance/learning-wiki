@@ -47,3 +47,4 @@ Logistic regression of dichotomized MALADAP frequencies over 10 Day 3 problems s
 ## Related Claims
 - [Adaptive help seeking contributes to problem-solving performance over and above math achievement, but only among third graders given learning goals](adaptive-help-seeking-performance-third-graders-learning-goals.md) — related
 - [Adaptive help seeking is a self-regulatory behavioral strategy, distinct from dependent help seeking](adaptive-versus-dependent-help-seeking.md) — a broader claim this one bears on
+- [Dependent help-seeking was rare among the sixth graders, with almost 90% rated below 2 by their teachers](dependent-help-seeking-rare-in-middle-school.md) — related

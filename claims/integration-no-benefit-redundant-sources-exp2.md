@@ -55,3 +55,5 @@ A 2 (Groups) x 2 (Test Periods) ANOVA on written lighting test scores of 28 firs
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
 - [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) — related
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — a broader claim this one bears on
+- [For more experienced learners the only significant difference between conditions was instruction time (Experiment 2)](exp2-no-performance-benefit-experienced-learners.md) — related
+- [An integrated format facilitated understanding more than a split-source format in Experiment 1](integrated-format-beats-split-source-exp1.md) — reports the opposite

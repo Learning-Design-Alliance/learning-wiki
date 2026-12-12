@@ -58,3 +58,6 @@ Controlled laboratory experiment: 90 participants learned two interfering word-p
 - [Sleep does not protect word-pair memories against retroactive interference: the detrimental effect of interference learning is essentially the same after sleep and after wake](sleep-fails-to-protect-against-interference-replication.md) — reports the opposite
 - [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related
 - [Retrieval practice between two learning sessions reduces retroactive interference, paralleling the effect of sleep](retrieval-practice-reduces-retroactive-interference.md) — related
+- [First-list recall shows spontaneous recovery over short retention intervals after interpolated learning](spontaneous-recovery-first-list-short-intervals.md) — related
+- [Spontaneous recovery generalizes to paired-associate (A-B, A-C) learning: cued recall of first-list responses rose significantly from 2.0 to 3.3 items over 30 min while controls significantly forgot](spontaneous-recovery-paired-associates.md) — related
+- [First-list recovery depends on the method of testing recall, consistent with dissipation of set-produced interference](recovery-depends-on-recall-test-method.md) — related

@@ -48,3 +48,4 @@ Multivariate analysis of variance comparing 110 students without a peer helper t
 - [Peer helpers are well-adjusted peers, and best-friend helpers have slightly lower academic reputations than friend or classmate helpers](peer-helpers-well-adjusted-best-friend-lower-academic-reputation.md) — related
 - [Peer helpers' prosocial, academic, and disruptive reputations are unrelated to changes in adaptive help-seeking with peers](helper-characteristics-unrelated-adaptive-help-seeking.md) — related
 - [Asking higher-achieving non-friend peers for help is positively related to increases in expedient help-seeking, an association attenuated when the helper is a friend or best friend](high-achieving-nonfriend-helper-expedient-help-seeking.md) — related
+- [Peer helpers who are best friends have slightly lower academic reputations than helpers who are friends or classmates](best-friend-helpers-lower-academic-reputation.md) — related

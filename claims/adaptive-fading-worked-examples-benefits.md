@@ -58,3 +58,8 @@ One laboratory and one classroom experiment compared individualized (adaptive) f
 - [The position of faded worked solution steps did not influence learning outcomes in Experiment 1](faded-step-position-no-learning-outcome-effect.md) — related
 - [Worked examples benefit learning even compared to tutored problem solving with on-demand guidance, indicating the effect is not an artefact of weak control conditions](worked-examples-beat-tutored-problem-solving.md) — related
 - [For more knowledgeable learners, problem solving showed only a non-significant trend over worked examples (f = 0.36)](problem-solving-trend-experts-not-significant.md) — related
+- [In the classroom study, adaptive fading beat pure problem solving on the delayed posttest, but its advantage over fixed fading was not significant](adaptive-fading-classroom-delayed-transfer-mixed.md) — a narrower finding that bears on this claim
+- [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-delayed-transfer-advantage.md) — a narrower finding that bears on this claim
+- [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-immediate-transfer-advantage.md) — a narrower finding that bears on this claim
+- [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related
+- [Fixed and adaptive fading conditions received a comparable overall number of worked-out example steps](fading-conditions-similar-worked-step-counts.md) — related

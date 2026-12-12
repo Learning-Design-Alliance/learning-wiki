@@ -148,3 +148,8 @@ Open questions for future enrichment: effect sizes relative to other learning te
 - [Building Understanding towards an Answer Mode: consonant, elaborative discussion of abstract physics concepts prior to answering](building-understanding-mode-elaborative-abstract.md) — related
 - [Students who include more elaborations in their instructional explanations learn better](elaborations-in-explanations-predict-learning.md) — related
 - [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](prompt-elaboration-quality-large-effect-posttest.md) — related
+- [Strategy training produced significantly greater gains in elaborating the main ideas of the text](bielaczyc-1995-main-idea-elaboration-gains.md) — a narrower finding that bears on this claim
+- [Both trained and control groups significantly increased example elaborations focused on the main lesson topic](bielaczyc-1995-topic-focused-example-elaborations-increase.md) — a narrower finding that bears on this claim
+- [Content-free prompting to self-explain produced larger learning gains for eighth graders reading a circulatory-system passage](content-free-prompted-self-explanation-gains-eighth-graders.md) — a narrower finding that bears on this claim
+- [Benefits of reflection questions and elaborated examples depended on students' initial chemistry knowledge and math ability](prior-knowledge-math-moderate-example-reflection-benefits.md) — a narrower finding that bears on this claim
+- [Prompting eighth-graders to self-explain a biology text produced larger learning gains than reading the same text twice.](prompted-self-explanation-outperforms-rereading-biology.md) — a narrower finding that bears on this claim

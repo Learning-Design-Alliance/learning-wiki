@@ -74,3 +74,4 @@ Within the I+C structure the task effect on recall was especially large ("F (3, 
 - [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](learner-constructed-graphic-organizers-outperform-provided.md) — a broader claim this one bears on
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — a broader claim this one bears on
 - [Technology type, collaboration level, and intervention duration show no significant differences in concept-mapping effects](concept-map-effects-null-technology-collaboration-duration.md) — reports the opposite
+- [Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year](no-text-retention-advantage-over-summaries.md) — related

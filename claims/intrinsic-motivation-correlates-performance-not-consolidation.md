@@ -56,3 +56,4 @@ Correlational analysis of Intrinsic Motivation Inventory items and visual analog
 - [Retention over 24 h is significantly better when sleep follows learning directly (sleep–wake) than when sleep is delayed by a day of waking (wake–sleep)](sleep-wake-order-24h-retention.md) — related
 - [Retention of word pairs across sleep correlates positively with the percentage of NonREM sleep and negatively with the percentage of REM sleep](nonrem-positive-rem-negative-retention-correlations.md) — related
 - [In the Wake-Sleep condition, recall did not increase significantly over the wake interval but rose significantly after the subsequent sleep interval](wake-sleep-condition-recall-gain-after-delayed-sleep.md) — related
+- [Subjective ratings of dealing with the possible payment do not correlate with sleep-related performance improvements](no-correlation-reward-ratings-overnight-gains.md) — related

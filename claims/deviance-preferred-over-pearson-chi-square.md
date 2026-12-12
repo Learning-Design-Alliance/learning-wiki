@@ -49,3 +49,4 @@ Analytical argument rather than a data result: Pearson X² errors are the wrong 
 - [By maximum-likelihood deviance, the exponential forgetting function fits best at group and individual levels](ml-deviance-exponential-best-fit-forgetting.md) — related
 - [All 30 FCI items fit the three-parameter item response model acceptably, with chi-square goodness-of-fit statistics below 1](fci-irt-goodness-of-fit-chi-square.md) — related
 - [Both the competence test and the cognitive load ratings fit two-dimensional Rasch models significantly better than unidimensional models, supporting separate modeling of the two load dimensions](two-dimensional-rasch-models-fit-better.md) — related
+- [A five-dimensional item response model fit the genetics assessment data significantly better than a unidimensional model, supporting the constructs' distinctness](five-dimensional-irt-fit-genetics-constructs.md) — related

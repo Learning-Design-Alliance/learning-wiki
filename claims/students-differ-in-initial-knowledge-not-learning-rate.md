@@ -63,3 +63,4 @@ The authors read the result as a challenge to accounts of large individual diffe
 - [Counting practice opportunities only after quiz feedback yields a better-fitting KC model than counting all practice attempts](quiz-adjusted-opportunity-model-better-fit.md) — related
 - [Learning gains with the LLM learning-by-teaching system varied widely across individuals, with one participant scoring 60 percentage points lower than with the baseline](cl-individual-differences-llm-lbt-vocabulary.md) — related
 - [Spikiness varies more between knowledge components than between students, and some high spikiness in the Cognitive Tutor comes from very easy KCs.](kc-spikiness-varies-more-than-student-spikiness.md) — related
+- [Analysis of online training data shows intelligent novice students learned at a faster rate over successive practice opportunities, with a significant Feedback × Opportunity interaction.](intelligent-novice-faster-learning-curve.md) — related

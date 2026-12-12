@@ -57,3 +57,4 @@ Latent regression model (N = 514 third graders; MLR estimation, FIML for missing
 - [Achievement in mathematics and German shows positive within-domain effects and smaller negative marginal cross-domain effects on academic self-concept](ie-replication-contrast-math-german.md) — related
 - [Self-reported grades positively predict academic self-concepts of corresponding domains in fourth graders, with no negative cross-domain achievement effects](no-cross-domain-achievement-effects-elementary-self-concepts.md) — related
 - [Physical education achievement relates positively to physical ability self-concept and intrinsic value in third graders](physical-ability-within-domain-relations.md) — related
+- [Classic I/E model replicated: matching achievement-self-concept paths substantially positive and far cross-paths negative (Study 1)](ie-matching-positive-far-negative-study1.md) — possibly the same claim (merge candidate)

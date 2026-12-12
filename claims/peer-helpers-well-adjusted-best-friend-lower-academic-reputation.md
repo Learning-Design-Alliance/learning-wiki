@@ -49,3 +49,5 @@ Robust MANOVA on fall peer-nomination data comparing helpers who were classmates
 - [Asking higher-achieving non-friend peers for help is positively related to increases in expedient help-seeking, an association attenuated when the helper is a friend or best friend](high-achieving-nonfriend-helper-expedient-help-seeking.md) — related
 - [Early adolescents who do not identify a peer helper have lower peer academic reputations and higher help avoidance than classmates who do identify a helper](no-peer-helper-lower-academic-reputation-more-avoidant.md) — related
 - [Friend and best-friend affiliation with a peer helper is unrelated to changes in adaptive or expedient help-seeking with peers](friend-affiliation-unrelated-to-help-seeking-change.md) — related
+- [Students who ask their best friend for help are more well-adjusted than students who ask a classmate or friend](best-friend-askers-more-well-adjusted.md) — related
+- [Peer helpers who are best friends have slightly lower academic reputations than helpers who are friends or classmates](best-friend-helpers-lower-academic-reputation.md) — possibly the same claim (merge candidate)

@@ -54,3 +54,4 @@ The summary reports, citing Gormley Jr. et al. (2023) in AERA Open, that pre-k a
 - [College enrollment gaps by race, gender, and socioeconomic background among CPS graduates were driven primarily by differences in four-year enrollment](cps-enrollment-gaps-driven-by-four-year-enrollment.md) — related
 - [School nutrition policies most often show larger academic improvements among low-income and racial/ethnic minority subpopulations, supporting equity goals](nutrition-policy-equity-gains.md) — related
 - [Subgroup analyses by race/ethnicity showed some differences in the pattern of pre-K and Head Start associations, favoring students of color](tulsa-ece-subgroup-race-ethnicity-differences.md) — a broader claim this one bears on
+- [Pre-K high school associations differed by race/ethnicity, favoring students of color, with no significant associations for white students](tulsa-prek-high-school-racial-ethnic-subgroup-differences.md) — related

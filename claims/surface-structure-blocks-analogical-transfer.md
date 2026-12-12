@@ -52,3 +52,4 @@ An experiment in which subjects first read four problems with solutions, includi
 - [Guided analogical encoding training enables novices to transfer negotiation principles to a novel test case relative to no training](guided-analogy-training-novice-transfer.md) — related
 - [Spontaneous noticing of a disparate-domain analogy is rare even when the analog is available and applicable](spontaneous-analogy-noticing-gap.md) — related
 - [Children transfer principles most successfully when they understand events at a deep causal level rather than as surface behaviors](deep-causal-understanding-promotes-transfer.md) — a narrower finding that bears on this claim
+- [Students who wrote arguments from web sources were more likely to recognize the deep-structure analogy to the Potato Famine (Experiments 1 and 2)](argument-web-sources-deep-analogy-recognition.md) — a narrower finding that bears on this claim

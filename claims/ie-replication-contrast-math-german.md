@@ -79,3 +79,4 @@ In the same replication step with Rasch-scaled test scores as achievement indica
 - [Dimensional contrast effects between math and reading self-concepts emerge in grade 3 of elementary school, not earlier](math-reading-contrast-effects-onset-grade-3.md) — related
 - [No dimensional contrast effects appear between math and writing achievement and self-concepts in grades 1 to 3](no-math-writing-contrast-effects.md) — related
 - [The classic I/E model applies to third-grade elementary school students, with positive within-domain and negative cross-domain achievement–self-concept relations](ie-model-holds-third-grade.md) — related
+- [Classic I/E model replicated: matching achievement-self-concept paths substantially positive and far cross-paths negative (Study 1)](ie-matching-positive-far-negative-study1.md) — possibly the same claim (merge candidate)

@@ -59,9 +59,11 @@ Working memory can hold only a handful of meaningful units at once; chunking res
 6. Follow each chunk or chunk group with retrieval or application ([Practice](../elements/practice.md)) so chunks integrate into schemas rather than staying isolated.
 
 ## Related Strategies
+
 - [Segmenting](segmenting.md) — the multimedia-learning variant: breaking continuous animation or narration into learner-paced segments
 - [Spaced Repetition](../elements/spaced-repetition.md) — distributes chunk consolidation over time rather than within a session
 - [Advance Organizers](../elements/advance-organizers.md) — supplies the top-level structure into which chunks are placed
+- [Segment multimedia presentations into small alternating chunks of narration and animation (successive small bites)](successive-small-bites-segmentation.md)
 
 ## Examples
 - **Khan Academy** (https://www.khanacademy.org) — math videos are segmented into short single-concept units, each followed by practice items keyed to that unit.

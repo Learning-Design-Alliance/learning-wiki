@@ -71,3 +71,5 @@ Repeated-measures study of N = 360 lower-secondary students in chemistry lessons
 - [Self-reported understanding of astronomy content shows a positive trend across all three cohorts, while interest gains are more varied but positive in each cycle](sattaa-interest-understanding-trends.md) — related
 - [During supplemental instruction, student self-ratings of understanding dropped after a pretest, rose after practice, and dropped slightly after a posttest](si-self-rating-metacognition-shifts.md) — a narrower finding that bears on this claim
 - [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related
+- [Between-week linear motivation and engagement slopes vary significantly from student to student for some measures](between-week-linear-slopes-vary-by-student.md) — related
+- [Subjective difficulty ratings changed across presentations in the pattern cognitive load theory predicts](difficulty-ratings-track-part-whole-transition.md) — related

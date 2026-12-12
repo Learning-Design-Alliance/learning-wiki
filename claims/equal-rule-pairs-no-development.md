@@ -53,3 +53,6 @@ Result from the 19-child equal-rule condition. Table 1 shows equal-rule means of
 - [Improvement of less competent members and decline of more competent members depended on accepting the partner's reasoning (reasoning accepted x condition interaction)](accepting-partner-reasoning-drives-outcome.md) — related
 - [Cognitive state - whether a child's rule is confident or uncertain - moderates the direction of change, with a reasoning-state interaction](cognitive-state-confident-uncertain-moderator.md) — related
 - [Treatment condition interacted with time: the paired session had a powerful, stable impact on children's rule use](time-condition-interaction-rule-use.md) — related
+- [Children using rules allowing confident prediction were far less likely to be shifted during collaboration](tudge-confidence-rules-resist-shift.md) — related
+- [Partners' voiced reasoning level predicted whether target children improved or regressed](tudge-partner-reasoning-level-effect.md) — related
+- [Peer collaboration often moved children to less sophisticated rules; only lower partners benefited](tudge-study1-peer-collaboration-regression.md) — related

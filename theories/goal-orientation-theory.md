@@ -13,7 +13,7 @@ generated:
 # Goal Orientation Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 93 claims (68 for, 24 mixed, 1 against) · 51 studies (27 associational, 13 causal, 6 quant-synthesis, 3 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 51 report an effect size · 93 claims rest on one study
+> **Evidence** · 96 claims (70 for, 25 mixed, 1 against) · 54 studies (28 associational, 14 causal, 6 quant-synthesis, 4 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 15 of 54 report an effect size · 96 claims rest on one study
 
 ## Description
 Goal setting is itself a key motivational process (Locke & Latham, 1984, 2006) — the goals learners choose, and how committed they are to attaining them, shape motivation to learn (Wentzel, 2000). But beyond goal *content* (what a learner wants to achieve), goal orientation theory argues that the *reason* a learner pursues a goal has its own independent effect on learning and performance, explaining differences in how individuals approach and respond to achievement situations (Ames & Archer, 1988; Meece, Anderman, & Anderman, 2006).
@@ -155,6 +155,9 @@ Because mastery-approach goals reliably support the more sustained, thoughtful l
 - [Students tend to adopt personal achievement goals that are aligned with the prevailing goal structures in their learning environment](../claims/goal-structures-align-personal-achievement-goals.md) [+W] — attached 2026-12-05 from Bardach et al. (2019), which proposed "Achievement goal theory unifying personal achievement goals and contextual goal structures"; tests this page's relationship.
 - [Ego motivational climate showed no significant change after the jigsaw and digitally supported task program](../claims/ego-motivational-climate-unchanged-jigsaw-program.md) [~W] — attached 2026-12-10 from Vaquero-Cristóbal et al. (2021), which proposed "Task and ego motivational climates within achievement goal theory".
 - [Workmastery is the dominant positive antecedent of mastery-approach goals, while fixed mindset is not a significant predictor](../claims/map-goals-antecedents-workmastery-dominant.md) [+W] — attached 2026-12-11 from Guo et al. (2023), which proposed "The hierarchical model of achievement goals grounding the study's antecedent–goal–consequence framework".
+- [Initial skill moderated help seeking only under ego goals, with intermediate-skill children requesting more help than high- or low-skill children](../claims/ego-goal-curvilinear-skill-effect-help-seeking.md) [+W] — attached 2026-12-12 from Butler et al. (1995), which proposed "Task-involving versus ego-involving achievement goal orientations"; tests this page's relationship.
+- [Task-oriented students value and use deeper processing study strategies more than ego-oriented students](../claims/task-orientation-deep-processing-strategies-lepper-1988.md) [+W] — attached 2026-12-12 from Mark R. Lepper (1988), which proposed "Three contrasting models of motivational orientation share a common intrinsic-extrinsic structure".
+- [Teacher and peer support negatively predict work avoidance, while parent support is not a significant predictor](../claims/teacher-peer-support-buffer-work-avoidance.md) [~W] — attached 2026-12-12 from King et al. (2014), which proposed "A conceptual model integrating antecedents, achievement and work avoidance goals, and achievement and well-being outcomes".
 
 ## The evidence by question
 

@@ -64,3 +64,4 @@ Manual three-step BCH multinomial logistic regression of latent class membership
 - [AI-generated hint use was equitable across gender and race/ethnicity groups, with most students trying at least one hint](ai-hints-use-equitable-across-groups.md) — related
 - [Only first-year classification significantly predicted lower outreach participation; no gender, race, international, or LGBTQIA+ differences were observed](outreach-participation-demographic-nulls-first-years.md) — related
 - [In a multinomial logistic regression, only the frequency of reading instructional journals significantly predicted profile membership; teaching experience, teacher education, school type and doctoral degree did not.](journal-reading-only-significant-profile-predictor.md) — related
+- [No adverse impact on demographic groups was found, though the consequential analysis was weak](no-adverse-impact-demographics-standard-setting.md) — related

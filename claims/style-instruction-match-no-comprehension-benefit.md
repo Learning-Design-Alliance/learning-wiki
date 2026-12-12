@@ -56,3 +56,4 @@ A between-subjects 2 (learning style preference) × 2 (mode of instruction) ANOV
 - [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
 - [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — related
 - [Preferred VARK learning style did not affect shoulder examination scores](vark-learning-style-no-effect-shoulder-examination.md) — a narrower finding that bears on this claim
+- [Individual differences in acoustic preference did not moderate the effect of auditory adjuncts in Experiment 1](acoustic-preference-no-moderation.md) — related

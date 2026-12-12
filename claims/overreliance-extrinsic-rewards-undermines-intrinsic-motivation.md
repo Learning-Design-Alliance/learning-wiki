@@ -50,3 +50,5 @@ The review cites critics including Hanus and Fox [20] on the risk of extrinsic r
 - [External rewards can undermine intrinsic motivation for learners who are already motivated](external-rewards-undermine-intrinsic-motivation-for-motivated-learners.md) — a narrower finding that bears on this claim
 - [Extrinsic rewards deplete intrinsic motivation for already-motivated activities once the rewards are removed](extrinsic-rewards-deplete-intrinsic-motivation.md) — possibly the same claim (merge candidate)
 - [Grading practices can diminish interest, encourage easier paths, and reduce quality of thinking in maker education](grading-harms-maker-education-outcomes.md) — related
+- [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](superfluous-extrinsic-incentives-undermine-later-interest.md) — possibly the same claim (merge candidate)
+- [Detrimental effects of extrinsic rewards on strategy use persist after rewards are removed](reward-induced-strategy-effects-persist-without-rewards.md) — related

@@ -49,3 +49,4 @@ Interpretation of Figure 1, which plots mean first-passage comprehension scores 
 - [Text segmentation benefits all reading levels: no interactions with grade, reading level, or passage difficulty](segmentation-facilitative-all-readers.md) — related
 - [The segmentation advantage is maintained across repeated readings and is widespread across participants](segmentation-effect-maintained-repeated-readings.md) — related
 - [Poor layout and presentation hindered understanding and motivation even for readers with good DTAR knowledge](dtar-layout-presentation-hinders-all-readers.md) — related
+- [The summary advantage generalizes across students of varying abilities](summary-advantage-generalizes-ability-levels.md) — related

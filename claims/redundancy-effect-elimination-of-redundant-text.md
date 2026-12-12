@@ -54,3 +54,5 @@ Multiple experiments by Chandler and Sweller (1991) with a variety of materials 
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — reports the opposite
 - [The expertise reversal effect extends beyond the redundancy principle to other cognitive-load design principles, with direction depending on the principle](expertise-reversal-generalizes-across-principles.md) — related
 - [Physical integration of text and diagrams yields no benefit when the sources of information are independently intelligible (redundant)](integration-no-benefit-redundant-sources-exp2.md) — possibly the same claim (merge candidate)
+- [An integrated format facilitated understanding more than a split-source format in Experiment 1](integrated-format-beats-split-source-exp1.md) — reports the opposite
+- [Learning was best when source materials were problems to be solved rather than examples to study (Experiment 1)](experiment1-sources-as-problems-beat-examples.md) — related

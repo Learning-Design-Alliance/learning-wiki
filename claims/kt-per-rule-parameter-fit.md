@@ -68,3 +68,4 @@ Reanalysis within Experiment 1 fitting learning and performance parameters separ
 - [Standard knowledge tracing models in use do not allow individual learning rates or individualized initial knowledge](standard-knowledge-tracing-lacks-individualization.md) — related
 - [Individualized Knowledge Tracing parameters fit student data significantly better and change mastery-learning practice decisions for many students](individualized-kt-parameters-change-practice-decisions.md) — related
 - [Learner models with population-level parameters systematically misestimate the trial of mastery for most students whose learning rates vary](population-parameters-systematic-mastery-error.md) — related
+- [Fitting knowledge-tracing parameters per KC indicated 58% of practices and 31% of exercise questions occurred after students had reached mastery](post-mastery-practice-58-percent-of-practices.md) — related

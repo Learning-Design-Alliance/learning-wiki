@@ -54,3 +54,4 @@ Fit to Young's (1971) continuous paired-associate experiment in which consonant 
 - [In paired-associate paradigms, the lag function is decreasing at very short retention intervals, inverted U-shaped at slightly longer intervals, and monotonically increasing at long intervals](paired-associate-lag-function-retention-interval.md) — related
 - [In continuous recognition memory, the lag function is inverted U-shaped after a short retention interval and monotonically increasing after a long retention interval](spacing-lag-function-shape-depends-on-cue-bias-and-retention-interval.md) — related
 - [The SAM spacing model can generate non-monotonic spacing effects, as shown by its fit to Young's 1971 data](sam-model-generates-nonmonotonic-spacing-young-1971.md) — possibly the same claim (merge candidate)
+- [Forgetting rate of a learning event depends on activation at practice time, capturing the spacing effect](decay-depends-on-activation-spacing-effect.md) — related

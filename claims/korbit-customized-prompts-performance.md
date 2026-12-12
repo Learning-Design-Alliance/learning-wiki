@@ -49,3 +49,4 @@ The review reports, citing Kochmar et al., the Korbit ITS approach of generating
 - [Automatically generated Wikipedia-based explanations produce learning gains comparable to personalized hints and are rated helpful by students](wikipedia-based-explanations-comparable-gains.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — related
 - [Instructor-scripted self-explanation prompts have limitations, motivating computer-generated prompts](computer-generated-self-explanation-prompts-recommendation.md) — related
+- [Automatic prompting was as effective as human prompting for learning with the computer interface](automatic-prompting-equivalent-to-human-prompting.md) — related

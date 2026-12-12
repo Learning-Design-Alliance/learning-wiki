@@ -70,3 +70,4 @@ The article cites Wiley (1998) showing domain knowledge can act as a mental set 
 - [Comparing novice and expert activation signatures can guide optimisation of an intervention](novice-expert-signature-optimisation.md) — related
 - [Apprentice learner models act as a check against expert blind spots because they start without target skills](apprentice-learner-models-check-expert-blind-spots.md) — a narrower finding that bears on this claim
 - [The article reports that experts may omit up to 70% of the knowledge needed to perform a procedure when teaching, motivating explicit task breakdown](expert-omission-up-to-70-percent-procedural-knowledge.md) — related
+- [Beginning algebra students performed worse on equations than word problems, contrary to teachers' beliefs](beginning-algebra-equations-worse-than-word-problems.md) — related

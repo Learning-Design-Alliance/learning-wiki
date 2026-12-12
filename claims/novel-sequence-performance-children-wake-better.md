@@ -47,3 +47,4 @@ Control for nonspecific motor performance using a new sequence at retrieval: the
 
 ## Related Claims
 - [Finger-tapping skill changes in opposite directions across retention in children and adults: adults gain after sleep, children gain more after wake](finger-tapping-sleep-wake-opposite-children-adults.md) — related
+- [Posttraining sleep enhances overall finger sequence tapping performance compared with an equal interval of daytime wakefulness](sleep-enhances-overall-finger-sequence-performance.md) — related

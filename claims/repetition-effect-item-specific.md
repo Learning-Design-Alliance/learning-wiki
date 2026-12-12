@@ -48,3 +48,4 @@ Experiment 1, lexical decision on the same 10 words and 10 nonwords presented 16
 - [Automatization is item-based: learning is specific to trained stimuli and transfers poorly to different stimuli](automatization-item-based-poor-transfer.md) — possibly the same claim (merge candidate)
 - [Stimuli that are easy to remember show evidence of automaticity sooner than hard-to-remember stimuli](memorability-rates-automatization.md) — related
 - [Reaction time means and standard deviations decreased from pre-test to post-test as power functions of practice with the same exponent in one uncontrolled pre-post study](power-function-speedup-and-sd-reduction.md) — related
+- [Skill speed-up in this paradigm reflects both production-rule strengthening and direct retrieval of specific examples, not either alone](speedup-requires-both-rules-and-retrieval.md) — related

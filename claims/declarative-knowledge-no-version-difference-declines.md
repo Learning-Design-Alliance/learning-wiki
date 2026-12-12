@@ -55,3 +55,4 @@ Mixed ANOVA on declarative metacognitive knowledge (belief that retrieval practi
 - [Confidence in operating a syringe pump declines substantially in the two weeks after e-Learning-based device training, regardless of learning method](confidence-declines-after-device-training.md) — related
 - [The Study Smart program improved students’ declarative metacognitive knowledge about (in)effective learning strategies in the short and long term](study-smart-improved-declarative-metacognitive-knowledge.md) — related
 - [S-PBL did not produce a significant improvement in metacognition after a one-week intervention](s-pbl-no-metacognition-effect-short-term.md) — related
+- [Metacognitive instruction increased students' declarative knowledge of the taught metacognitive skills](metacognitive-instruction-declarative-knowledge-gains.md) — related

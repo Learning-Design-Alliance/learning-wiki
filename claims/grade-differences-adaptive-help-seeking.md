@@ -70,3 +70,5 @@ Grade (2) x goal (2) x achievement (3) x request-type MANOVA of Day 3 requests s
 - [Mindful-condition students completed fewer problem-solving steps and requested fewer hints per step than Cognitive-condition students](mindful-condition-fewer-steps-hints.md) — related
 - [Most students (87.6%) prefer attempting to solve problems independently before seeking support, managing uncertainty privately before engaging formal support](students-prefer-independent-problem-solving-first.md) — related
 - [Older children increasingly prefer easy work, suggesting a growing work-avoidance orientation](preference-easy-work-increases-with-age.md) — related
+- [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related
+- [Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals](early-help-seeking-predicts-later-independent-solving.md) — related

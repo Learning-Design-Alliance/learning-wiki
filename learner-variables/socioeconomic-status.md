@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 307 claims (185 show a difference, 69 mixed, 53 no difference) · 227 studies (125 associational, 59 causal, 18 review, 15 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 31 of 227 report an effect size · 305 claims rest on one study
+> **Evidence** · 308 claims (185 show a difference, 69 mixed, 54 no difference) · 228 studies (125 associational, 60 causal, 18 review, 15 quant-synthesis, 5 theoretical, 3 qualitative, 2 design), `q1`–`q4` · 31 of 228 report an effect size · 306 claims rest on one study
 
 ## How to read this page
 
@@ -436,6 +436,7 @@ A learner's economic and social position: family income or poverty (often measur
 - [Neighborhood income moderated PATHS effects on teacher-rated social withdrawal, with intervention benefits for children attending preschool in economically disadvantaged neighborhoods](../claims/paths-moderation-social-withdrawal-low-income.md) [~M] — an instructional effect differs by group
 - [The classroom EF program produced a significant condition-by-SES interaction on total executive function problems, with benefits only for low-SES children](../claims/ef-glasses-program-gec-interaction-low-ses.md) [~M] — an instructional effect differs by group
 - [Pell grant recipients were more likely to participate in international virtual exchange than in traditional study abroad, per a community college case study reported in the review](../claims/ive-participation-pell-grant-recipients-community-colleges.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [In Experiment 2, the effect of worked-example assignments did not vary by school socioeconomic status](../claims/exp2-no-condition-school-ses-interaction.md) [-W] — an instructional effect differs by group
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

@@ -77,3 +77,6 @@ Experiment 2 three-way ANOVA (treatment and expertise between subjects, proposit
 - [Problem-based tutorial discussion of a relevant problem before studying an expository text increases the number of accurate propositions recalled from that text](pbl-discussion-prior-to-text-increases-free-recall.md) — related
 - [Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related
 - [Prior problem-based discussion does not change the number of inaccurate propositions recalled](pbl-discussion-no-change-in-inaccurate-recall.md) — related
+- [Case examples yielded the largest percentage of remembered propositions, but the authors interpret that remembering more of an example did not translate into better problem solving](case-example-recall-not-translated-to-problem-solving.md) — related
+- [Labeled illustrations shifted unknowledgeable college students' recall toward explanative information in Experiment 1](labeled-illustrations-explanative-recall-exp1.md) — related
+- [Answering a strategy question after an example led students to remember a larger percentage of the example's propositions](strategy-questions-increase-example-recall.md) — related

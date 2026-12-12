@@ -59,3 +59,4 @@ The guide cites research at primary and secondary educational levels as the basi
 - [Across cultures, classroom arrangements facilitating cooperative learning are more effective in supporting motivation and achievement than individual or competitive goal structures](cooperative-learning-more-effective-than-competitive-structures.md) — related
 - [The article reports prior studies found cooperative learning more effective than traditional methods across grades including preschool](cooperative-learning-literature-more-effective.md) — related
 - [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related
+- [In 25 of 28 studies, children in cooperative learning with group rewards fared significantly better than individuals](tudge-slavin-group-rewards-25-of-28.md) — related

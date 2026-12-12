@@ -66,3 +66,5 @@ Descriptive pattern across the same-level (n=38) and lower-level (n=39) reasonin
 
 ## Related Claims
 - [Cognitive state - whether a child's rule is confident or uncertain - moderates the direction of change, with a reasoning-state interaction](cognitive-state-confident-uncertain-moderator.md) — related
+- [Partners' voiced reasoning level predicted whether target children improved or regressed](tudge-partner-reasoning-level-effect.md) — possibly the same claim (merge candidate)
+- [Children using rules allowing confident prediction were far less likely to be shifted during collaboration](tudge-confidence-rules-resist-shift.md) — related

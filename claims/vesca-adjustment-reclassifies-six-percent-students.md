@@ -66,3 +66,4 @@ Classification analysis of LMM-adjusted total percentage scores for 116 students
 ## Related Claims
 - [Examiner cohort explained 5.7% of total percentage score variance in a fully nested OSCE, with a maximal cohort adjustment difference of 5.7% (Cohen's d = 1.06) for the same student ability](examiner-cohort-effect-total-percentage-lmm.md) — related
 - [In a fully nested multi-circuit OSCE, examiner cohorts differ substantially in stringency or leniency on global scores, with a maximal model-adjusted difference of 0.47 out of 7.0 (Cohen's d = 0.96) for students of the same ability](examiner-cohort-stringency-global-score-osce.md) — related
+- [With single-type writing tasks, many students who would pass with one task type fail with another](claim-single-task-writing-misclassification.md) — related

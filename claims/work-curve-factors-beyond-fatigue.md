@@ -66,3 +66,4 @@ The review summarizes Offner's analysis of factors other than fatigue that condi
 - [A warm-up effect exists in unspeeded testing: response times are longest at the first item positions and rise again at the end (cool-down)](warm-up-effect-unspeeded-testing.md) — a narrower finding that bears on this claim
 - [Students in philosophy for children sessions showed few signs of reluctance or fatigue and were eager to continue discussion](p4c-sessions-showed-high-engagement-low-fatigue.md) — a narrower finding that bears on this claim
 - [Self-rated subjective fatigue rose from pre-test to post-test as time-on-task increased within each test-length condition in one uncontrolled pre-post study](subjective-fatigue-increased-within-each-session.md) — related
+- [No reliable differences among the four conditions on the warm-up problem](hausmann-vanlehn-warmup-no-reliable-differences.md) — related

@@ -50,3 +50,4 @@ Longitudinal sudden-jump study of conservation acquisition: 'One hundred childre
 - [Bimodality alone cannot distinguish a genuine discontinuity from an acceleration in continuous development](bimodality-insufficient-transition-criterion.md) — a broader claim this one bears on
 - [Longitudinal studies show spurts (sudden jumps) in cognitive and electrocortical development](spurts-longitudinal-sudden-jumps.md) — a broader claim this one bears on
 - [Sudden jumps in the hysteresis test tend to occur at small distance differences for both children and the model](sudden-jumps-at-small-distance-differences.md) — related
+- [Bimodality, inaccessible region, hysteresis, and sudden jump were clearly observed in the Rule I to Rule II transition; divergence was not observed](catastrophe-flags-rule-i-rule-ii-transition.md) — related

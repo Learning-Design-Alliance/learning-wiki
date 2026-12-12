@@ -46,3 +46,4 @@ Mixed-effects ANOVA on 81 undergraduate remote tutors who completed all training
 - [Tutors' self-reported confidence in responding to students experiencing potential inequities increased significantly from pretest to posttest](tutor-confidence-increase-equity-training.md) — related
 - [Tutors' learning scores rose from pre-test to post-test in the Jeremiah:Alexis order but fell slightly in the Alexis:Jeremiah order, in one uncontrolled pre-post study](scenario-order-interaction-learning-gains.md) — related
 - [Marginal time × condition and time × condition × pretest interactions indicate schedule effects vary by test timing and prior knowledge](time-condition-pretest-interactions.md) — related
+- [In the classroom study, students in all three tutor conditions made significant pretest-to-posttest learning gains](classroom-all-conditions-significant-learning-gains.md) — related

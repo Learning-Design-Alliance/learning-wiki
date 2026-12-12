@@ -58,3 +58,4 @@ Secondary analysis in the ANCOVA of 145 first-year medical students, with pretes
 - [High- and low-prior-knowledge learners differ significantly on an algebra posttest and on intrinsic and germane cognitive load, but not on extraneous load](high-and-low-prior-knowledge-learners-differ-in-posttest-intrinsic-and-germane-load.md) — related
 - [Performance on word-meaning scaffolding strongly predicts global understanding, providing diagnostic information on instructional needs](word-meaning-scaffolding-predicts-global-understanding.md) — related
 - [Learning effects differ strongly across individual learners, with a subgroup overgeneralizing refutation information to congruent items, and prior knowledge does not moderate the text effect](individual-differences-refutation-overgeneralization.md) — related
+- [Experiment 1 found no significant interaction between treatment condition and prior knowledge on posttest scores](exp1-no-prior-knowledge-interaction.md) — related

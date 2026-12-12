@@ -89,3 +89,5 @@ The chapter reports, citing Kornell, Hays, and Bjork (2009), that unsuccessful r
 - [Retrieval practice yields better delayed test performance than restudy (the testing effect) in both experiments](testing-effect-confirmed-anatomical-image-name-pairs.md) — a narrower finding that bears on this claim
 - [Retrieval practice during learning produces substantially better long-term retention than repeated studying](retrieval-practice-beats-repeated-study-long-term-retention.md) — possibly the same claim (merge candidate)
 - [Rereading shows inconsistent and possibly short-lived benefits, and highlighting has failed to help students across populations](rereading-and-highlighting-weak-effects.md) — related
+- [Proximal measures of local performance and judgments of learning are sometimes negatively correlated with desired long-term learning outcomes](proximal-measures-negative-long-term-correlation.md) — a broader claim this one bears on
+- [The delayed-test benefit of longer lags holds even for items the learner answered incorrectly on the first test](spacing-benefit-holds-after-test1-errors.md) — related

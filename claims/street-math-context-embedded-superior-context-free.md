@@ -69,3 +69,4 @@ Friedman two-way analysis of variance of score ranks across the three testing co
 - [Minor rewording of structurally identical change problems raises children's success from 36% to 55%](rewording-raises-change-problem-success.md) — related
 - [Children working in markets accurately perform complex multi-step arithmetic in real transactions, mostly mentally](market-working-children-accurate-real-transactions.md) — a narrower finding that bears on this claim
 - [Market-working children fail abstract school-format arithmetic of equal or lesser complexity](working-children-fail-abstract-school-maths.md) — a narrower finding that bears on this claim
+- [Embedding arithmetic practice in a fantasy context increased children's liking of the activity relative to an abstract presentation](cordova-lepper-1996-fantasy-context-liking.md) — related

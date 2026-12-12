@@ -46,8 +46,10 @@ In classroom-management terms, natural reinforcers are specifically ones already
 5. Monitor whether the behavior persists as extrinsic reinforcement is withdrawn; if it does not, the fading was likely too fast, or the natural reinforcer is not yet salient enough to the learner.
 
 ## Related Strategies
+
 - [Token Economies](token-economies.md) — a token economy is a common starting point for this fading process; conditioning a natural reinforcer describes how to transition away from it
 - [Effective Presentation for Errorless Learning](effective-presentation-for-errorless-learning.md) — reducing errors during the extrinsic-reinforcement phase makes the eventual natural reinforcer (successful performance) more reliably available to notice
+- [Use minimally sufficient external pressure and gradually fade extrinsic constraints](minimally-sufficient-external-pressure-fading.md)
 
 ## Related Elements
 - [Antecedent-Behavior-Consequence Model](../elements/antecedent-behavior-consequence-model.md) — natural reinforcers as the preferred choice in that model's replacement-behavior-reinforcement step

@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 338 claims (164 for, 159 mixed, 15 against) · 255 studies (80 causal, 76 associational, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 59 of 255 report an effect size · 317 claims rest on one study
+> **Evidence** · 340 claims (166 for, 159 mixed, 15 against) · 257 studies (81 causal, 77 associational, 32 review, 22 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 60 of 257 report an effect size · 319 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -386,6 +386,8 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Students in PBCL reported all three regulation forms, with self-regulation and socially-shared regulation more frequent than co-regulation](../claims/sr-ssr-more-frequent-than-cor-pbcl.md) [+W] — attached 2026-12-11 from Huang L et al. (2024), which proposed "Three forms of regulation in collaborative learning: self-regulation, co-regulation, and socially-shared regulation".
 - [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](../claims/srl-intervention-increased-srl-efl-undergraduates.md) [+M] — attached 2026-12-11 from Oportus-Torres R et al. (2024), which proposed "Zimmerman's cyclical self-regulated learning model (forethought, performance, self-reflection)".
 - [Feedback-integrated reflection produced significantly higher higher-order MCQ post-test scores than reflection alone in final-year medical students](../claims/feedback-integrated-reflection-higher-posttest-mcq.md) [+W] — attached 2026-12-11 from Zainab Maqsood et al. (2025), which proposed "Self-Regulated Learning Theory framework for feedback-integrated reflection".
+- [Help-seeking tendencies predict third-quarter grades controlling for first-quarter grades](../claims/help-seeking-predicts-quarter3-grades.md) [+W] — attached 2026-12-12 from Allison M. Ryan (2011), which proposed "Conceptual model: prior achievement, academic self-efficacy and social goals shape help-seeking tendencies, which in turn shape achievement".
+- [Metacognitive instruction improved monitoring accuracy (discrimination) on a conceptual physics test](../claims/metacognitive-instruction-monitoring-discrimination.md) [+W] — attached 2026-12-12 from Zepeda et al. (2015), which proposed "Zimmerman's socio-cognitive SRL phase framework extended with motivational constructs".
 
 ## The evidence by question
 

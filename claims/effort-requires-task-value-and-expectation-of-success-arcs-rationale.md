@@ -94,3 +94,4 @@ Theoretical argument in the digest, not a tested result. It states that in expec
 - [Students high in academic self-efficacy engage more, exert more and better-quality effort, and persist longer at challenging tasks](high-efficacy-effort-persistence-engagement.md) — a narrower finding that bears on this claim
 - [Exerted physical effort adds value to outcomes](exerted-effort-adds-value-to-outcomes.md) — related
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
+- [Motivational planning deliberately avoids advancing to a harder topic for low-confidence students who succeed, disagreeing with the domain-based planner](motivational-planner-overrides-domain-traversal-low-confidence.md) — a narrower finding that bears on this claim

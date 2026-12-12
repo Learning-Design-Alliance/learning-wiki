@@ -50,7 +50,7 @@ sources:
 # Contiguity Principle (Spatial and Temporal)
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (18 for, 14 mixed) · 27 studies (8 review, 7 causal, 5 quant-synthesis, 2 associational, 2 design, 2 theoretical, 1 qualitative), `q1`–`q4` · 8 of 27 report an effect size · 26 claims rest on one study
+> **Evidence** · 37 claims (22 for, 15 mixed) · 30 studies (10 causal, 8 review, 5 quant-synthesis, 2 associational, 2 design, 2 theoretical, 1 qualitative), `q1`–`q4` · 9 of 30 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 
@@ -158,6 +158,11 @@ Taken together: for learners new to complex material, words placed with and time
 - [Audio explanations with an LDI integrated structure lead to longer fixation times on referred-to picture elements during interpretation phases than LDI separated structures](../claims/ldi-integrated-longer-fixations-interpretation.md) [+M] — attached 2026-10-18 from Manuela Glaser et al. (2022), which proposed "Design audio explanations of complex pictures with an integrated LDI structure, presenting each element's localization, description, and interpretation in immediate succession".
 - [Linkages between picture elements and interpretation statements are better recognized with an LDI integrated than an LDI separated audio structure](../claims/ldi-integrated-better-recognition-linkages.md) [+M] — attached 2026-10-18 from Manuela Glaser et al. (2022), which proposed "Design audio explanations of complex pictures with an integrated LDI structure, presenting each element's localization, description, and interpretation in immediate succession"; tests this page's relationship.
 - [Learners in the integrated-format condition experienced fewer cognitive-load challenges than learners in the split-attention condition](../claims/split-attention-integrated-format-fewer-challenges.md) [+W] — attached 2026-11-03 from Dhlamini (2016), which proposed "Design problem solving instruction to minimize extraneous cognitive load by integrating problem elements physically"; tests this page's relationship.
+- [Concurrent presentation outperformed successive large-bites presentation on retention, transfer, and matching in two multimedia learning experiments](../claims/concurrent-outperforms-large-bites-multimedia.md) [+W] — attached 2026-12-12 from Mayer et al. (1999), which proposed "Present corresponding visual and verbal representations so learners can hold them in working memory at the same time"; tests this page's relationship.
+- [Integrating on-screen text with the animation improves retention and transfer over separated text, with no matching difference (Experiment 1)](../claims/integrated-text-beats-separated-text-exp1.md) [+M] — attached 2026-12-12 from Moreno et al. (1999), which proposed "Spatial-contiguity principle: physically integrate corresponding text and graphic materials in multimedia lessons"; tests this page's relationship.
+- [Concurrent animation with narration improved problem-solving transfer over all other presentation formats in the pump lesson](../claims/mayer-anderson-1992-concurrent-problem-solving-pumps.md) [+W] — attached 2026-12-12 from Mayer et al. (1992), which proposed "Present words and pictures contiguously in time or space (contiguity principle)"; tests this page's relationship.
+- [Concurrent animation with narration improved problem-solving transfer over all other formats in the brake lesson replication](../claims/mayer-anderson-1992-concurrent-problem-solving-brakes.md) [+W] — attached 2026-12-12 from Mayer et al. (1992), which proposed "Present words and pictures contiguously in time or space (contiguity principle)"; tests this page's relationship.
+- [Animation without concurrent narration was no more effective than no instruction for meaningful learning](../claims/animation-alone-no-better-than-no-instruction.md) [~W] — attached 2026-12-12 from Mayer et al. (1992), which proposed "Present words and pictures contiguously in time or space (contiguity principle)"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

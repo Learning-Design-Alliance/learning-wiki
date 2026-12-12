@@ -69,3 +69,4 @@ Descriptive hit and false alarm rates reported in the RCT results: the intervent
 - [Online training increased novices' certainty of abuse risk relative to a no-training control](training-increases-novice-certainty-abuse.md) — related
 - [Training improved discrimination sensitivity (d′) with only a small, non-significant criterion shift toward labeling images as AI-generated](training-improves-discrimination-sensitivity-not-response-bias.md) — related
 - [A 30-minute generative AI literacy training increased intelligence analysts' overall accuracy at distinguishing real from AI-generated images by 9 percentage points](brief-generative-ai-literacy-training-raises-analyst-image-discrimination-accuracy.md) — related
+- [Recategorization immediately before recognition increases hit rates without raising false alarm rates](recategorization-increases-hits-not-false-alarms.md) — related

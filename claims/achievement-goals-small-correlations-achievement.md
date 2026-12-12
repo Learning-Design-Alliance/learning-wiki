@@ -89,3 +89,4 @@ The same meta-analytic section reports "Negative associations were also found be
 - [Performance-approach goal orientation was not negatively related to math achievement in this primary-grade sample](performance-approach-not-negative-primary-math.md) — a narrower finding that bears on this claim
 - [Self-direction values are positively related to mastery goal orientation across all three studies](self-direction-values-related-mastery.md) — related
 - [Motivation, sleep habits, mastery avoidance, and work avoidance are significant promising predictors of high school achievement](promising-significant-predictors-motivation-sleep-avoidance.md) — a narrower finding that bears on this claim
+- [Work avoidance goals correlate negatively with mastery-approach, performance-approach, and performance-avoidance goals](work-avoidance-negatively-correlated-with-achievement-goals.md) — related

@@ -46,3 +46,6 @@ Control analysis reported in the abstract of the human propranolol experiment: t
 
 ## Related Claims
 - [Propranolol significantly impaired long-term memory for an emotionally arousing story but did not affect memory of an emotionally neutral story](propranolol-impaired-emotional-story-memory-not-neutral.md) — related
+- [The arousal-related memory enhancement and its blockade by propranolol were localized to story phase 2, where the emotional elements were introduced](arousal-memory-effect-localized-phase-2.md) — related
+- [Propranolol selectively impaired one-week free recall of an emotionally arousing story while recall of a matched neutral story was unaffected](propranolol-impairs-free-recall-emotional-story.md) — related
+- [Propranolol impaired recognition memory for the emotional story but not for the neutral story](propranolol-impairs-recognition-emotional-story.md) — related

@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 342 claims (206 show a difference, 91 mixed, 45 no difference) · 272 studies (95 causal, 56 associational, 41 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 45 of 272 report an effect size · 324 claims rest on one study
+> **Evidence** · 345 claims (207 show a difference, 91 mixed, 47 no difference) · 275 studies (97 causal, 56 associational, 42 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 45 of 275 report an effect size · 327 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -412,6 +412,9 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [The spelling benefit of the transcription component was moderated by pretest spelling, emerging only among students with pretest scores of 12.38 or below](../claims/srsd-transcription-spelling-weakest-spellers.md) [~M] — an instructional effect differs with it
 - [Prior academic achievement (university entrance grade) significantly predicted final academic achievement at the end of the bachelor's degree](../claims/prior-achievement-predicts-final-achievement.md) [+M] — learners who differ on it differ in outcomes
 - [Prior achievement moderates the effect of individual performance feedback on behavioral engagement](../claims/prior-achievement-moderates-feedback-engagement-effect.md) [+M] — an instructional effect differs with it
+- [Diagram type did not interact with learner background knowledge in Experiment 1](../claims/no-knowledge-diagram-interaction-exp1.md) [-M] — an instructional effect differs with it
+- [Instructional procedures effective for novices become less effective, and may reverse, as expertise increases (expertise reversal effect)](../claims/expertise-reversal-element-status-change.md) [+M] — an instructional effect differs with it
+- [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](../claims/exp4-no-benefit-expert-learners.md) [-M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

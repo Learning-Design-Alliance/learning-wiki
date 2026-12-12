@@ -49,3 +49,4 @@ Analysis of hysteresis test patterns in Jansen and van der Maas (2001) Experimen
 - [Model test sessions show significantly more hysteresis, sudden jump, and Maxwell patterns on the hysteresis test than on the control test](hysteresis-flags-exceed-control-test-rate.md) — related
 - [Sudden jumps in conservation acquisition were detected with an eight-month longitudinal study of 100 children using a computerized conservation test](sudden-jump-conservation-acquisition-longitudinal.md) — related
 - [Longitudinal studies show spurts (sudden jumps) in cognitive and electrocortical development](spurts-longitudinal-sudden-jumps.md) — a broader claim this one bears on
+- [Bimodality, inaccessible region, hysteresis, and sudden jump were clearly observed in the Rule I to Rule II transition; divergence was not observed](catastrophe-flags-rule-i-rule-ii-transition.md) — related

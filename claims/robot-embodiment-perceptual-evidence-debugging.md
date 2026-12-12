@@ -73,3 +73,4 @@ In the AI-Only condition, learners verified programs through on-screen inspectio
 - [A language-based AI facilitator has access only to verbal traces of embodied inquiry and steers inquiry toward what can be put into words](language-facilitator-verbal-channel-limit.md) — related
 - [Allowing procedural constructs (branches, rules, loops, recursion) in an authoring tool dramatically raises authoring complexity and demands debugging support](procedural-authoring-constructs-raise-complexity.md) — related
 - [The authors observed a qualitative shift toward self-driven, on-the-spot data analysis during experimentation after introducing computation](on-the-spot-data-analysis-engagement.md) — related
+- [Protocol analysis shows students built and debugged factoring procedures during the session, with the Part III sign rules hardest to verbalize](protocol-students-debug-factoring-procedures-part-iii-hardest.md) — related

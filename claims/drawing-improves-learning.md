@@ -77,3 +77,5 @@ A meta-analysis of STEM-learning studies published 2005–2020 (35 articles, 160
 - [Generating drawings is effective for university students but largely ineffective for elementary-school children unless instructional support is extremely high](drawing-ineffective-elementary.md) — related
 - [Misalignment between learning-strategy modality and test modality can mask or distort the detected benefits of drawing](modality-alignment-moderates-drawing-benefits.md) — related
 - [Pictorial representations of molecular energy states (arcs and arrows) help students produce more scientifically coherent explanations after instruction](arcs-arrows-pictorial-energy-state-representations.md) — a narrower finding that bears on this claim
+- [Actively integrating symbolic and pictorial representations in the external environment improved learning in Experiment 2](active-integration-improves-learning-exp2.md) — a narrower finding that bears on this claim
+- [Prompted illustration comparison participants constructed more accurate drawings than draw-only or unprompted comparison participants](pic-most-accurate-drawings.md) — a narrower finding that bears on this claim

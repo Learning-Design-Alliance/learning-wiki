@@ -55,3 +55,4 @@ A 2×2×2 ANOVA with repeated measures on element interactivity was conducted on
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — a broader claim this one bears on
 - [Element interactivity and expertise reversal effects: cognitive load effects diminish and may reverse as expertise increases because known elements chunk into single elements](expertise-reversal-effect-element-interactivity.md) — a broader claim this one bears on
 - [Imagining worked examples benefits learners with adequate prior knowledge but harms performance for low-knowledge learners](imagined-worked-examples-prior-knowledge.md) — a broader claim this one bears on
+- [With conceptual material, the isolated-interacting elements condition was superior only at phase 2 for novices (Experiment 3)](exp3-conceptual-material-phase2-superiority.md) — related

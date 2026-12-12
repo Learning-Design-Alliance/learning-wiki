@@ -55,3 +55,5 @@ Across three experiments, college students read a text explaining how lightning 
 - [Integrating spatially or temporally separated but related elements of instructional information produces a large average learning benefit for novices](integration-of-related-elements-large-mean-effect.md) — related
 - [Higher TORR scores, especially antinomy, predict more creative engineering design solutions](torr-predicts-creative-engineering-design.md) — related
 - [The review draws on Mayer and colleagues' generative theory of textbook design using annotated illustrations to foster meaningful learning of science text](multimedia-learning-review-cites-generative-theory-textbook-design.md) — a broader claim this one bears on
+- [Integrating on-screen text with the animation improves retention and transfer over separated text, with no matching difference (Experiment 1)](integrated-text-beats-separated-text-exp1.md) — related
+- [Labeled illustrations improved problem-solving transfer but not verbatim recognition in Experiment 1](labeled-illustrations-transfer-not-recognition-exp1.md) — related

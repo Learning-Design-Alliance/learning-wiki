@@ -53,3 +53,4 @@ Between-student response curve for the E&M course (Fig. 4), with the ceiling-eff
 - [A pronounced drop in performance occurs at week 8 after the first exam in an area of law, which is attributed to cyclic drops in motivation](week-8-performance-drop-motivation.md) — related
 - [Third-law performance drops to zero at the rubber band car quiz but response patterns show regression to an intermediate state, not a return to pretest reasoning](third-law-drop-intermediate-state.md) — related
 - [Students' reasoning about electric fields is variable and context-sensitive rather than fixed](student-reasoning-variability-context-sensitive.md) — related
+- [Requiring students to draw vectors instead of using a menu was followed by a decrease in solution errors in the Andes1 evaluations](andes-vector-drawing-requirement-reduced-errors.md) — related

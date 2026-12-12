@@ -48,3 +48,4 @@ Whole-brain paired t-tests across the three passage repetitions among all partic
 - [During technical text reading, activation in language, spatial, and knowledge-integration regions is positively related to comprehension, while activation in episodic/autobiographical retrieval regions is negatively related](neural-activation-technical-comprehension-networks.md) — related
 - [In Experiment 1, the total number of concepts used in pathophysiological case explanations shows an inverted U-shaped relation with level of medical expertise](inverted-u-expertise-total-concepts.md) — related
 - [Executive functions and language acquisition and processing are closely interrelated](executive-functions-language-interrelated.md) — related
+- [Even well-written expository texts omit functional information and higher-order relations about the components they describe.](well-written-texts-omit-function-and-relations.md) — related

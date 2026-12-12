@@ -69,3 +69,4 @@ Cross-sectional behavioral analysis of 36 participants in three age groups (12�
 - [Explicit attention-focusing and discrepancy-detection interventions largely reduce susceptibility; mindfulness interventions do not](attention-focusing-discrepancy-detection-reduces-susceptibility.md) — related
 - [Older age is associated with poorer face recognition: lower d′, higher false alarm rate, and longer response time](aging-poorer-face-recognition-dprime-false-alarm.md) — reports the opposite
 - [Overall dynamic search performance declines with age, with accuracy decreasing and response times slowing](overall-dynamic-search-performance-declines-with-age.md) — reports the opposite
+- [Synonym fillers do not increase false alarm rates or confidence in false alarms in delayed recognition](synonym-fillers-do-not-increase-false-alarms.md) — related

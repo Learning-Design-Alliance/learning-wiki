@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 107 claims (66 for, 38 mixed, 3 against) · 89 studies (49 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 23 of 89 report an effect size · 99 claims rest on one study
+> **Evidence** · 108 claims (67 for, 38 mixed, 3 against) · 90 studies (50 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 23 of 90 report an effect size · 100 claims rest on one study
 
 ## Conditional relationship
 
@@ -168,6 +168,7 @@ Claims read against this model that do not change it. Each says what it is and w
 - [GMCLMS students reported significantly higher post-test engagement than Moodle controls across the engagement factors](../claims/gmclms-engagement-factors-post-test-higher.md) [+W] — attached 2026-12-11 from Ahmed et al. (2025), which proposed "Institutions adopting gamified cloud-mobile learning systems should build a foundation for development and implementation, maximize impact, and enhance cost-effectiveness"; tests this page's relationship.
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](../claims/students-perceive-leaderboard-controlled-motivation-self-competition.md) [~W] — attached 2026-12-11 from Ortiz-Rojas et al. (2025), which proposed "Design leaderboards as top-three and relative rankings without scores to avoid detrimental social comparison".
 - [Students in the gamified condition attained significantly higher calculus learning gains than control students (d = 0.84)](../claims/leaderboard-gamification-higher-calculus-learning-performance.md) [+W] — attached 2026-12-11 from Ortiz-Rojas et al. (2025), which proposed "Design leaderboards as top-three and relative rankings without scores to avoid detrimental social comparison"; tests this page's relationship.
+- [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](../claims/adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) [+W] — attached 2026-12-12 from Naseer et al. (2025), which proposed "Personalize game rewards and challenges dynamically to learner engagement and performance rather than using one-size-fits-all gamification".
 
 ## Objective and learner-valued goal
 

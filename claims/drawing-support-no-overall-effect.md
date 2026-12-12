@@ -69,3 +69,4 @@ Same random-effects meta-analysis, transfer outcome. The pooled effect was g = �
 - [All three drawing conditions scored better than the control condition on the drawing test and performed equally well](drawing-outperforms-control-drawing-test.md) — related
 - [Drawing support that facilitates integration significantly increases comprehension, while support not expected to facilitate integration does not](integration-facilitation-significant-moderator.md) — related
 - [Generating drawings is effective for university students but largely ineffective for elementary-school children unless instructional support is extremely high](drawing-ineffective-elementary.md) — reports the opposite
+- [Among sixth grade participants, supported drawing conditions outperformed control and the most supported condition outperformed unsupported drawing on problem solving](sixth-grade-supported-drawing-problem-solving-advantage.md) — reports the opposite

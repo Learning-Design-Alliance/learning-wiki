@@ -57,3 +57,5 @@ Mixed-effects model on posttest item accuracy in a randomized 3x3 factorial expe
 - [An AP Chemistry learnersourcing crossover design comparing student-written explanations with answer-only practice produced no substantiated results because the posttest was never assigned](learnersourcing-crossover-posttest-unsubstantiated.md) — related
 - Diagrams improve posttest performance on posterior probability problems for students who answered the pretest correctly, whether or not the diagram text is redundant — related
 - For students who answered the pretest incorrectly, reading the lesson twice yielded higher posttest scores than either embedded questioning or elaborative interrogation — related
+- [Prompting eighth-graders to self-explain a biology text produced larger learning gains than reading the same text twice.](prompted-self-explanation-outperforms-rereading-biology.md) — reports the opposite
+- [Self-explanations were negatively correlated with transfer when learning with molecular-level diagrams](diagram-condition-self-explanations-negatively-correlated-with-transfer.md) — related

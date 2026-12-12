@@ -74,3 +74,4 @@ Review reports that WHY2/AutoTutor's LSA-based statistical matching and WHY2/Atl
 - [ITS significantly outperform large-group human instruction, individual computer-based instruction, and textbooks or workbooks, but not small-group or individual human tutoring](its-beats-large-group-cbi-textbooks-not-human-tutoring.md) — a broader claim this one bears on
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Content Acquisition Podcasts produced significantly higher posttest scores than textbook-based instruction for preservice teachers](caps-experiment-higher-posttest-preservice-teachers.md) — related
+- [A deep-level reasoning questions condition outperformed interactive AutoTutor in computer literacy, with preliminary physics results showing comparable gains](deep-level-questions-vicarious-beats-interactive-computer-literacy.md) — related

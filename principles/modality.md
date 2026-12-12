@@ -66,7 +66,7 @@ sources:
 # Modality Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 43 claims (13 for, 24 mixed, 6 against) · 37 studies (16 causal, 9 review, 7 theoretical, 4 quant-synthesis, 1 associational), `q1`–`q3` · 9 of 37 report an effect size · 38 claims rest on one study
+> **Evidence** · 45 claims (15 for, 24 mixed, 6 against) · 38 studies (17 causal, 9 review, 7 theoretical, 4 quant-synthesis, 1 associational), `q1`–`q3` · 10 of 38 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -185,6 +185,8 @@ Read against the model on 2026-10-19; the eight bullets that changed it now sit 
 - [Students using the Graphic novel and Narration (GN) mode performed significantly better on critical thinking posttest scores than those in the Graphic novel and Text (GT) mode and the Graphic novel, Text and Narration (GTN) mode.](../claims/gn-mode-significantly-outperforms-gt-and-gtn-modes.md) [+W] — attached 2026-11-03 from Hii et al. (2013), which proposed "Presenting graphics with audio narration rather than on-screen text reduces extraneous cognitive load and improves learning outcomes (modality principle)."; tests this page's relationship.
 - [Tutor-read instruction produces greater learning gains than self-read instruction for children learning from a multimedia science lesson](../claims/tutor-read-greater-gains-than-self-read.md) [+W] — attached 2026-11-03 from Anggoro et al. (2012), which proposed "Present text and images simultaneously to support integration of verbal and visual information in multimedia learning"; tests this page's relationship.
 - [Viewing captioned instructional videos significantly improves EFL learners' vocabulary acquisition compared to viewing without captions.](../claims/captions-improve-vocabulary-acquisition-efl.md) [-W] — attached 2026-11-03 from BavaHarji et al. (2014), which proposed "Captioned instructional videos should be used as a promising media to enhance EFL language learning, especially where multimedia technology tools are limited.".
+- [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](../claims/narration-beats-on-screen-text-exp1.md) [+W] — attached 2026-12-12 from Moreno et al. (1999), which proposed "Modality principle: present words in multimedia explanations as auditory narration rather than visual on-screen text"; tests this page's relationship.
+- [The narration advantage over on-screen text persists when verbal and visual materials are presented sequentially (Experiment 2)](../claims/modality-effect-persists-sequential-exp2.md) [+W] — attached 2026-12-12 from Moreno et al. (1999), which proposed "Modality principle: present words in multimedia explanations as auditory narration rather than visual on-screen text"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -13,7 +13,7 @@ generated:
 # Prompts
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 48 claims (15 for, 28 mixed, 5 against) · 50 studies (26 causal, 9 review, 6 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 11 of 50 report an effect size · 40 claims rest on one study
+> **Evidence** · 49 claims (16 for, 28 mixed, 5 against) · 51 studies (27 causal, 9 review, 6 quant-synthesis, 4 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 11 of 51 report an effect size · 41 claims rest on one study
 
 ## Description
 A prompt is a cue, question, or instruction embedded in a learning task that directs learner attention, elicits a response, or scaffolds a cognitive process at the moment it is needed. Prompts range from simple procedural reminders ("check your units") to elaborative questions ("why does this solution work?") to metacognitive self-questioning stems ("what strategy am I using, and is it working?").
@@ -95,6 +95,7 @@ Prompts work by triggering self-explanations and strategic processing that learn
 - [Metacognitive questioning produces higher post-intervention biology test scores than conventional classroom instruction in eighth-grade biology](../claims/metacognitive-questioning-biology-comprehension-gains.md) [+W] — attached 2026-12-11 from Sadykova A et al. (2024), which proposed "IMPROVE-adapted metacognitive prompt cards for eighth-grade biology topics"; tests this page's relationship.
 - [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](../claims/metacognitive-questioning-metacognition-gains.md) [+W] — attached 2026-12-11 from Sadykova A et al. (2024), which proposed "IMPROVE-adapted metacognitive prompt cards for eighth-grade biology topics"; tests this page's relationship.
 - [In Cycle 1, the availability of feedback prompts increased praise comments but decreased problem diagnosis and solution suggestion comments in pre-service teachers' peer feedback](../claims/prompts-increased-praise-reduced-diagnosis-solution.md) [~W] — attached 2026-12-11 from Franke et al. (2024), which proposed "Set of nine teaching-quality prompts embedded in LiveFeedback+ for Cycle 1"; tests this page's relationship.
+- [Automatic prompting was as effective as human prompting for learning with the computer interface](../claims/automatic-prompting-equivalent-to-human-prompting.md) [+W] — attached 2026-12-12 from Hausmann et al. (2002), which proposed "Automatic Prompting System (APS): a yoked, content-free computer prompter".
 
 ## The evidence by question
 

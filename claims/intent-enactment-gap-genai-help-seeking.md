@@ -83,3 +83,6 @@ Same correlational intent-enactment analysis, reporting null associations for le
 - [After-school moderated chat sessions enable scaffolded problem-solving discussion beyond classroom hours](after-school-chat-sessions-scaffold-problem-solving.md) — related
 - [The intervention increases students' intention to choose complex tasks and shifts goal orientation toward learning goals](intervention-increases-complex-task-intention-and-learning-goals.md) — related
 - [Executive help use is not significantly correlated with any achievement goal in an ILE](executive-help-no-goal-correlation.md) — related
+- [Achievement goal scores did not predict use of the Little Help or Step By Step strategies.](achievement-goals-not-predict-little-help-or-step-by-step.md) — related
+- [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related
+- [Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals](early-help-seeking-predicts-later-independent-solving.md) — related

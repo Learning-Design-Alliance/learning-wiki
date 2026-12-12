@@ -74,3 +74,5 @@ Experiment 2 memory task (final dataset of 27 participants, no attentional cue) 
 - [Incorrect information learned from a multiple-choice test is applied and reasoned with on conceptually related transfer questions](lures-transfer-erroneous-reasoning.md) — related
 - [Taking initial multiple-choice tests without feedback can lead students to later produce the incorrect lure answers they selected, even when an overall retrieval practice benefit occurs](multiple-choice-lures-can-be-learned-as-false-knowledge.md) — related
 - [Multiple-choice testing increases the later production of multiple-choice lures as answers on cued recall tests, even under warning against guessing](mc-testing-increases-lure-production.md) — related
+- [Synonym fillers do not increase false alarm rates or confidence in false alarms in delayed recognition](synonym-fillers-do-not-increase-false-alarms.md) — related
+- [Old items show lower hit rates in the presence of synonym fillers](synonym-fillers-lower-hit-rates-for-old-items.md) — related

@@ -68,3 +68,4 @@ Because the highest score across attempts was used for every rule, a disjunctive
 - [Measurement error can compound under conjunctive rules, so more information does not always increase decision accuracy](measurement-error-compounds-conjunctive-rules.md) — related
 - [Adding more tests moves overall passing rates in opposite directions depending on the decision rule](more-tests-passing-rates-vary-by-rule.md) — related
 - [Agreement between true and observed decisions changes in opposite directions for different rules and different agreement measures](agreement-patterns-vary-by-rule-and-measure.md) — related
+- [The conjunctive strategy produced higher fail rates and lower decision agreement than either compensatory strategy](conjunctive-strategy-higher-fail-rates.md) — related

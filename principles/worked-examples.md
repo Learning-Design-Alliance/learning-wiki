@@ -31,7 +31,7 @@ sources:
 # Worked Examples
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (22 for, 16 mixed, 3 against) · 33 studies (23 causal, 4 theoretical, 3 quant-synthesis, 3 review), `q1`–`q4` · 9 of 33 report an effect size · 36 claims rest on one study
+> **Evidence** · 45 claims (24 for, 17 mixed, 4 against) · 39 studies (27 causal, 5 theoretical, 4 review, 3 quant-synthesis), `q1`–`q4` · 9 of 39 report an effect size · 39 claims rest on one study
 
 ## Conditional relationship
 
@@ -104,6 +104,10 @@ Every claim previously listed here has been read against the model above and mov
 - [Worked examples show positive average effects on learning, but their effects on transfer are inconclusive and depend on specific instructional practices](../claims/worked-example-transfer-effects-inconclusive.md) [~M] — attached 2026-11-20 from Loretan et al. (2022), which proposed "Design worked examples for strategy learning with explicit student self-explanation and salient subgoals of the solution procedure"; tests this page's relationship.
 - [Worked examples speed subsequent solution of structurally similar test problems but not dissimilar ones](../claims/worked-example-test-speed-similar-only.md) [+W] — attached 2026-11-26 from John Sweller et al. (1985), which proposed "For novice algebra learners, use far more worked examples and far less conventional problem solving"; tests this page's relationship.
 - [Worked example groups made fewer mathematical errors on similar test problems than conventional problem groups](../claims/worked-examples-fewer-errors-similar-problems.md) [+W] — attached 2026-11-26 from John Sweller et al. (1985), which proposed "For novice algebra learners, use far more worked examples and far less conventional problem solving"; tests this page's relationship.
+- [Training with worked-out and completion problems yields higher transfer-test scores in statistics than training with conventional problems](../claims/conventional-lowest-transfer-scores-statistics.md) [+W] — attached 2026-12-12 from Paas (1992), which proposed "In domains where time and cognitive capacity are limiting factors, allocate instructional time for transfer training in favor of worked-out problems"; tests this page's relationship.
+- [Learning was best when source materials were problems to be solved rather than examples to study (Experiment 1)](../claims/experiment1-sources-as-problems-beat-examples.md) [-W] — attached 2026-12-12 from Trafton et al. (1994), which proposed "Apply the knowledge gained from an example to solving a new problem for the example to be most effective".
+- [Across exponent and geometry tasks, example-learning groups scored as well as or better than controls and learned in less time](../claims/example-learning-exponent-geometry-less-time-equal-or-better.md) [+W] — attached 2026-12-12 from Xinming Zhu et al. (1987), which proposed "Sequencing worked examples and problems so that each step motivates the next production"; tests this page's relationship.
+- [Benefits of reflection questions and elaborated examples depended on students' initial chemistry knowledge and math ability](../claims/prior-knowledge-math-moderate-example-reflection-benefits.md) [~W] — attached 2026-12-12 from Lee et al. (1998), which proposed "Supplement worked examples with additional explanations within the examples and reflection questions at the end of the examples"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

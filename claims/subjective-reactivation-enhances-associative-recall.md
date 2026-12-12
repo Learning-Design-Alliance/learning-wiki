@@ -68,3 +68,4 @@ Experiment 2 repeated-measures ANOVA on associative recall; the reactivation mai
 - [Congruency and reactivation affect associative memory independently, with no congruency × reactivation interaction in either experiment](no-congruency-reactivation-interaction.md) — related
 - [Subjective reactivation predicted item recognition of new descriptions in experiment 1, but this effect did not appear in experiment 2](reactivation-item-recognition-exp1.md) — related
 - [Congruent new information is better remembered, though strongly surprising incongruent information can also be learned well](memory-congruency-effect-prior-knowledge.md) — related
+- [Congruent sentence frames produced better recognition than incongruent frames, with a significant Congruency effect and Acquisition Task x Congruency interaction in Experiment 1](congruency-effect-recognition-exp1.md) — related

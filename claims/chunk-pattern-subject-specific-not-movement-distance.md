@@ -47,3 +47,4 @@ Analysis of temporal performance patterns from the same trial-and-error visuomot
 ## Related Claims
 - [Temporal patterns of learned sequence performance transfer from the nondominant to the dominant hand, but not vice versa, suggesting a role for the dominant hemisphere in chunk storage.](asymmetric-hand-transfer-of-chunk-temporal-patterns.md) — related
 - [Human subjects performing a visuomotor sequence showed clusters of elementary movements separated by long time gaps; cluster clarity and consistency rose from pre-test to post-test in one uncontrolled pre-post study.](spontaneous-chunking-visuomotor-sequence-learning.md) — related
+- [MOSAIC's chunk-combination error patterns conform to those of young children acquiring syntax](mosaic-syntactic-error-patterns-conform.md) — related

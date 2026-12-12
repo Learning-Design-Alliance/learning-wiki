@@ -1,0 +1,52 @@
+---
+type: claim
+title: In experiments on acquisition of test content, delayed feedback was superior to immediate feedback on the original criterion measure (average effect size -0.36)
+description: In experiments on acquisition of test content, delayed feedback was superior to immediate feedback on the original criterion measure (average effect size -0.36)
+id: test-content-experiments-delayed-feedback-superior-es-neg036
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-12
+evidence_strength: moderate
+newest_evidence: 1988
+sources:
+  - id: kulik-1988
+    resource: "https://doi.org/10.3102/00346543058001079"
+    title: "Kulik, J. A., & Kulik, C.-L. C. (1988). Timing of feedback and verbal learning. Review of Educational Research, 58(1), 79-97. https://doi.org/10.3102/00346543058001079"
+    author: "Kulik, J. A., & Kulik, C.-L. C."
+    q: 3
+    i: 1
+    kind: quant-synthesis
+    rigour: 2
+---
+
+# In experiments on acquisition of test content, delayed feedback was superior to immediate feedback on the original criterion measure (average effect size -0.36)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
+> **Currency** · newest study 1988 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i1` Across 14 test-content experiments, students receiving immediate feedback scored 0.36 standard deviations lower on the original criterion examination than students receiving delayed feedback. [→ Kulik 1988](#kulik-1988)
+
+## Evidence
+
+### Kulik 1988
+
+Kulik, J. A., & Kulik, C.-L. C. (1988). Timing of feedback and verbal learning. Review of Educational Research, 58(1), 79-97. https://doi.org/10.3102/00346543058001079
+
+`q3 · i1` · `quant-synthesis · r2`
+
+Meta-analytic pooling of 14 experiments in which the responses to be learned were answers to a specially constructed test; the article reports "The average effect size in the 14 studies was -0.36, t(l3) = -4.11, p \< .01," i.e., average effect size = -0.36, with results described as fairly homogeneous.
+
+> "The average effect size in the 14 studies was -0.36, t(l3) = -4.11, p \< .01. This means that criterion test scores of those receiving immediate feedback were 0.36 standard deviations lower than criterion test scores of those receiving delayed feedback."
+
+## Discussion
+
+
+## Related Claims
+- [Test Content Followup Retention Delayed Advantage Neg044](test-content-followup-retention-delayed-advantage-neg044.md)
+- [In applied classroom studies, immediate feedback on quizzes outperformed delayed feedback by 0.28 standard deviations on criterion examinations](applied-studies-immediate-feedback-es-028.md) — related
+- [Feedback-timing effect sizes differ across the three study types: applied studies, test-content experiments, and list-learning experiments](feedback-timing-effects-differ-across-study-types.md) — related
+- [List-learning experiments averaged 0.34 favoring immediate feedback, but effects varied widely across studies](list-learning-immediate-feedback-es-034-high-variability.md) — related
+- [In list-learning studies, immediate feedback helped when delayed feedback came after each item (ES 0.55) but not when delayed until after the whole list (ES -0.24)](list-learning-delay-timing-moderator-after-item-vs-after-test.md) — related

@@ -51,3 +51,4 @@ Covariate and exploratory regression analyses in the same experiment; the full m
 - [Ten extra days of WM training before the second post-test had no significant impact on results](extra-ten-days-training-no-impact.md) — related
 - [Hands-on time was not correlated with transfer performance, and group-size effects on transfer were unchanged after adjusting for pre-test, post-test or hands-on time](hands-on-time-not-correlated-transfer.md) — related
 - [The engagement-level gradient in prompting gains was not attributable to instructional time alone](gradient-not-time-on-task.md) — related
+- [In a 10-day classroom mastery experiment, achievement reached mastery levels but learning-time trends did not decrease as mastery theory predicts](study1-achievement-mastery-without-time-variability-reduction.md) — related

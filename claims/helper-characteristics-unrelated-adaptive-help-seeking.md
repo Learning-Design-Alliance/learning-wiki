@@ -51,3 +51,4 @@ Three multilevel models examined helper prosocial, academic, and disruptive beha
 - [Early adolescents who do not identify a peer helper have lower peer academic reputations and higher help avoidance than classmates who do identify a helper](no-peer-helper-lower-academic-reputation-more-avoidant.md) — related
 - [Students' own disruptive behavior is positively related to increases in expedient help-seeking with peers](own-disruptive-behavior-higher-expedient-help.md) — related
 - [Perceived teacher help is positively related to changes in adaptive help-seeking and negatively related to changes in expedient help-seeking with peers across the school year](teacher-help-predicts-adaptive-and-lower-expedient-help-seeking.md) — related
+- [Peer helper characteristics and friendship affiliation are unrelated to changes in adaptive help seeking with peers](peer-helper-characteristics-unrelated-adaptive-help.md) — possibly the same claim (merge candidate)

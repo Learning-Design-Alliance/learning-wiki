@@ -48,3 +48,4 @@ Mixed-model analysis of students' roleplay ratings by psychiatric disorder, with
 - [Severe depressive symptoms co-occur with self-harm and suicidal tendencies among vocational students](severe-depression-co-occurs-self-harm-suicidal-tendencies.md) — related
 - [Students' ratings of SP feedback do not differ significantly across the four played psychiatric disorders](feedback-ratings-no-disorder-difference.md) — reports the opposite
 - [Students and teachers evaluate standardized patients' roleplay and feedback very well in psychiatric communication training](sp-roleplay-feedback-rated-very-well.md) — related
+- [Somatoform and Major Depression show an additive effect on endorsement of the MCMI-III sleep item, for which a disjunctive model is not appropriate](mcmi-iii-somatoform-depression-additive-endorsement.md) — related

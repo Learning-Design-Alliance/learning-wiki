@@ -48,3 +48,4 @@ Qualitative interpretation of the prompt type co-occurrence network (Fig. 5), de
 - A small set of dominant prompt labels structures the literature, led by metacognitive and self-explanation prompts — related
 - Most prompt labels do not co-occur with other labels, indicating studies narrowly focus on single prompt characteristics — reports the opposite
 - The four-dimension typology mapped well onto prompt labels, with function labels most frequent and three new presentation subcategories added — related
+- [Instructional techniques map onto specific learning functions: spacing to memory, worked examples to induction, self-explanation to sense-making](instructional-techniques-map-to-learning-functions.md) — related

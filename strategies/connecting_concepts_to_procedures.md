@@ -65,6 +65,7 @@ The strategy rests on a well-documented reciprocal relationship: growth in one k
 - [Comparing Cases](../elements/comparing-cases.md) — contrast supports abstraction of the concept underlying different procedures
 - [Use properly designed quantitative problems to reveal and reinforce students' conceptual understanding](quantitative-problems-reveal-conceptual-understanding.md)
 - [Use the SHM derivation to integrate conceptual and mathematical reasoning in the introductory course](shm-derivation-integrates-conceptual-math-reasoning.md)
+- [Sequence mathematics instruction to iterate between lessons on concepts and lessons on procedures](iterate-between-concept-and-procedure-lessons.md)
 
 ## Related Elements
 - [Analogies](../elements/analogies.md) — bridge unfamiliar procedures to familiar conceptual structures

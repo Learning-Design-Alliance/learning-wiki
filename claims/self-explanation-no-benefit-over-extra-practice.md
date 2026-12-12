@@ -55,3 +55,6 @@ Order × Explanation Condition interaction (Fs < 1), indicating that self-explan
 - [Contrasting cases instruction without self-explanation prompts did not improve conceptual or procedural learning of fraction division](contrasting-cases-alone-no-fraction-division-benefit.md) — related
 - [Neither self-explanation prompts nor instructional condition improved children's conceptual knowledge of mathematical equivalence, though all groups gained over the delay](neither-manipulation-improved-conceptual-knowledge.md) — related
 - [In Experiment 2, with time on task controlled by a 7-hour limit, the Explanation condition showed a marginally significant learning-gain advantage, concentrated on Reason and Not Enough Info items](self-explanation-cognitive-tutor-experiment2-time-controlled.md) — reports the opposite
+- [Adding diagram application explanations to practice showed no additive learning benefits over diagram interaction alone](diagram-application-explanations-no-additive-benefit.md) — related
+- [Incorrect solutions in worked examples did not affect near transfer in either experiment](incorrect-solutions-no-near-transfer-effect.md) — related
+- [No reliable main effects or interaction on the chapter exam, with a marginal LSD advantage for complete self-explanation over complete paraphrase](hausmann-vanlehn-se-exam-null-marginal-lsd.md) — related

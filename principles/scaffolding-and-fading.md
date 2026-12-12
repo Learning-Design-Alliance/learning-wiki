@@ -47,7 +47,7 @@ sources:
 # Scaffolding and Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 49 claims (23 for, 24 mixed, 2 against) · 49 studies (18 causal, 11 review, 8 theoretical, 4 associational, 4 qualitative, 3 quant-synthesis, 1 design), `q1`–`q4` · 7 of 49 report an effect size · 42 claims rest on one study
+> **Evidence** · 51 claims (24 for, 25 mixed, 2 against) · 50 studies (19 causal, 11 review, 8 theoretical, 4 associational, 4 qualitative, 3 quant-synthesis, 1 design), `q1`–`q4` · 8 of 50 report an effect size · 44 claims rest on one study
 
 ## Conditional relationship
 
@@ -121,6 +121,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Adaptive fading adjusted to discourse quality is reported as more effective than fixed fading regimes for developing internal script components, but long-term evidence is lacking](../claims/adaptive-fading-beats-fixed-regimes-short-term.md) [+W] — attached 2026-10-22 from Noroozi et al. (2018), which proposed "Design second-order argument scaffolding through a three-step guideline: diagnose internal scripts, adapt support, fade adaptively"; tests this page's relationship.
 - [Fading of instructional support in collaborative argumentation has produced mixed results, with effectiveness depending on the fading criterion used](../claims/fading-collaborative-argumentation-mixed-results.md) [~W] — attached 2026-10-22 from Noroozi et al. (2018), which proposed "Design second-order argument scaffolding through a three-step guideline: diagnose internal scripts, adapt support, fade adaptively"; tests this page's relationship.
 - [Post-lab quiz scores showed no statistically significant difference between Maximally Scaffolded and Reduced Scaffolding groups in an undergraduate electronics lab](../claims/no-significant-difference-ms-rs-postlab-quiz.md) [~W] — attached 2026-11-17 from Evan Halstead (2016), which proposed "Simply deleting steps from cookbook lab guides may not be sufficient to increase students' takeaway from lab activities"; tests this page's relationship.
+- [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](../claims/adaptive-fading-lab-delayed-transfer-advantage.md) [+M] — attached 2026-12-12 from Ron J. C. M. Salden et al. (2009), which proposed "Fade worked-out examples adaptively, basing the fading rate on the quality of students' self-explanations"; tests this page's relationship.
+- [In the classroom study, adaptive fading beat pure problem solving on the delayed posttest, but its advantage over fixed fading was not significant](../claims/adaptive-fading-classroom-delayed-transfer-mixed.md) [~M] — attached 2026-12-12 from Ron J. C. M. Salden et al. (2009), which proposed "Fade worked-out examples adaptively, basing the fading rate on the quality of students' self-explanations"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -196,6 +198,7 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - [Scaffold reflection prompts in assessment tasks early, then remove the scaffolding to promote autonomy](../strategies/scaffold-reflection-prompts-assessment-tasks.md)
 - [Use less-structured, multi-part problems with scaffolding that is gradually faded, plus grade incentives, to develop expert-like problem solving](../strategies/less-structured-problems-scaffolding-fading-strategy.md)
 - [Use worked cases, part task practice, hints and gradually increasing task complexity to prepare novices for open cases](../strategies/scaffold-open-cases-worked-examples-hints.md)
+- [Skip or negotiate help delivery to protect independence, but provide help when confidence is low](../strategies/conditional-help-delivery-tactic.md)
 
 ## Key Sources
 - Kupers, E., van Dijk, M., & van Geert, P. (2017). Changing Patterns of Scaffolding and Autonomy During Individual Music Lessons: A Mixed Methods Approach. *Journal of the Learning Sciences, 26*(1), 131-166. [https://doi.org/10.1080/10508406.2016.1259624](https://doi.org/10.1080/10508406.2016.1259624)

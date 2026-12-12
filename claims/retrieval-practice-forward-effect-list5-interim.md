@@ -76,3 +76,4 @@ Planned contrast comparing overt retrieval practice with JOLs with word stems on
 - [In paired-associate learning, interim testing about doubles recall of new face-name and foreign-translation pairs relative to a distractor control](forward-testing-paired-associates.md) — related
 - [In single item learning, interim testing of studied lists roughly doubles recall of new items compared with distractor or restudy control groups](forward-testing-single-items-doubled-recall.md) — related
 - [In self-paced learning, interim testing maintains study-time allocation across successive lists, preventing the decline seen without tests](interim-testing-maintains-study-time.md) — related
+- [Taking initial tests on a series of word lists enhances final free-recall performance relative to studying without initial tests](initial-testing-enhances-final-recall.md) — related

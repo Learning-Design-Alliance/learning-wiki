@@ -12,7 +12,7 @@ generated:
 # Generalizability theory (G-theory) for multi-facet reliability analysis
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 14 claims (14 for) · 7 studies (5 associational, 1 design, 1 theoretical), `q2`–`q3` · 1 of 7 report an effect size · 14 claims rest on one study
+> **Evidence** · 15 claims (15 for) · 8 studies (5 associational, 1 review, 1 design, 1 theoretical), `q2`–`q3` · 1 of 8 report an effect size · 15 claims rest on one study
 
 ## Description
 Generalizability theory (G-theory), developed by Cronbach, models an observed score as a universal score plus multiple sources of variation called facets. Unlike Cronbach's alpha, which "estimates only one facet as a source of measurement error", G-theory "enables the calculation of multiple sources of error with a single measurement" using ANOVA techniques, yielding a G coefficient for relative reliability and a dependability (D) index for absolute reliability. In OSCEs the facets can include stations, standardized patients, examiners, scenarios/sites, and occasions.
@@ -30,6 +30,7 @@ Generalizability theory (G-theory), developed by Cronbach, models an observed sc
 - **Brennan's multivariate generalizability theory perspective adapts Cronbach et al. (1972) for practitioner accessibility**: Chapters 9 to 12 present the author's own perspective on multivariate generalizability theory, inspired by Cronbach et al. (1972) but with "notieeable differences in emphasis, coverage, and notational conventions." An important goal is making multivariate generalizability theory more accessible to practitioners, and the treatment illustrates its similarities to and differences from univariate theory. (Robert L. Brennan (2001))
 - **Generalizability theory's distinguishing feature is a conceptual framework permitting a multifaceted perspective on measurement error**: The preface identifies the theory's conceptual framework as its most distinguishing feature because it "permits a multifaceted perspective on measurement error and its components." This rich conceptual framework is married to powerful but sometimes complicated statistical procedures, and the book gives substantial attention to both the conceptual framework and the statistical machinery rather than to either alone. (Robert L. Brennan (2001))
 - **Multivariate generalisability theory model of composite portfolio reliability**: The article models the WBA toolbox with multivariate generalisability theory, nesting assessment scores within residents and crossing residents with fixed WBA methods, with assessment numbers set to harmonic means. It notes the theory "enables convenient estimation not only of composite reliability but also of the relative contribution of each of the subtests to the overall universe score (weighting), thereby providing suggestions for improving the reliability." G- and D-studies then estimate variance components and optimal weights. (Moonen-van Loon et al. (2013))
+- **Generalizability theory decomposition of performance assessment error into person, rater, task, and interaction components**: Generalizability theory treats a performance assessment score as a sample from a universe of tasks and raters, decomposing observed variance into person, rater, task, and interaction components that differ in relevance for relative versus absolute decisions. The article applies this framework, using variance components from Baker (1992) and Shavelson, Gao, and Pine (1993), showing that for absolute decisions based on different samples of tasks and raters, 'all variance components except that for persons contribute to error'. (Linn et al. (1994))
 
 ### Claims
 - [In the G-study, residual error (51%), stations (11.4%), and their interactions dominate OSCE variance, while sites and test versions contribute almost none](../claims/osce-variance-components-residual-stations.md) [+M]
@@ -46,6 +47,7 @@ Generalizability theory (G-theory), developed by Cronbach, models an observed sc
 - [The traditional standard error understates uncertainty for absolute, standards-based score interpretations](../claims/traditional-se-underestimates-absolute-uncertainty.md) [+M]
 - [Combining WBA tools in a portfolio reaches a reliability coefficient of 0.80 with seven mini-CEX, eight DOPS, and one MSF round (six DOPS and five mini-CEX for the year-1 portfolio)](../claims/portfolio-composite-reliability-g08.md) [+M]
 - [Multivariable optimisation of WBA weights minimising SEM yields weights of 0.371 (DOPS), 0.314 (mini-CEX), 0.314 (MSF) for the complete dataset and 0.316, 0.342, 0.342 for year 1](../claims/optimised-wba-weights-sem-minimisation.md) [+M]
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](../claims/many-tasks-needed-performance-assessment-generalizability.md) [+M]
 
 ## Related Research Methods
 -
@@ -60,3 +62,4 @@ Generalizability theory (G-theory), developed by Cronbach, models an observed sc
 - Shavelson, R. J., Gao, X., & Baxter, G. P. (1993). Sampling Variability of Performance Assessments. CRESST/Center for the Study of Evaluation, University of California, Los Angeles. https://eric.ed.gov/?id=ED359229
 - Robert L. Brennan. (2001). Generalizability Theory. Springer. https://doi.org/10.1007/978-1-4757-3456-0
 - Moonen-van Loon, J. M. W., Overeem, K., Donkers, H. H. L. M., van der Vleuten, C. P. M., & Driessen, E. W. (2013). Composite reliability of a workplace-based assessment toolbox for postgraduate medical education. Adv in Health Sci Educ. https://doi.org/10.1007/s10459-013-9450-z
+- Linn, R. L., & Burton, E. (1994). Performance-based assessment: Implications of task specificity. Educational Measurement: Issues and Practice. https://doi.org/10.1111/j.1745-3992.1994.tb00778.x

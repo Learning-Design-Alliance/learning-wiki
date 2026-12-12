@@ -69,3 +69,4 @@ Latent variable correlations among the three ASC factors. The article reports th
 - [Dimensional comparisons: achievement–self-concept paths are positive in similar subjects but negative in dissimilar subjects](moller-2020-dimensional-comparisons-path-coefficients.md) — a broader claim this one bears on
 - [Self-concept relations align with a verbal–mathematical continuum ordering the sciences from physics (most mathematical) to chemistry to biology (most verbal)](verbal-mathematical-continuum-science-order.md) — related
 - [In CORE-model classes, mathematical communication, connection and disposition are significantly intercorrelated](core-class-communication-connection-disposition-correlations.md) — related
+- [Academic self-concept factors are weakly intercorrelated despite substantially correlated achievements across domains (Study 1)](asc-uncorrelated-achievements-correlated-study1.md) — related

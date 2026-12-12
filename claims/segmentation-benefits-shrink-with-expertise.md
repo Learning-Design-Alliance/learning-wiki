@@ -144,3 +144,5 @@ The review reports Spanjers et al.'s (2010) experiment on probability calculatio
 - [Undergraduates chose Segmentation-aligned material more often than teachers (100% vs 60%), attributed to expertise reversal](segmentation-choice-undergraduates-exceed-teachers.md) — a narrower finding that bears on this claim
 - [Load-reducing training strategies benefited low-experienced learners more than the full learner sample, consistent with cognitive load theory](id-ptt-experience-moderator.md) — related
 - [Functional alignment and cognitive-load displacement are key boundary conditions for embodied learning](functional-alignment-boundary-condition-embodied.md) — related
+- [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](exp1-instructional-efficiency-advantage.md) — related
+- [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](exp4-no-benefit-expert-learners.md) — related

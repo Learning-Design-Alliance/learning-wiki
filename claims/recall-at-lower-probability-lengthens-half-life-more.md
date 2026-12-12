@@ -59,3 +59,4 @@ The rules restate, at the level of single items in a large app population, three
 - [Repeated retrieval practice alters the rate at which learned items are forgotten, according to learn-to-criterion studies and forgetting-curve analyses the chapter reviews](repeated-retrieval-alters-the-rate-of-forgetting.md) — related
 - [Regression analysis shows the spacing effect holds in aggregate and the select group's advantage over other groups increases with number of reviews](spacing-effect-and-advantage-grows-with-reviews.md) — related: spacing in another app's logs
 - [Retrieval difficulty, not criterion level per se, accounts for the memorial benefit of correct retrievals](retrieval-difficulty-not-criterion-level-drives-benefit.md) — related
+- [Practice spacing optimization: high-probability scheduling under high failure costs, but some spacing is always preferred](pso-some-spacing-always-preferred.md) — related

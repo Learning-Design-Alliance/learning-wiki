@@ -13,7 +13,7 @@ generated:
 # Activation-Based ACT-R Model of the Spacing Effect
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 3 studies (2 theoretical, 1 causal), `q1`–`q2` · 0 of 3 report an effect size · 6 claims rest on one study
 
 ## Description
 Pavlik and Anderson (2005) extended the ACT-R declarative-memory equation to explain the spacing effect. An item's activation is the log of a sum of traces, one per practice, each decaying as a power of the time since that practice. The extension is that each trace's decay rate is set by the item's activation at the moment of practice: a trace laid down while the item is still highly active (shortly after the last practice) decays faster than one laid down after the item has faded. Massed practice therefore buys a quick gain that is lost quickly, and spaced practice a slower gain that lasts. In the article the model predicts correctness of recall from activation.
@@ -33,11 +33,13 @@ The model accounts for three patterns in the wiki: Pavlik and Anderson's own Jap
 - Long-term recall of paired associates; choosing the spacing of practice for a given retention interval.
 
 ## Claims
+
 - [The activation-based ACT–R model closely mirrors the experiment's data and fits better than the Raaijmakers SAM model on the restricted data set](../claims/actr-model-fits-experiment-better-than-sam.md) [+M]
 - [The model captures Bahrick's crossover interaction between spacing and 30-day retention in Spanish–English vocabulary data](../claims/model-captures-bahrick-crossover.md) [+M]
 - [The model captures nonmonotonic spacing effects, where wider spacing does not always improve later performance](../claims/model-captures-nonmonotonic-spacing.md) [+M]
 - [Participants forgot more over a 7-day retention interval than a 1-day interval, and performed worse during practice with wider spacing](../claims/retention-interval-and-practice-spacing-costs.md) [~M]
 - [Spacing effects occur on many time scales, and the single-scale SAM model cannot explain effects across different time scales](../claims/sam-single-time-scale-limitation.md) [~W]
+- [Forgetting rate of a learning event depends on activation at practice time, capturing the spacing effect](../claims/decay-depends-on-activation-spacing-effect.md) [+W] — attached 2026-12-12 from Philip I Pavlik Jr. et al. (2007), which proposed "Dynamic structural model of knowledge component practice based on ACT-R activation"; tests this page's relationship.
 
 ## Related Theories
 - [Power Law of Forgetting](power-law-of-forgetting.md): each trace decays as a power function.

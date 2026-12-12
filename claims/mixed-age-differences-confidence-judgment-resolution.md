@@ -59,3 +59,4 @@ Narrative review statement: the literature is mixed on age differences in confid
 - [Semantic integration of memorized words induces false memory: false-alarm rates are higher to semantically related lure probes than to unseen new probes](semantic-integration-false-memory-lure-probes.md) — related
 - [Older age is associated with poorer face recognition: lower d′, higher false alarm rate, and longer response time](aging-poorer-face-recognition-dprime-false-alarm.md) — related
 - [Confidence and correctness correlate weakly or not at all on deceptive intellective tasks](weak-confidence-accuracy-correlation-intellective.md) — related
+- [Synonym fillers do not increase false alarm rates or confidence in false alarms in delayed recognition](synonym-fillers-do-not-increase-false-alarms.md) — related

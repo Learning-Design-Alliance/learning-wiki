@@ -57,3 +57,4 @@ The CCSR report compares Chicago Public Schools reforms that sorted algebra stud
 - [Below-norm students' algebra test scores improved despite having lower-skill peers post-policy, consistent with additional supports offsetting compositional decline](below-norm-scores-improved-despite-lower-peers.md) — reports the opposite
 - [Quality of explanations is higher in groups containing above-average students than in groups without them](group-expertise-raises-explanation-quality.md) — related
 - [The average positive effect of rank feedback under relative grading is driven by improvement of low-performing students, consistent with a pass-threshold mechanism](pass-threshold-mechanism-drives-average-effect.md) — related
+- [A Beijing class completed the 3-year algebra and geometry curriculum in 2 years with slightly higher test scores than regular classes](three-year-chinese-curriculum-completed-in-two-years.md) — related

@@ -58,3 +58,4 @@ Summary of ANOVA results from the five-condition experiment; the quote reports "
 - [Reducing extraneous cognitive load is not a significant moderator of drawing support effects on comprehension](extraneous-load-reduction-non-significant-moderator.md) — related
 - [Students found diagrams much easier to remember than equations, but omitted non-salient diagram features such as bar widths encoding relative magnitude](diagrams-easier-to-recall-than-equations.md) — related
 - [Text-only conversational AI can create a fluency effect: reduced extraneous load without added germane load inflates perceived understanding without improving learning outcomes](fluency-effect-illusion-of-learning-text-only-ai.md) — related
+- [Tutor log data show no condition differences in answer or reason entry times, arguing against extraneous cognitive load as the main explanation for diagram interaction benefits](tutor-log-no-extraneous-load-time-differences.md) — related

@@ -48,3 +48,5 @@ Analysis of tutor log data in Experiment 2: all new models suggest splitting Com
 ## Related Claims
 - [LFA identifies over-taught and under-taught skills, and split skills can hide under-practiced subskills such as CMsegment](lfa-identifies-overtaught-undertught-skills.md) — related
 - [The Embed difficulty factor increases the difficulty of Circle-area, with CAembed introduced after students have practiced CAalone](embed-factor-increases-circle-area-difficulty.md) — related
+- [Splitting Compose-by-multiplication by geometric quantity reveals a hidden knowledge component: CMsegment starts at .32 success probability while CMarea ends at .96](cm-segment-blip-hidden-knowledge-component.md) — possibly the same claim (merge candidate)
+- [LFA parameter estimates identify over-taught and under-taught skills: Parallelogram-side is over-practiced while Trapezoid-height and CMsegment are under-practiced](lfa-identifies-over-and-under-taught-skills.md) — related

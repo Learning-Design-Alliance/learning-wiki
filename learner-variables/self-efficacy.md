@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 418 claims (320 show a difference, 58 mixed, 40 no difference) · 328 studies (112 causal, 104 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 68 of 328 report an effect size · 413 claims rest on one study
+> **Evidence** · 419 claims (321 show a difference, 58 mixed, 40 no difference) · 329 studies (113 causal, 104 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 68 of 329 report an effect size · 414 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -467,6 +467,7 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [A 12-session imagery and self-efficacy intervention significantly improved alpine skiers' imagery abilities and physical self-efficacy (p ≤ 0.05)](../claims/imagery-self-efficacy-intervention-improved-pst-indicators.md) [+M] — measured as an outcome of the instruction studied
 - [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](../claims/peer-mentoring-raises-self-confidence-or-students.md) [+M] — measured as an outcome of the instruction studied
 - [SISTEM educators' retrospective ratings of science-teaching self-efficacy and beliefs significantly increased after participation, with one item only marginally significant](../claims/sistem-educator-science-self-efficacy-gains.md) [~M] — measured as an outcome of the instruction studied
+- [The motivational manipulations raised children's perceived competence at the computer games](../claims/cordova-lepper-1996-perceived-competence.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

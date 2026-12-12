@@ -78,6 +78,7 @@ Help seeking depends on learners first accurately judging their own comprehensio
 - [Add a self-questioning step to the help-seeking process: question oneself before deciding to ask others](self-questioning-before-asking-help.md)
 - [Train students and tutors in question-asking skills to support self-regulated learning during tutoring](train-question-asking-skills-tutoring.md)
 - [Manage activity structure and provide alternative help resources when the teacher is unavailable](activity-structure-and-alternative-help-resources-strategy.md)
+- [Teachers should explicitly explain how and when to seek help from peers and monitor expedient help exchanges](teach-explicit-peer-help-seeking-norms.md)
 
 ## Examples
 - **Intelligent tutoring systems** (e.g., Carnegie Learning's MATHia, ASSISTments) implement on-demand hint sequences; research on the Geometry Tutor showed that hint quality and learner persistence in using them, not mere availability, determine learning gains.

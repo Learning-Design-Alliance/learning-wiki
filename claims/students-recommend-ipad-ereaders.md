@@ -52,3 +52,4 @@ Conclusion-section report of the treatment group's survey responses after the fi
 - [Trainees most often checked new-word pronunciation with online dictionaries, but rarely checked words they believed they already knew](online-dictionary-pronunciation-checking.md) — related
 - [Participants judged the iPad slightly more useful for output-of-information activities than for input activities such as typing data](ipad-output-activities-more-useful-than-input.md) — related
 - [Most students reported increased reading comprehension and motivation after using Lëttëra](lettera-satisfaction-motivation-perceptions.md) — related
+- [A majority of students select text while reading for purposes other than note-taking, most often to help them focus](selecting-to-read-common-behavior.md) — related

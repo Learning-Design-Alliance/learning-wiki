@@ -51,3 +51,4 @@ Hierarchical regressions on the N = 525 sample predicting four outcomes; goal or
 - [Performance-avoid goals negatively predict academic efficacy and positively predict avoiding help-seeking and test anxiety, but do not significantly predict self-regulated learning](performance-avoid-goals-predict-maladaptive-outcomes.md) — related
 - [Performance-approach goals are not the strongest predictor of the studied outcomes; their only significant regression prediction is a weak one for test anxiety](performance-approach-goals-weak-predictor.md) — related
 - [Adaptive help seeking is a self-regulatory behavioral strategy, distinct from dependent help seeking](adaptive-versus-dependent-help-seeking.md) — related
+- [Academic self-efficacy predicts teacher-rated help-seeking tendencies above and beyond prior achievement](self-efficacy-unique-predicts-help-seeking.md) — related

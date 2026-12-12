@@ -53,3 +53,4 @@ Model M2 in the explanatory IRT analysis, run on the 738 of the study's 999 chil
 - [Interactive tutoring feedback leads to greater progression in children's analogy solving than multiple-try feedback, which is more effective than no feedback](tutoring-feedback-greatest-analogy-gains-children.md) — related
 - [Working memory capacity is related to initial analogical reasoning ability in children](wm-related-initial-analogy-ability.md) — related
 - [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related
+- [Feedback from the materials improved performance and gains persisted at posttests](tudge-study2-feedback-improves-retention.md) — related

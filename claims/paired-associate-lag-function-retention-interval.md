@@ -66,3 +66,5 @@ The review attributes these paired-associate lag-function shapes to Peterson, Hi
 - [Even with relaxed monotonic response assumptions, generalized SST cannot produce nonmonotonic lag functions](sst-cannot-produce-nonmonotonic-lag-functions.md) — reports the opposite
 - [Meta-analysis of 829 conditions from 72 articles shows spaced repetitions increasingly exceed the independence baseline as lag grows](superadditivity-ubiquitous-meta-analysis.md) — related
 - [The SAM spacing model can generate non-monotonic spacing effects, as shown by its fit to Young's 1971 data](sam-model-generates-nonmonotonic-spacing-young-1971.md) — related
+- [In paired vocabulary drill, longer lags between feedback tests sharply reduce accuracy on the second same-day test](longer-lags-reduce-sameday-test2-accuracy.md) — a narrower finding that bears on this claim
+- [Longer lags between feedback tests significantly improve recall on a delayed final test, given 1 day or 1 week later](longer-lags-improve-delayed-final-test-recall.md) — a narrower finding that bears on this claim

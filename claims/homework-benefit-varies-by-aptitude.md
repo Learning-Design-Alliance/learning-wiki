@@ -90,3 +90,4 @@ Averaging of the Table IV line-fit slopes across the five semesters, plotted aga
 - [Two analyses found no evidence that homework copying explains the negative homework benefit for lower-aptitude students](no-evidence-homework-copying-explains-negative-benefit.md) — related
 - [Participation in the Public Exam revision process is positively correlated with average exam grade in an introductory physics course (slope 0.142±0.028, p=3.1×10⁻⁷)](participation-exam-grade-correlation-nmsu-physics.md) — related
 - [Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones](aptitude-process-interactions-help-seeking.md) — related
+- [Doing homework in Andes raised physics exam performance by approximately one standard deviation over pencil-and-paper homework in a US Naval Academy field evaluation](andes-homework-support-increases-learning.md) — related

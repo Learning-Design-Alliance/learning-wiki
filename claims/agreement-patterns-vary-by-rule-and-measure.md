@@ -87,3 +87,4 @@ Conditional measures split by true mastery status reverse: accuracy "increases f
 - [Compensatory rules that add scores provide the most consistently accurate decisions across the simulated conditions](compensatory-rules-most-consistently-accurate.md) — related
 - [Measurement error can compound under conjunctive rules, so more information does not always increase decision accuracy](measurement-error-compounds-conjunctive-rules.md) — related
 - [Allowing multiple attempts to pass raises passing rates but misclassifies more true non-masters as masters](retest-opportunities-accuracy-tradeoff.md) — related
+- [The conjunctive strategy produced higher fail rates and lower decision agreement than either compensatory strategy](conjunctive-strategy-higher-fail-rates.md) — related

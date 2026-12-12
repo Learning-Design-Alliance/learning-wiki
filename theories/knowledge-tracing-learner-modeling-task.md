@@ -18,7 +18,7 @@ sources:
 # Knowledge Tracing as a Learner-Modeling Task
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 4 studies (3 design, 1 causal), `q1`–`q2` · 0 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (5 for, 3 mixed) · 5 studies (4 design, 1 causal), `q1`–`q2` · 0 of 5 report an effect size · 8 claims rest on one study
 
 ## Description
 The survey defines knowledge tracing (KT) as a learner-modeling task over sequences of exercise interactions: "knowledge tracing aims to monitor students’ evolving knowledge states during the learning process and predict their performance on future exercises." Each interaction pairs an exercise, its knowledge concepts, a correctness label and side information, and the traced states can then be used to individualize students' learning schemes.
@@ -46,6 +46,7 @@ The survey defines knowledge tracing (KT) as a learner-modeling task over sequen
 - [PSI-KT's inferred cognitive traits forecast interpretable behavioral outcomes, personalizing the rate of forgetting and predicting initial performance on novel KCs](../claims/psi-kt-traits-forecast-behavioral-outcomes.md) [+W] — attached 2026-12-10 from Hanqi Zhou et al. (2024), which proposed "Four interpretable learner-specific cognitive traits govern knowledge dynamics".
 - [SPARFA-Trace outperforms knowledge tracing in predicting responses for new learners in an OpenStax Tutor computer engineering course](../claims/sparfa-trace-beats-kt-new-learners.md) [~M] — attached 2026-12-10 from Lan et al. (2013), which proposed "SPARFA-Trace: blind approximate Kalman filtering framework for joint time-varying learning and content analytics".
 - [In synthetic experiments, SPARFA-Trace concept knowledge state estimates become increasingly accurate over time and degrade as missing observations increase](../claims/sparfa-trace-synthetic-tracing-accuracy.md) [+W] — attached 2026-12-10 from Lan et al. (2013), which proposed "SPARFA-Trace: blind approximate Kalman filtering framework for joint time-varying learning and content analytics".
+- [Truncating the contextual guess-and-slip training set yields significantly better prediction of future performance than the Dirichlet Priors approach in all three Cognitive Tutor data sets](../claims/contextual-trunc-beats-dirichlet-priors-three-tutors.md) [+W] — attached 2026-12-12 from Ryan S.J.d. Baker et al. (2008), which proposed "Contextual Guess and Slip: estimating guess and slip probabilities per action from contextual information".
 
 ## Related Theories
 - Adaptive Learning

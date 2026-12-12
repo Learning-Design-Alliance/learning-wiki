@@ -48,3 +48,6 @@ A pilot eyetracking study on 4 students in the 2-window/2-list condition. The ar
 - [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related
 - [Readers with a study goal generate more forward/predictive inferences during reading than readers with an entertainment goal](study-goal-more-predictive-inferences.md) — related
 - [Two-window browser with explicit instructions improved understanding in history but not clearly in science](two-window-browser-instructions-history-not-science.md) — related
+- [Students who wrote arguments from web sources were more likely to recognize the deep-structure analogy to the Potato Famine (Experiments 1 and 2)](argument-web-sources-deep-analogy-recognition.md) — related
+- [Argument writing tasks produce better understanding of multi-source web text than narrative or essay writing on transformed sentences, inference verification, and critical analogy measures](argument-writing-better-understanding-than-narrative-essay.md) — related
+- [Eyetracking pilot: argument-condition readers showed a second reading phase and spent more total time on inference-relevant sentences](eyetracking-argument-selective-rereading.md) — possibly the same claim (merge candidate)

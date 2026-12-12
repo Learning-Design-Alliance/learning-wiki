@@ -50,3 +50,4 @@ The review reports the Iyengar and Lepper (1999) experiments, in which children 
 - [S JOSs were discriminating but not predictive of later solving success in Experiments 1 and 2](s-jos-not-predictive-of-solving.md) — related
 - [In Experiment 2, assessment condition differentially affected pupils' anagram difficulty choice, with easier anagrams chosen under grading conditions](assessment-condition-affects-anagram-choice.md) — related
 - [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](overmotivation-worse-anagram-performance.md) — related
+- [Offering choice over instructionally incidental features increased children's liking of the activity](cordova-lepper-1996-choice-liking.md) — a narrower finding that bears on this claim

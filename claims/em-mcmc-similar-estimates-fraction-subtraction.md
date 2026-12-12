@@ -51,3 +51,4 @@ Real-data analysis of "responses of 2,144 middle school stu- dents to 15 fractio
 - [An analysis of fraction subtraction data is provided as an empirical example of the higher-order cognitive diagnosis model](fraction-subtraction-data-analysis-example.md) — related
 - [Simulation results are presented to examine estimation performance and to examine the sensitivity of classification to model misspecification in the higher-order model](classification-sensitivity-misspecification-simulation.md) — related
 - [Under restricted estimation, even parsimonious models such as DINA produce reasonable classification results under attribute hierarchy, as shown in the real data analysis](dina-restricted-reasonable-classification.md) — related
+- [In fraction subtraction data, only Items 5 and 10 among multi-attribute items appear to satisfy the DINA conjunctive assumption](fraction-subtraction-items-violate-dina-conjunctive-assumption.md) — related

@@ -49,3 +49,4 @@ The article's scoring-level critique cites within-station correlations of "r = 0
 - [Low between-station correlations (r = 0.06–0.27) suggest the MPI's four stations insufficiently sample assessed constructs and do not overcome context specificity](mpi-between-station-correlations-insufficient-sampling.md) — related
 - [A D study indicates eight MPI stations would raise inter-interview reliability from 0.56 to above 0.70, within accepted limits](eight-station-mpi-reliability-above-0-70.md) — related
 - [A G study found only 17% of MPI score variance reflects true differences between applicants, with 52% from the combined station-and-applicant effect](mpi-score-variance-context-specificity-g-study.md) — related
+- [Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error](writing-traits-unifactor-halo-interpretation.md) — related

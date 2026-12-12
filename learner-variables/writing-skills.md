@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 268 claims (187 show a difference, 47 mixed, 34 no difference) · 163 studies (92 causal, 29 associational, 18 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 48 of 163 report an effect size · 263 claims rest on one study
+> **Evidence** · 270 claims (189 show a difference, 47 mixed, 34 no difference) · 164 studies (93 causal, 29 associational, 18 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 48 of 164 report an effect size · 265 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -338,6 +338,8 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](../claims/chatgpt-dual-feedback-error-correction-idea-inspiration.md) [+M] — measured as an outcome of the instruction studied
 - [Prior knowledge was indirectly associated with essay integration through argumentative essay length](../claims/prior-knowledge-indirect-effect-essay-length-integration.md) [+M] — learners who differ on it differ in outcomes
 - [Reading two narrative texts led tenth graders to include more arguments in their essays than reading two expository texts](../claims/narrative-pair-more-arguments-than-expository-pair.md) [+M] — measured as an outcome of the instruction studied
+- [Argument writing produced more transformed and more causal essays than narrative or summary writing (Experiment 1)](../claims/argument-writing-transformed-causal-essays.md) [+M] — measured as an outcome of the instruction studied
+- [Writing from multiple web sources produced more transformed and causal essays than writing from a textbook chapter (Experiment 1)](../claims/multiple-web-sources-transformed-causal-essays.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

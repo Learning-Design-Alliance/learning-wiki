@@ -58,6 +58,7 @@ The article recommends that instructors "design assessments that include multipl
 - [Choose assessments by matching instrument topic coverage, level, and format to your course content and goals](choose-rbai-matched-to-course-content.md)
 - [Include more open-ended items in classroom measurement and evaluation to reduce students' difficulty with that format](include-more-open-ended-items-in-assessment.md)
 - [Process MTF results by plotting fully correct response rates overlaid with per-statement correct endorsement fractions to diagnose where struggling students need support](mtf-endorsement-plot-processing-strategy.md)
+- [Use multiple prompts across several writing types in accountability writing assessments](strategy-multiple-prompts-writing-types-accountability.md)
 
 ## Examples
 -

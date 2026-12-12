@@ -49,3 +49,4 @@ Interaction-log and eye-tracking analysis of the 24 explanation users, who recei
 - [Providing access to explanations of adaptive hints does not significantly change percentage learning gains overall (d = .12)](acsp-explanations-no-overall-learning-gain.md) — related
 - [In a pilot study, students most often requested why explanations of hints, followed by how explanations](pilot-why-explanations-most-requested.md) — related
 - [The ACSP's rule-based user model classified users into high and low learner clusters with 84.04% accuracy, and adaptive hints improved AC-3 learning in an earlier evaluation](acsp-user-model-accuracy-and-hint-effectiveness.md) — related
+- [Pilot evaluations found that one-at-a-time SE-Coach hints rarely triggered additional self-explanations beyond the hinted item](one-at-a-time-hints-pilot-failure.md) — related

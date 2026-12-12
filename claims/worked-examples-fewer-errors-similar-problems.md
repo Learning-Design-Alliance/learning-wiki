@@ -49,3 +49,4 @@ Experiment 4 error analysis of the similar-dissimilar order groups found a signi
 - [Year 3 children studying worked examples made significantly fewer incorrect attempts than children solving equivalent conventional problems](worked-examples-fewer-incorrect-attempts-young-children.md) — related
 - [Studying worked examples improves novices' algebra performance on problems with the same structure as the examples](worked-examples-improve-math-performance.md) — related
 - [Error rates per completed problem-solving step did not significantly differ between conditions](no-difference-error-rate-log.md) — related
+- [Conventional training generated significantly more initial incorrect solutions than completion training, though errors on condition-independent problems did not differ](conventional-more-incorrect-solutions-than-completion.md) — related

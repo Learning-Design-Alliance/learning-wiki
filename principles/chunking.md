@@ -129,9 +129,11 @@ Easier study, immediate performance on a unit, recombined whole-task performance
 - [Segmenting Principle](segmenting.md)
 
 ## Examples
+
 - A chemistry lesson breaks stoichiometry into interpreting formulas, balancing equations, and converting quantities before asking learners to coordinate the full procedure.
 - A professional training module presents one decision rule per screen with a recap diagram after every three steps so learners can integrate the parts into the larger workflow.
 - A coding tutorial introduces one new construct at a time, then combines earlier chunks into a small working program once each part is stable.
+- [Segment multimedia presentations into small alternating chunks of narration and animation (successive small bites)](../strategies/successive-small-bites-segmentation.md)
 
 ## Key Sources
 - Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. *Psychological Review, 63*(2), 81–97. [https://doi.org/10.1037/h0043158](https://doi.org/10.1037/h0043158)

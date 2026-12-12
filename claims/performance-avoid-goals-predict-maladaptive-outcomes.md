@@ -55,3 +55,5 @@ Hierarchical regression results (N = 525) with the three goal orientations enter
 - [Specific goals show distinct directional effects: mastery approach and relational goals predict positive affect, beneficial help attitudes, and teaching quality, while work avoidance and appearance avoidance goals predict poorer outcomes.](specific-goal-directional-effects-on-outcomes.md) — related
 - [Approach motivations are associated with higher academic achievement and avoidance motivations with lower academic achievement](approach-goals-higher-avoidance-lower-achievement.md) — a broader claim this one bears on
 - [In an ILE, both performance goals are significantly negatively correlated with the total number of times students use online help](performance-goals-negative-total-help-use-ile.md) — related
+- [The Direct Solution strategy was negatively predicted by mastery avoidance goals and positively predicted by performance avoidance goals.](direct-solution-predicted-by-mastery-and-performance-avoidance.md) — related
+- [Social demonstration-avoid goals were not related to avoidant help seeking](social-demonstration-avoid-null-avoidant-help-seeking.md) — related

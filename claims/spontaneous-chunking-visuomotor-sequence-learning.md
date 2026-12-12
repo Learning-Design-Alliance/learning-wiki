@@ -49,3 +49,4 @@ Human experiment in which subjects learned a sequence of 10 sets of two buttons 
 - [The chunk cluster pattern in visuomotor sequence performance is uncorrelated with hand-movement distance and differs across subjects learning the same sequence.](chunk-pattern-subject-specific-not-movement-distance.md) — related
 - [Performance on a shuffled sequence is more accurate and quicker when the learned clusters are preserved than when they are destroyed.](cluster-preservation-improves-shuffled-sequence-performance.md) — related
 - [Temporal patterns of learned sequence performance transfer from the nondominant to the dominant hand, but not vice versa, suggesting a role for the dominant hemisphere in chunk storage.](asymmetric-hand-transfer-of-chunk-temporal-patterns.md) — related
+- [MOSAIC's chunk-combination error patterns conform to those of young children acquiring syntax](mosaic-syntactic-error-patterns-conform.md) — related

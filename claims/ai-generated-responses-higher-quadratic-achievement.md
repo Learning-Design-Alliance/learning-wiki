@@ -62,3 +62,4 @@ Achievement was measured with the authors' own [Quadratic Equation Achievement T
 - Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [CLIL students scored higher than non-CLIL students on a mathematics test of quadratic equations](clil-students-score-higher-math-test.md) — related
 - [A pilot AR application for plotting quadratic equations was viewed by students as enhancing the teaching-learning process](ar-quadratic-pilot-positive-reaction.md) — related
+- [Middle-school students learned to factor quadratics from worked examples and problems within a single class session](factoring-quadratics-learned-from-examples-one-class-session.md) — related

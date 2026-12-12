@@ -22,7 +22,7 @@ sources:
 # Help Seeking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (9 for, 25 mixed, 2 against) · 24 studies (9 causal, 8 associational, 4 review, 2 design, 1 quant-synthesis), `q2`–`q3` · 6 of 24 report an effect size · 36 claims rest on one study
+> **Evidence** · 38 claims (10 for, 26 mixed, 2 against) · 25 studies (10 causal, 8 associational, 4 review, 2 design, 1 quant-synthesis), `q2`–`q3` · 6 of 25 report an effect size · 38 claims rest on one study
 
 ## Conditional relationship
 
@@ -80,6 +80,8 @@ A proposal. The wiki's claims test feedback on help seeking and describe who see
 
 - [Encouraging Students to Ask for Help](../strategies/encouraging_students_to_ask_for_help.md)
 - [Encouraging Help-Seeking Behavior](../strategies/encouraging_help-seeking_behavior.md)
+- [Skip or negotiate help delivery to protect independence, but provide help when confidence is low](../strategies/conditional-help-delivery-tactic.md)
+- [Teachers should explicitly explain how and when to seek help from peers and monitor expedient help exchanges](../strategies/teach-explicit-peer-help-seeking-norms.md)
 
 ## Related pages
 
@@ -101,6 +103,8 @@ A proposal. The wiki's claims test feedback on help seeking and describe who see
 - [Joint explanation led to fewer on-demand hints](../claims/joint-explanation-fewer-on-demand-hints.md) [~M]
 - [On-demand hint requests were rare and equivalent across conditions](../claims/on-demand-hint-requests-rare-and-equivalent.md) [~M]
 - [Effort regulation buffers help seeking's link to AI dependency](../claims/effort-regulation-buffers-help-seeking-predicts-ai-dependency.md) [~M]
+- [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](../claims/task-goal-prompts-more-help-requests-than-ego-goal.md) [~W] — attached 2026-12-12 from Butler et al. (1995), which proposed "Present tasks as opportunities to learn and improve rather than as tests of ability to promote adaptive help seeking".
+- [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](../claims/task-goal-increases-hint-requests-not-solutions.md) [+W] — attached 2026-12-12 from Butler et al. (1995), which proposed "Present tasks as opportunities to learn and improve rather than as tests of ability to promote adaptive help seeking".
 
 ## Key Sources
 

@@ -55,3 +55,4 @@ The editorial reports, citing Guo, She, Chen and Tsai, a study contrasting onlin
 - [Online problem-solving solution performance predicted students' posttest performance on both the concept test and problem-solving test](online-ps-solutions-predict-posttests.md) — related
 - [In CPS dialogues, low-achievers requested more support while high-achievers provided more support and reminders, though group differences were not statistically significant](cps-dialogue-support-patterns.md) — related
 - [TBL effects on scores differ by academic standing: in one study high achievers outperformed LBL peers in problem-solving while low achievers scored lower, and in another weaker students gained more](tbl-benefits-vary-by-academic-standing.md) — reports the opposite
+- [Metacognitive instruction improved eighth graders' near-transfer problem solving across both intervention rounds](metacognitive-instruction-near-transfer-packet-problems.md) — related

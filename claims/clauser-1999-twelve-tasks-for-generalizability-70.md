@@ -49,3 +49,4 @@ Generalizability coefficients computed across a range of test lengths from the 2
 - [Large numbers of tasks are needed to reach generalizable performance measures (about 8-35 tasks for a .80 relative G coefficient)](many-tasks-needed-for-generalizability.md) — related
 - [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — related
 - [The theoretical upper limit for the regression-based scoring approach is a generalizability of .82 for a 16-task test, above the .79 observed](clauser-1999-upper-limit-generalizability-82-regression-based.md) — related
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — possibly the same claim (merge candidate)

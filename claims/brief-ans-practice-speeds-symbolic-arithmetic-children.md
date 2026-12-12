@@ -63,3 +63,4 @@ Experiment 1 assigned 96 first graders quasi-randomly to four training condition
 - [Symbolic number magnitude training, but not non-symbolic or control training, significantly improves preschoolers' exact arithmetic](symbolic-magnitude-training-gains-preschool-exact-addition.md) — related
 - [Math-trained preschool children show immediate gains on symbolic mathematical skills](math-games-immediate-symbolic-gains.md) — related
 - [Math game training confers no advantage in subsequent learning of the language and concepts of school mathematics](math-games-no-formal-math-advantage.md) — related
+- [Practice with knowledge of results improved learning of the symbol and +1 material but not the +all material](kr-practice-improves-symbol-plus1-not-plusall.md) — related

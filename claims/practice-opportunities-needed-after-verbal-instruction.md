@@ -62,3 +62,4 @@ The authors read the modest starting accuracy as evidence that verbal instructio
 - [In Study 1, correct responses increased after training in every case, with most children reaching the 80% criterion within 8 to 20 sessions](bst-study1-all-cases-improved-8-20-sessions.md) — related
 - [Mastery learning strategy raised the proportion of students earning A from 20 percent to 80 then 90 percent in a test theory course](mastery-strategy-cognitive-outcomes-test-theory.md) — related
 - [Classrooms of more successful teachers had higher student success rates, with about 80 percent cited as optimal for achievement](rosenshine-high-success-rate-guided-practice.md) — related
+- [Analysis of online training data shows intelligent novice students learned at a faster rate over successive practice opportunities, with a significant Feedback × Opportunity interaction.](intelligent-novice-faster-learning-curve.md) — related

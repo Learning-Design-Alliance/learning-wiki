@@ -76,3 +76,4 @@ On spill-over sentences (sentence 9), mixed-effects regression showed "spill-ove
 - [Reading goals do not influence validation processes: no goal × congruency or goal × accuracy interactions on reading times](reading-goals-no-validation-effect-online.md) — related
 - [Congruent observation reduces error (overall d = -1.71) while incongruent observation increases error (overall d = 1.19)](congruent-versus-incongruent-observation-directional-effects.md) — related
 - [Both PI and SE improve transfer performance versus no intervention, with no significant difference between them](pi-se-transfer-versus-control.md) — related
+- [Congruent sentence frames produced better recognition than incongruent frames, with a significant Congruency effect and Acquisition Task x Congruency interaction in Experiment 1](congruency-effect-recognition-exp1.md) — related

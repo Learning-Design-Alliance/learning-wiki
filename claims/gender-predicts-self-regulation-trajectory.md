@@ -53,3 +53,4 @@ Logistic regression predicting trajectory class membership in the Michigan longi
 - [Child gender at kindergarten entry predicts initial functioning: boys show more conflict and inattention/impulsivity, girls more closeness and school engagement](gender-predicts-relationships-and-behavior-at-entry.md) — related
 - [Girls show significantly higher task orientation than boys in preschool](girls-higher-task-orientation-preschool.md) — related
 - [Higher maternal education predicts membership in faster self-regulation trajectories](maternal-education-predicts-self-regulation-trajectory.md) — related
+- [Gender predicts who benefits from learner control: girls were more likely to benefit from tutor control, boys from learner control](boys-benefit-more-from-learner-control-than-girls.md) — related

@@ -50,3 +50,4 @@ Same randomized human experiment (54 undergraduates, ANCOVA on three question ty
 - [Students in active classrooms scored higher on tests of learning than students in passive lectures (0.46 SD higher, P < 0.001)](active-learning-higher-test-scores-than-lecture.md) — a broader claim this one bears on
 - [Self-study preceding discussion (SSD) yields the highest dental student learning outcomes across total, verbatim, and transfer item types](ssd-highest-scores-dental-online-experiment.md) — related
 - [Effect of instructor intervention depends on pre-discussion activity: worksheet helped lecture groups but was associated with lower scores in self-study groups](intervention-effect-depends-on-pre-activity.md) — related
+- [Students typing spontaneously paraphrased rather than self-explained, and paraphrasing correlated only with verbatim learning](spontaneous-typed-paraphrase-dominance-verbatim-only.md) — related

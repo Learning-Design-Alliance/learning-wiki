@@ -74,3 +74,4 @@ The fact sheet summarizes multiple studies comparing redshirted students with st
 - [At the end of first grade, children who repeated kindergarten had lower reading and math knowledge and skills than children who started on time](repeaters-lower-reading-math-end-first-grade.md) — related
 - [Children who entered school in kindergarten rather than pre-kindergarten were twice as likely to be at academic risk at the end of first grade](kindergarten-entry-academic-risk-latino.md) — related
 - [The striking short-term improvements of early educational interventions fade out over time, with pre-existing child differences explaining much of the fade-out in math](early-intervention-fade-out-preexisting-differences.md) — related
+- [Pre-K effects on standardized test scores faded to null by the end of high school while absenteeism effects remained generally durable](tulsa-prek-test-score-fadeout-attendance-durability.md) — related

@@ -75,3 +75,4 @@ Analysis of propensity score logit distributions (Figure 3) shows the remaining 
 - [Experimental-group post-test descriptive scores on conceptual understanding exceeded control-group scores](bbl-polyhedron-descriptive-means-higher.md) — related
 - [Propensity score matching on respondent characteristics shows significantly different mean outcomes between trained and untrained groups, mitigating selection bias](psm-mitigates-selection-bias.md) — related
 - [Restricting analysis to students without performance-avoidance behavior shows earlier studies underestimated the population's transfer ability](earlier-studies-underestimated-transfer-ability.md) — related
+- [Posttest ability scores of module students were significantly higher than those of same-district high school pilot students and of college students](genetics-posttest-exceeds-pilot-scores.md) — related

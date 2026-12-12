@@ -51,3 +51,4 @@ Theoretical argument in the Background, illustrating the warning attributed to C
 - [Allowing multiple attempts to pass raises passing rates but misclassifies more true non-masters as masters](retest-opportunities-accuracy-tradeoff.md) — related
 - [Adding more tests moves overall passing rates in opposite directions depending on the decision rule](more-tests-passing-rates-vary-by-rule.md) — related
 - [A count of stations passed has lower reliability than a total test score, so the MNSP is best treated as a secondary hurdle employed only if reliable enough to add information](stations-passed-lower-reliability.md) — related
+- [The conjunctive strategy produced higher fail rates and lower decision agreement than either compensatory strategy](conjunctive-strategy-higher-fail-rates.md) — related

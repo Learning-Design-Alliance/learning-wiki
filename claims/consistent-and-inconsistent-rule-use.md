@@ -67,3 +67,4 @@ Item-type analyses showed deviant responses to the first set of items; models fi
 - [Children of different ages use different rules on the balance scale task](age-differences-balance-scale-rules.md) — related
 - [Children use rules when solving balance scale problems, as shown by readily interpretable latent classes in well-fitting latent class models](children-use-rules-balance-scale-lca.md) — related
 - [In a latent class model of children's proportional reasoning, non-monotonic Conflict-Dominant task performance is weak evidence for overall proficiency but converging evidence for stage of reasoning](cd-task-nonmonotonic-evidence-latent-class.md) — related
+- [Latent class analysis of the Experiment 1 pretest supported a restricted three-class model with a 52% Rule I class and a 39% Rule II class](lca-three-class-pretest-rule-model.md) — related

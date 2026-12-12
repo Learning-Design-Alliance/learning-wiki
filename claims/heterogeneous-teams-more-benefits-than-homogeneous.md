@@ -63,3 +63,4 @@ In the Team Formation element discussion, the chapter states that "heterogeneous
 - [CATME-based maximally heterogeneous assignment measurably changed group composition, producing fewer homogeneous groups and more mixed or isolated-member groups than random assignment](catme-changed-group-composition.md) — a narrower finding that bears on this claim
 - [Self-formed laboratory groups show demographic homogeneity varying by section: a physics-major section split by gender while a teacher-major section formed heterogeneous groups](lab-group-composition-demographic-variation.md) — related
 - [Simulations predict higher final knowledge when students form clusters than when working individually, with low-achieving students most favored](cluster-formation-improves-simulated-achievement.md) — related
+- [In 25 of 28 studies, children in cooperative learning with group rewards fared significantly better than individuals](tudge-slavin-group-rewards-25-of-28.md) — related

@@ -57,3 +57,6 @@ The review reports, citing Jeung, Chandler, and Sweller, an experiment comparing
 - [Within-subjects designs also show a moderate-to-large modality effect (d = 0.73)](modality-effect-within-subjects-d073.md) — related
 - [When text is read aloud (reducing split visual attention), undergraduates generalize more broadly from bland than rich visualizations, but the text and visualization cues' effects do not compound](study7-bland-visualization-narration.md) — related
 - [Visual causal model (dual-mode) presentations yield larger immediate knowledge gains than auditory-only presentations of GAD explanations](visual-causal-models-improve-immediate-gad-learning.md) — related
+- [Learning was best when source materials were problems to be solved rather than examples to study (Experiment 1)](experiment1-sources-as-problems-beat-examples.md) — related
+- [Access to previous source problems made target problem solving more efficient (Experiment 2)](experiment2-source-access-improves-efficiency.md) — related
+- [The modality effect is an exception among cognitive load effects: it is not caused by alterations in element interactivity](modality-effect-not-element-interactivity.md) — related

@@ -76,3 +76,4 @@ Finding from the J48 decision tree analysis of ASSISTments Skill Builder log dat
 - [Highly gamed sections are more difficult, showing higher assistance scores than non-highly gamed sections](highly-gamed-sections-more-difficult.md) — related
 - [Lack of learning (wheel-spinning) is connected to negative student behaviors such as gaming and disengagement](wheel-spinning-linked-gaming-disengagement.md) — related
 - [Almost all students used help at least once, and more help was used before feedback than after wrong-answer feedback](help-use-descriptive-before-after-feedback.md) — related
+- [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related

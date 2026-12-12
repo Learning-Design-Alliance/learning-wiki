@@ -56,3 +56,5 @@ Experiment 2 pretest-posttest analysis: 132 students completed a 90-item pretest
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
 - Generating a good question for a topic strongly predicts answering the matching test item correctly — related
 - [Elaborative interrogation instructions produce better recall and recognition of science facts than reading-for-understanding instructions](elaborative-interrogation-improves-science-fact-learning.md) — related
+- [Prompting eighth-graders to self-explain a biology text produced larger learning gains than reading the same text twice.](prompted-self-explanation-outperforms-rereading-biology.md) — related
+- [Across the physics and biology studies, students who generated more self-explanations learned more.](more-self-explanations-correlate-with-better-learning.md) — related

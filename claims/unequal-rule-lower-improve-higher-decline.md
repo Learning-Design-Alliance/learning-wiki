@@ -70,3 +70,5 @@ Comparison of lower versus higher partners within the unequal-rule condition, bo
 - [Among paired children, less competent partners improved significantly while more competent partners declined significantly from pretest to delayed posttest](peer-collaboration-less-improve-more-decline.md) — possibly the same claim (merge candidate)
 - [Improvement of less competent members and decline of more competent members depended on accepting the partner's reasoning (reasoning accepted x condition interaction)](accepting-partner-reasoning-drives-outcome.md) — related
 - [Only less competent children with inconsistent rules paired with more competent consistent-rule partners showed the favorable pattern of improvement without partner regression](high-consistent-low-inconsistent-dyads-success.md) — reports the opposite
+- [Lower partners did not improve significantly more than other children when feedback was provided](tudge-study2-partner-effect-nonsignificant.md) — related
+- [Peer collaboration often moved children to less sophisticated rules; only lower partners benefited](tudge-study1-peer-collaboration-regression.md) — related

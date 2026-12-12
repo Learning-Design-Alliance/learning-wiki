@@ -92,3 +92,6 @@ Citing Himmer and colleagues (2016), the review reports that "Associations learn
 - [Subjects with a more developed schema for a body of knowledge show higher recall for materials related to that knowledge](developed-schema-higher-recall.md) — related
 - [Retrieval practice produces neural changes paralleling offline consolidation: hippocampal-vmPFC connectivity increases after retrieval practice but not restudy, and rodent reactivations yield hippocampus-independent traces](retrieval-practice-increases-hippocampal-vmpfc-connectivity.md) — related
 - [An acquired schema speeds systems consolidation of new paired associates in rats](schema-prior-knowledge-rapid-consolidation-tse.md) — a narrower finding that bears on this claim
+- [Successful encoding of novel related associations engaged vPC/RSC and vmPFC more than control associations](encoding-novel-related-pas-greater-vpc-rsc-vmpfc-activity.md) — a narrower finding that bears on this claim
+- [vmPFC coupling with hippocampus and vPC/RSC was greater during encoding of novel related than control associations](vmpfc-coupling-greater-encoding-novel-related-pas.md) — related
+- [Immediate retrieval of novel related associations engaged vPC/RSC and vmPFC more than control associations](greater-immediate-retrieval-activity-novel-related-pas.md) — a narrower finding that bears on this claim

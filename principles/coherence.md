@@ -64,7 +64,7 @@ sources:
 # Coherence Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 48 claims (22 for, 22 mixed, 4 against) · 45 studies (22 causal, 8 review, 5 quant-synthesis, 5 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 14 of 45 report an effect size · 41 claims rest on one study
+> **Evidence** · 51 claims (25 for, 22 mixed, 4 against) · 46 studies (23 causal, 8 review, 5 quant-synthesis, 5 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 14 of 46 report an effect size · 44 claims rest on one study
 
 ## Conditional relationship
 
@@ -171,6 +171,9 @@ Each question links a general claim that gathers the studies behind it and the n
 - [Evidence for a seductive-details effect of irrelevant humour versus control is inconsistent across studies](../claims/seductive-humour-effect-inconsistent.md) [~W] — attached 2026-11-04 from Bender et al. (2026), which proposed "Avoid irrelevant instructional humour because of the risk of a detrimental seductive details effect"; tests this page's relationship.
 - [Background music varying in tempo and consonance has no influence on verbal learning performance](../claims/no-background-music-effect-verbal-learning.md) [-W] — attached 2026-11-10 from Jäncke L (2010), which proposed "Do not assume unfamiliar background music harms or helps verbal learning: performance can be preserved across acoustic background conditions"; tests this page's relationship.
 - [Different colors in the two superposition components led five of nine students to interpret Visualization IV as two half-energy photons](../claims/distinct-colors-suggest-half-energy-photons.md) [+W] — attached 2026-11-17 from Antje Kohnle et al. (2014), which proposed "Design visualization cues so perceptual features align with intended meaning and do not suggest classical-object splitting".
+- [Adding background music to a narrated animation reduced the verbal material students remembered from the narration in two experiments](../claims/music-impairs-retention-narrated-animation.md) [+W] — attached 2026-12-12 from Moreno et al. (2000), which proposed "Coherence principle for multimedia audio: include only auditory material relevant to the lesson content"; tests this page's relationship.
+- [Adding background music to a narrated animation led students to produce significantly fewer problem solutions in two experiments](../claims/music-impairs-transfer-narrated-animation.md) [+W] — attached 2026-12-12 from Moreno et al. (2000), which proposed "Coherence principle for multimedia audio: include only auditory material relevant to the lesson content"; tests this page's relationship.
+- [The combination of music and sounds (Group NSM) was particularly detrimental to learning, with significant music-by-sounds interactions](../claims/music-sounds-combination-worst-group.md) [+W] — attached 2026-12-12 from Moreno et al. (2000), which proposed "Coherence principle for multimedia audio: include only auditory material relevant to the lesson content"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

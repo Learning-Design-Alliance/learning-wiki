@@ -49,3 +49,4 @@ Semb, Ellis, and Araujo (1993) directly compared identical and parallel retentio
 - [In a course with frequent assessment, cumulative versus non-cumulative midterm format has no effect on final exam performance in introductory biology](cumulative-midterms-no-final-exam-effect-frequent-testing.md) — related
 - [Students tested immediately after learning a topic score higher than students tested on the same items after a delay](delayed-midterm-items-lower-scores.md) — related
 - [Students perceive cumulative midterms as more beneficial for retention regardless of the format they experienced](students-prefer-cumulative-midterms.md) — related
+- [Topic order in introductory psychology made no significant difference in achievement on the same 150-item cumulative multiple-choice examination](topic-order-no-final-exam-difference-intro-psych.md) — related

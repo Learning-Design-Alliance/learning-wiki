@@ -50,3 +50,4 @@ Theoretical argument developed in the introduction and discussion: BKT threshold
 - [The N-consecutive-correct criterion performs well under low observation noise but worse under noisy observations](ncc-criterion-noise-dependence.md) — related
 - [A tuned exponential moving average criterion can imitate LogisticHMM decisions, but its parameters lack clear interpretation](ema-imitates-logistichmm-parameters-opaque.md) — related
 - [Higher mastery thresholds improve post-mastery score at the cost of higher effort, and a reasonable threshold is where the effort-score curve levels off](effort-score-threshold-tradeoff.md) — related
+- [Under a threshold-based mastery policy, hierarchical DBN models reach similar or higher scores than BKT with reasonable effort, while PFA requires very high effort](dbn-instructional-policy-effort-score.md) — related

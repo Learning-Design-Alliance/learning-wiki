@@ -67,3 +67,4 @@ Experiment 2a: 215 online participants (Amazon Mechanical Turk) solved a disjunc
 - [Being right is a better predictor than being confident of convincing peers in group discussion of intellective tasks](right-beats-confident-convincing-peers.md) — related
 - [Confidence and correctness correlate weakly or not at all on deceptive intellective tasks](weak-confidence-accuracy-correlation-intellective.md) — related
 - [In one single-group pre-post study with no comparison group, performance on intellective tasks rose from before to after group discussion under a truth-wins scheme](truth-wins-group-discussion-intellective.md) — related
+- [Truth wins was the best-fitting social combination process for five-person groups solving mathematical intellective tasks](truth-wins-social-combination-mathematical-tasks.md) — related

@@ -69,3 +69,6 @@ Model 1a of the longitudinal SEM (N = 1,685), with intrusive involvement measure
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — related
 - [Perceived supportive and intrusive involvement are distinct dimensions, and frequency of help correlates more strongly with intrusiveness than with supportiveness](supportive-intrusive-distinct-intrusion-correlates-frequency.md) — related
 - [No significant interaction between the quality and quantity of parental homework involvement on achievement](no-quality-quantity-interaction-homework-involvement.md) — related
+- [Perceived homework conflict and parental interference are negatively related to students' educational outcomes](homework-conflict-interference-negative-outcomes.md) — a broader claim this one bears on
+- [Parental homework involvement relates more strongly to motivational outcomes than to achievement outcomes](homework-involvement-stronger-motivational-outcomes.md) — related
+- [Perceived parental support and competence to help with homework are positively related to educational outcomes](parental-support-competence-positive-outcomes.md) — related

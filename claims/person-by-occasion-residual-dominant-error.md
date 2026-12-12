@@ -59,3 +59,4 @@ Variance-component decomposition from the person x occasion G studies showed the
 - [The variance component labeled pupil-by-task interaction in many assessments partly reflects unstable pupil performance across occasions, not reproducible interaction](pt-component-confounds-interaction-with-occasion-instability.md) — related
 - [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — related
 - [Occasion-by-classroom interactions emerged for only two of the four assessments, differing in form](occasion-classroom-interactions-two-assessments.md) — related
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — related

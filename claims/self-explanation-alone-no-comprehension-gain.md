@@ -49,3 +49,4 @@ Study 1 ANCOVA results (N=119, three conditions, covariate-adjusted). The pairwi
 - [In Study 2, scaffolded prompts before error-based self-explanation improved self-explanation quality and monitoring accuracy relative to comparisons, with no comprehension differences across prompt conditions](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [Neither rereading nor self-explanation changed comprehension test performance itself; effects were specific to monitoring accuracy](monitoring-effects-without-test-performance-gains.md) — related
 - [Visualizing support—provided diagrams or learner-generated drawings—facilitates higher-quality explanations and better comprehension than explaining text alone](visualizing-support-facilitates-explaining.md) — related
+- [Spontaneous typed self-explaining produced no learning advantage over a time-controlled read-only condition](no-learning-benefit-spontaneous-typed-self-explaining.md) — related

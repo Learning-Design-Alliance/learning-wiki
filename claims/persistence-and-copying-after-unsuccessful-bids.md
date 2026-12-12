@@ -68,3 +68,4 @@ Copying of peers' work was coded as executive-content help; of requests to peers
 - [Help-seeking bids of average-ability students were ignored and rejected more often than those of low- and high-ability students](average-ability-help-requests-ignored-rejected.md) — related
 - [Elementary children initiated more help-seeking interactions in math than in reading classes](help-seeking-rates-higher-math-than-reading.md) — related
 - [Copying occurs on average about 12% of initial submissions nearly independent of ability, while low-ability students guess more than high-ability students](copying-12-percent-guessing-ability-dependent.md) — related
+- [Initial skill moderated help seeking only under ego goals, with intermediate-skill children requesting more help than high- or low-skill children](ego-goal-curvilinear-skill-effect-help-seeking.md) — related

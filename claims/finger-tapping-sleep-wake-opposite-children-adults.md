@@ -67,3 +67,5 @@ Pairwise comparisons within age groups: adults gained more correct key presses p
 ## Related Claims
 - [Children perform the finger-tapping task more slowly than adults and show a smaller improvement across training trials](children-slower-smaller-training-improvement-tapping.md) — related
 - [Performance on a novel untrained tapping sequence is better in children after wake than after sleep, but does not differ between conditions in adults](novel-sequence-performance-children-wake-better.md) — related
+- [Odor cueing during slow-wave sleep does not enhance sleep-associated gains in procedural finger-tapping skill](odor-cueing-sws-does-not-enhance-procedural-memory.md) — related
+- [Posttraining sleep enhances overall finger sequence tapping performance compared with an equal interval of daytime wakefulness](sleep-enhances-overall-finger-sequence-performance.md) — related

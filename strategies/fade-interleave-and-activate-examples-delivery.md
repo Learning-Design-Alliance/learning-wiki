@@ -17,7 +17,7 @@ sources:
 # Deliver examples with fading (completion strategy) and random (interleaved) sequencing, and promote active processing via self-explanation, subgoal labeling, and comparison
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (2 for, 3 mixed) · 3 studies (3 review), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (2 for, 3 mixed) · 6 studies (4 review, 1 causal, 1 theoretical), `q2`–`q3` · 1 of 6 report an effect size · 2 claims rest on one study
 
 ## Description
 The review's design and delivery recommendations: use completion problems with increasingly more learner-completed steps as a bridge from examples to problem solving, preferably backward fading; sequence problems randomly rather than blocked by type, which increases training load and lowers training performance but improves learning and transfer; foster active processing by prompting self-explanation, making subgoals explicit through labeling or visually isolating step sets, comparing different solution methods, and completing partially worked-out examples.
@@ -45,7 +45,7 @@ The review's design and delivery recommendations: use completion problems with i
 - [Structuring worked examples to emphasize subgoals, via labels or visual segmentation, enhances transfer to novel problems](../claims/subgoal-labels-worked-examples-transfer.md) [+M]
 - [Studying worked examples is more effective and more efficient than problem solving for novice learners (the worked example effect)](../claims/worked-example-effect-novices-review.md) [+W]
 - [Example–problem pairs and examples-only are more effective than problem–example pairs for novices, with no significant difference between the first two](../claims/example-problem-ordering-novices.md) [~W]
-- [Expertise reversal: high-guidance worked examples become ineffective or detrimental once learners have developed cognitive schemata](../claims/expertise-reversal-worked-examples.md) [~W]
+- [Expertise reversal: high-guidance worked examples become ineffective or detrimental once learners have developed cognitive schemata](../claims/expertise-reversal-worked-examples-review.md) [~W]
 - [Erroneous examples benefit learners with more prior knowledge, while correct-only solutions better serve low-prior-knowledge learners](../claims/erroneous-examples-prior-knowledge-interaction.md) [~W]
 
 ## Related Strategies

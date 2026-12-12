@@ -49,3 +49,4 @@ In this feasibility study, all 421 participating students read Dragon's Lair for
 - [No comprehension strategy version (word learning/general comprehension, summarization, or question generation) was associated with greater posttest gains for either WKe-Book](wkebook-no-strategy-version-effect.md) — related
 - [Reading Hurricane! two or more times was associated with higher posttest scores, but rereading Dragon's Lair was not associated with higher posttest outcomes](hurricane-repeated-reading-gains.md) — related
 - [Teachers viewed the WKe-Books as engaging instructional tools but reported small group reviews and limited instructional time as feasibility considerations](wkebook-teacher-feasibility-perceptions.md) — related
+- [Students using either tutor version improved significantly from pretest to posttest in both classroom studies](prepost-gains-both-tutor-versions.md) — related

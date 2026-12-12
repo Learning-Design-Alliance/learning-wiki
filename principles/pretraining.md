@@ -38,7 +38,7 @@ sources:
 # Pre-training Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 19 claims (8 for, 10 mixed, 1 against) · 26 studies (10 review, 8 quant-synthesis, 6 causal, 2 theoretical), `q1`–`q4` · 7 of 26 report an effect size · 13 claims rest on one study
+> **Evidence** · 21 claims (10 for, 10 mixed, 1 against) · 27 studies (10 review, 8 quant-synthesis, 7 causal, 2 theoretical), `q1`–`q4` · 8 of 27 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 
@@ -136,6 +136,8 @@ Taken together: for novices facing a complex lesson on a system with many unfami
 - [Segmenting improves multimedia learning](../claims/segmenting-improves-multimedia-learning.md) [+M]: the sibling principle for the main lesson itself; its discussion treats pre-training as the front-loaded counterpart.
 - [English-delivered AI explanations impose a double cognitive burden](../claims/double-burden-language-of-ai-instruction.md) [~M]: reported second-hand; why the primer's terms matter more in a second language.
 - [Majorana recommends starting the study of quantum mechanics with an ample and clear exposition of the essential mathematical tools before deriving the theory from experiment](../claims/majorana-math-tools-first-quantum-teaching.md) [+W] — attached 2026-11-10 from Bruno Preziosi et al. (2007), which proposed "Teach the mathematical tools of quantum mechanics as physicists would, without worrying about excessive formal rigour".
+- [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](../claims/pretraining-transfer-benefit-brakes-experiments-1-2.md) [+M] — attached 2026-12-12 from Richard E. Mayer et al. (2002), which proposed "Pre-training principle: make sure learners build component models before presenting a cause-and-effect multimedia explanation"; tests this page's relationship.
+- [Pre-training before the animation outperformed identical training after it on pump transfer in Experiment 3](../claims/pretraining-order-effect-pump-transfer.md) [+M] — attached 2026-12-12 from Richard E. Mayer et al. (2002), which proposed "Pre-training principle: make sure learners build component models before presenting a cause-and-effect multimedia explanation"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

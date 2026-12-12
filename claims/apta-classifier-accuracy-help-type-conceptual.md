@@ -48,3 +48,4 @@ Technical evaluation of APTA's dialogue classifiers built with Taghelper Tools, 
 
 ## Related Claims
 - A prior-study corpus of 84 peer tutoring sessions was coded for help type and conceptual content with kappa of 0.83 and 0.72 — related
+- [A classifier built on noisy B-score labels separates students predicted to benefit from learner control (median B 0.66) from those predicted to be hurt by it (median B 1.23)](classifier-separates-learner-control-beneficiaries.md) — related

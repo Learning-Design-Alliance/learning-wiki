@@ -32,7 +32,7 @@ sources:
 # Cognitive Load Theory
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 79 claims (38 for, 39 mixed, 2 against) · 74 studies (35 causal, 17 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 16 of 74 report an effect size · 67 claims rest on one study
+> **Evidence** · 80 claims (39 for, 39 mixed, 2 against) · 74 studies (35 causal, 17 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 16 of 74 report an effect size · 68 claims rest on one study
 
 ## Conditional relationship
 
@@ -129,6 +129,7 @@ Re-read 2026-10-19: thirteen of the sixteen claims listed here were moved into t
 - [For more experienced learners, problem solving proved superior to studying worked examples (a redundancy effect) in Experiment 2](../claims/redundancy-effect-problem-solving-superior-experienced-learners.md) [+W] — attached 2026-11-23 from Kalyuga et al. (2001), which proposed "Decide between worked examples and problem solving only after establishing learner experience in the domain"; tests this page's relationship.
 - [Year 6 students with prior knowledge of the topic produced higher transfer scores from auditory-only than from audiovisual presentation in Experiment 1](../claims/year6-auditory-only-transfer-advantage-magnetism.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Match audiovisual redundancy to learner expertise: omit redundant visual information for more knowledgeable learners"; tests this page's relationship.
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](../claims/exp2-light-year6-auditory-advantage-replication.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Match audiovisual redundancy to learner expertise: omit redundant visual information for more knowledgeable learners"; tests this page's relationship.
+- [Cognitive load effects are only obtainable when intrinsic cognitive load is high (the element interactivity effect)](../claims/element-interactivity-effect-gates-load-effects.md) [+W] — attached 2026-12-12 from Sweller (2010), which proposed "Always reduce extraneous cognitive load; intrinsic cognitive load has an optimal level rather than a minimum"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

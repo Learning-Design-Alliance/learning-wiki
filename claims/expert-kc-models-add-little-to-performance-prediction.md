@@ -57,3 +57,4 @@ The authors suggest that the knowledge-component model, together with the adapti
 - [A logistic regression model using topic success and topic skip features predicts next-exercise success with 80% accuracy](logistic-regression-predicts-next-exercise-success-80-percent.md) — related
 - [DASH trained on item-level versus KC-level practice history shows comparable AUC on ASSISTments 2012-2013](dash-items-vs-kc-comparable-auc.md) — related
 - [Prior ITS assessment work focused on predicting immediate next performance rather than long-term retention](its-work-focused-on-immediate-performance.md) — related
+- [Conjunctive and disjunctive structural models extend KC practice modeling to tasks requiring multiple knowledge components](conjunctive-disjunctive-kc-structural-models.md) — related

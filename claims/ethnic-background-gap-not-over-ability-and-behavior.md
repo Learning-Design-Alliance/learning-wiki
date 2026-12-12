@@ -52,3 +52,4 @@ Secondary analysis in the whole-sample regression section: a t test comparing th
 - [Racial achievement gaps persist among California middle and high school students, with Asian and White students reporting higher academic achievement than African American, American Indian, and Hispanic students](california-racial-achievement-gap-persists.md) — related
 - Asian and white CPS students score consistently higher than Latino and African-American students in reading and math, and Asian students score significantly higher in math than white students — related
 - [African-American students' disproportionate retention was largely explained by lower prior test scores](retention-racial-disparity-explained-by-scores.md) — related
+- [Adding a performance section did not ameliorate majority-minority differences on the California State Bar Exam](claim-group-differences-performance-section-bar-exam.md) — related

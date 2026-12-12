@@ -47,3 +47,5 @@ Theoretical argument in the Discussion: the task used a probabilistic reinforcem
 
 ## Related Claims
 - [Estimated parameters indicate simultaneous reliance on individual learning (ω ≈ 0.70) and a fixed non-informed bias to follow advice (φ ≈ 0.2)](parameters-individual-and-advice-bias.md) — related
+- [In the Drinking Cup study, adapted advice was followed more than fixed advice and advice type shifted which information tools students used](dc-study-adapted-advice-following-and-info-tool-use.md) — related
+- [Advice condition and self-regulation showed no significant effect on overall support device use in the Drinking Cup study](dc-study-no-effect-advice-self-regulation-overall-use.md) — related

@@ -69,3 +69,4 @@ In a 2 x 2 x 2 factorial design with college students solving simultaneous equat
 - [Treatment difficulty and instrumentation technique did not influence evaluators' scores under either assessment method](difficulty-technique-no-influence-scores.md) — related
 - [The expertise reversal effect is a strong overall interaction effect (d = 0.971)](expertise-reversal-strong-interaction-effect.md) — related
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
+- [In Experiment 1, Algebra I students randomly assigned to worked-example assignments outscored control students on the posttest](worked-examples-classroom-exp1-main-effect.md) — related

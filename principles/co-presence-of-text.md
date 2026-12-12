@@ -26,7 +26,7 @@ sources:
 # Co-presence of Text
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 14 claims (7 for, 7 mixed) · 14 studies (7 causal, 4 review, 2 quant-synthesis, 1 associational), `q2`–`q4` · 6 of 14 report an effect size · 12 claims rest on one study
+> **Evidence** · 16 claims (7 for, 9 mixed) · 14 studies (7 causal, 4 review, 2 quant-synthesis, 1 associational), `q2`–`q4` · 6 of 14 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 
@@ -91,6 +91,8 @@ A proposal. The wiki has one study that varies layout, and it tested two windows
 - [Argument-condition readers re-read inference-relevant sentences in a second phase](../claims/argument-second-phase-selective-rereading.md) [+W]
 - [Split-attention worked examples lose their advantage; integrated formats restore it](../claims/split-attention-effect-in-worked-examples.md) [+M]
 - [Split-attention benefit for novices reverses into redundancy for experienced learners](../claims/expertise-reversal-split-attention-redundancy-review.md) [~M]
+- [In Experiment 2, the two-window/argument condition outperformed essay conditions on all measures (ps<.08), but the window effect on understanding measures was not evident](../claims/two-window-argument-science-window-effect-mixed.md) [~W] — attached 2026-12-12 from Wiley (2001), which proposed "Evaluate browser and task design for electronic text with measures of conceptual learning, and support integration across sources"; tests this page's relationship.
+- [Students are reluctant to use a two-window browser and many fail to use the second window unless instructed and forced](../claims/students-reluctant-two-window-browser.md) [~W] — attached 2026-12-12 from Wiley (2001), which proposed "Evaluate browser and task design for electronic text with measures of conceptual learning, and support integration across sources".
 
 ## Key Sources
 

@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 260 claims (192 show a difference, 28 mixed, 40 no difference) · 209 studies (115 causal, 27 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 209 report an effect size · 252 claims rest on one study
+> **Evidence** · 264 claims (195 show a difference, 29 mixed, 40 no difference) · 213 studies (119 causal, 27 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 38 of 213 report an effect size · 256 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -317,6 +317,10 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Both the GenAI group and the conventional-tools group showed significant pre-to-post gains in creative problem-solving and creative curiosity](../claims/both-groups-gains-creative-constructs-pre-post.md) [+W] — measured as an outcome of the instruction studied
 - [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](../claims/genai-collaboration-enhances-creative-problem-solving.md) [+W] — measured as an outcome of the instruction studied
 - [Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot](../claims/gai-chatbot-interaction-enhanced-cps-practical-performance.md) [+W] — measured as an outcome of the instruction studied
+- [Access to previous source problems made target problem solving more efficient (Experiment 2)](../claims/experiment2-source-access-improves-efficiency.md) [+M] — measured as an outcome of the instruction studied
+- [Labeled illustrations improved problem-solving transfer but not verbatim recognition in Experiment 1](../claims/labeled-illustrations-transfer-not-recognition-exp1.md) [+M] — measured as an outcome of the instruction studied
+- [Participants in both supported drawing conditions scored significantly higher than non-drawing controls on the problem solving posttest](../claims/prompt-ill-outperform-control-problem-solving.md) [+M] — measured as an outcome of the instruction studied
+- [Problem-solving transfer showed a mixed pattern: the reading and explanation groups held an advantage over the analogy group on one transfer problem, while the explanation and analogy groups performed better on the other](../claims/mixed-problem-solving-transfer-worked-example-conditions.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

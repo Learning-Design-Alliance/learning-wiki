@@ -56,3 +56,5 @@ Experiment 1, a controlled incidental-learning experiment with 48 subjects in fo
 - [Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals](retention-interval-no-spacing-interaction.md) — reports the opposite
 - [Retention declined from 1 to 7 days and was significantly better after wider spacing of practice on delayed tests](retention-interval-and-spacing-main-effects.md) — related
 - [Environmental context effects are larger after retention intervals of one day to one week than after shorter intervals](long-retention-interval-larger-context-effects.md) — related
+- [Longer lags between feedback tests significantly improve recall on a delayed final test, given 1 day or 1 week later](longer-lags-improve-delayed-final-test-recall.md) — related
+- [The delayed-test benefit of longer lags holds even for items the learner answered incorrectly on the first test](spacing-benefit-holds-after-test1-errors.md) — related

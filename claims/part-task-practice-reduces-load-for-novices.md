@@ -69,3 +69,6 @@ This finding qualifies the whole-task approach, suggesting that [part-task pract
 - [Current cognitive load measures cannot detect overload because the critical level indicating overload is unknown](load-measures-cannot-detect-overload.md) — related
 - [High task variability can overload working memory and reduce learning efficiency in some cases](task-variability-overload-tradeoff.md) — related
 - [CLT-based instructional design is applied to very high element interactivity material (per Pollock, Chandler, & Sweller)](clt-design-very-high-element-interactivity.md) — related
+- [Isolated-interacting elements instruction produced superior high-element interactivity test performance for novices (Experiment 1)](exp1-high-element-interactivity-superiority.md) — a narrower finding that bears on this claim
+- [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](exp1-instructional-efficiency-advantage.md) — a narrower finding that bears on this claim
+- [Learning elements first in isolation and then as interacting elements can facilitate learning of very high element interactivity material](isolated-interacting-elements-effect.md) — related

@@ -58,3 +58,4 @@ Linear regression analyses predicting problem-solving performance from the ratin
 - [Taking an immediate plus delayed final test yields higher delayed test performance with less invested effort than taking only a delayed test (Experiment 2)](immediate-plus-delayed-test-advantage-exp2.md) — related
 - [Mental effort did not explain the testing effect: retrieval practice effort did not predict delayed test scores](mental-effort-does-not-explain-testing-effect.md) — related
 - [Task complexity increased perceived mental effort during problem-solving in both conditions](task-complexity-increases-mental-effort-both-conditions.md) — related
+- [Externally and mentally relating information did not significantly improve learning over only mentally relating in Experiment 1](external-relating-not-significant-exp1.md) — related

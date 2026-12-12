@@ -158,3 +158,4 @@ A meta-analysis of 57 independent effect sizes from 33 experimental reports, mos
 - [Presenting material in multiple sensory modalities remains useful even though learning styles lack support](multimodal-presentation-still-useful.md) — related
 - [Modality principle made a minor contribution to retention outcomes in this review, conflicting with prior reviews](modality-minor-retention-contribution.md) — related
 - [Redundancy principle showed conflicting effects: it did not enhance learning in more than half of reviewed studies](redundancy-principle-conflicting-effects.md) — related
+- [Presentation order of sequential verbal and visual materials does not affect learning (Experiment 2)](no-order-effect-sequential-exp2.md) — related

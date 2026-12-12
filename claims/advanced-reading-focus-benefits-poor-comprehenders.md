@@ -51,3 +51,4 @@ BCH profile-specific contrasts in the subsample (n = 217). Table 2 prints advanc
 - [A vocabulary instructional focus differentially benefits good readers at the expense of poor decoders and poor comprehenders over a school year](vocabulary-focus-differential-effect-good-readers.md) — related
 - [Latent profile analysis of German third graders' reading measures identifies four profiles consistent with the simple view of reading: poor decoders, poor comprehenders, poor readers, and good readers](four-svr-reading-profiles-third-graders.md) — related
 - [When explicitly required by direct questions, less skilled comprehenders' inference performance improves greatly while skilled comprehenders perform at ceiling](direct-questions-boost-poor-comprehenders-inferences.md) — related
+- [The summary advantage generalizes across students of varying abilities](summary-advantage-generalizes-ability-levels.md) — related

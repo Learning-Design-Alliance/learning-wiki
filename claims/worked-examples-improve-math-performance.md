@@ -91,3 +91,4 @@ The current page supports a moderate claim about mathematics performance, not a 
 - [Worked example groups made fewer mathematical errors on similar test problems than conventional problem groups](worked-examples-fewer-errors-similar-problems.md) — related
 - [Studying worked examples takes far less time than solving the equivalent conventional algebra problems during acquisition](worked-examples-less-acquisition-time-algebra.md) — related
 - [Worked example groups used fewer unnecessary expansion moves, indicating less inappropriate application of previously acquired schemas](worked-examples-reduce-unnecessary-expansion.md) — related
+- [Conventional training generated significantly more initial incorrect solutions than completion training, though errors on condition-independent problems did not differ](conventional-more-incorrect-solutions-than-completion.md) — related

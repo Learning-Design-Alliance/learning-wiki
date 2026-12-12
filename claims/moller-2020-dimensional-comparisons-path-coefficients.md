@@ -137,3 +137,5 @@ SEM analysis of 15,356 Dutch 9th grade students from 651 classes in 95 schools t
 - [Dimensional contrast effects between math and reading self-concepts emerge in grade 3 of elementary school, not earlier](math-reading-contrast-effects-onset-grade-3.md) — a narrower finding that bears on this claim
 - [No dimensional contrast effects appear between math and writing achievement and self-concepts in grades 1 to 3](no-math-writing-contrast-effects.md) — related
 - [The classic I/E model applies to third-grade elementary school students, with positive within-domain and negative cross-domain achievement–self-concept relations](ie-model-holds-third-grade.md) — a narrower finding that bears on this claim
+- [DCT extension: far-domain contrast effects significantly negative while near-domain paths are not significantly different from zero (Study 1)](dct-near-far-contrast-difference.md) — related
+- [Classic I/E model replicated: matching achievement-self-concept paths substantially positive and far cross-paths negative (Study 1)](ie-matching-positive-far-negative-study1.md) — a narrower finding that bears on this claim
