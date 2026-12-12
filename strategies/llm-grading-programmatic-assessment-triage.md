@@ -51,6 +51,7 @@ The article recommends deploying the LLM pipeline as a class-wide programmatic t
 - [Use ChatGPT as a teacher-supervised complementary tool for formative assessment of laboratory reports, not as an automated grader](teacher-supervised-chatgpt-formative-assessment-strategy.md)
 - [Allocate human and AI effort by dimension type: automate explicit-criteria dimensions, retain human review for pedagogical judgment](human-ai-division-of-labor-mcq-generation.md)
 - [Staged grading workflow: CRE triage, stricter PRE or human checks for borderline cases, EME(QS) for diverse algorithmic solutions](staged-cre-pre-eme-grading-workflow.md)
+- [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
 
 ## Examples
 -

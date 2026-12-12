@@ -50,3 +50,4 @@ ANT analysis of the episode beginning at turn 76, where S5's open question led s
 - [Dialogic networks in classroom talk can dissolve into non-dialogic ones when task instructions and artifacts regain power over students](dialogic-network-dissolves-to-task-compliance.md) — related
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) — related
 - [Non-scaffolding teacher utterances offering affirmation and positive feedback (T:NS) trigger student curiosity](non-scaffolding-affirming-utterances-trigger-curiosity.md) — related
+- [Unscripted dialogic peer-feedback dialogues in iteration 2 were brief, topic-shifting, dominated by positive evaluative statements, and lacked depth and collaborative improvement talk](dialogic-pf-dialogues-lack-depth-critical-engagement.md) — related

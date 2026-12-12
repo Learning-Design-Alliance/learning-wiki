@@ -30,7 +30,7 @@ sources:
 # Self-monitoring
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 33 claims (12 for, 18 mixed, 3 against) · 36 studies (15 causal, 8 quant-synthesis, 6 review, 4 associational, 3 theoretical), `q1`–`q4` · 7 of 36 report an effect size · 24 claims rest on one study
+> **Evidence** · 34 claims (12 for, 19 mixed, 3 against) · 37 studies (16 causal, 8 quant-synthesis, 6 review, 4 associational, 3 theoretical), `q1`–`q4` · 8 of 37 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -133,6 +133,7 @@ None of these measures whether a self-monitoring habit persists after prompts ar
 - [Teachers and students reported that self-monitoring strategies supported academic self-monitoring but produced little behavioral change and were not used for self-regulation](../claims/qualitative-views-self-monitoring-strategies.md) [~W] — attached 2026-11-01 from Arslantas et al. (2017), which proposed "Equip teachers with the competence to use self-monitoring strategies and inform students of their purpose, or the strategies' benefit is limited".
 - [Most first-semester medical students misjudge their oral anatomy exam performance: 35.5% overestimate, 46.0% underestimate, and only 18.5% assess themselves accurately](../claims/self-assessment-accuracy-distribution-first-semester.md) [+W] — attached 2026-11-07 from Knof Harald et al. (2024), which proposed "Teach self-assessment skills explicitly at the beginning of medical studies, since realistic self-assessment is a major difficulty for beginning students and low performers' calibration is unlikely to improve by itself".
 - [Self-assessment checklist treatment significantly improves Iranian EFL learners' writing post-test performance compared with a no-feedback control group](../claims/self-assessment-checklist-improves-efl-writing-posttest.md) [+W] — attached 2026-12-01 from Javaherbakhsh (2010), which proposed "Involve learners in self-assessment of their writing to improve writing skill and develop autonomy"; tests this page's relationship.
+- [Task complexity reduced self-assessment accuracy in the think-aloud condition only](../claims/task-complexity-reduces-self-assessment-accuracy.md) [~W] — attached 2026-12-11 from Graham et al. (2024), which proposed "Teachers should be mindful of task complexity when asking students to self-assess".
 
 ## Objective and learner-valued goal
 

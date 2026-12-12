@@ -80,3 +80,4 @@ MSLQ task value subscale with printed effect size ω2 = 0.137, significant betwe
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
+- [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) — related

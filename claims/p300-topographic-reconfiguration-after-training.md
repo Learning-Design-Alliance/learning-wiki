@@ -46,3 +46,4 @@ Figure 3c,d topographic analyses with bootstrap-based one-way RM-ANOVAs at each 
 
 ## Related Claims
 - [Mental rotation training significantly increases P300 GFP, which peaks at 20 days post-training and remains elevated at 90 days](p300-gfp-elevated-20-and-90-days.md) — related
+- [Soccer training-related cognitive gains were accompanied by neural adaptations in P300 amplitude and white matter integrity](soccer-training-neural-adaptations-cognition.md) — related

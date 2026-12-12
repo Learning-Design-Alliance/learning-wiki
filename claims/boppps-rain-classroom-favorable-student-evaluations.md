@@ -76,3 +76,4 @@ Survey of all 72 students with a 100% response rate, rated on five-point Likert 
 - [Experimental-group students rated lecturers better at explaining concepts and making subjects interesting and reported higher overall course satisfaction than control-group students](boppps-better-staff-perceptions-satisfaction.md) — related
 - [Perceived learning pressure, course comprehension and time spent showed no significant difference between the experimental and control groups](boppps-no-difference-pressure-comprehension-time.md) — reports the opposite
 - [Community pharmacist trainees reported a better learning experience in the BOPPPS-based workshop than in lecture-based training](boppps-workshop-better-trainee-experience.md) — related
+- [SEEQ teaching quality evaluation scores showed no statistically significant differences between the segmented and traditional teaching groups](segmented-teaching-no-seeq-difference.md) — related

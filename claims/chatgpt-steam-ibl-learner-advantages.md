@@ -64,3 +64,4 @@ The review's synthesis of cross-phase advantages, mentioned in 104 instances acr
 - [Using the IBL Educator GPT improved science educators' perspectives on adopting AI-based tools for personalizing teaching](ibl-gpt-improves-ai-adoption-perspectives.md) — related
 - [The review reports that constructivist approaches such as problem-based, inquiry-based, and collaborative learning enhance critical thinking and engagement](constructivist-strategies-enhance-critical-thinking-engagement.md) — related
 - [Integrated STEAM inquiries engaging students in empathetic problem solving provided the most transformative learning experiences](empathetic-problem-solving-most-transformative.md) — related
+- [AI-based learning tools demonstrate strong effectiveness in enhancing learning outcomes, personalizing instruction, and boosting student engagement in higher education (systematic review synthesis)](ai-lt-enhance-outcomes-engagement-review.md) — a broader claim this one bears on

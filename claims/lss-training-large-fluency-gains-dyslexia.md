@@ -57,3 +57,4 @@ ANCOVA comparing the two dyslexic groups at post-test with pre-test as covariate
 - [Reading speed for text, words and non-words rose from pre-test to post-test after seven months of Integrated Cognitive Training in children with dyslexia, in one uncontrolled pre-post study](ict-exp1-reading-speed-gains.md) — related
 - [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonological awareness, non-word reading and spelling](bsla-tier2-additional-benefit.md) — related
 - [Reading accuracy and fluency did not change significantly during the no-intervention waiting period in control classes](no-intervention-period-no-reading-gains.md) — related
+- [We Love Reading did not significantly affect child literacy in Syrian refugee children](wlr-no-child-literacy-effect-rct.md) — related

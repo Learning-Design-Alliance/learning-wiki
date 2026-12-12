@@ -35,7 +35,7 @@ moved_from: [pattern/cognitive-load-theory]
 # Cognitive Load Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 171 claims (117 for, 42 mixed, 12 against) · 136 studies (63 causal, 28 review, 20 theoretical, 14 quant-synthesis, 5 associational, 4 design, 2 qualitative), `q1`–`q4` · 29 of 136 report an effect size · 159 claims rest on one study
+> **Evidence** · 172 claims (117 for, 43 mixed, 12 against) · 137 studies (64 causal, 28 review, 20 theoretical, 14 quant-synthesis, 5 associational, 4 design, 2 qualitative), `q1`–`q4` · 29 of 137 report an effect size · 160 claims rest on one study
 
 ## Description
 Cognitive Load Theory (CLT) proposes that learning is constrained by the limited capacity of working memory. When the total cognitive demand of a learning task exceeds that capacity, learning breaks down — not because the learner lacks ability, but because the instructional design has exhausted the resources available for processing. The theory distinguishes three sources of load and argues that effective instruction reduces unnecessary load to free capacity for the mental work that actually builds schema.
@@ -243,6 +243,7 @@ CLT was developed by John Sweller and colleagues in the 1980s–1990s, drawing o
 - [With Grade 5 students learning temperature line graphs, study instructions were superior in Phase 1 but imagination instructions were superior in Phase 2, replicating the reversal with a large interaction effect.](../claims/imagination-study-reversal-exp2-temperature-graphs.md) [+M] — attached 2026-12-05 from Wayne Leahy et al. (2005), which proposed "Cognitive load theory account of the imagination, expertise reversal, and element interactivity effects via schema acquisition and automation"; tests this page's relationship.
 - [In Experiment 2, the reversal of the imagination effect was moderated by element interactivity, with a significant three-way interaction among instruction, phase, and element interactivity.](../claims/exp2-three-way-interaction-element-interactivity.md) [+M] — attached 2026-12-05 from Wayne Leahy et al. (2005), which proposed "Cognitive load theory account of the imagination, expertise reversal, and element interactivity effects via schema acquisition and automation"; tests this page's relationship.
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](../claims/exp2-light-year6-auditory-advantage-replication.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Cognitive load theory and element interactivity as the framework for predicting when audiovisual presentation helps or hinders learning".
+- [WEI4S reduces intrinsic load and prevents the rise of extraneous load relative to control, with no significant difference in overall cognitive load](../claims/wei4s-reduces-intrinsic-load-algebra.md) [~M] — attached 2026-12-11 from Özcan (2024), which proposed "WEI4S: a four-stage worked-example model (analyse, explain, examine, apply) grounded in cognitive load theory".
 
 ## The evidence by question
 

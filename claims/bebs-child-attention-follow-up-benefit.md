@@ -69,3 +69,4 @@ An observational rating of average quality of child attention during free play w
 ## Related Claims
 - [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related
 - [The intervention did not improve caregiver-reported aggression, prosocial behavior, or observed defiance, but intervention children used fewer dysregulative strategies in the barrier task at follow-up](bebs-child-behavior-nulls-dysregulation-exception.md) — related
+- [A school-based SBR intervention with free books and parent information significantly increases shared book reading frequency](rct-sbr-frequency-increase-8-percentage-points.md) — related

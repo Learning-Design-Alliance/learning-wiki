@@ -59,3 +59,4 @@ Synthesis of the focus-group needs maps (Figures 2–4) across 28 interviewed pr
 - [Student hat activities and planning-reflection tools support teachers' curricular sensemaking, content understanding, and empathy with student experiences](student-hat-planning-tools-support-sensemaking.md) — related
 - The final synthesis identifies improving interactions between systems as the path to effective curricular change adoption — related
 - [Training students with tutorial material increased their adoption of methods developed by other research groups, per the authors' experience](tutorials-foster-cross-group-method-adoption.md) — related
+- [Content focus is pivotal to mandatory PD effectiveness only when it addresses teachers' needs](content-focus-pivotal-when-addressing-teacher-needs.md) — related

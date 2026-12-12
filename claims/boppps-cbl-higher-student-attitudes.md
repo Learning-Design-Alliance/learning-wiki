@@ -53,3 +53,5 @@ End-of-course questionnaire survey in the same trial; all 109 questionnaires wer
 - [BOPPPS-CBL students self-report significantly greater learning effects across all five measured dimensions](boppps-cbl-higher-learning-effect-self-ratings.md) — related
 - [BOPPPS-CBL students reported significantly higher scores on all seven positive perception dimensions after Bonferroni correction](boppps-cbl-higher-positive-perceptions.md) — related
 - [BOPPPS-CBL training yields significantly higher total and ECG-interpretation (application) scores than LBL one week after training](boppps-cbl-higher-total-application-scores-post-training.md) — related
+- [Course satisfaction was significantly higher in the DDBOO group than in the LBL group](ddboo-higher-course-satisfaction.md) — related
+- [Trainees in the blended BOPPPS–SPOC group reported high contentment with the teaching strategy](high-satisfaction-blended-boppps-spoc-training.md) — related

@@ -66,3 +66,4 @@ Analytics from Blackboard and SmartSparrow captured module usage across the 13-w
 ## Related Claims
 - [Students who viewed expert histology technique demonstration videos or completed the online e-Learning module had significantly higher final grades than students who did not](expert-videos-elearning-module-higher-final-grades.md) — related
 - [Both video-based tools and interactive modules show beneficial effects on assessment outcomes, with interactive modules showing the larger pooled mean difference](videos-versus-interactive-modules-pooled-effects.md) — related
+- [The adaptive gamified group spent more time on task and completed more modules than the control group](adaptive-gamified-engagement-metrics-higher.md) — related

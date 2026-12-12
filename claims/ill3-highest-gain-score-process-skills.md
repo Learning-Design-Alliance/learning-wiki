@@ -47,3 +47,4 @@ Descriptive gain calculation from pretest-posttest mean scores (Table 5: ILL-2 4
 ## Related Claims
 - [Students' science skills and experience being matched to the instruction level explains why ILL-3 was most effective](matching-inquiry-level-to-student-competence.md) — related
 - [There is a significant difference in effectiveness among inquiry learning Levels 2, 3, and 4 in improving Grade X students' science process skills](significant-difference-among-inquiry-levels-2-3-4-process-skills.md) — possibly the same claim (merge candidate)
+- [Feedback-integrated reflection yielded higher percentage and normalized learning gains than reflection alone (78.77% vs 35.43%; NLG 69.07% vs 29.18%)](learning-gains-nlg-feedback-integrated-reflection.md) — related

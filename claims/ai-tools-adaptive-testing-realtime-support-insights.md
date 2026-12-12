@@ -57,3 +57,4 @@ This narrative synthesis reports that "AI-enhanced tools facilitate adaptive tes
 - [AI technologies in education enhance teaching and learning through personalization and data analytics while reshaping administrative functions and decision-making](ai-enhances-teaching-administration-education.md) — a broader claim this one bears on
 - [Reviewed AI literature portrays AI as having transformative capacity to reshape educational methodologies, with a need for balancing guidelines](ai-transformative-capacity-guidelines.md) — a broader claim this one bears on
 - [The AI-IVE-PBL model's learning-outcome advantages are attributed to fostering sustained idea-developing discourse (SIDD)](sidd-mechanism-for-ai-ive-pbl-outcomes.md) — related
+- [AI-based tools substantially lighten instructor workload by automating grading, feedback analysis, and adaptive teaching support](ai-automation-lightens-instructor-workload.md) — related

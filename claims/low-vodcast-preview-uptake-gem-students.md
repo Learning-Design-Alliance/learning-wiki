@@ -51,3 +51,4 @@ Self-reported survey data from 62 of 73 students on how many of the nine vodcast
 - [Blended PbL students attend fewer lectures on site but watch more lecture videos than conventional PbL students](bpbl-shifts-lecture-attendance-to-videos.md) — related
 - [The author's teaching experience suggests that providing students hyperlinks to watch online video after class is the easiest but least effective route, with many students not watching the video](post-lecture-hyperlink-video-least-effective.md) — related
 - [EI Videos were widely utilized among cadets attending evening EI, with 94% of surveyed attendees watching at least one video and most watching ten or fewer](ei-videos-widely-utilized-survey.md) — related
+- [Among surveyed blended-group trainees, 28.57% proactively engaged in online forums or video searches beyond the required preview materials](blended-prework-prompts-self-initiated-learning.md) — related

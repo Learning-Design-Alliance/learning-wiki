@@ -48,3 +48,4 @@ Pilot 4 (N=4) ecological validation using Norwegian (Bokmål) as L2 with a pre-t
 - [Sitting (focused learning) yields significantly higher immediate recall and lower cognitive load than walking (multitasked learning) with AR smart glasses](sitting-outperforms-walking-recall-ar.md) — related
 - [Progressive sentence presentation enhances recall compared to full-sentence presentation, particularly in mobile multitasking scenarios](progressive-presentation-enhances-recall-mobile.md) — related
 - [Inserting a 4-second word gap between word presentations improves free recall during walking but not during sitting](word-gap-improves-recall-walking.md) — related
+- [Sitting reading position yields higher sustained attention than standing and walking positions in mobile reading](sitting-position-highest-sustained-attention-mobile-reading.md) — related

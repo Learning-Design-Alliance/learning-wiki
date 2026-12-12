@@ -49,3 +49,4 @@ Quasi-experiment in a software engineering fundamentals course at UPM: 217 face-
 - [Motivation, ease of use, required help, and platform integration show no significant difference between face-to-face and online game-based learning](motivation-usability-no-format-difference.md) — related
 - [Students perceive some aspects of game-based learning (overall opinion, learning effectiveness, fun, future use, preference) more favorably in face-to-face than online format](face-to-face-more-favorable-perceptions-gbl.md) — related
 - [Both computer game practice and classical homework practice produce statistically significant pretest-to-posttest achievement gains in basic mathematics skills](both-practice-methods-significant-pre-post-gains.md) — related
+- [Both training formats significantly improved TCCC knowledge test scores from pre- to post-intervention](tccc-knowledge-gains-both-formats.md) — related

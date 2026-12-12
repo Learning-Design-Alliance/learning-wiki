@@ -48,3 +48,4 @@ Self-reported success/failure data from the 92-participant questionnaire survey;
 - [Among Nouakchott medical trainees surveyed in 2017, 13% had never performed a lumbar puncture, most often because they had low self-esteem](13-percent-trainees-never-performed-lp-low-self-esteem.md) — related
 - [Students who received LP simulation training had a higher first-LP success rate in real patients than untrained controls (67% vs 14%)](lp-simulation-higher-first-lp-success.md) — related
 - [About 10% of surveyed trainees had never learned lumbar puncture and 22% had learned it without senior-doctor supervision](lp-learning-gaps-unsupervised-training.md) — related
+- [Competence was lowest in hands-on clinical procedures, and large proportions of students had never performed key procedures](lowest-competence-in-hands-on-clinical-procedures.md) — related

@@ -51,3 +51,4 @@ Quantitative analysis in a multimethods quasi-experimental longitudinal study co
 - [Significant main effect of examination topic on learning outcomes, with no significant mode × topic interaction](topic-effect-no-mode-topic-interaction-anatomy.md) — related
 - [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related
 - [The time × mode interaction did not significantly improve model fit for confidence or knowledge, indicating parallel trajectories across delivery modes](time-mode-interaction-null-supervision-training.md) — related
+- [Online and face-to-face interactive communication education showed no statistically significant group-by-time interaction on communication education outcomes](online-f2f-interaction-null-communication-outcomes.md) — a narrower finding that bears on this claim

@@ -62,3 +62,4 @@ TDF-guided directed coding across the 17 included articles coded barriers and fa
 - [Addressing organizational factors is at least equally important as individual-level interventions for sustaining humanistic practice and countering physician burnout.](organizational-change-as-important-as-individual-humanism-interventions.md) — related
 - [Physicians most frequently identified health education as the element they want to start or increase in their practice](physicians-want-increased-health-education.md) — related
 - Clinician barriers to insomnia recognition in family practice fall mainly on the Knowledge, Skills, and Environmental Context and Resources domains — related
+- [Teacher role in team collaboration is the highest-impact factor for social skill development through IBL (88% relevance), with teacher preparedness and limited technology access as barriers](teacher-role-team-collaboration-highest-relevance.md) — related

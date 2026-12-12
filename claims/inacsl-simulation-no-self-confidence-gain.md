@@ -53,3 +53,4 @@ Null comparison on the eight-item self-confidence subscale of the NLN scale in t
 - [INACSL-standard-based simulation training raises midwifery students' satisfaction compared with standard simulation training](inacsl-simulation-raises-midwifery-satisfaction.md) — related
 - [DeepSeek assistance does not significantly increase perceived engagement via interactive elements or confidence in learning](deepseek-pbl-null-interactive-engagement-confidence.md) — related
 - [No significant difference between groups in self-confidence in learning or total satisfaction-and-confidence scores](no-self-confidence-difference-game-simulation.md) — related
+- [Total training satisfaction did not differ between the two formats, though 3 satisfaction items differed after the intervention](satisfaction-total-similar-item-differences-tccc-sg.md) — related

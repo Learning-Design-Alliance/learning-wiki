@@ -52,3 +52,4 @@ Descriptive comparison across the 44 included interventions (Table 2 statistics)
 - [Substituting academic classes with two weekly PA sessions was neither detrimental to cognitive performance nor academic achievement](pa-substitution-not-detrimental.md) — related
 - [High intervention adherence (78–83% of target dose) was achieved, delivering 94–100 min/week of additional physical activity](scim-high-adherence-delivery.md) — a narrower finding that bears on this claim
 - [Longer duration of chess training positively moderates its effect on academic and cognitive outcomes](chess-duration-positive-moderator.md) — related
+- [Weekly cooperative learning sessions about strategy use (adherence) significantly predicted post-test reported SRL activities](cooperative-strategy-discussion-sessions-predict-posttest-srl.md) — related

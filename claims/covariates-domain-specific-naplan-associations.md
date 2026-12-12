@@ -54,3 +54,4 @@ Adjusted fixed effects regression results for the linked cohort. Housing crowded
 - [LBOTE children were disadvantaged demographically: lower family income, lower birthweight, and younger at Grade 3 NAPLAN testing](lbote-demographic-disadvantages.md) — related
 - [LBOTE children outperform ELB children on Grade 3 writing and spelling and Grade 5 spelling NAPLAN tests, and match them on the remaining assessments](lbote-outperform-elb-naplan-writing-spelling.md) — related
 - [NAPLAN non-completers came from families with lower maternal education and income, with a greater education difference among LBOTE children at Grade 5](naplan-noncompleters-lower-education-income.md) — related
+- [Age, household income, and sex predicted writing performance across dimensions](demographic-covariates-writing-performance-age-income-sex.md) — related

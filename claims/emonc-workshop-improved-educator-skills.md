@@ -52,3 +52,4 @@ Pre-post OSCE assessment of two skills (shoulder dystocia management, newborn re
 - [Frequent brief on-site Helping Babies Breathe simulation training was associated with a significant decrease in 24-hour neonatal mortality in a Tanzanian before–after study](hbb-simulation-training-reduced-24h-neonatal-mortality.md) — related
 - [At evaluation, neonatal resuscitation skills scores were lower than routine newborn care skills scores](resuscitation-skills-retained-less-than-routine-care.md) — related
 - [Endline skill scores for managing a non-breathing baby were 2.89 points higher in the intervention arm, the largest between-arm difference among the skill subtests](eenc-non-breathing-baby-skill-2-89-points-higher.md) — related
+- [Students taught by trained and mentored educators scored significantly higher than controls on all three EmONC OSCE skills and on the combined average skills score](mentored-educators-students-osce-skills-higher.md) — related

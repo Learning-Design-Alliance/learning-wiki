@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 753 claims (399 show a difference, 200 mixed, 154 no difference) · 536 studies (298 associational, 150 causal, 29 review, 22 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 536 report an effect size · 742 claims rest on one study
+> **Evidence** · 757 claims (401 show a difference, 201 mixed, 155 no difference) · 540 studies (300 associational, 152 causal, 29 review, 22 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 540 report an effect size · 746 claims rest on one study
 
 ## How to read this page
 
@@ -885,6 +885,10 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Female students outperformed male students in verbal skills and ICT in lower secondary education in Germany, while gender differences increased in favor of male students in upper secondary mathematics, ICT, and science](../claims/german-gender-achievement-gaps-domain-and-stage-patterns.md) [~M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [SDG-related knowledge ratings did not differ significantly by gender on any item](../claims/no-gender-differences-sdg-knowledge.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](../claims/cl-voc-gender-course-interaction.md) [~M] — an instructional effect differs by group
+- [Cooperative learning reduces the gender gap in students' perceived social competences, as tested in a large-scale nationwide longitudinal experiment](../claims/cooperative-learning-reduces-gender-gap-perceived-social-competences.md) [~M] — an instructional effect differs by group
+- [Early physics instruction prepared male and female students equally for future conceptual learning](../claims/early-physics-prepares-male-female-equally.md) [-M] — an instructional effect differs by group
+- [Female graduating medical students had significantly higher clinical competence scores than male students](../claims/female-medical-students-higher-competence-ethiopia.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Female students scored higher in open-mindedness than male students](../claims/female-students-higher-open-mindedness.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

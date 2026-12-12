@@ -50,3 +50,4 @@ Transition Network Analysis of log data from 119 Japanese junior high EFL learne
 - [Interactive dialogue with the AI tool, available only in some sites, promoted deeper engagement and student agency during revision](interactive-genai-dialogue-promotes-engagement.md) — related
 - [Transition network analysis shows the chatbot's prompts and explanations structured the interaction while participants generated their own interpretations](tna-chatbot-prompts-structure-user-interpretation.md) — related
 - [Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use](genai-usage-patterns-dialogue-effective.md) — related
+- [Student–chatbot dialogues followed distinct sequential patterns, while student–peer exchanges were more diverse and less predictable](chatbot-dialogue-sequential-patterns-distinct-vs-peer.md) — a broader claim this one bears on

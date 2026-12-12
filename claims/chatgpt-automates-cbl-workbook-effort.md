@@ -60,3 +60,4 @@ Focused ethnography of 45 students across seven CBL sessions, using field notes,
 - [Generic textbook-like questions were often too easy for contemporary GenAI systems, triggering AI-aware revision](generic-questions-too-easy-for-genai.md) — related
 - [Traditional physics problems are goal-directed, narrow, disconnected, and simplistic, and elicit undesirable problem-solving behaviors in students](traditional-physics-problems-elicit-undesirable-behaviors.md) — related
 - [Group assessment scores alone cannot distinguish competent students from students who obtained answers through copying or uncomprehending help](group-scores-invalid-for-individual-inference.md) — related
+- [A minority of students used AI tools for surface-level task completion that bypassed deeper processing](minority-surface-level-ai-use.md) — related

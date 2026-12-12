@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 296 claims (193 show a difference, 64 mixed, 39 no difference) · 245 studies (99 associational, 52 causal, 35 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 33 of 245 report an effect size · 293 claims rest on one study
+> **Evidence** · 298 claims (195 show a difference, 64 mixed, 39 no difference) · 247 studies (100 associational, 52 causal, 36 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 33 of 247 report an effect size · 295 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -341,6 +341,8 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 - [BSLA Tier 1 teaching significantly improved letter-sound knowledge, with younger children scoring higher than older children](../claims/bsla-tier1-letter-sound-effect.md) [+M] — learners who differ on it differ in outcomes
 - [Developmental stage did not significantly moderate the self-efficacy-academic engagement association](../claims/developmental-stage-not-moderate-se-engagement.md) [-M] — an instructional effect differs with it
 - [The effect of project-based learning on English proficiency is moderated by developmental stage](../claims/pjbl-effect-moderated-by-developmental-stage.md) [+M] — an instructional effect differs with it
+- [Primary Education students held significantly higher expectations than Early Childhood Education students for objectives (d), (e) and (g)](../claims/primary-degree-higher-expectations-d-e-g.md) [+W] — learners who differ on it differ in outcomes
+- [TSR-outcome links are larger for middle and high school students than for younger students](../claims/tsr-outcome-link-larger-secondary-school.md) [+W] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does being older at school entry, or older than one's classmates, give a lasting achievement advantage?* [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+M]

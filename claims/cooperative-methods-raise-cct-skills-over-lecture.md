@@ -72,3 +72,4 @@ Cohen d effect sizes printed in Table 1 for the CCT gains: "d = 0.91 d = 1.13 d 
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related
 - [Adding concept mapping to cooperative learning yielded no statistically significant difference in total CCT score compared with cooperative learning alone](no-total-cct-difference-cl-vs-cl-cm.md) — related
 - [Weak, non-significant correlations between critical and creative thinking skills and dispositions in both cooperative methods](weak-nonsignificant-cct-ctds-correlations.md) — related
+- [Cooperative learning produced statistically significant pre-to-post gains in overall creative writing in 6th graders, whereas traditional lecture did not](cooperative-learning-gains-creative-writing-grade6.md) — related

@@ -59,3 +59,4 @@ ANCOVA on post-test mock scores in a 16-week quasi-experiment with intact classe
 - [Assessment for learning significantly improves pre-medical ESP students' final exam achievement compared with summative assessment](afl-improves-esp-achievement-premedical.md) — related
 - [Daily assessments improved final exam performance on five of eight topics](daily-assessments-improved-final-exam-topics.md) — related
 - [Class 1 students outperformed Class 2 on post-intervention knowledge tests, a contrast the authors interpret in terms of teacher involvement and motivation](class-1-outperformed-class-2-knowledge-tests.md) — related
+- [AI-generated feedback improved overall critical writing scores more than instructor feedback over a four-week intervention](aigc-feedback-improves-overall-critical-writing-did.md) — related

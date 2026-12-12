@@ -44,6 +44,7 @@ The authors' forward-looking recommendation for the emerging field of applying p
 - [Future research should use broader question formats, non-English training data, and LLMs beyond ChatGPT](future-research-broader-questions-non-english-llms.md)
 - [Researchers should target key validity evidence sources within a structured validity argument and use reporting instruments](target-key-validity-evidence-sources.md)
 - [Expand design education research with qualitative and quantitative student responses and more case types](expand-studio-research-student-responses-data.md)
+- [Diversify Scandinavian ECEC research methods by incorporating tests and intervention-effect studies alongside the prevailing qualitative designs.](diversify-scandinavian-ecec-research-methods.md)
 
 ## Examples
 -

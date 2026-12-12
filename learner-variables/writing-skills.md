@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 263 claims (183 show a difference, 46 mixed, 34 no difference) · 160 studies (89 causal, 29 associational, 18 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 47 of 160 report an effect size · 258 claims rest on one study
+> **Evidence** · 268 claims (187 show a difference, 47 mixed, 34 no difference) · 163 studies (92 causal, 29 associational, 18 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 48 of 163 report an effect size · 263 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -333,6 +333,11 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [Blended teaching’s gains differ by skill: reading benefits most (11.7%), listening next (10.0%), and writing least (4.4%)](../claims/blended-teaching-skill-differential-reading-listening-writing.md) [+M] — an instructional effect differs with it
 - [Chatbots facilitate argumentative writing as writing peers, but logical-fallacy training may reduce writing self-efficacy and is less effective than website learning](../claims/chatbot-writing-peers-mixed-writing-outcomes.md) [~M] — measured as an outcome of the instruction studied
 - [Chatbots facilitate speaking, reading, writing, vocabulary, and grammar learning, but are rarely used for listening practice and limited to argumentative writing](../claims/chatbots-facilitate-language-tasks-limited-listening-writing.md) [+W] — measured as an outcome of the instruction studied
+- [Among students in the cooperative-learning experimental group, creative writing dimension scores rose from pre-test to post-test in fluency, originality, textual organization and expressive resources, but not in elaboration or flexibility](../claims/creative-writing-dimension-gains-cooperative-learning.md) [~M] — measured as an outcome of the instruction studied
+- [Essay length correlated with both multiple-text comprehension indicators, which were not significantly associated with each other](../claims/essay-length-correlates-mtc-arguments-integration.md) [+M] — learners who differ on it differ in outcomes
+- [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](../claims/chatgpt-dual-feedback-error-correction-idea-inspiration.md) [+M] — measured as an outcome of the instruction studied
+- [Prior knowledge was indirectly associated with essay integration through argumentative essay length](../claims/prior-knowledge-indirect-effect-essay-length-integration.md) [+M] — learners who differ on it differ in outcomes
+- [Reading two narrative texts led tenth graders to include more arguments in their essays than reading two expository texts](../claims/narrative-pair-more-arguments-than-expository-pair.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

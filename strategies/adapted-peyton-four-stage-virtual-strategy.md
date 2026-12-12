@@ -45,7 +45,8 @@ The authors adapted Peyton's 4 stage teaching approach for acquisition of proced
 - [Virtual surgical skills teaching significantly improved students' perceptions of supervision, view of demonstrations and interaction with instructors](../claims/virtual-skills-teaching-improved-perceptions.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Stage-gated practice: time each operation stage separately, give per-stage feedback, reinforce weak stages, and only then advance to the next stage](segmented-stage-gating-feedback-reinforcement.md)
 
 ## Examples
 -

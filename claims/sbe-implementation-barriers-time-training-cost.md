@@ -54,3 +54,4 @@ The article reports, citing two prior studies [14, 33], that "lack of time (66�
 - [A low-fidelity emergency medicine simulation curriculum using only locally available equipment was successfully implemented in a resource-limited Nepali teaching hospital](low-resource-em-simulation-curriculum-nepal.md) — related
 - [Lack of technical support and time constraints are the most frequently reported barriers to active learning in Middle Eastern healthcare colleges](barriers-technical-support-time-constraints-active-learning.md) — related
 - [Idle simulation equipment is common and is associated with lower faculty training and personnel resources](idle-simulation-equipment-linked-training-personnel.md) — related
+- [Teacher training (85% relevance) and technology integration (80%) are the leading supports for IBL, while time constraints (75%) and limited resources (70%) are significant barriers](ibl-supporting-factors-barriers-relevance.md) — related

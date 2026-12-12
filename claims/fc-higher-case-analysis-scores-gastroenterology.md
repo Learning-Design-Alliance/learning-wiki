@@ -53,3 +53,4 @@ Randomized controlled trial of 112 residents (FC n = 56, TC n = 56) after 4 week
 - [Pre-shift web modules with chief-complaint-themed shifts did not improve multiple-choice exam scores compared with standard learning in the EM clerkship](flipped-em-clerkship-no-exam-improvement.md) — related
 - [No difference between flipped and traditional cohorts on non-hepatology content ratings or gastroenterology exam scores](flipped-classroom-no-difference-non-hepatology.md) — related
 - [Flipped classroom students scored significantly higher on hepatology exam items (d = 0.3) with no difference on non-hepatology items](flipped-classroom-higher-hepatology-exam-scores.md) — related
+- [Instructors preferred the flipped classroom to the traditional classroom and agreed to continue using it](instructors-preferred-fc-and-supported-continuation.md) — related

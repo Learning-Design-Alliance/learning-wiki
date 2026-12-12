@@ -50,3 +50,4 @@ Prospective observational comparison of 369 ischemic stroke patients (247 pre-in
 - [Proportions of patients meeting door-to-CT and door-to-needle targets did not differ significantly between pre- and post-intervention periods](stroke-metric-goal-proportions-no-difference.md) — related
 - [EM and neurology residents showed substantial agreement on NIHSS scores during the dual-scoring pilot](em-neurology-resident-nihss-substantial-agreement.md) — related
 - [NIHSS certification is associated with higher stroke knowledge scores among nurses and with staying current with best practices, per the review's cited evidence](nihss-certification-enhances-nursing-practice.md) — related
+- [Instructor-led online NCD training increased health professionals' knowledge, as in the Catalonian EMS stroke course](instructor-led-online-ncd-knowledge-gains.md) — related

@@ -55,3 +55,4 @@ Content analysis of semi-structured interviews with the 18 experimental-group st
 - [Users predominantly accepted the VI positively, with 79% reporting enhanced knowledge and themes of entertaining, engaging, and fun, though some reported technical loading issues](vi-user-acceptance-positive-with-technical-issues.md) — related
 - [Freedom was the most frequently written word in students' explanations of why they liked a lab unit, written by 25% of students](freedom-most-frequent-word-favorite-lab.md) — related
 - [Students most frequently describe PRiSE experiences as interesting, challenging, exciting, inspiring and fun](prise-experience-adjectives.md) — related
+- [Focus-group students valued the ball activities as their favorite part of class and related them to the theory](cps-ball-focus-group-favorite-activities.md) — related

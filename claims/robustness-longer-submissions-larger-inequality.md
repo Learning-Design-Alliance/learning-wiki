@@ -50,3 +50,4 @@ Robustness replication on a subsample of submissions to assignments with median 
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — a broader claim this one bears on
 - [GenAI-mediated digital inequality in higher education extends beyond access to tool capability, skills, and pedagogical support](genai-digital-inequality-beyond-access.md) — a broader claim this one bears on
 - [Linguistically disadvantaged students improved significantly more than their peers after LLM availability, narrowing or reversing pre-existing writing gaps](linguistically-disadvantaged-students-larger-writing-gains.md) — related
+- [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related

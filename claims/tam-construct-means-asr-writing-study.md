@@ -52,3 +52,4 @@ Descriptive statistics from the TAM-informed survey (Table 1) report means out o
 - Experimental-group students reported positive perceptions of AR, with highest scores for enjoyment (M = 4.44) and ease of use (M = 4.29) — related
 - [Flexibility in using fragmented time and platform ease of use received the highest student ratings (both 8.3), while perceived video quality received the lowest (7.1)](usability-items-highest-rated-video-quality-lowest.md) — related
 - [Among the four NMP-Q constructs, not being able to communicate scored highest and not being able to access information lowest](unable-to-communicate-highest-nmpq-construct.md) — related
+- [Among TAM3 acceptance constructs, only actual use of the QR codes was at a poor level while all other constructs were moderate](qr-code-actual-use-poor-construct.md) — related

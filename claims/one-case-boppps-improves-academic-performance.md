@@ -54,3 +54,4 @@ Quasi-experiment comparing two parallel cohorts (138 per group) at one Chinese m
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
 - [The “One Case to the End” model based on BOPPPS raises nursing students' professional values across all four NPVS dimensions](one-case-boppps-raises-professional-values.md) — related
 - [The “One Case to the End” model based on BOPPPS raises nursing students' critical thinking across all seven CTS dimensions](one-case-boppps-raises-critical-thinking.md) — related
+- [Objective structured clinical examination scores were higher under outcome-based education than traditional teaching in the Mongolian pediatric nursing quasi-experiment](obe-higher-osce-score.md) — related

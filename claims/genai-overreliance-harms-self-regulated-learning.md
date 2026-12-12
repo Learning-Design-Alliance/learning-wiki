@@ -115,3 +115,4 @@ Narrative review reporting cited evidence that over-reliance on generative AI "m
 - [Sustained interactive dialogue with generative AI over 14 weeks may catalyze rather than constrain learner agency, unlike shorter one-way automated feedback](sustained-ai-dialogue-catalyzes-agency.md) — reports the opposite
 - [Adding goal-monitoring prompts to a scripted conversational agent's weekly goal-setting raised undergraduates' self-reported goal attainment over reflection-only and goal-setting-only conditions](scripted-agent-delivers-srl-support.md) — related
 - [Review reports personalized, interactive LLM content has the potential to improve student engagement, retention, and learning outcomes](llm-personalized-tutoring-engagement-outcomes.md) — reports the opposite
+- [AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — reports the opposite

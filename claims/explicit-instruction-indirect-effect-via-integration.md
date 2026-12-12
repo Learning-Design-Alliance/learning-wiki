@@ -89,3 +89,4 @@ The article reports that "receiving explicit instruction were significantly pred
 - [Greater learning gains in argument–counterargument integration were associated with greater socio-scientific content knowledge gains](integration-gains-relate-knowledge-gains.md) — related
 - [Instructional program (explicit instruction, guide, or both) had no direct effect on socio-scientific content learning in either topic](no-direct-instructional-effect-content-learning.md) — related
 - [Secondary students progressed in socio-scientific content knowledge from pre-test to post-test for both topics under all four intervention programs](socio-scientific-content-knowledge-gains-pre-post.md) — related
+- [Prior knowledge was indirectly associated with essay integration through argumentative essay length](prior-knowledge-indirect-effect-essay-length-integration.md) — related

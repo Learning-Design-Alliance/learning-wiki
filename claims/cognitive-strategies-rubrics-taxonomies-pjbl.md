@@ -46,3 +46,4 @@ The review's synthesis of the nine cognitive-strategy studies reports: "Five typ
 
 ## Related Claims
 - [All artifact products in the reviewed PjBL studies were assessed by rubrics, yet product evaluation received little attention](artifact-performance-assessed-by-rubrics.md) — related
+- [The Universidad Politécnica de Madrid leads PjBL organizational productivity, and the most frequent organizational collaboration is Aalborg University with Qatar University](pjbl-organization-productivity-collaboration.md) — related

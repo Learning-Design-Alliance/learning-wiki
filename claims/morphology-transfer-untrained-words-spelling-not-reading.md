@@ -59,3 +59,4 @@ RVE analyses of untrained items: reading (5 effect sizes, 3 studies) was not dis
 - [Reading interventions show no effect on transfer writing for students with disorders of ID (g = 0.04)](reading-interventions-no-transfer-writing-effect-id.md) — related
 - [Exploratory analyses indicate a significantly greater trained-over-untrained word advantage for the PA and DEC training conditions](trained-word-advantage-pa-dec-exploratory.md) — related
 - [Pilot word-card training produced a large trained-over-untrained advantage (d = .74) after ten short sessions](pilot-word-card-training-d74.md) — related
+- [Both small-group interventions produced large gains on all reading outcomes, sustained at delayed post-test](large-reading-gains-both-phonic-interventions-cluster-rct.md) — related

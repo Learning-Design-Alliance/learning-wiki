@@ -71,3 +71,4 @@ Same RCT, ANCOVA-adjusted post-training means with non-parametric bootstrapped 9
 - [A blended learning course combining H5P online modules with face-to-face standardized patient training was feasible and acceptable for medical students](blended-learning-communication-course-feasibility-pilot.md) — related
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — related
 - [Blended ALS training with e-learning produced knowledge post-test scores statistically equivalent to traditional face-to-face training](blended-als-knowledge-posttest-equivalent.md) — related
+- [The communication lecture significantly improved understanding of patient communication and confidence in both online and face-to-face groups](lecture-main-effect-understanding-confidence-gains.md) — related

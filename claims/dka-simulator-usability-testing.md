@@ -53,3 +53,4 @@ Heuristic evaluation of the simulator prototype by a human factors engineer usin
 - [Expert reviewers attributed OLabX usability weaknesses to standard ease-of-use provisions rather than core OLabX functionality](olabx-weaknesses-ease-of-use-not-core.md) — related
 - [Polytechnic lecturers found the CIDOS e-learning system not user friendly, too complex and difficult to use](cidos-elearning-not-user-friendly-lecturers.md) — related
 - [Usability testing with seventeen potential users improved ICEMAN's user-friendliness](iceman-seventeen-users-usability-testing.md) — related
+- [Heuristic evaluation of the draft eTRIO modules identified 37 usability issues, each rated for severity](etrio-heuristic-evaluation-37-issues.md) — a broader claim this one bears on

@@ -31,7 +31,7 @@ sources:
 # Flexible Grouping
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (21 for, 21 mixed, 3 against) · 49 studies (16 causal, 11 quant-synthesis, 9 review, 4 qualitative, 3 associational, 3 design, 3 theoretical), `q1`–`q4` · 9 of 49 report an effect size · 34 claims rest on one study
+> **Evidence** · 47 claims (23 for, 21 mixed, 3 against) · 50 studies (17 causal, 11 quant-synthesis, 9 review, 4 qualitative, 3 associational, 3 design, 3 theoretical), `q1`–`q4` · 9 of 50 report an effect size · 36 claims rest on one study
 
 ## Conditional relationship
 
@@ -168,6 +168,8 @@ Claims bearing on group work that this page did not cite before, read only for t
 - [Across 11 modules of one ALEKS Algebra 1 class, the within-module grouping method obtained more favorable outer-fringe overlap metrics than random grouping and grouping by course score, on average](../claims/within-module-grouping-beats-random-and-score-metrics.md) [+W] — attached 2026-10-27 from Lechuga et al. (2023), which proposed "Use multidimensional learning data from personalized tutoring systems to form student groups with content recommendations, bridging personalized instruction and classroom pedagogy".
 - [Ability-grouping composition in reciprocal teaching of collaborative learning significantly affects individual achievement, with the high homogeneous group showing the largest mean gain (19.5) and the low homogeneous group the smallest (11.75)](../claims/ability-grouping-affects-individual-achievement-rt.md) [+W] — attached 2026-11-03 from Sumadi et al. (2017), which proposed "Form collaborative-learning groups deliberately, considering ability composition, because grouping type significantly shapes both achievement and social-skill outcomes".
 - [LML-based MECG heterogeneous groups perform significantly better than random groups on 4 of 6 team-performance scales in higher education](../claims/lml-mecg-groups-outperform-random-four-scales.md) [+W] — attached 2026-12-11 from Vallès-Català T (2023), which proposed "Form collaborative groups with a scientific, criterion-based automatic method rather than randomly, by self-selection, or by teacher intuition".
+- [Math ability-based and self-selection group formation yielded statistically significant higher grades than random assignment on the AGEC501 LP term project](../claims/math-ability-self-selection-higher-lp-project-grades.md) [+M] — attached 2026-12-11 from Bergtold JS et al. (2024), which proposed "Match group formation strategy to course timing: attribute-based or self-selected groups for initial projects, self-selection for later projects"; tests this page's relationship.
+- [On the second AGEC599 strategic plan project, GPA-based, math-ability-based, and self-selected groups all significantly outperformed random assignment](../claims/all-treatments-beat-random-agec599-strategic-plan-grades.md) [+M] — attached 2026-12-11 from Bergtold JS et al. (2024), which proposed "Match group formation strategy to course timing: attribute-based or self-selected groups for initial projects, self-selection for later projects"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

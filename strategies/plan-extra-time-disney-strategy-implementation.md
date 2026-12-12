@@ -48,6 +48,7 @@ The article recommends that implementers of Disney's NLP-based strategy "pay ext
 ## Related Strategies
 
 - [Plan generous time allocations and solid preparation when enacting the Jigsaw-PBL collaboration](time-planning-jigsaw-pbl-implementation.md)
+- [Allow sufficient time when students monitor their learning during complex tasks](allow-sufficient-time-self-monitoring-tasks.md)
 
 ## Examples
 -

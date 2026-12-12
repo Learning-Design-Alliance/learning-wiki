@@ -59,8 +59,10 @@ The strategy pairs gross-motor activity with academic content, drawing on eviden
 5. Follow the game with a brief seated [practice](../elements/practice.md) or [assessment](../elements/assessment.md) check to confirm the content transferred beyond the game context
 
 ## Related Strategies
+
 - [Act It Out](act_it_out.md) — a sibling embodied strategy that uses whole-body dramatization rather than tossing to encode content
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the rapid-recall format can double as a warm-up retrieval of prior lessons
+- [Design basic dribbling drills upon cognitive tests such as the spatial 2-back and flanker tasks to embed working memory and inhibitory control into skill practice](cognitive-test-based-dribbling-drills.md)
 
 ## Examples
 - **Count-and-toss circle**: a kindergarten class stands in a circle; each catch advances a skip-counting sequence by twos, with a mistake restarting the count — a common routine in early numeracy programs such as [Counting Collections](https://countingcollections.org)

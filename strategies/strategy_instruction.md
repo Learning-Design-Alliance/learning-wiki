@@ -64,6 +64,7 @@ Strategy instruction works because it converts tacit expert procedures into expl
 - Self-Questioning — a specific comprehension-monitoring strategy frequently taught through this approach
 - Spaced Practice — a learning strategy whose instruction benefits from the same modeling-and-fading sequence
 - [Explicit reading strategy instruction following the WWW&H rule: explain, model, and support strategy implementation with guided practice](explicit-reading-strategy-instruction-steps.md)
+- [Seven-step awareness training sequence for teaching the close reading strategy](close-reading-awareness-training-seven-steps.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md)** ([Palincsar & Brown, 1984](https://doi.org/10.1207/s1532690xci0102_1)) — seventh graders with poor comprehension learned four strategies (summarizing, questioning, clarifying, predicting) through instructor modeling then student-led group practice; gains of roughly two standard deviations on comprehension assessments

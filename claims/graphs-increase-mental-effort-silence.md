@@ -50,3 +50,4 @@ Verbal-data measure across eight problems; a multi-level regression on the propo
 - [No overall multimedia effect on problem-solving performance in vector calculus: graphs did not significantly improve correctness](no-overall-multimedia-effect-vector-calculus.md) — related
 - [Performance was unrelated to dwell time on the graph but increased with dwell time on the problem statement](statement-dwell-predicts-performance.md) — related
 - [Picture bias: graphs made students more likely to confirm problem statements, irrespective of whether the statements were true](picture-bias-graphs-confirm-statements.md) — related
+- [Think-aloud self-monitoring increased the time taken to complete the problem-solving session](think-aloud-monitoring-increases-completion-time.md) — related

@@ -58,3 +58,4 @@ Six-week repeated-measures quasi-experiment: experimental group (n = 23) receive
 - [Near-peer feedback improved clinical note scores compared to no feedback in one included study](near-peer-feedback-improves-clinical-note-scores.md) — related
 - [Students did not show a clear preference for writing hints with or without the GPT-4 scaffold](no-clear-preference-gpt4-scaffold.md) — related
 - [Middle-school students prefer science texts rewritten by GPT-4 to align with their learning-preference profile over generic texts](gpt4-aligned-texts-preferred-over-generic.md) — related
+- [AI-generated feedback improved overall critical writing scores more than instructor feedback over a four-week intervention](aigc-feedback-improves-overall-critical-writing-did.md) — reports the opposite

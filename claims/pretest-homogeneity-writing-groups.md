@@ -58,3 +58,4 @@ Kruskal-Wallis H test of pre-test scores across the three groups (EG1 N = 11, me
 - [Students learning with digital game-based learning in a competitive environment (EG2) achieved higher learning achievement than game-only (EG1) and conventional (CG) groups](dgbl-competition-higher-achievement.md) — related
 - [The effectiveness of the assisted active learning sequence did not depend on the lecturer](no-instructor-effect-assisted-active-learning.md) — related
 - [No significant pre-test difference in basic knowledge between the spaced and conventional groups](pretest-no-difference-spaced-conventional-anesthesia.md) — related
+- [Post-test scores did not differ significantly across below-average, average, and above-average prior-achievement subgroups taught with the four-stage model](kruskal-wallis-no-prior-knowledge-difference-cycloidal-model.md) — related

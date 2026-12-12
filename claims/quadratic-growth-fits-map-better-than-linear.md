@@ -62,3 +62,4 @@ Nested model comparisons of linear versus quadratic MLGM fitted to MAP reading a
 - [Behavioral learning curves in a procedural working memory task are better fit by an exponential model than a linear model across five training sessions](exponential-model-behavioral-procedural-learning-curves.md) — related
 - [Students' ELA growth over the four years followed a logarithmic pattern, selected over a quadratic model by AIC](ela-growth-logarithmic-pattern-utah-cohorts.md) — related
 - [Mean final course grade rises quadratically with the logarithm of term-aggregated practice-study volume, with an overall gain of 0.77±0.12 grade points between 1 and 1000 questions](log-quadratic-grade-gain-practice-volume.md) — related
+- [Linear growth best fit morphology and CC3 irregular words, while a diminishing negative quadratic best fit the other outcomes](linear-versus-diminishing-growth-patterns-outcomes.md) — related

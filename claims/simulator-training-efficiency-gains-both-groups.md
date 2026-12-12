@@ -95,3 +95,4 @@ Within-group comparison across later clinical cases; "From Case 4 onward, studen
 - [Target times for completing Lübeck Toolbox exercises decrease significantly across seven training sessions](ltb-target-times-decrease-over-training.md) — related
 - [Task time did not decrease after TaTME training, unlike in earlier conventional laparoscopic training studies](no-task-time-reduction-tatme-training.md) — reports the opposite
 - [Small discretization errors in measured distance differences were not problematic for students in the simulation exercises](small-discretization-errors-not-problematic.md) — related
+- [Across the 5 simulation cases, case scores increased and operation times decreased with increasing training](case-scores-time-decrease-across-five-tccc-cases.md) — related

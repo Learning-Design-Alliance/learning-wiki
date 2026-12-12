@@ -73,3 +73,4 @@ Generalized estimating equations controlling for age, sex, residence level, and 
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related
 - [Talk-aloud interviews with 28 junior residents and expert physicians identified 5 thematic sources of cognitive load in trauma resuscitation videos](cinevr-talk-aloud-five-cognitive-load-sources.md) — related
 - [E-learning modules and peer-reviewed PDF articles both improved global health conceptual knowledge with no statistically significant difference between the two approaches](e-learning-versus-pdf-articles-no-knowledge-difference-global-health.md) — related
+- [Video lecture-based pre-class preview was more effective than textbook-based preview for residents' pre-class quiz performance](video-preview-outperformed-textbook-preclass-scores.md) — related

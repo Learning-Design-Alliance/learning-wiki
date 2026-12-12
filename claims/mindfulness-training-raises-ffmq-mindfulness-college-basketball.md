@@ -94,3 +94,9 @@ Repeated measures ANOVA over the whole sample showed a significant "interaction 
 - [MAIC training significantly enhanced elite adolescent athletes' mindfulness, with elevated levels persisting at follow-up though declining from post-training levels](maic-enhances-mindfulness-adolescent-athletes.md) — related
 - [MAIC training improved coach-rated sport training performance relative to control at post-training and follow-up](maic-improves-coach-rated-training-performance.md) — related
 - [MAIC training improved self-rated sport training performance relative to control at post-training and follow-up](maic-improves-self-rated-training-performance.md) — related
+- [MAIC increased mindfulness (FFMQ) scores in sprinters](maic-increases-ffmq-mindfulness-sprinters.md) — related
+- [MAIC increased state self-confidence between groups, without a significant time × group interaction](maic-increases-state-self-confidence-sprinters.md) — related
+- [Observing and non-reacting FFMQ dimensions showed significant group effects under MAIC](maic-observing-nonreacting-dimensions-significant.md) — related
+- [Seven-week MAIC mindfulness training reduced cognitive state anxiety in sprinters](maic-reduces-cognitive-state-anxiety-sprinters.md) — related
+- [MAIC reduced total CSAI-2 competition anxiety scores in sprinters](maic-reduces-csai2-total-sprinters.md) — related
+- [Seven-week MAIC mindfulness training reduced somatic state anxiety in sprinters](maic-reduces-somatic-state-anxiety-sprinters.md) — related

@@ -51,3 +51,4 @@ Independent samples t-test on Reading Strategies Cognitive Awareness Scale post-
 - [A metacognition-based instructional practice produced higher post-test metacognitive awareness than current training in planning, awareness, regulation and questioning sub-dimensions and scale-wide among prospective teachers](metacognition-practice-posttest-group-differences.md) — related
 - Learning strategies instruction increases sixth graders' awareness of learning strategies — related
 - [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](srl-problem-solving-metacognitive-effect.md) — a narrower finding that bears on this claim
+- [A teacher-led SRL and reading intervention did not increase 5th and 6th graders' reported SRL activities at post-test or follow-up](teacher-led-srl-reading-intervention-no-reported-srl-gain.md) — related

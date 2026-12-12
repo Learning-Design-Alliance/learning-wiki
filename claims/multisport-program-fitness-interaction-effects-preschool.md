@@ -59,3 +59,5 @@ Mixed-model 2 (group) × 2 (time) ANOVA in a quasi-experimental pre–post study
 - [Seven weeks of adapted versus classic basketball produce no significant differences in physical fitness measures between groups](adapted-pe-fitness-no-difference.md) — related
 - [Significant time-by-group interactions emerged for all six individual motor tests in the randomized trial](time-group-interactions-individual-motor-tests.md) — related
 - [No post-intervention between-group differences were found in jumping sideways, shifting platforms, or shuttle run performance](no-post-differences-jumping-sideways-shifting-platforms-shuttle-run.md) — related
+- [HPECM students showed significantly lower waist-to-hip ratio and significantly higher lung capacity, 20-meter shuttle run, grip strength, and standing long jump scores than control students](hpecm-improves-physical-fitness-mixed.md) — related
+- [Structured PE (HS and OPE) produced significantly greater improvements than free play in standing long jump, 10-m shuttle run, and balance beam walking in preschoolers](hs-ope-greater-fitness-gains-than-free-play.md) — related

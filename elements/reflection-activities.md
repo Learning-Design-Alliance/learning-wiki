@@ -13,7 +13,7 @@ generated:
 # Reflection Activities
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 6 studies (3 causal, 3 qualitative), `q1`–`q3` · 0 of 6 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (6 for, 1 mixed) · 7 studies (4 causal, 3 qualitative), `q1`–`q3` · 0 of 7 report an effect size · 7 claims rest on one study
 
 ## Description
 Reflection activities are structured tasks that ask learners to examine what they did, understood, or would change next. They are useful when reflection needs to be made visible and actionable rather than left implicit.
@@ -44,6 +44,7 @@ Reflection activities are structured tasks that ask learners to examine what the
 - [73.56% of experimental-group students gave positive comments on journal entry practice in reflective compositions](../claims/majority-positive-feedback-journal-entry-practice.md) [+W]
 - [Type of reflection-in-action (verbal vs. written) did not significantly affect preservice teachers' content knowledge scores](../claims/reflection-type-no-effect-content-knowledge.md) [~W]
 - [Adding reflection questions to a conceptual inquiry-based physics lab was associated with a statistically significant increase in post E-CLASS attitude scores](../claims/reflection-questions-e-class-post-score-increase.md) [+W] — attached 2026-11-19 from Danny Doucette et al. (2022), which proposed "RealTime Physics + Reflections: a conceptual inquiry-based introductory physics lab curriculum with added reflection questions"; tests this page's relationship.
+- [Scores in both the feedback-integrated reflection and reflection-alone groups were significantly higher at post-test than at pre-test](../claims/within-group-significant-improvement-both-groups.md) [+W] — attached 2026-12-11 from Zainab Maqsood et al. (2025), which proposed "Six pre-designed written reflection prompts structured around Gibbs Reflective Cycle for daily clinical case sessions"; tests this page's relationship.
 
 ## Related Elements
 - [Individual Reflection](individual-reflection.md)

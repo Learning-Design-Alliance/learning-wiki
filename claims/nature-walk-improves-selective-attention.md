@@ -55,3 +55,4 @@ The review reports two quasi-experiments: Johnson et al. found "a small positive
 - [School-garden playtime showed no significant effect on impulse control in primary school children](nature-play-no-effect-impulse-control.md) — related
 - [In elementary school students, short-term green breaks restore attention and working memory, but did not improve inhibition in the two studies that measured it](green-breaks-elementary-attention-restoration.md) — related
 - [Effects on sustained/selective attention are mixed across studies, with benefits in some green settings but no effect in others regardless of exposure duration](sustained-selective-attention-mixed-nature-effects.md) — related
+- [Sitting reading position yields higher sustained attention than standing and walking positions in mobile reading](sitting-position-highest-sustained-attention-mobile-reading.md) — related

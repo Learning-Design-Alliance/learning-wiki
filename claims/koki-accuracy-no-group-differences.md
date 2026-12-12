@@ -54,3 +54,4 @@ Whole-sample ANOVA of KoKi accuracy: "a significant main effect of TIME (F1(154)
 - [HD-tDCS combined with mental rotation training shows no significant group effect or Group × Time interaction on accuracy, response time, or P300 GFP](hd-tdcs-no-added-effect-mental-rotation-training.md) — related
 - [The KITS intervention produced no significant group differences in the ERN or Pe on incorrect trials, nor in behavioral task performance](kits-no-group-effects-ern-pe-behavior.md) — related
 - [Neither feedback mode produced differential improvements in syntactic complexity; a general time effect appeared only in the first task](syntactic-complexity-no-differential-effect.md) — related
+- [Significant Time x Intervention Condition interaction for all 10 outcome measures in both conditions](time-condition-interaction-all-ten-outcomes.md) — reports the opposite

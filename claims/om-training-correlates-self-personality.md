@@ -66,3 +66,4 @@ Regression analysis for O&M Training on Self-Personality (N=125) reported Beta =
 ## Related Claims
 - [O&M training is positively and strongly correlated with Pro-Social Behavior of visually impaired children toward their families](om-training-correlates-pro-social-behavior.md) — related
 - [Self-Personality and Pro-Social Behavior are strongly positively correlated among visually impaired children](self-personality-pro-social-strong-correlation.md) — related
+- [Curriculum engagement was strongly positively correlated with competency development (r = 0.76)](engagement-competency-correlation-r076.md) — related

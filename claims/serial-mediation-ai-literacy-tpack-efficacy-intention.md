@@ -65,3 +65,5 @@ Bootstrapped specific indirect effects (5,000 samples) in the PLS-SEM model of 5
 - [Computer self-efficacy mediates the relationship between technological literacy attained through the Contextualized-OLPC project and functional literacy](computer-self-efficacy-mediation-olpc-functional-literacy.md) — related
 - [Self-efficacy partially mediates the relationship between autonomous motivation and innovative teaching](self-efficacy-partially-mediates-motivation-innovation.md) — related
 - [Personalized Learning, Academic Integrity, Trust in Evaluation, Collaborative Learning, and Learning Analytics do not significantly predict Behavioral Intention toward ABCD assessments](clt-factors-not-predictors-of-behavioral-intention.md) — related
+- [Post-training AI literacy exerted a positive significant effect on pre-service physics teachers' intention to utilize AI-integrated solutions](ai-literacy-predicts-intention-utilize-ai-solutions.md) — related
+- [Perceived usefulness partially mediated the relationship between AI literacy and behavioral intention toward AI](perceived-usefulness-partially-mediates-literacy-intention.md) — related

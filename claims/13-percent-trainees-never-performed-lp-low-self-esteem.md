@@ -49,3 +49,4 @@ Descriptive cross-sectional questionnaire survey of 92 medical trainees conducte
 - [First-attempt lumbar puncture failure rate was 45% among surveyed trainees](45-percent-first-attempt-lp-failure.md) — related
 - [Male trainees reported performing more lumbar punctures than female trainees at every training level](male-trainees-performed-more-lps-than-female.md) — related
 - [Trainees preferred the sitting position over lateral decubitus for lumbar puncture](sitting-position-preferred-for-lp.md) — related
+- [Competence was lowest in hands-on clinical procedures, and large proportions of students had never performed key procedures](lowest-competence-in-hands-on-clinical-procedures.md) — related

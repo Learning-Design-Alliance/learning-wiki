@@ -63,3 +63,4 @@ Qualitative interview analysis; the article states the framework did not seek to
 - [Facilitating informal physics education benefits student volunteers' physics identity, sense of belonging, and communication, teamwork, networking, and design skills](ipe-facilitator-identity-and-skills-benefits.md) — a broader claim this one bears on
 - [Mentored participants' computing identity narratives show stronger connections among interest, competence, recognition, and sense of belonging](mentorship-integrated-identity-network.md) — related
 - [Psychosocial outcomes (interest, belonging, preparedness, self-efficacy, networking) were measured by few programs and mostly reported positively, with one self-efficacy decrease](bridge-psychosocial-outcomes-review.md) — related
+- [The mentoring intervention benefited men and women nearly identically across all eight outcomes](peer-mentoring-benefits-similar-for-men-and-women.md) — related

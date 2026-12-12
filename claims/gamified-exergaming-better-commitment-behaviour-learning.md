@@ -53,3 +53,4 @@ The teacher's ratings on a 1-5 scale of each student's commitment and behaviour 
 - [Rhythmic motor skill academic performance is better after a gamified exergaming intervention than after traditional PE teaching](gamified-exergaming-better-rhythmic-motor-skill.md) — related
 - [Teachers judged the intervention applicable because it was compatible with conventional didactic methods and the school curriculum](intervention-compatible-with-curriculum.md) — related
 - [Teachers' attitudes toward the gamified exergaming intervention were very positive after initial skepticism, but expectations of future use were inconclusive](teacher-attitudes-positive-future-use-inconclusive.md) — related
+- [Gamification effects in PE vary by design: significant cognitive and motor learning gains without motivation change in judo, and intrinsic motivation gains with unchanged extrinsic motivation with ClassDojo](gamification-pe-heterogeneous-motivation-learning-effects.md) — related

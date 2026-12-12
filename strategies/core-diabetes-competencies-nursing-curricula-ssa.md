@@ -55,6 +55,7 @@ The review recommends strengthening diabetes training for frontline nurses, embe
 - [Embed the Long COVID core competencies in training and professional development to standardize practices and improve patient outcomes](embed-competencies-in-long-covid-training.md)
 - [Include mental health content and clinical learning experiences in undergraduate children's nursing curricula, and use co-designed e-learning for continuing professional development](mental-health-content-nursing-curricula-elearning-cpd.md)
 - [Provide primary care doctors a simplified diabetes management algorithm and specialist mentorship programs](simplified-diabetes-algorithm-and-pcp-mentorship.md)
+- [Embed IBL more fully into national curricula, provide targeted teacher training, and expand access to digital learning tools](embed-ibl-curricula-teacher-training-digital-access.md)
 
 ## Examples
 -

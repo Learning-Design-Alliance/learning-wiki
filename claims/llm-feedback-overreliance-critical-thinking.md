@@ -53,3 +53,4 @@ The review's education limitations list states, citing prior work, that "excessi
 - [Over-reliance on AI dialogue systems reduces students' critical and analytical thinking skills, especially when they become overly dependent on AI-generated content](overreliance-ai-dialogue-reduces-critical-analytical-thinking.md) — possibly the same claim (merge candidate)
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related
 - [The review reports that overuse of ChatGPT can have detrimental effects on critical thinking abilities and problem-solving inventiveness](chatgpt-overuse-harms-critical-thinking.md) — possibly the same claim (merge candidate)
+- [AI use raises concerns of excessive dependence and decline in deep comprehension, critical thinking, and autonomous learning](ai-dependence-deep-comprehension-decline-concerns.md) — possibly the same claim (merge candidate)

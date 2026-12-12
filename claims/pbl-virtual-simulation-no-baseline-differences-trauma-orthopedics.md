@@ -84,3 +84,4 @@ Baseline comparison in the same assessor-blinded RCT of 50 clinical medical stud
 - [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite
 - [Before training, the experimental and control groups did not differ significantly on the baseline theoretical examination](virtual-simulation-pulpotomy-baseline-equivalence.md) — a narrower finding that bears on this claim
 - [Knowledge acquisition ability did not differ significantly between the PBL-CBL and LBL groups](no-difference-knowledge-acquisition-ability-icd.md) — related
+- [Theoretical examination scores did not differ significantly between the segmented and traditional teaching groups, before or after training](segmented-teaching-no-theoretical-score-difference.md) — related

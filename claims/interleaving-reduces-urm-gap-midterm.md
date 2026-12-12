@@ -52,3 +52,4 @@ Regression analysis of midterm z-scores (Model 2) with homework type as predicto
 - [On raw exam scores, interleaved homework produced no significant midterm difference between sections but a significant final exam advantage for the interleaved section](interleaved-homework-final-exam-raw-advantage-calculus.md) — related
 - [Interleaving benefits were not detected on high-stakes midterm exams taken after cramming](interleaving-no-midterm-benefit-cramming.md) — related
 - [URM students had fewer submitted NCAT-EM assessments than non-URM students](urm-students-fewer-ncat-em-forms.md) — related
+- [The intervention improved measured vitality for non-URM faculty but appeared to have no effect on vitality for URM faculty](peer-mentoring-vitality-urm-non-urm-difference.md) — related

@@ -47,3 +47,4 @@ Prospective randomized controlled study: 79 interns randomly assigned to TC (n =
 ## Related Claims
 - [Flipped classroom interns score significantly higher than traditional classroom interns in heart, lung, and abdominal physical examination OSCE stations](fc-higher-heart-lung-abdominal-osce.md) — a narrower finding that bears on this claim
 - [No significant difference between flipped and traditional classroom interns in neurological physical examination or CPR OSCE scores](fc-tc-no-difference-neuro-cpr-osce.md) — related
+- [Flipped classroom students scored higher than traditional classroom students on average OSCE puncture skill scores](fc-group-higher-average-puncture-osce-score.md) — a narrower finding that bears on this claim

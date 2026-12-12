@@ -31,7 +31,7 @@ sources:
 # Mentoring and Coaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 99 claims (57 for, 35 mixed, 7 against) · 75 studies (21 causal, 16 review, 12 associational, 12 qualitative, 7 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 75 report an effect size · 95 claims rest on one study
+> **Evidence** · 101 claims (59 for, 35 mixed, 7 against) · 76 studies (22 causal, 16 review, 12 associational, 12 qualitative, 7 design, 5 quant-synthesis, 2 theoretical), `q1`–`q4` · 7 of 76 report an effect size · 97 claims rest on one study
 
 ## Conditional relationship
 
@@ -176,6 +176,8 @@ Claims the earlier page cited that this model does not use, each with a note on 
 - [Peer mentoring reduced stress levels of operating room students compared with traditional clinical training](../claims/peer-mentoring-reduces-stress-or-students.md) [+W] — attached 2026-12-11 from Sedigh A et al. (2024), which proposed "Use peer mentoring alongside usual clinical training methods for operating room students".
 - [Peer mentoring improved academic progress of operating room students compared with traditional clinical training](../claims/peer-mentoring-improves-academic-progress-or-students.md) [+W] — attached 2026-12-11 from Sedigh A et al. (2024), which proposed "Use peer mentoring alongside usual clinical training methods for operating room students"; tests this page's relationship.
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](../claims/peer-mentoring-no-anxiety-depression-reduction-or-students.md) [~W] — attached 2026-12-11 from Sedigh A et al. (2024), which proposed "Use peer mentoring alongside usual clinical training methods for operating room students".
+- [Educators who received training plus 3-monthly mentoring had significantly higher observed teaching skills at endline than controls who received training alone](../claims/mentored-educators-teaching-skills-higher-endline.md) [+W] — attached 2026-12-11 from Shikuku DN et al. (2024), which proposed "Pair an updated pre-service curriculum with a local educator mentoring system to enhance learning"; tests this page's relationship.
+- [Students taught by trained and mentored educators scored significantly higher than controls on all three EmONC OSCE skills and on the combined average skills score](../claims/mentored-educators-students-osce-skills-higher.md) [+W] — attached 2026-12-11 from Shikuku DN et al. (2024), which proposed "Pair an updated pre-service curriculum with a local educator mentoring system to enhance learning"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

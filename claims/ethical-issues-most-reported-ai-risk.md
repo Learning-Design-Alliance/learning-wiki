@@ -110,3 +110,4 @@ Content analysis of risks/limitations across the 18 included studies, coded into
 - [Ethical concerns were the most commonly stated risk of ChatGPT, mentioned by 33 records (55.0%), especially risk of bias (18 records) and plagiarism (14 records)](chatgpt-ethical-concerns-33-records.md) — a narrower finding that bears on this claim
 - [No significant program-of-study differences emerged on the unethical-bias, transparency, or information-literacy items](no-program-differences-bias-transparency-items.md) — related
 - [Students identified education, transparency, standards, verification, copyright, source credibility, and data privacy as key ethical concerns, and saw AI as a tool rather than a total alternative](students-ethical-concerns-ai-publishing.md) — related
+- [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related

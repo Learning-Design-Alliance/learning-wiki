@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 377 claims (237 show a difference, 71 mixed, 69 no difference) · 268 studies (111 causal, 65 associational, 40 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 61 of 268 report an effect size · 364 claims rest on one study
+> **Evidence** · 378 claims (238 show a difference, 71 mixed, 69 no difference) · 269 studies (112 causal, 65 associational, 40 quant-synthesis, 33 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 61 of 269 report an effect size · 365 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -455,6 +455,7 @@ What a learner can read without effort, and whether the language of instruction 
 - [After three weeks of vocabulary learning strategy training, the Grade 11 experimental group significantly outperformed the control group on vocabulary knowledge achievement at posttest](../claims/vls-training-posttest-achievement-advantage-grade11.md) [+M] — measured as an outcome of the instruction studied
 - [The effect of project-based learning on English proficiency differs by type of language proficiency (reading, speaking, writing)](../claims/pjbl-effect-moderated-by-language-skill-type.md) [~M] — an instructional effect differs with it
 - [Music type by text language interaction: same-language lyrics reduce reading comprehension accuracy more than different-language lyrics](../claims/same-language-lyrics-greater-reading-distraction.md) [~M] — an instructional effect differs with it
+- [Native-Spanish-speaking STEM Community Helpers enabled multilingual families to participate in science-center activities in their home language and fostered belongingness](../claims/sistem-stem-community-helpers-home-language-belonging.md) [+W] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

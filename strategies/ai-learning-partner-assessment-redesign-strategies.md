@@ -60,6 +60,8 @@ The review's recommendations section advises instructors to proactively incorpor
 - [Use GenAI as a tutor to generate practice MCQs and embed retrieval practice into learning and training](genai-tutor-generated-practice-mcqs-retrieval-practice.md)
 - [Use ChatGPT's mistakes as material for cultivating critical thinking rather than banning the chatbot](chatgpt-mistakes-critical-thinking-strategy.md)
 - [Explicitly integrate ChatGPT into take-home assessments rather than banning or detecting it](explicitly-integrate-chatgpt-in-take-home-assessment.md)
+- [Shift assessment toward AI-proof tasks that foster critical evaluation and construction from AI-generated content](ai-proof-tasks-assessment-redefinition.md)
+- [Integrate AI tools such as ChatGPT into PBL as a research and documentation aid](chatgpt-ai-pbl-future-strategy.md)
 
 ## Examples
 -

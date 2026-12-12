@@ -67,3 +67,4 @@ The same regression found weekly review meeting attendance carried a "2.6 times 
 - [Daily bag-and-mask skill checks show the strongest association with retention of neonatal resuscitation skills (RR-5.1)](daily-bag-mask-skill-checks-retain-skills-rr5-1.md) — related
 - [Bag-and-mask, pre-birth preparation, and OSCE skill scores rose from baseline to immediately after HBB training and were retained at 6 months in one single-group pre-post study with no comparison group](hbb-qic-skill-scores-retained-6-months.md) — related
 - [Using self-evaluation checklists after every delivery is associated with a four-fold higher likelihood of retaining resuscitation skills (RR-3.8)](self-evaluation-checklists-retain-skills-rr3-8.md) — related
+- [Worse time 1 error disclosure performance was associated with increased likelihood of dropping out before time 2](worse-time1-performance-predicts-dropout.md) — related

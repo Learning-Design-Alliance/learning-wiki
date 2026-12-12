@@ -48,3 +48,4 @@ Ordinal four-option self-report of self-learning time (including pre-class prepa
 - [Modified team-based learning in a flipped classroom increases nursing students' team approach scores across a course, particularly after the second and third cases](mtbl-flipped-increases-team-approach-nursing.md) — related
 - [Flipped classroom students spent more time preparing before class but less time reviewing after class than lecture students](flipped-classroom-shifts-study-time-pre-post.md) — related
 - [The combined ML–TBL intervention group achieved higher DOPS performance scores than both control groups on all assessed tasks](ml-tbl-dops-higher-than-controls-all-tasks.md) — related
+- [Kruskal–Wallis tests revealed significant differences among the three groups (A-B-C) for each analyzed variable (p < 0.001)](kruskal-wallis-three-group-differences.md) — related

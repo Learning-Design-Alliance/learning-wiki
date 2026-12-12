@@ -42,7 +42,8 @@ The article's forward-looking recommendation for scaling network science in scho
 - [Participation in the NetSci High outreach program had a significant impact on students' understanding of networks and on their data-science, academic, and professional skills, per the program's summative assessments](../claims/netsci-high-summative-impact-skills.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Disseminate the validated online self-training program for teacher and student development in target schools](disseminate-online-self-training-target-schools.md)
 
 ## Examples
 -

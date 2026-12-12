@@ -91,3 +91,4 @@ Interview response from Viki, a peer feedback participant, coded under limited c
 - [Semester-extension interns were selected by scored factors of mentor input, peer and expert feedback on final presentations, and lecture attendance](semester-extension-selection-scored-factors.md) — related
 - [Students perceived the knowledge graph-based assessment and feedback approach as improving group performance, promoting knowledge elaboration, and facilitating socially shared regulation](kg-feedback-student-perceptions.md) — related
 - [Students and teachers identified reflective critical thinking as one of the most significant contributions of the peer feedback model](peer-feedback-critical-reflective-thinking-contribution-nursing.md) — related
+- [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — related

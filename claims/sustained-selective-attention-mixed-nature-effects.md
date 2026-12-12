@@ -54,3 +54,4 @@ The review contrasts Wallner et al. (2018), positive D2-R effect in Vienna high 
 - [In secondary school students, breaks with green views or walks in larger green spaces improve attention performance](green-exposure-secondary-school-attention.md) — related
 - [In university students, walks or sitting in natural settings after cognitive fatigue improve some attention and working memory measures, with null results for others](green-exposure-university-cognitive-benefits.md) — related
 - [Short-term passive exposure to nature produces cognitive benefits in 12 of 14 reviewed studies across educational levels, mainly as directed attention restoration](short-term-green-exposure-restores-attention-12-of-14.md) — a broader claim this one bears on
+- [Sitting reading position yields higher sustained attention than standing and walking positions in mobile reading](sitting-position-highest-sustained-attention-mobile-reading.md) — related

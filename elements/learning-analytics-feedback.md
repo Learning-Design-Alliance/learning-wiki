@@ -13,7 +13,7 @@ generated:
 # Learning Analytics-Driven Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 89 claims (33 for, 40 mixed, 16 against) · 73 studies (23 review, 17 associational, 9 theoretical, 8 qualitative, 8 design, 7 causal, 1 quant-synthesis), `q1`–`q3` · 4 of 73 report an effect size · 86 claims rest on one study
+> **Evidence** · 90 claims (34 for, 40 mixed, 16 against) · 74 studies (23 review, 17 associational, 9 theoretical, 8 causal, 8 qualitative, 8 design, 1 quant-synthesis), `q1`–`q3` · 5 of 74 report an effect size · 87 claims rest on one study
 
 ## Description
 In face-to-face instruction, a teacher can visually notice disengagement or confusion; a distance instructor cannot, and many learners fail to recognize their own need for help or fail to seek it even when it is available ([Baker & Inventado, 2016](https://edtechbooks.org/lidtfoundations/educational_data_mining_and_learning_analytics)). Educational data mining (EDM) and learning analytics (LA) address this by mining the large amounts of interaction data online and distance courses generate — content-management, discussion-forum, gradebook, and clickstream data — to build models that predict which learners are at risk and to surface feedback that would otherwise depend on an instructor noticing in person.
@@ -135,6 +135,7 @@ These models feed three uses that benefit learners directly: **automated feedbac
 - [Learning analytics and predictive modeling enable institutions to monitor learner progression, identify at-risk learners, and optimize curriculum](../claims/learning-analytics-monitor-risk-optimize-curriculum.md) [+W]
 - [AI models could forecast student outcomes, supporting personalised learning strategies and early intervention](../claims/ai-models-forecast-student-outcomes-personalised-learning.md) [+W]
 - [Most trainees found the automated SHAP-based feedback easy to understand and were satisfied with the assessment, with GOALS scores rated most informative](../claims/automated-feedback-acceptability-questionnaire.md) [+M] — attached 2026-11-06 from Ebina Koki et al. (2025), which proposed "Mocap-based real-time surgical skill assessment system with ML classification, GOALS prediction, and SHAP-generated feedback".
+- [Highly informative analytics-based feedback was rated as more helpful for ongoing learning than simple feedback](../claims/hif-improves-perceived-helpfulness.md) [+M] — attached 2026-12-11 from Joshua Weidlich et al. (2025), which proposed "Highly informative feedback (HIF) system using learning analytics".
 
 ## The evidence by question
 

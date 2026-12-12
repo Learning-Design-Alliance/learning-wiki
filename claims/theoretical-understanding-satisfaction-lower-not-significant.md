@@ -51,3 +51,4 @@ Same questionnaire analysis of the two cohorts. Satisfaction with strengthening 
 - [Online case-study plus MOOC teaching yielded lower theoretical examination scores than offline probation teaching](online-case-mooc-mode-theoretical-exam-lower.md) — related
 - [Students rated the online case-study MOOC mode higher than offline teaching for interest, problem solving, communication and clinical thinking, team cooperation, and independent innovation](online-case-mooc-satisfaction-engagement-higher.md) — related
 - [No significant differences between online and face-to-face students on the written assignment, electronic test, or examination](no-mode-differences-identical-assessments.md) — related
+- [Online and face-to-face interactive communication education showed no statistically significant group-by-time interaction on communication education outcomes](online-f2f-interaction-null-communication-outcomes.md) — related

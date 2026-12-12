@@ -49,3 +49,4 @@ In the same non-randomized controlled study, the experimental group "outperforme
 - [Students reported high satisfaction with Simroid robot training across multiple dimensions](simroid-robot-high-student-satisfaction.md) — related
 - [Simroid robot training improved overall Mini-CEX scores compared to conventional training at the first assessment](simroid-robot-improved-minicex-first-assessment.md) — a broader claim this one bears on
 - [Both groups improved over the internship period, but the experimental group showed gains earlier](simroid-robot-both-groups-improved-over-time.md) — related
+- [The segmented teaching group scored higher than the traditional group on six Mini-CEX aspects: history taking, physical examination, professionalism, doctor-patient communication, organizational efficiency, and comprehensive abilities](segmented-teaching-higher-mini-cex-six-aspects.md) — related

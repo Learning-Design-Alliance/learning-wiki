@@ -50,3 +50,4 @@ Narrative review attribution: the article reports, citing Tanner-Smith et al. (2
 - [Schoolwide SEL programs are associated with long-term achievement gains, with multiple meta-analyses estimating an 11-percentile-point gain on average for participating students](schoolwide-sel-meta-analytic-11-percentile-achievement-gain.md) — related
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — related
 - [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — a narrower finding that bears on this claim
+- [AI literacy training produced a statistically significant outcome for university students, per the cited study](ai-literacy-course-significant-outcome.md) — related

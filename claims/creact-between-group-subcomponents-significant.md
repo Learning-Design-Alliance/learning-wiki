@@ -58,3 +58,6 @@ Independent samples t-tests on TTCT Figural Form A subcomponent post-test scores
 - [A STEM-based curriculum did not significantly change TTCT elaboration relative to a traditional curriculum](stem-curriculum-no-elaboration-gain.md) — related
 - [A STEM-based physics curriculum produced significantly higher TTCT fluency, flexibility, and originality than a traditional curriculum in UAE high-school students](stem-curriculum-higher-fluency-flexibility-originality.md) — related
 - [The PjBL-TPS group outperformed the control group on the fluency, flexibility, and elaboration post-tests](pjbl-tps-fluency-flexibility-elaboration-gains.md) — related
+- [The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group](cps-ball-improves-creativity-fluency-flexibility.md) — related
+- [No significant difference between the experimental and control groups in creativity originality after the intervention](cps-ball-originality-no-significant-difference.md) — reports the opposite
+- [Among students in the cooperative-learning experimental group, creative writing dimension scores rose from pre-test to post-test in fluency, originality, textual organization and expressive resources, but not in elaboration or flexibility](creative-writing-dimension-gains-cooperative-learning.md) — reports the opposite

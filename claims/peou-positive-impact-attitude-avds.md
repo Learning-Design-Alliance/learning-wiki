@@ -62,3 +62,4 @@ SEM analysis using IBM SPSS AMOS 27 on TAM questionnaire data from the experimen
 - [Perceived ease of use of Zoom is positively correlated with perceived usefulness, attitude and behavioral intention](peu-positive-correlation-tam-zoom.md) — related
 - [Personalized Learning, Academic Integrity, Trust in Evaluation, Collaborative Learning, and Learning Analytics do not significantly predict Behavioral Intention toward ABCD assessments](clt-factors-not-predictors-of-behavioral-intention.md) — related
 - [Science teachers hold high acceptance and positive attitudes toward AI, correlated with self-efficacy, ease of use, and perceived reduced effort](positive-teacher-attitudes-ai-science.md) — related
+- [Perceived usefulness fully mediated the ease-of-use–attitude relationship, with no direct ease-of-use effect on attitudes](pu-fully-mediates-peou-attitude-ai-feedback.md) — reports the opposite

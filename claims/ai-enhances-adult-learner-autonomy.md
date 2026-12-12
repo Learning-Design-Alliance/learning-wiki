@@ -62,3 +62,4 @@ In the same interview study's autonomy theme, participants described AI providin
 - [Students perceive DPBL tasks as providing ownership, autonomy, and flexibility](dpbl-tasks-ownership-autonomy-flexibility.md) — related
 - [Students reported that coaching enhanced their self-determination in five ways, including autonomy, self-awareness, self-esteem, goal effectiveness, and realistic goal setting](coaching-enhances-self-determination-five-ways.md) — related
 - [Students report structured self-assessment stimulates self-judgement, learning monitoring, motivation, tutorial performance, and awareness of external feedback in PBL](self-assessment-qualitative-five-themes-pbl.md) — related
+- [AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — related

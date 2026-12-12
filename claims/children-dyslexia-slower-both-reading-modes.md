@@ -58,3 +58,4 @@ Study 1 RM ANOVA group effect: children with dyslexia (N = 40) read more slowly 
 - Skimming is the fastest of five reading modes, roughly 0.13-0.14 seconds per word versus 0.22-0.35 for normal and maximal silent and aloud reading — related
 - Timing/rhythmicity deficits are associated with poor reading, and the authors suggest improving timing skill may reduce the impact of reading disabilities — related
 - [Text comprehension is nearly equivalent between groups when the text is read aloud, suggesting text-to-speech arrangements help students with dyslexia](dyslexia-text-comprehension-read-aloud-equivalent.md) — related
+- [Text reading speed improved significantly more in the rPA treatment group than in waitlist among adolescents with developmental dyslexia](text-reading-speed-increased-treatment-group-only-dd.md) — related

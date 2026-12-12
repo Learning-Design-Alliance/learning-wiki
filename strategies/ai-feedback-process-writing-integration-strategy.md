@@ -55,6 +55,7 @@ The article's procedure: students receive explicit genre instruction, draft inde
 - [Use LLMs to improve and proofread your own writing while keeping your voice, define prompts carefully, and treat all LLM output as a draft to edit critically](llm-assisted-proposal-writing-strategy.md)
 - [Support interactional cycles that integrate explanation, testing, and revision during collaborative AI system design](support-explanation-testing-revision-cycles.md)
 - [ChatGPT proofread-and-edit writing routine with explained suggestions and before-and-after snapshots](chatgpt-proofread-edit-explain-writing-procedure.md)
+- [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
 
 ## Examples
 -

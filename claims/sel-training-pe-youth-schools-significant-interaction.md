@@ -49,3 +49,4 @@ A 2 (Group) × 2 (Time) repeated measures MANOVA on 104 youth school students ra
 ## Related Claims
 - [Following the intervention, experimental-group students scored higher than controls on all four emotional skills and total emotional skills, with effects from small to medium](sel-training-pe-emotional-skills-outcomes.md) — a narrower finding that bears on this claim
 - [Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium](sel-training-pe-social-skills-outcomes.md) — a narrower finding that bears on this claim
+- [A three-session SEL intervention in elementary PE significantly improved teamwork, self-awareness, and creative thinking across sessions](sel-pe-within-group-gains-across-sessions.md) — related

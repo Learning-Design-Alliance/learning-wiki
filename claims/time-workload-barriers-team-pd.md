@@ -53,3 +53,4 @@ Organizational-level theme in the review's synthesis, supported by multiple stud
 - [Professional pressures — time constraints, workload and vast scope of knowledge — hindered registrars' revisitation of basic science knowledge](professional-pressure-hinders-knowledge-revisitation.md) — related
 - [Implementing the blended course strained a small team that lacked blended-learning competencies and faced a larger-than-expected workload](blended-implementation-competency-and-workload-challenges.md) — a narrower finding that bears on this claim
 - [Time, perceived value and lack of incentives are key challenges to faculty evaluating the intrinsic roles](time-value-incentive-challenges.md) — related
+- [Preschool educators face implementation challenges including misalignment between home and preschool values, cultural diversity, administrative burdens, and a lack of professional development](ve-implementation-challenges-preschool-educators.md) — related

@@ -69,3 +69,4 @@ Model comparison of partial versus full mediation using AIC-based assessment and
 - [Social belonging is not significantly related to either performance metric across semesters](social-belonging-not-related-to-performance.md) — related
 - [Classroom social belonging increases with active learning only for non-URM students](social-belonging-increases-only-non-urm.md) — related
 - [None of the hypothesized social cognitive theory mediators was associated with treatment exposure](sct-constructs-not-associated-with-treatment.md) — related
+- [Change in self-efficacy was significantly related to learning performance in the mediation model](self-efficacy-change-related-to-learning-performance.md) — related

@@ -83,3 +83,4 @@ Inter-rater reliability assessment of the concept image rubric, with all protoco
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related
 - [Biology faculty produced experimental designs in UED that the study's scoring algorithms rated as perfect, validating the scoring interpretation](faculty-designs-validate-ued-scoring.md) — related
 - [The teaching-evaluation questionnaire showed inter-rater reliability ICCs of 0.81/0.80 and criterion validity ICCs of 0.42/0.34 across Grades 2019–2020](pbl-questionnaire-reliability-iccs-immunochemistry.md) — related
+- [97% of sampled medical students demonstrated competence applying the I-RANT tool in role-play scenarios](irant-roleplay-competence-97-percent.md) — related

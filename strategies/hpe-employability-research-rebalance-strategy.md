@@ -43,7 +43,8 @@ The review recommends that future empirical research about employability "re-bal
 - [Geographical and occupational demand, regulations and graduate supply situate HPE employability beyond the possession of individual capabilities](../claims/structural-factors-hpe-employability-beyond-individual-capabilities.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Diversify Scandinavian ECEC research methods by incorporating tests and intervention-effect studies alongside the prevailing qualitative designs.](diversify-scandinavian-ecec-research-methods.md)
 
 ## Examples
 -

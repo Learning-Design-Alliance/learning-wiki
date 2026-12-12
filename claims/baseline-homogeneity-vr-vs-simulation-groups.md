@@ -46,3 +46,4 @@ Descriptive comparison of the 120 randomized participants (60 virtual, 60 simula
 
 ## Related Claims
 - [Randomization checks in the STAR experiment found no significant differences on measured student and teacher characteristics](star-randomization-checks-no-significant-differences.md) — related
+- [The experimental and control badminton classes were homogeneous in gender, age, height, weight, and BMI at baseline](baseline-homogeneity-mat-groups.md) — related

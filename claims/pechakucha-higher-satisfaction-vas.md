@@ -48,3 +48,4 @@ In the same randomized controlled trial of 96 nursing students, satisfaction wit
 - [Nursing students trained with the PechaKucha method achieve higher deep breathing and coughing exercise skill scores than students trained with traditional PowerPoint instruction](pechakucha-higher-db-and-c-skill-scores.md) — related
 - [The PechaKucha group rated the training significantly higher than the control group on comprehensibility, attractiveness, adequacy of training time, and absence of distractions](pechakucha-perceived-comprehensibility-attractiveness.md) — related
 - [The difference between groups in finding the training method enjoyable and effective was not statistically significant](pechakucha-enjoyable-effective-null.md) — related
+- [Pecha Kucha presentations yielded significantly higher sharing-of-presentation-materials scores than traditional PowerPoint presentations, with a large effect size of 4.7](pecha-kucha-material-sharing-gain.md) — related

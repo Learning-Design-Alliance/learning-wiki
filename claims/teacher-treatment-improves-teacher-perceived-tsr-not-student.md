@@ -70,3 +70,5 @@ Pre-specified hypothesis 2 in the same experiment: students' perceived TSR showe
 - [The induction did not increase teachers' perceived similarity with focal students](spt-induction-no-similarity-effect.md) — related
 - [The social perspective taking induction increased treatment teachers' effort to understand their focal students (Cohen's d = 0.51)](spt-induction-raises-teacher-effort.md) — related
 - [Teacher Treatment likely raises students' end-of-quarter grades but not mid-quarter grades](teacher-treatment-raises-end-of-quarter-grades.md) — related
+- [Students with EBPs perceive positive dyadic TSR dimensions more strongly than their teachers do, and may perceive their relationships as ambivalent](student-teacher-tsr-perception-discrepancies-ebp.md) — related
+- [Teachers rate their dyadic TSRs with students with EBPs as significantly poorer than with TD students, with larger effect sizes than in student ratings](teachers-rate-ebp-tsr-poorer-larger-effects.md) — related

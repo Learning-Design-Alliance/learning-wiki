@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 178 claims (135 for, 40 mixed, 3 against) · 120 studies (51 associational, 24 causal, 14 review, 11 qualitative, 10 quant-synthesis, 6 theoretical, 4 design), `q1`–`q4` · 30 of 120 report an effect size · 171 claims rest on one study
+> **Evidence** · 179 claims (136 for, 40 mixed, 3 against) · 121 studies (51 associational, 25 causal, 14 review, 11 qualitative, 10 quant-synthesis, 6 theoretical, 4 design), `q1`–`q4` · 31 of 121 report an effect size · 172 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -235,6 +235,7 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Students’ enjoyment of writing was enhanced by creative freedom, autonomy, ownership and imagination, and detracted from by non-fiction, prescribed tasks and inflexible routines](../claims/writing-enjoyment-enhancers-detractors.md) [+W] — attached 2026-12-11 from Myhill D et al. (2023), which proposed "A four-theme interdisciplinary framework of writing motivation spanning self-efficacy, autonomy and choice, writing as social practice, and the classroom environment".
 - [A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students](../claims/gamified-order-raises-bpns-sport-sciences.md) [+W] — attached 2026-12-11 from Latre-Navarro et al. (2023), which proposed "Basic Psychological Needs Theory: competence, autonomy, and relatedness as innate needs for optimal motivation and learning".
 - [Design-based cross-domain STEM lessons produce significantly higher intrinsic motivation than reconstruction-based and biology-only lessons in lower secondary pupils](../claims/design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) [~M] — attached 2026-12-11 from Markus Reiser et al. (2024), which proposed "Self-determination theory account: design-based learning motivates by fulfilling autonomy, competence and social relatedness".
+- [AI-integrated instruction enhances undergraduate EAP students’ self-determined motivation, with the largest effect for intrinsic motivation](../claims/ai-integrated-instruction-self-determined-motivation-gains.md) [+W] — attached 2026-12-11 from Yue Zhai et al. (2025), which proposed "Self-Determination Theory and Basic Psychological Needs as the framework linking conversational AI to autonomous motivation".
 
 ## The evidence by question
 

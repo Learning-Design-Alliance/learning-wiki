@@ -49,3 +49,4 @@ Posttest two-sample t-test comparison between an experimental class taught with 
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related
+- [Sixth-graders using GAI as a cognitive tool or a thinking tool scored significantly higher than lecture-based peers on a knowledge transfer test](gai-cognitive-thinking-tools-beat-lecture-on-transfer.md) — related

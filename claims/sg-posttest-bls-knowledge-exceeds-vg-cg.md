@@ -52,3 +52,4 @@ One-way ANOVA comparison of post-test BLS knowledge scores across the three rand
 - [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related
 - [Both video-based and simulation-based training significantly improve paediatric BLS knowledge immediately after training](video-and-simulation-improve-bls-knowledge-immediately.md) — related
 - [Both video-based and simulation-based training produce similarly high practical skills post-training with no overall between-group difference](video-and-simulation-similar-practical-skills-post-training.md) — related
+- [Game simulation produced higher post-training TCCC knowledge test scores than a video-based online course](sg-outperformed-video-knowledge-tccc.md) — a narrower finding that bears on this claim

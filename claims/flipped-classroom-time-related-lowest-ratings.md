@@ -50,3 +50,4 @@ Descriptive item-level results from the same 14-item perception survey (N=70 int
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — related
 - [Students named conducting research among the difficult aspects of the CRE and called for clearer guidelines, topic options, and more class time](cre-student-difficulties-and-suggestions.md) — related
 - [Teacher preparation time for the flipped classroom was roughly three times that of the traditional classroom, contributing to teacher reluctance](flipped-classroom-teacher-preparation-burden.md) — related
+- [No evidence of a difference between blended learning and online flipped classroom students in perceptions of workload, syllabus coverage or time given to learn](appropriate-workload-no-difference-blended-vs-ofc.md) — related

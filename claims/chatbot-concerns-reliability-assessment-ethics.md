@@ -71,3 +71,5 @@ Narrative synthesis in the concerns section of the review. The review reports ch
 - [Workplace-based assessment and recruitment are perceived as vulnerable to bias, whereas Royal College examinations are typically perceived as more rigorous and fair](assessment-recruitment-bias-perceptions.md) — related
 - [Pre-service teachers expressed concerns about ChatGPT's accuracy (11/29) and students' potential over-dependence (13/29), and proposed remedies of diversified information sources and structured classroom interactions](chatgpt-accuracy-overdependence-concerns-remedies.md) — related
 - [Medical AI laboratory teaching exhibits three separable structural gaps — modality, authenticity and deployment — each requiring a distinct remedy](three-structural-gaps-medical-ai-lab-teaching.md) — related
+- [PL students expressed ethical concerns about GenAI and awareness of its limitations in complex tasks, accuracy, and context](pl-students-ethical-concerns-genai-limitations.md) — related
+- [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related

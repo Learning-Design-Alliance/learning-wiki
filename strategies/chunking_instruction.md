@@ -64,6 +64,7 @@ Working memory can hold only a few novel elements at once; instruction that pres
 - [Spiral Curriculum](../elements/spiral-curriculum.md) — revisits chunks over time to build integration and retention
 - [Mastery Learning](mastery-learning.md) — gates progression on consolidation of each chunk
 - [Report video purpose, learner activity, context, outcomes and duration together, and design each video around a coherent learning unit rather than a minute limit](report-purpose-activity-context-duration-together.md)
+- [Stage-gated practice: time each operation stage separately, give per-stage feedback, reinforce weak stages, and only then advance to the next stage](segmented-stage-gating-feedback-reinforcement.md)
 
 ## Examples
 - **Khan Academy** (https://www.khanacademy.org) — lessons split into short videos and practice sets, each covering one concept, with mastery checks gating progression to the next chunk.

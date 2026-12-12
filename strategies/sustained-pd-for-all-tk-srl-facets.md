@@ -51,6 +51,7 @@ The review recommends that teacher education and professional development explic
 
 - [Professional development programs should prioritize strengthening teachers' reflective and goal-setting skills](pd-prioritize-teacher-reflection-and-goal-setting.md)
 - [Provide prolonged, sustained professional development so in-service teachers can deliver digital game-based learning effectively](sustained-professional-development-for-dgbl-teachers.md)
+- [Strengthen professional development for preschool educators covering explicit and implicit VE methods and critical reflection on personal values](ve-professional-development-strategy.md)
 
 ## Examples
 -

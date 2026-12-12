@@ -43,3 +43,4 @@ Qualitative inspection of dialogue logs (Appendix C) in the ten-student experime
 
 ## Related Claims
 - [All three LLMs show near-perfect answer reproducibility under repeated API testing at zero temperature, highest for Claude 3.5 Sonnet (99.9%)](llm-kmle-reproducibility-near-perfect.md) — related
+- [GenAI output variability across repeated identical prompts undermines detection software, per the article](genai-output-variability-detection-ineffective.md) — related

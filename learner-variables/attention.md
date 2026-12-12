@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 274 claims (172 show a difference, 61 mixed, 41 no difference) · 203 studies (80 causal, 44 associational, 35 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 44 of 203 report an effect size · 263 claims rest on one study
+> **Evidence** · 277 claims (174 show a difference, 62 mixed, 41 no difference) · 204 studies (81 causal, 44 associational, 35 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 45 of 204 report an effect size · 266 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -321,6 +321,9 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [When controlling for picture book experience, 3-year-olds who read a book modelling distraction showed increased distraction compared to children who read an unrelated control book](../claims/picture-book-distraction-increase-controlled-book-experience.md) [+S] — measured as an outcome of the instruction studied
 - [Selective attention and total attention scores rose from pre-test to post-test within the group of second-year Physiotherapy students using Kahoot! more than 60 min daily](../claims/kahoot-over-60-min-improves-attention.md) [+M] — measured as an outcome of the instruction studied
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](../claims/rope-skipping-improves-d2-tn-e-accuracy.md) [+M] — measured as an outcome of the instruction studied
+- [Reading comprehension correlates with sustained attention in high-ability students and with cognitive load in low-load students](../claims/comprehension-attention-correlation-high-group.md) [~M] — learners who differ on it differ in outcomes
+- [Sitting reading position yields higher sustained attention than standing and walking positions in mobile reading](../claims/sitting-position-highest-sustained-attention-mobile-reading.md) [+M] — measured as an outcome of the instruction studied
+- [Static and dynamic text displays support sustained attention better than mixed text in mobile reading](../claims/static-dynamic-displays-beat-mixed-sustained-attention.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

@@ -56,3 +56,4 @@ Independent-sample t-tests on pre- and post-test reading comprehension scores in
 - [Training on speed reading strategies (skimming and scanning) significantly improves reading comprehension among second secondary literary students in English language](speed-reading-strategies-training-improves-reading-comprehension.md) — related
 - [The literary sociology learning model with CSQ approach yields higher post-test achievement than the conventional learning model](csq-model-more-effective-than-conventional.md) — related
 - [Direct instruction routine produced higher reading comprehension post-test scores than conventional teaching among third-grade students](direct-instruction-routine-improves-third-grade-reading-comprehension.md) — related
+- [AI-integrated instruction yields moderate-to-large gains in undergraduate EAP students’ metacognitive strategy use compared with conventional instruction](ai-integrated-instruction-metacognitive-strategy-gains.md) — related

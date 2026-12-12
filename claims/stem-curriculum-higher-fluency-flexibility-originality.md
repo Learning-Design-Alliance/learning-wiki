@@ -73,3 +73,4 @@ Univariate follow-up in the same two-way MANOVA showed a large group difference 
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — related
 - [The combined escape room intervention significantly improved figural creative thinking across all four TTCT dimensions versus control, including elaboration](escape-room-improves-figural-creative-thinking.md) — related
 - [CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students](create-omnibus-immediate-effect-creative-thinking.md) — related
+- [The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group](cps-ball-improves-creativity-fluency-flexibility.md) — related

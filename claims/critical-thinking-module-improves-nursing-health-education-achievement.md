@@ -49,3 +49,4 @@ Quasi-experiment with 84 year-2 nursing students (42 per group) in a private med
 - [No significant interaction of treatment and pre-test on participants' achievement in the critical thinking module study](no-treatment-pretest-interaction-critical-thinking-module.md) — related
 - [Experiment and control groups did not differ significantly on pre-test scores before the critical thinking treatment](pretest-equivalence-nursing-critical-thinking-groups.md) — related
 - [Students reported their thinking had improved after induction to the critical thinking module](students-perceived-thinking-improvement-after-module.md) — related
+- [Nurses practicing with PjBFL media achieved higher critical thinking ability than those practicing with conventional online media](pjbf-media-higher-cta-than-conventional.md) — related

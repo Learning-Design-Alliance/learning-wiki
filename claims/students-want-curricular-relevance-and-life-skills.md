@@ -109,3 +109,4 @@ Same overview: students recognize durable skills like time management, collabora
 - [Hands-on, real-world, active learning STEM activities appeared to promote positive STEM dispositions and greater interest in STEM careers](hands-on-real-world-stem-promotes-dispositions.md) — related
 - [Students experienced SLI-based experiments as making chemistry more relevant by connecting classroom theory to daily-life contexts.](sli-experiments-made-chemistry-relevant.md) — related
 - [Under informatization conditions, college students' career planning faces weak planning awareness and insufficient practical skills](career-planning-weak-awareness-insufficient-practical-skills.md) — related
+- [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](student-perceptions-pbl-biotech-math.md) — related

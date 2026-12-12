@@ -54,3 +54,4 @@ Endline simulation test scores in the same pilot trial, adjusted for correspondi
 - [Healthcare workers' written knowledge scores rose from 44% to 89% immediately after EENC coaching in Solomon Islands hospitals, in one uncontrolled pre-post study](eenc-coaching-increased-written-knowledge-scores.md) — related
 - [At endline, the partial intervention group significantly outperformed the control and full groups on the care-of-newborn composite outcome](partial-group-outperformed-care-of-newborn-composite.md) — related
 - [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related
+- [Educators who received training plus 3-monthly mentoring had significantly higher observed teaching skills at endline than controls who received training alone](mentored-educators-teaching-skills-higher-endline.md) — a broader claim this one bears on

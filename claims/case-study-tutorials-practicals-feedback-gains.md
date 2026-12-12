@@ -71,3 +71,4 @@ Same Likert feedback-survey comparison, for the statement on laboratory practica
 - [Attendance at case study tutorial sessions increased by 20% in 2022/23 compared with 2021/22](tutorial-attendance-increase-2223.md) — related
 - [Students report positive feedback on the experiment-centered optics course, with 90% finding the organization well adapted](positive-student-survey-feedback-optics-course.md) — related
 - [Student feedback after the redesigned course showed a positive learning curve and experiences](micro-lab-student-survey-positive-experience.md) — a broader claim this one bears on
+- [I-PBL implementation improved engagement metrics: attendance rose 7%, milestone completion rose 15%, and experience ratings improved from 3.5 to 4.5](ipbl-engagement-metrics-improvements.md) — related

@@ -53,3 +53,4 @@ Repeated-measurement analysis (Wilcoxon signed-rank tests) of paired pre/post se
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
 - [Online course and role-playing seminar produce no statistically significant difference in overall OSCE counselling performance for smoking cessation](osce-overall-no-difference-online-vs-roleplay.md) — related
 - [Self-perceived global health competency improved significantly in five of seven CanMEDS roles, with small effect sizes, but not for communicator and collaborator](canmeds-self-assessment-five-of-seven-roles-improved.md) — related
+- [First-day medical students who attended a professionalism conference cited more professional values and competences than a control group that attended a biochemistry class](professionalism-conference-first-day-more-values-cited.md) — related

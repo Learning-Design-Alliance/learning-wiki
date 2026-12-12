@@ -50,3 +50,4 @@ The article's summary of the motivation results from the EME scale (seven subsca
 ## Related Claims
 - [A nine-month hybrid TPSR–gamification physical education program produced a significant Time × Group interaction on motivation, activity and fitness outcomes](time-group-interaction-hybrid-pe-outcomes.md) — reports the opposite
 - [Gamification did not change intrinsic motivation or amotivation in university PE students](gamification-no-intrinsic-motivation-amotivation-change.md) — related
+- [Gamification effects in PE vary by design: significant cognitive and motor learning gains without motivation change in judo, and intrinsic motivation gains with unchanged extrinsic motivation with ClassDojo](gamification-pe-heterogeneous-motivation-learning-effects.md) — related

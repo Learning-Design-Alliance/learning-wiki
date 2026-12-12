@@ -51,3 +51,4 @@ The fourth theme, on patients and families, showed that "all stressed the import
 - [The framework prioritises a compassionate, respectful therapeutic relationship and addresses power imbalances with detained, marginalised patients](relationship-first-attitudes-in-inpatient-framework.md) — related
 - [Communication difficulties with patients and families and the need for emotional support persisted after training and emerged only in the qualitative data, with participants requesting further training modules](pc-training-persisting-unmet-needs.md) — related
 - [Patients taught learners addiction medicine, but complex hospital patient populations and settings shaped the learning experience](patients-as-teachers-and-setting-effects.md) — related
+- [First-day medical students reported more positive than negative doctor-patient relationship models among their illness and care experiences](positive-doctor-patient-models-outnumber-negative-entrants.md) — related

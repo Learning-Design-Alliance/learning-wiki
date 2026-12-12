@@ -13,7 +13,7 @@ generated:
 # Visual Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 101 claims (65 show a difference, 20 mixed, 16 no difference) · 66 studies (33 causal, 12 associational, 11 review, 4 quant-synthesis, 3 design, 2 qualitative, 1 theoretical), `q2`–`q4` · 13 of 66 report an effect size · 99 claims rest on one study
+> **Evidence** · 102 claims (66 show a difference, 20 mixed, 16 no difference) · 67 studies (33 causal, 12 associational, 11 review, 4 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q2`–`q4` · 13 of 67 report an effect size · 100 claims rest on one study
 
 ## Description
 Visual processing is what the brain does with the input that comes through vision: recognising, ordering and interpreting visual information. It lets learners recognise letters, numbers and symbols, read quickly and accurately, copy and solve problems correctly, and work with diagrams, drawings and geometric shapes; visual-motor integration, the coordination of hand and eye, is part of it and supports handwriting. Learners with dyslexia or dyscalculia may process words and numbers visually in different ways, which the LVN traces in many cases to phonological difficulties that disrupt visual attention during reading. It is measured with visual discrimination and matching tasks, figure-copying and design-copying tests, block design and mental rotation tasks, and computer-based tasks that use non-linguistic symbols so language skills do not affect scores. It overlaps closely with [spatial ability](spatial-ability.md), and is distinct from eyesight itself, which [access](access.md) covers.
@@ -140,6 +140,7 @@ Visual processing is what the brain does with the input that comes through visio
 - [Visual attention gains from the maths app are independent of the intervention's mathematics learning gains](../claims/attention-gains-independent-of-math-gains.md) [+M] — measured as an outcome of the instruction studied
 - [A novel science lesson 1 hour after copying a complex figure enhances graphical memory, including both configural elements and details](../claims/novel-lesson-enhances-graphical-memory.md) [+W] — measured as an outcome of the instruction studied
 - [Baby-swimming participants did not differ significantly from controls on stationary position, locomotion, visual-motor integration or gross-motor quotient](../claims/baby-swimming-no-difference-gross-motor-measures.md) [-M] — measured as an outcome of the instruction studied
+- [A 10-week cognitive-motor training protocol produced better planning and visual search than motor training alone in young soccer players](../claims/cognitive-motor-training-beats-motor-alone.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **NAB Visual Discrimination Task** (Stern & White, 2003): a match-to-sample task measuring adults' visual perception and visual-spatial skill.

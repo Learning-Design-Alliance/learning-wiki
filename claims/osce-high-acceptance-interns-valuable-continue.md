@@ -80,3 +80,4 @@ Postsession survey of the intern cohort (postsession response rate 94%, 33 of 35
 - [Participants and program directors perceive strong educational value in the one-day bronchoscopy course](bronchoscopy-course-strong-perceived-educational-value.md) — related
 - [Pilot participants rated the online training highly acceptable, with most agreeing the information was practical and useful (81.8%), that it prompted reflection (75%) and taught additional skills (72.7%)](pilot-high-acceptability-online-training.md) — related
 - [Formative evaluation increased intern nurses' academic satisfaction with in-class teaching, clinical teaching, and support and resources, but not with the internship program](formative-evaluation-ed-intern-satisfaction-mixed.md) — related
+- [Students viewed the OSCE as more innovative and objective than traditional assessment and supported extending it to the residency exam](students-view-osce-innovative-objective.md) — related

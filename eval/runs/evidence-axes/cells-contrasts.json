@@ -145122,5 +145122,513 @@
  "media-design\tmultimedia or digital pre-reading activities\tnon-digital or differently delivered pre-reading activities": {
   "label": "multimedia or digital pre-reading activities vs non-digital or differently delivered pre-reading activities",
   "treatment_is_a": true
+ },
+ "active-learning\tIBL contribution\tglobal collaboration challenge level": {
+  "label": "IBL contribution vs global collaboration challenge level",
+  "treatment_is_a": true
+ },
+ "active-learning\tInquiry-Based Learning\ttraditional teacher-centered instruction": {
+  "label": "inquiry-based learning vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tNobel Prize case-based Medical Immunology teaching\ttraditional teaching": {
+  "label": "Nobel Prize case-based teaching vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tNobel Prize case-based teaching\ttraditional teaching": {
+  "label": "Nobel Prize case-based teaching vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tNobel Prize-based classroom instruction\tbaseline before instruction": {
+  "label": "Nobel Prize-based instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tSPOC plus flipped classroom\tlecture-based learning": {
+  "label": "SPOC plus flipped classroom vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tSPOC plus flipped classroom\ttraditional lecture-based learning": {
+  "label": "SPOC plus flipped classroom vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning strategy in mandatory PD\tpassive learning or lecture": {
+  "label": "active-learning professional development vs passive or lecture-based professional development",
+  "treatment_is_a": true
+ },
+ "active-learning\tclose reading strategy intervention\tpre-intervention scores": {
+  "label": "close reading intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative creative-writing activities\tlecture and individual work": {
+  "label": "cooperative learning activities vs lecture and individual work",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative graffiti and roundtable\tlecture and individual work": {
+  "label": "cooperative learning activities vs lecture and individual work",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative graffiti and roundtable\ttraditional lecture and individual work": {
+  "label": "cooperative learning activities vs lecture and individual work",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning\ttraditional lecture": {
+  "label": "cooperative learning vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with instructional videos and group learning\tPowerPoint-based traditional classroom": {
+  "label": "flipped classroom with instructional videos and group learning vs traditional PowerPoint-based classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with instructional videos and group learning\ttraditional PowerPoint-based classroom": {
+  "label": "flipped classroom with instructional videos and group learning vs traditional PowerPoint-based classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tfour inquiry-based STEAM sessions on the golden ratio\tpre-test before the intervention": {
+  "label": "inquiry-based STEAM intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tfour-session inquiry-based STEAM intervention on the golden ratio\tpre-intervention assessment": {
+  "label": "inquiry-based STEAM intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tfour-session inquiry-based STEAM intervention on the golden ratio\tpre-intervention test": {
+  "label": "inquiry-based STEAM intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tfour-session inquiry-based STEAM intervention on the golden ratio\tpre-test before the intervention": {
+  "label": "inquiry-based STEAM intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tindustry-integrated project-based learning curriculum\tstandard curriculum": {
+  "label": "industry-integrated project-based learning vs standard curriculum",
+  "treatment_is_a": true
+ },
+ "active-learning\tinquiry-based learning\ttraditional teacher-centered instruction": {
+  "label": "inquiry-based learning vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinquiry-based learning\ttraditional teacher-centered learning": {
+  "label": "inquiry-based learning vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinquiry-based learning\ttraditional teaching methods": {
+  "label": "inquiry-based learning vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinquiry-based learning\ttraditional teaching methods and standardized assessment dominance": {
+  "label": "inquiry-based learning vs traditional teacher-centered instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive healthcare communication education using video materials\tpre-training baseline before e-learning homework": {
+  "label": "interactive video-based healthcare communication education vs pre-training baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tmandatory PD using participatory and experience-sharing activities\tmandatory PD using less active or passive participation": {
+  "label": "participatory and experience-sharing professional development vs passive or less-active professional development",
+  "treatment_is_a": true
+ },
+ "active-learning\tproject-based learning (PBL)\tconventional teaching methods (CTM)": {
+  "label": "project-based learning vs conventional teaching methods",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSEL implementation giving students autonomy\tless autonomy-supportive teaching": {
+  "label": "autonomy-supportive teaching vs less autonomy-supportive teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tblended learning (BL)\tonline flipped classroom (OFC)": {
+  "label": "blended learning vs online flipped classroom",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t90-minute I-RANT training session\tpre-intervention": {
+  "label": "90-minute I-RANT training vs no intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t90-minute I-RANT training session\tpre-intervention assessment": {
+  "label": "90-minute I-RANT training vs no intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tComprehensive exposure to empathy, including the EPIC model and rubric\tPartial exposure with less emphasis on theoretical empathy learning and no EPIC-rubric use": {
+  "label": "Comprehensive explicit empathy instruction vs partial empathy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPhonics + Morphology\tpre-test baseline": {
+  "label": "Phonics plus morphology instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPhonics + Morphology\tpretest": {
+  "label": "Phonics plus morphology instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPhonics + Morphology\tpretest baseline": {
+  "label": "Phonics plus morphology instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPhonics + Set for Variability\tPhonics + Morphology": {
+  "label": "Phonics plus set-for-variability instruction vs phonics plus morphology instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPhonics + Set for Variability\tpre-test baseline": {
+  "label": "Phonics plus set-for-variability instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPhonics + Set for Variability\tpretest": {
+  "label": "Phonics plus set-for-variability instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPhonics + Set for Variability\tpretest baseline": {
+  "label": "Phonics plus set-for-variability instruction vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcompetences-of-the-medical-profession lecture\tbiochemistry class": {
+  "label": "Physician-competencies instruction vs unrelated biochemistry instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tconference on physician competencies\tbiochemistry conference": {
+  "label": "Physician-competencies instruction vs unrelated biochemistry instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit Values Education strategies\timplicit or hidden-curriculum teaching": {
+  "label": "Explicit values instruction vs implicit or hidden-curriculum teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit teaching of values\timplicit teaching through the hidden curriculum": {
+  "label": "Explicit values instruction vs implicit or hidden-curriculum teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicitly integrated VE with teacher role modeling and structured activities\tless explicit or less structured VE implementation": {
+  "label": "Explicitly integrated and structured values instruction vs less explicit or less structured values instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicitly naming or teaching values\timplicitly enacting values through actions and pedagogical decisions": {
+  "label": "Explicitly named or taught values vs implicitly enacted values",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tintervention with parental training\tintervention without parental training": {
+  "label": "Intervention with parental training vs intervention without parental training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinvented spelling instruction\tcontrol instruction": {
+  "label": "Invented spelling instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tlecture about physician competences\tbiochemistry class": {
+  "label": "Physician-competencies instruction vs unrelated biochemistry instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tlecture on physician competences and professionalism\tbiochemistry class": {
+  "label": "Physician-competencies and professionalism instruction vs unrelated biochemistry instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tlecture on physician competencies\tbiochemistry class": {
+  "label": "Physician-competencies instruction vs unrelated biochemistry instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-led SRL and reading intervention\tcontrol condition": {
+  "label": "Teacher-led SRL and reading instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-led SRL and reading-comprehension training\tcontrol-group instruction": {
+  "label": "Teacher-led SRL and reading-comprehension instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-led SRL and reading-comprehension training plus booster sessions\tcontrol-group instruction": {
+  "label": "Teacher-led SRL and reading-comprehension instruction with booster sessions vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-led SRL training integrated with reading tasks\tcontrol-group instruction": {
+  "label": "Teacher-led SRL integrated with reading tasks vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-led SRL training integrated with reading tasks plus booster sessions\tcontrol-group instruction": {
+  "label": "Teacher-led SRL integrated with reading tasks with booster sessions vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tteacher-led SRL training with booster sessions\tcontrol-group instruction": {
+  "label": "Teacher-led SRL instruction with booster sessions vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttraditional teaching across the semester\tbaseline before teaching": {
+  "label": "Traditional teaching vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tVCA crowdsourced feedback available before time 2\tVCA feedback not available until after time 2": {
+  "label": "early vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tVCA crowdsourced feedback available before time 2\tVCA feedback unavailable until after time 2": {
+  "label": "early vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tVCA crowdsourced feedback available before time 2\tfeedback unavailable until after time 2": {
+  "label": "early vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tVCA crowdsourced feedback available before time 2 among residents with no prior disclosure exposure\tVCA feedback unavailable until after time 2 among residents with no prior disclosure exposure": {
+  "label": "early vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tVCA feedback available before time 2\tVCA feedback available after time 2": {
+  "label": "early vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tVCA feedback available before time 2\tVCA feedback unavailable until after time 2": {
+  "label": "early vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tVCA feedback available before time 2\tfeedback unavailable until after time 2": {
+  "label": "early vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback-integrated reflection\tpre-test baseline": {
+  "label": "feedback-integrated reflection vs pre-test baseline",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback-integrated reflection\treflection alone": {
+  "label": "feedback-integrated reflection vs reflection alone",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tmonitoring, evaluation, and constructive feedback\tno stated monitoring or feedback mechanism": {
+  "label": "monitoring and feedback vs no monitoring or feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tChatGPT feedback\ttraditional teacher feedback": {
+  "label": "ChatGPT feedback vs traditional teacher feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tHighly informative automated personalized feedback\tSimple automated personalized feedback": {
+  "label": "Highly informative automated personalized feedback vs simple automated personalized feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tQwen-powered AI feedback\ttraditional instructor feedback": {
+  "label": "Qwen-powered AI feedback vs traditional instructor feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tQwen-powered AI-generated feedback\ttraditional instructor feedback": {
+  "label": "Qwen-powered AI feedback vs traditional instructor feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tQwen-powered AIGC feedback\ttraditional instructor feedback": {
+  "label": "Qwen-powered AI feedback vs traditional instructor feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tdialogic peer feedback\tnon-dialogic peer feedback": {
+  "label": "Dialogic peer feedback vs non-dialogic peer feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thighly informative automated feedback\tsimple automated feedback": {
+  "label": "Highly informative automated feedback vs simple automated feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thighly informative automated personalized feedback\tsimple automated personalized feedback": {
+  "label": "Highly informative automated personalized feedback vs simple automated personalized feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thighly informative feedback\tsimple feedback": {
+  "label": "Highly informative feedback vs simple feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thighly informative personalized feedback\tsimple personalized feedback": {
+  "label": "Highly informative personalized feedback vs simple personalized feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\ttraditional teacher feedback, post-intervention\tcontrol-class pre-intervention baseline": {
+  "label": "Traditional teacher feedback vs control/no-feedback baseline",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tClimate colLab with dialogic peer feedback\tpretest": {
+  "label": "dialogic peer feedback vs pretest",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tClimate colLab with scripted dialogic peer feedback\tpretest": {
+  "label": "dialogic peer feedback vs pretest",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tonsite modification based on teacher feedback\tno onsite modification based on feedback": {
+  "label": "onsite modification based on teacher feedback vs no onsite modification",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpeer assessment followed by student adjustments\tpeer assessment without student adjustments": {
+  "label": "peer assessment with student adjustments vs without student adjustments",
+  "treatment_is_a": true
+ },
+ "gamification\t16-week gamification-based reading instruction\ttraditional reading instruction": {
+  "label": "gamified instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\t16-week gamified English reading course\ttraditional English reading course": {
+  "label": "gamified instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\t16-week gamified reading course\ttraditional reading course": {
+  "label": "gamified instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\t16-week gamified reading instruction\ttraditional reading instruction": {
+  "label": "gamified instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tAI-personalized adaptive system with game mechanics\tnon-adaptive system": {
+  "label": "adaptive gamification with AI personalization vs non-adaptive instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tClassDojo behavior points and avatars\tcontrol group": {
+  "label": "gamified behavior-management system vs non-gamified control",
+  "treatment_is_a": true
+ },
+ "gamification\tGBL MolWorlds\tSIM MolSandbox": {
+  "label": "game-based learning environment vs interactive simulation environment",
+  "treatment_is_a": true
+ },
+ "gamification\tGBL MolWorlds\tbaseline no intervention": {
+  "label": "game-based learning vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tGBL environment (MolWorlds)\tinteractive simulation (SIM; MolSandbox)": {
+  "label": "game-based learning environment vs interactive simulation environment",
+  "treatment_is_a": true
+ },
+ "gamification\tGBL environment with game mechanics\tinteractive simulation without game mechanics": {
+  "label": "game-based learning with game mechanics vs interactive simulation without game mechanics",
+  "treatment_is_a": true
+ },
+ "gamification\tGMCLMS\tMoodle LMS": {
+  "label": "gamified LMS vs conventional LMS",
+  "treatment_is_a": true
+ },
+ "gamification\tGMCLMS\tconventional LMS": {
+  "label": "gamified LMS vs conventional LMS",
+  "treatment_is_a": true
+ },
+ "gamification\tGamified Mobile Cloud-based Learning Management System (GMCLMS)\tconventional Learning Management System (LMS)": {
+  "label": "gamified LMS vs conventional LMS",
+  "treatment_is_a": true
+ },
+ "gamification\tMolWorlds game-based learning\tMolSandbox interactive simulation": {
+  "label": "game-based learning vs interactive simulation",
+  "treatment_is_a": true
+ },
+ "gamification\tMolWorlds game-based learning\tbaseline no intervention": {
+  "label": "game-based learning vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tadaptive gamified system\tnon-adaptive control system": {
+  "label": "adaptive gamification vs non-adaptive instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tadaptive gamified system with AI personalization\tnon-adaptive control system": {
+  "label": "adaptive gamification with AI personalization vs non-adaptive instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tadaptive system with game mechanics and AI personalization\tnon-adaptive system": {
+  "label": "adaptive gamification with AI personalization vs non-adaptive instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgame simulation\tvideo-based online course": {
+  "label": "game-based learning vs video-based online instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based learning (MolWorlds)\tinteractive simulation (MolSandbox)": {
+  "label": "game-based learning vs interactive simulation",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based learning environment (GBL)\tinteractive simulation environment (SIM)": {
+  "label": "game-based learning environment vs interactive simulation environment",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based learning environment (GBL)\tnon-randomized baseline with no intervention": {
+  "label": "game-based learning vs no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\tgame-based learning environment (MolWorlds)\tinteractive simulation environment (MolSandbox)": {
+  "label": "game-based learning environment vs interactive simulation environment",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification\ttraditional methodology": {
+  "label": "gamified instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified English reading course\tregular reading course": {
+  "label": "gamified instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tgamiﬁed group activities\ttraditional reading instruction": {
+  "label": "gamified instruction vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tleaderboard present\tleaderboard absent, as described by interviewees": {
+  "label": "leaderboard-based gamification vs non-leaderboard instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tleaderboard-based gamification\tcontrol condition": {
+  "label": "leaderboard-based gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tleaderboard-based gamification\tcontrol condition without gamification": {
+  "label": "leaderboard-based gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tleaderboard-based gamification\tnon-gamified control condition": {
+  "label": "leaderboard-based gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tleaderboard-based gamification in calculus\tnon-gamified calculus instruction": {
+  "label": "leaderboard-based gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tleaderboard-based gamification in calculus activities\tnon-gamified calculus activities": {
+  "label": "leaderboard-based gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tleaderboard-based gamification in calculus activities\tnon-gamified control condition": {
+  "label": "leaderboard-based gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tleaderboard-based gamified calculus course\tcontrol calculus course": {
+  "label": "leaderboard-based gamification vs non-gamified instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tdynamic text display\tmixed text display": {
+  "label": "dynamic text display vs mixed text display",
+  "treatment_is_a": true
+ },
+ "media-design\tdynamic text display in walking position\tmixed text display in walking position": {
+  "label": "dynamic text display vs mixed text display",
+  "treatment_is_a": true
+ },
+ "media-design\teTRIO design and formatting features\tnot stated": {
+  "label": "eTRIO design and formatting features vs not stated",
+  "treatment_is_a": true
+ },
+ "media-design\theuristic evaluation with iterative usability fixes\tdraft modules before heuristic fixes": {
+  "label": "heuristic evaluation with iterative usability fixes vs draft modules before heuristic fixes",
+  "treatment_is_a": true
+ },
+ "media-design\tmixed text display\tdynamic and static text displays": {
+  "label": "mixed text display vs dynamic and static text displays",
+  "treatment_is_a": true
+ },
+ "media-design\tmixed text display\tstatic text display": {
+  "label": "mixed text display vs static text display",
+  "treatment_is_a": true
+ },
+ "media-design\tmixed text display across sitting, standing, and walking positions\treading positions within the mixed text display": {
+  "label": "mixed text display across positions vs position-specific mixed text display",
+  "treatment_is_a": true
+ },
+ "media-design\tmixed text display in sitting position\tstatic text display in sitting position": {
+  "label": "mixed text display vs static text display",
+  "treatment_is_a": true
+ },
+ "media-design\tone type of text display\tanother type of text display": {
+  "label": "one type of text display vs another type of text display",
+  "treatment_is_a": true
+ },
+ "media-design\tstatic text display\tmixed text display": {
+  "label": "mixed text display vs static text display",
+  "treatment_is_a": false
+ },
+ "media-design\ttext display type\tother text display types": {
+  "label": "one type of text display vs another type of text display",
+  "treatment_is_a": true
  }
 }

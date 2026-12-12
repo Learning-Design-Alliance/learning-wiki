@@ -57,3 +57,4 @@ Qualitative study: semistructured interviews with seven students with one year o
 - [Homebound patients with cardiovascular disease show three themes: limited awareness of heart disease, fluctuating motivation with reliance on caregivers, and barriers to attending outpatient cardiac rehabilitation.](homebound-cardiac-patient-interview-themes.md) — related
 - [Interviewed nurses reported skill development, empowerment and improved confidence, and reflection on their practice following the intervention](qualitative-empowerment-skill-development-reflection.md) — related
 - [Exposure to increased patient and social complexity is reported by medical students as a barrier to empathy, though it promotes empathy in some students](patient-complexity-barrier-medical-student-empathy.md) — related
+- [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](empathy-least-developed-sel-pe.md) — reports the opposite

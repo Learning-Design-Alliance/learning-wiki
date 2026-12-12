@@ -53,3 +53,4 @@ Evaluation of undergraduate students serving as PSC mentors at hub institutions,
 - [Participation in PSC II significantly increased high school teachers' confidence in conducting scientific research (d = 0.63)](psc-teacher-confidence-in-research-increase.md) — related
 - [Participation in PSC II significantly increased high school teachers' competency in teaching science and the research process (d = 0.53)](psc-teacher-teaching-competency-increase.md) — related
 - [MTED most frequently produces positive effects on mentors' understanding, confidence, skills and on mentoring relationships and practices](mted-effects-on-mentors-and-relationships.md) — a broader claim this one bears on
+- [Group peer mentoring improved mentoring self-efficacy, cognitive empathy, and anti-sexism/anti-racism skills but not valuing diversity](peer-mentoring-improved-secondary-cross-cultural-outcomes.md) — related

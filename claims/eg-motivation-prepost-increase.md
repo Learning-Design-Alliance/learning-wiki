@@ -48,3 +48,4 @@ Pre-post comparison of the EG's (n = 75) tennis motivation questionnaire before 
 - [Before the intervention, the experimental and control groups were homogeneous, with no significant differences in motivation or skill measures](baseline-homogeneity-eg-cg.md) — related
 - [After game-based tennis teaching, the experimental group showed significantly better motivation evaluation variables than the control group, with active input (introjected regulation) most significant](sports-gamification-eg-motivation-better-than-cg.md) — related
 - [Within the game-based group, all tested tennis skills improved significantly from pre- to post-test, with forehand and backhand drives very significant](eg-skills-prepost-improvement.md) — related
+- [The intervention improved measured vitality for non-URM faculty but appeared to have no effect on vitality for URM faculty](peer-mentoring-vitality-urm-non-urm-difference.md) — related

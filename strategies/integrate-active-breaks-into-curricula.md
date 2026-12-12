@@ -58,6 +58,7 @@ The article recommends embedding short, structured physical activity breaks into
 - [Brain-Based Learning with Movement Breaks](brain-based_learning_with_movement_breaks.md)
 - [Integrate structured physical activity programs into the daily school curriculum to sustain MVPA](structured-daily-school-physical-activity-programs.md)
 - [Embedding active breaks in the school day via between-class minutes, lesson-start activations, and outdoor activity routes](embed-active-breaks-school-day-strategy.md)
+- [Integrate effective physical exercise programmes into preschool curricula to promote holistic development](integrate-structured-pe-preschool-curricula.md)
 
 ## Examples
 -

@@ -81,3 +81,5 @@ From the same systematic review of 31 studies: autonomy challenges appeared in s
 - [A majority of reviewed empirical studies report positive effects from gamification, but most quantitative studies found positive effects for only part of the tested relationships](gamification-majority-positive-partial-quantitative.md) — related
 - [Gamification improves student intrinsic motivation in the majority of reviewed studies](gamification-improves-intrinsic-motivation-review.md) — related
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — reports the opposite
+- [Leaderboard gamification produced no significant improvement in autonomous motivation or self-efficacy](leaderboard-gamification-no-autonomous-motivation-self-efficacy-effect.md) — related
+- [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — a narrower finding that bears on this claim

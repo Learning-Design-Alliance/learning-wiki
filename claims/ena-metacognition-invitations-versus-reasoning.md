@@ -58,3 +58,4 @@ Epistemic network analysis of co-occurrence among coded behaviors (model fit Pea
 - [The Concerted Interpretation group reported significantly higher self-regulation than Delegated Reasoning, with no profile differences in co-regulation or socially-shared regulation](ci-higher-self-regulation-no-coreg-differences.md) — related
 - [Personalized, friend-like communication calling children by name invited even shy children to participate](friend-like-personalized-communication-invites-participation.md) — related
 - [Student-AI interaction in a multi-agent learning environment is organized into two significant engagement patterns: co-construction of knowledge and co-regulation](multi-agent-two-engagement-patterns-co-construction-co-regulation.md) — related
+- [Students’ higher-order thinking connection patterns differed across phases of epistemic network analysis after AI use, in one uncontrolled pre-post study](ai-reshapes-hots-connection-patterns-ena.md) — related

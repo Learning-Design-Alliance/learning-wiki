@@ -51,3 +51,4 @@ Secondary mixed-effect analyses testing additional interaction terms across stra
 - [Male and female candidates differed significantly in ethnicity, PMQ region, GMC registration and examination centre location](candidate-demographics-differ-by-sex.md) — related
 - [Female non-UK graduates registered with the GMC had nearly one and a half times the odds of passing PACES compared with male counterparts](non-uk-gmc-registered-female-advantage-or-1-47.md) — related
 - [There was no evidence of an interaction between candidate sex and ethnicity in any of the three subgroups](no-sex-ethnicity-interaction-paces.md) — related
+- [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related

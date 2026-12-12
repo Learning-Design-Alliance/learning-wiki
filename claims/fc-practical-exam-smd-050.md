@@ -89,3 +89,4 @@ Meta-analysis of 7 studies of practical skills assessment in preventive medicine
 - [Flipped classroom benefits both theory-oriented and experiment-oriented pharmacy curricula](fc-benefits-theory-and-experiment-oriented-curricula.md) — related
 - [Flipped classroom improves experimental test scores over lecture-based learning in Chinese pharmacy education (MD = 6.62)](fc-improves-experimental-test-scores-chinese-pharmacy.md) — related
 - [BOPPPS-based workshop training produced higher pharmacy practice ability scores, driven by clinical case discussion and therapeutic suggestions](boppps-workshop-higher-practice-ability-scores.md) — related
+- [Residents taught with a SPOC + flipped classroom model scored significantly higher than lecture-based learning controls on pre-class, after-class, and final exams](spoc-flipped-higher-exam-scores-nuclear-medicine-residents.md) — a narrower finding that bears on this claim

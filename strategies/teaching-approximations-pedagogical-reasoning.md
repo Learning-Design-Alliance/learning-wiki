@@ -45,6 +45,7 @@ Forkosh-Baruch and colleagues propose simulations of practice as a way to cope w
 
 - [Use ANN-based adaptive feedback to provide scalable, process-oriented real-time feedback at scale in higher education](scalable-ann-feedback-strategy.md)
 - [Extend simulated teaching practice to student assessment and teacher screening uses](simulated-agents-assessment-and-screening-uses.md)
+- [Implement microteaching in teacher education and training to empower inexperienced teachers](implement-microteaching-teacher-education-strategy.md)
 
 ## Examples
 -

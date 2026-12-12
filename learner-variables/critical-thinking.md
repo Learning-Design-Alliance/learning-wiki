@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 254 claims (187 show a difference, 38 mixed, 29 no difference) · 179 studies (94 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 35 of 179 report an effect size · 252 claims rest on one study
+> **Evidence** · 258 claims (191 show a difference, 38 mixed, 29 no difference) · 181 studies (96 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 35 of 181 report an effect size · 256 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -312,6 +312,10 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [A \"typical case discussion and scenario simulation\" teaching mode raises total critical thinking disposition scores of midwifery students relative to traditional teaching](../claims/ctdi-cv-total-higher-typical-case-scenario-mode.md) [+M] — measured as an outcome of the instruction studied
 - [Team-based mixed reality CPR simulation increased critical thinking disposition in nurses compared with written CPR materials](../claims/mr-team-cpr-simulation-critical-thinking-increase.md) [+M] — measured as an outcome of the instruction studied
 - [Tutors rated the large majority of dental students as having reasoning and critical thinking skills after the debate intervention](../claims/tutor-rated-debate-skills-dentistry-high.md) [+M] — measured as an outcome of the instruction studied
+- [Students’ higher-order thinking connection patterns differed across phases of epistemic network analysis after AI use, in one uncontrolled pre-post study](../claims/ai-reshapes-hots-connection-patterns-ena.md) [+M] — measured as an outcome of the instruction studied
+- [Critical thinking skills significantly predicted in-depth learning performance, while GAI use alone did not, in hierarchical regression](../claims/critical-thinking-predicts-in-depth-learning-gai-use-alone-does-not.md) [+M] — learners who differ on it differ in outcomes
+- [GAI use interacted positively with critical thinking skills in predicting in-depth learning, amplifying effects for students with high critical thinking](../claims/gai-amplifies-critical-thinking-interaction-in-depth-learning.md) [+M] — an instructional effect differs with it
+- [University students used higher-order thinking skills more frequently after interacting with ChatGPT-4o during complex design problem solving](../claims/ai-use-increases-hots-frequency-diversity.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

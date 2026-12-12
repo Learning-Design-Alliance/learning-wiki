@@ -71,6 +71,7 @@ Explicit modeling gives novices a complete expert performance to study, reducing
 - [Provide explicit guidance and sustained practice on decomposing multi-step problems and connecting sub-problems when using solved examples for analogical reasoning](explicit-guidance-decompose-connect-subproblems.md)
 - [Use explicit metacognitive questioning and visible instructor struggle to shift novice problem-solving approaches](schoenfeld-metacognitive-questioning-strategy.md)
 - [Use think-aloud protocols by instructors and students to make problem-solving processes visible and scaffold monitoring](think-aloud-problem-solving-strategy.md)
+- [Seven-step awareness training sequence for teaching the close reading strategy](close-reading-awareness-training-seven-steps.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — the observable-performance component

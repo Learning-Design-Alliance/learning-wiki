@@ -54,3 +54,4 @@ Spearman correlation analysis in the same cross-sectional study. The article rep
 - [Unfinished nursing care is weakly negatively correlated with perceived patient safety competencies](unfinished-care-negative-correlation-safety-competencies.md) — related
 - [Full-time students, students with better-staffed placements, and students with well-functioning assigned supervision report higher perceived competencies](placement-conditions-associated-safety-competencies.md) — related
 - [A perceived supportive work environment is positively associated with higher-quality care](supportive-environment-associated-with-quality.md) — related
+- [Higher satisfaction with student motivation in the clinical learning environment was associated with higher competence scores](cle-motivation-satisfaction-higher-competence.md) — a narrower finding that bears on this claim

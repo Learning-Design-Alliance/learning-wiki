@@ -66,3 +66,4 @@ In the same GLM analyses, the group effect on drawing growth was non-significant
 ## Related Claims
 - [PASSI significantly improved kindergarteners' orthographic awareness, with growth also explained by pre-test letter knowledge and visual-motor integration](passi-improves-orthographic-awareness.md) — related
 - [PASSI significantly improved kindergarteners' invented spelling of words relative to a regular-curriculum control group](passi-improves-invented-spelling-words.md) — related
+- [Invented spelling intervention increases kindergarten writing motivation on a behavioral challenge task](invented-spelling-intervention-writing-motivation.md) — related

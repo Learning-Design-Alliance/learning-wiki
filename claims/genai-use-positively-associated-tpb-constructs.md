@@ -60,3 +60,4 @@ Direct-path results from the structural equation model of the 1243-student surve
 - [Changes in attitude, social norms, and intention were not significantly associated with changes in academic achievement](attitude-norms-intention-change-null-achievement.md) — related
 - [Determinants of behaviour toward restrictive catheter use rose from baseline to follow-up in staff at seven Swiss acute care hospitals in one uncontrolled before-after survey study, with the strongest changes in perceived social expectations](behaviour-determinants-increase.md) — related
 - [The game showed a small improvement over time in Theory of Planned Behaviour variables but no significant condition effect on attitudes, intentions or behaviour](tpb-time-effect-no-condition-effect.md) — related
+- [Perceived usefulness of AI positively and significantly predicted behavioral intention toward AI, with a small effect](perceived-usefulness-predicts-behavioral-intention-ai.md) — related

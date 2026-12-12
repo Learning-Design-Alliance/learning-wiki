@@ -52,3 +52,4 @@ Retrospective administration of the validated Teachers' Self-Efficacy Beliefs su
 - [BEST in CLASS raised teacher self-efficacy on all four TEBS subscales, with the Maintaining Positive Classroom Climate effect larger for teachers with lower pretest self-efficacy](best-in-class-raised-tebs-self-efficacy.md) — related
 - [Teachers reported significant shifts toward valuing guided inquiry labs after one or more years in the IPaSS Community of Practice.](retrospective-gis-perception-shifts-toward-guided-inquiry.md) — related
 - [CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers](cop-participation-peripheral-to-central-shift.md) — related
+- [SISTEM educators' retrospective ratings of science-teaching self-efficacy and beliefs significantly increased after participation, with one item only marginally significant](sistem-educator-science-self-efficacy-gains.md) — related

@@ -74,3 +74,4 @@ Synthesis of post-project student focus group feedback in the Student Feedback s
 - [Instructors grounded computational integration in professional authenticity, career readiness, and their own research practices](instructors-ground-computation-in-authenticity.md) — related
 - [Student and teacher feedback suggests computational simulation projects can improve the learning experience in a materials science course](micromagnetics-projects-improve-learning-experience.md) — related
 - [Pupils perceive newspaper story problems as authentic, avoiding merely external contexts](pupils-perceive-nsp-authentic.md) — related
+- [I-PBL implementation improved engagement metrics: attendance rose 7%, milestone completion rose 15%, and experience ratings improved from 3.5 to 4.5](ipbl-engagement-metrics-improvements.md) — related

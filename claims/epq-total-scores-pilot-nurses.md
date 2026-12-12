@@ -49,3 +49,4 @@ Pilot testing (step 3) with eight nurses working in adult care who completed the
 - [Eight of 37 respondents reported OSCEai scenarios or elements that were confusing or not representative of real-life practice](osceai-limitations-realism-confusion.md) — related
 - Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - [Students rated the case-based VR simulation highly acceptable: 95% affirmed it simulated real-patient scenarios, and all 40 reported making real-life doctor decisions and finding it interesting and useful](vr-pelvic-trauma-student-acceptability-ratings.md) — related
+- [Nurses' acceptance of QR codes as a workplace microlearning tool was at a moderate level (M = 66.08, SD = 16.62)](qr-code-microlearning-moderate-acceptance-nurses.md) — related

@@ -42,6 +42,7 @@ The article recommends designing AI writing tools so that structured supports fo
 
 - [Calibrate assistant support forms to preserve users' cognitive participation rather than making every interaction tutor-like](calibrate-llm-support-forms-for-cognitive-participation.md)
 - [Learning analytics systems should capture and scaffold metacognitive processes in secondary students' online writing](scaffold-metacognitive-processes-la-systems.md)
+- [Embed AI tools into reflective metacognitive tasks and cyclical process-writing activities in EAP curricula](embed-ai-in-reflective-metacognitive-tasks.md)
 
 ## Examples
 -

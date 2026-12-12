@@ -51,3 +51,4 @@ The review's synthesis of Pokémon Go research reports that eleven studies found
 - [Casual games show promise for mitigating anxiety, depression, stress, and low mood across the range of mental health issues examined](casual-games-mental-health-promise.md) — related
 - [Pedagogy has evolved to include gaming, social interaction and play, and contemplative practices](pedagogy-evolved-new-methods.md) — a broader claim this one bears on
 - [Excessive smartphone use in childhood is linked to higher levels of perceived depression, anxiety, and stress and unregulated emotional states, while educational applications and games drive pupils' motivation and engagement.](screen-use-risks-and-benefits-childhood.md) — related
+- [Adolescent use of step-tracking mobile applications outside school hours was relevant for increasing strength and decreasing fat mass with higher training volume](step-tracking-apps-strength-fat-mass-adolescents.md) — related

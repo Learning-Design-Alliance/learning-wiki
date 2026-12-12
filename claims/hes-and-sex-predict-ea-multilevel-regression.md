@@ -50,3 +50,4 @@ Multilevel regression (PROC MIXED, individuals nested in families) adjusting for
 - [Parental SES context significantly and simultaneously predicts youth verbal ability in Add Health, with mother's education the largest SES coefficient](ses-context-predicts-verbal-ability-add-health.md) — related
 - [All three social class indicators (parental education, family cultural capital, family economic capital) positively predict standardized test performance among 15-year-olds](social-class-indicators-positive-predictors-pisa-performance.md) — related
 - [Higher achievement points at each NCEA level in food-secure households reached statistical significance only in females, not males](ncea-points-food-security-females-only.md) — related
+- [Age, household income, and sex predicted writing performance across dimensions](demographic-covariates-writing-performance-age-income-sex.md) — related

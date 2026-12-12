@@ -53,3 +53,4 @@ Questionnaire survey at the end of the course with all 120 questionnaires recove
 - [Trainee nurses in the CRISP flipped-classroom group reported increased study load and a lack of systematization of teaching content compared with the LBL group](crisp-flipped-study-load-systematization-drawbacks.md) — related
 - [BOPPPS-CBL students reported significantly higher self-learning enthusiasm, understanding, interaction, satisfaction, self-confidence and interest than LBL students](boppps-cbl-higher-student-attitudes.md) — related
 - [Micro-course plus flipped classroom students reported significantly higher satisfaction than traditionally taught controls on learning interest, theoretical understanding, and communication skills](micro-course-fc-higher-satisfaction-interest-understanding-communication.md) — related
+- [Course satisfaction was significantly higher in the DDBOO group than in the LBL group](ddboo-higher-course-satisfaction.md) — related

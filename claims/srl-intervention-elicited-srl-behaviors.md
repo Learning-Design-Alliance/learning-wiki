@@ -67,3 +67,4 @@ Qualitative interview theme from inductive two-cycle coding of five purposively 
 - [Teaching Helper helps learners reflect on and sequence their teaching, but shows no significant metacognition improvement](teaching-helper-no-metacognition-gain.md) — related
 - [Student teams need structured support for assessing design limitations, feasibility studies, systematic physics-mathematics application, and metacognitive reflection](structured-support-design-limits-metacognition.md) — a narrower finding that bears on this claim
 - [Studying with chatbots was associated with more effective learning strategies, greater goal-setting awareness, engagement, self-efficacy and some SRL skill transfer](chatbots-positive-srl-process-outcomes.md) — related
+- [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — related

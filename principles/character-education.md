@@ -35,7 +35,7 @@ sources:
 # Character Education
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 33 claims (23 for, 9 mixed, 1 against) · 18 studies (5 causal, 5 theoretical, 4 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q1`–`q4` · 6 of 18 report an effect size · 32 claims rest on one study
+> **Evidence** · 34 claims (24 for, 9 mixed, 1 against) · 19 studies (5 causal, 5 theoretical, 4 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q4` · 6 of 19 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -139,6 +139,7 @@ Learners, programmes and outcomes differ across these claims (US elementary scho
 - [Students taught with CDL showed higher academic honesty scores than students taught without CDL](../claims/cdl-higher-honesty-scores-than-control.md) [+W] — attached 2026-12-10 from Sugiarti et al. (2021), which proposed "Integrate character values such as academic honesty into subject matter connected with students' real-life contexts"; tests this page's relationship.
 - [Doing own tasks and drawing conclusions reached sufficient categories under CDL, but exam-related honesty behaviors remained poor in all classes](../claims/exam-honesty-behaviors-remained-poor.md) [~W] — attached 2026-12-10 from Sugiarti et al. (2021), which proposed "Integrate character values such as academic honesty into subject matter connected with students' real-life contexts"; tests this page's relationship.
 - [Secondary students taught with TPSR across at least 60% of subjects showed a moderate-to-high pre-to-post improvement in social responsibility and small-to-moderate improvements in other variables](../claims/tpsr-global-education-improves-responsibility.md) [+M] — attached 2026-12-10 from Manzano-S├Īnchez D. et al. (2021), which proposed "Apply the TPSR model across the whole educational context rather than only in Physical Education to optimise student outcomes".
+- [Children are more likely to internalize values when exposed to both explicit and implicit forms of Values Education](../claims/dual-explicit-implicit-ve-internalization.md) [+W] — attached 2026-12-11 from Yingxuan Lin et al. (2025), which proposed "Adopt a whole-school approach in which Values Education is integrated into all facets of preschool life, reinforced through family collaboration".
 
 ## Objective and learner-valued goal
 

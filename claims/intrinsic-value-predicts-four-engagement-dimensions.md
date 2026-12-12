@@ -54,3 +54,4 @@ In the four path models (N = 247), intrinsic value predicted emotional engagemen
 - [Emotional engagement is the strongest predictor of motivation, especially need-based motivations](emotional-engagement-strongest-predictor-motivation.md) — related
 - [Intrinsic interpersonal motivation positively predicts emotional engagement, but not behavioral or cognitive engagement, in collaborative learning](intrinsic-motivation-predicts-emotional-engagement-only.md) — related
 - [Utility value is associated with cognitive engagement only among the five engagement dimensions](utility-value-cognitive-engagement-only.md) — related
+- [AI-integrated instruction enhances undergraduate EAP students’ self-determined motivation, with the largest effect for intrinsic motivation](ai-integrated-instruction-self-determined-motivation-gains.md) — related

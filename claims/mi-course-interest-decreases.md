@@ -69,3 +69,4 @@ Dependent samples t-test on PID survey general science interest items (N = 221),
 - [Students' interest in the lesson content declined as the semester progressed regardless of condition](lesson-interest-declines-over-time.md) — a broader claim this one bears on
 - [Female students' fascination with physics decreased significantly more than males' after calculus-based Physics 1, widening the gender gap](female-fascination-declines-calculus-physics-1.md) — related
 - [Experimental group students' interest in physics and chemistry declined significantly during the first half of the school year while their interest in biology increased](physics-chemistry-interest-decline-biology-increase-mobile-inquiry.md) — related
+- [Post-training self-efficacy declines appeared across all three cohort years, with significant school-level differences in the decline](ta-self-efficacy-subgroup-declines.md) — related

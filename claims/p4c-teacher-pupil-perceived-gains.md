@@ -68,3 +68,4 @@ Feedback from 45 pupils on their perceptions of P4C sessions, largely informal i
 - [Peer-to-peer Goldilocks scores showed a wider range in the 2020 cohort than 2021, with professionalism improving in respect and compassion between first and last 2021 surveys](peer-evaluation-professionalism-pbl-course.md) — related
 - [Students in philosophy for children sessions showed few signs of reluctance or fatigue and were eager to continue discussion](p4c-sessions-showed-high-engagement-low-fatigue.md) — related
 - [P4C pupils chose the empathy/generosity vignette response more often than comparator pupils after 18 months (odds ratio 1.56)](p4c-improves-empathy-vignette-or-1-56.md) — related
+- [Preservice teachers reported that close reading improved respect for differences, critical thinking, self-awareness, and leading new ideas](close-reading-qualitative-life-skills-innovativeness-gains.md) — related

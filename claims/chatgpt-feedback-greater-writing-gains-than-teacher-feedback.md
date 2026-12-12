@@ -1,0 +1,69 @@
+---
+type: claim
+title: ChatGPT feedback produced greater English academic writing gains than traditional teacher feedback over 16 weeks
+description: ChatGPT feedback produced greater English academic writing gains than traditional teacher feedback over 16 weeks
+id: chatgpt-feedback-greater-writing-gains-than-teacher-feedback
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-11
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: hongxia-2025
+    resource: "https://doi.org/10.29333/iji.2025.18218a"
+    title: "Hongxia, H., & Razali, A. B. (2025). Impact of ChatGPT on English academic writing ability and engagement of Chinese EFL undergraduates. International Journal of Instruction, 18(2), 323-346. https://doi.org/10.29333/iji.2025.18218a"
+    author: "Hongxia, H., & Razali, A. B."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+  - id: hongxia-2025-2
+    resource: "https://doi.org/10.29333/iji.2025.18218a"
+    title: "Hongxia, H., & Razali, A. B. (2025). Impact of ChatGPT on English academic writing ability and engagement of Chinese EFL undergraduates. International Journal of Instruction, 18(2), 323-346. https://doi.org/10.29333/iji.2025.18218a"
+    author: "Hongxia, H., & Razali, A. B."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# ChatGPT feedback produced greater English academic writing gains than traditional teacher feedback over 16 weeks
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` After a 16-week quasi-experiment, the ChatGPT-feedback class showed a significantly higher post-test writing score and a larger pre-to-post gain than the traditional-feedback class. [→ Hongxia 2025](#hongxia-2025)
+
+## Evidence
+
+### Hongxia 2025
+
+Hongxia, H., & Razali, A. B. (2025). Impact of ChatGPT on English academic writing ability and engagement of Chinese EFL undergraduates. International Journal of Instruction, 18(2), 323-346. https://doi.org/10.29333/iji.2025.18218a
+
+`q2 · i?` · `causal · r1`
+
+Independent-samples t-test comparing the ChatGPT-feedback experimental class and the teacher-feedback control class on PTE-based academic writing scores after the 16-week intervention. The article reports "a significant difference in the English academic writing ability of EC and CC students in the post-test".
+
+> "In post-test, F was 0.019, and P was 0.000, which was less than 0.05 and is statistically significant. There was a significant difference in the English academic writing ability of EC and CC students in the post-test."
+
+### Hongxia 2025 (2)
+
+Hongxia, H., & Razali, A. B. (2025). Impact of ChatGPT on English academic writing ability and engagement of Chinese EFL undergraduates. International Journal of Instruction, 18(2), 323-346. https://doi.org/10.29333/iji.2025.18218a
+
+`q2 · i?` · `causal · r1`
+
+Paired-samples pre/post comparison within the same quasi-experiment; the results text states writing ability was "effectively improved of 3.206 with ChatGPT feedback, and it is higher than the traditional feedback of 1.250".
+
+> "Therefore, students' English academic writing ability has been effectively improved of 3.206 with ChatGPT feedback, and it is higher than the traditional feedback of 1.250."
+
+## Discussion
+
+
+## Related Claims
+- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [AI-mediated active learning produces significantly larger EFL writing gains than traditional teacher-centered instruction in a 15-week quasi-experiment](ai-mediated-active-learning-writing-gains.md) — related
+- [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
+- [More than 70% of ChatGPT-feedback students reported positive affective engagement in English academic writing](chatgpt-positive-affective-engagement-efl-writing.md) — related

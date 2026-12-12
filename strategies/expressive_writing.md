@@ -59,10 +59,12 @@ Expressive writing converts unstructured emotional experience into organized lin
 5. **Repeat across sessions.** Three to four sessions spaced over days or weeks outperform a single session [Frattaroli's meta-analysis of expressive writing interventions.](../claims/expressive-writing-improves-health-outcomes.md) [+M].
 
 ## Related Strategies
+
 - [Reflective Writing](reflective-writing.md) — same medium, but analytical and course-focused rather than emotional
 - [Journaling](journaling.md) — ongoing documentation; expressive writing is a bounded intervention within it
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — emotional writes can surface experiences that anchor new content
 - [Action Planning](action_planning.md) — a natural follow-on once emotional barriers are articulated
+- [Critical incident report writing on the first day of medical school to surface values and attitudes](critical-incident-report-narratives-first-day.md)
 
 ## Examples
 - **Pre-exam expressive writing (Ramirez & Beilock, 2011, *Science*):** students wrote about their test anxieties for 10 minutes before a high-stakes exam, closing the performance gap for anxious students. [doi:10.1126/science.1199427](https://doi.org/10.1126/science.1199427)

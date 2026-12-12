@@ -62,3 +62,4 @@ Nine-month daily afterschool physical activity program study by Kamijo et al. in
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — reports the opposite
 - [The A + PAAC trial will test cognitive function, cardiovascular fitness, daily physical activity, BMI and attention-to-task as potential mediators of any achievement effect](a-paac-mediator-measures.md) — related
 - [Physical fitness correlates positively with academic performance in secondary students](fitness-academic-positive-correlation.md) — related
+- [Structured soccer sessions improved attention, working memory, planning, and inhibition in children relative to sedentary controls](soccer-intervention-cognitive-gains-children.md) — related

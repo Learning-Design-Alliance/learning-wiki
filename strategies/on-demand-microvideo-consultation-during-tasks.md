@@ -46,6 +46,7 @@ This strategy delivers short task videos through social media at the start of a 
 
 - [Micro Flipped Classroom](micro_flipped_classroom.md)
 - [Quick Look Cards](quick-look-cards.md)
+- [Show short video units on students' mobile phones immediately after oral instruction each week](mobile-phone-video-after-oral-instruction.md)
 
 ## Examples
 -

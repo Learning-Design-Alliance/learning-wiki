@@ -56,3 +56,4 @@ Per-protocol analysis contrasting the combined intervention group (n = 123, thos
 - [A practice brief reviewing self-regulation interventions reports substantial benefits of mindfulness programs for cognitive and emotional regulation, stress and mental health in adolescents and young adults](mindfulness-programs-benefit-adolescent-regulation.md) — related
 - [Non-usage of the web-based intervention was high, and per-protocol subgroup analyses did not change the intention-to-treat findings](high-non-usage-attrition-web-trial.md) — reports the opposite
 - [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — related
+- [Significant group-by-gender interaction in post-intervention stress scores at time 2](group-gender-interaction-stress-time2.md) — related

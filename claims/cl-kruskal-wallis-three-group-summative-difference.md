@@ -50,3 +50,4 @@ Omnibus test in the summative results analysis of the case-controlled trial: the
 - [Unguided practice at a formative OSCE was associated with statistically higher summative OSCE station pass rates than non-attendance, but the cohort's median matched non-attendees and the gain did not reach educational significance.](cl-unguided-practice-summative-gain-not-educationally-significant.md) — related
 - [About three quarters of students pass the formative four-station OSCE, with higher station-level pass rates](aalplus-osce-pass-rates.md) — related
 - [Bridge students attended more conferences than Non-bridge students in the predicted direction, but the difference was not statistically significant](bridge-conference-attendance-not-significant.md) — related
+- [Kruskal–Wallis tests revealed significant differences among the three groups (A-B-C) for each analyzed variable (p < 0.001)](kruskal-wallis-three-group-differences.md) — related

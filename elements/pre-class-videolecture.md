@@ -13,7 +13,7 @@ generated:
 # Pre-Class Video/Lecture
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 43 claims (19 for, 17 mixed, 7 against) · 42 studies (23 causal, 6 review, 4 quant-synthesis, 3 associational, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 7 of 42 report an effect size · 38 claims rest on one study
+> **Evidence** · 44 claims (20 for, 17 mixed, 7 against) · 43 studies (24 causal, 6 review, 4 quant-synthesis, 3 associational, 3 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 7 of 43 report an effect size · 39 claims rest on one study
 
 ## Description
 Instructional content — exposition, worked demonstrations, or recorded lectures — is delivered via video before class, so that synchronous time can be spent on application, discussion, and feedback rather than first exposure. The video functions as the initial-instruction component of a [Flipped Classroom](../principles/flipped-learning.md), shifting information transmission outside the group learning space.
@@ -89,6 +89,7 @@ Pre-class video works only when paired with accountability and application: stud
 - [Flexible e-learning video teaching improves medical students' diagnostic accuracy of funduscopic findings more than a face-to-face lecture](../claims/elearning-video-improves-fundus-diagnostic-accuracy.md) [+M] — attached 2026-11-08 from Shikino Kiyoshi et al. (2021), which proposed "Flexible e-learning video approach for fundus examination skills".
 - [EM-bound medical students completed optional pre-class videos at a higher rate than students pursuing other specialties](../claims/em-bound-students-higher-video-completion.md) [+W] — attached 2026-11-09 from Rose E et al. (2018), which proposed "Zaption-tracked pre-class video priming modules for pediatric fever and shortness of breath".
 - [Distributing pre-class video links three days versus two weeks in advance produced no significant difference in viewing rates](../claims/link-timing-no-significant-viewing-difference.md) [~W] — attached 2026-11-09 from Rose E et al. (2018), which proposed "Zaption-tracked pre-class video priming modules for pediatric fever and shortness of breath".
+- [Video lecture-based pre-class preview was more effective than textbook-based preview for residents' pre-class quiz performance](../claims/video-preview-outperformed-textbook-preclass-scores.md) [+W] — attached 2026-12-11 from Hao Wang et al. (2024), which proposed "SPOC instructional video and pre-class quiz component"; tests this page's relationship.
 
 ## The evidence by question
 - *Does a flipped course raise academic performance over the same course taught by lecture?* [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](../claims/flipped-classroom-improves-academic-performance-hpe.md) [+M]

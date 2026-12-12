@@ -51,3 +51,4 @@ Thematic finding from reflective essays and focus group interviews in the case s
 - [GenAI novices develop prompting strategies through trial and error, starting from zero-shot prompts and refining them after unsatisfactory outputs](novices-refine-prompts-trial-and-error.md) — a broader claim this one bears on
 - [Positive attitudes toward ChatGPT increased from before to during the practicum](chatgpt-attitudes-increased-during-practicum.md) — related
 - [A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results](facet-single-iteration-sufficient.md) — related
+- [Interviewed students reported chatbots helped refine research questions, summarise studies, suggest ideas and propose methodological strategies](chatbot-supports-research-question-refinement-interviews.md) — related

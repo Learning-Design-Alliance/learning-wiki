@@ -55,6 +55,7 @@ The article recommends that TA training courses include tasks in which teaching 
 - [Run the brachistochrone activity in groups of four with learning assistants, allow fifty minutes, give hints, and provide the correct graphs at the end](brachistochrone-activity-implementation-recommendations.md)
 - [Use identified lab challenges, such as graph-interpretation difficulties, as the basis for deeper exploration in later lectures](lab-challenges-as-lecture-exploration-basis.md)
 - [Professional development activity: TAs predict students' most common incorrect answers on a validated conceptual survey, then compare with actual student data and discuss](ta-pck-prediction-comparison-discussion-activity.md)
+- [Incorporate elements that build and fortify TAs' self-efficacy when revamping TA training programs](build-ta-self-efficacy-in-training-revamp.md)
 
 ## Examples
 -

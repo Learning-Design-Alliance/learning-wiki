@@ -55,3 +55,4 @@ Randomized controlled trial in which 56 kindergarten children with poor phoneme 
 - [Invented writing group spelled more orthographically challenging words correctly at the follow-up test](invented-writing-orthographic-spelling-followup.md) — related
 - [Phonemic awareness training alone has a limited impact on reading, especially fluent reading](phonemic-awareness-alone-limited-reading-impact.md) — related
 - [PASSI significantly improved kindergarteners' invented spelling of words relative to a regular-curriculum control group](passi-improves-invented-spelling-words.md) — related
+- [Invented spelling intervention shows no advantage over phonemic awareness instruction on kindergarten foundational reading skills](invented-spelling-intervention-no-foundational-reading-gain.md) — reports the opposite

@@ -92,3 +92,4 @@ Participant quote (P15) in the overreliance theme. Another participant warned of
 - [Misuse of GenAI has the potential to undermine critical thinking and creativity skills nurtured through traditional teaching methods](genai-misuse-may-undermine-critical-thinking-creativity.md) — related
 - [AI-constructivist integration in TVET is associated with career readiness, critical thinking, and collaboration, reported mainly through perceptions rather than measured outcomes](career-readiness-most-prevalent-transferable-competency.md) — related
 - [Teacher attitudes toward gamification are context-dependent, ranging from professional-competency gains to concerns about classroom control and exam scores](teacher-attitudes-gamification-context-dependent.md) — related
+- [The review reports concerns that inappropriate use of emerging technologies can decrease social interaction and critical thinking](inappropriate-tech-use-social-interaction-critical-thinking.md) — related

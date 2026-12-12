@@ -70,6 +70,7 @@ The article's implications recommend that institutions "avoid positioning AI as 
 - [Use ChatGPT as a teacher-supervised complementary tool for formative assessment of laboratory reports, not as an automated grader](teacher-supervised-chatgpt-formative-assessment-strategy.md)
 - [Design computational coaching systems to support coordination, preparation, and community-building while keeping live diagnosis and relational interaction human](ai-assistant-boundaries-coaching-system-design.md)
 - [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
+- [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
 
 ## Examples
 -

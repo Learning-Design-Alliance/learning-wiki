@@ -53,6 +53,7 @@ The article recommends four growth opportunities for engineering programs: "Embe
 - [Integrate application-oriented QISE content into existing academic pathways, including a quantum applications course for all STEM majors and upskilling certificates](application-oriented-qise-pathways-strategy.md)
 - [Embed quantum computing modules into existing statistical physics courses rather than teaching quantum computing in isolation](embed-qc-in-statistical-physics-courses-strategy.md)
 - [Eight concrete recommendations for designing or expanding graduate QISE programs](eight-recommendations-graduate-qise-programs.md)
+- [Embed IBL more fully into national curricula, provide targeted teacher training, and expand access to digital learning tools](embed-ibl-curricula-teacher-training-digital-access.md)
 
 ## Examples
 -

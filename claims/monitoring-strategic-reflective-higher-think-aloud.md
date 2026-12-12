@@ -50,3 +50,4 @@ Descriptive cross-source contrast across 111 retained monitoring instances (63 i
 - [Retained regulation units showed a higher combined strategic-plus-reflective share in interaction logs than in think-aloud speech (69.3% vs 55.3%)](regulation-strategic-reflective-higher-interaction-log.md) — related
 - [Retained planning units showed a higher combined strategic-plus-reflective share in think-aloud speech than in interaction logs (59.4% vs 49.5%)](planning-strategic-reflective-higher-think-aloud.md) — related
 - [In both interaction-log and think-aloud records from a GenAI-assisted instructional-design task, regulation was the most frequent operational label and monitoring the least frequent](regulation-most-frequent-monitoring-least-genai-logs-and-think-aloud.md) — related
+- [Instructed participants spontaneously verbalized self-monitoring in about 21.2% of their think-aloud protocols](spontaneous-monitoring-21-percent-think-aloud.md) — related

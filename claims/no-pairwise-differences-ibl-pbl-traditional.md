@@ -90,3 +90,4 @@ Third follow-up t-test showed "no significant difference in learning outcomes be
 - [PBL produced no statistically significant post-test achievement difference compared with traditional instruction on the structure and properties of matter in seventh grade](pbl-no-significant-achievement-effect-structure-properties-matter.md) — a narrower finding that bears on this claim
 - [Project-based IBL with the INTe-L strategy produced significantly higher post-test scores than instructivist teaching in third graders](project-ibl-intel-posttest-significant-advantage.md) — reports the opposite
 - [Students taught with computer-assisted instruction significantly outperformed students taught with inquiry-based learning in Science and Technology](cai-outperforms-ibl-science-technology.md) — reports the opposite
+- [The two PBL experimental groups (A and B) did not differ significantly in Project/Test scores](pbl-experimental-groups-no-difference.md) — related

@@ -51,3 +51,4 @@ One-way ANOVA, Kruskal–Wallis H-tests and a correlation matrix exploring relat
 - [Simulator acceptability was high with no differences between groups in either population](high-simulator-acceptability-across-groups.md) — related
 - [Course evaluation scores did not differ significantly across occupational groups](course-evaluation-no-occupational-difference.md) — related
 - [No significant differences between stakeholder groups except for communication, where curriculum coordinators scored higher than experts and nurses](group-differences-only-communication-competency.md) — related
+- [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related

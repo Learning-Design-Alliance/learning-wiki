@@ -57,3 +57,4 @@ Between-group comparison of post-to-pre change found that for "balance beam, 10-
 - [Standing long jump improved significantly more in the multiple activities group than in every other group after intervention](ma-standing-long-jump-exceeds-all-groups.md) — related
 - [Seven weeks of adapted versus classic basketball produce no significant differences in physical fitness measures between groups](adapted-pe-fitness-no-difference.md) — related
 - [Post-intervention, the sports games group showed significant advantages in standing long jump, throwing velocity, and kicking velocity, though not all pairwise contrasts favored SG](sg-test-level-advantages-three-tests.md) — related
+- [Structured PE (HS and OPE) produced significantly greater improvements than free play in standing long jump, 10-m shuttle run, and balance beam walking in preschoolers](hs-ope-greater-fitness-gains-than-free-play.md) — related

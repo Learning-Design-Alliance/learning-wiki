@@ -97,3 +97,5 @@ Paired sample t-tests on pre/post CPS scores for both groups (n = 30 each). The 
 - Pupils taught with the learning technologies reached a higher complex assessment of educational skills than control pupils (63.4% vs 50.4% of maximum) — related
 - [Groups using MIRACLE produce significantly higher-quality collaborative artifacts than groups using a general GPT assistant](miracle-higher-quality-collaborative-artifacts.md) — related
 - [Generative AI story-creation platforms raised undergraduate narrative intelligence overall compared with conventional platforms](genai-platforms-narrative-intelligence-overall-gain.md) — related
+- [Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot](gai-chatbot-interaction-enhanced-cps-practical-performance.md) — related
+- [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related

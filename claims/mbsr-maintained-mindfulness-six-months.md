@@ -54,3 +54,4 @@ Within-cohort pairwise comparisons of MAAS scores from T1 to T3 (Fig. 4b), asses
 - [MBSR participation transiently improved exam performance, detectable only at completion of the intervention](mbsr-transient-exam-improvement.md) — related
 - [Mindfulness and perceived stress are inversely correlated in preclinical medical students at both measurement points](mindfulness-stress-inverse-correlation-medical-students.md) — related
 - [No significant between-group differences emerged on trait mindfulness, social connectedness, or intimacy](no-differences-maas-scs-intimacy.md) — reports the opposite
+- [SD-R-based online interventions increase the personal resource mindfulness in higher education students, with effects persisting at follow-up](sdr-intervention-mindfulness-increase.md) — related

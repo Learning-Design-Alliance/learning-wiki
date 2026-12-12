@@ -66,3 +66,4 @@ Exploratory moderator analyses reported in the Limitations section, with results
 - [The negative Cognitive Tutor effect did not vary significantly by school discipline environment, school mathematics proficiency, students' prior achievement, or teachers' accumulating experience with the curriculum](cognitive-tutor-effect-no-significant-moderators.md) — related
 - [Learning disability status, gender, reading domain, and age do not significantly moderate the reading anxiety–achievement correlation](reading-anxiety-moderators-null.md) — related
 - [Sportsmanship orientation outcomes do not differ by gender or after-school sport participation in the SE intervention](se-sportsmanship-no-gender-afterschool-effects.md) — related
+- [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related

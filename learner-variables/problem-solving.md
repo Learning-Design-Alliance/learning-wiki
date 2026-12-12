@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 257 claims (189 show a difference, 28 mixed, 40 no difference) · 207 studies (113 causal, 27 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 207 report an effect size · 249 claims rest on one study
+> **Evidence** · 260 claims (192 show a difference, 28 mixed, 40 no difference) · 209 studies (115 causal, 27 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 209 report an effect size · 252 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -314,6 +314,9 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Problem-solving skill scores rose only slightly from pre-test to post-test after single GBL lessons, in one uncontrolled pre-post study](../claims/board-gbl-small-increase-problem-solving-skill.md) [~M] — measured as an outcome of the instruction studied
 - [SEM showed significant positive interrelationships among the five cognitive skills, including a positive effect of creativity on problem-solving](../claims/sem-paths-among-cognitive-skills-pbl.md) [+M] — measured as an outcome of the instruction studied
 - [Faculty perceived the OFC approach supported improvements in student problem solving skills, analytic skills and ability to tackle unfamiliar problems](../claims/faculty-perceived-ofc-skill-improvements.md) [+M] — measured as an outcome of the instruction studied
+- [Both the GenAI group and the conventional-tools group showed significant pre-to-post gains in creative problem-solving and creative curiosity](../claims/both-groups-gains-creative-constructs-pre-post.md) [+W] — measured as an outcome of the instruction studied
+- [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](../claims/genai-collaboration-enhances-creative-problem-solving.md) [+W] — measured as an outcome of the instruction studied
+- [Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot](../claims/gai-chatbot-interaction-enhanced-cps-practical-performance.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

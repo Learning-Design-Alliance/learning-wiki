@@ -74,3 +74,4 @@ Descriptive pattern from Fig. 6 across the two stimulus videos; the authors stat
 - [Learners show significantly lower skin conductance level across the task than non-learners](learners-lower-scl-across-task.md) — related
 - [No effects of visible instructor on learning outcomes across three field studies](no-visible-instructor-learning-effects.md) — related
 - [Proportions of nurses reporting at least one notable difficulty did not differ significantly between training sequences, though most nurses in both groups reported difficulties](perceived-difficulty-no-group-difference.md) — related
+- [Skin conductance level showed no significant condition effect after biofeedback training, although a significant Time effect emerged and the authors judged the direction of change positive](scl-no-significant-condition-effect.md) — related

@@ -66,3 +66,5 @@ Multivariate linear regression in the 90-student study, controlling for gender, 
 - [Covariates age and work location showed no significant relationship with baseline confidence or knowledge](covariates-not-related-outcomes-supervision-training.md) — a narrower finding that bears on this claim
 - [In one single-group pre-post study, clinical reasoning ability as the main outcome did not differ by general characteristics (p > .05)](general-characteristics-no-confounding-effects.md) — related
 - [Before the internship, the experiment and control groups did not differ significantly on SRSSDL self-directed learning dimensions or in gender and educational background composition](srsdl-baseline-equivalence-ed-intern-groups.md) — related
+- [CTDI-CV total score was significantly positively correlated with term final grade (r = 0.261)](ctdi-cv-total-score-correlates-final-grade.md) — related
+- [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related

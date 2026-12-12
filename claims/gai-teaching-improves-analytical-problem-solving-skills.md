@@ -58,3 +58,4 @@ Random-effects meta-analysis of eight continuous-variable studies (I2 = 95%) and
 - [GAI-assisted teaching significantly improves knowledge examination scores in medical students compared with traditional teaching (SMD = 0.95)](gai-teaching-improves-knowledge-scores-medical-students.md) — related
 - [Modern teaching methods significantly improve nursing students' problem-solving abilities (SMD = 1.05)](modern-methods-improve-nursing-problem-solving-meta.md) — related
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — related
+- [Animation teaching in a GAI environment shows a 21.4% learning-efficiency improvement over traditional methods](gai-animation-efficiency-gain.md) — a narrower finding that bears on this claim

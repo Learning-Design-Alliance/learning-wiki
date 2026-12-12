@@ -49,3 +49,4 @@ Multiple regressions in the 62-child sample, controlling for age and sex, tested
 - [Children perform better on the cued attention task than the memory-guided attention task](cued-better-than-memory-guided-attention-performance.md) — related
 - [SES is positively associated with recruitment of right inferior frontal gyrus and anterior insula during cued attention](ses-frontoparietal-recruitment-cued-attention.md) — related
 - [VVS activation during cued attention mediates the association between SES and academic achievement](vvs-mediatates-ses-achievement.md) — related
+- [Age, household income, and sex predicted writing performance across dimensions](demographic-covariates-writing-performance-age-income-sex.md) — related

@@ -55,3 +55,4 @@ Mann-Whitney U tests on the confidence subscale and total scale in the randomize
 - [Course satisfaction does not differ significantly between the CBL+MOC and traditional CBL teaching models](cbl-moc-satisfaction-unaffected.md) — related
 - [More students in the CBL combined with STEM education concept group were willing to engage in nursing work after graduation compared with the control group](cbl-stem-increased-nursing-career-choice.md) — related
 - [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — reports the opposite
+- [Total training satisfaction did not differ between the two formats, though 3 satisfaction items differed after the intervention](satisfaction-total-similar-item-differences-tccc-sg.md) — related

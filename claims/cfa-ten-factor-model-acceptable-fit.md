@@ -56,3 +56,4 @@ Confirmatory factor analysis of the same 301 responses using maximum likelihood 
 - [An ACO-derived 12-item short form (GenAI-SRL-12) retains the full scale's factor structure, reliability, and construct equivalence](genai-srl-12-short-form-retains-psychometrics.md) — a broader claim this one bears on
 - [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](strict-cfa-acceptable-fit.md) — related
 - [Confirmatory factor analysis supports the two-dimensional structure of the Spanish SCLS with good fit indices](scls-spanish-cfa-two-dimensional-fit.md) — related
+- [Confirmatory factor analysis supported the five-factor structure of the 20-item competency survey, with all factor loadings between 0.72 and 0.88](ipbl-competency-survey-cfa-validation.md) — related

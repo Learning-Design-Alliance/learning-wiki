@@ -114,3 +114,5 @@ Qualitative interview findings from the discussion of concerns; faculty worried 
 - [Prebunking with GenAI shows the most promise across misinformation levels, though outcomes are mixed and require fine-tuning and classroom integration](genai-prebunking-most-promise.md) — related
 - [AI curricular integration is constrained by four barrier domains: infrastructure deficiencies, financial costs, data privacy concerns, and faculty digital readiness gaps, varying by institutional resource level](socio-technical-barriers-ai-curricula.md) — related
 - [Ethical concerns were the most commonly stated risk of ChatGPT, mentioned by 33 records (55.0%), especially risk of bias (18 records) and plagiarism (14 records)](chatgpt-ethical-concerns-33-records.md) — related
+- [AI use raises concerns of excessive dependence and decline in deep comprehension, critical thinking, and autonomous learning](ai-dependence-deep-comprehension-decline-concerns.md) — related
+- [The review reports concerns that inappropriate use of emerging technologies can decrease social interaction and critical thinking](inappropriate-tech-use-social-interaction-critical-thinking.md) — related

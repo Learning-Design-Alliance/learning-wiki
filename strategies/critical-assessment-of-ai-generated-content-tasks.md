@@ -54,6 +54,7 @@ The article recommends that, as AI enters literature education, assessment shoul
 - [Embed AI as a learning partner and redesign assessments for AI-rich contexts](ai-learning-partner-assessment-redesign-strategies.md)
 - [Use students' comparison of explanations from different AI models as an activity to build critical evaluation of AI-generated content](compare-llm-explanations-critical-thinking.md)
 - [Adapting a sanitized development episode into an evaluative exercise on AI-proposed changes](ai-co-creation-episode-as-teaching-exercise.md)
+- [Shift assessment toward AI-proof tasks that foster critical evaluation and construction from AI-generated content](ai-proof-tasks-assessment-redefinition.md)
 
 ## Examples
 -

@@ -46,3 +46,4 @@ CEQ36 survey of TD versus OFC students. On the Emphasis on Independence scale, "
 - [OFC students felt it was harder to determine what standard of work was expected than traditional delivery students](ofc-harder-standard-of-work.md) — related
 - [Online flipped classroom students reported the approach did not motivate students to do their best or provide adequate feedback, compared to traditional delivery students](ofc-lower-staff-motivation-feedback-satisfaction.md) — related
 - [OFC students found the course significantly less beneficial for helping develop their problem skills than the TD group](ofc-less-problem-skills-benefit.md) — related
+- [Blended learning students reported greater choice in how they learn, the work they do and how they are assessed than online flipped classroom students, though no Independence item survived Bonferroni correction](independence-choice-satisfaction-higher-blended-ophthalmology.md) — related

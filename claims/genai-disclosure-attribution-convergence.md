@@ -58,3 +58,4 @@ Document analysis of official university GenAI guidance pages across the 50-inst
 - [Both institutional and course-level guidance emphasize transparency and acknowledging or citing GenAI use, with 83% of syllabi providing explicit citation guidance](both-levels-emphasize-citation-transparency.md) — a narrower finding that bears on this claim
 - [Academic publishers permit declared GenAI use and AI-text detection tools show significant limitations, undermining prohibition-and-detection approaches](genai-publishers-permit-declared-use.md) — related
 - [Students viewed AI as an ethical academic aid and favored flexible rather than restrictive course policies, with none supporting an outright ban](student-ai-policy-preferences-flexibility.md) — related
+- [Sampled policies most commonly treat improper citation of AI-generated content as plagiarism, with ten rejecting fully AI-generated submissions](ai-generated-content-rejection-policies.md) — related

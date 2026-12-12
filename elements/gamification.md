@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 111 claims (80 for, 26 mixed, 5 against) · 71 studies (47 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 20 of 71 report an effect size · 110 claims rest on one study
+> **Evidence** · 115 claims (84 for, 26 mixed, 5 against) · 74 studies (50 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 21 of 74 report an effect size · 114 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -140,6 +140,10 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [A non-digital token-based classroom game increased engagement (completed math exercises) in third-grade intervention students over 2 weeks, while the control group showed no significant change](../claims/token-game-increased-engagement-elementary-math.md) [+W] — attached 2026-12-11 from Eckert M et al. (2023), which proposed "Team of Animals: a non-digital, group-based token game for elementary math lessons"; tests this page's relationship.
 - [87% of student players earned at least 4 of 5 stars, which may indicate the difficulty was somewhat low](../claims/most-students-earned-four-stars-low-difficulty.md) [~W] — attached 2026-12-11 from Mavragani Amaryllis et al. (2023), which proposed "Behind the headlines serious game application on dietary supplements".
 - [Gamified ESG instruction raised ESG exam scores by approximately 19 points over traditional teaching in a cluster randomized experiment](../claims/esg-gamification-raises-exam-scores.md) [~W] — attached 2026-12-11 from Zhang F (2024), which proposed "Gamified ESG intervention built around managing a simulated business under ESG principles"; tests this page's relationship.
+- [A 16-week gamified classroom produced significantly greater EFL reading proficiency gains than traditional reading instruction among Chinese undergraduates](../claims/gamified-reading-proficiency-gain-chinese-efl.md) [+W] — attached 2026-12-11 from Jing Cheng et al. (2025), which proposed "16-week gamified EFL reading intervention with points, badges, leaderboards, and three gamified group activities per unit"; tests this page's relationship.
+- [The gamified classroom increased total foreign language learning enjoyment (FLLE) significantly more than traditional instruction](../claims/gamified-classroom-flle-total-gain.md) [+W] — attached 2026-12-11 from Jing Cheng et al. (2025), which proposed "16-week gamified EFL reading intervention with points, badges, leaderboards, and three gamified group activities per unit"; tests this page's relationship.
+- [GMCLMS students reported significantly higher post-test engagement than Moodle controls across the engagement factors](../claims/gmclms-engagement-factors-post-test-higher.md) [+W] — attached 2026-12-11 from Ahmed et al. (2025), which proposed "GMCLMS gamified quizzes module with experience points, levels, badges, and leaderboards"; tests this page's relationship.
+- [Students in the gamified condition attained significantly higher calculus learning gains than control students (d = 0.84)](../claims/leaderboard-gamification-higher-calculus-learning-performance.md) [+W] — attached 2026-12-11 from Ortiz-Rojas et al. (2025), which proposed "Top-3 public and relative private leaderboards without scores in a calculus gamification design".
 
 ## Examples
 

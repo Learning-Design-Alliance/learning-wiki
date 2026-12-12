@@ -51,3 +51,4 @@ Sub-group comparisons of total OSCE score among the 214 participants: the female
 - [Male students reported higher confidence than female students despite no performance difference](male-students-report-higher-confidence-no-performance-difference.md) — related
 - [Female final-year nursing students scored higher than male students on both competence and (reversed) error tendency (Partial η² = 0.143)](gender-differences-competence-error-tendency.md) — reports the opposite
 - [Males scored significantly lower than females on skills scores one year after implementation, independent of other factors](males-lower-one-year-skill-scores.md) — reports the opposite
+- [Female graduating medical students had significantly higher clinical competence scores than male students](female-medical-students-higher-competence-ethiopia.md) — reports the opposite

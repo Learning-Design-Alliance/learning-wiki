@@ -50,3 +50,4 @@ Between-group comparison of pre-to-post self-evaluation score gains in the rando
 - [Students' self-rated competency scores across all 12 suturing techniques rose from 1.85 to 3.84 after the course, in one uncontrolled pre-post study](self-rated-competency-improved-median-1-85-to-3-84.md) — related
 - [Students' self-evaluations of suturing techniques correlate positively with their post-course test scores](self-evaluation-correlates-with-post-test.md) — related
 - [Students learning with module-plus-animation videos spent significantly less practice time than students using module-only videos](ma-group-shorter-practice-time-than-mv.md) — related
+- [Animation teaching in a GAI environment shows a 21.4% learning-efficiency improvement over traditional methods](gai-animation-efficiency-gain.md) — related

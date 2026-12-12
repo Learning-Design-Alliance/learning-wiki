@@ -84,3 +84,4 @@ Random-effects meta-analysis of teaching-satisfaction surveys from three RCTs. T
 - [Trainees report higher satisfaction with simulation-based learning than with non-simulation-based learning in endocrinology education](sbl-higher-satisfaction-endocrinology.md) — related
 - [Simulation-based training increases learner interest and satisfaction compared with non-simulation based training for airway management](sbt-learner-interest-satisfaction-airway.md) — related
 - Training satisfaction was 96.30% in the simulated teaching group versus 58.49% in the traditional group — related
+- [GAI-driven personalized learning paths accelerate learning progress and raise learning satisfaction relative to traditional teaching](gai-paths-progress-satisfaction-gain.md) — related

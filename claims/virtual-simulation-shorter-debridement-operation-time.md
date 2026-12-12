@@ -55,3 +55,4 @@ Results-section behavioral measure from the debridement animal experiment class:
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related
 - [The feedback group takes significantly longer total operative time than the control group](feedback-group-longer-operative-time.md) — related
 - [Safety engineering students taught with the virtual simulation platform scored significantly higher on the post-test than students taught by traditional teaching](virtual-simulation-platform-higher-post-test-scores.md) — related
+- [Blended BOPPPS–SPOC training produced significantly shorter operation time than traditional teaching in simulated skills assessment](blended-boppps-spoc-shorter-operation-time.md) — related

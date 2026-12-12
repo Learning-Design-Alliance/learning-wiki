@@ -89,3 +89,5 @@ Narrative review attribution: the article reports, citing Kazmaci et al. (2025) 
 - [Teachers at higher levels of TPACK proficiency more strongly believe in the value of technology for facilitating deep thinking and learning](higher-tpack-belief-deep-thinking-value.md) — a narrower finding that bears on this claim
 - [Teachers' student-centered pedagogical beliefs and problem-solving practices predict higher levels of IT integration in mathematics lessons](teacher-pedagogical-beliefs-practices-predict-it-integration.md) — a narrower finding that bears on this claim
 - [Extended teacher preparation programs show no discernible advantage over traditional bachelor's programs and a negative effect on career-satisfaction attitudes](extended-teacher-preparation-programs-no-advantage.md) — related
+- [Post-training AI literacy positively predicted pre-service physics teachers' perceived behavioral control over AI technology](ai-literacy-predicts-perceived-behavioral-control.md) — related
+- [Post-training AI literacy positively predicted pre-service physics teachers' perceived usefulness of AI](ai-literacy-predicts-perceived-usefulness-ai.md) — related

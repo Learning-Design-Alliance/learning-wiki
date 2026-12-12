@@ -75,3 +75,4 @@ Revision coding across the three cycles in the two-class quasi-experiment, shown
 - [Teacher review workload was higher in the Diagnostic Review class in review minutes, added instruction, and review intensity](teacher-review-workload-higher-diagnostic-review.md) — related
 - [FRAC and the combined intervention shifted revision toward deeper levels, with deep revision (L3+L4) rising from 25% in the regular AI group to 55% in the combined group](frac-shifts-revision-toward-deep-levels.md) — related
 - [Students' peer feedback predominantly addressed style issues and text clarification, with three feedback types containing more than half of all comments](style-clarification-dominate-peer-feedback.md) — related
+- [AIGC feedback effects were strongest for organization and content, with more modest gains in language usage and writing motivation](aigc-feedback-organization-content-strongest-gains.md) — related

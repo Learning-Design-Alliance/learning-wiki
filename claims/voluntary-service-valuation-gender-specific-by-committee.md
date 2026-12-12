@@ -70,3 +70,4 @@ Fig 3 panel (b) shows predicted interview grades for male candidates by voluntar
 - [The authors attribute variations in interview outcomes to absence of standardization rather than to gender bias](interview-variations-attributed-to-nonstandardization.md) — related
 - [Completing voluntary service was significantly linked to approximately one additional interview point across all interview subcategories](voluntary-service-one-point-interview-bonus.md) — related
 - [Male candidates interviewed by all-female committees had a significantly higher probability of admission (45.6%) than female candidates (40.6%)](ff-committees-higher-admission-probability-men.md) — related
+- [The mentoring intervention benefited men and women nearly identically across all eight outcomes](peer-mentoring-benefits-similar-for-men-and-women.md) — related

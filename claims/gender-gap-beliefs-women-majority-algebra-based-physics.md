@@ -54,3 +54,4 @@ Pre/post survey of 501 students (35% male, 65% female) in physics 1 for bioscien
 - [Test anxiety increased over the duration of both physics courses for men and women, with women higher in anxiety throughout; self-efficacy declined over Physics 1, and over Physics 2 for women only](test-anxiety-increases-over-course-duration.md) — related
 - [Men reported higher PISE and higher physics self-efficacy than women across all TWA/TWG groups and both periods, with the self-efficacy gap widest for TWA students during COVID (d ~ 0.66)](men-higher-pise-and-self-efficacy-across-groups.md) — related
 - [Gender and course type predict gender stigma consciousness and sense of belonging in introductory physics](gender-course-type-predict-belonging-stigma.md) — related
+- [The mentoring intervention benefited men and women nearly identically across all eight outcomes](peer-mentoring-benefits-similar-for-men-and-women.md) — related

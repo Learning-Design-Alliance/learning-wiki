@@ -47,3 +47,4 @@ The review attributes this to Butler et al. (2003), ten lessons of fraction inst
 ## Related Claims
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — a broader claim this one bears on
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
+- [Students with ASD progressed from concrete manipulative-supported fraction solving to accurate abstract problem-solving without manipulatives](concrete-to-abstract-fraction-problem-solving-asd.md) — a narrower finding that bears on this claim

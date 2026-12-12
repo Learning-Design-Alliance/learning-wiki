@@ -53,3 +53,4 @@ Finding drawn from the multi-year mixed-methods evaluation — annual surveys of
 - Improving schools secured external resources aligned with a development agenda and employed them strategically, and cultivated strong distributive leadership with a make-or-break principal role — related
 - [Strong leadership is central to rapid school improvement, per the article's summary of research](leadership-central-rapid-school-improvement.md) — related
 - [Strong leadership, data-informed instruction, positive school culture, and increased expectations were associated with improvement in schools undergoing state intervention](leadership-data-culture-expectations-associated-improvement.md) — related
+- [The professional learning program improved ESL teachers' collaboration processes, including use of an intentional collaboration framework and alignment with classroom instruction](pl-program-improves-esl-collaboration-processes.md) — related

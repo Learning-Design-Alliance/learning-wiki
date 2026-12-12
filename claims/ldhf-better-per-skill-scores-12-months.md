@@ -55,3 +55,4 @@ Per-skill OSCE comparison at 12 months post-training in the cluster randomized c
 - [PRONTO training increased complete AMTSL performance at 4 months post-intervention in Mexican hospitals](pronto-increased-complete-amtsl-four-months.md) — related
 - [Simulated AMTSL skills remained high 7 to 8 months after training in all three study groups](amtsl-osce-skills-maintained-all-groups.md) — related
 - [Facility-based LDHF simulation training increased correct uterotonic use within one minute of birth in all study groups, with endline results non-inferior to midline in the full group](ldhf-training-uterotonic-within-one-minute-increase.md) — related
+- [Educators who received training plus 3-monthly mentoring had significantly higher observed teaching skills at endline than controls who received training alone](mentored-educators-teaching-skills-higher-endline.md) — related

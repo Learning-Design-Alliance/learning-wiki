@@ -59,3 +59,4 @@ Observational time tracking over a one-year deployment at a single institution, 
 - [The modified program was rated higher than the previous version on usefulness of supporting materials and preparation effort](revised-program-higher-materials-and-preparation-ratings.md) — related
 - [Peer-taught simulation reduced required physician time from nine hours to three hours per month](peer-taught-simulation-reduced-physician-time.md) — related
 - [GenAI as a labor-saving device: all professors discussed time-saving potential, but literature-review assistance proved unsatisfactory while creating visuals was found very useful](genai-labor-saving-literature-review-unsatisfactory.md) — related
+- [AI-based tools substantially lighten instructor workload by automating grading, feedback analysis, and adaptive teaching support](ai-automation-lightens-instructor-workload.md) — a broader claim this one bears on

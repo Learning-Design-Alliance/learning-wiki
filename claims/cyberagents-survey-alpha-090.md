@@ -109,3 +109,4 @@ Reliability analysis of the post-study Likert survey administered to undergradua
 - [The DigCompEdu Check-In instrument showed high internal consistency in this sample, with a Cronbach's alpha of 0.949 across the 22 items](digcompedu-checkin-high-reliability-utm-sample.md) — related
 - [Parent questionnaire survey of 60 preschoolers showed basically qualified reliability and validity](parent-questionnaire-reliability-validity-qualified.md) — related
 - [The gamified course showed significant pre-post changes on 21 of 22 questionnaire items, which the authors contrast with a prior non-gamified administration of the same course](gamified-vs-nongamified-cohort-contrast.md) — related
+- [The TA self-efficacy questionnaire showed high internal consistency and validity (Cronbach's alpha 0.906; KMO 0.903; two-factor solution explaining 65.57% of variance)](ta-self-efficacy-questionnaire-reliability-validity.md) — related

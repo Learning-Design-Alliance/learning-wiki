@@ -62,9 +62,11 @@ Conferences concentrate the conditions under which feedback works best: it is di
 6. **Follow up.** Open the next conference by checking on the agreed action, closing the feedback loop ([Assessment](../elements/assessment.md)).
 
 ## Related Strategies
+
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — a compressed variant that makes conferencing feasible at class scale
 - [Active Listening](active-listening.md) — the core interactional skill that determines conference quality
 - [Check-Ins](../principles/check-ins.md) — the lightweight cousin; brief individual contact between full conferences
+- [Give individualized verbal feedback on written reflections using the Ask-Tell-Ask model the day after each reflective activity](ask-tell-ask-verbal-feedback-on-reflections.md)
 
 ## Related Elements
 - [Coaching](../elements/coaching.md) — conferencing is coaching's primary delivery format; the conference is where diagnosis and tailored guidance happen

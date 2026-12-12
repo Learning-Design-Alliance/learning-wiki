@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 208 claims (148 show a difference, 35 mixed, 25 no difference) · 168 studies (62 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 25 of 168 report an effect size · 205 claims rest on one study
+> **Evidence** · 209 claims (149 show a difference, 35 mixed, 25 no difference) · 169 studies (63 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 25 of 169 report an effect size · 206 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -271,6 +271,7 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Gains in behavioral and total engagement correlated weakly with public speaking competence gains; cognitive and emotional engagement gains did not](../claims/behavioral-engagement-gain-correlates-speaking-competence.md) [~M] — measured as an outcome of the instruction studied
 - [Groups 1, 3, and 4 improved significantly in public speaking competence, while Group 2's improvement was not significant](../claims/within-group-speaking-competence-gains-by-source.md) [~M] — measured as an outcome of the instruction studied
 - [SCTM improved mathematical communication most, with CI lowest and CAM intermediate](../claims/sctm-communication-performance.md) [+M] — measured as an outcome of the instruction studied
+- [Industry-enriched PBL students showed larger self-reported skill growth than traditional-curriculum peers, particularly in communication (31% vs. 7%) and analytical skills (30% vs. 6%)](../claims/ipbl-skill-growth-communication-analytical-vs-traditional.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

@@ -71,3 +71,4 @@ PLS-SEM structural analysis of survey data from 842 Lesotho students (bootstrapp
 - [TAME-ChatGPT construct scores indicated a generally positive attitude towards ChatGPT and its use in the study sample](tame-chatgpt-positive-attitude-descriptive.md) — related
 - [Determinants of behaviour toward restrictive catheter use rose from baseline to follow-up in staff at seven Swiss acute care hospitals in one uncontrolled before-after survey study, with the strongest changes in perceived social expectations](behaviour-determinants-increase.md) — related
 - Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
+- [Perceived usefulness of AI positively and significantly predicted behavioral intention toward AI, with a small effect](perceived-usefulness-predicts-behavioral-intention-ai.md) — related

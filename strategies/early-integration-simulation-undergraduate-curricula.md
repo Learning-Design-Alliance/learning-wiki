@@ -77,6 +77,7 @@ The authors recommend formally embedding simulation-based learning into undergra
 - [Integrate surgical simulator training into the undergraduate medical curriculum before residency](integrate-surgical-simulation-before-residency.md)
 - [Integrate online patient simulations into course delivery and learning management platforms to raise uptake and acceptability](integrate-ops-into-curriculum-delivery-strategy.md)
 - [Integrate multiple simulations and case-based discussions into the clerkship curriculum and prospectively evaluate randomized groups](integrate-multiple-simulations-and-case-discussions.md)
+- [Embed IBL more fully into national curricula, provide targeted teacher training, and expand access to digital learning tools](embed-ibl-curricula-teacher-training-digital-access.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Lexical comparison of feedback generated with ELL-designated prompts versus base
 - Rubric use liberated students from the narrow grammar-based perception of writing but not from the teacher's authority — related
 - [Explicit prompt-level anti-bias instructions fail to prevent style-based grading bias in LLMs](prompt-instructions-fail-to-debias-llm-grading.md) — related
 - [In a preliminary test, LLM generation of context-rich problems with changed thematic focus was unsatisfactory, replacing surface cover stories rather than redesigning scenarios](llm-context-rich-problem-generation-unsatisfactory.md) — related
+- [Traditional teacher feedback improved content, structure, spelling and form but not grammar, linguistic range or vocabulary](teacher-feedback-aspect-pattern-writing.md) — related

@@ -13,7 +13,7 @@ generated:
 # Flipped Classroom
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 100 claims (60 for, 33 mixed, 7 against) · 63 studies (43 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 17 of 63 report an effect size · 98 claims rest on one study
+> **Evidence** · 103 claims (62 for, 34 mixed, 7 against) · 64 studies (44 causal, 12 quant-synthesis, 4 design, 3 review, 1 associational), `q1`–`q4` · 18 of 64 report an effect size · 101 claims rest on one study
 
 ## Description
 Flipped classroom is the element in which initial content exposure happens before class so in-class time can focus on application and feedback.
@@ -126,6 +126,9 @@ Flipped classroom is the element in which initial content exposure happens befor
 - [Flipped classroom tutorials produced a positive but statistically insignificant average effect on both pass rate and final exam grades in undergraduate macroeconomics](../claims/flipped-classroom-null-average-effect-macroeconomics.md) [~W] — attached 2026-12-11 from Julie Buhl-Wiggers et al. (2023), which proposed "Flipped tutorial intervention with collaborative problem-set group work, facilitator role and post-class video solutions".
 - [Micro-course plus flipped classroom students reported significantly higher satisfaction than traditionally taught controls on learning interest, theoretical understanding, and communication skills](../claims/micro-course-fc-higher-satisfaction-interest-understanding-communication.md) [+W] — attached 2026-12-11 from Yang C et al. (2023), which proposed "Micro-course plus flipped classroom package for an emergency medicine course"; tests this page's relationship.
 - [No statistical differences in final MCQ exam scores between the TD and OFC groups](../claims/mcq-no-difference-td-ofc-ophthalmology.md) [-W] — attached 2026-12-11 from Ní Gabhann-Dromgoole J et al. (2023), which proposed "Online flipped classroom ophthalmology module delivered on Blackboard Collaborate".
+- [Flipped classroom students scored higher than traditional classroom students on average OSCE puncture skill scores](../claims/fc-group-higher-average-puncture-osce-score.md) [+W] — attached 2026-12-11 from Zhang W et al. (2024), which proposed "Flipped classroom combining instructional videos with group learning for puncture skills".
+- [No statistically significant difference between flipped classroom and traditional classroom groups in lumbar puncture scores](../claims/lumbar-puncture-fc-tc-no-significant-difference.md) [~W] — attached 2026-12-11 from Zhang W et al. (2024), which proposed "Flipped classroom combining instructional videos with group learning for puncture skills".
+- [Instructors preferred the flipped classroom to the traditional classroom and agreed to continue using it](../claims/instructors-preferred-fc-and-supported-continuation.md) [+W] — attached 2026-12-11 from Zhang W et al. (2024), which proposed "Flipped classroom combining instructional videos with group learning for puncture skills".
 
 ## Examples
 

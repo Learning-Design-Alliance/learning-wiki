@@ -49,3 +49,4 @@ The same semi-structured interview study with thematic analysis of postgraduate 
 ## Related Claims
 - [Interview themes indicated PBL produced deeper and more meaningful learning, increased specialty knowledge, and provided more enjoyable and active learning](pbl-deeper-meaningful-enjoyable-learning-interviews.md) — related
 - [Four EFL learners interviewed about synchronous online forum discussion described seven themes: positive feelings, motivation, interaction, writing-skill gains and autonomy, alongside practical challenges and a cultural issue](ofd-learner-perceptions-seven-themes.md) — related
+- [EFL students perceive PBL as enhancing engagement through four themes: interest and enjoyment, focused concentration and effort, cognitive strategy use, and proactive contribution](pbl-four-qualitative-engagement-themes.md) — related

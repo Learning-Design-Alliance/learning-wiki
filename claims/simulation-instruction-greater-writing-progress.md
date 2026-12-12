@@ -51,3 +51,4 @@ Quasi-experimental pre/post study of 121 third-year engineering students (experi
 - [A sixteen-week process-based writing intervention produced significantly higher writing performance than product-based instruction in Vietnamese grade-10 EFL classes](process-approach-improves-efl-writing-vietnamese-secondary.md) — related
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
+- [The experimental group scored significantly higher than the control group on all five targeted writing sub-skills at post-test.](whatsapp-tasks-writing-subskills-gains.md) — related

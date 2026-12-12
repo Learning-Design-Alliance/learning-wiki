@@ -56,6 +56,7 @@ This strategy has early career educators (TAs, teachers-in-training, pre-college
 
 - [Implement sustained educator development programs including needs assessment, coaching, communities of practice, and experiential learning](educator-ai-development-support-programs.md)
 - [Reflection with Others](reflection_with_others.md)
+- [Incorporate elements that build and fortify TAs' self-efficacy when revamping TA training programs](build-ta-self-efficacy-in-training-revamp.md)
 
 ## Examples
 -

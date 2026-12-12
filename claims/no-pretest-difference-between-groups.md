@@ -56,3 +56,4 @@ Pre-test administered to both groups on the same day to establish baseline equal
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — a broader claim this one bears on
 - [Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores](baseline-equivalence-cet4-blended-efl-cohort.md) — related
 - [ChatGPT-assisted students outperformed control students on content, organization, vocabulary, and mechanics, but the language use difference was insignificant](chatgpt-component-gains-ancova-content-organization-vocabulary-mechanics.md) — related
+- [Before the intervention, the control and experimental groups showed no significant difference in overall writing performance.](pretest-equivalence-whatsapp-writing-groups.md) — possibly the same claim (merge candidate)

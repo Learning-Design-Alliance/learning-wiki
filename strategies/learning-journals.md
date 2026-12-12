@@ -93,6 +93,7 @@ Learning journals work because writing forces elaboration and externalization: t
 - [Lab guides with metacognitive scaffolding prompting paired reflection on experimental results](lab-guides-metacognitive-scaffolding-reflection.md)
 - [Report to Future Researchers: a cross-semester reflection assignment that feeds prior cohorts' advice into course onboarding](report-to-future-researchers-strategy.md)
 - [Nursing educators implementing STEM-concept education should use concept mapping, case-based multidisciplinary sessions, dynamic group sessions and reflective writing, and examine effects over a longer period](nursing-stem-educators-concept-mapping-strategy.md)
+- [Weekly self-assessment, reflection and SKS-model feedback cycle within an e-portfolio](weekly-sks-reflection-feedback-cycle-eportfolio.md)
 
 ## Examples
 - **Clinical/nursing education**: reflective practice journals are standard in nursing and medical placement programs, typically structured by Gibbs' (1988) reflective cycle, with preceptor responses each week.

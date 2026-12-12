@@ -48,3 +48,4 @@ Mann Whitney U test on Reading Motivation Scale post-tests compared the test gro
 - [Self-regulation based strategic reading education produces significantly higher reading comprehension post-test scores than the current program in 5th grade students](srl-reading-education-improves-comprehension.md) — related
 - [Self-regulation based reading education significantly increases 5th graders' use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related
 - [Self-regulation based reading education significantly improves 5th graders' motivation and learning strategies (self-regulation skills) relative to the current program](srl-reading-education-improves-self-regulation-skills.md) — related
+- [A teacher-led SRL and reading intervention did not increase 5th and 6th graders' reported SRL activities at post-test or follow-up](teacher-led-srl-reading-intervention-no-reported-srl-gain.md) — related

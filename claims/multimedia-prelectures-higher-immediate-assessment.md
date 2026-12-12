@@ -48,3 +48,4 @@ OLS regression (Model 1, n = 82) on the immediate post-assessment of 48 multiple
 - [The video-group advantage grew to almost 8 points on a retention assessment taken two weeks later](multimedia-prelectures-higher-retention-two-weeks.md) — related
 - [The benefit of multimedia pre-lectures depends on cognitive level of the question, largest for understanding (Level-2) and analyzing (Level-4)](prelecture-benefit-depends-cognitive-level.md) — a narrower finding that bears on this claim
 - [Video-group students self-reported better understanding of the material than textbook-group students (44% vs 36% felt they understood well or very well)](video-group-higher-self-reported-understanding.md) — related
+- [Video lecture-based pre-class preview was more effective than textbook-based preview for residents' pre-class quiz performance](video-preview-outperformed-textbook-preclass-scores.md) — related

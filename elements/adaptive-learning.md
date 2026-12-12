@@ -18,7 +18,7 @@ sources:
 # Adaptive Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 43 claims (27 for, 13 mixed, 3 against) · 42 studies (14 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 5 of 42 report an effect size · 42 claims rest on one study
+> **Evidence** · 44 claims (28 for, 13 mixed, 3 against) · 43 studies (15 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 5 of 43 report an effect size · 43 claims rest on one study
 
 ## Description
 Adaptive learning tailors content, pacing, support, or task sequence in response to evidence about a learner's current performance, needs, or prior knowledge.
@@ -96,6 +96,7 @@ Adaptive learning tailors content, pacing, support, or task sequence in response
 - [Adaptive LLM-guided problem sequencing improves unassisted final exam performance by 0.156 SD relative to a fixed easy-to-hard sequence](../claims/adaptive-problem-sequencing-exam-gain-0-15sd.md) [+W] — attached 2026-11-21 from Angel Tsai-Hsuan Chung et al. (2026), which proposed "GenAI tutoring platform integrating guarded chatbot, RAG problem generation, and adaptive sequencing"; tests this page's relationship.
 - [In a controlled classroom study, StuEDM significantly improves posttest performance and normalized learning gain over an Expert baseline and pretest-adjusted posttest score over StuCQL, while overriding students' decisions less than half as often](../claims/stuedm-classroom-outperforms-expert-and-stucql.md) [+M] — attached 2026-11-21 from Md Mirajul Islam (2026), which proposed "StuEDM: an agency-preserving EDM-induced pedagogical policy that intervenes only on disagreement"; tests this page's relationship.
 - [Overall knowledge scores of operating room nurses rose significantly after needs-based leveled web-application e-learning](../claims/webapp-elearning-knowledge-gain-or-nurses.md) [+W] — attached 2026-12-11 from R. Khorammakan et al. (2024), which proposed "Web application for leveled, personalized continuous training of operating room nurses".
+- [GAI-driven personalized teaching paths raise basic animation knowledge test scores relative to traditional uniform teaching](../claims/gai-paths-basic-knowledge-test-gain.md) [+M] — attached 2026-12-11 from Xu Yao et al. (2025), which proposed "GAI-powered interactive learning platform for animation teaching"; tests this page's relationship.
 
 ## The evidence by question
 - *Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* [Intelligent tutoring systems improve achievement over non-individualised instruction](../claims/adaptive-learning-improves-outcomes.md) [+S]

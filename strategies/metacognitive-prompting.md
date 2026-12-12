@@ -67,6 +67,7 @@ Metacognitive prompting works by making self-regulatory processes explicit at th
 - [Include interactive elements in metacognitive prompts that require young learners to respond](interactive-elements-in-metacognitive-prompts.md)
 - [Use PCA facilitation messages that prompt reflection on task goals, metacognition, and motivation during collaborative explanation tasks](pca-facilitation-prompt-types.md)
 - [Embed instructional and relevance prompts at multiple time points across the self-regulated learning process (instruction, reading, writing)](embed-prompts-three-srl-phases.md)
+- [Allow sufficient time when students monitor their learning during complex tasks](allow-sufficient-time-self-monitoring-tasks.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md)** (Palincsar & Brown) — students take turns prompting each other to summarize, question, clarify, and predict while reading; the prompts are the intervention.

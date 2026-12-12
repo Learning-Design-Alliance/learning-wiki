@@ -95,3 +95,7 @@ Controlled intervention study in inner-city kindergarten classrooms with 84 trea
 - [Intervention children showed large fall-to-spring gains in emergent writing, alphabet knowledge, and phonological awareness, assessed in the intervention group only](intervention-only-gains-emergent-writing-alphabet-phonological.md) — related
 - [Attendance at classroom phonics lessons did not significantly predict letter-name knowledge gains](attendance-no-predict-letter-name-gains.md) — related
 - [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related
+- [Invented spelling instruction also improves kindergarteners' conventional spelling](invented-spelling-intervention-improves-conventional-spelling.md) — related
+- [Invented spelling instruction significantly improves kindergarteners' invented spelling performance](invented-spelling-intervention-improves-invented-spelling.md) — related
+- [Invented spelling intervention shows no advantage over phonemic awareness instruction on kindergarten foundational reading skills](invented-spelling-intervention-no-foundational-reading-gain.md) — related
+- [Invented spelling intervention increases kindergarten writing motivation on a behavioral challenge task](invented-spelling-intervention-writing-motivation.md) — related

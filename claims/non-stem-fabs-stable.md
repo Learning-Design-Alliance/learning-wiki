@@ -51,3 +51,4 @@ The conditional growth model showed social sciences FABs were stable (M = 1.97 t
 - [Mathematics‐intensive preservice teachers start with the highest FABs, comparable to physical education, and show the steepest decline (d = −.35)](math-intensive-highest-fab-steepest-decline.md) — related
 - [FABs in physical education are the only group to increase over time (B = .33, d = .29)](pe-fabs-increase-over-time.md) — related
 - [Initial FAB levels differ sharply across subject groups, with social sciences lowest and mathematics‐intensive and PE highest](initial-fab-levels-differ-by-subject-group.md) — related
+- [IBL research and practice are heavily concentrated in STEM fields (90% relevance), rarely extending to language arts, social studies, or civic education](ibl-stem-overemphasis-nonstem-gap.md) — related

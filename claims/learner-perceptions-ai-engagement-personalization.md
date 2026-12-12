@@ -62,3 +62,4 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 - [Interviewed learners reported flow signs of enjoyment, engagement, reduced self-consciousness, and intense concentration after the EI intervention](interview-flow-signs-enjoyment-engagement-concentration.md) — related
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
 - [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related
+- [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — possibly the same claim (merge candidate)

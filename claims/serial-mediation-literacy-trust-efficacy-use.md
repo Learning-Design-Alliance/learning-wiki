@@ -84,3 +84,4 @@ Same SEM, mediation analysis section: total indirect effect "0.28, 95% CI (0.21,
 - [Digital informal learning partially mediates the relationship between digital competence and academic performance](dil-partial-mediator-competence-performance.md) — related
 - [In the article's running example, treatment improves behavior partly through effortful control, yielding partial mediation](partial-mediation-effortful-control-example.md) — related
 - [Learning environment perceptions and intrinsic motivation serially mediated the relationship between grading system and academic performance, while neither mediated it alone](serial-mediation-perceptions-then-motivation-grading-performance.md) — related
+- [Perceived usefulness partially mediated the relationship between AI literacy and behavioral intention toward AI](perceived-usefulness-partially-mediates-literacy-intention.md) — related

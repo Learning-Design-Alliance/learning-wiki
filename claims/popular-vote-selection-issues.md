@@ -47,3 +47,4 @@ Instructor observation comparing two course iterations. The authors list three i
 ## Related Claims
 - [The evidence type produced by formative assessment prompts shapes what can be diagnosed: closed-ended prompts reveal pervasiveness of ideas, while open-ended prompts reveal diversity of student thinking](prompt-evidence-type-shapes-diagnosis.md) — related
 - [Course feedback was consistently positive, and instructors made small iterative adjustments in response to each cohort's feedback](srss-course-feedback-iterative-adjustment.md) — related
+- [In iteration 2, when students adjusted their inquiry output after formative peer assessment, the quality of all output types improved significantly, most substantially for research conclusions](peer-assessment-adjustments-improve-inquiry-output-quality.md) — related

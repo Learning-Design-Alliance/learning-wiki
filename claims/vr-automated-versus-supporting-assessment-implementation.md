@@ -47,3 +47,4 @@ Review synthesis of implementation modes across the 26 included studies. The rev
 ## Related Claims
 - [Immersive VR assessments of nursing and medical students are concentrated in settings that are difficult to replicate, especially emergencies](vr-assessments-concentrated-in-difficult-to-replicate-emergency-settings.md) — related
 - [Automated VR assessment could reduce examiner workload and increase objectivity in OSCE-style practical exams](automated-vr-assessment-reduces-examiner-workload-increases-objectivity.md) — related
+- [VR implementation in university physical education reduced security incidents by 65% and increased independence in practice by more than 20%](vr-reduced-security-incidents-increased-independence.md) — related

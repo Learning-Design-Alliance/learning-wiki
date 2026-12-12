@@ -77,3 +77,4 @@ Survey of 114 dietitians; Table 3 lists barriers including "Lack of knowledge/tr
 - [Excessive paperwork, low prioritization of eye care, and time constraints are the most frequently cited barriers to ICU eye care](icu-eye-care-barriers-paperwork-prioritization.md) — related
 - [Most Canadian dietitians surveyed identified as non-users of the GI concept, citing complexity, lack of education resources, and not knowing how to use it](canadian-rds-gi-users-barriers-survey.md) — related
 - [Faculty most commonly cite time cost and the belief that students need content first as reasons for not teaching process skills](content-coverage-barrier-to-skills-teaching.md) — related
+- [Teacher training (85% relevance) and technology integration (80%) are the leading supports for IBL, while time constraints (75%) and limited resources (70%) are significant barriers](ibl-supporting-factors-barriers-relevance.md) — related

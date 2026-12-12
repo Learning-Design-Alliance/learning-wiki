@@ -52,3 +52,4 @@ Independent Sample t-test on post-test grammatical errors: control (n=21, M=5.19
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related
 - Error correction feedback significantly improves collocation competence of EFL learners at intermediate and advanced levels but not at the elementary level — related
 - [The S&I Corpus 2025 is the first public corpus to provide audio with grammatical error corrections for spoken GEC research](first-audio-gec-corpus-si-2025.md) — related
+- [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](chatgpt-dual-feedback-error-correction-idea-inspiration.md) — related

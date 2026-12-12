@@ -53,3 +53,4 @@ Full-perspective multilevel SEM (167 teachers, 2,785 students); class-level resu
 - [Teachers' self-efficacy for SRL promotion, but not their attainment value, is positively related to their self-reported SRL promotion when both are modelled simultaneously](teacher-self-efficacy-predicts-srl-promotion.md) — related
 - [Perceived teacher scaffolding is associated with more surface- and deep-level strategy use during the performance phase of SRL](teacher-scaffolding-strategy-use-performance-phase.md) — related
 - [Including student-reported SRL promotion is critical for finding indirect teacher-to-student motivation links: teacher-report-only models show none, student-report-only models show significant indirect effects](student-reports-crucial-for-indirect-links.md) — related
+- [Teacher-perceived student motivation (child responsiveness) significantly predicted post-test reported SRL activities](teacher-perceived-student-motivation-predicts-posttest-srl.md) — related

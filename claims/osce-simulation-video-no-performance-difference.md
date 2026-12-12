@@ -50,3 +50,4 @@ Intergroup comparison of final OSCE scores (intervention 11.96 SD 2.82 vs contro
 - [An end-of-life simulation SDM-attitude cultivation program did not significantly improve nurses' examiner-rated SDM attitudes on a two-month-post-intervention OSCE](sdma-simulation-program-null-osce-nurses.md) — related
 - [On post hoc item-level analysis at 6 months, the VR group outperformed the control group on three OSCE B ventilation steps, while video versus control differences were not significant](ehbb-post-hoc-osce-b-item-differences-vr-control.md) — related
 - [Simulation training across medical and surgical scenarios yields significantly higher OSCE scores than didactic lectures across two year groups](simulation-higher-osce-scores-zhang.md) — reports the opposite
+- [Total training satisfaction did not differ between the two formats, though 3 satisfaction items differed after the intervention](satisfaction-total-similar-item-differences-tccc-sg.md) — related

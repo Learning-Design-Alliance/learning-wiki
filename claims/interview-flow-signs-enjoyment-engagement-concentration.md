@@ -48,3 +48,4 @@ Qualitative grounded-theory analysis (open, axial, selective coding) of semi-str
 - [The EI intervention significantly improved EFL learners' perceived flow in online education relative to ordinary instruction](ei-intervention-improves-perceived-flow-online.md) — related
 - [EFL learners perceive AI-mediated instruction as engaging, personalized, anxiety-reducing, and empowering for autonomous learning](learner-perceptions-ai-engagement-personalization.md) — related
 - [Qualitative interviews identified six themes contextualizing the quantitative patterns, including self-efficacy repair, reduced evaluative threat, and residual planning difficulty.](qualitative-themes-personalized-vocabulary-learning.md) — related
+- [EFL students perceive PBL as enhancing engagement through four themes: interest and enjoyment, focused concentration and effort, cognitive strategy use, and proactive contribution](pbl-four-qualitative-engagement-themes.md) — related

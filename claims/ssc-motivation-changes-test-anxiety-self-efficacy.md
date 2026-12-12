@@ -79,3 +79,4 @@ Same pre-post MSLQ motivation analysis: three of six subscales changed significa
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
 - [Both feedback types increased self-efficacy, test anxiety and cognitive/metacognitive strategy scores; extrinsic motivation rose only in the VDO-feedback group](feedback-improves-motivation-and-learning-strategies.md) — related
 - [Lecture-based instruction significantly decreased medical students' subjective task values on every subscale](lecture-decreased-subjective-task-values.md) — related
+- [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) — related

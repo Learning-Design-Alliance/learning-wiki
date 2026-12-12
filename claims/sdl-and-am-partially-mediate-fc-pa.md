@@ -54,3 +54,4 @@ Structural equation modeling with bias-corrected bootstrap (5,000 resamples) tes
 - [The flipped classroom significantly increased autonomous learning motivation, the largest motivation-factor gain](flipped-classroom-raises-autonomous-learning-motivation.md) — related
 - [The D-Casting module test score completely mediates the effect of instructing method on physical cast scores](d-casting-test-score-completes-mediation-skill-transfer.md) — related
 - [Support-seeking partially mediates the relationship between resilience resources and university adjustment](support-seeking-partially-mediates-adjustment.md) — related
+- [Condition had a significant direct effect on learning performance, with no significant indirect effect through autonomous motivation or self-efficacy](no-mediation-autonomous-motivation-self-efficacy-learning-gain.md) — related

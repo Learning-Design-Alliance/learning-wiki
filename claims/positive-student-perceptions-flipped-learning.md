@@ -92,3 +92,4 @@ Same questionnaire's lower-agreement items: adequate time to view videos (Q2, 78
 - [Sixth-grade students expressed positive attitudes towards the flipped classroom's effect on their science performance, with maximum agreement that it made learning easier and more motivating](grade6-students-positive-attitudes-flipped-classroom.md) — related
 - [Most experimental-group students accepted and preferred the flipped classroom teaching mode in the theoretical part of the practical course](flipped-classroom-acceptance-clinical-biochemistry.md) — related
 - [Online flipped classroom students reported the approach did not motivate students to do their best or provide adequate feedback, compared to traditional delivery students](ofc-lower-staff-motivation-feedback-satisfaction.md) — reports the opposite
+- [Instructors preferred the flipped classroom to the traditional classroom and agreed to continue using it](instructors-preferred-fc-and-supported-continuation.md) — related

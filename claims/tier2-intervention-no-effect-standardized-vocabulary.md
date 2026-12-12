@@ -54,3 +54,5 @@ Multilevel analysis of spring PPVT scores in the efficacy and replication studie
 - [Tier-2 intervention improved listening comprehension of passages containing taught vocabulary, but the effect was not significant for students with initial PPVT scores more than 7 points below the mean](tier2-intervention-listening-comprehension-moderated-by-initial-vocabulary.md) — related
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](no-distal-language-effects-ppvt-celf.md) — related
 - [VIP shows no statistically significant or substantively important impacts on PPVT-R and Morphology outcomes for English language learners](vip-null-ppvt-morphology-impacts.md) — related
+- [The intervention showed no significant effect on the canonical PPVT form B general vocabulary measure](ppvt-b-null-vocabulary-effect.md) — possibly the same claim (merge candidate)
+- [The intervention significantly improved children's receptive vocabulary on a context-sensitive test, with effects persisting six months after the intervention](ppvt-c-vocabulary-gains-persistent-follow-up.md) — related

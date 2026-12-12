@@ -53,3 +53,4 @@ In the randomized trial, all 36 students received the same lecture and video ins
 - [Final theoretical examination scores did not differ significantly between the FC-TCLEBL and LBC groups](fc-tclebl-no-theoretical-exam-difference.md) — related
 - [Theoretical knowledge exam scores did not differ significantly between refined Peyton and traditional teaching groups one month after training](refined-peyton-no-theoretical-knowledge-difference.md) — related
 - [Undergraduate medical students taught acute coronary syndrome with combined PBL, MDT, and flipped classroom methods scored higher on a theoretical exam than students taught by traditional didactic lectures](pbl-mdt-flipped-higher-theoretical-exam-scores-acs.md) — reports the opposite
+- [Theoretical examination scores did not differ significantly between the segmented and traditional teaching groups, before or after training](segmented-teaching-no-theoretical-score-difference.md) — related

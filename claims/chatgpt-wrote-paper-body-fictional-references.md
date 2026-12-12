@@ -56,3 +56,4 @@ Authors' disclosure in the discussion section describing their demonstration of 
 - [GPT-3 can generate a plausible student essay from a short prompt, including a heading and citation, on its first attempt](gpt3-generates-plausible-student-essay.md) — related
 - [Confabulation risk is highest for AI tutoring and lowest for AI-as-student use](confabulation-risk-varies-by-ai-use-case.md) — related
 - [GPT-4 can produce non-hallucinated academic sources when appropriately prompted for literature reviews.](gpt4-non-hallucinated-sources-literature-review.md) — reports the opposite
+- [GenAI-provided scholarly references were largely inaccurate in an author demonstration](genai-reference-hallucination-demonstration.md) — related

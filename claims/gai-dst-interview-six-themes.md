@@ -88,3 +88,6 @@ Qualitative thematic analysis of 30-minute semi-structured interviews with 10 ra
 - [The authors report the platform reduces manual data recording and improves experiment quality, engagement and cost-effectiveness](platform-reduces-manual-recording-improves-engagement.md) — related
 - [Students perceive metacognitive questioning as fostering collaboration and deepened understanding in the biology course](student-perceptions-collaboration-understanding-themes.md) — related
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
+- [Animation teaching in a GAI environment shows a 21.4% learning-efficiency improvement over traditional methods](gai-animation-efficiency-gain.md) — related
+- [Reflective journals show experimental-group students integrated AI routinely into study habits and used it as a metacognitive scaffold](reflective-journals-ai-routine-metacognitive-scaffold.md) — related
+- [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — a narrower finding that bears on this claim

@@ -72,3 +72,4 @@ Same contingency-table procedure for academically unprepared students (GPE equal
 - [Asking introductory physics students to indicate their gender before taking the CSEM does not change their pre-test or post-test performance](gender-inquiry-no-csem-performance-effect.md) — related
 - [Because males and females largely attend the same schools, the HSWCU-style results provide strong evidence that preparation in the ordinary sense does not account for male/female differences in precollege and college physics exams](preparation-not-ordinary-sense-accounts-male-female-gaps.md) — related
 - [Among academically able students with equal science potential, females are more likely than males to abandon science at every decision stage](females-abandon-science-despite-equal-achievement.md) — related
+- [Early physics instruction prepared male and female students equally for future conceptual learning](early-physics-prepares-male-female-equally.md) — related

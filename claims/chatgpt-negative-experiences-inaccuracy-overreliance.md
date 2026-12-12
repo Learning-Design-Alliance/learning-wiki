@@ -159,3 +159,5 @@ Participants also reported "the lack of emotional connection and dependence on t
 - [GenAI writing support shows mixed evidence: drafting time falls but accuracy and independent skill development are threatened](genai-writing-support-mixed-evidence.md) — related
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related
 - [Pedagogical challenges of AI in science education include limited subject-matter comprehension, contextual adaptability, model variability, and ethical risks such as data fabrication](ai-science-education-pedagogical-challenges.md) — related
+- [Students raised concerns about over-reliance on AI, technical and networking issues, and unreliable AI-generated content](ai-writing-concerns-overreliance-technical-unreliable.md) — possibly the same claim (merge candidate)
+- [PL students expressed ethical concerns about GenAI and awareness of its limitations in complex tasks, accuracy, and context](pl-students-ethical-concerns-genai-limitations.md) — related

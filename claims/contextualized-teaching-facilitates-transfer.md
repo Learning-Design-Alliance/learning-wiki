@@ -190,3 +190,4 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Simulated case studies of NMC2025 use report qualitative learning outcomes in domain content, process skills, and exposure to research knowledge](nmc2025-case-studies-qualitative-outcomes.md) — related
 - [Group work on a shared clinical scenario led students to integrate social-history elements into personalized weight-loss program recommendations](group-scenario-personalized-recommendations.md) — a narrower finding that bears on this claim
 - [Both groups rated the topic as highly meaningful in real life (situational interest-value), with no significant difference between simulation and control conditions](si-value-high-both-groups-no-difference.md) — related
+- [Students overwhelmingly valued industry integration, with 92% valuing authentic workforce insights and behavioral strengths rated highest (95%)](students-positive-perceptions-industry-integration.md) — related

@@ -1,0 +1,49 @@
+---
+type: design
+id: ebbinghaus-illusion-golf-putting-protocol-dcd
+title: Ebbinghaus visual illusion golf-putting practice protocol with ball-color choice for children at risk for DCD
+description: "A golf-putting practice setup implementing the Ebbinghaus illusion to manipulate perceived target size: the target hole is surrounded by circles so it is perceived as larger (big illusion) or smaller (small illusion)."
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-11
+sources:
+  - id: shahbaz-2024
+    resource: "https://doi.org/10.1038/s41598-024-63387-z"
+    title: "Shahbaz, R., Saemi, E., Doustan, M., Hogg, J. A. & Diekfuss, J. A. (2024). The effect of a visual illusion and self-controlled practice on motor learning in children at risk for developmental coordination disorder. Scientific Reports 14:12414. https://doi.org/10.1038/s41598-024-63387-z"
+    author: "Shahbaz, R., Saemi, E., Doustan, M., Hogg, J. A. & Diekfuss, J. A"
+---
+
+# Ebbinghaus visual illusion golf-putting practice protocol with ball-color choice for children at risk for DCD
+
+> **Design** · [All designs](index.md)
+> **Evidence** · no claims cited
+
+## Description
+A golf-putting practice setup implementing the Ebbinghaus illusion to manipulate perceived target size: the target hole is surrounded by circles so it is perceived as larger (big illusion) or smaller (small illusion). The article specifies that "The target hole was surrounded by 11 small circles 3.8 cm in diameter and 5 large circles 28 cm in diameter", and self-controlled groups additionally chose a ball color (blue, yellow, or red) each trial while yoked groups copied their partner's colors.
+
+## Design Implications
+
+### Context
+#### Requirements
+- An indoor artificial-turf green with a 10.4 cm target hole placed 200 cm from the starting point, circles arranged around the hole to create the illusion, and scoring of radial error in centimeters.
+#### Constraints
+- The illusion was present only during practice; the retention and transfer tests were conducted without circles, similar to the pretest.
+
+### Target Learners
+- children aged 7–10 at risk for developmental coordination disorder
+
+### Learning Goals
+- golf-putting accuracy and motor skill retention
+
+### Claims
+- 
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- Shahbaz, R., Saemi, E., Doustan, M., Hogg, J. A. & Diekfuss, J. A. (2024). The effect of a visual illusion and self-controlled practice on motor learning in children at risk for developmental coordination disorder. Scientific Reports 14:12414. https://doi.org/10.1038/s41598-024-63387-z

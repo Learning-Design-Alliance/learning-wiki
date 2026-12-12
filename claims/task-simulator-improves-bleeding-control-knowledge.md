@@ -64,3 +64,4 @@ One-group quasi-experimental before-after study of 103 final-year nursing studen
 - [Post-training knowledge scores rose significantly above pre-training scores after the one-day RDT course](rdt-post-training-knowledge-score-increase.md) — related
 - [Life-threatening bleeding knowledge (SBEAT) scores improved significantly after the webinar, from 2.09 to 2.55](vip-training-sbeat-score-improvement.md) — related
 - [Educators' self-rated confidence in simulation, scenario teaching, and peer teaching and support rose from pre-test to post-test after the workshop, in one uncontrolled pre-post study](workshop-increased-confidence-participatory-pedagogies.md) — related
+- [Both training formats significantly improved TCCC knowledge test scores from pre- to post-intervention](tccc-knowledge-gains-both-formats.md) — related

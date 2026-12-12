@@ -53,3 +53,4 @@ ANCOVA of the one-year experiment comparing the combined Eduball groups against 
 - [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related
 - [Object control skills worsened in the non-Eduball control group while remaining stable in the Eduball group](object-control-worsened-non-eduball-group.md) — related
 - [Exercise training yields a large pooled effect on locomotor skills compared with free play or PE curriculum in preschool children](exercise-training-locomotor-large-effect.md) — related
+- [Video feedback supported students' motor skill progress, and exergame use produced notable improvements in locomotor skills in physical education](video-feedback-exergames-motor-skills.md) — related

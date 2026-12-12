@@ -50,3 +50,5 @@ Pairwise category comparisons within the instructional strategies domain from th
 - [Treatment teachers more often evaluated student understanding via leveled questions, while control teachers more often monitored student performance](treatment-leveled-questions-vs-control-monitoring.md) — related
 - [Treatment teachers provided more opportunities for student pairs to collaborate than control teachers](treatment-more-student-pair-collaboration.md) — related
 - [In an RCT, VPD+VMC treatment teachers differed significantly from control teachers in observed time allocation across five of six POP observation domains](vpd-vmc-rct-time-allocation-differences.md) — a broader claim this one bears on
+- [The professional learning program showed no significant effect on ESL teachers' reported role as a collaborator with classroom teachers](no-pl-effect-esl-collaborative-role.md) — related
+- [A yearlong professional learning program increased ESL teachers' observed use of evidence-based instructional strategies for multilingual learners](pl-program-raises-esl-evidence-based-instructional-strategies.md) — a broader claim this one bears on

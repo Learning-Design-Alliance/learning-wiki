@@ -68,3 +68,4 @@ The essay reports, citing Barrett and Pack (2023), that for outlining "students 
 - [Ethical acceptability of GenAI use varied with disciplinary norms: assistance was more acceptable for supporting or procedural tasks than for core intellectual tasks](disciplinary-norms-shape-genai-acceptability.md) — a broader claim this one bears on
 - [Students express profound confusion about whether GenAI-assisted coursework is original work and whether they can claim authorship](student-confusion-genai-originality-authorship.md) — related
 - [PGR students rejected GenAI generation of research ideas, original arguments, or whole papers as violating authorship norms, while accepting surface-level support](genai-authorship-boundary-rejected-substitution.md) — related
+- [University students predominantly use AI for academic writing tasks such as idea generation, text structuring, and revision](ai-writing-tasks-idea-generation-structuring-revision.md) — related

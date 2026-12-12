@@ -56,3 +56,4 @@ The path model fitted to Rasch-calibrated measures of 293 learners explained "62
 - [Performance expectancy significantly predicts both behavioral intention and actual use of MALL.](performance-expectancy-predicts-intention-and-use.md) — related
 - [The modified UTAUT-2 model with computer literacy explains 68% of variance in intention to use eLearning-based CPD](model-explains-68-percent-variance-intention.md) — related
 - [Extending UTAUT with attitude does not enhance explanatory power: all three extended models underperformed the original UTAUT model](attitude-extension-no-explanatory-gain.md) — related
+- [Attitudes toward the AI system strongly predicted behavioral engagement and the mediated pathways explained writing-score variance](attitude-predicts-ai-engagement-token-usage.md) — related

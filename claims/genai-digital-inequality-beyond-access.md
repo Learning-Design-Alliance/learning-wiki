@@ -73,3 +73,4 @@ The article argues from its literature synthesis, citing established digital-ine
 - [Researchers are divided between those who can and cannot access frontier AI models, raising equity concerns](frontier-ai-access-divide.md) — a narrower finding that bears on this claim
 - [An AI equity gap extends beyond device access, with over half of institutions not granting students institutional GenAI access](ai-equity-gap-institutional-access.md) — a narrower finding that bears on this claim
 - [The literature converges on key competencies in sustainability despite apparent terminological disagreement](convergence-on-key-competencies-sustainability.md) — related
+- [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related

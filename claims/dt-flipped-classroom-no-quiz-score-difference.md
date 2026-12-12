@@ -48,3 +48,4 @@ Classroom quiz comparison of the experimental group (n=150) and control group (n
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — related
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — possibly the same claim (merge candidate)
+- [Questionnaire, workshop and test-project scores differed statistically (p < 0.001) between the design thinking and traditional learning groups](dt-tl-questionnaire-workshop-project-differences.md) — related

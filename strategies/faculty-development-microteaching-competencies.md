@@ -49,6 +49,7 @@ The review concludes that structured teaching, learner engagement, reflection, f
 - [Reduce clinical group sizes and strengthen mentoring and feedback structures](reduce-group-sizes-strengthen-mentoring.md)
 - [Advance PMSC training through explicit competency definitions, structured workplace-based learning, competency-oriented assessment, national training modules, and faculty development.](strategy-advance-pmsc-cbme-framework.md)
 - [Structure faculty development programs around the eight competencies to improve outcomes and resource efficiency](competency-based-faculty-development-programs.md)
+- [Implement microteaching in teacher education and training to empower inexperienced teachers](implement-microteaching-teacher-education-strategy.md)
 
 ## Examples
 -
