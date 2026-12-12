@@ -77,3 +77,4 @@ The phi correlation matrix among the seven binary labels (Figure 3a) shows gener
 - [Empirical studies across diverse learner populations show that people's epistemic aims, ideals, and processes are tailored to the information sources and tasks they engage in](epistemic-thinking-contextualized-tasks-sources.md) — related
 - [Goal profiles differ between effective and ineffective CL teams: mastery and social responsibility goals prevail in effective teams, entertainment, certificate and work avoidance goals in ineffective teams](cl-goal-profiles-effective-ineffective-teams.md) — related
 - [Students' epistemic aims can diverge from their other epistemic beliefs, shaping how they approach learning tasks](epistemic-aims-diverge-from-beliefs.md) — related
+- [Task-oriented students value and use deeper processing study strategies more than ego-oriented students](task-orientation-deep-processing-strategies-lepper-1988.md) — related

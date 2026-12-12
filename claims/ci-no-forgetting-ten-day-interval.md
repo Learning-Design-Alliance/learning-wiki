@@ -53,3 +53,4 @@ Retention ANOVA in the same 72-subject motor-task experiment found no significan
 - [Losses after long breaks in naturalistic practice are rapidly offset by very little practice: a single gameplay can restore prior performance levels even after delays of hundreds of days](rapid-relearning-single-gameplay.md) — related
 - [Participants forgot more over a 7-day retention interval than a 1-day interval, and performed worse during practice with wider spacing](retention-interval-and-practice-spacing-costs.md) — reports the opposite
 - [Retention interval moderates the testing effect: effects are larger after a day or more than at shorter intervals, where individual studies vary from reliable to null or reversed](retention-interval-moderates-testing-effect.md) — related
+- [Extending the long-delay retention interval from 16 to 36 min had virtually no effect on spontaneous recovery or on forgetting](retention-interval-16-to-36-min-no-effect.md) — related

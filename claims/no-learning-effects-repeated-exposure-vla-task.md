@@ -51,3 +51,4 @@ Preliminary mixed linear model with phase as fixed effect and participant as ran
 - [Participants respond increasingly faster to stimuli presented more often during the incidental letter-search task](faster-rt-more-exposures.md) — reports the opposite
 - [ANS acuity (w) did not significantly improve within children over the six-month period in the session-level analysis, though a hierarchical linear model detected a linear increase in percent correct](no-significant-w-improvement-over-six-months.md) — related
 - [Main effect of time was significant while main effect of condition was not in the linear mixed model](time-main-effect-significant-condition-not-online-chemistry.md) — related
+- [Condition and administration showed a significant interaction in number correct across the three administrations](condition-administration-interaction-math-problems.md) — related

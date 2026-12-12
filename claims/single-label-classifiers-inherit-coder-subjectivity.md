@@ -47,3 +47,4 @@ Theoretical argument in the article's background and motivation, not a tested re
 
 ## Related Claims
 - [Multi-label classifiers predicted MOOC messages as one label or two adjacent cognitive presence phases only, while expert coders produced non-adjacent and three-phase labels on almost 4% of messages](multi-label-predictions-adjacent-phases-only.md) — related
+- [A classifier built on noisy B-score labels separates students predicted to benefit from learner control (median B 0.66) from those predicted to be hurt by it (median B 1.23)](classifier-separates-learner-control-beneficiaries.md) — related

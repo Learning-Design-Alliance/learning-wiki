@@ -47,3 +47,4 @@ Groups were taught all the motor units as for part learning but given no connect
 ## Related Claims
 - [The motor habit for a maze section shows practically no disintegration over the intervals between part-learning trials](negligible-motor-disintegration-over-interval.md) — related
 - [Maze units retain near-complete control when run in changed combinations, so contiguity of functioning does not cause the waste](unit-control-under-changed-combinations.md) — related
+- [EPAM explains a wide range of verbal learning phenomena with a single theory](epam-single-theory-verbal-learning-phenomena.md) — related

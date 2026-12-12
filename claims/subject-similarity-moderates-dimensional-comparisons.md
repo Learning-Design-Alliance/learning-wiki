@@ -94,3 +94,4 @@ Meta-analysis by Möller et al. (2020) of which subject combinations produce con
 - [Dimensional comparison effects include a decrease in the weaker domain, distinguishing them from compensatory self-enhancement](dimensional-comparison-not-compensatory-self-enhancement.md) — related
 - [No dimensional contrast effects appear between math and writing achievement and self-concepts in grades 1 to 3](no-math-writing-contrast-effects.md) — related
 - [A GI/E-model-like pattern holds for intrinsic value in third graders: positive within-domain and negative cross-domain achievement–intrinsic value relations](gie-pattern-intrinsic-value-third-grade.md) — related
+- [Classic I/E model replicated: matching achievement-self-concept paths substantially positive and far cross-paths negative (Study 1)](ie-matching-positive-far-negative-study1.md) — related

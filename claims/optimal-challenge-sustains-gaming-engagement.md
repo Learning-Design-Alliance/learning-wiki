@@ -68,3 +68,4 @@ Interview finding from the 25-player subset: participants perceived difficulty a
 - [Registered game-play data showed goal accomplishment was more likely when players were motivated and less likely when they lacked time or experienced location as a barrier](balance-it-goal-accomplishment-predictors.md) — related
 - [When an app level became too challenging, kindergarten children abandoned the app or used trial and error to advance, with weaker children doing so more often](overly-challenging-apps-trigger-abandonment-or-trial-and-error.md) — related
 - [When given choice, kindergarten children were drawn to creative and entertaining apps rather than more pedagogically accurate apps](children-prefer-creative-entertaining-apps.md) — related
+- [Offering incidental choice increased children's willingness to give up free time to keep playing the game](cordova-lepper-1996-choice-willingness-free-time.md) — related

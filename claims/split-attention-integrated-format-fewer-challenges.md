@@ -52,3 +52,4 @@ Split-attention detector activity within the pilot study: one group received an 
 - [For circle geometry problems, guidance in the form of subgoals or worked examples increased cognitive load during problem processing (Experiments 1-3)](guidance-subgoals-worked-examples-increase-cognitive-load-geometry.md) — related
 - [The worked example effect failed to replicate for geometry and kinematics problems, and was reinstated when worked examples were restructured to reduce split attention](worked-example-effect-split-attention-replication-history.md) — related
 - [When guidance was presented in a unitary (integrated) format, worked examples were superior to conventional problems (Experiments 4 and 5)](unitary-format-worked-examples-superior-conventional-problems.md) — related
+- [An integrated format facilitated understanding more than a split-source format in Experiment 1](integrated-format-beats-split-source-exp1.md) — related

@@ -86,3 +86,6 @@ Comparison of relation-probability patterns across tasks (Tables 6 and 7): "the 
 - [Chunk size is larger for more skilled players and the number of chunks is within the memory span, but the number of chunks is not invariant over skill levels](chunk-size-larger-for-skilled-players-chunk-count-not-invariant.md) — related
 - [Within-glance piece pairs show structured chess relations while between-glance pairs are near chance, similarly across skill levels](chess-relation-structure-within-glance-chunks.md) — related
 - [Chess masters' advantage lies in rapidly encoding board structure and chunks, not in superior general memory or deeper search](chess-masters-encode-chunks-not-deeper-search.md) — related
+- [Better chess players recall both larger and more chunks, disconfirming the hypothesis of an equal memory span across skill levels](chess-experts-larger-and-more-chunks.md) — a broader claim this one bears on
+- [Pauses in the Memory task and glances in the Perception task converge on the same underlying perceptual structures](memory-perception-task-convergence-chunks.md) — related
+- [Chunks defined by the 2-second criterion tend to remain intact on subsequent recall trials](chess-chunks-stable-across-trials.md) — related

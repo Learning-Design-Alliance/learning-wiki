@@ -74,3 +74,4 @@ Narrative review attributing this to Agarwal et al. (2021): a meta-analytic revi
 - [Retention interval moderates the testing effect: effects are larger after a day or more than at shorter intervals, where individual studies vary from reliable to null or reversed](retention-interval-moderates-testing-effect.md) — related
 - [After training, d.tech teachers adopted low-stakes practice tests and spaced, interleaved practice in their classrooms](dtech-teachers-adopt-retrieval-interleaving.md) — a narrower finding that bears on this claim
 - [Students perceive that CBL helped retention and retrieval of information (item mean 4.3/5)](cbl-perceived-retention-retrieval-gain.md) — a narrower finding that bears on this claim
+- [Answering a strategy question after an example led students to remember a larger percentage of the example's propositions](strategy-questions-increase-example-recall.md) — related

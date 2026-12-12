@@ -107,3 +107,4 @@ This is sometimes called the "completion effect" in cognitive load literature. H
 - [Self-selected scaffolding customization yields higher effects than fixed time interval and performance-adapted customization](self-selected-customization-highest-effect.md) — related
 - [Scaffolds such as prompts, thinking aloud, checklists, and expert models helped students learn difficult tasks](rosenshine-scaffolds-difficult-tasks.md) — a narrower finding that bears on this claim
 - [Systematically fading teacher DRC feedback maintained improved behavior for two students, with coordinator removal successful for one](cico-fading-maintains-behavior-gains.md) — a narrower finding that bears on this claim
+- [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-delayed-transfer-advantage.md) — related

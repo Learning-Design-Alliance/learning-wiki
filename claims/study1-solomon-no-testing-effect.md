@@ -54,3 +54,4 @@ Study 1 was a pilot with 86 9th graders in a Solomon four-group design; treatmen
 - [No significant pretest effects were observed on pre-service teachers' concept images of curriculum elements in the Solomon four-group design](no-significant-pretest-effects-solomon-gamification.md) — related
 - [Pre-testing produced no significant sensitization effect in either intervention or control groups (Solomon design)](solomon-no-pretest-sensitization.md) — related
 - [One-way ANOVA confirmed the post-test difference in overall critical thinking in favor of the interventional group](anova-confirms-posttest-difference.md) — related
+- [Strong treatment-by-prepost interaction in the predicted direction on overall Rational Number Test scores](moss-case-treatment-prepost-interaction-rational-number-test.md) — related

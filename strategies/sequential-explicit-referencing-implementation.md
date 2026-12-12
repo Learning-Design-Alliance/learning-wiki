@@ -48,6 +48,7 @@ Two of the article's hypotheses double as implementable design recommendations: 
 ## Related Strategies
 
 - [Concrete-Representational-Abstract (CRA)](concrete-representational-abstract-cra.md)
+- [Design lessons that explicitly and gradually fade from concrete to abstract representations in three linked steps](three-step-fading-lesson-sequence.md)
 
 ## Examples
 -

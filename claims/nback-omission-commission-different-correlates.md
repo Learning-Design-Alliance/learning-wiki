@@ -72,3 +72,4 @@ The article reports, citing Oberauer (2005), that with neutral words "only omiss
 - [Increased motivation eliminated ADHD–TD differences on most attention measures but differences persisted in complex multitasking and commission errors](motivation-reduces-but-not-eliminates-adhd-deficits.md) — related
 - [Faster reaction time on the 2-back working memory task is associated with better GPA](faster-2back-reaction-time-better-gpa.md) — related
 - [In Experiment 2, Explanation students tended to make more errors of omission and Problem-Solving students more errors of commission on the post-test](explanation-condition-error-type-pattern.md) — related
+- [Errors of commission on the first test predicted better final-test recall than errors of omission](commission-errors-better-final-recall-than-omission.md) — related

@@ -50,7 +50,8 @@ The article translates mutual alignment into instruction: present two analogous 
 - [Joint presentation alone, without explicit comparison instructions, still showed some potential for analogical encoding but was not consistently effective](../claims/joint-presentation-alone-partial-effect.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Have learners compare and contrast two worked examples, writing out the similarities and differences between them](nokes-vanlehn-compare-contrast-worked-examples.md)
 
 ## Examples
 -

@@ -115,3 +115,4 @@ This meta-analysis pooled 159 effect sizes from 61 published and unpublished stu
 - [A difficulty is desirable only if the learner has the prior knowledge or skills to respond to it successfully; optimal difficulty varies with prior learning](desirable-difficulties-depend-on-prior-learning.md) — a broader claim this one bears on
 - [Classroom retrieval practice benefits occur regardless of whether final test performance counted toward grades](grades-moderator-benefits-regardless.md) — related
 - [Keyword-retrieval groups reached initial retrieval success rates near or above 50 %, while the non-keyword testing group stayed around 25 %, in the two-time condition](keyword-mnemonic-raises-initial-retrieval-success-rate.md) — a narrower finding that bears on this claim
+- [The summary advantage remains after removing the memory requirement and correcting for failure to notice relevant information](summary-advantage-open-book-correction.md) — related

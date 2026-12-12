@@ -93,6 +93,7 @@ Spacing produces substantially better long-term retention than massed study of t
 - [Design curricula for long-term retention using spaced practice with expanding intervals, variable practice, and frequent comprehensive testing](spaced-expanding-variable-testing-curriculum.md)
 - [Schedule independent retrieval of target information at intervals as long as one month over several years, rather than typical 1-2 day intervals over 10-15 weeks](spaced-retrieval-up-to-one-month-strategy.md)
 - [Two-step skill-then-item recommendation for adaptive scheduling of multi-skill practice](two-step-skill-then-item-recommendation.md)
+- [After a learner errs on a drill item, schedule the next test at a lag long enough to produce many errors](long-lag-rescheduling-after-errors-in-drill-systems.md)
 
 ## Examples
 - **[Anki](https://apps.ankiweb.net)** — open-source SRS using the SM-2 expanding-interval algorithm; widely used in medical education, where studies report improved exam retention for spaced flashcard users.

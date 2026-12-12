@@ -70,3 +70,5 @@ Second degeneracy test comparison: the contextual model's 1.7% failure rate was 
 - [The contextual guess and slip method is as identifiable as the Dirichlet Priors method](contextual-method-identifiability.md) — related
 - [Machine-learned guess and slip models trained on 64 skills generalized effectively to all 253 skills tested](guess-slip-models-generalize-across-skills.md) — related
 - [BKT and logistic models are special cases or close approximations of the LogisticHMM model](bkt-logistic-special-cases-logistichmm.md) — related
+- [The impact of slip and guess parameters on knowledge estimates diminishes as the prior probability of knowing a skill approaches 1 or 0, so guess-and-slip accuracy matters most at moderate priors](guess-slip-impact-diminishes-at-extreme-priors.md) — related
+- [Without truncation, the contextual guess-and-slip model significantly underperforms Dirichlet Priors in the Algebra data set because it estimates degenerate slip probabilities](contextual-guess-slip-algebra-degenerate-slip-failure.md) — related

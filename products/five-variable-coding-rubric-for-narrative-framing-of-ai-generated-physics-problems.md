@@ -20,6 +20,11 @@ A five-variable rubric developed by Bilas Paul for instructors to code and revie
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Instructors should screen AI-generated physics problems with persona-instructing prompts and hazard/ownership review before assigning them**: The article recommends instructors intervene before generation and review outputs afterward. Prompts "can explicitly instruct
+the AI that all personas should actively perform measure-
+ments, calculations, or experiments, and that accident-based
+scenarios should be avoided unless instructionally neces-
+sary". Instructors can also review generated problems for unnecessary hazards, accident-based scenarios, or uneven ownership language before assigning them. (Bilas Paul (2026))
 
 ### Claims
 - [Hazardous scenarios in AI-generated physics problems concentrate in Migrant Worker and Construction Worker problems across platforms](../claims/hazard-concentration-migrant-worker-ai-problems.md) [+M]

@@ -54,3 +54,4 @@ Baseline measures of self-regulation, self-efficacy, task value and goal orienta
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related
 - [Task value, mastery-approach goal, and intrinsic motivation correlate with online learning outcomes in subsets of the reviewed studies](task-value-mastery-goal-correlate-online.md) — related
 - [Students who dropped out reported higher baseline self‐efficacy and communication skills](dropout-higher-baseline-self-efficacy-communication-skills.md) — reports the opposite
+- [Mastery orientation negatively predicted support device use in the Obesity study, while self-regulation did not influence tool use](obesity-study-mastery-orientation-negative-tool-use.md) — related

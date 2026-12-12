@@ -48,3 +48,4 @@ Post hoc analysis of the significant Time × School interaction from the repeate
 ## Related Claims
 - [Students' perceived usability of the game declined significantly across lessons while focused attention, aesthetics, and satisfaction remained stable](gbl-perceived-usability-declined-across-lessons.md) — related
 - [Student and teacher engagement with the values-affirmation exercise declined notably by the fourth administration](engagement-declines-by-fourth-exercise.md) — related
+- [Condition and administration showed a significant interaction in number correct across the three administrations](condition-administration-interaction-math-problems.md) — related

@@ -71,3 +71,4 @@ In the Discussion, the authors summarize their robustness evaluation of the four
 - [When presentation type is optimized for each modality (serial auditory, simultaneous visual), the auditory advantage in statistical learning disappears](optimized-presentation-eliminates-modality-effect.md) — possibly the same claim (merge candidate)
 - [With serial presentation of stimuli, statistical learning is more effective in the auditory than in the visual modality](serial-presentation-auditory-advantage-statistical-learning.md) — a narrower finding that bears on this claim
 - [Simultaneous presentation yields higher statistical learning performance than serial presentation for visual stimuli](simultaneous-beats-serial-visual-presentation.md) — a narrower finding that bears on this claim
+- [The narration advantage over on-screen text persists when verbal and visual materials are presented sequentially (Experiment 2)](modality-effect-persists-sequential-exp2.md) — related

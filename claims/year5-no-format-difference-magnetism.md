@@ -48,3 +48,4 @@ Simple main effects testing within Year 5 novices in Experiment 1 found no signi
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](exp2-light-year6-auditory-advantage-replication.md) — related
 - [Presentation-format effects were obtained on transfer questions but not on factual retention in either experiment](redundancy-effect-transfer-not-factual.md) — related
 - [Year 6 students with prior knowledge of the topic produced higher transfer scores from auditory-only than from audiovisual presentation in Experiment 1](year6-auditory-only-transfer-advantage-magnetism.md) — related
+- [No difference between instructional groups on low-element interactivity knowledge for novices (Experiment 1)](exp1-low-element-knowledge-no-difference.md) — related

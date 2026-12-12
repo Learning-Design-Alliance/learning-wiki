@@ -48,3 +48,4 @@ Learning-curve analysis of tutor log data (Fig. 2) from Chinese vocabulary, Engl
 - Simpler knowledge components are executed faster: correct application times rise from about 3-6 seconds for constant-constant KCs to 10-14 seconds for variable-variable KCs — possibly the same claim (merge candidate)
 - KLI complexity-matching hypothesis: instructional principles of a given complexity are effective for knowledge components of equal or greater complexity but not less complex ones — related
 - [Spikiness varies more between knowledge components than between students, and some high spikiness in the Cognitive Tutor comes from very easy KCs.](kc-spikiness-varies-more-than-student-spikiness.md) — related
+- [Knowledge components with longer descriptions correspond with slower execution times in tutor learning-curve data](kc-description-length-execution-time.md) — possibly the same claim (merge candidate)

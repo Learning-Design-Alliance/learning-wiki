@@ -48,3 +48,4 @@ Moderation tests in the regression models included race, gender, and their 2- an
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — possibly the same claim (merge candidate)
 - [Platform treatment effects did not vary across demographic subgroups, suggesting equal benefit regardless of racial background](mastery-platform-effects-uniform-across-demographics.md) — possibly the same claim (merge candidate)
 - [In an upper-division TBL biochemistry course, student gender, historically marginalized status, and generational status did not statistically explain differences in exam performance.](tbl-demographics-not-explain-exam-performance.md) — related
+- [No adverse impact on demographic groups was found, though the consequential analysis was weak](no-adverse-impact-demographics-standard-setting.md) — related

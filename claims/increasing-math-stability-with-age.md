@@ -49,3 +49,4 @@ Correlational analysis of ECLS-K mathematics scores across waves. The article re
 ## Related Claims
 - [In the ECLS-K: 2010 dataset, a single latent EF factor model fits EF–math associations better than a specific-components model at all three time points](latent-ef-factor-preferred-ecls-k-math.md) — related
 - [In a meta-analytic database of ten studies, the latent EF factor model was preferred in seven samples, with two favoring the components model and one equal](meta-analytic-replication-latent-ef-model.md) — related
+- [Students' time needs were stable across the four years, with grade-2 total time correlating 0.68 with grade-4 time](study2-time-needs-stable-intercorrelations.md) — related

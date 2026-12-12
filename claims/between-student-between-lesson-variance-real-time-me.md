@@ -48,3 +48,5 @@ Baseline variance components multilevel analysis (random effects, no fixed effec
 - [Lower secondary students' situation-specific engagement varies most strongly between lessons within students, with smaller between-student variation](engagement-varies-most-between-lessons-within-students.md) — reports the opposite
 - [Vocabulary engagement measured by app logs varies mostly within students across days](app-log-engagement-mostly-within-person-variability.md) — related
 - [Classroom and institutional differences account for little variance in engagement; nearly all variance is between students](engagement-variance-mostly-student-level.md) — related
+- [Academic measures show more within-day variance than non-academic measures, which instead show more between-student variance](academic-more-intraday-variance-than-nonacademic.md) — related
+- [Variability in motivation and engagement between school days, and between weeks, is small](minimal-between-day-between-week-variance.md) — possibly the same claim (merge candidate)

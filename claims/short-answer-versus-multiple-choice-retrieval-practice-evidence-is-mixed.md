@@ -166,3 +166,4 @@ The chapter reports laboratory experiments by Smith and Karpicke (2014), includi
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — related
 - [Multiple-choice tests are at least as effective as short-answer tests in classroom comparisons, with one study showing an advantage for multiple-choice](multiple-choice-at-least-as-effective-short-answer.md) — related
 - [Short-answer retrieval practice benefited young adults and older students, but evidence is mixed for children below 8th grade](short-answer-tests-mixed-younger-children.md) — related
+- [With corrective feedback (Experiment 2), an intervening short-answer test produced the best final retention on both final test formats, exceeding re-exposure to the answers](exp2-feedback-sa-test-best-final-retention.md) — related

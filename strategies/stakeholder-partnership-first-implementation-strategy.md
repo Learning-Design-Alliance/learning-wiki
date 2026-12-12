@@ -59,6 +59,7 @@ The article's concrete recommendation for researchers and practitioners beginnin
 - [Begin spectral assignment by scanning the whole spectrum for repeating patterns, then apply empirical relations and iterate in a bootstrap fashion](scan-for-repeating-patterns-bootstrap-assignment.md)
 - [Sustain a new program through stakeholder feedback structures and active industry partnerships](program-sustainability-feedback-industry-ties.md)
 - [Systematically document and integrate teacher adaptations into SEL programs](systematically-document-teacher-adaptations-sel.md)
+- [School-researcher partnerships enabling well-controlled in vivo experiments in real courses](school-researcher-partnerships-in-vivo-experiments.md)
 
 ## Examples
 -

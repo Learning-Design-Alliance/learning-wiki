@@ -56,3 +56,4 @@ Across Tables 2 and 3, several fifth-grade impacts carry the report's marker for
 - [A struggling fifth-grade reader with ADHD gained one full grade level in reading over six weeks of iPad-mediated tutoring](ipad-tutoring-one-grade-level-growth-six-weeks-adhd-case.md) — related
 - [Younger children have difficulty extracting the abstract theme of a narrative text](children-difficulty-extracting-narrative-theme.md) — related
 - [The intervention benefited learners of all success levels in fifth grade but only very-good performers in third grade](intervention-benefit-by-success-score-grade.md) — related
+- [Younger students derive less benefit from learner control: median B falls from 0.98 in grade 1 to 0.89 in grade 2 and 0.49 in grade 3](older-students-benefit-more-from-learner-control.md) — related

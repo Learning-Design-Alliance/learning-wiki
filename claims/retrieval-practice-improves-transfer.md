@@ -141,3 +141,4 @@ Participants studied prose passages and then either repeatedly restudied them or
 - [Final-assessment performance was higher on verbatim questions than on inference questions across experiments](verbatim-outperform-inference-questions.md) — a narrower finding that bears on this claim
 - [In Experiment 1, retrieval practice enhanced children's performance on a transfer final test more than study alone (26% vs. 11%)](testing-effect-transfer-final-test-experiment-1.md) — a narrower finding that bears on this claim
 - [Repeated testing produces better transfer of learning than repeated studying, including far transfer to new knowledge domains](retrieval-practice-enhances-transfer-butler.md) — a narrower finding that bears on this claim
+- [Studying prior related material as prose yields no transfer advantage over studying it as a summary](transfer-no-prose-advantage-related-material.md) — related

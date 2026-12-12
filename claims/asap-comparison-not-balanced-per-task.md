@@ -48,3 +48,4 @@ Background-section argument grounded in Table 1's dataset characteristics (grade
 ## Related Claims
 - [Out-of-the-box LLMs agree with human essay grades far less than human raters agree with each other](llm-essay-scoring-weak-human-agreement.md) — related
 - [Newer LLM generations do not consistently agree better with human essay graders](no-consistent-generational-improvement-llm-grading.md) — related
+- [With single-type writing tasks, many students who would pass with one task type fail with another](claim-single-task-writing-misclassification.md) — related

@@ -62,3 +62,4 @@ Authors' interpretation of the main retention result in light of the feedback de
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
 - [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related
 - [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — related
+- [In applied classroom studies, immediate feedback on quizzes outperformed delayed feedback by 0.28 standard deviations on criterion examinations](applied-studies-immediate-feedback-es-028.md) — related

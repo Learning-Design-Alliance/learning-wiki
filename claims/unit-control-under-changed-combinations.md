@@ -50,3 +50,4 @@ Groups taught the four units were given a single trial in various unit combinati
 - [Retro-active inhibition does not explain part learners' failure, since unit I retained almost perfect control](no-retroactive-inhibition-maze-units.md) — related
 - [For rats, whole and part maze learning show no difference in trials, but the whole method saves time and errors](rats-whole-method-time-errors-advantage.md) — related
 - [Short maze units learned under massed conditions connect into a serial whole with great economy, whereas units learned under distributed conditions connect only with extreme difficulty](massed-unit-learning-eases-connection.md) — related
+- [EPAM explains a wide range of verbal learning phenomena with a single theory](epam-single-theory-verbal-learning-phenomena.md) — related

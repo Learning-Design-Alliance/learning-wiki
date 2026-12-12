@@ -67,3 +67,4 @@ D Study for the SCI dimension (Figure 10). The article reports absolute reliabil
 - [Standard errors of measurement show precision insufficient for most decisions: SEM Δ for SCI is about 0.35 (95% CI ±0.70), making criterion-referenced SCI decisions very difficult to defend](sem-shows-insufficient-precision-fasci.md) — related
 - [Cronbach's alpha for FASCI scores (FA 0.62, SCI 0.51) falls well below the 0.80 target for an open-ended scenario-based instrument](fasci-cronbach-alpha-below-target.md) — related
 - [In the G Study, most observed-score variance lies in the person-by-item interaction for FA (~60%) and in the items themselves for SCI (42%)](g-study-variance-items-dominate-error.md) — related
+- [Adding tasks raises score reliability markedly and regularly, while adding raters yields irregular gains depending on the rater-to-score reliability ratio](claim-adding-tasks-raises-score-reliability-more-than-raters.md) — related

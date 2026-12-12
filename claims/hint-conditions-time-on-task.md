@@ -60,3 +60,4 @@ Time-on-task analysis of session times in the randomized experiment, using Krusk
 - [Deferred AI assistance increased time on task in Week 1 but not in Week 2](deferred-ai-assistance-time-on-task-week1.md) — related
 - [Students using the Redesigned Tutor spent more productive time-on-task than students using the Original Tutor, with comparable idle time](redesigned-tutor-productive-time-on-task.md) — related
 - [Longer time on learning tasks and higher feedback-hint ratios were associated with lower normalized learning gains](time-and-hint-ratio-negatively-associated-gains.md) — related
+- [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related

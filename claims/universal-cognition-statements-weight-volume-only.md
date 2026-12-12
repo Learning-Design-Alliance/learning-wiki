@@ -50,3 +50,4 @@ Qualitative finding from the full set of 16 activities: universal-property state
 - [Peer interactions supported both children's metacognitive tasks and strategies, with children organizing performance using others' directions and evaluating others' performance](peer-interactions-support-metacognitive-tasks-strategies.md) — related
 - [Children express metacognitive knowledge of self by identifying their own mistakes and weaknesses in academic working skills during measurement activities](knowledge-of-self-expressions-young-children-math.md) — related
 - [Children develop and demonstrate task-specific strategies through peer interaction, including instructing others and explaining why strategies work](task-specific-strategies-scaffolded-peer-interaction.md) — related
+- [Noticing, formulating, and generalizing each posed substantial difficulty, with attrition at every step of the learning path](componential-noticing-formulating-generalizing.md) — related

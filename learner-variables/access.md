@@ -13,7 +13,7 @@ generated:
 # Access
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 149 claims (111 show a difference, 26 mixed, 12 no difference) · 113 studies (40 associational, 18 causal, 18 design, 16 review, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 113 report an effect size · 144 claims rest on one study
+> **Evidence** · 150 claims (112 show a difference, 26 mixed, 12 no difference) · 114 studies (40 associational, 19 causal, 18 design, 16 review, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 114 report an effect size · 145 claims rest on one study
 
 ## Description
 Whether a learner can perceive and operate the material at all: device, bandwidth, screen reader, captions, motor demands. Distinct from [digital literacy](digital-literacy.md), which is whether they can *drive* it. Access is binary in a way the other dimensions are not — a design that cannot be perceived does not teach less, it teaches nothing — which is why it is checked rather than optimised.
@@ -201,6 +201,7 @@ Whether a learner can perceive and operate the material at all: device, bandwidt
 - [The interaction between groups and time was not significant in the repeated-measures two-way ANOVA on motor proficiency](../claims/hemsball-group-time-interaction-not-significant.md) [-M] — measured as an outcome of the instruction studied
 - [Interviewed deaf students confirmed the quantitative findings and reported preferring video-based learning over traditional face-to-face instruction](../claims/interviews-confirm-video-preference-deaf.md) [+M] — an instructional effect differs with it
 - [Staff who accessed the training during the ADAPT CRCT perceived it acceptable, appropriate and informative, with access continuing across the 12-month implementation period](../claims/real-world-acceptability-among-accessing-staff.md) [+M] — measured as an outcome of the instruction studied
+- [Access to support devices improved post-test performance in the Obesity study, indicating the devices were functional](../claims/obesity-study-support-devices-functional.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

@@ -68,3 +68,6 @@ Multilevel model for expedient help-seeking showed a main effect for teacher's h
 - [Friend and best-friend affiliation with a peer helper is unrelated to changes in adaptive or expedient help-seeking with peers](friend-affiliation-unrelated-to-help-seeking-change.md) — related
 - [Perceived threats and benefits both influence avoidance of help seeking, whereas only perceived benefits predict adaptive help seeking in early adolescents' math class](threats-benefits-influence-avoidance-benefits-predict-adaptive-help-seeking.md) — related
 - [Peer helpers' prosocial, academic, and disruptive reputations are unrelated to changes in adaptive help-seeking with peers](helper-characteristics-unrelated-adaptive-help-seeking.md) — related
+- [Perceived teacher help is positively associated with changes in adaptive help seeking with peers across the school year](teacher-help-higher-adaptive-help-seeking.md) — possibly the same claim (merge candidate)
+- [Higher perceived teacher help is associated with lower expedient help seeking with peers across the school year](teacher-help-lower-expedient-help-seeking.md) — a narrower finding that bears on this claim
+- [Prior achievement predicts teacher-rated help-seeking: higher Time 1 G.P.A. predicts more adaptive and less avoidant help seeking](prior-gpa-predicts-help-seeking-tendencies.md) — related

@@ -51,3 +51,4 @@ The review reports Mayer's (1979) argument that organizers work only when learne
 - [Prior-knowledge activation instructions before study had little effect on retention in Experiment 2](prior-knowledge-activation-little-effect-on-retention.md) — related
 - [No intervention benefits on source references in students' written conclusions (far transfer question)](sourcing-intervention-no-far-transfer-benefit.md) — related
 - [Mediating unfamiliar material with familiar individuals improves final-test performance even when the new information is conceptually unrelated to prior knowledge (Experiment 3)](unrelated-mediated-learning-aids-retention-exp3.md) — a narrower finding that bears on this claim
+- [Advance organizers facilitated retention of unfamiliar but meaningful verbal material in college students](advance-organizers-retention-college-students.md) — a narrower finding that bears on this claim

@@ -49,3 +49,4 @@ The article compares baseline (single window/narrative essay) performance across
 - [Generating explanations (oral or written) outperforms retrieval practice on inference-based questions for the high-difficult text](explaining-outperforms-retrieval-high-difficult-text.md) — related
 - [Readability of HCP-addressed oral cancer screening websites is difficult, with reading grade level well above that recommended for patient health materials](oral-cancer-websites-difficult-readability.md) — related
 - [Two-window browser with explicit instructions improved understanding in history but not clearly in science](two-window-browser-instructions-history-not-science.md) — related
+- [Argument instruction improved inference verification performance, especially when students read from web sources (Experiment 1)](argument-web-sources-inference-verification.md) — related

@@ -48,3 +48,4 @@ The review reports on the Andes Physics Tutor, an intelligent homework helper fo
 - [Schools using Carnegie Learning's Cognitive Tutor report improved mathematics performance and increased enjoyment of a previously disliked subject](cognitive-tutor-improved-math-performance.md) — related
 - [Physical presence of a robotic tutor agent is not significantly related to students' task performance in an emotionally-adaptive ITS](physical-presence-no-task-performance-effect.md) — related
 - [Pedagogical agents as coaches and tutors are most useful with novice learners, while virtual role-players benefit learners across expertise levels](agents-most-effective-novice-learners.md) — related
+- [The Bayesian student modeling technique was not the source of Andes1's tutoring power and was removed in Andes2](bayesian-student-modeling-not-andes-power-source.md) — related

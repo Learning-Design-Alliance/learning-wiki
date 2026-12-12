@@ -94,3 +94,4 @@ Combined analysis across Experiments 1 and 2 (144 subjects, 36 per retrieval con
 - [Retrieval during short-answer questions is more difficult (slower response times) than during multiple-choice questions, yet difficulty did not predict greater delayed retention](short-answer-more-difficult-by-response-time.md) — a narrower finding that bears on this claim
 - [Prior knowledge did not predict delayed comprehension performance and did not moderate the learning-strategy effect](prior-knowledge-did-not-predict-comprehension.md) — related
 - [No significant main effect of learning format or format-by-competitiveness interaction on test performance](no-format-or-interaction-effect-on-test-performance.md) — related
+- [Drawing with or without support produced no significant effects on the multiple-choice recognition posttest](no-drawing-effect-recognition-posttest.md) — related

@@ -51,3 +51,4 @@ Conceptual analysis in the article's abstract. The author argues that the same e
 - [Germane cognitive load is reformulated as redistributing working memory resources from extraneous to intrinsic processing rather than adding to total load](germane-load-redistributive-function-reformulation.md) — related
 - [In its traditional treatment, germane cognitive load is essentially indistinguishable from intrinsic load and may be a redundant concept](germane-load-indistinguishable-from-intrinsic-load.md) — related
 - [The intrinsic–extraneous–germane distinction is conceptually problematic: definitions are tautological and expertise-dependent](load-type-distinction-conceptually-problematic.md) — reports the opposite
+- [Intrinsic and extraneous cognitive load probably cannot be distinguished psychometrically, only by a priori analysis and experiments](load-categories-not-psychometrically-distinguishable.md) — related

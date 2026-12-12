@@ -43,6 +43,7 @@ The authors propose that an AI tutor consider recent interaction history when de
 
 - [Detect low-literacy Generation-Factual loops and intervene with prompts steering students toward drafting and requesting critique](real-time-scaffolding-generation-factual-loop.md)
 - [Trajectory-oriented assessment using prompt histories as process evidence](prompt-trajectory-assessment-rubric.md)
+- [Skip or negotiate help delivery to protect independence, but provide help when confidence is low](conditional-help-delivery-tactic.md)
 
 ## Examples
 -

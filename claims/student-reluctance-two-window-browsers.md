@@ -47,3 +47,4 @@ The article reports anecdotal evidence from a failed pilot study where students 
 
 ## Related Claims
 - [Two-window browser with explicit instructions improved understanding in history but not clearly in science](two-window-browser-instructions-history-not-science.md) — related
+- [Students are reluctant to use a two-window browser and many fail to use the second window unless instructed and forced](students-reluctant-two-window-browser.md) — possibly the same claim (merge candidate)

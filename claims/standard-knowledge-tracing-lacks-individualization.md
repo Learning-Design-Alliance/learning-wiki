@@ -59,3 +59,4 @@ This is the authors' characterizing statement, not an empirical result: despite 
 - [Allowing knowledge-tracing learning and performance parameters to vary across rules substantially improves fit to tutor performance data](kt-per-rule-parameter-fit.md) — related
 - [After nominal mastery, variability in knowledge-tracing test predictions reflects persistent differences in the slip parameter rather than knowledge state](kt-slip-parameter-dominates-test-predictions.md) — related
 - [A three-state knowledge-tracing model with non-ideal, non-transferable programming rules eliminates over-prediction of posttest performance and more accurately predicts individual differences among students](three-state-model-eliminates-overprediction.md) — related
+- [Fitting knowledge-tracing parameters per KC indicated 58% of practices and 31% of exercise questions occurred after students had reached mastery](post-mastery-practice-58-percent-of-practices.md) — related

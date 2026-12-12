@@ -48,3 +48,4 @@ Secondary analysis of Experiment 2 post-test Answer items, split into Easier-to-
 ## Related Claims
 - [Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test](se-prompts-harder-to-guess-questions.md) — related
 - [In Experiment 2, Explanation students tended to make more errors of omission and Problem-Solving students more errors of commission on the post-test](explanation-condition-error-type-pattern.md) — related
+- [Errors of commission on the first test predicted better final-test recall than errors of omission](commission-errors-better-final-recall-than-omission.md) — related

@@ -60,3 +60,9 @@ Narrative review synthesis of recent declarative-memory TMR studies (word pairs,
 - [TMR effectiveness depends on cueing stage: significant for N2 and SWS, not for REM, unsupervised cueing, or wakefulness](tmr-cueing-stage-nrem-effective-rem-wake-not.md) — a narrower finding that bears on this claim
 - [Odor cues presented during vocabulary learning at home and continuously during seven nights of sleep improve school vocabulary test performance](odor-cue-learning-sleep-school-vocabulary.md) — a narrower finding that bears on this claim
 - [Odor cueing during learning and test alone, without cueing during sleep, did not improve performance — the cue effect required night-time cueing](odor-cue-without-sleep-cueing-no-effect.md) — related
+- [Odor re-exposure during post-learning REM sleep fails to enhance declarative memory despite prior odor-learning pairing](odor-cueing-rem-sleep-ineffective.md) — related
+- [Odor presentation during SWS without prior pairing with the learning material fails to enhance declarative memory](odor-cueing-requires-prior-learning-association.md) — a narrower finding that bears on this claim
+- [Odor cues previously associated with learning activate the left hippocampus during SWS, more strongly than during wakefulness](odor-cueing-sws-activates-hippocampus.md) — a narrower finding that bears on this claim
+- [Odor cueing during slow-wave sleep does not enhance sleep-associated gains in procedural finger-tapping skill](odor-cueing-sws-does-not-enhance-procedural-memory.md) — related
+- [Odor re-exposure during wakefulness after learning does not enhance retention of visuospatial declarative memories](odor-cueing-wakefulness-ineffective.md) — related
+- [Re-exposure to a learning-associated odor during slow-wave sleep improves overnight retention of hippocampus-dependent declarative memory compared with vehicle](odor-cueing-sws-enhances-declarative-memory.md) — a narrower finding that bears on this claim

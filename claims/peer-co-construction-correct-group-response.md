@@ -72,3 +72,5 @@ The article's summary of the co-construction analysis against a guessing baselin
 - [Co-construction of knowledge is rare in unguided peer groups: correct consensus when neither member was correct individually occurred in only 19% of eligible cases](co-construction-rare-19-percent-graduate-csem.md) — related
 - [Knowledge construction occurred in 93% of eligible cases and co-construction in 72% of eligible cases across MCS questions during unguided peer collaboration](construction-co-construction-rates-ta-mcs.md) — related
 - [Correctness of an answer predicts switching beyond what confidence alone would produce, indicating process gain](correctness-predicts-switching-beyond-confidence.md) — related
+- [Former group members corrected initially incorrect responses at a conditional probability of .84 versus .25 for control individuals](conditional-probability-corrected-errors-84-vs-25.md) — related
+- [Individuals who had been in groups performed better on the third administration than individuals who had not, indicating positive group-to-individual transfer](group-to-individual-transfer-third-administration.md) — related

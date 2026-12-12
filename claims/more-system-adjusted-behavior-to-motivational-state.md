@@ -50,3 +50,4 @@ The authors' brief formative evaluation of MORE gathered comments from a small n
 - [MORE's effort-based motivational strategy resembles the later Wayang Outpost strategy in effort feedback and difficulty adjustment](more-resembles-wayang-outpost-effort-strategy.md) — related
 - [Adaptive learning functions as the algorithmic engine that operationalizes personalized learning](adaptive-learning-engine-of-personalization.md) — a broader claim this one bears on
 - [Laboratory-identified behavioural markers of states such as confusion can, with care, indicate the same state in real online learning environments](lab-behavioural-markers-transfer-online.md) — related
+- [In MORE's motivational planner, raising confidence takes priority over raising independence](confidence-priority-over-independence-more.md) — related

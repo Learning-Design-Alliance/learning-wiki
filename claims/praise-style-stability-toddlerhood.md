@@ -51,3 +51,4 @@ Longitudinal change analysis within the same sample; process praise as a percent
 - [Parents' person praise at 14-38 months was not associated with children's later entity frameworks](person-praise-toddlerhood-null-relation.md) — related
 - [Parents' own incremental theories did not predict their process praise use or their children's motivational frameworks, and counter-intuitively correlated with more person praise](parent-incremental-theories-not-predicting-praise-or-child-frameworks.md) — related
 - [Process praise to toddlers predicts fourth grade math and reading comprehension achievement via children's incremental motivational frameworks](process-praise-toddlers-predicts-achievement-via-incremental-frameworks.md) — related
+- [Students' time needs were stable across the four years, with grade-2 total time correlating 0.68 with grade-4 time](study2-time-needs-stable-intercorrelations.md) — related

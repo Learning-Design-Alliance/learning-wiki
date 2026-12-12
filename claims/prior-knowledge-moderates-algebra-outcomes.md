@@ -88,3 +88,4 @@ Two-way ANOVA on pre-post learning gains in the same 49-student classroom study.
 - [Low pretest knowledge, hospital work and motivation predict better learning outcome, while sex, hospital work and low pretest scores predict reduced risk of error](predictors-learning-outcome-risk-error-drug-calculations.md) — related
 - [Comparison improved retention of conceptual knowledge only for students who began with at least modest procedural knowledge of estimation](comparison-conceptual-retention-prior-knowledge-moderator.md) — related
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related
+- [In Experiment 1, Algebra I students randomly assigned to worked-example assignments outscored control students on the posttest](worked-examples-classroom-exp1-main-effect.md) — related

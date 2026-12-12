@@ -71,3 +71,4 @@ Meta-regression from Table 2 controlling for log-centered test length. Conceptua
 - [Meta-analytic average Cronbach's Alpha of domain-specific knowledge tests is 0.85 with expected item intercorrelation of 0.22](meta-analytic-alpha-knowledge-tests-085.md) — related
 - [Alpha of knowledge tests increases after interventions from pretest to posttest](knowledge-test-alpha-increases-after-intervention.md) — related
 - [Open response format is associated with higher Alpha than multiple choice in knowledge tests](knowledge-test-alpha-response-format.md) — related
+- [At pretest students performed better on procedural than conceptual items and on transfer than learning items, though other factors were not controlled](pretest-procedural-and-transfer-advantages.md) — related

@@ -61,3 +61,4 @@ Cross-lagged SEM on the CEPS sample controlling for individual-, family-, school
 - [Autonomy-supportive involvement enhances children's school performance whereas controlling involvement inhibits it](autonomy-supportive-involvement-enhances-school-performance.md) — a broader claim this one bears on
 - [Parental homework help perceived as supportive positively predicts students' reading achievement and German grades after controlling for prior achievement and family background](supportive-homework-help-positively-predicts-achievement.md) — related
 - [Controlling, punitive or uninvolved parental styles relate to poorer achievement, while supportive autonomy-encouraging styles relate to better achievement, per the review's report](parental-control-versus-support-achievement.md) — related
+- [Students' prior outcomes predict later parental homework involvement, indicating reciprocal effects](reciprocal-effects-homework-involvement-outcomes.md) — related

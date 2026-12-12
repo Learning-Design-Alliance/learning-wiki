@@ -52,3 +52,6 @@ ANCOVA on second posttest-pretest difference scores with reasoning accepted, con
 - [Cognitive state - whether a child's rule is confident or uncertain - moderates the direction of change, with a reasoning-state interaction](cognitive-state-confident-uncertain-moderator.md) — related
 - [Equal-rule pairs showed no development; children paired with a same-rule partner declined slightly on average](equal-rule-pairs-no-development.md) — related
 - [In unequal-rule pairs, lower partners improved almost one rule on average while higher partners declined by almost the same amount](unequal-rule-lower-improve-higher-decline.md) — related
+- [Partners' voiced reasoning level predicted whether target children improved or regressed](tudge-partner-reasoning-level-effect.md) — related
+- [Lower partners did not improve significantly more than other children when feedback was provided](tudge-study2-partner-effect-nonsignificant.md) — related
+- [Peer collaboration often moved children to less sophisticated rules; only lower partners benefited](tudge-study1-peer-collaboration-regression.md) — related

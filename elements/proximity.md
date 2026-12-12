@@ -13,7 +13,7 @@ generated:
 # Proximity
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (7 for, 4 mixed) · 14 studies (4 causal, 3 quant-synthesis, 3 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 14 report an effect size · 9 claims rest on one study
+> **Evidence** · 12 claims (8 for, 4 mixed) · 15 studies (5 causal, 3 quant-synthesis, 3 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 5 of 15 report an effect size · 10 claims rest on one study
 
 ## Description
 Proximity (spatial contiguity) is the design principle that related pieces of information — a label and the object it names, an explanation and the graphic it describes, feedback and the work it addresses — should be placed near one another rather than separated. When corresponding words and images are integrated, learners do not have to visually search for connections or hold one representation in working memory while locating the other.
@@ -59,6 +59,7 @@ Integrating text with corresponding graphics reduces extraneous cognitive load i
 - [Prior experiments report direct placement makes comparison consistently more accurate than impeded placement (d = .49 for shape triplets)](../claims/direct-placement-improves-comparison-accuracy.md) [+W]
 - [With logical structure held constant, proximity improves accuracy of low-achieving participants by 28%](../claims/proximity-low-aat-lab-logical-structure-constant.md) [+W]
 - [DHH students suggest applying spatial contiguity between interpreter and visuals to reduce split attention](../claims/dhh-spatial-contiguity-interpreter-visuals.md) [+W]
+- [Students using the integrated diagram-based tutor performed best at identifying and explaining false applications of geometry rules at posttest](../claims/integrated-tutor-false-item-transfer-advantage.md) [+W] — attached 2026-12-12 from Butcher et al. (2007), which proposed "Integrated (diagram-based) Geometry Cognitive Tutor"; tests this page's relationship.
 
 ## The evidence by question
 

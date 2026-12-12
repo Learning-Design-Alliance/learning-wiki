@@ -58,3 +58,4 @@ In the county-wide study of 2,581 low-income children, the abstract reports that
 - [Differences in children's social skills account for roughly 10–20% of the convergence in academic test scores](social-skills-explain-test-score-convergence.md) — related
 - Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade — related
 - [The authors interpret the diminishing PLTS effect as reflecting greater use of diverse external study resources and students' adaptation to medical school](plts-effect-wanes-as-students-adapt.md) — related
+- [Pre-K effects on standardized test scores faded to null by the end of high school while absenteeism effects remained generally durable](tulsa-prek-test-score-fadeout-attendance-durability.md) — related

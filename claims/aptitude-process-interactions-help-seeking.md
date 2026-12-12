@@ -51,3 +51,5 @@ Partial correlations for the average probe test measure split by prior knowledge
 - [Process-related questioning predicts better problem-solving performance only for students given learning goals](process-questions-performance-moderated-by-goal.md) — related
 - [Simple on-line process measures (time per operation, errors, help seeking) model prior knowledge and predict probe-test outcomes](process-measures-model-ability-and-outcomes.md) — related
 - [Higher-knowledge learners are more likely to seek help after an error, despite objectively needing it less](high-knowledge-learners-seek-help-after-error.md) — qualifies (a different rate: help after an error, not overall)
+- [Instructional effectiveness is contingent on student population, prior achievement, and content, so techniques are not universally effective](instructional-effectiveness-contingent-population-content.md) — related
+- [Initial skill moderated help seeking only under ego goals, with intermediate-skill children requesting more help than high- or low-skill children](ego-goal-curvilinear-skill-effect-help-seeking.md) — related

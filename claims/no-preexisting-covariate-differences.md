@@ -52,3 +52,4 @@ Covariate check in the quasi-experimental study: t-tests on college GPA (p=.61),
 - [The GPA advantage of high-use tutoring visitors held across math SAT score, high school GPA, ethnicity, and first-generation status](tutoring-gpa-advantage-no-interaction-background.md) — related
 - Entrance measures confirmed the nonequivalence of underprepared and college-ready groups — related
 - [Argumentation-infused modules produced better team sales scenario performance but no advantage on individual sales call or overall team score](argumentation-infusion-team-sales-scenario-advantage-only.md) — related
+- [Previous outdoor survival experience was the only significant covariate of summative shelter scores; treatment, gender, class rank, and outdoor-activity participation were not](prior-outdoor-experience-only-significant-summative-covariate.md) — related

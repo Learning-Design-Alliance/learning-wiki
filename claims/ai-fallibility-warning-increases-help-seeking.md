@@ -69,3 +69,4 @@ Classroom experiment at a secondary school in Tokyo with 252 seventh-grade stude
 - [Sixth graders request more process-related hints and fewer answers or vague expressions of non-understanding than third graders during tutored problem solving](grade-differences-adaptive-help-seeking.md) — related
 - [Infants strategically ask for help to avoid making mistakes in a nonverbal memory-monitoring paradigm](infants-strategically-ask-for-help-to-avoid-mistakes.md) — related
 - [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related
+- [Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals](early-help-seeking-predicts-later-independent-solving.md) — related

@@ -66,3 +66,4 @@ Illustrative hypothetical example of 100 examinees with 95% observed agreement a
 - [Inter-rater agreement between the two senior surgeon assessors on stage-one pass-or-fail decisions reached 100%](stals-tablt-inter-rater-agreement-100-percent.md) — related
 - [Pass/fail global evaluation showed poor interrater agreement (Cohen's Kappa = 0.105)](pass-fail-holistic-poor-interrater-kappa.md) — related
 - [Inter-rater agreement on the criterion-referenced sociolinguistic competence test was moderate, with a Cohen Kappa coefficient of .721](sociolinguistic-test-cohen-kappa-moderate.md) — related
+- [The level of confidence and generalizability needed depends on the assessment purpose and the breadth of the domain covered](needed-generalizability-purpose-and-domain-breadth.md) — related

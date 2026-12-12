@@ -48,3 +48,4 @@ Objective evaluation in the randomized controlled trial (N=74): overall DOPS sco
 - [First-person–view live streaming produces pre-to-post DOPS score gains comparable to face-to-face teaching of simple wound suturing in surgical clerkship students](ls-comparable-dops-gain-suturing.md) — a narrower finding that bears on this claim
 - [Face-to-face participants achieved significantly higher posttest DOPS scores than live-streaming participants](ftf-higher-posttest-dops.md) — reports the opposite
 - [Students rated face-to-face teaching more positively than live streaming for teaching quality and perceived skill improvement](ftf-better-subjective-ratings.md) — related
+- [Strategy use increased overall from pre- to postinterventions lessons in both groups](bielaczyc-1995-phases-main-effect-strategy-use.md) — related

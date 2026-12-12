@@ -51,3 +51,5 @@ Experiment 2 repeated one quarter of training instances of each rule while never
 - [Correct retrievals were faster and more accurate than restudied-only items at final test, but response speed did not differ between one and two prior tests](rt-advantage-prior-retrieval.md) — related
 - [Skill speed-up cannot be attributed entirely to example retrieval or entirely to increased rule use; both contribute](speedup-requires-both-rules-and-retrieval.md) — related
 - [Failure to report implicitly learned rules often reflects knowledge of instances or fragments of training stimuli rather than unconscious rules](unreportable-knowledge-instances-fragments.md) — related
+- [Repeated test examples were answered faster and more accurately than unique examples, with effects depending on the repetition conditions](repeated-example-retrieval-advantage.md) — possibly the same claim (merge candidate)
+- [Participants answered the originally studied examples faster than other examples, consistent with retrieval of the study example](study-example-retrieval-advantage.md) — related

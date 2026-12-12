@@ -92,3 +92,4 @@ The chapter reports, citing Carpenter et al. (2008), three experiments with fina
 - [Retrieval practice with longer intervals between retrievals yields better retention, and five to seven successful retrievals seem optimal in that paradigm](retrieval-interval-and-count-conditions-pyc-rawson.md) — related
 - [Savings after 1 day seems higher than expected, suggesting a jump upwards at the 24-hour point](savings-jump-after-24-hours.md) — related
 - [In the Roediger and Karpicke (2006) testing-effect data, the study condition follows a power function while the test condition follows a linear function](testing-effect-function-form-difference.md) — related
+- [Forgetting rate of a learning event depends on activation at practice time, capturing the spacing effect](decay-depends-on-activation-spacing-effect.md) — related

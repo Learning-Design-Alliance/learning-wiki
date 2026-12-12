@@ -51,3 +51,4 @@ Incorrect-response analysis of net force items, where the small BC-to-RB decline
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [Productive failure students significantly outperformed lecture-practice and facilitated complex problem solving students on well-structured and higher-order application post-test problems](pf-outperformed-lp-fcps-post-test-problems.md) — related
 - [Third-law performance drops to zero at the rubber band car quiz but response patterns show regression to an intermediate state, not a return to pretest reasoning](third-law-drop-intermediate-state.md) — related
+- [Metacognitive instruction improved far transfer on a delayed conceptual physics test](metacognitive-instruction-far-transfer-fci.md) — related

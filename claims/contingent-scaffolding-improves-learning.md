@@ -205,3 +205,5 @@ Finally, van de Pol et al. treat contingency as definitionally necessary for sca
 - [Scaffolded hints were followed by greater confusion decrease in high-cognitive-load and low-confusion conceptual contexts](scaffolded-hints-confusion-decrease-contexts.md) — a narrower finding that bears on this claim
 - [Bayesian Evaluation and Assessment finds help promotes long-term learning and scaffolds the current problem](bea-help-promotes-learning-and-scaffolding.md) — related
 - [Students given scaffolding questions performed better than students given hints that told the same information on a set of 4 items, though the results were not always statistically significant](scaffolds-outperform-tell-hints-assistment.md) — a narrower finding that bears on this claim
+- [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-delayed-transfer-advantage.md) — related
+- [Adaptively fading worked-out examples yields higher immediate transfer than fixed fading or pure tutored problem solving in a lab study](adaptive-fading-lab-immediate-transfer-advantage.md) — related

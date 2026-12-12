@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 64 claims (43 for, 21 mixed) · 58 studies (32 causal, 7 review, 6 quant-synthesis, 6 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 58 report an effect size · 59 claims rest on one study
+> **Evidence** · 65 claims (44 for, 21 mixed) · 59 studies (33 causal, 7 review, 6 quant-synthesis, 6 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 59 report an effect size · 60 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.
@@ -105,6 +105,7 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [Seventh-grade social studies students using an interactive e-book achieved significantly higher post-test knowledge scores than students using printed textbooks](../claims/interactive-ebook-higher-posttest-social-studies.md) [+W] — attached 2026-12-02 from Asrowi et al. (2019), which proposed "Interactive e-book for seventh-grade Indonesian social studies with videos and self-scoring interactive exercises"; tests this page's relationship.
 - [Online learning with STEM-based media produced better final-test mathematics ability than ordinary online learning among vocational high school students](../claims/stem-media-online-math-ability-vhs.md) [+W] — attached 2026-12-11 from Rohendi et al. (2023), which proposed "STEM-based animation media for vocational online mathematics learning"; tests this page's relationship.
 - [STEM-based media benefited lower- and middle-ability vocational students in online mathematics learning, while upper-ability students scored better with ordinary online learning](../claims/stem-media-benefit-lower-middle-groups.md) [~W] — attached 2026-12-11 from Rohendi et al. (2023), which proposed "STEM-based animation media for vocational online mathematics learning"; tests this page's relationship.
+- [Concurrent presentation outperformed successive large-bites presentation on retention, transfer, and matching in two multimedia learning experiments](../claims/concurrent-outperforms-large-bites-multimedia.md) [+W] — attached 2026-12-12 from Mayer et al. (1999), which proposed "Computer-supported multimedia learning environment with narrated animations and retention, transfer, and matching tests"; tests this page's relationship.
 
 ## The evidence by question
 

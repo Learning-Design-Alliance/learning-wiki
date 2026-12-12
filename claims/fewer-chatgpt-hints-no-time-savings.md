@@ -48,3 +48,4 @@ Descriptive analysis of OATutor logs (time in lesson and hint request actions) a
 - [Within-condition pre-to-post differences were statistically significant in the manual-hint conditions, but not in the ChatGPT conditions](chatgpt-hint-gains-not-significant.md) — related
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — related
 - [HNU Adaptive students received significantly more total hints than Control, with no difference in on-demand hints or overall hint justification rate](hnu-adaptive-hint-counts-and-justification.md) — related
+- [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related

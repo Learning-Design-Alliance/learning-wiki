@@ -67,3 +67,4 @@ Same ANCOVA analysis; the article reports "F (1, 52) = 40.60,p<. 001,η2 =.45" f
 ## Related Claims
 - [Discussion-based active learning produced significantly higher transfer-question performance than lecture-based passive learning](discussion-beats-lecture-transfer-items.md) — related
 - [Students in active classrooms scored higher on tests of learning than students in passive lectures (0.46 SD higher, P < 0.001)](active-learning-higher-test-scores-than-lecture.md) — a broader claim this one bears on
+- [Students typing spontaneously paraphrased rather than self-explained, and paraphrasing correlated only with verbatim learning](spontaneous-typed-paraphrase-dominance-verbatim-only.md) — related

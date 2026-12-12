@@ -48,3 +48,4 @@ The Monograph reports, citing prior research, that preschoolers possess both a g
 - [In a number comparison task, adults outperform 6- to 7-year-old children in accuracy, Arabic numerals are easier than dot arrays, and easy 0.5 ratios are easier than difficult 0.8 ratios](number-comparison-accuracy-group-notation-ratio-effects.md) — related
 - [Cross-cultural evidence: adults without a counting system fail to develop exact representations of numbers beyond 3 or 4 despite a normal ANS](counting-system-needed-for-exact-numbers-cross-cultural.md) — related
 - [Numerical routines individualize through a three-stage sequence of vertical and horizontal bonding](numerical-routines-individualize-through-bonding.md) — related
+- [Preschoolers have the capacity to acquire the set relations \"equivalence,\" \"greater than,\" and \"less than\" for the numbers three, four, five, and six](preschoolers-capacity-three-set-relations.md) — reports the opposite

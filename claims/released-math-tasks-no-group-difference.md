@@ -49,3 +49,4 @@ Analysis of student assessment scores across the two teacher groups and three ad
 - [No significant differences in science learning or attitudes between OpenSciEd and mySci eighth-grade classes in one small comparison](null-open-scied-vs-mysci-eighth-grade.md) — related
 - [OpenSciEd classrooms showed greater science achievement growth than non-OpenSciEd classrooms in one district comparison](open-scied-greater-science-growth-single-district.md) — related
 - [No significant condition differences remain at posttest: both approaches converge on MVC strategy and reasoning after both phases](no-posttest-differences-mvc-convergence.md) — related
+- [In the classroom study, students in all three tutor conditions made significant pretest-to-posttest learning gains](classroom-all-conditions-significant-learning-gains.md) — related

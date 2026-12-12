@@ -52,3 +52,4 @@ Authors' interpretation of the real data analysis of 769 undergraduates' respons
 - [In the real data analysis, restricted estimation improves BIC for every model, while AIC shows a mixed pattern, and HDCM-H fits better than LCDM-H](real-data-bic-improvement-restricted.md) — related
 - [In a real syllogistic reasoning analysis, unrestricted estimation assigns 40.7% to 89.5% of examinees to impermissible attribute profiles depending on the CDM](real-data-impermissible-rates.md) — related
 - [For the fraction subtraction data, the EM and MCMC algorithms for the DINA and HO-DINA models provide remarkably similar estimates, indicating the higher-order constraint is reasonable for these data.](em-mcmc-similar-estimates-fraction-subtraction.md) — related
+- [In fraction subtraction data, only Items 5 and 10 among multi-attribute items appear to satisfy the DINA conjunctive assumption](fraction-subtraction-items-violate-dina-conjunctive-assumption.md) — related

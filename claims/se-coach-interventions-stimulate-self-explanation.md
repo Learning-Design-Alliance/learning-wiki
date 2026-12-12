@@ -47,3 +47,4 @@ Log-data analysis from the controlled study with 56 college students found the i
 
 ## Related Claims
 - [Problem analysis through small-group discussion particularly stimulates the production of explanatory propositions, via a significant treatment-by-proposition-type interaction](problem-analysis-favors-explanatory-propositions.md) — related
+- [During the SE-Coach evaluation, students initiated 62% of possible Rule Browser explanations and selected the correct rule 87% of the times](rule-browser-usage-log-statistics.md) — related

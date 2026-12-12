@@ -48,3 +48,4 @@ Experiment 3: 98 university students solved a disjunctive reasoning task individ
 - [Being right is a better predictor than being confident of convincing peers in group discussion of intellective tasks](right-beats-confident-convincing-peers.md) — a narrower finding that bears on this claim
 - [Sound arguments change people's minds on intellective tasks even without confidence markers or epistemic authority](arguments-change-minds-intellective-tasks.md) — related
 - [Confidence and correctness correlate weakly or not at all on deceptive intellective tasks](weak-confidence-accuracy-correlation-intellective.md) — related
+- [Truth wins was the best-fitting social combination process for five-person groups solving mathematical intellective tasks](truth-wins-social-combination-mathematical-tasks.md) — related

@@ -51,3 +51,4 @@ The review's reference list, the only body of the source visible in the supplied
 - [College students who study integrated annotated illustrations alongside science text generate approximately 50% more creative solutions on transfer problems than students who view the same illustrations separately after reading](integrated-illustrations-increase-creative-transfer-solutions.md) — a narrower finding that bears on this claim
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
 - [Twenty of 36 reviewed articles tested or recommended Mayer's multimedia learning principles, which the review treats as the foundation of the content domain](mayer-principles-foundation-content-domain-postgraduate-me.md) — related
+- [Labeled illustrations improved problem-solving transfer but not verbatim recognition in Experiment 1](labeled-illustrations-transfer-not-recognition-exp1.md) — related

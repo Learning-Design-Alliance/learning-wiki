@@ -67,3 +67,4 @@ Interpretive analysis of the maximum-spikiness KC 'ENTER-CORRECT-ANSWER-INTO-BOX
 - [Students in online practice systems differ widely in initial knowledge but very little in learning rate per practice opportunity](students-differ-in-initial-knowledge-not-learning-rate.md) — related
 - [Knowledge component complexity predicts execution time: variable-condition and variable-response KCs take longer to perform than constant-constant KCs](kc-complexity-predicts-execution-time.md) — related
 - [A student's spikiness of momentary learning predicts their final knowledge in both tutoring systems.](spikiness-predicts-final-knowledge.md) — related
+- [LFA analysis of 1997 Cognitive Tutor log data identified over-practiced easy KCs and under-practiced difficult KCs](lfa-identified-over-and-under-practiced-kcs.md) — related

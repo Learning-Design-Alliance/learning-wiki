@@ -62,3 +62,4 @@ Narrative synthesis of the review's 23 included studies on validity and reliabil
 - Over the course, students proposed more comprehensive and practical solutions to increasingly complex scenarios, as rated by four examiners — related
 - [Faculty rarely used the low rubric level for research, noncognitive, and fit constructs while using all three levels for academic preparation and test scores](rubric-low-level-rarely-used-qualitative-constructs.md) — related
 - [Most students demonstrated at least proficiency across the assessed science and engineering practices, but only some groups replicated results three times](most-students-proficient-replication-limited.md) — related
+- [Score reliability of performance assessments tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — related

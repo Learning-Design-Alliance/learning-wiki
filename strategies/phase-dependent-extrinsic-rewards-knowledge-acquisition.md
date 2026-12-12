@@ -53,6 +53,7 @@ The article recommends that extrinsic incentives or external supports can help "
 - [Instill Intrinsic Motivation](instill_intrinsic_motivation.md)
 - [Provide external supports and incentives (grades, learning communities, time-management modules) to drive engagement with self-study tools](factor-iii-external-supports-incentives-self-study-engagement.md)
 - [Promote chatbot-based learning tool usage with incentives and rewards plus regular progress feedback](incentives-and-regular-feedback-chatbot-adoption.md)
+- [Use minimally sufficient external pressure and gradually fade extrinsic constraints](minimally-sufficient-external-pressure-fading.md)
 
 ## Examples
 -

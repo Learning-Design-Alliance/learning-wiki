@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 208 claims (139 show a difference, 40 mixed, 29 no difference) · 154 studies (78 causal, 24 associational, 17 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 36 of 154 report an effect size · 206 claims rest on one study
+> **Evidence** · 212 claims (142 show a difference, 41 mixed, 29 no difference) · 156 studies (80 causal, 24 associational, 17 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 37 of 156 report an effect size · 210 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -263,6 +263,10 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Instructed participants spontaneously verbalized self-monitoring in about 21.2% of their think-aloud protocols](../claims/spontaneous-monitoring-21-percent-think-aloud.md) [+M] — measured as an outcome of the instruction studied
 - [The self-monitoring checklist was referred to by only one of the five students, with the others recalling the problem-solving steps](../claims/self-monitoring-checklist-minimal-use-fraction-asd.md) [~M] — measured as an outcome of the instruction studied
 - [Think-aloud self-monitoring did not interact with task complexity in its effect on problem-solving performance](../claims/no-interaction-self-monitoring-task-complexity-performance.md) [-W] — an instructional effect differs with it
+- [Drawing conditions detected more comprehension errors than reading control, with prompted comparison highest](../claims/drawing-increases-self-monitoring-events.md) [+M] — measured as an outcome of the instruction studied
+- [Metacognitive instruction increased students' declarative knowledge of the taught metacognitive skills](../claims/metacognitive-instruction-declarative-knowledge-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Self-monitoring during illustration inspection was higher for prompted comparison, with no condition differences during reading or drawing](../claims/self-monitoring-during-illustration-inspection.md) [~M] — measured as an outcome of the instruction studied
+- [The majority of self-monitoring events occurred during drawing construction in the draw condition](../claims/self-monitoring-events-during-drawing-majority.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

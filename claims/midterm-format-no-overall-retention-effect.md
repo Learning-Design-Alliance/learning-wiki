@@ -51,3 +51,4 @@ Independent samples t-test comparing retention exam scores of returning students
 - [Midterm format shifts the timing of past-exam review: cumulative students review before the next midterm, non-cumulative students before the final](midterm-format-review-timing.md) — related
 - [Midterm format and cognitive level interact on the retention exam: non-cumulative students retain more on high-order questions](retention-cognitive-level-interaction.md) — related
 - [Students perceive cumulative midterms as more beneficial for retention regardless of the format they experienced](students-prefer-cumulative-midterms.md) — related
+- [Topic order in introductory psychology made no significant difference in achievement on the same 150-item cumulative multiple-choice examination](topic-order-no-final-exam-difference-intro-psych.md) — related

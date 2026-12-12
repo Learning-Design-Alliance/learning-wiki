@@ -51,3 +51,4 @@ Analytical argument illustrated in Figures 7 and 8: a genuine sudden jump and a 
 - [A pilot study found no divergence effect of optimal versus suboptimal test conditions on bimodality of conservation scores](divergence-optimal-test-conditions-pilot-null.md) — related
 - [Model test sessions show significantly more hysteresis, sudden jump, and Maxwell patterns on the hysteresis test than on the control test](hysteresis-flags-exceed-control-test-rate.md) — a narrower finding that bears on this claim
 - [Sudden jumps in conservation acquisition were detected with an eight-month longitudinal study of 100 children using a computerized conservation test](sudden-jump-conservation-acquisition-longitudinal.md) — a narrower finding that bears on this claim
+- [Bimodality, inaccessible region, hysteresis, and sudden jump were clearly observed in the Rule I to Rule II transition; divergence was not observed](catastrophe-flags-rule-i-rule-ii-transition.md) — related

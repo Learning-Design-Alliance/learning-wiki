@@ -68,3 +68,6 @@ Correlation measure on the same 171,989 first actions: the contextual model reac
 - [The contextual guess and slip method is as identifiable as the Dirichlet Priors method](contextual-method-identifiability.md) — related
 - [The Dirichlet Priors and baseline BKT models fail the second empirical degeneracy test for 23% of skills, versus 5% for the bounded approach](dirichlet-baseline-fail-empirical-degeneracy-test2.md) — related
 - [Dirichlet priors biasing student-model search improve predictive accuracy (AUC 0.620 vs 0.614)](dirichlet-priors-improve-student-model-auc.md) — related
+- [Truncating the contextual guess-and-slip training set yields significantly better prediction of future performance than the Dirichlet Priors approach in all three Cognitive Tutor data sets](contextual-trunc-beats-dirichlet-priors-three-tutors.md) — related
+- [Without truncation, the contextual guess-and-slip model significantly underperforms Dirichlet Priors in the Algebra data set because it estimates degenerate slip probabilities](contextual-guess-slip-algebra-degenerate-slip-failure.md) — related
+- [Truncation significantly improves prediction over the non-truncated contextual model in the Middle School and Algebra data sets but not in Geometry](truncation-beats-non-truncated-contextual-ms-algebra.md) — related

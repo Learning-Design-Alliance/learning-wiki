@@ -101,3 +101,4 @@ A direct replication of Mueller and Oppenheimer (2014) that added an eWriter gro
 - [Laptop note-taking duration shows no reliable correlation with exam scores in a lecture course](laptop-note-taking-null-exam-correlation.md) — related
 - [Students become passive note-takers when multimedia courseware dominates college English classes](multimedia-courseware-passive-students.md) — related
 - [University students typing under free-writing conditions type in shorter bursts with longer pauses, more slowly, and with more revisions than when transcribing](free-writing-keystroke-patterns-differ-from-transcription.md) — related
+- [Students typing spontaneously paraphrased rather than self-explained, and paraphrasing correlated only with verbatim learning](spontaneous-typed-paraphrase-dominance-verbatim-only.md) — related

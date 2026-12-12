@@ -71,3 +71,5 @@ Planned contrasts using an ANOVA compared instruction times across the three gro
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
 - [In an industrial training setting, integrated instructions produced superior written test performance to conventional split-source instructions over a 3-month period when material required mental integration to be understood](integrated-instructions-superior-written-tests-exp1.md) — related
+- [For more experienced learners the only significant difference between conditions was instruction time (Experiment 2)](exp2-no-performance-benefit-experienced-learners.md) — related
+- [Diagram alone was studied faster than text alone despite equivalent comprehension](diagram-alone-studied-faster-equivalent-comprehension.md) — related

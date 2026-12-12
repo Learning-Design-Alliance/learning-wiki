@@ -175,3 +175,5 @@ Small randomized experimental studies (Mueller and Dweck 1998) cited under Recom
 - [Effects of implicit theories on goal setting and goal operating are stronger in the presence (vs. absence) of ego threats such as failure feedback](ego-threat-moderates-mindset-selfregulation-links.md) — related
 - [Controlling, punitive or uninvolved parental styles relate to poorer achievement, while supportive autonomy-encouraging styles relate to better achievement, per the review's report](parental-control-versus-support-achievement.md) — related
 - [Positive teacher feedback increases mastery and performance-approach goals and reduces performance-avoidance goals, while negative feedback does the reverse](positive-negative-feedback-goal-orientations.md) — related
+- [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — a narrower finding that bears on this claim
+- [Task-oriented students value and use deeper processing study strategies more than ego-oriented students](task-orientation-deep-processing-strategies-lepper-1988.md) — related

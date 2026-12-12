@@ -76,3 +76,5 @@ Subtraction-logic task comparison reported in the article: differences between t
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — related
 - [Prior research found context personalization to student interests associated with improved engagement, performance, and learning outcomes in algebra](walkington-interest-contextualization-engagement-performance.md) — related
 - [Beginning algebra students performed worse on equations than on matched word problems, revealing expert blind spot](students-verbal-problems-easier-than-symbolic.md) — related
+- [Students were significantly worse at translating two-step algebra story problems than matched one-step problems, and instruction targeting the integrative KC improved performance](two-step-algebra-integrative-kc.md) — possibly the same claim (merge candidate)
+- [Beginning algebra students performed worse on equations than word problems, contrary to teachers' beliefs](beginning-algebra-equations-worse-than-word-problems.md) — related

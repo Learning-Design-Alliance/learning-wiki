@@ -50,3 +50,4 @@ Secondary analysis of the International Study of Educational Achievement (Husen,
 - [Homework effort correlates with test achievement as a stable linear 'academic main sequence' in introductory physics, at least until about 2016](academic-main-sequence-homework-effort-predicts-test-achievement.md) — related
 - [Each additional hour of homework is associated with about 0.335 fewer hours of nightly sleep, and electronic device use is also negatively associated](homework-device-use-reduce-sleep-duration.md) — related
 - [Hours spent studying before the test were similar across shifts and did not correlate with sleep before the test or with test performance](study-hours-null-association.md) — related
+- [Across four years of school arithmetic mastery learning, the slowest 25 percent of students took increasingly longer relative to the fastest 25 percent](study2-slow-fast-time-ratio-increased.md) — related

@@ -76,3 +76,4 @@ Experiment 2 certainty analysis: three-way strategy-by-accuracy-by-certainty int
 - [The game group gave more 'I don't know' responses and fewer wrong answers than the control group, suggesting greater recognition of knowledge gaps](diabe-teach-idontknow-versus-guessing.md) — related
 - [Analysis of errors in VSA examinations is possible and affords greater insight into students' knowledge and understanding than SBA analysis](vsa-error-analysis-possible-insight.md) — related
 - [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](lower-prior-certainty-benefited-more.md) — related
+- [Confidence ratings provided no additional insights into the recognition effects in Experiment 1](confidence-ratings-no-additional-insights.md) — reports the opposite

@@ -65,3 +65,4 @@ Exploratory factor analysis of the adapted simulation rubric reported in Results
 - [The knowledge section of the liberal birthing position questionnaire shows good reliability and structural validity, with four factors explaining 41.0% of variance and Cronbach's alpha of 0.890](knowledge-section-28-items-reliable-valid.md) — related
 - [Quality of self-explanations is a multidimensional construct rather than a unidimensional one](self-explanation-quality-multidimensional.md) — related
 - [The custom cognitive-skill questionnaire showed strong reliability and validity](pbl-cognitive-skill-measurement-model-reliability.md) — a narrower finding that bears on this claim
+- [A five-dimensional item response model fit the genetics assessment data significantly better than a unidimensional model, supporting the constructs' distinctness](five-dimensional-irt-fit-genetics-constructs.md) — reports the opposite

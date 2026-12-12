@@ -72,3 +72,5 @@ The article describes an interaction between reasoning quality and cognitive sta
 - [Cognitive conflict between peers is as likely to lead to regression as to development unless conditions of reasoning and cognitive state are specified](conflict-development-or-regression-conditions.md) — a broader claim this one bears on
 - [Equal-rule pairs showed no development; children paired with a same-rule partner declined slightly on average](equal-rule-pairs-no-development.md) — related
 - [The quality (level) of reasoning children were exposed to, not rule difference, was the most significant factor in cognitive change](reasoning-quality-decisive-factor.md) — related
+- [Children using rules allowing confident prediction were far less likely to be shifted during collaboration](tudge-confidence-rules-resist-shift.md) — related
+- [Partners' voiced reasoning level predicted whether target children improved or regressed](tudge-partner-reasoning-level-effect.md) — related

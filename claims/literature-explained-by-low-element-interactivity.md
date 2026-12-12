@@ -52,3 +52,4 @@ The article's narrative review of studies such as DeCaro and Rittle-Johnson (201
 - [Element interactivity and expertise reversal effects: cognitive load effects diminish and may reverse as expertise increases because known elements chunk into single elements](expertise-reversal-effect-element-interactivity.md) — a broader claim this one bears on
 - [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — a broader claim this one bears on
 - [Experiment 1: explicit instruction first was superior to problem-solving first on similar post-test questions (d = 0.56)](exp1-explicit-first-superior-similar-questions.md) — related
+- [Improving procedural knowledge through practice can improve conceptual knowledge, but not all types of procedural practice do](practice-sequencing-supports-both-knowledge-types.md) — related

@@ -65,3 +65,4 @@ Simulation of the extended model on the divergence test items across 1680 test s
 
 ## Related Claims
 - [Divergence has not been used as a stage-transition criterion and lacks direct experimental evidence in cognitive developmental psychology](divergence-flag-lacks-direct-evidence.md) — a broader claim this one bears on
+- [Bimodality, inaccessible region, hysteresis, and sudden jump were clearly observed in the Rule I to Rule II transition; divergence was not observed](catastrophe-flags-rule-i-rule-ii-transition.md) — possibly the same claim (merge candidate)

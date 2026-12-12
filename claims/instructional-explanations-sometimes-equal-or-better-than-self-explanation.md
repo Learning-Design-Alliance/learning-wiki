@@ -123,3 +123,5 @@ and transfer"
 - [At this age level the problem-solving method need not be more time-consuming than expository instruction](problem-solving-not-more-time-consuming.md) — related
 - [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — related
 - [Self-explanation prompts did not improve learning more than solving additional practice problems at equal time on task](self-explanation-no-benefit-over-extra-practice.md) — related
+- [Computer-delivered content-free prompts elicited effective self-explanations, with human and automatic prompting equally effective](computer-prompted-self-explanation-human-automatic-equivalent.md) — related
+- [Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related

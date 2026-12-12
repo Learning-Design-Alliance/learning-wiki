@@ -49,3 +49,4 @@ Evaluation of Andes1's Bayesian plan recognition: 40 snapshots of students' work
 - [LLMs and instructors agree broadly on where feedback belongs but diverge on exact sentence spans, with span overlap strongly goal-dependent and LLMs highlighting more of each essay](llm-instructor-span-overlap-goal-dependent.md) — related
 - [Survey data indicate the ability signal had informational value, leading students to revise self-assessed ability and AP plans consistent with Bayesian learning](ability-signal-informational-value-bayesian-updating.md) — related
 - [Feedback givers agree on exact urgency tiers only about a fifth of the time, with most disagreements off by a single tier](low-urgency-rank-agreement.md) — related
+- [The Bayesian student modeling technique was not the source of Andes1's tutoring power and was removed in Andes2](bayesian-student-modeling-not-andes-power-source.md) — related

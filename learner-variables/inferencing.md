@@ -13,7 +13,7 @@ generated:
 # Inferencing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 64 claims (49 show a difference, 9 mixed, 6 no difference) · 43 studies (26 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 10 of 43 report an effect size · 63 claims rest on one study
+> **Evidence** · 65 claims (49 show a difference, 9 mixed, 7 no difference) · 44 studies (27 causal, 6 associational, 4 review, 3 design, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 10 of 44 report an effect size · 64 claims rest on one study
 
 ## Description
 Inferencing is the work a reader does to supply meaning a text does not state outright: linking one sentence to another, connecting the text to what the reader already knows or has experienced, and adding what is learned to existing knowledge. It supports reading comprehension, and the Learner Variability Navigator notes that it develops with age, moving from inferences drawn from within the text towards deeper inferences that draw on the reader's own knowledge. It is usually assessed through comprehension questions that ask for information the text implies rather than states; LVN lists no dedicated measure for it.
@@ -103,6 +103,7 @@ It matters most in middle and high school, where subject-specific texts assume b
 - [Intervention conditions altered relations between component skills and posttest comprehension: word reading mattered only in BAU, vocabulary in TX1, and inferencing and background knowledge in TX2](../claims/intervention-alters-dime-structure-posttest.md) [~M] — learners who differ on it differ in outcomes
 - [Analysis, inferencing and deduction scores improved significantly after the Telegram-mediated program, with a medium effect size for analysis (0.56) and a low one for inferencing (0.39)](../claims/analysis-inferencing-deduction-significant-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Within the inquiry-creative group, the analysis indicator showed a high increase while inference, evaluation, and decision-making increased at moderate levels](../claims/analysis-indicator-highest-gain-inquiry-creative.md) [+M] — measured as an outcome of the instruction studied
+- [Diagram condition did not affect scores on inference questions in Experiment 1](../claims/no-diagram-effect-inference-questions-exp1.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 <!-- The Learner Variability Navigator lists no measures for this factor. -->

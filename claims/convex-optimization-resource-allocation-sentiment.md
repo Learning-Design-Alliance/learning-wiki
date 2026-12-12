@@ -66,3 +66,4 @@ Numerical optimization results shown in Fig. 7 for the power-function influence 
 ## Related Claims
 - [Optimal AI allocation concentrates resources on components above a common residual-gap threshold, yielding over 14% greater gain than proportional allocation](optimal-ai-allocation-exceeds-proportional.md) — related
 - [Additional AI-assisted learning budget yields diminishing returns in final mastery](diminishing-returns-ai-budget.md) — related
+- [Practice length optimization: optimal study duration found by maximizing LE weight per unit time under diminishing marginal returns](practice-length-optimization-diminishing-returns.md) — related

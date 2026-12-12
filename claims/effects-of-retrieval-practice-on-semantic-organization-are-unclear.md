@@ -94,3 +94,5 @@ The chapter reports Whiffen and Karpicke (2017): "initial retrieval practice wit
 - [Inducing learners to recollect the prior study episode during retrieval practice enhances retention even when reexposure and initial success are held constant](recollecting-the-prior-study-episode-during-retrieval-enhances-retention.md) — related
 - [Retrieval practice enhances final-test recollection of contextual details and speeds final retrieval, as shown by list discrimination, response time, and cumulative recall measures](retrieval-practice-enhances-final-context-memory-and-memory-search-efficiency.md) — related
 - [There is currently no direct empirical connection established between teachers' learning about retrieval practice and their classroom implementation of it](no-empirical-link-scicomm-classroom-implementation.md) — related
+- [Expecting a final test increases category clustering of output in final free recall](expectancy-increases-category-clustering-recall.md) — related
+- [Taking initial tests on a series of word lists enhances final free-recall performance relative to studying without initial tests](initial-testing-enhances-final-recall.md) — related

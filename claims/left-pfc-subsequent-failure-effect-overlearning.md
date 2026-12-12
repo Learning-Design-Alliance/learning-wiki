@@ -69,3 +69,4 @@ Exploratory whole-brain analysis (P < 0.001, cluster-size corrected via Monte Ca
 - [Initial study trials show subsequent memory effects in left-hemisphere ROIs, but restudy trials after initial study show none](restudy-trials-no-subsequent-memory-effects.md) — related
 - [Brain activation during successful retrieval predicts whether the same word pair will be recalled correctly on a later test](retrieval-activation-predicts-later-recall.md) — related
 - [Right PFC and right PPC predict subsequent memory during retrieval but not during encoding, whereas left PFC, left PPC and bilateral hippocampus show encoding subsequent-memory effects](right-pfc-ppc-retrieval-only-subsequent-memory.md) — related
+- [Overlearning shifted retrieval-related activity from hippocampus toward ventrolateral prefrontal and semantic-network cortex](overlearning-shifts-retrieval-activity-hippocampus-to-vlpfc.md) — related

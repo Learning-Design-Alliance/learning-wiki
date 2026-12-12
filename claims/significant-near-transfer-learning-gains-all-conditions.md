@@ -52,3 +52,4 @@ Repeated-measures ANOVA with test administration as within-subjects variable and
 - [Self-explanation effects hold on far-transfer but not near-transfer questions in a geometry classroom study](self-explanation-far-transfer-geometry-classroom.md) — related
 - [Overall performance improved significantly for far transfer (r = 0.53) but not for near transfer (r = 0.30, p = 0.19)](far-transfer-total-score-gain-not-near.md) — reports the opposite
 - [Near transfer questions are answered better than far transfer questions regardless of intervention](near-transfer-exceeds-far-transfer.md) — related
+- [Self-explanation condition showed lower normalized assistance scores than the paraphrase condition on a magnetism homework problem measuring between-domain far transfer](hausmann-vanlehn-se-magnetism-far-transfer.md) — related

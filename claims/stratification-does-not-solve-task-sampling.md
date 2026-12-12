@@ -50,3 +50,4 @@ A post-hoc stratified G study treating Electric Mysteries and Bugs as two strata
 - [The major source of measurement error in performance assessment stability is the person by occasion (residual) interaction](person-by-occasion-residual-dominant-error.md) — related
 - [Aggregating three hands-on investigations into a total science achievement score substantially increases cross-occasion generalizability, reaching 0.80 with two occasions](aggregated-investigations-increase-generalizability.md) — related
 - [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — related
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — a broader claim this one bears on

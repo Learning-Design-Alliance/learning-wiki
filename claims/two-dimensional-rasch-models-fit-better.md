@@ -54,3 +54,4 @@ Likelihood-ratio model comparison in ConQuest on the 128-item competence test (1
 - [Rasch analysis did not support unidimensionality of the LBCS knowledge and skills dimension](lbcs-rasch-unidimensionality-not-supported.md) — related
 - [Deviance is preferable to Pearson's X² for assessing goodness of fit after maximum-likelihood parameter estimation](deviance-preferred-over-pearson-chi-square.md) — related
 - [Cognitive dispositions of adaptive intervention competence for teaching simulations and mathematical modelling with digital tools are described better by a two-dimensional than a one-dimensional Rasch model.](two-dimensional-rasch-model-adaptive-intervention-competence.md) — related
+- [A five-dimensional item response model fit the genetics assessment data significantly better than a unidimensional model, supporting the constructs' distinctness](five-dimensional-irt-fit-genetics-constructs.md) — possibly the same claim (merge candidate)

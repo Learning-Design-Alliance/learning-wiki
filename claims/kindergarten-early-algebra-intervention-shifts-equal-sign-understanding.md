@@ -77,3 +77,4 @@ Same earlier single-group study (Sung et al., 2021), summarised in this article:
 - [Relational understandings of the equals sign are associated with middle grades mathematics success](relational-equals-sign-understanding-middle-grades-success.md) — related
 - [Only low-working-memory-capacity students benefited from making pointing gestures when explaining number equations (review attributes this to Marstaller & Burianová, 2013)](low-wmc-students-benefit-from-pointing-gestures.md) — related
 - The authors conclude that elementary students are capable of sophisticated functional thinking and that this calls into question the lack of focus on covarying quantities in many elementary curricula and standards — related
+- [Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures](relational-definition-order-effect-math-equivalence.md) — related

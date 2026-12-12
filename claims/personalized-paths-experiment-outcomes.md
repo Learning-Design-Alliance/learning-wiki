@@ -68,3 +68,4 @@ ANCOVA on post-test scores (20 items) with pre-test as covariate in the same 120
 - [Providing key features during case comparison reduces learning time](key-features-reduce-learning-time.md) — related
 - [In the 12-week quasi-experiment the experimental group's learning trajectory was significantly steeper than the control group's (group × time β = 0.52, 95% CI 0.31–0.73), with comparable baseline D-scores](experimental-group-steeper-learning-trajectory.md) — related
 - Students using the redesigned tutor achieved significantly higher post-test scores than control students, controlling for pre-test scores — related
+- [Students using the optimized Cognitive Tutor saved around 22 minutes of tutoring time (a 12% reduction), with the largest savings in the over-practiced early units](optimized-tutor-saved-22-minutes-tutoring-time.md) — related

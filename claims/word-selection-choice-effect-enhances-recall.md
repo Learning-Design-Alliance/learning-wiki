@@ -53,3 +53,4 @@ Experiment 3 with 102 undergraduates asked only to circle two words and underlin
 - [Under sequential presentation with Likert ratings for every word, no memory benefit emerged for items judged likely to be forgotten; negative ratings predicted the poorest recall](sequential-likert-no-forget-reactivity.md) — related
 - [When the number of remember, forget, and unselected words was equated, words predicted to be forgotten were recalled similarly to unselected words](equated-predictions-forget-similar-to-unselected.md) — related
 - [Words participants said they would remember were recalled earlier in output than words predicted to be forgotten or words not given a prediction](remember-predictions-recall-and-output-order.md) — related
+- [The note-taking treatment showed no significant effect on test performance, with review benefiting only the click-select and unrestricted conditions](no-learning-advantage-note-taking-treatments.md) — related

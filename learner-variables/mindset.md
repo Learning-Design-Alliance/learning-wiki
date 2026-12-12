@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 139 claims (76 show a difference, 49 mixed, 14 no difference) · 63 studies (29 associational, 17 causal, 8 review, 5 quant-synthesis, 4 theoretical), `q1`–`q4` · 22 of 63 report an effect size · 136 claims rest on one study
+> **Evidence** · 140 claims (77 show a difference, 49 mixed, 14 no difference) · 64 studies (30 associational, 17 causal, 8 review, 5 quant-synthesis, 4 theoretical), `q1`–`q4` · 22 of 64 report an effect size · 137 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -173,6 +173,7 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [Maladaptive coping completely mediated the relation between growth mindset and school-related resilience in the total sample](../claims/maladaptive-coping-mediation-mindset-resilience.md) [+M] — learners who differ on it differ in outcomes
 - [Maladaptive coping mediated the mindset–resilience relation only in the growth mindset intervention group, not the control group (exploratory)](../claims/maladaptive-coping-mediation-growth-mindset-group-only.md) [~M] — learners who differ on it differ in outcomes
 - [No significant intervention effects on the development of entity implicit theories, but experimental and control groups differed overall in entity implicit theories](../claims/vr-entity-theories-group-main-effect-no-interaction.md) [-M] — measured as an outcome of the instruction studied
+- [Entity theory of intelligence positively predicts work avoidance goal pursuit](../claims/entity-theory-predicts-work-avoidance.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]

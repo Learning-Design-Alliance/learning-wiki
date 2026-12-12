@@ -77,3 +77,4 @@ Null finding from the same enrollment-effect models: ninth-grade math test score
 - [Remediation requirements are not a primary driver of low college degree completion rates](remediation-not-primary-driver-low-completion.md) — related
 - [Enrolling in English I instead of remedial English increased credit earning with no adverse consequences, but few other benefits](english-enrollment-credit-gains-few-benefits.md) — related
 - [The intervention increased rates of earning college credit graded by professors blind to the intervention, including in majority low-SES classrooms](college-credit-outcome-rules-out-lenient-grading.md) — related
+- [A Beijing class completed the 3-year algebra and geometry curriculum in 2 years with slightly higher test scores than regular classes](three-year-chinese-curriculum-completed-in-two-years.md) — related

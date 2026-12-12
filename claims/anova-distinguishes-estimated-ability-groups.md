@@ -70,3 +70,4 @@ Post hoc analysis within the same experimental group: 'a Bonfe r roni p ost hoc 
 - [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [ANOVA showed a significant difference in reading comprehension posttest performance among the three strategy groups](anova-significant-posttest-difference-three-groups.md) — related
 - [A one-way ANOVA on the same data verified the t-test finding that the experimental group outperformed the control group on total marks](anova-verifies-prw-total-score-advantage.md) — related
+- [Instructional sequence led to statistically significant posttest differences at the .01 level, accounting for an estimated .39 of posttest variance](instructional-sequence-significant-posttest-effect.md) — a narrower finding that bears on this claim

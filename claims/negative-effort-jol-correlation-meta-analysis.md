@@ -76,3 +76,4 @@ The review reports this moderator from the same meta-analysis: under goal-driven
 - [Mental effort and judgments of learning show a medium-sized negative correlation, moderated by regulation mode and task type](mental-effort-jol-negative-correlation-moderators.md) — possibly the same claim (merge candidate)
 - [Prior meta-analysis found a negative medium-sized effort–monitoring correlation (r = -0.35), attenuated under goal-driven manipulations](baars-2020-effort-monitoring-correlation-negative-medium.md) — related
 - [Perceived mental effort is negatively associated with monitoring judgments (β = -0.19) in a meta-analytic structural equation model](mental-effort-negatively-related-to-monitoring-judgments-masem.md) — related
+- [Proximal measures of local performance and judgments of learning are sometimes negatively correlated with desired long-term learning outcomes](proximal-measures-negative-long-term-correlation.md) — related

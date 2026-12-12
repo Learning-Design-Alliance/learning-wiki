@@ -100,3 +100,4 @@ Coefficients from Model 5a on the CPS grade dataset show these differences exist
 - [The percent grade scale amplifies the racial/ethnic grade gap by over 30% beyond the 4-point-scale base level.](percent-scale-amplifies-grade-gap.md) — related
 - [Students from underrepresented racial/ethnic groups receive a course grade penalty of 0.225 grade points under 4-point grading compared to their peers.](urm-grade-penalty-clasp4.md) — related
 - [Women outperform men on writing tests, and minority ethnic groups score relatively lower on multiple-choice than on essay formats](writing-test-group-differences-format.md) — related
+- [Tulsa pre-K attendance was not associated with high school ACT/SAT scores, GPA, AP/IB course counts, or advanced math taking](tulsa-prek-no-high-school-achievement-association.md) — related

@@ -67,3 +67,6 @@ Analysis of Table 9 statistics for Compose-by-multiplication before and after sp
 ## Related Claims
 - [LFA detects hidden knowledge components as learning-curve blips without visual inspection, as in the Compose-by-multiplication split](lfa-detects-hidden-blip-cm-split.md) — related
 - [Fitting the extended power-law logistic model yields per-skill initial difficulty and learning rates, with Pentagon-area hardest and Parallelogram-area easiest](lfa-skill-difficulty-learning-rates.md) — related
+- [Splitting Compose-by-multiplication by geometric quantity reveals a hidden knowledge component: CMsegment starts at .32 success probability while CMarea ends at .96](cm-segment-blip-hidden-knowledge-component.md) — related
+- [LFA analysis of 1997 Cognitive Tutor log data identified over-practiced easy KCs and under-practiced difficult KCs](lfa-identified-over-and-under-practiced-kcs.md) — a narrower finding that bears on this claim
+- [LFA parameter estimates identify over-taught and under-taught skills: Parallelogram-side is over-practiced while Trapezoid-height and CMsegment are under-practiced](lfa-identifies-over-and-under-taught-skills.md) — possibly the same claim (merge candidate)

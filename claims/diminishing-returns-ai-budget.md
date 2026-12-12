@@ -51,3 +51,4 @@ Budget sensitivity simulation varying per-component AI budget from 0 to 1 (Fig. 
 - [Increasing LoRA rank raises absolute ROUGE-L gains but produces diminishing returns in performance per million adapter parameters](lora-rank-diminishing-parameter-efficiency-returns.md) — related
 - [Resource allocation across education sessions can be formulated and solved as a convex optimization problem maximizing terminal student sentiment](convex-optimization-resource-allocation-sentiment.md) — related
 - Retrieval depth k shows diminishing returns: large hint blocks become counterproductive, with a sharp drop at k=9 in ALFWorld and reduced scores at k=6 and 9 in WebShop — related
+- [Practice length optimization: optimal study duration found by maximizing LE weight per unit time under diminishing marginal returns](practice-length-optimization-diminishing-returns.md) — related

@@ -20,7 +20,7 @@ sources:
 > **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q4` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
-SBI's theoretical framework is "an elaboration of schema theory" guided by cognitive models of mathematical problem solving (Mayer, 1999). The intervention integrates four major components: a focus on the mathematical structure of problems, use of visual representations (schematic diagrams), explicit problem solving and metacognitive strategy instruction, and an emphasis on procedural flexibility. These components correspond with What Works Clearinghouse recommendations and address CCSS mathematical practices. Instruction uses the four-step DISC strategy (Discover the problem type, Identify information, Solve, Check) with teacher modeling, scaffolded dialogues, and deep-level questions.
+SBI's theoretical framework is "an elaboration of schema theory" guided by cognitive models of mathematical problem solving ([Mayer, 1999](https://doi.org/10.1037/0022-0663.91.4.638)). The intervention integrates four major components: a focus on the mathematical structure of problems, use of visual representations (schematic diagrams), explicit problem solving and metacognitive strategy instruction, and an emphasis on procedural flexibility. These components correspond with What Works Clearinghouse recommendations and address CCSS mathematical practices. Instruction uses the four-step DISC strategy (Discover the problem type, Identify information, Solve, Check) with teacher modeling, scaffolded dialogues, and deep-level questions.
 
 ## Design Implications
 

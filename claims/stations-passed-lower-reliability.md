@@ -51,3 +51,4 @@ Normative recommendation in the same section, citing Clauser and colleagues. One
 - [Measurement error can compound under conjunctive rules, so more information does not always increase decision accuracy](measurement-error-compounds-conjunctive-rules.md) — related
 - [Minimum-number-of-stations-passed standards in OSCEs are widely required but under-theorised, with an absence of detail on how to set such a standard defensibly](mnsp-standards-under-theorised-in-osces.md) — related
 - [The Hungarian analytic scoring scale showed high reliability (Cronbach's Alpha 0.83) in this study](hungarian-analytic-scale-reliability-083.md) — reports the opposite
+- [Total-score reliability and rater consistency were higher than trait-score values, favoring the compensatory strategy over conjunctive trait decisions](compensatory-total-score-reliability-advantage.md) — related

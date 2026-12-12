@@ -54,3 +54,4 @@ Think-aloud study of twelve 10th-graders, each performing three selection tasks 
 - [Secondary school students selecting tasks without guidance base most selections on content and rarely on difficulty or support level](students-select-tasks-mostly-on-content.md) — related
 - [Students reported problems in the contemplative teaching setting, including teacher-centeredness and difficulty thinking deeply](problems-in-contemplative-classroom.md) — related
 - [A problem-solving based self-regulated learning strategy significantly affected tenth graders' metacognitive ability in simple harmonic motion compared with Discovery Learning](srl-problem-solving-metacognitive-effect.md) — related
+- [Protocol analysis shows students built and debugged factoring procedures during the session, with the Part III sign rules hardest to verbalize](protocol-students-debug-factoring-procedures-part-iii-hardest.md) — related

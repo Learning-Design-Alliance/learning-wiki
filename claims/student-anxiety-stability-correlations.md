@@ -49,3 +49,4 @@ Preliminary bivariate correlation analysis (Table 2) of student anxiety measures
 - [Teachers' beginning-of-year anxiety for teaching mathematics, science, or ELA shows no direct significant association with students' end-of-year anxiety in that content area](no-direct-teacher-student-content-area-anxiety-association.md) — related
 - [Math achievement and math anxiety show reciprocal longitudinal relationships in primary school children: achievement at T1 predicts anxiety at T2 and anxiety at T1 predicts achievement at T2](reciprocal-theory-math-anxiety-achievement-primary-school.md) — related
 - [Teachers' years of experience correlate negatively with their mathematics and ELA anxiety but show no association with science anxiety](teacher-experience-math-ela-anxiety-correlation.md) — related
+- [Students' time needs were stable across the four years, with grade-2 total time correlating 0.68 with grade-4 time](study2-time-needs-stable-intercorrelations.md) — related

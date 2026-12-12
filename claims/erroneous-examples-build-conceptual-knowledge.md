@@ -105,3 +105,5 @@ Fourth- and fifth-grade students (N=74) learned decimal magnitude in a brief tut
 - [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — related
 - Prior studies reported that self-explanation supported by worked examples was more effective than the strategy alone and improved programming code writing and debugging — related
 - Providing correct and incorrect worked examples can improve learning, perhaps especially for disadvantaged students — related
+- [Self-explanation and analogical comparison of worked examples each improved multiple-choice conceptual understanding beyond the traditional worked example (reading) condition in classroom physics](self-explanation-analogy-conceptual-gains-classroom-physics.md) — related
+- [When learning with incorrect solutions, the quality of self-explanations was strongly related to transfer performance](self-explanation-quality-transfer-incorrect-solutions.md) — related

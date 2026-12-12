@@ -56,3 +56,4 @@ Descriptive analysis of the N = 360 repeated-measures sample plotted across meas
 - [Perceived task difficulty correlates negatively with self-assessed understanding and with interest at essentially all measurement points, while interest and self-assessed understanding correlate positively throughout](difficulty-negative-interest-understanding-positive-correlations.md) — related
 - [Perceived cognitive load did not differ significantly across instructional conditions and did not moderate the fading effect](cognitive-load-no-condition-differences.md) — related
 - [Students find the introductory theory portion of the masterclass difficult and prefer practical experiments](masterclass-theory-intro-found-difficult.md) — a narrower finding that bears on this claim
+- [Perceived mental effort during specific instruction did not differ across the conventional, worked, and completion conditions](equal-mental-effort-during-instruction.md) — related

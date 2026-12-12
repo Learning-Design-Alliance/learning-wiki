@@ -214,3 +214,7 @@ Most figures were read from the authors' accepted manuscript, which this wiki ca
 - [Controlling, punitive or uninvolved parental styles relate to poorer achievement, while supportive autonomy-encouraging styles relate to better achievement, per the review's report](parental-control-versus-support-achievement.md) — related
 - [The home math environment is positively and statistically significantly correlated with children's math achievement (average weighted r = .13)](hme-math-achievement-correlation-r13.md) — related
 - [Parental involvement shows a positive, significant meta-analytic effect on high school achievement](parental-involvement-positive-achievement.md) — related
+- [Perceived homework conflict and parental interference are negatively related to students' educational outcomes](homework-conflict-interference-negative-outcomes.md) — related
+- [Parental homework involvement relates more strongly to motivational outcomes than to achievement outcomes](homework-involvement-stronger-motivational-outcomes.md) — related
+- [Perceived parental support and competence to help with homework are positively related to educational outcomes](parental-support-competence-positive-outcomes.md) — a narrower finding that bears on this claim
+- [Family background shows small associations with parental homework involvement, strongest for perceived competence and support](family-background-weakly-predicts-homework-involvement.md) — related

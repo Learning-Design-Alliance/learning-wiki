@@ -48,3 +48,4 @@ Cross-sectional manipulation study reported as the authors' own prior work: chil
 - [Sudden Jump Conservation Acquisition Longitudinal](sudden-jump-conservation-acquisition-longitudinal.md)
 - [Sudden jumps in the hysteresis test tend to occur at small distance differences for both children and the model](sudden-jumps-at-small-distance-differences.md) — related
 - [Model test sessions show significantly more hysteresis, sudden jump, and Maxwell patterns on the hysteresis test than on the control test](hysteresis-flags-exceed-control-test-rate.md) — related
+- [Bimodality, inaccessible region, hysteresis, and sudden jump were clearly observed in the Rule I to Rule II transition; divergence was not observed](catastrophe-flags-rule-i-rule-ii-transition.md) — related

@@ -60,3 +60,4 @@ The review's synthesis of the special-issue worked example experiments (van Gog 
 - Acquired skill of a very special sort influences other activities, sometimes helping and sometimes hindering them — related
 - [Practice tests are probably more effective than restudying for both retention of information and transfer of knowledge or skills.](practice-tests-probably-more-effective-than-restudying.md) — reports the opposite
 - [Participant population and materials have little effect on retention-function shape when initial learning level is controlled; testing procedures have a minor influence except savings](retention-shape-robust-to-population-materials.md) — related
+- [Learning was best when source materials were problems to be solved rather than examples to study (Experiment 1)](experiment1-sources-as-problems-beat-examples.md) — reports the opposite

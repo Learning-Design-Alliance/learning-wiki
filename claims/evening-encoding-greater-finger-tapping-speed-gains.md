@@ -56,3 +56,4 @@ Randomized parallel-group experiment (25 per group) on a five-element finger-tap
 - [Skill acquisition during a finger-tapping training session does not differ according to time of day of training](motor-acquisition-independent-of-time-of-day.md) — related
 - [Mere passage of time awake after evening training does not produce offline skill improvement; the night of sleep is the key factor](passage-of-time-awake-does-not-consolidate.md) — related
 - [The evening group's 24 h skill improvement reflects offline learning rather than a simple continuation of practice](evening-offline-gain-exceeds-practice-continuation.md) — related
+- [Posttraining sleep enhances overall finger sequence tapping performance compared with an equal interval of daytime wakefulness](sleep-enhances-overall-finger-sequence-performance.md) — related

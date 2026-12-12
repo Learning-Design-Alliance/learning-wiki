@@ -49,3 +49,5 @@ Analytical model-theoretic result reported for the G-DINA framework: in its "sat
 - [With appropriate constraints, several commonly used cognitive diagnosis models are special cases of the general G-DINA framework models](constrained-gdina-special-cases-common-cdms.md) — related
 - [Because the log-linear latent variable model is general for cognitive diagnosis, new alternatives for the attribute-mastery-to-correct-response functional relationship are discussed](new-functional-relationship-alternatives-log-linear-cdm.md) — related
 - [Restricted estimation improves model fit and item parameter recovery in simulation, with the largest item-parameter gains for the saturated GDINA model](restricted-estimation-fit-rmse-simulation.md) — related
+- [Saturated general CDMs under identity, logit, and log links fit identically, but their additive cases cannot be used interchangeably](saturated-general-cdms-equivalent-additive-not.md) — possibly the same claim (merge candidate)
+- [Wald test comparing reduced to saturated G-DINA models shows nominal Type I error rates and power of 1.0 in simulation](wald-test-type-i-error-and-power-gdina.md) — related

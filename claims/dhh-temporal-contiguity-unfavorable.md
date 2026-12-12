@@ -56,3 +56,4 @@ Some respondents suggested that the simultaneous timing of events across visual,
 - [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
 - [Contiguity effects show no statistically reliable difference between static and dynamic presentation of visual information](static-dynamic-presentation-no-moderation.md) — related
 - [Temporal cueing of event boundaries, such as adding key frames to dynamic visualizations, improves posttest performance](temporal-cueing-event-boundaries-improves-learning.md) — related
+- [No temporal-contiguity advantage for narration groups on recall or transfer, but sequential text beat simultaneous text on matching (Experiment 2)](temporal-contiguity-effects-exp2.md) — reports the opposite

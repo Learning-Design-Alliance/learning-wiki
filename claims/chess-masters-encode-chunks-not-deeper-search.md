@@ -78,3 +78,4 @@ The review reports the cited control experiment (Chase & Simon, 1973) as ruling 
 - [Long pauses between successively placed pieces mark perceptual chunk boundaries in both tasks](two-second-pause-marks-chunk-boundary.md) — related
 - [Chess masters reproduce real game positions from brief exposure with high accuracy, but their advantage disappears with random board arrangements](chess-expert-memory-disappears-random-boards.md) — related
 - [Superior memory is not driven by exceptional intellectual ability or structural brain differences](superior-memory-not-driven-by-intellect-or-brain-structure.md) — related
+- [Chunks defined by the 2-second criterion tend to remain intact on subsequent recall trials](chess-chunks-stable-across-trials.md) — related

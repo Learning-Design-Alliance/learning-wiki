@@ -51,3 +51,4 @@ Descriptive analysis of log data and daily diaries from 189 fifth graders over u
 - [Between-person value is weakly linked to app engagement, with no significant between-person links to subjective engagement measures](between-person-value-engagement-weak-correlation.md) — related
 - [The three-phase model received partial support with weak self-report–behaviour correspondence in fifth graders' mobile vocabulary learning](partial-support-three-phase-model-weak-selfreport-links.md) — related
 - [Real-time motivation and engagement of Year 7 students varies mostly between students (average 67%) and between lessons (average 29%), with little variance between days and weeks (average 2%)](between-student-between-lesson-variance-real-time-me.md) — related
+- [Variability in motivation and engagement between school days, and between weeks, is small](minimal-between-day-between-week-variance.md) — related

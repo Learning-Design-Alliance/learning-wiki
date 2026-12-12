@@ -54,3 +54,4 @@ Individual experimental studies reviewed in the training section: "students who 
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Explanation prompts direct attention to targeted information and can reduce attention to other important information](explanation-prompts-redirect-attention-with-hidden-costs.md) — related
 - [Hybrid training fosters far transfer of metacognitive skills to a new cognitive strategy, though one hybrid condition did not beat control](hybrid-training-fosters-far-transfer-metacognitive-skills.md) — related
+- [Metacognitive instruction improved performance on a novel self-guided learning activity (preparation for future learning)](metacognitive-instruction-preparation-future-learning.md) — related

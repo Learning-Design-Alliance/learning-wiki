@@ -52,3 +52,4 @@ Stepwise regression of Day 3 performance on goal, math achievement, PRO frequenc
 - [Performance goals reduce the number of problems low achievers solve, but do not affect medium or high achievers](performance-goals-detriment-low-achievers-problem-solving.md) — related
 - [Prior knowledge predicts problem-solving ability](prior-knowledge-predicts-problem-solving.md) — related
 - [Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones](aptitude-process-interactions-help-seeking.md) — related
+- [Help-seeking tendencies predict third-quarter grades controlling for first-quarter grades](help-seeking-predicts-quarter3-grades.md) — related

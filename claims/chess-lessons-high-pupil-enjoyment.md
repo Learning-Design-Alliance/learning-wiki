@@ -54,3 +54,4 @@ Complementary process evaluation survey data from intervention schools: "92 perc
 - [One year of chess lessons had no positive impact on Key Stage 2 maths, reading or science attainment in a large English clustered RCT](chess-primary-schools-null-ks2-attainment.md) — related
 - [Chess tutors without strong class management and teaching skills struggled to keep all children engaged in the lessons](chess-tutors-class-management-engagement.md) — related
 - [Game acceptance was high among intervention children, who reported feeling good, strong, and relaxed during play](kop-game-acceptance-children.md) — related
+- [Offering incidental choice increased children's willingness to give up free time to keep playing the game](cordova-lepper-1996-choice-willingness-free-time.md) — related

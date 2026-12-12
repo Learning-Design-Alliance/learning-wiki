@@ -70,3 +70,4 @@ Follow-up correlation treating age as continuous confirmed the group analysis: t
 - [Memory for incidental scholastic facts is worse when the facts are paired with pre-determined high- versus low-curiosity trivia questions across three task versions](high-curiosity-trivia-pairs-worse-scholastic-memory.md) — related
 - [Higher curiosity is associated with better memory for the correct answer](curiosity-associated-with-better-memory.md) — related
 - [Curiosity-driven recall benefits for trivia answers persist over a one-day retention interval](curiosity-memory-benefits-persist-one-day.md) — related
+- [Interest value of reading materials predicts students' learning and memory at least as strongly as reading comprehension skill](interest-value-predicts-memory-reading-materials.md) — related

@@ -69,3 +69,5 @@ The authors hypothesize that inconsistent classes in the conflict–distance and
 - [Children of different ages use different rules on the balance scale task](age-differences-balance-scale-rules.md) — a broader claim this one bears on
 - [Latent transition analysis identified five classes of balance beam strategy use, broadly matching Siegler's strategies and prior LCA findings](lta-five-classes-balance-beam-strategies.md) — related
 - [In a latent class model of children's proportional reasoning, non-monotonic Conflict-Dominant task performance is weak evidence for overall proficiency but converging evidence for stage of reasoning](cd-task-nonmonotonic-evidence-latent-class.md) — related
+- [In Experiment 1's pretest, 43% of children matched Rule I exactly and 13% matched Rule II exactly](experiment1-pretest-rule-distribution.md) — related
+- [Latent class analysis of the Experiment 1 pretest supported a restricted three-class model with a 52% Rule I class and a 39% Rule II class](lca-three-class-pretest-rule-model.md) — related

@@ -68,3 +68,7 @@ Path analysis of the same 203-student sample for adaptive help seeking; the full
 - [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](math-achievement-negatively-related-avoidance-help-seeking.md) — related
 - [Perceived benefits partially mediate the effect of task-focused goals on adaptive help seeking](benefits-partially-mediate-task-goals-adaptive-help-seeking.md) — related
 - [Perceived teacher help is positively related to changes in adaptive help-seeking and negatively related to changes in expedient help-seeking with peers across the school year](teacher-help-predicts-adaptive-and-lower-expedient-help-seeking.md) — related
+- [Help-seeking tendencies predict third-quarter grades controlling for first-quarter grades](help-seeking-predicts-quarter3-grades.md) — related
+- [Academic self-efficacy predicts teacher-rated help-seeking tendencies above and beyond prior achievement](self-efficacy-unique-predicts-help-seeking.md) — related
+- [A social demonstration-approach goal negatively predicts adaptive help seeking](social-demonstration-approach-hinders-adaptive-help-seeking.md) — related
+- [Teacher and peer support negatively predict work avoidance, while parent support is not a significant predictor](teacher-peer-support-buffer-work-avoidance.md) — related

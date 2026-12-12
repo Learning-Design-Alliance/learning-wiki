@@ -50,3 +50,4 @@ The review reports, citing Narvaez et al. (1999), that third graders, fifth grad
 ## Related Claims
 - [Failure Free Reading, the only word-level-plus-comprehension program, showed impacts for third graders but no impacts for fifth graders](failure-free-reading-impacts-third-grade-only.md) — related
 - [Younger struggling readers benefited more: the interventions generally helped third-grade cohort students more than fifth-grade cohort students](younger-struggling-readers-benefited-more.md) — related
+- [Younger students derive less benefit from learner control: median B falls from 0.98 in grade 1 to 0.89 in grade 2 and 0.49 in grade 3](older-students-benefit-more-from-learner-control.md) — related

@@ -53,3 +53,4 @@ Experiment 3 lure analysis: multiple-choice subjects produced lures 22% of the t
 - [Retrieval practice mostly increases susceptibility to misinformation (retrieval-enhanced suggestibility)](retrieval-practice-increases-misinformation-susceptibility.md) — a broader claim this one bears on
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](practice-testing-superior-to-restudy.md) — related
 - [Multiple-choice tests can lead students to learn incorrect information, and feedback completely nullifies this negative effect](multiple-choice-lures-negative-suggestion-effect.md) — related
+- [Wrong responses on intervening multiple-choice tests propagated to the final test, and corrective feedback diminished this negative effect of MC lures](mc-lures-propagate-false-answers-feedback-diminishes.md) — related

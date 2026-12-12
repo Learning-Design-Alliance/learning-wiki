@@ -54,3 +54,4 @@ MANCOVA in a randomized 2x2 experiment with 479 fourth graders; difficulty main 
 - [The simulation game group felt significantly less competent than the no-game group, with no significant differences in interest or effort](simulation-game-lowers-competence-no-interest-effort-effect.md) — related
 - [GAMED-HURT students' predicted gaming concentrates on difficult skills while GAMED-NOT-HURT students' does not differ by difficulty](gamed-hurt-game-on-difficult-skills.md) — related
 - [People generally minimize effort by selecting easier options and reduce effortful engagement over time](people-minimize-effort-selecting-easier-options.md) — related
+- [The motivational manipulations raised children's perceived competence at the computer games](cordova-lepper-1996-perceived-competence.md) — related

@@ -94,3 +94,4 @@ Table 2 moderator analysis (k = 14 data sets with similar math/science subjects)
 - [Longitudinal dimensional comparison effects on elementary school students' ability self-concepts do not occur from Grades 2 to 4](no-longitudinal-dimensional-effects-elementary.md) — related
 - [The more dissimilar the school subjects, the more negative the cross-domain paths (far comparisons), with near comparisons much less negative and sometimes positive](dct-subject-dissimilarity-gradient-cross-paths.md) — related
 - [Cross paths relating far domains (math vs. verbal subjects) are significantly more negative than cross paths relating near domains (Dutch vs. English), supporting the DCT near/far distinction.](dct-far-cross-paths-more-negative-than-near.md) — related
+- [DCT extension: far-domain contrast effects significantly negative while near-domain paths are not significantly different from zero (Study 1)](dct-near-far-contrast-difference.md) — related

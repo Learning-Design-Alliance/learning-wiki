@@ -69,3 +69,4 @@ Review reports the test-type dependence of the early computer-literacy evaluatio
 - [AutoTutor yields average learning gains of 0.3 to 0.8 sigma compared to reading text for an equivalent amount of time](autotutor-learning-gains-0-3-to-0-8-sigma-vs-reading.md) — a broader claim this one bears on
 - [In WHY2 physics studies, AutoTutor outperformed read-textbook and no-materials controls and performed comparably to WHY2/Atlas and non-expert human tutors](why2-autotutor-physics-gains.md) — related
 - [The review reports that AutoTutor improves learning by nearly one letter grade compared with reading a textbook for an equivalent time or with a pretest](autotutor-improves-learning-one-letter-grade.md) — related
+- [A deep-level reasoning questions condition outperformed interactive AutoTutor in computer literacy, with preliminary physics results showing comparable gains](deep-level-questions-vicarious-beats-interactive-computer-literacy.md) — related

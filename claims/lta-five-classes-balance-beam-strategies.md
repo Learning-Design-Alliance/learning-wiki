@@ -51,3 +51,4 @@ LTA on pretest and posttest response patterns from 153 children (after removing 
 - [Children use rules when solving balance scale problems, as shown by readily interpretable latent classes in well-fitting latent class models](children-use-rules-balance-scale-lca.md) — a broader claim this one bears on
 - [Rule I and the addition rule were clearly established, but Rule III was difficult to detect and there was no indication of consistent use of the QP rule](rule-i-addition-established-rule-iii-qp-not.md) — related
 - [In a latent class model of children's proportional reasoning, non-monotonic Conflict-Dominant task performance is weak evidence for overall proficiency but converging evidence for stage of reasoning](cd-task-nonmonotonic-evidence-latent-class.md) — related
+- [In Experiment 1's pretest, 43% of children matched Rule I exactly and 13% matched Rule II exactly](experiment1-pretest-rule-distribution.md) — related

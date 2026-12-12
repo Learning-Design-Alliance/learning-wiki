@@ -48,3 +48,4 @@ Descriptive statistics for the LäSt composite and test battery across four time
 - [Fewer Rti Students Below Cutoff Followup](fewer-rti-students-below-cutoff-followup.md)
 - [Monitoring frequency in reviewed RtI studies deviates from the theoretical model's recommendations](rti-monitoring-frequency-deviates.md) — related
 - [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related
+- [The fading condition showed smaller score variability than the other conditions, tentatively suggesting it benefits most learners](fading-condition-lower-variability.md) — related

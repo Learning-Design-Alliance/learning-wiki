@@ -49,3 +49,5 @@ Model 1a of the longitudinal SEM (N = 1,685 students), with supportive involveme
 
 ## Related Claims
 - [How often parents help with homework is negatively associated with students' reading achievement and German grades after controlling for prior achievement and family background](homework-help-frequency-negatively-associated-achievement.md) — related
+- [Perceived parental support and competence to help with homework are positively related to educational outcomes](parental-support-competence-positive-outcomes.md) — a broader claim this one bears on
+- [Perceived homework conflict and parental interference are negatively related to students' educational outcomes](homework-conflict-interference-negative-outcomes.md) — related

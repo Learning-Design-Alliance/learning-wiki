@@ -86,3 +86,4 @@ Across both sections, "Treatment order had no effect on whether or not students 
 - [After both methods were taught, instruction order and math anxiety predicted which work type students chose, with high-anxiety equation-first students switching to Punnett squares](instruction-order-math-anxiety-predict-ps-work-use.md) — related
 - [Using Punnett squares buffered the negative relationship between math anxiety and HW calculation success after both methods were taught](ps-work-buffers-math-anxiety-calculation-relationship.md) — related
 - [Order of instruction had no effect on HW calculation proficiency after both methods had been taught](instruction-order-no-effect-post-calculation-proficiency.md) — related
+- [Topic order showed no significant relationship with students' reported level of course difficulty](topic-order-no-effect-perceived-difficulty.md) — related

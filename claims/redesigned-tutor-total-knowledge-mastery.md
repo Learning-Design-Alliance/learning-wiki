@@ -70,3 +70,4 @@ Same within-tutor learning analysis, comparing average mastery per KC between co
 - [Students using the Redesigned Tutor spent more productive time-on-task than students using the Original Tutor, with comparable idle time](redesigned-tutor-productive-time-on-task.md) — related
 - [Productivity gains from the Redesigned Tutor were concentrated in Unit 7.06, where students completed more steps than with the Original Tutor](unit-706-step-completion-condition-interaction.md) — related
 - [A DataShop-derived cognitive model of problem-decomposition planning skills improved learner mastery when used to redesign a geometry cognitive tutor unit](datashop-model-improved-geometry-mastery.md) — related
+- [Students using the optimized Cognitive Tutor saved around 22 minutes of tutoring time (a 12% reduction), with the largest savings in the over-practiced early units](optimized-tutor-saved-22-minutes-tutoring-time.md) — related

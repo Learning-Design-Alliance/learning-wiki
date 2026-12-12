@@ -51,3 +51,4 @@ Direct comparison question administered to 49 pre-service teachers after using b
 - [Fun perception decreases significantly from initial expectancy on both platforms](fun-perception-decreases-from-expectancy.md) — related
 - [Students showed a slight preference for Quizlet over Cram as their preferred digital flashcard system](quizlet-preferred-over-cram.md) — related
 - [Simulator acceptability was high with no differences between groups in either population](high-simulator-acceptability-across-groups.md) — related
+- [In a pilot study, college students found the masking and faded example-studying interfaces fairly equivalent](masking-interface-pilot-equivalence.md) — related

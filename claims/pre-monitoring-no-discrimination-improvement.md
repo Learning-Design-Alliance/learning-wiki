@@ -49,3 +49,4 @@ ANOVA on the discrimination difference score in the same N = 305 randomized expe
 - [Monitoring discrimination and overconfidence improve with age between kindergarten and second grade](monitoring-accuracy-improves-kindergarten-to-second-grade.md) — related
 - [Neither monitoring feedback nor performance feedback improved kindergarteners' monitoring accuracy relative to an active control](feedback-training-no-improvement-kindergarten-monitoring-accuracy.md) — related
 - [Teaching cognitive strategies is associated with more accurate self-monitoring, while metacognitive strategy instruction shows no relation](cognitive-strategy-instruction-better-self-monitoring.md) — related
+- [Metacognitive instruction improved monitoring accuracy (discrimination) on a conceptual physics test](metacognitive-instruction-monitoring-discrimination.md) — reports the opposite

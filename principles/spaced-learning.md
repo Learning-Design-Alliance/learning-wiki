@@ -71,7 +71,7 @@ sources:
 # Spaced Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 123 claims (76 for, 44 mixed, 3 against) · 84 studies (52 causal, 15 review, 9 quant-synthesis, 3 associational, 3 theoretical, 2 design), `q1`–`q4` · 20 of 84 report an effect size · 115 claims rest on one study
+> **Evidence** · 125 claims (78 for, 44 mixed, 3 against) · 85 studies (53 causal, 15 review, 9 quant-synthesis, 3 associational, 3 theoretical, 2 design), `q1`–`q4` · 20 of 85 report an effect size · 117 claims rest on one study
 
 ## Description
 
@@ -216,6 +216,8 @@ Claims this page cited before it was rewritten as a conditional model, or that w
 - [Alerts encouraging spaced education produced no significant improvement in clinical knowledge among Family Medicine residents](../claims/spaced-education-alerts-no-significant-clinical-knowledge-gain.md) [~W] — attached 2026-12-10 from Does spaced education improve clinical knowledge among Family Medicine residents? A cluste, which proposed "Co-design spaced education tools and alert content, and run further trials, before deploying spaced education in the Family Medicine residency"; tests this page's relationship.
 - [Spaced lecture produces significantly higher learning outcome and retention than conventional lecture in nurse anesthesia students](../claims/spaced-lecture-higher-outcome-retention-anesthesia.md) [+W] — attached 2026-12-11 from Khalafi A et al. (2024), which proposed "Incorporate spaced learning methods into classrooms to enhance learning outcomes and retention"; tests this page's relationship.
 - [Authors conclude that 10-minute intervals in a lecture seem sufficient to promote knowledge acquisition and retention](../claims/ten-minute-intervals-sufficient-acquisition-retention.md) [+W] — attached 2026-12-11 from Khalafi A et al. (2024), which proposed "Spaced lecture format: three 30-minute sessions separated by 10-minute breaks with summary reviews and distractor activities".
+- [Longer lags between feedback tests significantly improve recall on a delayed final test, given 1 day or 1 week later](../claims/longer-lags-improve-delayed-final-test-recall.md) [+W] — attached 2026-12-12 from Pashler et al. (2003), which proposed "Schedule drill with substantial spacing between feedback tests rather than arranging conditions to minimize errors"; tests this page's relationship.
+- [The delayed-test benefit of longer lags holds even for items the learner answered incorrectly on the first test](../claims/spacing-benefit-holds-after-test1-errors.md) [+W] — attached 2026-12-12 from Pashler et al. (2003), which proposed "Schedule drill with substantial spacing between feedback tests rather than arranging conditions to minimize errors"; tests this page's relationship.
 
 ## Source verification and open tests
 

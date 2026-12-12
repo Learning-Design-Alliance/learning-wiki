@@ -73,3 +73,4 @@ Experiment 2: 80 grade 6 and 7 students in four conditions (strategy x activatio
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — related
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
 - [Elaborative interrogation produced greater pretest-to-posttest gains on items about common misbeliefs than reading control in Experiment 2](elaborative-interrogation-improves-misbelief-items-pretest-posttest.md) — related
+- [Strategy training produced significantly greater gains in elaborating the main ideas of the text](bielaczyc-1995-main-idea-elaboration-gains.md) — a narrower finding that bears on this claim

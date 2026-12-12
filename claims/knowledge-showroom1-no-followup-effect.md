@@ -48,3 +48,4 @@ In the follow-up (n = 83 across the three object-present conditions), ANCOVA on 
 - [Haptic exploration of real objects improves long-term recall of those objects three weeks later, with vision-and-haptics outperforming only-vision](haptic-object-recall-advantage-followup.md) — related
 - [Haptic experience in the first showroom does not transfer to increased engagement or knowledge in a second showroom with poster information](haptics-no-transfer-second-showroom.md) — related
 - [Seeing objects (with or without touch) improves immediate knowledge acquisition about the objects compared with touch alone](vision-beats-touch-only-knowledge-showroom1.md) — related
+- [The generic condition's immediate advantage over the concrete condition dissipated by one and three weeks after learning](generic-advantage-dissipates-over-weeks.md) — a narrower finding that bears on this claim

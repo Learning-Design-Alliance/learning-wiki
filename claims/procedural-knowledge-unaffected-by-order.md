@@ -53,3 +53,9 @@ any interactions (Fs < 1). Children across all experimental conditions demonstra
 - [Contrasting cases instruction without self-explanation prompts did not improve conceptual or procedural learning of fraction division](contrasting-cases-alone-no-fraction-division-benefit.md) — related
 - [Neither self-explanation prompts nor instructional condition improved children's conceptual knowledge of mathematical equivalence, though all groups gained over the delay](neither-manipulation-improved-conceptual-knowledge.md) — related
 - [Both self-explanation and direct instruction improve procedural learning of mathematical equivalence, with additive effects that persist over a 2-week delay](self-explanation-and-instruction-improve-procedural-learning.md) — reports the opposite
+- [Adding diagram application explanations to practice showed no additive learning benefits over diagram interaction alone](diagram-application-explanations-no-additive-benefit.md) — related
+- [Incorrect solutions in worked examples did not affect near transfer in either experiment](incorrect-solutions-no-near-transfer-effect.md) — related
+- [Order of instruction (before vs. after problem-solving) did not affect knowledge outcomes and did not interact with instruction type](instruction-order-no-effect-math-equivalence-second-grade.md) — related
+- [Instruction type did not reliably affect conceptual or procedural knowledge at immediate post-test](instruction-type-no-posttest-effect-math-equivalence.md) — related
+- [Optimized and control conditions showed no significant difference in post-test or two-week-later retention performance](no-performance-difference-optimized-vs-control-tutor.md) — related
+- [Order of instruction (before vs. after the activity) did not significantly affect summative post-activity comprehension scores in this experiential activity](no-summative-difference-instructional-order-experiential.md) — a narrower finding that bears on this claim

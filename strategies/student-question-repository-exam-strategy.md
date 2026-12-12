@@ -46,7 +46,8 @@ Tell students up front that good questions they author may be used to set part o
 - [Students surveyed reported highly positive attitudes toward the MCQ-authoring method and perceived benefits for understanding and problem-solving](../claims/survey-positive-attitudes-mcq-authoring.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Run the PhysioPursuit review game with instructor-balanced teams, chapter-grouped question decks, and exam-linked incentives in the last week of class](physiopursuit-team-game-run-recipe.md)
 
 ## Examples
 -

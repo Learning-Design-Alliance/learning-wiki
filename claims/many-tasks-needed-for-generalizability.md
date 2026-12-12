@@ -50,3 +50,4 @@ D-study projections from the five person x rater x task G studies, with relative
 - [Reaching .80 school-level generalizability requires large student-by-task samples (e.g., about 50 students on 15 tasks for absolute decisions)](school-dstudy-student-task-tradeoffs.md) — related
 - [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — possibly the same claim (merge candidate)
 - [Achieving moderate generalizability requires numerous tasks: approximately 12 tasks for a generalizability of .70 and at least 16 for .80](clauser-1999-twelve-tasks-for-generalizability-70.md) — related
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — possibly the same claim (merge candidate)

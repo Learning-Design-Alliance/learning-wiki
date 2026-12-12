@@ -50,3 +50,6 @@ Human experiment testing the β-adrenergic receptor antagonist propranolol hydro
 ## Related Claims
 - [The impairing effect of propranolol on emotional-story memory was not due to reduced emotional responsiveness or to nonspecific sedative or attentional effects](propranolol-effect-not-sedative-or-emotional-responsiveness.md) — related
 - [Stress occurring just prior to or during retrieval impairs episodic memory, with larger effects for emotionally valenced materials than neutral materials.](retrieval-stress-impairs-memory-larger-for-emotional-materials.md) — a broader claim this one bears on
+- [The arousal-related memory enhancement and its blockade by propranolol were localized to story phase 2, where the emotional elements were introduced](arousal-memory-effect-localized-phase-2.md) — possibly the same claim (merge candidate)
+- [Propranolol selectively impaired one-week free recall of an emotionally arousing story while recall of a matched neutral story was unaffected](propranolol-impairs-free-recall-emotional-story.md) — possibly the same claim (merge candidate)
+- [Propranolol impaired recognition memory for the emotional story but not for the neutral story](propranolol-impairs-recognition-emotional-story.md) — possibly the same claim (merge candidate)

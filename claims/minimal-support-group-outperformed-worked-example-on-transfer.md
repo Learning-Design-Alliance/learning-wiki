@@ -82,3 +82,4 @@ Classroom quasi-experiment, second TA's sections; Table 3 gives midterm physics 
 - [Level of scaffolding significantly affects introductory physics students' physics self-diagnosis performance, with outline-plus-rubric support yielding the highest diagnosis grades](scaffolding-level-affects-physics-self-diagnosis.md) — related
 - [For post-test reflection on mistakes, a meaningful reward with only minimal scaffolding worked best, while students given detailed solutions did less well](minimal-scaffolding-reward-reflection-best.md) — related
 - [Subtask-level performance effects are mixed: the AI group did better on calculating the constant of proportionality, the textbook group better on two table values](ai-explanations-mixed-subtask-performance.md) — related
+- [Training with worked-out and completion problems yields higher transfer-test scores in statistics than training with conventional problems](conventional-lowest-transfer-scores-statistics.md) — related

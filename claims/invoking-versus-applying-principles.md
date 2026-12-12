@@ -81,3 +81,4 @@ Analysis of students' written work shows that even after successfully applying C
 - [Students apply the Principle of Equivalence correctly outside but fail inside a gravitational field](equivalence-principle-fails-inside-gravitational-field.md) — related
 - [Right-hand-rule tasks are especially difficult for ChatGPT-4o, which states the rule correctly but applies it incorrectly in most cases](right-hand-rule-application-failure-chatgpt-4o.md) — related
 - [On a complex dynamics and work-energy problem, students activate a single-topic schema and fail to link related topics](single-topic-schema-complex-problems.md) — related
+- [Middle-school students learned to factor quadratics from worked examples and problems within a single class session](factoring-quadratics-learned-from-examples-one-class-session.md) — related

@@ -49,3 +49,4 @@ Control experiment: 12 awake participants learned the same associations and hear
 - [Sounds associated with learned objects, replayed during non-REM sleep, improve later spatial recall of the cued objects' locations compared with uncued objects](auditory-cues-during-sleep-improve-spatial-recall.md) — related
 - [Participants were unaware of which sounds were presented during their sleep, performing near chance in a forced recognition test](participants-unaware-sleep-sound-cues.md) — related
 - [EEG responses to sleep-presented sound cues were larger for object locations with less forgetting, indexing sound-induced memory processing during sleep](erp-amplitude-sound-cues-less-forgetting.md) — related
+- [Environmental sounds did not help students cue the recall of narration idea units in Experiment 1](sounds-no-cued-recall-benefit.md) — related

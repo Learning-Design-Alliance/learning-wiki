@@ -55,3 +55,4 @@ Model-fitting analysis of naturalistic recall data from an adaptive fact-learnin
 - [The slepemapy.cz answer logs capture varied prior knowledge, forgetting and short-term memory effects, and response time–correctness relations, per the authors' description](slepemapy-data-captures-prior-knowledge-forgetting-response-times.md) — related
 - [Amnesic patient H. M. showed essentially the same long-term decay rate as normal subjects, with the deficit localized to initial degree of learning](hm-amnesic-decay-rate-normal-acquisition-deficit.md) — related
 - [Within a timescale of minutes, two distinct fast-acting processes with different error sensitivity and retention drive motor adaptation](two-fast-adaptive-processes-short-term-motor-adaptation.md) — related
+- [Forgetting rate of a learning event depends on activation at practice time, capturing the spacing effect](decay-depends-on-activation-spacing-effect.md) — related

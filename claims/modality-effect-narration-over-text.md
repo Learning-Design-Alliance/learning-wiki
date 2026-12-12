@@ -240,3 +240,7 @@ Open questions include how the effect interacts with learner control over pacing
 - [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](cbt-disadvantages-lower-wmc.md) — related
 - [When content is identical, modal redundancy enhances and codal redundancy impairs construction-task learning](modal-codal-redundancy-opposing-effects-construction-learning.md) — related
 - [No moderator of the narrative advantage was statistically significant: age, modality, content and difficulty controls, and test timing showed no significant differences](no-significant-moderators-narrative-advantage.md) — related
+- [The modality effect is an exception among cognitive load effects: it is not caused by alterations in element interactivity](modality-effect-not-element-interactivity.md) — reports the opposite
+- [The narration advantage over on-screen text persists when verbal and visual materials are presented sequentially (Experiment 2)](modality-effect-persists-sequential-exp2.md) — a narrower finding that bears on this claim
+- [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](narration-beats-on-screen-text-exp1.md) — a narrower finding that bears on this claim
+- [Presentation order of sequential verbal and visual materials does not affect learning (Experiment 2)](no-order-effect-sequential-exp2.md) — a narrower finding that bears on this claim

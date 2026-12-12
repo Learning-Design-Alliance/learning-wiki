@@ -26,7 +26,7 @@ sources:
 # Immediate Feedback
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 44 claims (21 for, 21 mixed, 2 against) · 46 studies (18 causal, 12 review, 7 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 4 of 46 report an effect size · 38 claims rest on one study
+> **Evidence** · 45 claims (22 for, 21 mixed, 2 against) · 47 studies (18 causal, 12 review, 8 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 5 of 47 report an effect size · 39 claims rest on one study
 
 ## Conditional relationship
 
@@ -122,6 +122,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Immediate feedback has a direct positive effect on student learning of experimental design in the UED tutorial](../claims/feedback-improves-experimental-design-learning.md) [+W] — attached 2026-12-01 from Meir Eli et al. (2024), which proposed "Designers of tools for teaching higher-order skills should include immediate feedback and may vary constraint within a range to optimize other features"; tests this page's relationship.
 - [CPR feedback devices during training improve mean compression depth immediately after training (SMD 0.76)](../claims/feedback-devices-improve-mean-compression-depth-acquisition.md) [~M] — attached 2026-12-01 from Lin Yiqun et al. (2025), which proposed "Use CPR feedback devices during resuscitation training for both healthcare professionals and lay persons".
 - [CPR feedback devices during training improve compression depth compliance immediately after training (SMD 0.98)](../claims/feedback-devices-improve-depth-compliance-acquisition.md) [~M] — attached 2026-12-01 from Lin Yiqun et al. (2025), which proposed "Use CPR feedback devices during resuscitation training for both healthcare professionals and lay persons".
+- [In applied classroom studies, immediate feedback on quizzes outperformed delayed feedback by 0.28 standard deviations on criterion examinations](../claims/applied-studies-immediate-feedback-es-028.md) [+W] — attached 2026-12-12 from Kulik et al. (1988), which proposed "Arrange for students to receive feedback on quiz performance as quickly as possible"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

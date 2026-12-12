@@ -54,3 +54,5 @@ General discussion of the two randomized classroom experiments: far-transfer Qua
 - [No significant difference between training conditions on far transfer problems overall](no-far-transfer-difference-overall.md) — related
 - [PS-I outperforms I-PS on the interpersonal-relationship strategy in the near-transfer scenario (Client B)](ps-i-better-interpersonal-strategy-near-transfer.md) — related
 - [Problem-solving before instruction (PS-I) maintains diagnostic performance in a complex far-transfer scenario where instruction-first (I-PS) students decline](ps-i-maintains-far-transfer-diagnostic-performance.md) — reports the opposite
+- [Worked examples were superior for near transfer, while both worked and completion training beat conventional training for far transfer in statistics](near-far-transfer-condition-effects-statistics.md) — related
+- [Molecular-first and classical-first instructional sequences produced no statistically significant differences in gains, though molecular-first gains trended slightly higher across all constructs](no-sequence-effect-molecular-classical-genetics.md) — related

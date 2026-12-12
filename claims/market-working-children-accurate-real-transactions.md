@@ -73,3 +73,4 @@ Replication with 400 market-working children across 39 markets in Delhi using th
 - [Context-embedded arithmetic problems are solved far more successfully than context-free operations of the same numbers and operations](street-math-context-embedded-superior-context-free.md) — a broader claim this one bears on
 - [Working children use rounding and decomposition strategies leveraging base-ten structure, which non-working school children do not use](working-children-base-ten-rounding-strategies.md) — related
 - [Limited skill transfer is not explained by stress, stereotype threat, incentives, or hints](transfer-gap-not-explained-by-confounds.md) — related
+- [Embedding arithmetic practice in a fantasy context increased children's liking of the activity relative to an abstract presentation](cordova-lepper-1996-fantasy-context-liking.md) — related

@@ -48,3 +48,4 @@ Illustrative argument in the second commandment (§2.2) against worshipping rote
 - [The integrated Rain Classroom/CBL approach shifted learning emphasis toward deeper conceptual understanding potentially at the expense of rote memorization](rain-classroom-cbl-shifted-learning-emphasis.md) — related
 - [Graduate students recall Ehrenfest's theorem as a memorized fact but many do not understand how it is derived mathematically](ehrenfest-theorem-recalled-by-rote-not-understood.md) — related
 - [Learning from failed quiz attempts appears highly specific to problem format and generally lacks transfer to a new problem context](failed-attempt-learning-lacks-transfer.md) — a broader claim this one bears on
+- [Learning factoring from examples and by doing produced understanding rather than rote memorization of rules](example-learning-yields-understanding-not-rote-factoring-rules.md) — related

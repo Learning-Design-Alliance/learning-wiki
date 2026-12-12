@@ -50,3 +50,4 @@ Null finding from the randomized field experiment: the article reports trained c
 - [Brief practice on non-symbolic approximate numerical addition or comparison tasks speeds subsequent exact symbolic arithmetic in first graders compared with non-numerical magnitude tasks](brief-ans-practice-speeds-symbolic-arithmetic-children.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Number Board Games Improve Numerical Knowledge](number-board-games-improve-numerical-knowledge.md) — related
+- [Practice with knowledge of results improved learning of the symbol and +1 material but not the +all material](kr-practice-improves-symbol-plus1-not-plusall.md) — related

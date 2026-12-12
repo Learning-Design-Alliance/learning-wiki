@@ -51,3 +51,4 @@ Theoretical argument in the abstract of the article. The author proposes extendi
 - [Germane cognitive load can be defined in terms of intrinsic cognitive load, associating it with element interactivity](germane-load-defined-via-intrinsic-load.md) — related
 - [The article analyzes the consequences of explaining the various cognitive load effects in terms of element interactivity](cognitive-load-effects-reexplained-via-element-interactivity.md) — possibly the same claim (merge candidate)
 - [In its traditional treatment, germane cognitive load is essentially indistinguishable from intrinsic load and may be a redundant concept](germane-load-indistinguishable-from-intrinsic-load.md) — related
+- [Intrinsic and extraneous cognitive load probably cannot be distinguished psychometrically, only by a priori analysis and experiments](load-categories-not-psychometrically-distinguishable.md) — related

@@ -46,3 +46,4 @@ Transition-frequency analysis of the same video corpus: besides the AP-AM pair, 
 
 ## Related Claims
 - [AP-to-AM frame shifts occur far more frequently than AM-to-AP shifts (15 vs 3) in group problem solving](ap-am-shift-asymmetry.md) — related
+- [Practicing bidirectional rules in one direction produces a directional asymmetry that grows with practice, favoring the practiced direction](directional-asymmetry-practiced-rule-direction.md) — related

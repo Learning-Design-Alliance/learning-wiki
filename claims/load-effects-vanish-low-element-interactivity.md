@@ -59,3 +59,5 @@ The review reports, citing Sweller and Chandler (1994), four experiments on lear
 - [Experts show superior recall of realistic circuit diagrams, but the advantage diminishes or disappears with randomly arranged elements (chunking)](expert-chunking-realistic-circuits.md) — related
 - [The expertise reversal effect extends beyond the redundancy principle to other cognitive-load design principles, with direction depending on the principle](expertise-reversal-generalizes-across-principles.md) — related
 - [Physical integration of text and diagrams yields no benefit when the sources of information are independently intelligible (redundant)](integration-no-benefit-redundant-sources-exp2.md) — a narrower finding that bears on this claim
+- [Cognitive load effects are only obtainable when intrinsic cognitive load is high (the element interactivity effect)](element-interactivity-effect-gates-load-effects.md) — possibly the same claim (merge candidate)
+- [With conceptual material, the isolated-interacting elements condition was superior only at phase 2 for novices (Experiment 3)](exp3-conceptual-material-phase2-superiority.md) — related

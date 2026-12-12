@@ -75,3 +75,4 @@ Repeated-measures comparison of posttest to delayed posttest within each group; 
 - [Concept mapping supports retention of science knowledge over five days](concept-mapping-supports-retention-delayed-posttest.md) — a narrower finding that bears on this claim
 - [Classroom-only instruction showed no significant learning gains from pre-test to post-test or delayed test](classroom-condition-no-significant-gains.md) — related
 - [Experimental-group knowledge gains are maintained over time, with no significant difference between post-test I and post-test II scores](stem-group-optics-gains-maintained-over-time.md) — related
+- [Condition and administration showed a significant interaction in number correct across the three administrations](condition-administration-interaction-math-problems.md) — related

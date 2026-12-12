@@ -49,3 +49,4 @@ Study tracking eighth graders learning a 102-sentence passage about the human ci
 - [False beliefs about compatible concepts are not homogeneous across students](compatible-misconceptions-low-homogeneity.md) — related
 - [Incompatible concepts show an opposing misconception pattern: robust, consistent, persistent, homogeneous and recapitulated](incompatible-concepts-opposing-misconception-pattern.md) — a broader claim this one bears on
 - [Contemporary students do not recapitulate historical misconceptions about the circulatory system](no-recapitulation-circulatory-historical-beliefs.md) — possibly the same claim (merge candidate)
+- [Content-free prompting to self-explain produced larger learning gains for eighth graders reading a circulatory-system passage](content-free-prompted-self-explanation-gains-eighth-graders.md) — related

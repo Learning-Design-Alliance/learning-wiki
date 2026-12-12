@@ -69,3 +69,6 @@ Multilevel model of spring expedient help-seeking; friendship affiliation alone 
 - [Students' own disruptive behavior is positively related to increases in expedient help-seeking with peers](own-disruptive-behavior-higher-expedient-help.md) — related
 - [Peer helpers are well-adjusted peers, and best-friend helpers have slightly lower academic reputations than friend or classmate helpers](peer-helpers-well-adjusted-best-friend-lower-academic-reputation.md) — related
 - [Perceived teacher help is positively related to changes in adaptive help-seeking and negatively related to changes in expedient help-seeking with peers across the school year](teacher-help-predicts-adaptive-and-lower-expedient-help-seeking.md) — related
+- [Peer helper characteristics and friendship affiliation are unrelated to changes in adaptive help seeking with peers](peer-helper-characteristics-unrelated-adaptive-help.md) — related
+- [Students who ask their best friend for help are more well-adjusted than students who ask a classmate or friend](best-friend-askers-more-well-adjusted.md) — related
+- [Perceived teacher help is positively associated with changes in adaptive help seeking with peers across the school year](teacher-help-higher-adaptive-help-seeking.md) — related

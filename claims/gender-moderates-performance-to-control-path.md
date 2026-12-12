@@ -52,3 +52,4 @@ Multi-group SEM with Wald Chi-square tests on the CEPS sample comparing boys (N 
 - [Fathers' initial growth mindset predicted girls' later growth mindset but not boys', a gender-moderated path](paternal-mindset-predicts-girls-not-boys.md) — related
 - [Gender moderates the link between educational processes and children's social–emotional competence, with stronger associations for girls than boys](gender-moderates-educational-processes-to-social-emotional-competence-link.md) — related
 - [Parental involvement and early adolescents' academic performance are reciprocally associated over one year in China](reciprocal-parental-involvement-academic-performance-china.md) — a broader claim this one bears on
+- [Students' prior outcomes predict later parental homework involvement, indicating reciprocal effects](reciprocal-effects-homework-involvement-outcomes.md) — a broader claim this one bears on

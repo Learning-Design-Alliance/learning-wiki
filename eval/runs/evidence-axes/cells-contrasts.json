@@ -145630,5 +145630,873 @@
  "media-design\ttext display type\tother text display types": {
   "label": "one type of text display vs another type of text display",
   "treatment_is_a": true
+ },
+ "active-learning\tconstruct knowledge through active activities\tdo not actively engage in those activities": {
+  "label": "active learning vs no active learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tfive-person cooperative group discussion\tindividual problem solving": {
+  "label": "cooperative group discussion vs individual problem solving",
+  "treatment_is_a": true
+ },
+ "active-learning\tfive-person cooperative group problem solving\tindividual problem solving": {
+  "label": "cooperative group problem solving vs individual problem solving",
+  "treatment_is_a": true
+ },
+ "active-learning\thaving been in a group after initially answering incorrectly\tnot having been in a group after initially answering incorrectly": {
+  "label": "group participation after an incorrect initial answer vs no group participation after an incorrect initial answer",
+  "treatment_is_a": true
+ },
+ "active-learning\thaving previously solved problems in a five-person cooperative group\tsolving problems individually throughout": {
+  "label": "prior group problem solving vs individual problem solving throughout",
+  "treatment_is_a": true
+ },
+ "active-learning\thaving previously solved the problems in groups\thaving solved the problems individually throughout": {
+  "label": "prior group problem solving vs individual problem solving throughout",
+  "treatment_is_a": true
+ },
+ "active-learning\tindividual problem solving after prior group problem solving\tindividual problem solving without prior group problem solving": {
+  "label": "individual problem solving after prior group problem solving vs individual problem solving without prior group problem solving",
+  "treatment_is_a": true
+ },
+ "active-learning\tindividual-group-individual sequence\tindividual-individual-individual sequence": {
+  "label": "individual-group-individual sequence vs individual-individual-individual sequence",
+  "treatment_is_a": true
+ },
+ "active-learning\tindividuals who had been in five-person cooperative groups\tindividuals who had not been in groups": {
+  "label": "group participation vs individual work without group participation",
+  "treatment_is_a": true
+ },
+ "active-learning\tindividuals who had previously worked in groups\tindividuals who had not been in groups": {
+  "label": "group participation vs individual work without group participation",
+  "treatment_is_a": true
+ },
+ "active-learning\tlearning by solving a carefully arranged sequence of problems\tpretest before learning": {
+  "label": "problem solving during learning vs pretesting before learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tparticipation in five-person cooperative groups\tindividual work without group participation": {
+  "label": "group participation vs individual work without group participation",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion\ttypical training studies": {
+  "label": "peer discussion vs typical training",
+  "treatment_is_a": true
+ },
+ "active-learning\tprevious participation in five-person cooperative group discussion\tno prior group discussion": {
+  "label": "prior group discussion vs no prior group discussion",
+  "treatment_is_a": true
+ },
+ "active-learning\tprior group problem solving among initially incorrect participants\tno prior group problem solving among initially incorrect participants": {
+  "label": "prior group problem solving among initially incorrect participants vs no prior group problem solving among initially incorrect participants",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem solving after examples\twritten reflection questions after each example or two general reflection questions": {
+  "label": "problem solving after examples vs written reflection after examples",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tallowing students to select stories\tforcing students to read tutor-selected stories": {
+  "label": "student-selected stories vs tutor-selected stories",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tavoid further tutor intervention when independence is low\tprovide help whenever the learner requests it": {
+  "label": "avoiding further tutor intervention vs providing help on learner request",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice conditions\tno-choice conditions": {
+  "label": "choice vs no choice",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice over incidental program features\tno choice": {
+  "label": "choice over incidental program features vs no choice over incidental program features",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent choice with selection time\ttutor choice with selection time converted to reading": {
+  "label": "student-selected stories vs tutor-selected stories",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-selected stories\ttutor-selected stories": {
+  "label": "student-selected stories vs tutor-selected stories",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-selected stories for boys\ttutor-selected stories for girls": {
+  "label": "student-selected stories vs tutor-selected stories",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-selected stories for older children\ttutor-selected stories for younger children": {
+  "label": "student-selected stories vs tutor-selected stories",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent-selected story\ttutor-selected story": {
+  "label": "student-selected stories vs tutor-selected stories",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalogical comparison\treading worked examples": {
+  "label": "analogical comparison vs reading worked examples",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalogical comparison of worked examples\treading worked examples": {
+  "label": "analogical comparison vs reading worked examples",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalogical comparison of worked examples\treading worked examples with provided explanations": {
+  "label": "analogical comparison vs reading worked examples with provided explanations",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcorrect and incorrect solutions\tcorrect solutions only": {
+  "label": "correct and incorrect solutions vs correct solutions only",
+  "treatment_is_a": true
+ },
+ "case-comparison\tcorrect and incorrect solutions with errors highlighted\tcorrect and incorrect solutions without errors highlighted": {
+  "label": "errors highlighted vs errors not highlighted",
+  "treatment_is_a": true
+ },
+ "case-comparison\treading worked examples\tanalogical comparison": {
+  "label": "analogical comparison vs reading worked examples",
+  "treatment_is_a": false
+ },
+ "example-problem-sequencing\tEGL sequence\ttwo posttest control groups": {
+  "label": "EGL sequence vs posttest-only control",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tEGL sequence: equivalence, greater than, less than\tother instructional sequences": {
+  "label": "EGL sequence vs other instructional sequences",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tarithmetic problems sequenced based on conceptual principles\tnonmathematical problems": {
+  "label": "Conceptually sequenced arithmetic problems vs nonmathematical problems",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tarithmetic problems sequenced randomly\tnonmathematical problems": {
+  "label": "Randomly sequenced arithmetic problems vs nonmathematical problems",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tchanged programming construct between training and transfer\tsame programming construct in training and transfer": {
+  "label": "Changed programming construct vs same programming construct",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\titeration training followed by recursion\trecursion training followed by iteration": {
+  "label": "Iteration-first vs recursion-first",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\titerative interleaving of conceptual and procedural lessons\tconcepts-first ordering": {
+  "label": "Interleaved conceptual and procedural lessons vs concepts-first ordering",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tprerequisite material presented before criterion material (PC)\tcriterion material presented before prerequisite material (CP)": {
+  "label": "Prerequisite-first vs criterion-first ordering",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tselect a similar task likely to be solved successfully\tselect the harder next topic for domain traversal": {
+  "label": "Similar, likely-successful task vs harder next topic",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tsimilar story lines with matching object correspondences (+/+)\taverage of similar story lines with unrelated correspondences (+/0) and unrelated story lines with unrelated correspondences (0/0)": {
+  "label": "Matching object correspondences vs unrelated object correspondences",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tsimilar story lines with matching object correspondences (+/+)\tsimilar story lines with reversed object correspondences (+/-)": {
+  "label": "Matching vs reversed object correspondences",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tsimilar story lines with unrelated object correspondences (+/0)\tunrelated story lines with unrelated object correspondences (0/0)": {
+  "label": "Similar story lines vs unrelated story lines",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tskip/eject change on Task 2\tskip/eject change on Task 3": {
+  "label": "Earlier vs later skip/eject change (Task 2 vs Task 3)",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tbrief concept lesson\tno lesson": {
+  "label": "brief lesson vs no lesson",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tbrief procedure lesson\tno lesson": {
+  "label": "brief lesson vs no lesson",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcombined conceptual and procedural instruction\tconceptual instruction alone": {
+  "label": "combined conceptual and procedural instruction vs conceptual instruction alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcomponent-model pre-training before narrated animation\tno pre-training": {
+  "label": "component-model pre-training vs no pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcomponent-model pre-training before narrated animation\tpost-training after narrated animation": {
+  "label": "pre-training vs post-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcomputer-based component-model pre-training\tno pre-training": {
+  "label": "component-model pre-training vs no pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect instruction and practice of metacognitive skills\tproblem-solving practice without metacognitive instruction": {
+  "label": "direct metacognitive instruction and practice vs problem-solving practice without metacognitive instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect metacognitive instruction and training\tproblem-solving practice": {
+  "label": "direct metacognitive instruction and training vs problem-solving practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect metacognitive instruction and training\tproblem-solving practice without metacognitive instruction": {
+  "label": "direct metacognitive instruction and training vs problem-solving practice without metacognitive instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect metacognitive instruction and training with prompts\tproblem-solving practice without metacognitive instruction": {
+  "label": "direct metacognitive instruction with prompts vs problem-solving practice without metacognitive instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect metacognitive instruction with prompts\tproblem-solving practice without metacognitive instruction": {
+  "label": "direct metacognitive instruction with prompts vs problem-solving practice without metacognitive instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit self-explanation and self-regulation strategy training\tsame interventions without explicit strategy training": {
+  "label": "explicit strategy training vs similar interventions without explicit strategy training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit self-explanation and self-regulation strategy training\tsimilar interventions without explicit strategy training": {
+  "label": "explicit strategy training vs similar interventions without explicit strategy training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit strategy training\tsimilar interventions without explicit training": {
+  "label": "explicit strategy training vs similar interventions without explicit strategy training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit training in self-explanation and self-regulation strategies\tsame interventions without explicit strategy training": {
+  "label": "explicit strategy training vs similar interventions without explicit strategy training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit training in self-explanation and self-regulation strategies\tsimilar interventions without explicit strategy training": {
+  "label": "explicit strategy training vs similar interventions without explicit strategy training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinstruction specifically designed to address the recursive grammar rule KC\tnot stated": {
+  "label": "explicit rule instruction vs no explicit rule instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tlearning from examples and by doing without explicit rule instruction\tmemorizing explicitly stated rules": {
+  "label": "explicit rule instruction vs learning without explicit rule instruction",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\tmetacognitive instruction and training\textensive problem-solving practice": {
+  "label": "metacognitive instruction and training vs extensive problem-solving practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmetacognitive instruction and training\tproblem-solving practice": {
+  "label": "metacognitive instruction and training vs problem-solving practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmetacognitive instruction and training with prompts\textensive problem-solving practice without metacognitive instruction": {
+  "label": "metacognitive instruction with prompts vs extensive problem-solving practice without metacognitive instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tno pre-training\tpost-training after narrated animation": {
+  "label": "pre-training vs post-training",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\tpostintervention lesson\tpreintervention lesson": {
+  "label": "postintervention lesson vs preintervention lesson",
+  "treatment_is_a": true
+ },
+ "fading\tadaptive example fading\tproblem solving plus fixed example fading": {
+  "label": "adaptive fading vs fixed fading",
+  "treatment_is_a": true
+ },
+ "fading\tadaptive fading\tfixed fading": {
+  "label": "adaptive fading vs fixed fading",
+  "treatment_is_a": true
+ },
+ "fading\tadaptive fading\tproblem solving and fixed fading": {
+  "label": "adaptive fading vs fixed fading",
+  "treatment_is_a": true
+ },
+ "fading\tadaptive fading of worked-out examples\tproblem solving plus fixed fading": {
+  "label": "adaptive fading vs fixed fading",
+  "treatment_is_a": true
+ },
+ "fading\tadaptive fading of worked-out examples\tstandard problem solving and fixed fading": {
+  "label": "adaptive fading vs fixed fading",
+  "treatment_is_a": true
+ },
+ "fading\tadaptive fading with tutored problem solving\tstandard tutored problem solving": {
+  "label": "adaptive fading vs no fading",
+  "treatment_is_a": true
+ },
+ "fading\tadaptively faded worked examples with tutored problem solving\tstandard tutored problem solving": {
+  "label": "adaptive fading vs no fading",
+  "treatment_is_a": true
+ },
+ "fading\tadaptively faded worked examples with tutored problem solving\tstandard tutored problem solving plus fixed fading": {
+  "label": "adaptive fading vs fixed fading",
+  "treatment_is_a": true
+ },
+ "fading\tconcrete-to-generic fading\tconcrete and generic conditions": {
+  "label": "concrete-to-generic fading vs no fading",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcorrective feedback after MC test\tno corrective feedback after MC test": {
+  "label": "corrective feedback vs no corrective feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcorrective feedback after SA test\tno corrective feedback after SA test": {
+  "label": "corrective feedback vs no corrective feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcorrective feedback after intervening multiple-choice tests\tno corrective feedback after intervening multiple-choice tests": {
+  "label": "corrective feedback vs no corrective feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcorrective feedback after intervening short-answer tests\tno corrective feedback after intervening short-answer tests": {
+  "label": "corrective feedback vs no corrective feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcorrective feedback during the initial MC test\tno corrective feedback during the initial MC test": {
+  "label": "corrective feedback vs no corrective feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback condition\tnon-feedback condition": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treceived feedback\tdid not receive feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tshort-answer test with corrective feedback\tshort-answer test without corrective feedback": {
+  "label": "corrective feedback vs no corrective feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tshort-answer versus multiple-choice testing with corrective feedback\tshort-answer versus multiple-choice testing without corrective feedback": {
+  "label": "corrective feedback vs no corrective feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\timmediate feedback\tdelayed feedback by a few seconds": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\timmediate feedback\tdelayed feedback until the end of the whole list": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\timmediate feedback on test responses\tdelayed feedback on test responses": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\timmediate feedback presenting only the correct response\tdelayed feedback presenting only the correct response": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\timmediate feedback with stimulus reexposure\tdelayed feedback with stimulus reexposure": {
+  "label": "immediate vs delayed feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tintelligent novice feedback\texpert model feedback": {
+  "label": "intelligent novice feedback vs expert model feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tintelligent novice feedback\texpert-model feedback": {
+  "label": "intelligent novice feedback vs expert model feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tintelligent novice model feedback\texpert model feedback": {
+  "label": "intelligent novice model feedback vs expert model feedback",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tstructured testing of hypotheses\tfree exploration": {
+  "label": "guided discovery vs free exploration",
+  "treatment_is_a": true
+ },
+ "guided-discovery\tstructured testing of hypotheses for active integrators\tfree exploration for active integrators": {
+  "label": "guided discovery vs free exploration",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved conceptual and procedural lessons\tconceptual lessons before procedural lessons": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\tinterleaved problems of different kinds\tblocked practice of similar problem types": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\titerative conceptual and procedural lessons\tconcepts-first lesson order": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\titerative interleaving of conceptual and procedural lessons\tconcepts-first blocked ordering": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\titerative interleaving of conceptual and procedural lessons\tconceptual lessons before procedural lessons": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\titerative interleaving of conceptual and procedural lessons\tconceptual lessons followed by procedural lessons": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "interleaving\titerative ordering of conceptual and procedural lessons\tconcepts-first ordering": {
+  "label": "interleaved vs blocked",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2019 experimental class\t2018 control class": {
+  "label": "experimental vs control",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tclasses following mastery learning\tclasses frequently violating mastery learning": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tclasses largely following mastery learning\tclasses frequently violating mastery learning": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": true
+ },
+ "mastery-learning\thigh-pretest students in classes following mastery learning\thigh-pretest students in classes violating mastery learning": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlater grade levels under mastery learning\tearlier grade levels under mastery learning": {
+  "label": "later grades vs earlier grades under mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlater grades in the mastery program\tearlier grades in the mastery program": {
+  "label": "later grades vs earlier grades under mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlater lessons under mastery learning\tearlier lessons under mastery learning": {
+  "label": "later lessons vs earlier lessons under mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlater years of mastery-learning arithmetic\tearlier years of the program": {
+  "label": "later years vs earlier years of mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlater-grade units in the four-year mastery arithmetic program\tearlier-grade units in the same program": {
+  "label": "later grades vs earlier grades under mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlesson 10 cumulative review under mastery learning\tlessons 2-9 under mastery learning": {
+  "label": "lesson 10 cumulative review vs lessons 2–9",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlesson 10 review under mastery learning\tlessons 2–9 under mastery learning": {
+  "label": "lesson 10 cumulative review vs lessons 2–9",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlesson 10 review under mastery learning\tother lessons in the mastery sequence": {
+  "label": "lesson 10 review vs other lessons in the mastery sequence",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlessons 1-9 mastery performance\tlesson 10 cumulative review performance": {
+  "label": "lesson 10 cumulative review vs lessons 1–9",
+  "treatment_is_a": false
+ },
+ "mastery-learning\tlessons 6–9 under mastery learning\tlessons 2–5 under mastery learning": {
+  "label": "later lessons vs earlier lessons under mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tlow-pretest students in classes following mastery learning\tlow-pretest students in classes violating mastery learning": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery arithmetic across grades\tearlier years of the program": {
+  "label": "later years vs earlier years of mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery learning across 10 lessons\tearlier versus later lessons": {
+  "label": "later lessons vs earlier lessons under mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery learning followed\tmastery learning frequently violated": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery learning followed among stronger students\tmastery learning frequently violated among stronger students": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery learning followed among weaker students\tmastery learning violated among weaker students": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery learning frequently violated\tmastery learning followed": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": false
+ },
+ "mastery-learning\tmastery learning violations among stronger students\tmastery learning followed among stronger students": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": false
+ },
+ "mastery-learning\tmastery learning violations among weaker students\tmastery learning followed among weaker students": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": false
+ },
+ "mastery-learning\tmastery-learning progression\tearlier lessons in the same sequence": {
+  "label": "later lessons vs earlier lessons under mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tmastery-learning progression across grades\tearlier grades in the same program": {
+  "label": "later grades vs earlier grades under mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tstronger students in classes following mastery learning\tstronger students in classes violating mastery learning": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": true
+ },
+ "mastery-learning\tstudents following mastery learning\tstudents violating mastery learning": {
+  "label": "mastery learning followed vs mastery learning frequently violated",
+  "treatment_is_a": true
+ },
+ "media-design\tanimation and/or narration treatment groups\tno-instruction control": {
+  "label": "animation and/or narration vs no instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tanimation with concurrent narration\tanimation with concurrent on-screen text": {
+  "label": "auditory narration with animation vs on-screen text with animation",
+  "treatment_is_a": true
+ },
+ "media-design\tanimation with concurrent narration\tno instruction": {
+  "label": "concurrent animation and narration vs no instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tanimation with concurrent narration\tother presentation formats": {
+  "label": "concurrent animation and narration vs other presentation formats",
+  "treatment_is_a": true
+ },
+ "media-design\tanimation with concurrent narration\tsuccessive animation/narration, animation-only, narration-only, or no instruction": {
+  "label": "concurrent animation and narration vs other presentation formats",
+  "treatment_is_a": true
+ },
+ "media-design\tanimation without concurrent narration\tno instruction": {
+  "label": "animation without narration vs no instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tany animation and/or narration instruction\tno instruction control": {
+  "label": "animation and/or narration vs no instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tany instructional treatment\tno instruction": {
+  "label": "instructional treatment vs no instruction",
+  "treatment_is_a": true
+ },
+ "media-design\tauditory narration with animation\ton-screen text with animation": {
+  "label": "auditory narration with animation vs on-screen text with animation",
+  "treatment_is_a": true
+ },
+ "media-design\tbrakes text with labeled illustrations\tbrakes text without illustrations": {
+  "label": "labeled illustrations vs illustrations without labels",
+  "treatment_is_a": true
+ },
+ "media-design\tchess boards\tletter diagrams": {
+  "label": "real chess boards vs letter diagrams",
+  "treatment_is_a": true
+ },
+ "media-design\tconcurrent animation and narration\tsuccessive animation and narration": {
+  "label": "simultaneous animation and narration vs sequential animation and narration",
+  "treatment_is_a": true
+ },
+ "media-design\tconcurrent animation and narration\tsuccessive large bites": {
+  "label": "successive small bites vs successive large bites",
+  "treatment_is_a": false
+ },
+ "media-design\tconcurrent animation and narration\tsuccessive small bites": {
+  "label": "successive small bites vs successive large bites",
+  "treatment_is_a": true
+ },
+ "media-design\tconcurrent animation with integrated on-screen text\tconcurrent animation with separated on-screen text": {
+  "label": "integrated on-screen text with animation vs separated on-screen text from animation",
+  "treatment_is_a": true
+ },
+ "media-design\tconcurrent animation with narration\tanimation with on-screen text, pooled across temporal conditions": {
+  "label": "concurrent animation with narration vs animation with on-screen text",
+  "treatment_is_a": true
+ },
+ "media-design\tconcurrent animation with narration\tconcurrent animation with on-screen text, integrated or separated": {
+  "label": "concurrent animation with narration vs concurrent animation with on-screen text",
+  "treatment_is_a": true
+ },
+ "media-design\tconcurrent animation with narration\tother presentation conditions": {
+  "label": "concurrent animation and narration vs other presentation conditions",
+  "treatment_is_a": true
+ },
+ "media-design\tconcurrent animation with narration\tsuccessive presentation of animation and narration": {
+  "label": "concurrent animation and narration vs successive presentation of animation and narration",
+  "treatment_is_a": true
+ },
+ "media-design\tconcurrent animation with narration\tsuccessive, animation-only, narration-only, or no instruction": {
+  "label": "concurrent animation and narration vs other presentation conditions",
+  "treatment_is_a": true
+ },
+ "media-design\tdiagram alone\ttext alone": {
+  "label": "diagram alone vs text alone",
+  "treatment_is_a": true
+ },
+ "media-design\tdiagram alone\ttext plus diagrams": {
+  "label": "diagram alone vs text plus diagrams",
+  "treatment_is_a": true
+ },
+ "media-design\tdiagram conditions\ttext-only condition": {
+  "label": "diagrams vs text alone",
+  "treatment_is_a": true
+ },
+ "media-design\tdiagram lecture with molecular-level representations\ttraditional lecture without those diagrams": {
+  "label": "molecular-level diagrams vs traditional lecture without those diagrams",
+  "treatment_is_a": true
+ },
+ "media-design\tdiagrammatic information without redundant verbal information\tdiagrammatic information plus redundant verbal information": {
+  "label": "diagrammatic information without redundant verbal information vs diagrammatic information with redundant verbal information",
+  "treatment_is_a": true
+ },
+ "media-design\texternally and mentally relating information\tonly mentally relating information": {
+  "label": "externally and mentally relating information vs only mentally relating information",
+  "treatment_is_a": true
+ },
+ "media-design\tintegrated diagram-based tutor\tsplit-source table-based tutor": {
+  "label": "integrated diagram-based tutor vs split-source table-based tutor",
+  "treatment_is_a": true
+ },
+ "media-design\tintegrated on-screen text with animation\tseparated on-screen text from animation": {
+  "label": "integrated on-screen text with animation vs separated on-screen text from animation",
+  "treatment_is_a": true
+ },
+ "media-design\tintegrated symbolic and pictorial format\tsplit-source symbolic and pictorial format": {
+  "label": "integrated symbolic and pictorial format vs split-source symbolic and pictorial format",
+  "treatment_is_a": true
+ },
+ "media-design\tinteraction of music and environmental sounds\tno music-by-sounds interaction": {
+  "label": "interaction of music and environmental sounds vs no music-by-sounds interaction",
+  "treatment_is_a": true
+ },
+ "media-design\tinteractive diagram during tutoring\ttextual solution table during tutoring": {
+  "label": "interactive diagram during tutoring vs textual solution table during tutoring",
+  "treatment_is_a": true
+ },
+ "media-design\tinteractive diagrams during tutoring\tinteractive textual solution tables": {
+  "label": "interactive diagrams during tutoring vs interactive textual solution tables",
+  "treatment_is_a": true
+ },
+ "media-design\tinteractive visual diagrams\tinteractive textual solution tables": {
+  "label": "interactive visual diagrams vs interactive textual solution tables",
+  "treatment_is_a": true
+ },
+ "media-design\tlabeled illustrations\tillustrations without labels": {
+  "label": "labeled illustrations vs illustrations without labels",
+  "treatment_is_a": true
+ },
+ "media-design\tlabeled illustrations\tlabels without illustrations": {
+  "label": "labeled illustrations vs labels without illustrations",
+  "treatment_is_a": true
+ },
+ "media-design\tlabels without illustrations\tillustrations without labels": {
+  "label": "labels without illustrations vs illustrations without labels",
+  "treatment_is_a": true
+ },
+ "media-design\tmolecular-level diagrams aligned with the expert mental model\ttraditional lecture without the diagrams": {
+  "label": "molecular-level diagrams aligned with the expert mental model vs traditional lecture without the diagrams",
+  "treatment_is_a": true
+ },
+ "media-design\tmolecular-level diagrams depicting the progress-of-reaction framework\ttraditional equilibrium instruction without those diagrams": {
+  "label": "molecular-level diagrams depicting the progress-of-reaction framework vs traditional equilibrium instruction without those diagrams",
+  "treatment_is_a": true
+ },
+ "media-design\tmusic-present narration conditions\tmusic-absent narration conditions": {
+  "label": "music-present narration vs music-absent narration",
+  "treatment_is_a": true
+ },
+ "media-design\tnarration only\tnarration plus environmental sounds": {
+  "label": "narration plus environmental sounds vs narration only",
+  "treatment_is_a": false
+ },
+ "media-design\tnarration only\tnarration plus environmental sounds and music": {
+  "label": "narration plus environmental sounds and music vs narration only",
+  "treatment_is_a": false
+ },
+ "media-design\tnarration only\tnarration plus music": {
+  "label": "narration plus music vs narration only",
+  "treatment_is_a": false
+ },
+ "media-design\tnarration plus background music\tnarration without music": {
+  "label": "narration plus background music vs narration without music",
+  "treatment_is_a": true
+ },
+ "media-design\tnarration plus environmental sounds\tnarration without environmental sounds": {
+  "label": "narration plus environmental sounds vs narration without environmental sounds",
+  "treatment_is_a": true
+ },
+ "media-design\tnarration plus environmental sounds and music (NSM)\tnarration only (N)": {
+  "label": "narration plus environmental sounds and music vs narration only",
+  "treatment_is_a": true
+ },
+ "media-design\tnarration plus music\tnarration without music": {
+  "label": "narration plus music vs narration without music",
+  "treatment_is_a": true
+ },
+ "media-design\tnarration plus sounds and music\tnarration alone": {
+  "label": "narration plus sounds and music vs narration alone",
+  "treatment_is_a": true
+ },
+ "media-design\tnarration preceding animation\tnarration following animation": {
+  "label": "narration preceding animation vs narration following animation",
+  "treatment_is_a": true
+ },
+ "media-design\tpaper-based component-model pre-training\tno pre-training": {
+  "label": "paper-based component-model pre-training vs no pre-training",
+  "treatment_is_a": true
+ },
+ "media-design\tpart presentation followed by whole presentation (PW)\twhole presentation followed by part presentation (WP)": {
+  "label": "part-whole presentation vs whole-part presentation",
+  "treatment_is_a": true
+ },
+ "media-design\tpart-part presentation\twhole-whole presentation": {
+  "label": "part-part presentation vs whole-whole presentation",
+  "treatment_is_a": true
+ },
+ "media-design\tpart-part presentation with learner pacing control across both presentations (PP)\twhole-whole presentation without learner pacing control (WW)": {
+  "label": "part-part presentation with learner pacing vs whole-whole presentation without learner pacing",
+  "treatment_is_a": true
+ },
+ "media-design\tpart-part presentation with learner-paced segments\twhole-whole presentation at normal speed": {
+  "label": "part-part presentation with learner pacing vs whole-whole presentation at normal speed",
+  "treatment_is_a": true
+ },
+ "media-design\tpart-whole presentation\twhole-part presentation": {
+  "label": "part-whole presentation vs whole-part presentation",
+  "treatment_is_a": true
+ },
+ "media-design\tphysically integrated instructional formats\tsplit-attention formats": {
+  "label": "physically integrated instructional formats vs split-attention formats",
+  "treatment_is_a": true
+ },
+ "media-design\tphysically integrated instructional material\tsplit-attention instructional material": {
+  "label": "physically integrated instructional material vs split-attention instructional material",
+  "treatment_is_a": true
+ },
+ "media-design\tpre-integrated representations\tsplit-source formats": {
+  "label": "pre-integrated representations vs split-source formats",
+  "treatment_is_a": true
+ },
+ "media-design\tpresentation format\tother presentation format": {
+  "label": "presentation format vs other presentation format",
+  "treatment_is_a": true
+ },
+ "media-design\tproblems presented in money contexts\tproblems presented symbolically without context": {
+  "label": "problems presented in money contexts vs problems presented symbolically without context",
+  "treatment_is_a": true
+ },
+ "media-design\treal chess boards\tpictorial diagrams": {
+  "label": "real chess boards vs pictorial diagrams",
+  "treatment_is_a": true
+ },
+ "media-design\treal chess boards as response mode\tletter diagrams as response mode": {
+  "label": "real chess boards as response mode vs letter diagrams as response mode",
+  "treatment_is_a": true
+ },
+ "media-design\treal chess boards presented as stimuli\tletter diagrams presented as stimuli": {
+  "label": "real chess boards as stimuli vs letter diagrams as stimuli",
+  "treatment_is_a": true
+ },
+ "media-design\tschematic chess diagrams\treal chess-board positions": {
+  "label": "schematic chess diagrams vs real chess-board positions",
+  "treatment_is_a": true
+ },
+ "media-design\tsequential on-screen text and animation\tsimultaneous on-screen text and animation": {
+  "label": "simultaneous on-screen text and animation vs sequential on-screen text and animation",
+  "treatment_is_a": false
+ },
+ "media-design\tsimultaneous animation and narration\tsequential animation and narration": {
+  "label": "simultaneous animation and narration vs sequential animation and narration",
+  "treatment_is_a": true
+ },
+ "media-design\tsimultaneous presentation of animation and verbal material\tsequential presentation of animation and verbal material": {
+  "label": "simultaneous presentation of animation and verbal material vs sequential presentation of animation and verbal material",
+  "treatment_is_a": true
+ },
+ "media-design\tsimultaneous verbal and visual presentation\tsequential verbal and visual presentation": {
+  "label": "simultaneous verbal and visual presentation vs sequential verbal and visual presentation",
+  "treatment_is_a": true
+ },
+ "media-design\tspoken text\twritten text": {
+  "label": "spoken text vs written text",
+  "treatment_is_a": true
+ },
+ "media-design\tsuccessive small bites\tsuccessive large bites": {
+  "label": "successive small bites vs successive large bites",
+  "treatment_is_a": true
+ },
+ "media-design\tsuccessive small bites of corresponding animation and narration\tsuccessive large bites": {
+  "label": "successive small bites vs successive large bites",
+  "treatment_is_a": true
+ },
+ "media-design\tsummary text\tfull text": {
+  "label": "summary text vs full text",
+  "treatment_is_a": true
+ },
+ "media-design\ttext and diagrams\tdiagrams alone": {
+  "label": "text and diagrams vs diagrams alone",
+  "treatment_is_a": true
+ },
+ "media-design\ttext and diagrams\ttext alone": {
+  "label": "text and diagrams vs text alone",
+  "treatment_is_a": true
+ },
+ "media-design\ttext and diagrams\ttext or diagrams alone": {
+  "label": "text and diagrams vs text or diagrams alone",
+  "treatment_is_a": true
+ },
+ "media-design\ttext integrated near the animation\ttext separated far from the animation": {
+  "label": "text integrated near the animation vs text separated far from the animation",
+  "treatment_is_a": true
+ },
+ "media-design\ttext plus diagrams\ttext alone": {
+  "label": "text plus diagrams vs text alone",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with detailed diagrams\ttext only": {
+  "label": "text with detailed diagrams vs text only",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with detailed diagrams\ttext with simplified diagrams": {
+  "label": "text with detailed diagrams vs text with simplified diagrams",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with labeled illustrations\ttext with illustrations without labels": {
+  "label": "text with labeled illustrations vs text with illustrations without labels",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with labeled illustrations\ttext with illustrations without labels and text with labels without illustrations": {
+  "label": "text with labeled illustrations vs text with illustrations without labels and text with labels without illustrations",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with labeled illustrations\ttext with labels without illustrations": {
+  "label": "text with labeled illustrations vs text with labels without illustrations",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with labeled illustrations\ttext without illustrations": {
+  "label": "text with labeled illustrations vs text without illustrations",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with simplified diagrams\tdetailed diagrams and text alone": {
+  "label": "text with simplified diagrams vs detailed diagrams and text alone",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with simplified diagrams\ttext only": {
+  "label": "text with simplified diagrams vs text only",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with simplified diagrams\ttext with detailed diagrams": {
+  "label": "text with simplified diagrams vs text with detailed diagrams",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with simplified diagrams\ttext with detailed diagrams and text only": {
+  "label": "text with simplified diagrams vs text with detailed diagrams and text only",
+  "treatment_is_a": true
+ },
+ "media-design\ttext with simplified or detailed diagrams\ttext only": {
+  "label": "text with simplified or detailed diagrams vs text only",
+  "treatment_is_a": true
+ },
+ "media-design\ttutorial including molecular-level diagrams\ttext-only tutorial with identical text": {
+  "label": "tutorial including molecular-level diagrams vs text-only tutorial with identical text",
+  "treatment_is_a": true
  }
 }

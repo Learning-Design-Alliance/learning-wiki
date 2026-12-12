@@ -62,3 +62,4 @@ The experiments and the correlations agree on three points: involvement does mor
 - [Parental homework help perceived as supportive positively predicts students' reading achievement and German grades after controlling for prior achievement and family background](supportive-homework-help-positively-predicts-achievement.md) — related
 - [Earlier synthesis: homework outperformed no homework in 14 of 20 comparison studies, but in-class study proved superior to homework in elementary schools](cooper-1989-homework-vs-no-homework-14-of-20-favor.md) — related
 - [Parental involvement shows a positive, significant meta-analytic effect on high school achievement](parental-involvement-positive-achievement.md) — related
+- [Parental homework involvement relates more strongly to motivational outcomes than to achievement outcomes](homework-involvement-stronger-motivational-outcomes.md) — related

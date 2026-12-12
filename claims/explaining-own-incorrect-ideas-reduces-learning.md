@@ -9,6 +9,7 @@ generated:
   at: 2026-10-15
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-12
 sources:
   - id: bethany-rittle-johnson-abbey-m-loehr-2017
     resource: "https://doi.org/10.3758/s13423-016-1079-5"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-12 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Prompting middle-school students to explain their own often-incorrect predictions reduced subsequent success at making evidence-based claims relative to no explanation. [→ Bethany Rittle-Johnson & Abbey M. Loehr 2017](#bethany-rittle-johnson-abbey-m-loehr-2017)
@@ -102,3 +103,7 @@ The review reports a set of studies (e.g., Siegler & Chen 2008 on water displace
 - [Recording predictions before observation is reported to improve conceptual engagement and reduce uncritical acceptance of confirming outcomes](prediction-before-observation-engagement.md) — related
 - [Requiring self-explanations did not significantly improve problem-solving performance, and did not interact with example format](self-explanation-no-effect-procedural-word-problems.md) — related
 - [Self-explanation prompts improve undergraduates' conceptual learning of fraction division from worked examples](self-explanation-prompts-improve-conceptual-fraction-division-learning.md) — related
+- [Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers](explain-correct-and-incorrect-answers-learning.md) — related
+- [Being asked to explain the experimenter's reasoning produced larger accuracy gains on length-inconsistent conservation problems than explaining one's own reasoning or feedback alone](explain-experimenter-reasoning-improves-conservation-learning.md) — related
+- [Children asked to explain correct answers, with or without also explaining incorrect answers, were more likely to notice both variables and formulate a correct rule than children who only received feedback](explanation-conditions-component-processes.md) — related
+- [Learning-phase prediction accuracy increased over trial blocks in all conditions, with the largest gains when children explained both correct and incorrect answers](learning-phase-accuracy-gains.md) — related

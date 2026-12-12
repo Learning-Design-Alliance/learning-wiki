@@ -49,3 +49,4 @@ Numerical extrapolation based on the 2010 cost structure (fixed costs $14,580; a
 - [Adjusting candidate scores for rater stringency improves reliability without additional cost](rater-stringency-adjustment-improves-reliability.md) — related
 - [Reorganization of the Hamburg MMI cut per-candidate costs from $915 to $495, mainly through reuse of stations and reduced development effort](ham-int-costs-cut-915-to-495.md) — related
 - [Inter-rater reliability improved from 2009 to 2010, with three-rater stations rising from ICC 0.67 to 0.80 and two-rater stations from 0.68 to 0.71](ham-int-inter-rater-reliability-improved-2010.md) — related
+- [Adding tasks raises score reliability markedly and regularly, while adding raters yields irregular gains depending on the rater-to-score reliability ratio](claim-adding-tasks-raises-score-reliability-more-than-raters.md) — related

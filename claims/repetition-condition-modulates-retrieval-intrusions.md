@@ -48,3 +48,5 @@ Experiment 3 compared mixed, all-unique, and all-repeated conditions with 45 par
 - [Repeated test examples are answered faster and more accurately than unique examples, supporting retrieval of specific examples](repeated-example-advantage-skill-acquisition.md) — a broader claim this one bears on
 - [Unique learning opportunities produce significantly better knowledge generalization to unseen items than repeated questions](unique-questions-better-generalization-than-repeated.md) — related
 - [Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings](preschoolers-recall-exceeds-encoding-variability-prediction.md) — related
+- [Repeated test examples were answered faster and more accurately than unique examples, with effects depending on the repetition conditions](repeated-example-retrieval-advantage.md) — related
+- [Participants answered the originally studied examples faster than other examples, consistent with retrieval of the study example](study-example-retrieval-advantage.md) — related

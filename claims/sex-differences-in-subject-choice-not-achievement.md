@@ -74,3 +74,4 @@ ANOVA of A-level exam results (Table 2) with one randomly selected twin per pair
 - [Far fewer girls than boys choose physics at age 16 across all four UK nations](uk-age16-physics-gender-uptake-gap.md) — related
 - [Girls outperform boys on GCSE in every subject except Physics, and the gap is not explained by verbal ability](girls-outperform-boys-gcse-except-physics.md) — related
 - [In Study 1, boys had lower achievement than girls in all subjects but maths and higher self-concepts in math and biology, while girls had higher self-concepts in German and English](gender-differences-achievement-selfconcept-study1.md) — related
+- [Gender differences: boys reported higher self-concept in math and biology while girls had higher achievement and higher German and English self-concepts (Study 1)](gender-differences-achievement-self-concept-study1.md) — related

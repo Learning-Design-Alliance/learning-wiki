@@ -52,3 +52,4 @@ The review reports, from the charted findings of Han and Zhao's (2021) study of 
 - [Faculty raters gave lower entrustment ratings than resident raters across all NCAT-EM domains in univariate analysis](faculty-raters-lower-entrustment-than-residents.md) — related
 - [Student self-assessment accuracy in bidirectional interpreting generally increased over time, with higher accuracy for English-to-Chinese than Chinese-to-English direction](self-assessment-accuracy-increased-over-time-interpreting.md) — related
 - [Peer-rater training, explicit rating criteria, and rater/teacher counts show no significant effect on peer-teacher agreement](peer-assessment-null-predictors-training-criteria-counts.md) — related
+- [Rater reliability varies widely with scoring rubric specificity, scale points, and administrative conditions](claim-rater-reliability-varies-with-rubrics-and-conditions.md) — possibly the same claim (merge candidate)

@@ -53,3 +53,5 @@ A series of five person x rater x task G studies across the Science, Math, CAP, 
 - [The major source of measurement error in performance assessment stability is the person by occasion (residual) interaction](person-by-occasion-residual-dominant-error.md) — reports the opposite
 - [Reaching .80 school-level generalizability requires large student-by-task samples (e.g., about 50 students on 15 tasks for absolute decisions)](school-dstudy-student-task-tradeoffs.md) — related
 - [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — possibly the same claim (merge candidate)
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — related
+- [The level of confidence and generalizability needed depends on the assessment purpose and the breadth of the domain covered](needed-generalizability-purpose-and-domain-breadth.md) — related

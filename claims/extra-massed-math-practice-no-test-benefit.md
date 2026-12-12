@@ -60,3 +60,4 @@ The comparison doubled practice from two problems to four, so it says nothing ab
 - [Popular US mathematics textbooks devote 75%–92% of each assignment's problems to the immediately preceding lesson, fostering overlearning and massed practice](textbooks-foster-overlearning-and-massed-practice.md) — related
 - [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — related
 - [Spaced education with retrieval practice via a smartphone app more than doubled the odds of evidence-concordant intravenous fluid ordering immediately after training](spaced-education-app-doubled-fluid-ordering-odds.md) — related
+- [Overlearning of associative structures reduced contextual recollection, with remember responses declining over 302 days](overlearning-declines-remember-responses-decontextualization.md) — related

@@ -69,3 +69,4 @@ Power-curve fitting of RT trajectories showed "the learning rate (α) was signif
 - [Dyslexic readers show the frontotemporal phonological-similarity ERP reduction earlier in learning (block 2) than typical readers (blocks 3–4)](earlier-frontotemporal-similarity-effect-dyslexia.md) — related
 - [Typical readers respond faster than dyslexic readers overall, and responses slow as presentation rates increase, without a group-by-rate interaction for reaction time](reaction-time-group-and-rate-effects-no-interaction.md) — related
 - [Adult typical and dyslexic readers show successful and comparable behavioral learning of novel symbol-speech sound associations](s-ss-behavioral-learning-comparable-adults-dyslexia.md) — related
+- [Encoding novel related associations slowed primary-task reaction times relative to control associations](encoding-novel-related-pas-slower-primary-task-reaction-times.md) — related

@@ -53,6 +53,7 @@ The article's design recommendation is to choose problem order according to whic
 ## Related Strategies
 
 - [Scaffolded Problem Sequencing](scaffolded-problem-sequencing.md)
+- [Use chunking models as subjects 'in silico' to investigate presentational content and ordering in curricula](chunking-model-in-silico-curriculum-design.md)
 
 ## Examples
 -

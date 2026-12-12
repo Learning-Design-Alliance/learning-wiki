@@ -52,6 +52,7 @@ Use AR rendering over a marker-equipped physical object to digitally reconfigure
 
 - [Build a dynamic function-generation system so teachers can draw arbitrary 2D or 3D graphs without printing new markers](dynamic-function-generation-teacher-authored-vr-graphs.md)
 - [Endless randomly generated diagram problems with configurable options and sample solutions for self-paced practice](feyncraft-random-problem-generation.md)
+- [Author single-KC tutoring questions or auto-solve mastered steps so students practice only unmastered knowledge components](single-kc-targeted-tutor-questions.md)
 
 ## Examples
 -

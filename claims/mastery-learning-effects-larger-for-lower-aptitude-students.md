@@ -75,3 +75,4 @@ Both groups gain, so mastery gating does not trade the stronger students' learni
 - [Optimal CFLS b and f settings vary by learner aptitude: higher aptitude benefits from larger values](cfls-optimal-bf-vary-by-aptitude.md) — reports the opposite
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](flipped-translation-out-of-class-motivation-mixed.md) — related
 - [Fitted factor weights differ across achievement groups, with motivation weighted highest for high-achieving and aptitude for average-achieving students](achievement-group-specific-factor-weights.md) — related
+- [Instructional effectiveness is contingent on student population, prior achievement, and content, so techniques are not universally effective](instructional-effectiveness-contingent-population-content.md) — a broader claim this one bears on

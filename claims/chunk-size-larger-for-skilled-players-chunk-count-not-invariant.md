@@ -49,3 +49,5 @@ Memory-task protocols segmented into chunks using a criterion separating recall 
 - [Long pauses between successively placed pieces mark perceptual chunk boundaries in both tasks](two-second-pause-marks-chunk-boundary.md) — related
 - [Experts' superior memory for domain materials disappears when the materials are randomly rearranged](expert-memory-advantage-disappears-random-arrangement.md) — related
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](expertise-depends-on-domain-specific-pattern-base.md) — related
+- [Chunks defined by the 2-second criterion tend to remain intact on subsequent recall trials](chess-chunks-stable-across-trials.md) — related
+- [Better chess players recall both larger and more chunks, disconfirming the hypothesis of an equal memory span across skill levels](chess-experts-larger-and-more-chunks.md) — possibly the same claim (merge candidate)

@@ -53,3 +53,4 @@ Two-way ANOVA (skill group x test session) on immediate and one-week delayed rec
 - [Children retain self-derived knowledge over a one-week delay in classroom settings, with performance increasing from Session 1 to Session 2](retention-self-derived-knowledge-one-week.md) — related
 - A condition-by-timing interaction suggests students who received arts-integrated science first retained more when later taught conventionally — related
 - Spanish B1 learners taught equivocal words through joke-telling retained more vocabulary on a two-week delayed post-test than learners taught the same items conventionally — related
+- [Paired associates learned under high arousal show poor immediate recall but superior recall after one week, reversing the low-arousal pattern](arousal-recall-interval-crossover-paired-associates.md) — related

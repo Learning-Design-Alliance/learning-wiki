@@ -50,3 +50,4 @@ Randomized between-subjects classroom experiment during an 80-minute lecture; 11
 - [Students applied more scaffolded practice elements independently on the posttest after using CodeTailor than after receiving an AI-generated solution](codetailor-higher-scaffolding-apply-rate.md) — related
 - [Most novice programmers (88%) preferred CodeTailor over receiving a direct AI-generated solution for learning](codetailor-preference-88-percent.md) — related
 - [Posttest programming scores did not differ significantly between CodeTailor support and receiving an AI-generated solution](codetailor-posttest-performance-null.md) — related
+- [Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals](early-help-seeking-predicts-later-independent-solving.md) — related

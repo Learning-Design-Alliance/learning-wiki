@@ -52,3 +52,4 @@ Wilcoxon rank-sum tests comparing science experimental vs science control group 
 - [TPACK-based education applications raise prospective science teachers' self-efficacy belief levels toward science education more than the current curriculum after a 14-week course](tpack-applications-raise-prospective-teacher-science-self-efficacy.md) — related
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ teacher self efficacy belief](metacognitive-strategies-increased-teacher-self-efficacy-belief.md) — related
 - [Science teachers' self-efficacy increased significantly from pretest to delayed posttest after TRAILS professional development and lesson implementation](trails-science-teacher-self-efficacy-pretest-delayed-posttest-increase.md) — related
+- [Metacognitive instruction raised adolescents' task value and self-efficacy for science](metacognitive-instruction-task-value-self-efficacy.md) — related

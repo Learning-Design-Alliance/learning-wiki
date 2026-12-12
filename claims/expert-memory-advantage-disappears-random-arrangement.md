@@ -54,3 +54,6 @@ The review reports, citing Chase and Simon (1973), that chess experts' superior 
 - [Over 75% of the master's chunks belong to three familiar, stereotyped configuration types: pawn chains, castled-King positions, and clusters of pieces of the same color](masters-chunks-familiar-stereotyped-configurations.md) — related
 - [First-trial recall on nine new positions taken from master games replicated de Groot's skill ordering](puzzle-positions-replicate-de-groot-recall.md) — related
 - [Chess masters reproduce real game positions from brief exposure with high accuracy, but their advantage disappears with random board arrangements](chess-expert-memory-disappears-random-boards.md) — related
+- [Chess masters show a small recall advantage over novices even for random positions when studies are pooled](chess-random-positions-masters-slight-advantage.md) — reports the opposite
+- [Chess players recall more pieces from coherent middle-game positions as skill increases, while recall of randomized positions is uniformly poor](chess-skill-recall-coherent-positions-gradient.md) — related
+- [EPAM simulation with about 1,000 patterns recalls chess positions about as well as the Class A player but significantly poorer than the Master](epam-simulation-matches-human-chunk-recall.md) — a narrower finding that bears on this claim

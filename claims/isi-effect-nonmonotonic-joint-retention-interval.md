@@ -75,3 +75,7 @@ Accuracy difference lag analysis (Table 3): at 1-day retention interval, longer 
 - [Spaced presentations produce better final-test recall than massed presentations, and this spacing benefit is not modulated by retention interval](spacing-beats-massed-recall-regardless-of-retention-interval.md) — related
 - [Even with relaxed monotonic response assumptions, generalized SST cannot produce nonmonotonic lag functions](sst-cannot-produce-nonmonotonic-lag-functions.md) — reports the opposite
 - [Retrieval practice with longer intervals between retrievals yields better retention, and five to seven successful retrievals seem optimal in that paradigm](retrieval-interval-and-count-conditions-pyc-rawson.md) — related
+- [Forgetting rate of a learning event depends on activation at practice time, capturing the spacing effect](decay-depends-on-activation-spacing-effect.md) — related
+- [Longer lags between feedback tests significantly improve recall on a delayed final test, given 1 day or 1 week later](longer-lags-improve-delayed-final-test-recall.md) — a narrower finding that bears on this claim
+- [In paired vocabulary drill, longer lags between feedback tests sharply reduce accuracy on the second same-day test](longer-lags-reduce-sameday-test2-accuracy.md) — related
+- [The delayed-test benefit of longer lags holds even for items the learner answered incorrectly on the first test](spacing-benefit-holds-after-test1-errors.md) — related

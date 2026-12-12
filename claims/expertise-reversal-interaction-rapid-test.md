@@ -56,3 +56,4 @@ Experiment 3 with 42 Year 9 students used the rapid test to split learners into 
 - [Transfer scores in Experiment 1 showed a significant disordinal Year by Instruction interaction, with format effects reversing between Year 5 novices and Year 6 students with prior knowledge](exp1-year-instruction-transfer-interaction.md) — related
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](exp2-light-year6-auditory-advantage-replication.md) — related
 - [Occasion-by-classroom interactions emerged for only two of the four assessments, differing in form](occasion-classroom-interactions-two-assessments.md) — related
+- [Studying prior related material as prose yields no transfer advantage over studying it as a summary](transfer-no-prose-advantage-related-material.md) — related

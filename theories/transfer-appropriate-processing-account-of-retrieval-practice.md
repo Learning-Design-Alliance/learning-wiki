@@ -18,7 +18,7 @@ sources:
 # Transfer-Appropriate Processing Account of Retrieval Practice
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 19 claims (10 for, 3 mixed, 6 against) · 14 studies (7 causal, 4 quant-synthesis, 2 review, 1 qualitative), `q2`–`q4` · 5 of 14 report an effect size · 18 claims rest on one study
+> **Evidence** · 22 claims (12 for, 4 mixed, 6 against) · 15 studies (8 causal, 4 quant-synthesis, 2 review, 1 qualitative), `q2`–`q4` · 5 of 15 report an effect size · 21 claims rest on one study
 
 ## Description
 Transfer-appropriate processing holds that performance is best when initial learning processing matches the processing required on a later final assessment. The chapter says it "provides a useful heuristic for explaining why practicing retrieval during learning should bolster long-term retention", illustrated by the need to practice a skill such as playing the violin.
@@ -59,6 +59,9 @@ Transfer-appropriate processing holds that performance is best when initial lear
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](../claims/format-match-larger-effect-sizes.md) [+W] — attached 2026-12-01 from Agarwal et al. (2021), which proposed "Transfer appropriate processing as an account for format-match effects in classroom retrieval practice".
 - [In Experiment 1, retrieval practice enhanced children's performance on a transfer final test more than study alone (26% vs. 11%)](../claims/testing-effect-transfer-final-test-experiment-1.md) [-M] — attached 2026-12-05 from Doug Rohrer et al. (2010), which proposed "Transfer-appropriate processing account of the testing effect"; tests this page's relationship.
 - [In Experiment 2, retrieval practice nearly doubled performance on a route-based transfer final test (47% vs. 25%)](../claims/testing-effect-transfer-final-test-experiment-2.md) [-M] — attached 2026-12-05 from Doug Rohrer et al. (2010), which proposed "Transfer-appropriate processing account of the testing effect"; tests this page's relationship.
+- [In Experiment 1, semantic acquisition was superior to rhyme acquisition on a standard recognition test, whereas rhyme acquisition was superior to semantic acquisition on a rhyming recognition test (Yes items)](../claims/acquisition-task-by-test-type-interaction-exp1.md) [+W] — attached 2026-12-12 from Morris et al. (1977), which proposed "Transfer appropriate processing framework"; tests this page's relationship.
+- [Semantic processing showed no durability advantage over rhyme processing over 24 hours: the difference between differences failed to reach significance, questioning the assumption that semantic processing provides more durable traces](../claims/no-durability-advantage-for-semantic-processing.md) [~W] — attached 2026-12-12 from Morris et al. (1977), which proposed "Transfer appropriate processing framework".
+- [Experiment 3: rhyme acquisition remained superior to semantic acquisition on a rhyming recognition test even when Semantic-Yes items received a second presentation of the critical rhyme sound during acquisition](../claims/rhyme-advantage-persists-with-controlled-rhyme-exposure.md) [+W] — attached 2026-12-12 from Morris et al. (1977), which proposed "Transfer appropriate processing framework"; tests this page's relationship.
 
 ## The evidence by question
 

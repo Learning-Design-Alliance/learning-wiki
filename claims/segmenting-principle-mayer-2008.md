@@ -58,3 +58,5 @@ Controlled experiments breaking a continuous narrated animation into learner-pac
 - [Segmenting online multimedia lessons into short user-paced segments improves transfer and reduces cognitive load](segmenting-improves-transfer-and-reduces-load.md) — a broader claim this one bears on
 - [Twenty of 36 reviewed articles tested or recommended Mayer's multimedia learning principles, which the review treats as the foundation of the content domain](mayer-principles-foundation-content-domain-postgraduate-me.md) — a broader claim this one bears on
 - [Signaling and segmenting principles positively affected learning in roughly two-thirds or more of reviewed studies](signaling-segmenting-positive-effects.md) — a broader claim this one bears on
+- [Learner-paced part-part presentation yielded better transfer than whole-whole presentation in Experiment 2](exp2-part-part-transfer-advantage.md) — a narrower finding that bears on this claim
+- [Learner-paced part-before-whole presentation yielded better transfer than whole-before-part presentation in Experiment 1](exp1-part-whole-transfer-advantage.md) — a narrower finding that bears on this claim

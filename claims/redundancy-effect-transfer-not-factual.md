@@ -67,3 +67,4 @@ Experiment 2 (Light topic) replicated the Experiment 1 factual-retention pattern
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](exp2-light-year6-auditory-advantage-replication.md) — a narrower finding that bears on this claim
 - [Year 5 novices showed no significant difference between auditory-only and audiovisual presentations on transfer questions in Experiment 1](year5-no-format-difference-magnetism.md) — related
 - [The training-by-content interaction did not vary with retention interval duration in the human experiment](no-training-retention-interval-interaction.md) — related
+- [No difference between instructional groups on low-element interactivity knowledge for novices (Experiment 1)](exp1-low-element-knowledge-no-difference.md) — possibly the same claim (merge candidate)

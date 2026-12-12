@@ -53,3 +53,4 @@ Differential continuity analysis in Study 1 (188 undergraduates, goals measured 
 - [Mastery-approach goals decrease and performance-avoidance goals increase over an exam sequence, while performance-approach goals show mean-level stability](mean-level-change-mastery-down-avoidance-up.md) — related
 - [Nearly every student shows reliable individual-level change on at least one achievement goal across an exam sequence](reliable-individual-level-goal-change-nearly-all.md) — related
 - [Interest is substantially more stable over time than boredom, whose autoregressive paths are low and decline](differential-stability-interest-boredom.md) — related
+- [Students' time needs were stable across the four years, with grade-2 total time correlating 0.68 with grade-4 time](study2-time-needs-stable-intercorrelations.md) — related

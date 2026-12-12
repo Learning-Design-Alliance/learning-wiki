@@ -59,3 +59,4 @@ Structural equation modeling of survey data from 758 Chinese university EFL lear
 - [Mastery-approach goals are positively related to time management, while performance-approach relations are inconsistent and performance-avoidance goals show no association](mastery-approach-goals-time-management.md) — related
 - [Future orientation moderates the first-stage paths from perceived teacher support to mastery approach and performance approach goals, but not to avoidance goals](future-orientation-moderates-approach-goal-paths.md) — related
 - [Both mastery-approach and performance-approach goals positively predict agentic engagement in EFL learning](approach-goals-positively-predict-agentic-engagement.md) — related
+- [Teacher and peer support negatively predict work avoidance, while parent support is not a significant predictor](teacher-peer-support-buffer-work-avoidance.md) — related

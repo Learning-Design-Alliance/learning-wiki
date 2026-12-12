@@ -47,3 +47,5 @@ Chi-squared analysis of preference by sequence group in the counterbalanced cros
 ## Related Claims
 - [Students showed a clear preference for the game-based activity over the PhET photoelectric effect simulation](game-preferred-over-simulation-photoelectric.md) — related
 - [Most participants in both groups preferred the instruction-then-discovery sequence](students-prefer-instruction-first.md) — related
+- [Topic order showed no significant relationship with students' reported level of course difficulty](topic-order-no-effect-perceived-difficulty.md) — related
+- [Topic order in introductory psychology showed no significant relationship with students' expressed interest in the course content](topic-order-no-effect-expressed-interest.md) — related

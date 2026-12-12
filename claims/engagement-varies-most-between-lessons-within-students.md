@@ -62,3 +62,5 @@ Preliminary intra-class correlation analysis of the one-week lesson-to-lesson da
 - [Epistemic cognitions are often situation-specific, varying across contexts and even within a single conversation](context-specificity-of-epistemic-cognition.md) — related
 - [Students' behavioural and cognitive engagement, emotional engagement, and disaffection show small significant stability from one lesson to the next, regardless of subject matter and teacher continuity](lesson-to-lesson-engagement-stability.md) — related
 - [Real-time motivation and engagement of Year 7 students varies mostly between students (average 67%) and between lessons (average 29%), with little variance between days and weeks (average 2%)](between-student-between-lesson-variance-real-time-me.md) — reports the opposite
+- [Academic measures show more within-day variance than non-academic measures, which instead show more between-student variance](academic-more-intraday-variance-than-nonacademic.md) — related
+- [Variability in motivation and engagement between school days, and between weeks, is small](minimal-between-day-between-week-variance.md) — related

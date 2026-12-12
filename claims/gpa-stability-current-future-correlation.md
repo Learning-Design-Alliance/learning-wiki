@@ -50,3 +50,4 @@ Descriptive correlational analysis in the 45-student sample comparing GPA for th
 - [Freshman GPA is highly stable, correlating 0.87 with eleventh-grade GPA](freshman-gpa-stable-through-eleventh-grade.md) — related
 - [Academic achievement is highly stable across two years while well-being changes substantially during the transition to upper secondary school](achievement-stable-wellbeing-changes.md) — related
 - [Consistency of self-reported sleep quality is negatively correlated with future GPA but not current GPA](sleep-quality-consistency-future-gpa.md) — related
+- [Students' time needs were stable across the four years, with grade-2 total time correlating 0.68 with grade-4 time](study2-time-needs-stable-intercorrelations.md) — related

@@ -62,3 +62,4 @@ Follow-up ANOVAs per condition found a significant age effect only in the no-fee
 ## Related Claims
 - [Four-year-olds show no reliable performance differences across feedback conditions in the flanker task](feedback-no-effect-4-year-old-flanker-performance.md) — related
 - [No age differences emerge in how threat and cognitive load interact on working memory accuracy or reaction time](no-age-by-threat-by-load-interaction.md) — related
+- [Transfer accuracy showed a condition by transfer phase interaction, qualifying main effects of condition and transfer phase](condition-transfer-phase-interaction-transfer-accuracy.md) — related

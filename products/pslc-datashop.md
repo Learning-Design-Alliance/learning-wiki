@@ -35,8 +35,8 @@ PSLC DataShop is a public repository of educational interaction data from online
 
 ## Key Sources
 - Ryan S.J.D. Baker and Kalina Yacef. (2009). The State of Educational Data Mining in 2009: A Review and Future Visions. Journal of Educational Data Mining, Article 1, Vol 1, No 1, Fall 2009. https://jedm.educationaldatamining.org/index.php/JEDM/article/view/8
-
 <!-- merged 2026-10-10 from elements/pslc-datashop-public-repository ("PSLC DataShop public repository of online learning data"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Ryan S.J.d. Baker, Albert T. Corbett, Vincent Aleven. (2008). Improving Contextual Models of Guessing and Slipping with a Truncated Training Set. https://learnlab.web.cmu.edu/datashop/
 
 # PSLC DataShop public repository of online learning data
 

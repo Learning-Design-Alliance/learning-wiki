@@ -56,6 +56,7 @@ The review recommends designing AR physics applications in line with Mayer's cog
 - [Use multimedia and real models alongside 5E activities, and assign homework for the enter and evaluation phases to save time](multimedia-and-homework-for-5e-phases.md)
 - [Augment complex diagnostic test result presentations with intuitive, easy-to-understand visualizations](augment-complex-test-results-intuitive-visualization-strategy.md)
 - [Use interactive computer-based learning with real-time imaging for visually and spatially demanding content such as prenatal ultrasound](cbl-real-time-imaging-visual-spatial-content.md)
+- [Use chunking models as subjects 'in silico' to investigate presentational content and ordering in curricula](chunking-model-in-silico-curriculum-design.md)
 
 ## Examples
 -

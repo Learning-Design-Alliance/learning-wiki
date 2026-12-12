@@ -56,3 +56,4 @@ Further analyses in Experiment 2 compared the two symbolic addition test sets; T
 - [Symbolic number magnitude training, but not non-symbolic training, significantly improves preschoolers' exact arithmetic](symbolic-magnitude-training-improves-preschool-arithmetic.md) — related
 - [Both numerical training conditions improve magnitude processing more than a story-understanding control condition](numerical-magnitude-training-beats-control.md) — related
 - [Performance gains from personalized sequencing are not explained by completing more practice problems](sequencing-does-not-increase-problem-completion.md) — related
+- [Practice with knowledge of results improved learning of the symbol and +1 material but not the +all material](kr-practice-improves-symbol-plus1-not-plusall.md) — related

@@ -70,3 +70,5 @@ Outcome results from the randomised control study of 73 university students, in 
 - [Online-only course conveyed case-management and organisational competencies but not physical examination or manual skills](online-course-competencies-gained-and-missing-manual-skills.md) — related
 - [Students under the higher-stakes policy report higher metacognition, effort regulation, time management, task value, self-efficacy and organisation, but not higher intrinsic goal orientation or elaboration](higher-stakes-policy-higher-srl-scores.md) — related
 - [Transfer of trained skills historically failed, occurring only under specific conditions and seldom spontaneously](transfer-seldom-occurs-spontaneously.md) — related
+- [Strategy training produced significantly greater gains in elaborating the main ideas of the text](bielaczyc-1995-main-idea-elaboration-gains.md) — related
+- [Students learned from the electronic text in the Technology Management study, but the aid conditions showed no overall effect on learning outcomes](tm-study-learning-gains-no-condition-effect.md) — related

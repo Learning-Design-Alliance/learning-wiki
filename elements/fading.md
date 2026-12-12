@@ -17,7 +17,7 @@ sources:
 # Fading
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 9 studies (4 review, 3 causal, 2 theoretical), `q1`–`q3` · 0 of 9 report an effect size · 2 claims rest on one study
+> **Evidence** · 7 claims (4 for, 3 mixed) · 10 studies (4 causal, 4 review, 2 theoretical), `q1`–`q3` · 1 of 10 report an effect size · 4 claims rest on one study
 
 ## Description
 Fading is the element in which instructional support is deliberately reduced as learner competence grows. It is useful when the design goal is to transition from supported performance to independence without either over-supporting or abandoning learners too early.
@@ -48,6 +48,8 @@ Fading is the element in which instructional support is deliberately reduced as 
 - [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [+M]
 - [Working memory did not significantly moderate the effect of fading on posttest math performance](../claims/wm-does-not-moderate-fading.md) [~W] — attached 2026-11-05 from Miller‐Cotto et al. (2026), which proposed "ASSISTments-delivered faded worked example homework unit on surface area and volume"; tests this page's relationship.
 - [Perceived cognitive load did not differ significantly across instructional conditions and did not moderate the fading effect](../claims/cognitive-load-no-condition-differences.md) [~W] — attached 2026-11-05 from Miller‐Cotto et al. (2026), which proposed "ASSISTments-delivered faded worked example homework unit on surface area and volume"; tests this page's relationship.
+- [Adaptively fading worked-out examples yields higher delayed transfer than fixed fading or pure tutored problem solving in a lab study](../claims/adaptive-fading-lab-delayed-transfer-advantage.md) [+M] — attached 2026-12-12 from Ron J. C. M. Salden et al. (2009), which proposed "Example-enhanced Cognitive Tutor with adaptive fading of worked-out steps"; tests this page's relationship.
+- [In the classroom study, adaptive fading beat pure problem solving on the delayed posttest, but its advantage over fixed fading was not significant](../claims/adaptive-fading-classroom-delayed-transfer-mixed.md) [~M] — attached 2026-12-12 from Ron J. C. M. Salden et al. (2009), which proposed "Example-enhanced Cognitive Tutor with adaptive fading of worked-out steps"; tests this page's relationship.
 
 ## Related Elements
 - [Demonstration](demonstration.md)

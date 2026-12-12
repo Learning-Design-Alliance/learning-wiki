@@ -75,3 +75,4 @@ Reported after the three mediation models; full mediation pattern with no signif
 - [Peer support does not mediate the relationship between motivational regulation strategies and achievement in the tested alternative models](peer-support-not-mediator-alternative-models.md) — related
 - [Emotion regulation mediates the relationship between perceived peer support and academic achievement](emotion-regulation-mediation-peer-support-achievement.md) — related
 - [Motivational regulation strategies negatively predict academic performance directly but positively via cognitive learning, which mediates the relationship](mrs-negative-direct-mediated-cls-gpa.md) — related
+- [Teacher and peer support negatively predict work avoidance, while parent support is not a significant predictor](teacher-peer-support-buffer-work-avoidance.md) — related

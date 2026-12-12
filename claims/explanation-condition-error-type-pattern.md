@@ -49,3 +49,4 @@ A 2x2 ANOVA on the proportion of commission errors on the Experiment 2 post-test
 - [Omission and commission errors in n-back tasks have different correlates and may represent different processes](nback-omission-commission-different-correlates.md) — related
 - [Open-ended LLM-feedback self-explanation shows no significant advantage over control or menu-based conditions on ordinary post-test problem-solving accuracy in calculus.](no-condition-difference-post-test-problem-solving-accuracy.md) — related
 - [Post-test performance on Easier-to-Guess versus Harder-to-Guess Answer items favored the Explanation condition on Harder-to-Guess items, but not significantly](guessability-post-test-null-difference.md) — related
+- [Errors of commission on the first test predicted better final-test recall than errors of omission](commission-errors-better-final-recall-than-omission.md) — related

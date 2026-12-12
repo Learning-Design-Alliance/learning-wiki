@@ -53,3 +53,4 @@ Mixed-effects model on posttest item accuracy in the randomized factorial experi
 - Diagrams improve posttest performance on posterior probability problems for students who answered the pretest correctly, whether or not the diagram text is redundant — related
 - [EDI increased the total number of diagrams students constructed from pretest to posttest](edi-total-diagram-gain.md) — related
 - [Students performed significantly better on test questions containing a patient-vignette context than on context-free questions, in both pretest and posttest, regardless of learning condition](framing-effect-context-test-questions.md) — related
+- [Diagram condition did not affect scores on inference questions in Experiment 1](no-diagram-effect-inference-questions-exp1.md) — related

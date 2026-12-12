@@ -51,3 +51,4 @@ In the measure-development stage, the project used the Many-Facet Rasch model, n
 - [Items ranked from easiest to most difficult are identical under CTT and MFRM](identical-item-difficulty-ranking-ctt-mfrm.md) — related
 - [Scorers found all rubric dimensions important, with feedback bearing mainly on the scoring and training process rather than rubric design](scorer-feedback-dimensions-important-process-implications.md) — related
 - [Scorers had difficulty distinguishing rubric scoring from everyday grading and AP scoring, and training took longer than expected](scorer-training-longer-than-expected-grading-confusion.md) — related
+- [Statistical adjustment for prompt choice and rater severity raised 8th-grade fail rates but lowered 10th-grade fail rates](score-adjustment-grade-divergent-fail-rates.md) — related

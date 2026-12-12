@@ -49,3 +49,4 @@ Repeated measures ANOVA with 143 children across five instruction groups. Main e
 - [Performance trajectories diverge over time: the simultaneous condition improves after instruction while sequential conditions hold or decline](condition-by-time-interaction-gesture-timing.md) — related
 - [Simultaneous and sequential instruction produce no immediate differences in solving basic or generalization math equivalence problems](no-immediate-differences-across-timing-conditions.md) — related
 - [Third graders taught with simultaneous speech and gesture retain math equivalence problems better at a one-day delay than children taught the same strategies sequentially](simultaneous-speech-gesture-next-day-retention.md) — related
+- [Pretest rule and experimental condition predicted posttest Correct Rule use, but age did not](pretest-rule-condition-predict-correct-rule.md) — related

@@ -71,3 +71,5 @@ D-study projections from the p x r x t G studies estimated tasks needed for a .8
 - [Stratifying tasks into science-content strata only slightly reduces relative task-sampling variability and increases the number of tasks needed for .80 reliability (27 to 38)](stratification-does-not-solve-task-sampling.md) — related
 - [In a person x rater x task x occasion G study, the person x task x occasion interaction was the largest error source (59%) and one-task G coefficients were very low (.04)](occasion-study-pxto-interaction.md) — related
 - [Achieving moderate generalizability requires numerous tasks: approximately 12 tasks for a generalizability of .70 and at least 16 for .80](clauser-1999-twelve-tasks-for-generalizability-70.md) — related
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — possibly the same claim (merge candidate)
+- [The level of confidence and generalizability needed depends on the assessment purpose and the breadth of the domain covered](needed-generalizability-purpose-and-domain-breadth.md) — related

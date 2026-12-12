@@ -75,3 +75,6 @@ F(1, 152) = 3.97, p = .048, g2p = .03, respectively."
 - [Productive failure students significantly outperformed lecture-practice and facilitated complex problem solving students on well-structured and higher-order application post-test problems](pf-outperformed-lp-fcps-post-test-problems.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
 - [A familiar paper-patient context led to better posttest performance than an unfamiliar context](familiar-context-better-performance.md) — related
+- [Only children in the conceptual instruction condition improved from post-test to retention test](conceptual-condition-knowledge-gains-posttest-to-retention.md) — related
+- [Instruction order shaped in-lesson process measures: instruct–practice yielded higher problem-solving accuracy, while solve–instruct yielded more answer changes](instruction-order-effects-intervention-process-measures.md) — related
+- [Order of instruction (before vs. after problem-solving) did not affect knowledge outcomes and did not interact with instruction type](instruction-order-no-effect-math-equivalence-second-grade.md) — reports the opposite

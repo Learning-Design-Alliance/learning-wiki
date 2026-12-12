@@ -92,6 +92,7 @@ The strategy is most distinctive when it runs *before* instruction. Schwartz and
 - [Worked Examples](worked-examples-first.md) — the alternative when the goal is fluent execution rather than discrimination; example–problem pairs and contrast sets often alternate [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]
 - [Case-Based Learning](case-based-learning.md) — extended authentic cases, where the contrast is across a sequence rather than within one activity [Case-based learning improves exam performance](../claims/case-based-learning-improves-exam-performance.md) [+M]
 - [Use contrasting cases before instruction to prepare learners for future learning](contrasting-cases-before-instruction-strategy.md)
+- [Have learners compare and contrast two worked examples, writing out the similarities and differences between them](nokes-vanlehn-compare-contrast-worked-examples.md)
 
 ## Examples
 - [Three forms of noticing required for learning to facilitate productive discussion](../designs/blair2024-three-forms-discussion-noticing.md) — contrasting discussion transcripts for preservice teachers

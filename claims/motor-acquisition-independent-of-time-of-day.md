@@ -60,3 +60,4 @@ Main experiment: 36 healthy adults randomly assigned to G10am, G3pm, or G8pm tra
 - [Moving the daily quiz send time from morning to afternoon did not significantly change response or correct-answer rates despite participant protest](quiz-send-timing-no-significant-effect.md) — related
 - [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related
 - [Afternoon sessions show higher oral temperature and more disturbed mood states than morning sessions across all three treatments](cl-afternoon-mood-disturbance-higher-oral-temperature.md) — related
+- [Posttraining sleep enhances overall finger sequence tapping performance compared with an equal interval of daytime wakefulness](sleep-enhances-overall-finger-sequence-performance.md) — related

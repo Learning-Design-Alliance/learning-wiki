@@ -70,3 +70,4 @@ Null check before hypothesis testing in the 100-student study. The ART ANOVA on 
 - [Tutor log data show no difference in learning rate between the Explanation and Problem-Solving conditions over the first 237 problem-solving steps](self-explanation-no-faster-learning-rate.md) — related
 - [Boys' and girls' help-seeking rates differed by activity structure without reaching statistical significance, and the type of help requested differed by sex](sex-differences-help-seeking-rates-and-type.md) — related
 - [Student model changes can modify a tutoring system beyond problem selection, driving the creation of new problems and hint messages](student-model-changes-drive-tutor-content.md) — related
+- [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related

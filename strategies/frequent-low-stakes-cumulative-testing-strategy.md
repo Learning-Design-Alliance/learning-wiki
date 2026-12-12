@@ -69,6 +69,7 @@ The commentary recommends that instructors "use frequent, low-stakes, cumulative
 - [Provide retrieval practice with both multiple-choice and short answer formats, matching final test format, regardless of precise timing](retrieval-practice-classroom-implementation-recommendations.md)
 - [Use multiple or hybrid question formats, matching format to assessment purpose](multi-format-assessment-recommendations.md)
 - [Embed effective strategies in classroom routines: low-stakes review quizzes, cumulative exams, study planners, and mixed math problem sets](classroom-routines-embed-effective-strategies.md)
+- [Administer regular short-answer quizzes with corrective feedback instead of re-presenting target facts or multiple-choice quizzes](regular-sa-quizzes-with-feedback-strategy.md)
 
 ## Examples
 -

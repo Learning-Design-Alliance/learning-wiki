@@ -51,3 +51,4 @@ Case-based micro-genetic analysis of a single student's screencast solving an ai
 - [Explicitly unfolding higher-order contributions into lower-order concept elements produces deeper conceptual learning opportunities than jumping directly to procedure](unfolding-knowledge-elements-produces-deeper-conceptual-learning-opportunities.md) — related
 - [Only about 25% of students in the course correctly answered a proportional-reasoning question despite knowing exponent rules](proportional-reasoning-weak-despite-exponent-rules.md) — related
 - [Students value the correct procedure over their own computed answer, advising peers to follow the procedure to reach the textbook answer](students-prefer-procedure-over-own-answer.md) — a narrower finding that bears on this claim
+- [Learning factoring from examples and by doing produced understanding rather than rote memorization of rules](example-learning-yields-understanding-not-rote-factoring-rules.md) — related

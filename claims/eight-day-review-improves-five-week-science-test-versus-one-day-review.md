@@ -61,3 +61,4 @@ This evidence supports considering a longer gap when planning delayed recall and
 - [Spacing potential — days in advance studying began and days studied per week — was not a significant predictor of performance on immediate or delayed tests](spacing-potential-not-predictive-biology-exams.md) — related
 - [Shortening workshops from a week to two days increased attendance and retention, and 80-90% of attendees report they were glad they attended](two-day-workshops-retention-satisfaction.md) — related
 - [Traditional-classroom students reported a skill gap from a two-day delay between lecture and hands-on coding practice](lecture-lab-delay-skill-gap-traditional-classroom.md) — related
+- [Delayed feedback also superior on follow-up retention tests in test-content experiments (average effect size -0.44)](test-content-followup-retention-delayed-advantage-neg044.md) — related

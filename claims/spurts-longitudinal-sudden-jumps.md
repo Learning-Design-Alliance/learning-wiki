@@ -51,3 +51,4 @@ The review attributes this finding to several authors (Hudspeth & Pribram, 1990;
 - [Bimodality alone cannot distinguish a genuine discontinuity from an acceleration in continuous development](bimodality-insufficient-transition-criterion.md) — related
 - [Sudden jumps in conservation acquisition were detected with an eight-month longitudinal study of 100 children using a computerized conservation test](sudden-jump-conservation-acquisition-longitudinal.md) — a narrower finding that bears on this claim
 - [Sudden jumps in the hysteresis test tend to occur at small distance differences for both children and the model](sudden-jumps-at-small-distance-differences.md) — a narrower finding that bears on this claim
+- [Bimodality, inaccessible region, hysteresis, and sudden jump were clearly observed in the Rule I to Rule II transition; divergence was not observed](catastrophe-flags-rule-i-rule-ii-transition.md) — related

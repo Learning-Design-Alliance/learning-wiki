@@ -73,3 +73,5 @@ children in the instruct–solve group (M = 44%, SE = 4), F(1, 152) = 4.16, p = 
 - [Children given instruction first were far more likely to define the equal sign relationally at midtest, but exploration yielded better structural encoding](midtest-relational-definition-instruct-first.md) — related
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](solve-before-instruct-better-conceptual-knowledge.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
+- [Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures](relational-definition-order-effect-math-equivalence.md) — related
+- [Instruction order shaped in-lesson process measures: instruct–practice yielded higher problem-solving accuracy, while solve–instruct yielded more answer changes](instruction-order-effects-intervention-process-measures.md) — related

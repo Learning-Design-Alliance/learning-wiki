@@ -35,7 +35,7 @@ sources:
 # Graphic Organizers
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 60 claims (38 for, 19 mixed, 3 against) · 65 studies (38 causal, 11 review, 9 quant-synthesis, 3 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 65 report an effect size · 48 claims rest on one study
+> **Evidence** · 61 claims (39 for, 19 mixed, 3 against) · 66 studies (39 causal, 11 review, 9 quant-synthesis, 3 theoretical, 2 design, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 66 report an effect size · 49 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,6 +157,7 @@ Claims on neighbouring questions, found while rewriting this page. Each is cited
 - [A higher level of relevant detail in a student's diagram corresponds to better problem-solving performance, but the detail gradient differs between the one-dimensional and two-dimensional problems](../claims/relevant-diagram-detail-corresponds-to-better-performance.md) [+W] — attached 2026-11-18 from Alexandru Maries et al. (2018), which proposed "Prompt students to draw their own diagrams rather than providing diagrams, and guide them to include relevant detail".
 - [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](../claims/concept-maps-raise-structured-question-history-scores.md) [+W] — attached 2026-12-02 from Nair et al. (2017), which proposed "Education authorities should train History teachers and teacher trainees to use concept maps"; tests this page's relationship.
 - [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](../claims/concept-maps-raise-overall-history-achievement.md) [+W] — attached 2026-12-02 from Nair et al. (2017), which proposed "Education authorities should train History teachers and teacher trainees to use concept maps"; tests this page's relationship.
+- [Framework-designed molecular diagrams significantly improved open-ended transfer performance for the lowest-performing chemistry students](../claims/framework-diagrams-benefit-lowest-performers.md) [+W] — attached 2026-12-12 from Jodi L. Davenport et al. (2007), which proposed "Align diagrams with the learning goal, make target knowledge explicit, and bridge from prior knowledge"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

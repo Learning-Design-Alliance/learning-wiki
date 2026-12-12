@@ -74,3 +74,4 @@ The same review passage reports that control-group math achievement “grew by n
 - [A pre-K mathematics curriculum's large end-of-treatment impact faded to about 40% of its initial value by the end of first grade and almost completely by fourth grade](building-blocks-prek-math-fadeout-control-catch-up.md) — possibly the same claim (merge candidate)
 - [Fadeout reflected faster control-group growth during the first year after intervention, not intervention-group skill loss](control-catchup-first-year-fadeout.md) — a narrower finding that bears on this claim
 - [Early math intervention effects fadeout substantially, with 45% to 79% of original impacts decaying in the first year after end of treatment](early-math-intervention-fadeout-45-79-percent.md) — related
+- [Pre-K effects on standardized test scores faded to null by the end of high school while absenteeism effects remained generally durable](tulsa-prek-test-score-fadeout-attendance-durability.md) — related

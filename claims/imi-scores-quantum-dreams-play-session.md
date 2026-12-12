@@ -71,3 +71,4 @@ Validation-item correlations in the same survey correlation matrix. The game "wa
 - [Students report high enjoyment and perceived usefulness of the quantum mechanics game after a class test](entangle-game-high-acceptance-survey.md) — related
 - [Playing Quantum Odyssey increases participants' interest in finding out more about quantum computing](quantum-odyssey-increases-quantum-learning-interest.md) — related
 - [Anecdotal trial: a few children who played Quantum Focus became motivated to learn quantum mechanics](children-playing-quantum-focus-want-to-learn-quantum-mechanics.md) — related
+- [The motivational manipulations raised children's perceived competence at the computer games](cordova-lepper-1996-perceived-competence.md) — related

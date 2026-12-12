@@ -47,3 +47,4 @@ This is the article's Feature 4 survey of published reaction-time and word-recal
 
 ## Related Claims
 - [Interference suppression, but not response inhibition, relates to academic achievement and schooling skills](interference-suppression-not-response-inhibition-predicts-school-competence.md) — related
+- [Across four years of school arithmetic mastery learning, the slowest 25 percent of students took increasingly longer relative to the fastest 25 percent](study2-slow-fast-time-ratio-increased.md) — related

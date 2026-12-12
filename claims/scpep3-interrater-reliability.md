@@ -58,3 +58,4 @@ Inter-rater reliability analysis on a subsample of 59 children with ASD (ages 2�
 - [The adapted Fresno test demonstrated high inter-rater reliability (r = 0.90) in this study](adapted-fresno-test-inter-rater-reliability.md) — related
 - [Duplicate scoring of constructed-response exam questions reveals substantial inter-rater bias and random error even with high score correlations](cr-inter-rater-unreliability.md) — related
 - [Analytical scoring of compositions showed very high inter-rater and intra-rater reliability](writing-scoring-inter-intra-rater-reliability-high.md) — related
+- [Score reliability of performance assessments tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — related

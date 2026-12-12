@@ -74,3 +74,5 @@ Repeated-measures ANOVA on accuracy data from the same training task showed "a s
 - [Kindergartners practicing addition with linear-spatial materials show greater reduction in absolute error on unpracticed problems than those practicing with irregular arrays](linear-spatial-materials-reduce-addition-absolute-error.md) — related
 - [Training group and trial block interacted in producing linear estimation patterns, indicating different rates of learning across feedback conditions](group-by-block-interaction-linear-fit.md) — related
 - [Repeated test examples are answered faster and more accurately than unique examples, supporting retrieval of specific examples](repeated-example-advantage-skill-acquisition.md) — related
+- [Knowledge components with longer descriptions correspond with slower execution times in tutor learning-curve data](kc-description-length-execution-time.md) — related
+- [Repeated test examples were answered faster and more accurately than unique examples, with effects depending on the repetition conditions](repeated-example-retrieval-advantage.md) — related

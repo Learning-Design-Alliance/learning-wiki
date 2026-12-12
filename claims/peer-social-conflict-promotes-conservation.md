@@ -55,3 +55,4 @@ Post-hoc individual comparisons in this pretest-posttest experiment with 96 firs
 - [Among social interaction children, exposure to at least one spontaneously generated conservation assertion during peer discussion predicted significantly higher conservation posttest scores](spontaneous-conservation-assertions-predict-gains.md) — related
 - [Balanced conserver-non-conserver groups scored significantly higher than non-conserver-dominant groups on conservation at post-test](balanced-groups-beat-nd-conservation.md) — related
 - [Children improved significantly from pre- to post-test on both conservation (d = −0.52) and conflict resolution (d = −0.48)](significant-prepost-gains-both-outcomes.md) — related
+- [Peer discussion induced conservation in upward of 80% of nonconservers versus about 50% in training studies](tudge-murray-conservation-conflict-80-percent.md) — related

@@ -50,3 +50,5 @@ The review reports, citing Graesser et al. (2007), that "AutoTutor improves lear
 - [AutoTutor's learning gains are virtually equivalent to those of 1-to-1 human tutoring in direct comparisons](autotutor-gains-equivalent-to-human-tutoring.md) — related
 - [Early AutoTutor versions gained about 0.5 σ over textbook controls, with gains depending on test type (cloze 0.64 σ, deep 0.28 σ, shallow 0.15 σ)](early-autotutor-gains-test-type-dependence.md) — related
 - [In WHY2 physics studies, AutoTutor outperformed read-textbook and no-materials controls and performed comparably to WHY2/Atlas and non-expert human tutors](why2-autotutor-physics-gains.md) — a narrower finding that bears on this claim
+- [A deep-level reasoning questions condition outperformed interactive AutoTutor in computer literacy, with preliminary physics results showing comparable gains](deep-level-questions-vicarious-beats-interactive-computer-literacy.md) — related
+- [Interactive AutoTutor learning did not significantly outperform yoked vicarious learning in Experiment 1, failing to replicate earlier findings](exp1-interactive-yoked-vicarious-no-difference.md) — related

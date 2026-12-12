@@ -48,3 +48,4 @@ Descriptive comparison in the host study's cluster-randomized pre-test–post-te
 - [Children in MTP-M/S Plus classrooms made significantly greater geometry and measurement gains across the pre-k year than children in business-as-usual classrooms (g = .52), while Basic-classroom children did not differ from either group](mtp-ms-plus-geometry-measurement-gains.md) — related
 - A 12-week home PEG+CAT media intervention improved preschoolers' ordinal numbers, spatial relationships, and 3-D shapes knowledge relative to business-as-usual peers — related
 - [The intervention significantly affected transition proportions, with all 46 students in transition Pattern 212 from the EAI sample](intervention-effect-transition-proportions-pattern-212.md) — related
+- [Experimental group scored higher on the fraction subsection in the supplementary analysis](moss-case-fraction-subsection-advantage.md) — related

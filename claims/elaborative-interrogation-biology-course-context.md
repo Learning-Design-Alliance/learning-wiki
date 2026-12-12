@@ -59,3 +59,6 @@ Classroom-embedded experiment by B. L. Smith et al. (2010) described in the mono
 - [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — related
 - [Voluntary practice quizzes plus a true/false summative test alone (step I) produced no measurable knowledge improvement](step-i-quizzes-no-knowledge-improvement.md) — related
 - [A diagnostic test of seven randomly chosen True/False questions per concept category makes random guessing across a category less than one per cent likely](seven-tf-questions-per-category-guessing-below-one-percent.md) — related
+- [Both trained and control groups significantly increased example elaborations focused on the main lesson topic](bielaczyc-1995-topic-focused-example-elaborations-increase.md) — related
+- [Benefits of reflection questions and elaborated examples depended on students' initial chemistry knowledge and math ability](prior-knowledge-math-moderate-example-reflection-benefits.md) — related
+- [Prompting eighth-graders to self-explain a biology text produced larger learning gains than reading the same text twice.](prompted-self-explanation-outperforms-rereading-biology.md) — related
