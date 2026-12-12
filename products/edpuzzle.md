@@ -27,6 +27,7 @@ Edpuzzle is a software platform developed and operated by Edpuzzle that lets edu
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **Edpuzzle interactive video-learning platform**: Edpuzzle is an interactive learning platform that turns passive video viewing into active learning by letting teachers weave questions, commentary, and engaging elements into videos, slides, and quizzes at precise moments. The article describes it as a tool that "transforms how educators deliver video-based instruction by turning passive viewing into active learning experiences", usable across grade levels and subjects, with viewing analytics, LMS integrations, and compatibility with flipped, distance, and face-to-face instruction. (Edpuzzle evidence summary (2025))
+- **EdPuzzle video platform for delivering and monitoring pre-class videos in flipped learning**: EdPuzzle is the online video platform through which the study delivered its flipped-learning videos. The authors chose it over generic video options because “EdPuzzle allows the instructor to monitor students’ progress”, and “the platform provides data on each student’s viewing time, repeated sections, and whether they answered the questions correctly”. Students accessed the assigned videos through free personal accounts before class. (Sanchez-Gil-Machín et al. (2025))
 
 ### Claims
 - [Edpuzzle Original math videos raise grades 3–5 mathematics achievement on the CAASPP (effect size +0.09)](../claims/edpuzzle-caaspp-math-effect-009.md) [+W]
@@ -39,8 +40,8 @@ Edpuzzle is a software platform developed and operated by Edpuzzle that lets edu
 
 ## Key Sources
 - Edpuzzle evidence summary. (2025). Edpuzzle. https://www.edpuzzle.com
-
 <!-- merged 2026-10-10 from elements/edpuzzle-interactive-video-platform ("Edpuzzle interactive video-learning platform"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
+- Sanchez-Gil-Machín, R., Baena Morales, S., Molina-García, N., & Ferriz-Valero, A. (2025). Impact of Feedback in Flipped Learning on the Development of Soft Skills of University Students. Educ. Sci. 15(1), 63. https://doi.org/10.3390/educsci15010063
 
 # Edpuzzle interactive video-learning platform
 

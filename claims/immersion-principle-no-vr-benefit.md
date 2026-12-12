@@ -142,3 +142,4 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — reports the opposite
 - [Student participation rose from low to high across five indicators after VR media use in the experimental class](vr-media-participation-low-to-high-five-indicators.md) — reports the opposite
 - [AR-assisted learning produced higher performance in learning complex motor skills than video-and-textbook instruction in physical education](ar-assisted-learning-complex-motor-skills.md) — related
+- [VR produced superior learning outcomes than 2D desktop applications for English prepositions of place, but with higher time investment and error rates](vr-superior-to-2d-desktop-prepositions-with-usability-costs.md) — reports the opposite

@@ -53,3 +53,4 @@ The review reports, citing Crawford et al., that AI chatbots correlate with perf
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — a broader claim this one bears on
 - [Students experience a perceived sense of support and connectedness through conversational ChatGPT interaction, though this is not genuine human relatedness](chatgpt-perceived-relatedness-support.md) — reports the opposite
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — related
+- [Extensive reliance on self-paced AI tools was perceived to reduce peer interaction opportunities in ESL classrooms](self-paced-ai-reduces-peer-interaction-esl.md) — a narrower finding that bears on this claim

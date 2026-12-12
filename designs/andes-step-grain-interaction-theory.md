@@ -46,4 +46,4 @@ The article's central account of Andes' pedagogical power is the grain size of i
 -
 
 ## Key Sources
-- VanLehn, K., Lynch, C., Schulze, K., Shapiro, J. A., Shelby, R., Taylor, L., Treacy, D., Weinstein, A., & Wintersgill, M. (2005). The Andes Physics Tutoring System: Lessons Learned. International Journal of Artificial Intelligence in Education, 15(3). https://www.andes.pitt.edu
+- VanLehn, K., Lynch, C., Schulze, K., Shapiro, J. A., Shelby, R., Taylor, L., Treacy, D., Weinstein, A., & Wintersgill, M. (2005). The Andes Physics Tutoring System: Lessons Learned. International Journal of Artificial Intelligence in Education, 15(3). https://www.andes.pitt.edu. [doi:10.3233/irg-2005-15(3)02](https://doi.org/10.3233/irg-2005-15(3)02)

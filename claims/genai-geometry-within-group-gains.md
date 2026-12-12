@@ -66,3 +66,4 @@ Paired-samples t-test within the experimental group in the quasi-experimental st
 - [Both groups improved from pre-test to post-test, with a larger descriptive gain in the motion graphic group](descriptive-gains-motion-graphic-versus-control.md) — related
 - [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
 - [Both the GenAI group and the conventional-tools group showed significant pre-to-post gains in creative problem-solving and creative curiosity](both-groups-gains-creative-constructs-pre-post.md) — related
+- [AI-assisted instruction produced significantly larger writing score gains than conventional instruction, with an effect size of d = 1.03](ai-writing-gains-pakistani-esl.md) — related

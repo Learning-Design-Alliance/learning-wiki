@@ -49,3 +49,4 @@ Frequency-distribution analysis of exam grades from the retrospective cohort com
 - [Flipped classroom students achieved significantly higher mean pharmacology exam grades than traditional classroom students](fc-higher-mean-exam-grade-dental-pharmacology.md) — related
 - [Pass rates and grade distributions in the general biology course itself are not significantly different between flipped and non-flipped sections](pass-rates-not-different-flipped.md) — reports the opposite
 - [The flipped classroom group obtained better qualitative exam grade distributions, with more merit and outstanding grades and fewer failures, than the lecture-based group](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
+- [Game performance varied by grade, with grades 7-8 showing the highest median positive energy and grade 9 the lowest performance on all measures](grade-gradient-brain-agents-engagement.md) — related

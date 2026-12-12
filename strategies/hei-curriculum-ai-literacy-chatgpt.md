@@ -47,6 +47,7 @@ The article concludes that "this study provides suggestions for HEIs to improve 
 - [Integrate AI literacy and critical appraisal skills into dental curricula alongside discipline-specific AI validation](ai-literacy-critical-appraisal-dental-curricula-strategy.md)
 - [Institutional governance should establish practical conditions supporting AI literacy, learner agency, and critical evaluation rather than relying on prohibition and detection](governance-beyond-prohibition-detection.md)
 - [Provide accessible guidelines, training materials, or workshops to help students understand responsible GenAI use](accessible-genai-guidelines-training-workshops.md)
+- [Institutions should implement AI literacy training, ethical guidelines, and curriculum redesign for generative AI adoption](institutional-ai-literacy-ethics-curriculum-strategies.md)
 
 ## Examples
 -

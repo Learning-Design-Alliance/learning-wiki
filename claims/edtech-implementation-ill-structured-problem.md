@@ -66,3 +66,4 @@ The authors narrate the 2013 Los Angeles Unified School District case, citing Li
 ## Related Claims
 - [Collaborative group failure on ill-structured physics problems confers later individual problem-solving advantages over success on well-structured problems (productive failure)](productive-failure-group-failure-beats-structured-success.md) — related
 - [Groups of high-performing students often fail problem-solving tasks when they do not collaborate, showing why collaborative skills need assessment and feedback](high-performing-groups-fail-without-collaboration.md) — related
+- [When multimodal technology was implemented in assessment, learning was greater and the needs of educationally disadvantaged students were more often met](multimodal-technology-assessment-greater-learning.md) — related

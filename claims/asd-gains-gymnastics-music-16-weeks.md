@@ -50,3 +50,5 @@ Within-group pre/post comparison of the 15 children with ASD in the randomized c
 - [Post-training balance, coordination and flexibility were significantly better in the ASD group than in the DS group](asd-outperformed-ds-post-training.md) — related
 - [Coordinative exercise training improved static balance in adolescents, who performed significantly better than the CVE and control groups after the intervention](ce-improves-static-balance-adolescents.md) — related
 - [Twelve-year-olds in the play-based after-school program improved Flamingo balance test performance relative to regular physical education (group×time interaction, F(1,46) = 9.16, p < 0.01)](play-based-program-improved-flamingo-balance.md) — related
+- [Twelve weeks of scientific gymnastics exercises significantly improved static and dynamic balance in children aged 3–6 (p < 0.01)](gymnastics-improves-static-dynamic-balance-children.md) — related
+- [Gymnastics training improved children's balance significantly more than a frequency-matched irregular physical activity control, which showed no significant change](gymnastics-superior-irregular-activity-balance.md) — related

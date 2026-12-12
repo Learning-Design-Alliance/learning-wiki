@@ -66,3 +66,4 @@ Baseline demographic comparisons in the 65-student cohort tested five demographi
 - [No measured demographic variable predicted change in evolution acceptance](no-demographic-predictors-of-acceptance-change.md) — related
 - [None of the studied background variables (age group, sex, sexual orientation, marital status, IPV survivor status) significantly relate to changes in IPV self-efficacy](no-background-variable-effect-on-ipv-se-change.md) — related
 - [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related
+- [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related

@@ -52,3 +52,4 @@ Baseline (Time 1) between-group comparison in Table 2 from the randomized contro
 - The treatment and control groups had equivalent vocabulary sizes at pre-test — related
 - [The control group showed no significant change in stress scores from pretest to posttest while continuing normal daily life](control-group-stress-unchanged-without-swimming-training.md) — related
 - [A critical thinking intervention reduces perceived stress more than a waitlist control at post-test among adult education and extramural studies undergraduates](cti-reduces-stress-posttest-adult-education-undergraduates.md) — related
+- [Students reported high initial stress but agreed the project helped them learn programming](cl-stress-motivation-interview-themes.md) — related

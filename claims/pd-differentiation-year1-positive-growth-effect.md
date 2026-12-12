@@ -50,3 +50,4 @@ Latent growth curve analysis (Model 2) of Cito Mathematics Test scores from 4751
 - [The Year 1 PD effect on achievement growth was similar for low-, average- and high-achieving students, with no evidence of differential effects](pd-effect-similar-across-achievement-groups.md) — related
 - [Grade level, nonverbal intelligence, and working memory predicted mathematics achievement, explaining 88% of intercept variance but only 16-22% of slope variance](covariates-predict-math-growth.md) — related
 - [Teachers evaluated the PD moderately positively, and about three-quarters reported actually using what they learned in their mathematics lessons](teacher-evaluation-pd-uptake.md) — related
+- [Short-term mathematics teacher PD (one-time or less than 1 year) is associated with a higher student achievement effect size than PD lasting one academic year.](short-duration-math-pd-higher-effect-than-one-year.md) — related

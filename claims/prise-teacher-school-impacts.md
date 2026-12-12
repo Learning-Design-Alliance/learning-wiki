@@ -68,3 +68,4 @@ Reported repeat participation rate among teachers and schools completing project
 - [Co-produced novel physics research from PRiSE projects powerfully affects student co-authors and students at other schools](prise-co-produced-research-impact.md) — related
 - [All PRiSE support elements are rated positively and appear almost equally important](prise-support-elements-equally-important.md) — related
 - [PRiSE participation moderately increases physics aspirations and confirms or maintains already-high STEM aspirations, with 80 ± 8% of students reporting positive influence](prise-aspirations-physics-stem.md) — related
+- [Mentors perceived a moderate impact of the training program across thematic areas and overall](mentors-perceived-moderate-training-impact.md) — related

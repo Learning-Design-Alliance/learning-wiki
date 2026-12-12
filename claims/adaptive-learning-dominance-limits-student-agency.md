@@ -54,3 +54,4 @@ An untested assertion in the review's discussion, attributed to Bates et al. (20
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](gai-value-contingent-on-pedagogical-integration.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Existing AI literacy frameworks treat teacher agency narrowly as tool adoption, leaving human–AI co-agency undertheorized](agency-narrowed-to-tool-adoption.md) — related
+- [Increased AI support in creative tasks correlates with decreased human creative autonomy](ai-support-agency-tradeoff-creativity.md) — related

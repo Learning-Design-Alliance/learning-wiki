@@ -53,3 +53,4 @@ Correlational analysis in the main study between self-assessed prior knowledge (
 - [Passage familiarity (prior related knowledge) correlates .52 with recall, and only familiarity, not imageability, affected one-week delayed recall](passage-familiarity-correlates-with-recall.md) — related
 - In the new questionnaire, ICL and ECL correlate positively while both correlate negatively with GCL — related
 - [No group differences in intrinsic or germane cognitive load between video-analysis and traditional conditions](no-group-differences-icl-gcl.md) — related
+- [Prior knowledge correlates with transfer performance and metacognitive competencies correlate negatively with recall](pk-transfer-mc-recall-correlations.md) — related

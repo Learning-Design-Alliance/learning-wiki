@@ -54,3 +54,4 @@ Questionnaire survey of BSc Medical Physiology and Therapeutics students, first-
 - [Students' perceived understanding of microscopic morphology rose from before to after annotation activities in one uncontrolled pre-post study, in both junior and senior cohorts](annotation-activities-improve-perceived-understanding.md) — related
 - [Post-survey: the large majority of students found the Python introduction feasible or easy, and none chose 'Very difficult'](python-introduction-feasibility-post-survey.md) — related
 - [The board game was feasible and acceptable: most preschool children rated Gem Heroes as very fun and easy to understand across both studies](gem-heroes-feasibility-ratings.md) — related
+- [Students in ChatGPT-integrated classroom activities found ChatGPT easy to use and beneficial for learning, but did not believe it could replace instructors in addressing individual needs](chatgpt-easy-use-beneficial-not-instructor-replacement.md) — related

@@ -73,3 +73,4 @@ Second-hand finding from the same section, attributed to Simsek and Yilmaz (2025
 - [Leaderboard gamification produced no significant improvement in autonomous motivation or self-efficacy](leaderboard-gamification-no-autonomous-motivation-self-efficacy-effect.md) — related
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — a narrower finding that bears on this claim
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](superfluous-extrinsic-incentives-undermine-later-interest.md) — related
+- [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related

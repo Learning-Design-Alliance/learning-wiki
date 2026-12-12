@@ -67,6 +67,8 @@ The review recommends that Arab universities integrate AI tools into EL2 instruc
 - [Teach students AI literacy and critical evaluation skills for productive genAI use in STEM coursework](ai-literacy-critical-evaluation-genai-strategy.md)
 - [Add introductory Colabs for standard EDA tools and peer evaluation before GenAI tasks](introductory-eda-colabs-peer-evaluation-strategy.md)
 - [Add instructor-designed prompt scaffolds, verification steps, and instructor oversight to structured AI-use implementations](instructor-scaffolds-verification-structured-ai-use.md)
+- [Structure assignments in which students obtain an AI explanation and then critically dissect it in class](dissect-ai-explanations-strategy.md)
+- [Integrate GAI tools like ChatGPT with technical support, pedagogical balance, and instructor guidance](strategy-gai-classroom-integration-support-balance.md)
 
 ## Examples
 -

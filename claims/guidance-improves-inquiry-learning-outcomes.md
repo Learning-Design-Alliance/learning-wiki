@@ -109,3 +109,4 @@ Narrative review reporting the D'Angelo et al. (2014) meta-analysis: supplementi
 - [A cited meta-analysis found discovery-method instruction positively affected achievement in 61% of 138 studies](discovery-method-meta-analysis-61-percent-138-studies.md) — related
 - [Guidance improves K–12 students' learning outcomes across inquiry-based practices and STEM domains, but high levels of guidance can harm students with high knowledge or abilities](guidance-improves-k12-inquiry-outcomes-inverted-u.md) — possibly the same claim (merge candidate)
 - [Students given minimal guidance engaged in discovery learning minimally, with low overall simulator usage](minimal-guidance-low-simulator-usage.md) — related
+- [Guided inquiry-based teaching yields greater cognitive and affective benefits than completely open inquiry without teacher support (systematic review finding)](guided-inquiry-outperforms-open-inquiry-review.md) — possibly the same claim (merge candidate)

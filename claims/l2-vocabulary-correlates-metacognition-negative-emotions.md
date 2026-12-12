@@ -74,3 +74,4 @@ The correlation analysis partly confirmed Hypothesis 3: at T0, vocabulary and em
 - [Better metacognitive monitoring and control at the start of the year are correlated with lower boredom and anxiety about English at year's end](early-metacognition-predicts-later-negative-emotions.md) — related
 - [Metacognitive confidence judgments and control predict English vocabulary performance from the beginning to the end of the school year in primary school children](metacognition-predicts-l2-vocabulary-growth-primary-school.md) — related
 - [Young children maintain correct responses more easily than they withdraw incorrect responses on an L2 vocabulary task](withdrawal-harder-than-maintenance-l2-metacognitive-control.md) — related
+- [Interest, probability of success, and prior knowledge each correlated positively with knowledge scores or knowledge change](motivation-prior-knowledge-knowledge-correlations.md) — related

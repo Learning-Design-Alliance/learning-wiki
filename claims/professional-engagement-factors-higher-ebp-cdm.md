@@ -55,3 +55,4 @@ Univariate comparisons in the 387-nurse survey (Table 3); e.g., research-experie
 - [English reading competence is the most critical barrier to applying EBP among Vietnamese physical therapists](english-competence-top-barrier-ebp-vietnam.md) — related
 - [Nurses who received EBN education/training or perceived EBN knowledge scored higher on EBP competency in univariate analysis](ebn-education-knowledge-univariate-differences.md) — related
 - [EBP knowledge, skills, and self-efficacy correlate positively with education level, continuing education, journal reading, and EBP training among school nurses](school-nurse-ebp-demographic-correlations.md) — related
+- [Very few publications on HLPs and EBPs for marginalized K-12 students examined the system conditions needed to adopt the practices, with effective professional learning the only common condition](system-conditions-professional-learning-rarely-examined.md) — related

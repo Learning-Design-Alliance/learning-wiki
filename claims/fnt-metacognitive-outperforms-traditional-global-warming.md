@@ -58,3 +58,4 @@ Two-way MANCOVA and ANCOVA of posttest scores, adjusted for pretest, from an exp
 - Team-teaching students reported substantially higher rates of note supervision, class participation, work coverage, teacher supervision, and perceived improvement than traditional-method students — related
 - [The earthcomm learning model significantly improves high school students' environmental knowledge compared to conventional learning](earthcomm-improves-environmental-knowledge.md) — related
 - [The earthcomm learning model significantly improves high school students' environmental problem-solving skills compared to conventional learning](earthcomm-improves-environmental-problem-solving-skills.md) — related
+- [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related

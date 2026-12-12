@@ -35,7 +35,7 @@ sources:
 # Explicit Instruction: Vocabulary
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 68 claims (51 for, 13 mixed, 4 against) · 66 studies (36 causal, 15 quant-synthesis, 11 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 15 of 66 report an effect size · 56 claims rest on one study
+> **Evidence** · 69 claims (52 for, 13 mixed, 4 against) · 67 studies (37 causal, 15 quant-synthesis, 11 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 16 of 67 report an effect size · 57 claims rest on one study
 
 ## Conditional relationship
 
@@ -176,6 +176,7 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Sixteen hours of word part strategy instruction produced higher posttest Word Segmentation Test scores than no word part instruction among Thai primary school learners](../claims/wst-posttest-word-part-instruction-effect.md) [+W] — attached 2026-12-11 from Bubchaiya et al. (2022), which proposed "Teach word part strategies explicitly in EFL primary classrooms to improve vocabulary knowledge"; tests this page's relationship.
 - [Word part strategy instruction produced higher posttest L1 Translation Test scores than control instruction among Thai primary school learners](../claims/l1tt-posttest-word-part-instruction-effect.md) [+W] — attached 2026-12-11 from Bubchaiya et al. (2022), which proposed "Teach word part strategies explicitly in EFL primary classrooms to improve vocabulary knowledge"; tests this page's relationship.
 - [Word part strategy instruction produced higher posttest Test of Word Part use scores than control instruction among Thai primary school learners](../claims/twp-posttest-word-part-instruction-effect.md) [+W] — attached 2026-12-11 from Bubchaiya et al. (2022), which proposed "Teach word part strategies explicitly in EFL primary classrooms to improve vocabulary knowledge"; tests this page's relationship.
+- [Meaning-first vocabulary instruction significantly outperformed form-first instruction on post-test vocabulary acquisition and sentence-level use in Grade 4 bilingual learners (d = 1.37)](../claims/meaning-first-beats-form-first-posttest-vocabulary.md) [+W] — attached 2026-12-12 from Sahin D et al. (2025), which proposed "Begin vocabulary instruction with meaning rather than form for young bilingual learners".
 
 ## Objective and learner-valued goal
 

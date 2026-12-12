@@ -85,3 +85,4 @@ This is a single, deeply documented case study (Portraiture methodology, which p
 - [Testimonials collected from teachers and students indicate Lab2Go supported teachers in deepening curriculum topics and introducing others not planned by the school programme](lab2go-testimonials-teacher-support.md) — related
 - [Students' science fair topic choices are responsive to their context, as shown by time- and region-linked topics such as dengue disease and Covid-19](student-topic-choice-responsive-to-context.md) — a narrower finding that bears on this claim
 - [Integrated STEAM inquiries engaging students in empathetic problem solving provided the most transformative learning experiences](empathetic-problem-solving-most-transformative.md) — related
+- [An inquiry-based final project strengthens first graders' self-efficacy for real-world problem solving and their inquiry-oriented learning mindset](inquiry-final-project-real-world-inquiry-mindset.md) — related

@@ -54,3 +54,4 @@ Graphical pre/post analysis of the 2022 UJ FCI cohorts (Figures 1 and 2, Table 5
 - [Pre-test success on FCI Q15 and Q16 at University A was higher than in the early published FCI data](university-a-fci-q15-q16-higher-than-early-fci-data.md) — related
 - [Descriptively, experimental-group students showed fewer Newton's-law misconceptions than control-group students despite the null test result](group-work-descriptive-fewer-misconceptions.md) — related
 - [Group work with concept-based activities produced no statistically significant reduction in 9th graders' Newton's-law misconceptions compared with traditional instruction](group-work-no-significant-misconception-difference-newton-laws.md) — related
+- [No single instructional approach is sufficient for teaching Newton's second law; combinations of interconnected strategies are required](cl-n2l-combined-strategies-required.md) — related

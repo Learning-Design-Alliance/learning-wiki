@@ -51,3 +51,4 @@ Psychometric evaluation of the modified instrument using 42 pretests and 24 post
 - [SUN workshop participation significantly increases teachers' self-efficacy for teaching biological energy transfer, sustained 1 yr later](sun-workshop-teacher-self-efficacy-gains-sustained.md) — related
 - [Learning Assistants showed positive change on 4 of 23 STEBI items over the semester](la-stebi-positive-change.md) — related
 - [The FCI showed very low reliability (alpha = 0.15) and high standard error of measurement (SEM = 2.1) in the Ugandan sample](fci-uganda-low-reliability-alpha-0-15.md) — related
+- [The flipped classroom model produced significantly higher post-test personal science teaching efficacy (PSTE) and STEBI-B total scores than the control group](fcm-pste-self-efficacy-increase-psts.md) — related

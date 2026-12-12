@@ -51,6 +51,7 @@ The article recommends using social media messaging and group tools — WhatsApp
 - [Use layered communication channels (Discord plus weekly emails plus a shared Google calendar) for distributed programme announcements](layered-discord-email-calendar-communication-strategy.md)
 - [Student-produced social-media science-communication posts as a mandatory concluding activity](student-social-media-scicomm-posts-strategy.md)
 - [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](email-mms-personal-guidance-cme.md)
+- [Use closed Facebook groups as a low-cost, accessible venue for vlog-based peer feedback where an LMS is unaffordable](facebook-groups-low-cost-peer-feedback-speaking.md)
 
 ## Examples
 -

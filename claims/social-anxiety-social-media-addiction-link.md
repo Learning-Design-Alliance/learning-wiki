@@ -50,3 +50,4 @@ Regression analysis in the serial mediation model (R² = 0.140, F = 108.457, p <
 - [SOBOSM is negatively associated with educational achievement, directly and via heightened social media use and addiction](sobosm-negative-association-grades.md) — related
 - [Risk for social media addiction is positively associated with nomophobia among nursing internship students](sma-positive-association-nomophobia-nursing-interns.md) — related
 - [Youth focus groups surfaced four key digital well-being challenge themes: addiction and compulsive use, impact on thinking, effects on social skills, and effects on mental health](youth-focus-groups-four-digital-wellbeing-challenge-themes.md) — related
+- [Online social achievement goals relate to college students' social media interference, with demonstration-approach goals directly linked to severe interference and social development goals buffering against mild interference](online-social-goals-social-media-interference.md) — related

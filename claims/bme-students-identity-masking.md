@@ -55,3 +55,4 @@ Thematic finding from the focus groups with 24 BME graduate-entry students; part
 - [Culturally responsive mentoring combats the effects of stereotype threat on HMGs](culturally-responsive-mentoring-combats-stereotype-threat.md) — related
 - [Masking autistic traits consumes substantial cognitive energy and contributes to social isolation, burnout, and mental health problems](masking-costs-burnout-autistic-trainees.md) — related
 - At the unit level, out-group requests for change are experienced by the privileged in-group as status threats, producing defensiveness that deepens group separation — related
+- [SEE Learning showed no statistically significant effects on emotional expression (tolerating uncomfortable feelings) or negative orientation to self](see-learning-null-emotional-expression-negative-self-orientation.md) — related

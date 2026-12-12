@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 757 claims (401 show a difference, 201 mixed, 155 no difference) · 540 studies (300 associational, 152 causal, 29 review, 22 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 540 report an effect size · 746 claims rest on one study
+> **Evidence** · 759 claims (401 show a difference, 202 mixed, 156 no difference) · 542 studies (300 associational, 154 causal, 29 review, 22 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 75 of 542 report an effect size · 748 claims rest on one study
 
 ## How to read this page
 
@@ -889,6 +889,8 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Early physics instruction prepared male and female students equally for future conceptual learning](../claims/early-physics-prepares-male-female-equally.md) [-M] — an instructional effect differs by group
 - [Female graduating medical students had significantly higher clinical competence scores than male students](../claims/female-medical-students-higher-competence-ethiopia.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Female students scored higher in open-mindedness than male students](../claims/female-students-higher-open-mindedness.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Girls showed a marginal, non-significant trend toward higher residual scientific thinking scores than boys](../claims/marginal-girls-trend-scientific-thinking-residual.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Urban boys reported significantly higher achievement motivation than rural boys, with no significant urban-rural difference among girls](../claims/urban-boys-higher-achievement-motivation.md) [~M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

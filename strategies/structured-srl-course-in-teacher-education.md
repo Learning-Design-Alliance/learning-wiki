@@ -47,6 +47,7 @@ The article recommends that teacher education institutions embed SRL development
 - [Embed SRL-promoting activities in post-secondary teacher education lessons](embed-srl-activities-teacher-education.md)
 - [Universities should provide SRL training and consider reducing the length of breaks between lectures, using web-based instruction to give flexible attendance](institutions-srl-training-shorter-breaks-web-instruction.md)
 - [Provide explicit teaching of SRL methods as structured guidance for regulating learning in online and blended settings](explicit-teaching-srl-methods-online-blended.md)
+- [Explicitly introduce diverse SRL strategies and give students structured opportunities to apply them](explicit-introduction-of-diverse-srl-strategies.md)
 
 ## Examples
 -

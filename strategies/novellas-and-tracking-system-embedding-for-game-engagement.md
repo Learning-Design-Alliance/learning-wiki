@@ -48,6 +48,7 @@ To counter low uptake, the authors recommend placing highly immersive stories, o
 - [Incorporate game elements such as rewards, adaptive difficulty, immersive environments, and clear feedback into digital interventions for ADHD](game-elements-strategy-adhd-digital-interventions.md)
 - [Deploy evidence-based serious games as a health promotion tool for disseminating national dietary guidelines, with classroom implementation research](serious-games-dietary-guideline-dissemination-strategy.md)
 - [Increase usability and complexity of gamified e-learning to raise time investment and lower dropouts](improve-usability-and-complexity-gamified-elearning.md)
+- [Deliver writing interventions in digital game-based formats to raise engagement and track real-time progress](digital-game-based-writing-app-format.md)
 
 ## Examples
 -

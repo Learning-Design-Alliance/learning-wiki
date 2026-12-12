@@ -47,3 +47,4 @@ Informal student feedback reported in section 2.2 (Observing at the telescope, b
 ## Related Claims
 - [Completing the self-assessment was not burdensome, but recruiting raters — especially asking supervisors — was onerous and the most stressful part of MSF](msf-rater-recruitment-burdensome.md) — related
 - [Significantly higher percentages of OT trainees than supervisors feel stressed by and satisfied with DOPS assessment](trainees-more-stressed-and-satisfied-than-supervisors-dops.md) — related
+- [Students reported high initial stress but agreed the project helped them learn programming](cl-stress-motivation-interview-themes.md) — related

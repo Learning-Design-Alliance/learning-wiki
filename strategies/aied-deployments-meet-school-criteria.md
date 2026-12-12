@@ -41,6 +41,7 @@ To move AIED systems into regular school usage, the paper recommends that deploy
 - [Tailor AI deployment to specific applications and stakeholder groups rather than applying a one-size-fits-all integration approach](stakeholder-specific-ai-deployment-strategy.md)
 - [Strengthen implementation scaffolding for new edtech rollouts with routines, guided practice, and change management grounded in observed workflows](implementation-scaffolding-change-management.md)
 - [Embed product rollout into existing routines with structured cadences, teacher champions, and stipends to accelerate adoption](embed-product-rollout-into-existing-routines.md)
+- [Integrate routine, supervised chatbot usage into regular EFL lesson cycles](routine-supervised-chatbot-lesson-cycle-integration.md)
 
 ## Examples
 -

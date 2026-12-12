@@ -65,3 +65,4 @@ The review reports, citing an included study, that "girls exhibited higher behav
 - [Female students show greater increases in interest and performance than male students, closing initial gender gaps](einstein-first-gender-equity-gains.md) — related
 - [Gender differences in quantum-related interests mirror earlier ROSE findings, with boys more interested in explosive topics and girls in health-related ones](gender-differences-quantum-interests-rose-pattern.md) — related
 - [Male students reported lower engagement at the first wave, with no other gender differences](gender-difference-early-engagement-mathematics.md) — a narrower finding that bears on this claim
+- [Urban boys reported significantly higher achievement motivation than rural boys, with no significant urban-rural difference among girls](urban-boys-higher-achievement-motivation.md) — related

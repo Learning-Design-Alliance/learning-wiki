@@ -47,3 +47,4 @@ Weekly monitoring in the single-case table tennis study (seven analysed particip
 ## Related Claims
 - [Adherence to the MFP programme moderated its benefits: the highest-adherence table tennis participant improved in mindfulness skills and competition points while the lowest-adherence participant did not](adherence-moderates-mfp-benefits.md) — related
 - [Effects of MFP on mindfulness skills were more disparate in adolescent table tennis players, with refocusing the skill most influenced and no significant improvement in non-reaction](mfp-mindfulness-effects-disparate-adolescents.md) — related
+- [An 8-week blended app-based intervention improved refocusing of attention in competitive tennis players relative to a control group](perform-up-increased-refocusing.md) — related

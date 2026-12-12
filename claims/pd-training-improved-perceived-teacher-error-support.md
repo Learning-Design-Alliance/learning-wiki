@@ -64,3 +64,4 @@ Within-group Wald tests of latent mean change for the same 251-student quasi-exp
 - [The training did not significantly affect students' learning orientation (use of errors for learning)](pd-training-no-effect-learning-orientation.md) — related
 - [Trained teachers appeared more error friendly and used more error handling strategies in plenary feedback discussions after the training](trained-teachers-more-error-friendly.md) — related
 - [Class-level mathematics interest and perceived teacher support decline significantly from Grade 5 to Grade 6 after the transition to secondary school](class-level-interest-support-decline-grade5-6.md) — related
+- [Short-term mathematics teacher PD (one-time or less than 1 year) is associated with a higher student achievement effect size than PD lasting one academic year.](short-duration-math-pd-higher-effect-than-one-year.md) — related

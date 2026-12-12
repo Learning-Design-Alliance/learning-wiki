@@ -60,3 +60,4 @@ Baseline comparison in the quasi-experiment with non-equivalent groups (pretest 
 - [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — related
 - [The experimental and control groups differed significantly on pre-test scores before instruction](iwb-study-pretest-group-difference.md) — reports the opposite
 - [The formative assessment intervention did not improve mathematics learning progress relative to control](fa-intervention-no-achievement-effect.md) — related
+- [Pre-test vocabulary knowledge did not differ significantly between the meaning-first and form-first groups, with a small pooled effect size of 0.26](pretest-equivalence-small-effect-vocabulary-groups.md) — related

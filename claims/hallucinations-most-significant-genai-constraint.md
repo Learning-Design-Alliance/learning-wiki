@@ -55,3 +55,4 @@ In the grounded theory coding of eleven student interviews, system limitations s
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [The pre-guardrail baseline system produced a high proportion of generic, non-instructional output (29.6%) and surfaced stale or incorrect course information](generic-stale-baseline-responses.md) — related
+- [AI-generated misinformation adds a fact-checking layer to science communication, with teachers acting as misinformation detectors who help students verify answers](ai-misinformation-detector-teachers.md) — related

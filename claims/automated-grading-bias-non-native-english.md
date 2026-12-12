@@ -56,3 +56,4 @@ The review's synthesis of the automated assessment literature identifies bias ag
 - [Race prompts elicit culturally stereotyped feedback: Black, Hispanic, and Asian students are positioned through cultural or linguistic stereotypes while White students receive argument-structure feedback](race-prompts-cultural-stereotype-feedback.md) — a narrower finding that bears on this claim
 - [Automated AI assessment systems reduce grading time and improve evaluation consistency in nursing education](automated-ai-assessment-reduces-grading-time-bias.md) — related
 - [Explicit prompt-level anti-bias instructions fail to prevent style-based grading bias in LLMs](prompt-instructions-fail-to-debias-llm-grading.md) — a narrower finding that bears on this claim
+- [AI writing platforms frequently misflag locally appropriate Pakistani English expressions as errors](ai-flags-pakistani-english-as-errors.md) — a narrower finding that bears on this claim

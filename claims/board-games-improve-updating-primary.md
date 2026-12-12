@@ -69,3 +69,4 @@ Mixed-model analysis of the second-to-sixth-grade subsample (n = 270 play, n = 2
 - [The board-game group showed greater pre-post improvement than controls in reading fluency, maths fluency and calculus in grades two to six](board-games-improve-reading-maths.md) — related
 - [Classroom board-game play improved inhibition in first grade but not in grades two to six, where inhibition and flexibility improved in both groups](board-games-inhibition-grade-dependent.md) — related
 - [Adaptive working-memory and cognitive-flexibility game training showed no statistically significant group differences over mock training in children with ASD, with a 26% attrition rate](braingame-brian-executive-function-training-no-group-differences.md) — related
+- [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related

@@ -46,6 +46,7 @@ Drawing on their null findings, the authors recommend that "future adaptive syst
 - [Use visual highlighting, parent guidance, and modeling scaffolding to mitigate young learners' difficulties in AI tutoring sessions](singakids-mitigation-strategies-young-learners.md)
 - [Apply a developmental perspective when investigating or designing around ability self-concept formation in young learners](developmental-perspective-self-concept-formation.md)
 - [Refine educational toys to adapt to individual learning styles through adjustable difficulty levels and personalized sensory outputs](personalize-sensory-outputs-adjustable-difficulty-strategy.md)
+- [Record self-regulation deficits during learning to intervene adaptively with scaffolds or an adapted degree of system regulation](adaptive-scaffolding-fading-guidance-strategy.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Finding from the same qualitative analysis of 38 undergraduates' GenAI engagemen
 - [Students attributed initial passive reliance on GenAI to prompting paralysis and an authority bias compounded by low academic self-efficacy](prompting-paralysis-and-authority-bias.md) — related
 - [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related
 - [Some GenAI tools can inhibit productive struggle by reducing cognitive effort (metacognitive laziness)](genai-metacognitive-laziness.md) — a narrower finding that bears on this claim
+- [Outsourcing too much thinking to AI risks bypassing the cognitive processes by which deep learning and scientific reasoning develop](ai-overreliance-bypasses-deep-learning.md) — a broader claim this one bears on

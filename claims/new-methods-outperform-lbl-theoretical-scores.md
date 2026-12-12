@@ -93,3 +93,4 @@ In the theoretical-score NMA (72 studies, 4874 trainees), eight interventions ea
 - [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
 - [Daily assessment and final examination scores are significantly higher for oral medicine trainees taught with bedside plus WeChat CBL than with bedside instruction alone](wechat-cbl-higher-assessment-final-exam-scores.md) — related
 - [In oral medicine clinical training, participants taught with bedside instruction plus WeChat CBL show a higher degree of participation in case discussions than bedside-only participants](wechat-cbl-higher-qa-participation.md) — related
+- [Students in the experimental hybrid-learning group demonstrated significantly better academic performance across all four subjects than control-group students](experimental-hybrid-group-higher-grades-four-subjects.md) — related

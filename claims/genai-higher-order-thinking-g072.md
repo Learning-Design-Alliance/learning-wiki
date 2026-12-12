@@ -86,3 +86,5 @@ Random-effects meta-analysis of the included comparison studies for higher-order
 - [GAI-driven personalized teaching paths raise application skills test scores relative to traditional teaching](gai-paths-application-skills-gain.md) — a narrower finding that bears on this claim
 - [GAI-driven personalized teaching paths raise basic animation knowledge test scores relative to traditional uniform teaching](gai-paths-basic-knowledge-test-gain.md) — related
 - [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — a narrower finding that bears on this claim
+- [Among pre-service teachers using generative AI, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — a narrower finding that bears on this claim
+- [Metacognitive thinking positively moderates the effect of creative thinking on critical thinking among pre-service teachers using GAI](gai-metacognitive-moderation-creative-critical.md) — related

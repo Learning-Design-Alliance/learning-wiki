@@ -51,6 +51,7 @@ A concrete integration recipe in which instructors design ChatGPT-supported acti
 - [Design GenAI-integrated tasks that cast the tool as an object of critique rather than a solution generator](genai-as-critique-object-task-design.md)
 - [Design physics tasks that have students critique, compare, and revise AI-generated explanations](critique-and-revise-ai-generated-explanations-strategy.md)
 - [Structured ChatGPT-integrated writing lessons with collaborative analysis of AI output](chatgpt-collaborative-lesson-strategy.md)
+- [Structure assignments in which students obtain an AI explanation and then critically dissect it in class](dissect-ai-explanations-strategy.md)
 
 ## Examples
 -

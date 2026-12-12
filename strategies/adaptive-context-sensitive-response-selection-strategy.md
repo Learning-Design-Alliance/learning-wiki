@@ -59,6 +59,7 @@ The article's forward-looking recommendation is to move beyond a single global t
 - [Scaffold question formulation and active help-seeking in AI-supported tutoring systems](scaffold-question-formulation-ai-help-seeking.md)
 - [Future LCS should be dynamic, real-time adaptive systems with expanded taxonomies and ethical safeguards](dynamic-adaptive-generative-ai-lcs-directions.md)
 - [Target 'stubborn'-profile students with multiple representations, spontaneous hints, and metacognitive support](target-stubborn-profile-with-mgr-and-metacognitive-support.md)
+- [Record self-regulation deficits during learning to intervene adaptively with scaffolds or an adapted degree of system regulation](adaptive-scaffolding-fading-guidance-strategy.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Instructor anecdote from a final-exam essay question in algebra-based physics: s
 - [Student expectations about learning biology can be dynamic and shift within a single course in response to specific activities](student-expectations-dynamic-shift.md) — related
 - [Students in open-ended experiments treat the professor as the primary epistemological authority](professor-as-epistemological-authority-open-ended.md) — related
 - [Traditional physics instruction overemphasizes algorithmic math processing and neglects interpretation and evaluation steps](traditional-instruction-neglects-interpret-evaluate-steps.md) — related
+- [No single instructional approach is sufficient for teaching Newton's second law; combinations of interconnected strategies are required](cl-n2l-combined-strategies-required.md) — related

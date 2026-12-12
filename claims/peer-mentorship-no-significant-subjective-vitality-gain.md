@@ -53,3 +53,4 @@ Paired pre-post comparison within the same quasi-experimental study using the Su
 - Rural seventh-grade mentees receiving cross-age peer mentoring showed a statistically significant increase on the \"Self-in-Future\" connectedness subscale — related
 - [The mentoring class showed a large post-test gain while the conventional class showed little gain.](mentoring-class-large-posttest-gain.md) — related
 - [Group peer mentoring raised vitality and self-efficacy for career advancement and research among early midcareer biomedical research faculty versus propensity-matched controls](group-peer-mentoring-improved-vitality-self-efficacy.md) — reports the opposite
+- [Psychological well-being increased in all three responding mentees after the mentoring intervention](psychological-well-being-increased-three-mentees.md) — related

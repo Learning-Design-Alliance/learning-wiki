@@ -63,3 +63,4 @@ Thematic analysis of student interviews on group-based learning; participants de
 - [Core concepts such as active listening and respect emerge after the lecture curriculum but decrease in prominence after the clinical skills curriculum](active-listening-respect-not-instilled.md) — related
 - [The author argues empathy, in Rosenberg's sense, is a useful approach to the conflict at the heart of nuclear physics education](empathy-approach-to-nuclear-education-conflict.md) — related
 - [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](empathy-least-developed-sel-pe.md) — related
+- [Emotional literacy should be embedded across disciplines, ages, and assessments as the structural core of education, shifting from performance-based to resilience-based learning](emotional-literacy-as-structural-curriculum-core.md) — related

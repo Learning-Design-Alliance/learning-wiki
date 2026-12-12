@@ -55,3 +55,4 @@ Descriptive statistics from the survey of 387 nurses (Table 2). Means printed: E
 - [Graduating dental students showed satisfactory self-perceived preparedness overall, but evidence-based practice skills were weakest](preparedness-satisfactory-evidence-based-skills-weak.md) — related
 - School nurses hold positive attitudes toward EBP but believe EBP implementation would increase their workload — related
 - [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
+- [Very few publications on HLPs and EBPs for marginalized K-12 students examined the system conditions needed to adopt the practices, with effective professional learning the only common condition](system-conditions-professional-learning-rarely-examined.md) — related

@@ -51,3 +51,4 @@ From the pilot study's challenges section: participants' primary difficulty was 
 - [ChatGPT-4's incorrect MRCP Part 1 answers showed no significant difference between factual recall and complex reasoning question types](mrcp-error-types-factual-recall-vs-reasoning-null.md) — reports the opposite
 - [LLMs perform worse on complex, open-ended, or subjective assignments than on short, clearly formulated answers](llm-struggle-open-ended-subjective-tasks.md) — a broader claim this one bears on
 - [Pre-service teachers successfully guided ChatGPT-3.5 to improve most wrong initial answers in a pilot study](pilot-teachers-guide-chatgpt35-successfully.md) — related
+- [AI-generated misinformation adds a fact-checking layer to science communication, with teachers acting as misinformation detectors who help students verify answers](ai-misinformation-detector-teachers.md) — related

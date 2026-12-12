@@ -50,3 +50,4 @@ Thematic synthesis for Research Question 2. The review reports that of five stud
 ## Related Claims
 - [AHS is frequently associated with self-regulation and self-efficacy, but these associations are not consistent across studies](ahs-self-regulation-self-efficacy-inconsistent.md) — related
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — related
+- [No sociodemographic variable was associated with pre-intervention CENVE scores or with the pre-post differences in scores](no-sociodemographic-association-cenve-scores.md) — related

@@ -67,3 +67,4 @@ Series of t-tests comparing lower-income Montessori children (lower-half subsamp
 - [Implementation fidelity matters: classrooms using only Montessori materials produced greater gains than classrooms mixing in other materials](montessori-fidelity-materials-only-gains.md) — related
 - [Children in high-fidelity Montessori classrooms show significantly greater gains in school readiness skills than children in supplemented Montessori or conventional classrooms](montessori-fidelity-greater-school-readiness-gains.md) — related
 - [Montessori preschool children show greater mastery orientation by the latter half of preschool](montessori-preschool-mastery-orientation.md) — related
+- [Exploratory moderator analyses suggest Montessori effects were stronger among lower-income children and boys](montessori-effects-stronger-lower-income-boys.md) — related

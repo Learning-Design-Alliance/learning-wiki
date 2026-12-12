@@ -59,3 +59,4 @@ Thematic analysis of reflection reports and interviews. Of 114 codes related to 
 - [Hybridization of authorship blends human and AI-generated content, often without learners' explicit awareness of the boundary, normalizing formulaic rhetorical structures](hybridization-of-authorship-argumentation.md) — related
 - [Comparative evaluation of AI output taught students that AI is not infallible and reinforced critical reading](ai-comparative-evaluation-critical-reading.md) — related
 - [Learners attempt to share personal values with LLM-generated learning materials as they would with human instructors, raising design questions about AI versus human disclosure](sharing-personal-values-with-llm-materials.md) — related
+- [A larger share of the hybrid-feedback group would adopt the study's writing methodology, including AI tools, in their future teaching](hybrid-group-more-willing-adopt-writing-methodology.md) — related

@@ -62,3 +62,4 @@ Omnibus MANCOVA on the nine study variables in the randomized trial "did not rev
 - [The sport education model produced higher adjusted interpersonal interaction scores than direct instruction in university badminton students](cl-sport-education-interpersonal-interaction-gain.md) — related
 - [The sport education model produced higher adjusted life satisfaction scores than direct instruction in university badminton students](cl-sport-education-life-satisfaction-gain.md) — related
 - [The sport education model produced higher adjusted overall healthy lifestyle scores than direct instruction in university badminton students](cl-sport-education-overall-healthy-lifestyle-ancova.md) — related
+- [emoWELL produced a statistically significant multivariate improvement in emotion regulation and well-being outcomes relative to control](cl-emowell-mancova-significant-multivariate-effect.md) — related

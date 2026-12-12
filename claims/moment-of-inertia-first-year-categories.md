@@ -52,3 +52,4 @@ Open-ended questionnaire (7 questions) given to 97 first-year engineering studen
 - [Upper-level physics majors did not outperform non-honors introductory students on rotational-inertia question 3](physics-majors-no-better-than-intro-on-question-3.md) — related
 - [Five of eleven other interviewed students showed evidence of either a symbolic forms-based explanation of the velocity equation or a blended-processing shortcut on the Two Balls Problem](five-of-eleven-students-blended-processing.md) — related
 - [91% of UK undergraduate physics entrants have not previously seen advanced rotational motion concepts such as moment of inertia](91-percent-rotational-motion-gap.md) — related
+- [Undergraduate engineering students entered the course with low descriptive geometry knowledge: fewer than 60% answered basic items correctly and only about one-third identified true lengths and edge views](low-baseline-descriptive-geometry-knowledge-engineering-students.md) — related

@@ -48,3 +48,4 @@ Dunnett t-test comparing the high-SDL cells of the quasi-experiment: the compari
 - [Model Sdl Interaction Math Outcomes](model-sdl-interaction-math-outcomes.md)
 - [Low-SDL students taught with the concept attainment model score lower than low-SDL students taught with direct instruction](concept-attainment-low-sdl-underperform-direct.md) — related
 - [Grade-10 mathematics learning outcomes are higher under the concept attainment model than under direct instruction](concept-attainment-higher-math-outcomes-than-direct.md) — a broader claim this one bears on
+- [High-disposition students achieved higher mathematical communication scores under differentiated PBL than under differentiated DI](high-disposition-pbl-advantage.md) — possibly the same claim (merge candidate)

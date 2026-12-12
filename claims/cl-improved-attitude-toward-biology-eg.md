@@ -51,3 +51,4 @@ Paired-samples analysis of the EG's five-point attitude questionnaire, covering 
 - [Control-group students taught by lecture showed no statistically significant attitude change toward biology](lecture-cg-attitude-change-not-significant.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — related
+- [Inquiry-based teaching improved students' perceived difficulty and usefulness of science subjects (strong effect)](ibse-improved-perceived-difficulty-usefulness-science-subjects.md) — related

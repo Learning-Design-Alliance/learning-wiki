@@ -49,3 +49,4 @@ Wilcoxon signed ranks test on PPVT-4 scores of the bilingually-based group (n = 
 - [The increased-input group significantly outperformed the standard-instruction group on receptive vocabulary at post-test](between-group-posttest-vocabulary-difference.md) — possibly the same claim (merge candidate)
 - [With modest increased input, first-grade L2 learners acquired vocabulary at a rate comparable to or faster than native children at the same vocabulary stage](l2-acquisition-rate-matches-native-children.md) — related
 - [Early-start L2 programs with standard instruction do not in themselves guarantee first-year vocabulary development](early-start-alone-no-guarantee-vocabulary.md) — related
+- [Meaning-first vocabulary instruction significantly outperformed form-first instruction on post-test vocabulary acquisition and sentence-level use in Grade 4 bilingual learners (d = 1.37)](meaning-first-beats-form-first-posttest-vocabulary.md) — related

@@ -46,3 +46,4 @@ Second ANCOVA comparing the treatment group (n = 12) with a matched control grou
 
 ## Related Claims
 - [First-grade students whose parents received numeracy training and delivered a home numeracy intervention made significantly larger GMADE Total Test gains than the control group](parent-home-numeracy-intervention-gains-vs-control.md) — related
+- [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related

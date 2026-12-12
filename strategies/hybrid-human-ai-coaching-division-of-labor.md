@@ -47,6 +47,7 @@ The review recommends hybrid coaching in which AI chatbots are introduced into h
 - [Implement educational chatbots with human-centred design, explicit AI policies, training, curated knowledge bases and continuous monitoring](chatbot-implementation-recommendations.md)
 - [Design blended learning environments that allocate AI tools to foundational knowledge and human expertise to conceptually challenging areas](blended-ai-human-allocation-strategy-medical-education.md)
 - [Integrate gamified AI assistance into the development environment to reduce the learning curve](gamified-ai-assistance-in-dev-environment.md)
+- [Integrate routine, supervised chatbot usage into regular EFL lesson cycles](routine-supervised-chatbot-lesson-cycle-integration.md)
 
 ## Examples
 -

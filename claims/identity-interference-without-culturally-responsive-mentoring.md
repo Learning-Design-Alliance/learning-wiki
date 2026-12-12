@@ -50,3 +50,4 @@ The white paper reports, citing the NASEM 2019 report on "The Science of Effecti
 ## Related Claims
 - [A mentoring perspective argues mentors should positively recognize and praise student progress, citing literature that lack of recognition harms underrepresented students' entry and retention in physics](micro-affirmations-recognize-student-progress.md) — related
 - [Scholars especially value mentors who attend to their well-being as a whole person, and identity-matched mentoring relationships can be especially meaningful or transformative](whole-person-and-identity-matched-mentoring-valued.md) — related
+- [Psychological well-being increased in all three responding mentees after the mentoring intervention](psychological-well-being-increased-three-mentees.md) — related

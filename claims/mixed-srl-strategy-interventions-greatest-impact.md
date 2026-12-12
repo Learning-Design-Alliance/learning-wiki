@@ -54,3 +54,4 @@ Subgroup frequency analysis of the 15 included studies (Table 2) showing the dis
 - [SRL training effects vary by outcome category, largest for metacognitive strategies (g = .40) and smallest for cognitive strategies (g = .32)](srl-training-effects-by-outcome-category.md) — related
 - [Most direct SRL promotion targeted cognitive capabilities and rarely mentioned the benefit of strategy use](cognitive-capability-dominance-benefit-rarely-mentioned.md) — related
 - [Direct SRL promotion in observed classrooms was dominated by implicit strategy instruction, metacognitive support, and metacognitive reflection, with explicit strategy instruction rare](implicit-strategy-instruction-dominates-direct-srl-promotion.md) — related
+- [Experimental students reported more balanced and frequent SRL strategy use across all three categories, while nearly half of controls relied primarily on a single strategy type](srl-lms-balanced-strategy-use.md) — related

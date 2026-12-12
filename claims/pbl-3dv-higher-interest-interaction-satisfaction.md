@@ -52,3 +52,5 @@ Teaching-satisfaction questionnaire administered to all 106 students after class
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [Spinal surgery trainees taught traditionally scored higher on objective multiple-choice questions than trainees taught with PBL plus 3D visualization](lecture-higher-objective-question-scores-spinal-surgery.md) — related
 - [Spinal surgery trainees taught with PBL plus 3D visualization self-rated their professional knowledge higher than traditionally taught trainees](pbl-3dv-higher-self-rated-professional-knowledge.md) — related
+- [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related
+- [PBL classrooms showed higher student interaction frequency than lecture-based classrooms, averaging 15.8 versus 5.3 interactions per 30-min session](pbl-physics-higher-classroom-interaction-frequency.md) — related

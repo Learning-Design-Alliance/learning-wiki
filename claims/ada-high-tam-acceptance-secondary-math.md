@@ -68,3 +68,4 @@ Descriptive post-intervention analysis within the experimental group (n = 102) o
 - [Gamification-group students reported positive technology acceptance, with Perceived Usefulness, Concentration, and Attitude towards Using the highest-rated TAM domains](tam-acceptance-perceived-usefulness-highest.md) — a narrower finding that bears on this claim
 - [Students in the experimental group valued the chatbot positively across three dimensions: support, feedback, and ubiquitous ease of use](students-value-chatbot-support-feedback-mobility.md) — related
 - [Students perceived the GAI chatbot as more useful and easier to use than peer feedback and reported higher intention to use it for CPS](higher-perceived-usefulness-ease-intention-gai-chatbot.md) — related
+- [Students reported highly positive attitudes toward chatbot-assisted learning, rating speaking confidence and ease of use highest](positive-student-attitudes-chatbot-efl.md) — related

@@ -185,3 +185,4 @@ gamified vocabulary practice.
 - [Gamification augments student engagement and motivation in EFL/ESL learning and diminishes English learning anxiety, per the review's synthesis](gamification-augments-engagement-motivation-efl-esl.md) — a narrower finding that bears on this claim
 - [Gamified ESG instruction raised ESG exam scores by approximately 19 points over traditional teaching in a cluster randomized experiment](esg-gamification-raises-exam-scores.md) — a narrower finding that bears on this claim
 - [Adding the digital platform and certification to gamification improved final grades over gamification alone](platform-plus-gamification-beats-gamification-alone.md) — a narrower finding that bears on this claim
+- [Gamified VR environments enhance extrinsic motivation while AR fosters intrinsic and socially supported motivation in ESL learners](gamified-vr-extrinsic-ar-intrinsic-motivation-esl.md) — a narrower finding that bears on this claim

@@ -64,3 +64,4 @@ Descriptive statistics from the SRL ANCOVA in the RCT (TG N = 31, CG N = 30); Ta
 - [Motivation and self-efficacy showed no impact on source-based essay scores in preliminary analyses](motivation-self-efficacy-no-impact-source-based-essays.md) — related
 - [The flipped classroom significantly increased instrumental, integrative and intrinsic motivation factors](flipped-classroom-raises-other-motivation-factors.md) — related
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — reports the opposite
+- [AI-supported PBL students reported significantly higher intrinsic motivation than traditional PBL students](ai-supported-pbl-motivation-effect.md) — related

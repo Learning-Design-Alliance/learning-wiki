@@ -52,3 +52,4 @@ The review's ethical-analysis section argues, citing prior work, that adopting p
 - [AI-based proctoring systems trained on western behavioural norms may exacerbate cultural and social challenges in non-English-speaking regions](ai-proctoring-western-norms-cultural-bias.md) — related
 - [Experts identified pervasive limitations of today's AI for learning, including biased data, inequity, non-graceful failure, and weak context grasp](expert-panel-ai-limitations-list.md) — a broader claim this one bears on
 - [Machine perception and learning depend on large, unbiased training data](ai-big-ideas-data-and-knowledge-dependence.md) — a broader claim this one bears on
+- [AI writing platforms frequently misflag locally appropriate Pakistani English expressions as errors](ai-flags-pakistani-english-as-errors.md) — a narrower finding that bears on this claim

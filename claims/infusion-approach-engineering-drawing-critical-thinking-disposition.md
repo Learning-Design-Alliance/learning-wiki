@@ -54,3 +54,4 @@ Quasi-experiment with non-equivalent control group design: 29 control and 31 tre
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — a broader claim this one bears on
 - Critical thinking disposition progress did not differ significantly among the four groups, and the teacher-only group gained the most — related
 - Computer animation of the transistor yields larger achievement gains on higher-order thinking skills than on lower-order thinking skills among practical engineering students. — related
+- [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](ct-course-raises-ctds-nursing-students.md) — related

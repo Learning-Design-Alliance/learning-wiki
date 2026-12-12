@@ -71,3 +71,4 @@ Review synthesis across 19 primary-school studies (18/25 of included studies). T
 - [Children aged 8–10 who played Foodbot Factory for five days showed significantly greater gains in overall nutrition knowledge than children playing a control app](foodbot-factory-overall-nutrition-knowledge-gain.md) — a narrower finding that bears on this claim
 - [The board game significantly increased awareness of healthy diet and self-efficacy but not willingness to adjust dietary behaviors](board-game-attitude-gains-partial.md) — a narrower finding that bears on this claim
 - [A 6-week nutrition board game intervention significantly increased grade-7 students' total nutrition knowledge scores](board-game-increased-nutrition-knowledge.md) — a narrower finding that bears on this claim
+- [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related

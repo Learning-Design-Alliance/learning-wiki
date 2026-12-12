@@ -65,3 +65,4 @@ The review reports, citing Peters et al. (2009), a direct comparison showing inc
 - [Intentional learning enabled learning of collocations not learned after first exposure](intentional-learning-new-collocations.md) — a narrower finding that bears on this claim
 - [A teacher's word choices in demonstrations affect students' word-specific learning efficiency: masking words from demonstrations slows their acquisition](teacher-word-choices-affect-student-acquisition.md) — related
 - [Mode of reading has a significant effect on incidental collocation learning from meaningful input](reading-mode-affects-incidental-collocation-learning.md) — related
+- [VR, AR, and ALT implementations consistently improve English vocabulary acquisition in ESL education](vr-ar-alt-improve-esl-vocabulary-acquisition.md) — related

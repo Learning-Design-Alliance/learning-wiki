@@ -76,3 +76,4 @@ The review cites a post-hoc analysis of a multicentre cluster randomised trial (
 - [Sustained simulation-based shoulder dystocia team training is associated with a significant decrease in brachial plexus injury at birth, from 73% to 17% of complicated deliveries](probe-training-brachial-plexus-injury-decrease.md) — related
 - [The PROMPT simulation training program in England was associated with eliminating obstetric brachial plexus injuries and over one billion dollars in NHS cost savings over 12 years](prompt-simulation-12-year-outcomes.md) — related
 - [Prior observational studies of PROMPT training reported large reductions in adverse perinatal outcomes, motivating the randomised evaluation](prompt-observational-outcome-improvements.md) — related
+- [Obstetric critical care simulation training improves midwives' core competency for some emergency scenarios but not postpartum haemorrhage](simulation-cpd-improves-emonc-competency.md) — related

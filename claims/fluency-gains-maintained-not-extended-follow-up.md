@@ -56,3 +56,4 @@ Follow-up assessment conducted 5 months after the 12-week intervention ended. Th
 - [Reading fluency gains from the paired reading program did not last at five-month follow-up](paired-reading-fluency-gains-not-maintained-follow-up.md) — related
 - [Arithmetic fact scores rose from pre-training to follow-up, whereas written calculation scores did not show a significant pre-training-to-follow-up difference, in one uncontrolled pre-post study](arithmetic-facts-maintained-written-calculation-not-at-follow-up.md) — related
 - [The intervention group's advantage in answering intra- and intertextual inferential questions was maintained at follow-up two months after the intervention ended](inferential-question-advantage-maintained-two-month-followup.md) — related
+- [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related

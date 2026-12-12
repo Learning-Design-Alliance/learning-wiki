@@ -71,3 +71,4 @@ The authors' qualitative conclusion that acknowledgments like badges and trophie
 - [Interviewed students reported heightened motivation, an active atmosphere, essential teacher guidance, and perceived reading and soft-skill gains, alongside competitive pressure](interview-themes-gamified-efl-reading-course.md) — related
 - [Leaderboard gamification produced no significant improvement in autonomous motivation or self-efficacy](leaderboard-gamification-no-autonomous-motivation-self-efficacy-effect.md) — related
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — related
+- [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related

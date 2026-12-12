@@ -54,3 +54,4 @@ Partial Spearman correlations (controlling for sex and grade, Benjamini-Hochberg
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — related
 - [Pseudoword decoding, orthographic knowledge, and phonological awareness show moderate relationships with adult reading comprehension (rs .34–.42)](moderate-metalinguistic-pseudoword-adult-comprehension.md) — related
 - [Six component reading skills show strong average relationships with reading comprehension in struggling adult readers (rs ≥ .50)](six-strong-component-skills-adult-reading-comprehension.md) — related
+- [The intervention group (LD-i) scored higher than the waiting control group (LD-w) after the intervention, with statistically significant differences in pseudoword dictation and lexical stress awareness](game-based-writing-intervention-outperformed-waiting-control.md) — related

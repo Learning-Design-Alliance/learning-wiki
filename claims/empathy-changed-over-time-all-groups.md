@@ -54,3 +54,4 @@ Mixed-model repeated-measures analysis of the Empathic Tendency Scale across fou
 - [Empathy showed no significant post-test group difference but a significant group-by-time interaction, with the experimental group catching up from a lower baseline](empathy-group-by-time-interaction-catch-up.md) — related
 - [Lower-empathy students' gains appeared in fantasy, empathic concern and personal distress sub-scales but not perspective-taking](pbl-empathy-subscale-pattern.md) — related
 - [Perspective taking, empathic concern, and personal distress did not change significantly after simulation problem-based learning](no-significant-empathy-subscale-change-after-spbl.md) — related
+- [Financial interest increased only temporarily and group-independently: no significant interaction or group effect, a significant time effect, and a return to initial levels at follow-up](financial-interest-group-independent-temporary-increase.md) — related

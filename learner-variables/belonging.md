@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 231 claims (161 show a difference, 48 mixed, 22 no difference) · 163 studies (40 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 18 of 163 report an effect size · 225 claims rest on one study
+> **Evidence** · 232 claims (162 show a difference, 48 mixed, 22 no difference) · 164 studies (41 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 19 of 164 report an effect size · 226 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -272,6 +272,7 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [Relatedness satisfaction declined over time in the control group but showed no significant treatment or interaction effect](../claims/relatedness-declines-control-no-treatment-effect.md) [~M] — measured as an outcome of the instruction studied
 - [Metaverse-based instruction raised connectedness, feeling of learning, and overall classroom community feeling relative to traditional instruction](../claims/mblt-community-feeling-connectedness-learning.md) [+M] — measured as an outcome of the instruction studied
 - [Sixteen weeks of traditional children's games participation improved students' school belonging and sportspersonship behaviors, while control students showed no belonging change and a sportspersonship decline](../claims/tcg-16-week-within-group-belonging-sportspersonship-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Formative assessment significantly raised relatedness at Time 3, the only motivation domain with a significant group difference](../claims/fa-relatedness-only-significant-motivation-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

@@ -47,6 +47,7 @@ The article recommends that teacher preparation institutions use the validated c
 ## Related Strategies
 
 - [Implement a systematic mentoring model in the integrated teacher-education curriculum](systematic-mentoring-in-teacher-education-curriculum.md)
+- [Integrate theoretical AI knowledge with contextualized, hands-on learning in pre-service teacher AI courses](integrate-theoretical-and-contextualized-ai-teacher-training.md)
 
 ## Examples
 -

@@ -65,3 +65,4 @@ The authors report that "Men and women Ss varied in their responses to these con
 - [Self-rated self-efficacy scores rose from pre-test to post-test after SBTT in one uncontrolled pre-post study, with a larger rise among men than women](sbtt-self-efficacy-sex-difference.md) — related
 - Female participants rate physicians displaying unempathic nonverbal behavior as less empathic and less warm than male participants do — related
 - [The depicted pupil's sex did not affect respondents' social distance or attitudes toward inclusive education](pupil-sex-no-effect-teacher-perceptions.md) — related
+- [Female pupils reported higher Preservation and male pupils higher Utilization of nature](gender-preservation-utilization-gewaessercampus.md) — related

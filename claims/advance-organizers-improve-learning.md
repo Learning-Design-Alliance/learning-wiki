@@ -169,3 +169,4 @@ Open questions: most of the evidence base predates modern multimedia learning re
 - [Students report that ISBAR provides a cognitive scaffold for organized handover expression](isbar-cognitive-scaffold-organized-expression.md) — related
 - [High-order subject-matter and process concepts taught in the first advance organizer lesson generalized to meaningfully related materials in phase 2](ao-generalization-related-materials-lawton-1977.md) — a narrower finding that bears on this claim
 - [Advance organizers facilitated retention of unfamiliar but meaningful verbal material in college students](advance-organizers-retention-college-students.md) — a narrower finding that bears on this claim
+- [Scaffolding improves recall of learning content but not comprehension or transfer](scaffolding-improves-recall-not-comprehension-transfer.md) — related

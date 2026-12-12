@@ -70,3 +70,5 @@ Baseline check in the same quasi-experimental study: the pretest MANOVA "did not
 - [Aislados did not significantly improve trait emotional intelligence](aislados-no-trait-ei-improvement.md) — a narrower finding that bears on this claim
 - [Aislados did not significantly improve satisfaction with life or reduce negative affect](aislados-no-swl-or-negative-affect-improvement.md) — a narrower finding that bears on this claim
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
+- [emoWELL produced a statistically significant multivariate improvement in emotion regulation and well-being outcomes relative to control](cl-emowell-mancova-significant-multivariate-effect.md) — related
+- [Guided LLM use improved perceived mental health relative to no-LLM control, while unguided use showed no significant benefit over control](guided-llm-use-mental-health-benefit.md) — related

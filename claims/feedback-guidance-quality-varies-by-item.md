@@ -52,3 +52,4 @@ Qualitative expert evaluation using a five-point Likert rubric on accuracy, clar
 - [The automated scoring system's agreement with human raters varied widely by dimension, with information fidelity showing a weak, non-significant correlation](yunyi-human-agreement-varies-by-dimension.md) — related
 - [Participants perceived the LLM-generated feedback as highly correct (M = 4.4, SD = 1.0 by rating)](llm-feedback-perceived-correct.md) — related
 - [LLM-based grading of open-ended geometry explanations shows substantial agreement with teacher judgments (overall agreement 0.866, Cohen's κ = 0.737)](llm-grading-substantial-teacher-agreement-open-ended-geometry.md) — related
+- [External expert rubric assessment rated the service-learning project favorably, with all items scoring 3 or 4 and six items at the maximum](sl-project-rubric-favorable-all-items.md) — related

@@ -72,3 +72,4 @@ Paired-samples t-test on an eight-item 5-point prompt self-efficacy scale admini
 - [CS novices' self-confidence in LLM-based learning initially misaligns with actual prompting skill, and the intervention corrects and increases perceived ability](llm-confidence-misalignment-corrected-by-intervention.md) — related
 - [A scenario-based pedagogical prompting intervention significantly improves CS novices' pedagogical prompt writing across all six prompt components from pre-test to post-test](pedagogical-prompting-intervention-improves-prompt-writing.md) — related
 - [Higher education students' academic self-efficacy scores rose from pre-test to post-test after a collaborative intervention with a professor, in one single-group pre-post study](collaborative-teacher-intervention-raises-academic-self-efficacy.md) — related
+- [Scaffolding improves learners' self-efficacy after learning](scaffolding-improves-self-efficacy.md) — related

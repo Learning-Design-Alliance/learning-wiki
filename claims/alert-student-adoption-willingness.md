@@ -55,3 +55,4 @@ Adoption survey administered after the second classroom session to the same 48 F
 - [Medical students rate the ALERT STUDENT tools as useful and easy to use in both of two classroom sessions](alert-student-usability-survey-positive.md) — related
 - [Most student participants are extremely willing to use pedagogical prompts in future learning, though a minority express reluctance](student-willingness-to-use-pedagogical-prompts.md) — related
 - [98.7% of participants were willing to apply the virtual-environment technology in other subjects, and 93.5% rated the material as excellent or good](virtual-material-high-ratings-and-transfer-willingness.md) — related
+- [A larger share of the hybrid-feedback group would adopt the study's writing methodology, including AI tools, in their future teaching](hybrid-group-more-willing-adopt-writing-methodology.md) — related

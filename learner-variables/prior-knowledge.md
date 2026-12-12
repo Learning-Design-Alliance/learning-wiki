@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 345 claims (207 show a difference, 91 mixed, 47 no difference) · 275 studies (97 causal, 56 associational, 42 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 45 of 275 report an effect size · 327 claims rest on one study
+> **Evidence** · 346 claims (208 show a difference, 91 mixed, 47 no difference) · 277 studies (99 causal, 56 associational, 42 review, 26 design, 26 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 45 of 277 report an effect size · 327 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -415,6 +415,7 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Diagram type did not interact with learner background knowledge in Experiment 1](../claims/no-knowledge-diagram-interaction-exp1.md) [-M] — an instructional effect differs with it
 - [Instructional procedures effective for novices become less effective, and may reverse, as expertise increases (expertise reversal effect)](../claims/expertise-reversal-element-status-change.md) [+M] — an instructional effect differs with it
 - [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](../claims/exp4-no-benefit-expert-learners.md) [-M] — an instructional effect differs with it
+- [Prior knowledge moderates how regulation agency and scaffolding affect comprehension, replicating an expertise reversal pattern](../claims/prior-knowledge-moderates-scaffolding-comprehension.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

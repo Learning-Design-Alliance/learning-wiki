@@ -67,3 +67,4 @@ The review reports, citing Suryani (2017), a null finding: "no significant diffe
 - [Open inquiry enhances students' science literacy and related skills such as environmental literacy, argumentation, autonomy and reflection](open-inquiry-science-literacy-skills.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Open inquiry positively influences students' attitudes towards science, including satisfaction, collaboration and self-confidence](open-inquiry-attitudes-towards-science.md) — related
+- [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — related

@@ -51,3 +51,4 @@ Mixed regression analysis of heart rate data from the same prospective intervent
 - [Desktop VR and face-to-face simulation produce no significant difference in biophysiological stress responses (systolic blood pressure and heart rate)](desktop-vr-similar-biophysiological-stress-to-face-to-face-simulation.md) — related
 - [High-fidelity simulation raises systolic blood pressure, mean blood pressure, and heart rate immediately after the scenario, with a small effect](hfs-raises-sbp-mbp-hr-immediately-after-scenario.md) — related
 - [Experiential learning produces smaller increases in systolic blood pressure and pulse rate after pit and fissure sealant than Tell-Show-Do](el-smaller-sbp-pr-increases-vs-tsd.md) — related
+- [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related

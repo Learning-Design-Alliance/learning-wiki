@@ -69,3 +69,4 @@ Same interview study: one participant reported, "sometimes I felt the competitio
 - [Interviewed Spaceteam ESL players said they spoke more English during play, and one said he stopped attending to his nervousness; the authors suggest motivation may explain a non-significant fluency trend](spaceteam-interviews-motivation-anxiety.md) — related
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
 - [Competitive gamification elements produced mixed motivation: badges and trophies demotivated some students and awards did not provide equal opportunities](leaderboard-badges-mixed-motivation-efl-gamification.md) — related
+- [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related

@@ -48,3 +48,4 @@ Survey comparisons using t-tests and ANOVA found no demographic differences; the
 - [A subset (16%) of introductory biology students report moderately high general classroom anxiety, and anxiety levels differ among the three classes](intro-biology-16-percent-high-class-anxiety.md) — related
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
 - [The ULTrA measure functions equivalently across gender, race/ethnicity, first-generation status, disability status, first language, institution type, and course enrolled](ultra-measurement-invariance.md) — related
+- [No significant differences in ChatGPT perceptions were found by gender, race, or first-generation college status](no-demographic-differences-chatgpt-perceptions.md) — related

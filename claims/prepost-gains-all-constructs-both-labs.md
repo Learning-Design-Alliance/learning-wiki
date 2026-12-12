@@ -52,3 +52,4 @@ Descriptive pre/post statistics (Fig. 3, Table V) from surveys in both semesters
 - [No statistically significant difference between inquiry and pre-inquiry semesters on survey constructs, with only two inquiry activities among 18 labs](no-semester-difference-inquiry-survey-outcomes.md) — related
 - [PLIC is not a single-construct assessment: PCA requires six components and Cronbach's α is low](plic-multidimensional-structure.md) — related
 - [CURE students showed significantly greater Pre-to-Post gains in statistical reasoning on the SRBCI than matched traditional students](cure-srbci-statistical-reasoning-gains.md) — related
+- [Self-efficacy showed the largest psychometric gain (d = 0.89), and its correlation with performance outcomes strengthened from r = 0.38 to r = 0.67](self-efficacy-gains-ai-opera-education.md) — related

@@ -101,6 +101,7 @@ Reinforcement reliably increases the frequency and persistence of the behaviors 
 - [Incorporate reward prospect into inhibitory control training interventions to strengthen behaviour change effects](../strategies/reward-enhanced-inhibitory-control-training-strategy.md)
 - [Use repeated reading probes several grade levels below the student's grade level, with visible goals, extrinsic rewards, and daily progress charting](../strategies/repeated-reading-lower-level-probes-strategy.md)
 - [Pair reading interventions with a rewards system to motivate students with learning disabilities who dislike reading](../strategies/rewards-system-reading-motivation.md)
+- [Immediate verbal praise and reflective guiding questions during games to reinforce character behaviors](../strategies/in-game-teacher-praise-and-reflective-questions.md)
 
 ## Key Sources
 - Skinner, B. F. (1968). *The technology of teaching*. Appleton-Century-Crofts.

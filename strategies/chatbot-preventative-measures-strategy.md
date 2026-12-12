@@ -47,6 +47,8 @@ The review recommends that educational institutions implement preventative measu
 - [Institutional integrity programs combining ethical AI-use guidelines, clear definitions of dishonesty, and risk-awareness education](integrity-programs-ethical-ai-use-guidelines.md)
 - [Allocate ongoing professional development so teachers learn to evaluate and integrate AI systems appropriately](ongoing-teacher-pd-for-ai-evaluation-integration.md)
 - [Prevent AI-assisted plagiarism through student education, signed declarations, draft submissions, clear guidelines, and close monitoring](educate-and-monitor-to-prevent-ai-plagiarism.md)
+- [Institutional adoption recipe: teacher training, content review, diverse-learner support and mixed evaluation](aigc-teacher-training-and-content-review-strategy.md)
+- [Train teachers through professional development to teach critical and scientific competencies with active, collaborative pedagogical tools](teacher-pd-critical-scientific-competencies.md)
 
 ## Examples
 -

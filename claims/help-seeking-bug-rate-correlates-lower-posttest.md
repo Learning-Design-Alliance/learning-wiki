@@ -69,3 +69,4 @@ Multiple regression on the same log-replay data set relating pre-test, cognitive
 - [Students' help-seeking error frequencies correlate strongly across different Cognitive Tutor units and cohorts (r = 0.89)](help-seeking-errors-stable-across-units.md) — related
 - [The help-seeking model's real-time assessment of help-seeking behavior correlates with independent measures of help seeking](help-seeking-model-construct-validity.md) — related
 - [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](ineffective-help-seeking-log-data-findings.md) — related
+- [In a multiple regression on post-test scores, initial academic performance and student engagement significantly predicted post-test success, with the model explaining 65% of variance (R² = 0.65)](pbl-physics-regression-predictors-posttest.md) — related

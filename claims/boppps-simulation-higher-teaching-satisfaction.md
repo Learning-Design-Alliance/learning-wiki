@@ -53,3 +53,5 @@ Questionnaire survey of all 76 students using the Student Evaluation of Faculty 
 - [Teacher satisfaction with teaching is significantly higher for the simulation group than the control group on all five measured aspects, though teachers reported implementation difficulties](teacher-satisfaction-higher-with-implementation-difficulties.md) — related
 - [Residents report satisfaction above 4 points across all eight evaluated aspects of peer-assisted learning under the LSPPDM mode](high-satisfaction-pal-lsppdm-residents.md) — related
 - [Students rated physician-taught simulation more favorably than peer-taught simulation across attitude measures](peer-taught-simulation-lower-satisfaction.md) — related
+- [Students taught under the BPNN-based industry–education integration model reported higher satisfaction with the model than control-group students](bpnn-integration-user-satisfaction-gain.md) — related
+- [Questionnaire satisfaction was higher in experimental group 2 than in experimental group 1, and higher in experimental group 1 than in the control group, across the five questionnaire items](satisfaction-exp2-exp1-control-ordering.md) — related

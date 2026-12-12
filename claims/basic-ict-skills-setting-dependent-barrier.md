@@ -58,3 +58,4 @@ The review contrasts classroom pilots of Cognitive Tutor and LISTEN in the devel
 - [Software environment set-up remained a significant pain point for students despite careful course design](environment-setup-pain-point-introductory-coding-course.md) — related
 - [Students in the Julia-based course did not find setting up the environment or learning Julia syntax to be significant activation barriers](julia-setup-syntax-not-activation-barriers.md) — related
 - [Using the student-built spectrometer in formal classrooms initiates productive discussion of random and systematic measurement errors](spectrometer-error-discussion-classroom.md) — related
+- [Adaptability to the AIGC teaching model varied by technical familiarity, with less familiar students facing early hurdles but still improving with support](aigc-adaptability-varies-by-technical-familiarity.md) — related

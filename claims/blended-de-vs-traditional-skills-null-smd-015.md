@@ -48,3 +48,4 @@ Random-effects meta-analysis of four RCTs comparing blended digital education (o
 - [Blended online digital education showed no statistically significant difference from traditional learning in postintervention knowledge (pooled SMD=0.18)](blended-online-de-knowledge-null-smd-018.md) — related
 - [Digital education showed no statistically significant difference from traditional learning in postintervention communication skills among medical students (pooled SMD=–0.19)](de-vs-traditional-skills-null-smd-019.md) — related
 - [Blended learning outperforms traditional learning for postintervention skill acquisition (pooled SMD=1.06, low-quality evidence)](blended-learning-beats-traditional-skills-smd-1-06.md) — reports the opposite
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related

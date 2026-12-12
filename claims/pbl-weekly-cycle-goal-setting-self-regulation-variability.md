@@ -77,3 +77,4 @@ Participant quote from focus groups capturing the tension some students felt bet
 - [Students reported losing focus during PBL and found technology use challenging, making tutor guidance essential](pbl-focus-loss-and-technology-difficulties.md) — related
 - [Anticipated contact with other international students, senior students' recommendations and heavy workload were the main reported motives for joining the course](peer-exam-prep-participation-motives.md) — related
 - [Participants rate course achievability as acceptable (between 4 and 5) and tutor support very positively, though for many the workload is perceived as very heavy](athena-workload-tutor-support-perceptions.md) — related
+- [Academic goal setting increased for SEE Learning students but not for wait-list controls](see-learning-academic-goal-setting-gain.md) — related

@@ -55,6 +55,7 @@ The article recommends that chemistry teachers and educators adopt the teaching 
 - [Adopt constructivist/inquiry strategies (7E and CBL) in chemistry teaching with adequate teacher preparation](adopt-7e-cbl-chemistry-strategy.md)
 - [Chemistry educators should analyse student difficulties and implement problem-solving instruction in stoichiometry](analyse-difficulties-then-problem-solving-instruction.md)
 - [Enhance simulation-based methods with detailed visual materials and real-life examples to teach complex observational skills](enhance-simulation-visual-materials-observational-skills.md)
+- [Vary the initial problem type across design-based, inquiry-based, or combined approaches to decentralize the reliance on engineering and design in iSTEM projects](vary-problem-type-decentralize-engineering-istem.md)
 
 ## Examples
 -

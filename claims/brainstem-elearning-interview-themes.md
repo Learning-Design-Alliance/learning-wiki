@@ -68,3 +68,4 @@ Interview finding from the qualitative study component: at the one-week test, "a
 - [E-learning modules with digitized brainstem cross-sections significantly improved anatomical knowledge immediately and after one week](elearning-brainstem-sections-significant-gains.md) — related
 - [Students learning with PLI sections did not outperform or underperform students learning with LFB sections on post-intervention or long-term tests](pli-vs-lfb-no-difference.md) — related
 - [At test 2, the semi-structured psychological interview showed a significant group difference in self-reflection, with the control group outperforming the cognitive training group](spi-self-reflection-group-difference-t2.md) — related
+- [Students reported that creating and documenting mnemonics in collaborative documents took time from microscopy training, could distract from learning objectives, and posed technical difficulties on smartphones](mnemonic-cd-time-cost-distraction.md) — related

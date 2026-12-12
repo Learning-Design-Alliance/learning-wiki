@@ -52,3 +52,4 @@ Simple mediation path-analytic analysis comparing treatment conditions through p
 - [Both mindfulness training formats showed similar participant expectancy and engagement, but teachers perceived the instructor-led arm as more credible](similar-expectancy-engagement-instructor-led-more-credible.md) — related
 - [Changes in mindfulness at post-test mediate training effects on self-regulation at 3-month follow-up](mindfulness-mediation-teacher-self-regulation.md) — related
 - [Majorities in both arms preferred traditional teacher-led workshops over the self-directed video format, with the instructor-led arm preferring it more](learners-prefer-traditional-instructor-led-workshop.md) — related
+- [Improved emotion regulation indirectly improved self-acceptance and environmental mastery, with no direct effects on well-being](cl-emowell-mediation-wellbeing-indirect.md) — related

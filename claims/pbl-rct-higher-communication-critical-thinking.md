@@ -74,3 +74,4 @@ These four outcomes (problem-solving, self-directed learning, communication skil
 - [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — related
 - [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
+- [In a comparative study, STEM-based instruction outperformed traditional teaching on communication, teamwork, problem-solving, and critical thinking](stem-instruction-outperforms-traditional-soft-skills.md) — related

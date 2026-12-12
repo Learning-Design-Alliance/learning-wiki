@@ -75,3 +75,4 @@ The review reports studies of the effect of stimulus on thought processes in ope
 - [Bloom's taxonomy cognitive level of multiple-choice items shows no significant relationship to actual item difficulty or item discrimination](cognitive-level-no-relation-difficulty.md) — related
 - [K2 MCQs under Bloom's taxonomy rose from 84 (35.0%) to 123 (51.3%) and K1 items fell from 156 to 117 from pre-training to post-training, in one uncontrolled pre-post study](fdp-increases-k2-cognitive-level-items.md) — related
 - [ChatGPT-3.5's performance was largely unaffected by question format, but it did poorly on critical-thinking questions](chatgpt-performance-unaffected-question-format.md) — related
+- [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — related

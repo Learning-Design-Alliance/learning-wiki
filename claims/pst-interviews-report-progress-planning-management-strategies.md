@@ -47,3 +47,4 @@ Qualitative semi-structured interviews with the 12 PSTs after the process; all r
 ## Related Claims
 - [After focus group discussions, pre-service teachers reported increased awareness of practice problems and developed broader alternative solutions](discussions-increase-pst-problem-awareness-solutions.md) — related
 - [Pre-service teachers' teaching-practice problems cluster into planning, student participation, teaching strategies, and classroom management themes](pst-practice-problems-four-themes.md) — related
+- [Pre-service teachers in the FCM group described a supportive in-class environment built on teacher support, peer support, and complementarity between pre-class and in-class phases](fcm-supportive-environment-theme-psts.md) — related

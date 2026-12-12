@@ -73,3 +73,4 @@ Discussion reports the pooled correlations: "FiMS showed an association of r = .
 - Domain-specific ASQ gains favoured Montessori but were not statistically significant for communication, gross motor, fine motor, or problem solving — related
 - [Whole-body gross motor competence tasks are more consistently related to academic performance than more specific motor competence tasks, per the authors' interpretation](whole-body-motor-tasks-more-consistently-related-academic-performance.md) — reports the opposite
 - [Longitudinal observational evidence for domain-specific and global associations between motor competence and cognitive and social-emotional development is indeterminate](motor-competence-cognitive-observational-evidence-indeterminate.md) — related
+- [Improvements in motor competence correlated strongly with executive-function gains (r = 0.58–0.72) across intervention groups](motor-competence-ef-correlation-r58-72.md) — related

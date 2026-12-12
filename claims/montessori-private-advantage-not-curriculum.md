@@ -85,3 +85,4 @@ Experiment 1 t-test comparing the two randomized public groups on working memory
 ## Related Claims
 - [Disadvantaged kindergarteners in adapted public Montessori classrooms outperformed conventional-classroom peers on reading (d = 0.68), performing comparably to advantaged children from an accredited private Montessori preschool](montessori-public-reading-advantage-kindergarten.md) — related
 - [Adapted public Montessori education showed no advantage over conventional education on math, executive functions, or social skills in disadvantaged kindergarteners](montessori-public-null-academic-cognitive-social.md) — related
+- [Adapted Montessori education shows a delayed advantage in math problem-solving in 5th grade that was absent at the end of kindergarten](montessori-math-sleeper-effect-grade5.md) — related

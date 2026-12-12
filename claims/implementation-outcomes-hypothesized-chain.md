@@ -66,3 +66,4 @@ Authors' hypothesis displayed in Figure 3 (Implementation Supports to Curriculum
 - [Implementation fidelity in SEL programs is closely linked to positive program outcomes for teachers and students](sel-fidelity-linked-outcomes.md) — a broader claim this one bears on
 - [Hypothesized effects: PPC strengthens social-emotional competence and career readiness, with trauma as a stated boundary condition](ep4c-hypotheses-and-trauma-boundary.md) — related
 - [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — a narrower finding that bears on this claim
+- [Current SEL implementations are frequently fragmented into short weekly sessions or standalone modules separated from the academic curriculum](sel-implementations-fragmented-weekly-modules.md) — related

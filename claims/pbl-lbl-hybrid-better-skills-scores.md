@@ -54,3 +54,4 @@ Meta-analysis of the 13 studies reporting the clinical skills assessment score, 
 - [PBL+LBL significantly increases medical writing scores compared with LBL alone](pbl-lbl-increases-medical-writing-scores.md) — related
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — related
 - [Effects of PBL+LBL differ between practical and theoretical courses for some outcomes](pbl-lbl-subgroup-practical-theoretical-courses.md) — related
+- [Students in the experimental hybrid-learning group demonstrated significantly better academic performance across all four subjects than control-group students](experimental-hybrid-group-higher-grades-four-subjects.md) — related

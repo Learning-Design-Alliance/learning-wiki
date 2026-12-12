@@ -59,3 +59,4 @@ Clement (1983) asked first-year pre-engineering college students to draw a force
 - [Instruction moved most interviewed students to a pure Newtonian model, with the reasoning that constant speed means no net force driving the change](instruction-shift-pure-newtonian-state.md) — related
 - [Students confuse velocity with acceleration, believing zero velocity implies zero net force](zero-velocity-zero-force-misconception.md) — a narrower finding that bears on this claim
 - [Despite the large effect of error analysis-based learning, major conceptual errors in proportional reasoning persisted in students' test responses](conceptual-errors-persist-error-analysis.md) — a narrower finding that bears on this claim
+- [Confusion between force and velocity and associating acceleration only with increasing speed are recurring student difficulties across educational levels](cl-n2l-force-velocity-misconception-persistence.md) — possibly the same claim (merge candidate)

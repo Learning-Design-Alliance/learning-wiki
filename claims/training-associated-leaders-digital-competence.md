@@ -48,3 +48,4 @@ Narrative synthesis of cross-sectional studies in the review; leaders with prior
 - [Higher education level is significantly associated with leaders' ICT use and informatics competencies](education-level-associated-informatics-competencies.md) — related
 - [Gender, prior digital experience, training and related factors influence digital competence](digital-competence-influencing-factors.md) — a broader claim this one bears on
 - [College leaders identify educator unfamiliarity with GenAI, lack of training infrastructure, and institutional unpreparedness as key challenges](educator-ai-literacy-professional-learning-gaps.md) — related
+- [Prior ICT training and intensive daily social media use are associated with higher digital competence scores](prior-ict-training-and-use-intensity-competence-scores.md) — related

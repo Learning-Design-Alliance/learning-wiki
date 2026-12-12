@@ -78,3 +78,4 @@ Policy analysis of the top 100 universities' ChatGPT policies, described in the 
 - [A 2024 global survey found 86% of students use AI tools while 80% report institutional policies are unclear or inadequate](survey-86-percent-students-use-ai-80-percent-policies-unclear.md) — related
 - [Most university AI policies are written as neutral suggested guidelines rather than strongly subjective or objective mandates](university-ai-policies-neutral-subjectivity-guidelines.md) — related
 - [Students viewed AI as an ethical academic aid and favored flexible rather than restrictive course policies, with none supporting an outright ban](student-ai-policy-preferences-flexibility.md) — related
+- [International student surveys report that large majorities of students already use AI tools in their studies, with UK use rising sharply year on year.](student-majorities-use-ai-in-studies-surveys.md) — related

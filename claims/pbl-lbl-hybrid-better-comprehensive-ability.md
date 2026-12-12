@@ -55,3 +55,4 @@ Meta-analysis of the 8 studies reporting the comprehensive ability score, analyz
 - [More PBL than LBL students report satisfaction with improved self-study ability (RR = 1.44)](pbl-satisfaction-self-study-ability.md) — related
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — related
+- [Students in the experimental hybrid-learning group demonstrated significantly better academic performance across all four subjects than control-group students](experimental-hybrid-group-higher-grades-four-subjects.md) — related

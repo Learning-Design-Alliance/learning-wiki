@@ -47,6 +47,7 @@ A closing-phase routine in which teacher and students carry out an integrative a
 - [Activate Background Knowledge](activate_background_knowledge.md)
 - [KWL Chart](kwl-chart.md)
 - [KWL](kwl.md)
+- [Close climate-action learning sequences with an action phase culminating in a collectively drafted and signed manifesto](signed-manifesto-climate-action-strategy.md)
 
 ## Examples
 -

@@ -87,3 +87,4 @@ Literature synthesis in the processing-feedback section. The paper cites Essien 
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — related
 - [No significant program-of-study differences emerged on the unethical-bias, transparency, or information-literacy items](no-program-differences-bias-transparency-items.md) — related
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related
+- [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related

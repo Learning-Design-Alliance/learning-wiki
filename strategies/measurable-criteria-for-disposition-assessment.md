@@ -51,6 +51,7 @@ The article recommends that researchers and instructional designers "focus on de
 ## Related Strategies
 
 - [Educators should state the empathy definition to be adopted, specify which components to emphasise, and align curricular design and assessment metrics accordingly](explicit-empathy-definition-alignment-strategy.md)
+- [Assess students' mathematical disposition before teaching and use it to select and scaffold the instructional model](assess-disposition-before-choosing-model.md)
 
 ## Examples
 -

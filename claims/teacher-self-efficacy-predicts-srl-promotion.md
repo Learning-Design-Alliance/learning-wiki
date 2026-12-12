@@ -52,3 +52,4 @@ Multilevel structural equation model (full-perspective model) with 167 teachers 
 - [Including student-reported SRL promotion is critical for finding indirect teacher-to-student motivation links: teacher-report-only models show none, student-report-only models show significant indirect effects](student-reports-crucial-for-indirect-links.md) — related
 - [In a structural equation model, self-efficacy for procedural knowledge positively predicts intended use of retrieval practice, while perceived cost negatively predicts reported use](self-efficacy-predicts-intent-cost-predicts-usage.md) — related
 - [Teacher-perceived student motivation (child responsiveness) significantly predicted post-test reported SRL activities](teacher-perceived-student-motivation-predicts-posttest-srl.md) — related
+- [Teachers' conservation values positively relate to their self-efficacy regardless of motivation type](conservation-values-teacher-self-efficacy.md) — related

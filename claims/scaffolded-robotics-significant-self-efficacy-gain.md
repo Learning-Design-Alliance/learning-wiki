@@ -68,3 +68,4 @@ Effect size for the same within-group self-efficacy gain in the scaffolded group
 - [A self-guided robotics intervention significantly increased preservice teachers' self-efficacy to teach with robotics (Cohen's d = 1.398)](self-guided-robotics-significant-self-efficacy-gain.md) — related
 - [After an LBD-grounded online robotics course, inservice teachers reported higher self-efficacy in robotics, problem-solving strategy use, and confidence in robotics knowledge and teaching; their reported collaboration gain was not significant](lbd-online-robotics-course-teacher-self-efficacy-gains.md) — related
 - [Teacher education workshop paired with robot curriculum improves teachers' relevance and self-efficacy beliefs](teacher-workshop-improves-relevance-and-self-efficacy.md) — related
+- [Scaffolding improves learners' self-efficacy after learning](scaffolding-improves-self-efficacy.md) — related

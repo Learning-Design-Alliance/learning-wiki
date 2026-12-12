@@ -50,3 +50,4 @@ Quasi-experimental pre-test/post-test control group study of 80 Senior Secondary
 ## Related Claims
 - [Female participants exposed to goal-setting training scored significantly higher in English language post-test than male participants](gender-difference-english-posttest-goal-setting.md) — related
 - The control group showed no significant pre-test to post-test difference under conventional teaching — related
+- [Academic goal setting increased for SEE Learning students but not for wait-list controls](see-learning-academic-goal-setting-gain.md) — related

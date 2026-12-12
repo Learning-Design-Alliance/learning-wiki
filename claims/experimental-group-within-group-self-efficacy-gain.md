@@ -70,3 +70,4 @@ Single-factor repeated-measures ANOVA for the 32 experimental-group students; me
 - [PACE physical activity levels rose descriptively in both groups, significantly only in the control group for punctual activity, with no between-group differences](pace-physical-activity-control-significant-experimental-null.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [Metacognitive instruction raised adolescents' task value and self-efficacy for science](metacognitive-instruction-task-value-self-efficacy.md) — related
+- [Self-efficacy at the 8-week follow-up remained higher than pre-test but declined significantly from post-test](cop-ls-se-followup-sustained-decline.md) — related

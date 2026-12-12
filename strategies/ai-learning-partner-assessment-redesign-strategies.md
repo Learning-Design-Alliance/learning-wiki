@@ -62,6 +62,7 @@ The review's recommendations section advises instructors to proactively incorpor
 - [Explicitly integrate ChatGPT into take-home assessments rather than banning or detecting it](explicitly-integrate-chatgpt-in-take-home-assessment.md)
 - [Shift assessment toward AI-proof tasks that foster critical evaluation and construction from AI-generated content](ai-proof-tasks-assessment-redefinition.md)
 - [Integrate AI tools such as ChatGPT into PBL as a research and documentation aid](chatgpt-ai-pbl-future-strategy.md)
+- [Three-step assessment redesign: stress-test for AI collusion, map key parameters, then build multidimensional tasks that encourage AI collaboration](three-step-ai-assessment-redesign.md)
 
 ## Examples
 -

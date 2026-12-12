@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 350 claims (225 show a difference, 71 mixed, 54 no difference) · 248 studies (102 causal, 49 associational, 47 review, 20 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 66 of 248 report an effect size · 338 claims rest on one study
+> **Evidence** · 352 claims (227 show a difference, 71 mixed, 54 no difference) · 250 studies (104 causal, 49 associational, 47 review, 20 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 67 of 250 report an effect size · 340 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -405,6 +405,8 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [A three-session SEL intervention in elementary PE significantly improved teamwork, self-awareness, and creative thinking across sessions](../claims/sel-pe-within-group-gains-across-sessions.md) [+M] — measured as an outcome of the instruction studied
 - [Cooperative learning reduces the gender gap in students' perceived social competences, as tested in a large-scale nationwide longitudinal experiment](../claims/cooperative-learning-reduces-gender-gap-perceived-social-competences.md) [+M] — measured as an outcome of the instruction studied
 - [Interpersonal empathy developed to a lesser extent than the other skills in the intervention](../claims/empathy-least-developed-sel-pe.md) [~W] — measured as an outcome of the instruction studied
+- [Active gamification improved social-skill subdomains in primary students, including appropriate social skills, impulsiveness, and overconfidence](../claims/gamification-improves-social-skill-subdomains.md) [+M] — measured as an outcome of the instruction studied
+- [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ empathy scores over eight weeks, while control-group empathy did not change significantly](../claims/gibbs-narrative-writing-empathy-increase.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

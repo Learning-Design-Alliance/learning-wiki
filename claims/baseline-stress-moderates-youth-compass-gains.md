@@ -71,3 +71,4 @@ Same per-protocol moderation analysis (n = 123). The article reports buoyancy ga
 - [Per-protocol completion of Youth COMPASS produces a small but statistically significant increase in academic buoyancy relative to control](youth-compass-per-protocol-buoyancy-increase.md) — related
 - [Non-participants who did not conduct their randomized training had significantly lower learning outcome than per-protocol students](non-participants-lower-outcome-than-per-protocol.md) — related
 - [An IMB-based health education module significantly reduced stress scores among boarding-school adolescents compared with standard care](imb-module-reduces-adolescent-stress-boarding-schools.md) — related
+- [Baseline fitness level moderated intervention effects, with lower-baseline participants showing accelerated improvements across all outcome measures](baseline-fitness-moderates-pa-effects.md) — related

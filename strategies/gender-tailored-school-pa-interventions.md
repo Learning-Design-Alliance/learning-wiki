@@ -44,6 +44,7 @@ The article recommends that school-based health promotion interventions address 
 ## Related Strategies
 
 - [Promote physical activity through a multilevel approach combining school, family and community interventions with policy and environmental changes](multilevel-physical-activity-promotion.md)
+- [Tailor physical activity interventions to children's age, gender, and baseline fitness and motor-competence levels](tailor-pa-interventions-age-gender-fitness.md)
 
 ## Examples
 -

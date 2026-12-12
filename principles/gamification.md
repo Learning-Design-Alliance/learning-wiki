@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 108 claims (67 for, 38 mixed, 3 against) · 90 studies (50 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 23 of 90 report an effect size · 100 claims rest on one study
+> **Evidence** · 110 claims (69 for, 38 mixed, 3 against) · 92 studies (52 causal, 16 review, 15 quant-synthesis, 4 associational, 3 design, 2 theoretical), `q1`–`q4` · 24 of 92 report an effect size · 102 claims rest on one study
 
 ## Conditional relationship
 
@@ -169,6 +169,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](../claims/students-perceive-leaderboard-controlled-motivation-self-competition.md) [~W] — attached 2026-12-11 from Ortiz-Rojas et al. (2025), which proposed "Design leaderboards as top-three and relative rankings without scores to avoid detrimental social comparison".
 - [Students in the gamified condition attained significantly higher calculus learning gains than control students (d = 0.84)](../claims/leaderboard-gamification-higher-calculus-learning-performance.md) [+W] — attached 2026-12-11 from Ortiz-Rojas et al. (2025), which proposed "Design leaderboards as top-three and relative rankings without scores to avoid detrimental social comparison"; tests this page's relationship.
 - [The adaptive gamified group reported higher post-study intrinsic motivation and self-efficacy than the control group](../claims/adaptive-gamification-intrinsic-motivation-self-efficacy-gains.md) [+W] — attached 2026-12-12 from Naseer et al. (2025), which proposed "Personalize game rewards and challenges dynamically to learner engagement and performance rather than using one-size-fits-all gamification".
+- [Active gamification improved social-skill subdomains in primary students, including appropriate social skills, impulsiveness, and overconfidence](../claims/gamification-improves-social-skill-subdomains.md) [+W] — attached 2026-12-12 from Carcelén-Fraile (2025), which proposed "Integrate active gamification into primary Physical Education to support self-esteem, self-concept, and social skills".
+- [The gamified entrepreneurship and business program significantly increased pharmacy students' total entrepreneurial self-efficacy](../claims/gamified-program-raised-pharmacy-self-efficacy-total.md) [+W] — attached 2026-12-12 from Keshmiri F (2025), which proposed "Use gamification with cooperative, active learning methods as effective tools in entrepreneurship and business education for pharmacy students".
 
 ## Objective and learner-valued goal
 

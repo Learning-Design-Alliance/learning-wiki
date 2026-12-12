@@ -90,3 +90,4 @@ KMO and Bartlett's sphericity testing for structural validity: 'KMO values are b
 - [The GenAI-SRL scale shows satisfactory reliability, convergent validity, and discriminant validity across its six dimensions](genai-srl-scale-reliability-validity.md) — related
 - [SFAILQ shows high reliability, convergent validity with digital literacy (r = 0.49–0.68), and discriminant validity (HTMT below 0.80)](sfailq-reliability-convergent-discriminant.md) — related
 - [The GAA-LS shows satisfactory-to-strong internal consistency and evidence of convergent and discriminant validity](gaa-ls-reliability-convergent-discriminant.md) — related
+- [Spanish-translated RIMMS and MSLQ self-efficacy scales demonstrated high internal consistency in Mexican engineering students](spanish-rimms-mslq-reliability-validation.md) — related

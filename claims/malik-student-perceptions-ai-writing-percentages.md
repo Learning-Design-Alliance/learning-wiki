@@ -69,3 +69,4 @@ Case study reported within the review: Malik et al. enlisted 245 undergraduate s
 - [GenAI writing support shows mixed evidence: drafting time falls but accuracy and independent skill development are threatened](genai-writing-support-mixed-evidence.md) — related
 - [Ethical concerns were the most commonly stated risk of ChatGPT, mentioned by 33 records (55.0%), especially risk of bias (18 records) and plagiarism (14 records)](chatgpt-ethical-concerns-33-records.md) — related
 - [AI use raises concerns of excessive dependence and decline in deep comprehension, critical thinking, and autonomous learning](ai-dependence-deep-comprehension-decline-concerns.md) — related
+- [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on

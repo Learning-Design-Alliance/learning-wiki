@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 148 claims (101 for, 44 mixed, 3 against) · 104 studies (59 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 27 of 104 report an effect size · 143 claims rest on one study
+> **Evidence** · 150 claims (103 for, 44 mixed, 3 against) · 105 studies (60 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 27 of 105 report an effect size · 145 claims rest on one study
 
 ## Description and scope
 
@@ -175,6 +175,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Fourth-year ophthalmology students reported significantly greater satisfaction with Good Teaching items under blended learning than under a fully remote online flipped classroom, with the course trying to get the best out of its students remaining significant after Bonferroni correction](../claims/good-teaching-satisfaction-higher-blended-ophthalmology.md) [+W] — attached 2026-12-11 from Doyle AJ et al. (2024), which proposed "Reintegrate in-person and patient engagement activities alongside online elements in post-pandemic health professions education"; tests this page's relationship.
 - [Blended learning students reported significantly greater development of problem-solving skills and ability to work as a team member than online flipped classroom students, both surviving Bonferroni correction](../claims/generic-skills-problem-solving-teamwork-higher-blended.md) [+W] — attached 2026-12-11 from Doyle AJ et al. (2024), which proposed "Reintegrate in-person and patient engagement activities alongside online elements in post-pandemic health professions education"; tests this page's relationship.
 - [Final MCQ examination scores showed no statistical difference between the blended learning and online flipped classroom cohorts](../claims/mcq-exam-scores-comparable-blended-online-flipped.md) [~W] — attached 2026-12-11 from Doyle AJ et al. (2024), which proposed "Reintegrate in-person and patient engagement activities alongside online elements in post-pandemic health professions education"; tests this page's relationship.
+- [Ward-based CBL with online PBL and CTTM (experimental group 2) outperformed experimental group 1 and the control group in clinical skills, while experimental group 1 showed no significant advantage over the control](../claims/cttm-ward-cbl-clinical-skills-superiority.md) [+W] — attached 2026-12-12 from Yun Shang et al. (2025), which proposed "Combine multiple teaching methods (PBL, CBL, CTTM) with online and offline modes rather than lecture-only teaching in paediatric education"; tests this page's relationship.
+- [Online PBL combined with lectures (experimental group 1) and the full combined mode (experimental group 2) both scored higher than lecture-only teaching on the theoretical exam, with no significant difference between the two experimental groups](../claims/online-pbl-plus-lbl-theoretical-exam-gains.md) [+W] — attached 2026-12-12 from Yun Shang et al. (2025), which proposed "Combine multiple teaching methods (PBL, CBL, CTTM) with online and offline modes rather than lecture-only teaching in paediatric education"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

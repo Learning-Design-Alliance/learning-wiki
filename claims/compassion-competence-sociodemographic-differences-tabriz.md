@@ -93,3 +93,4 @@ T-test and ANOVA comparisons in the same survey found "no significant difference
 - [Demographic characteristics (age, gender, education, institution type, tenure) show no statistically significant difference in new nurse managers' competence scores](demographics-no-competence-difference-nurse-managers.md) — related
 - [Univariable differences across competency profiles concentrate in career-stage and psychological variables, while sex, education and specialist nurse status show no significant differences](profile-differences-career-stage-psychological-variables.md) — related
 - [Tabriz nursing students reported a moderate-to-high level of professional commitment (mean 71.12 of a possible 104)](professional-commitment-level-tabriz-nursing-students.md) — related
+- [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related

@@ -56,3 +56,4 @@ Qualitative free-text analysis of comments from the 66 questionnaire respondents
 - [Video-player control puts the power to repeat in the hand of the individual student, suiting individual needs](mooc-repetition-power-shifts-to-student.md) — possibly the same claim (merge candidate)
 - [Within videos, students concentrated access and pauses on concrete, assignment-required content (actions, formulas, problem-solving techniques) and engaged less with conceptual or epistemological sections](students-focus-on-concrete-assignment-content-in-videos.md) — related
 - [Learners appreciated pace control and topic repetition in a technology-enhanced language learning program](pace-flexibility-appreciated-language-learning-study.md) — related
+- [Web-group students used accelerated playback as a response to platform-level information overload and instructional pacing](accelerated-playback-response-information-overload.md) — related

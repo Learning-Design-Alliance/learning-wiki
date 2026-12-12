@@ -50,3 +50,4 @@ Quasi-experimental pretest-posttest control group study with 15 children with mi
 - [The experimental group scored significantly higher than the control group on all five early-math checklist domains at post-test](ds-posttest-checklist-skills-higher.md) — related
 - [Teachers and children reported positive perceptions of the digital story intervention's social validity](ds-social-validity-positive.md) — related
 - [ToM training significantly improves affective and cognitive Theory of Mind abilities in children with intellectual disabilities](tom-training-improves-tom-children-ids.md) — related
+- [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](ai-grammar-tool-posttest-accuracy-ld.md) — related

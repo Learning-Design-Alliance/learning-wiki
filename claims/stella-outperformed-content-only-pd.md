@@ -55,3 +55,4 @@ Comparison study by Roth et al. (2011) of STeLLA teachers versus teachers receiv
 - [Professional development focused on teachers' understanding of mathematics content and pedagogy had little impact on student achievement](pd-content-pedagogy-little-impact-elementary-math.md) — related
 - [STeLLA VbPD significantly improved teachers' science content knowledge, pedagogical content knowledge, and teaching practice relative to a content deepening comparison](stella-vbpd-improves-teacher-outcomes.md) — related
 - [Preliminary RESPeCT scale-up results show significant teacher and student learning gains when STeLLA VbPD is led by teacher leaders in an urban district](respect-scale-up-preliminary-gains.md) — related
+- [PD combining content and pedagogy is associated with a higher student achievement effect size than pedagogy-only PD.](content-and-pedagogy-pd-higher-effect-than-pedagogy-only.md) — a broader claim this one bears on

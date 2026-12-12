@@ -63,3 +63,4 @@ Nine-question five-point Likert questionnaire completed by 87, 71 and 38 student
 - [A gamified approach combined with a digital platform and certification improved final grades over conventional teaching in a graphic design course](gamified-platform-certification-improves-grades-vs-control.md) — related
 - [Gamified ESG instruction raised ESG exam scores by approximately 19 points over traditional teaching in a cluster randomized experiment](esg-gamification-raises-exam-scores.md) — related
 - [Gamification methodology alone did not significantly improve final grades over conventional teaching](gamification-alone-no-significant-gain.md) — related
+- [Students in the gamified physics class were happier in class and had more fun than control-group students](gamified-group-happier-more-fun.md) — related

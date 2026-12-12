@@ -61,6 +61,7 @@ The article recommends integrating wellness strategies into existing coursework 
 - [Make student reflection a mandatory component of experiential learning courses to integrate personal, professional, and academic learning](mandatory-reflection-in-el-courses.md)
 - [Promote healthy dietary habits and mental well-being among university students as a lever for academic success](promote-healthy-habits-mental-wellbeing-university.md)
 - [Implement wellbeing-supporting curriculum change at programme level rather than single-module level](programme-level-wellbeing-change-strategy.md)
+- [Embed a small set of classroom practices that lower cognitive load and strengthen belonging, connected to campus support services](wellbeing-classroom-practices-strategy.md)
 
 ## Examples
 -

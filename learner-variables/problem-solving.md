@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 264 claims (195 show a difference, 29 mixed, 40 no difference) · 213 studies (119 causal, 27 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 38 of 213 report an effect size · 256 claims rest on one study
+> **Evidence** · 266 claims (197 show a difference, 29 mixed, 40 no difference) · 214 studies (120 causal, 27 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 6 theoretical), `q1`–`q4` · 38 of 214 report an effect size · 258 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -321,6 +321,8 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Labeled illustrations improved problem-solving transfer but not verbatim recognition in Experiment 1](../claims/labeled-illustrations-transfer-not-recognition-exp1.md) [+M] — measured as an outcome of the instruction studied
 - [Participants in both supported drawing conditions scored significantly higher than non-drawing controls on the problem solving posttest](../claims/prompt-ill-outperform-control-problem-solving.md) [+M] — measured as an outcome of the instruction studied
 - [Problem-solving transfer showed a mixed pattern: the reading and explanation groups held an advantage over the analogy group on one transfer problem, while the explanation and analogy groups performed better on the other](../claims/mixed-problem-solving-transfer-worked-example-conditions.md) [~M] — measured as an outcome of the instruction studied
+- [Among pre-service teachers using generative AI, creative thinking is significantly positively associated with problem-solving ability](../claims/gai-creative-thinking-predicts-problem-solving.md) [+M] — measured as an outcome of the instruction studied
+- [Critical thinking partially mediates the relationship between creative thinking and problem-solving ability in GAI-supported teacher training](../claims/gai-critical-thinking-partial-mediation.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

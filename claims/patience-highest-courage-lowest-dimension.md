@@ -49,3 +49,4 @@ Dimension-level analysis of CAI scores in the discussion of the 236-resident sur
 - [Residents' humanistic care competence scores are low while emotional intelligence is at a medium level](low-humanistic-care-medium-ei-residents.md) — related
 - [BOPPPS with virtual simulation improves humanistic care ability overall (d = 0.46), with gains in cognition and patience but not courage](boppps-virtual-simulation-humanistic-care.md) — related
 - [Humanistic care-integrated Mini-CEX teaching improves humanistic care ability across cognition, courage, and patience dimensions](mini-cex-humanistic-care-ability-gains.md) — related
+- [Teacher-expectation dimensions differed significantly, ordered from highest to lowest as learning requirements, emotional preference, and ability support](teacher-expectation-dimension-ordering.md) — related

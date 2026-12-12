@@ -51,6 +51,7 @@ The review distills a design paradigm for gamified EFL/ESL environments in which
 - [Leaderboards](leaderboards.md)
 - [Gamification](gamification.md)
 - [Gamified Practice](gamified-practice.md)
+- [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Bonferroni-corrected (alpha 0.007) follow-up ANOVAs on the CUCEI in the RCT. Tab
 - Students in flipped courses report modestly but consistently higher satisfaction than traditional-course students, with significantly higher perceived instructor availability. — related
 - [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings](flipped-classroom-procedural-skills-medical-education.md) — related
 - [Flipped and traditional groups do not differ in educational material development scores](flipped-classroom-no-material-development-difference.md) — related
+- [Students and instructors in the experimental groups reported higher satisfaction with the digital learning environment across all four subscales than control-group participants](experimental-hybrid-group-higher-digital-environment-satisfaction.md) — related

@@ -78,3 +78,4 @@ Paired bootstrap t-tests in the same follow-up subsample showed significant PD i
 - [Interventions explicitly described as multisensory do not differ in effectiveness from interventions not characterized as multisensory for students with or at risk for dyslexia](multisensory-instruction-no-differential-effect.md) — related
 - [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — related
 - [Addition fluency gains from strategy training are maintained at 5-month follow-up but children do not continue to develop after the intensive training ends](fluency-gains-maintained-not-extended-follow-up.md) — related
+- [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related

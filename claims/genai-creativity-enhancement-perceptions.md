@@ -75,3 +75,4 @@ Descriptive results for the creativity dimension: idea generation received " M =
 - [Undergraduate students rate GenAI's usefulness for programming coursework significantly above neutral](genai-usefulness-perceptions-programming-positive.md) — related
 - [Students report the course improved their creative thinking skills (M = 4.51) and that team discussion improved understanding and generated creative ideas (M = 4.65)](pf-course-creativity-and-team-discussion-ratings.md) — related
 - [Students receiving emotionally enriched AI feedback rate the feedback as more useful than students receiving neutral feedback, in both moderation and creation tasks](enriched-ai-feedback-rated-more-useful.md) — related
+- [Among pre-service teachers using generative AI, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — related

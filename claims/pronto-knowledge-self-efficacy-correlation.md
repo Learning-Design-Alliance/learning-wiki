@@ -67,3 +67,4 @@ Profession-stratified Pearson correlation analysis; the article reports doctors 
 - [PRONTO simulation training significantly improved provider knowledge scores in all obstetric and neonatal emergency topic areas](pronto-knowledge-gains-all-topics.md) — related
 - [Interprofessional training is associated with significantly better postcourse communication/teamwork self-efficacy for doctors, but not overall or leadership scores](ip-doctors-communication-teamwork-gain.md) — related
 - [A majority of respondents (19 of 31) reported being able to solve a clinical problem after the simulator course, with midwives and residents citing real hemorrhage, dystocia, and perineal repair cases](simulator-training-reported-real-world-problem-solving.md) — related
+- [Obstetric critical care simulation training improves midwives' core competency for some emergency scenarios but not postpartum haemorrhage](simulation-cpd-improves-emonc-competency.md) — related

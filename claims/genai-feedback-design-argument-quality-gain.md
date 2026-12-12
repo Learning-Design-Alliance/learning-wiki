@@ -81,3 +81,4 @@ Multisite cluster-randomized longitudinal field experiment with 1,176 first-year
 - [Engagement time with AI-generated feedback does not differ significantly across directive, metacognitive, and hybrid conditions](ai-feedback-type-engagement-time-null.md) — related
 - [Resource quality outcomes do not differ significantly across directive, metacognitive, and hybrid AI feedback conditions](ai-feedback-type-resource-quality-null.md) — related
 - [A KLI-informed hybrid LLM agent that adapts scaffolding to the practiced diagnostic strategy is hypothesized to enable better learning gains than globally applied scaffolding](kli-informed-hybrid-llm-agent-hypothesis.md) — related
+- [Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only](hybrid-feedback-higher-perceived-usefulness.md) — related

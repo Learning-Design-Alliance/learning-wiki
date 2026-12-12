@@ -83,3 +83,4 @@ Interview finding from the concerns subcategory; participants noted that "connec
 - [Barriers to e-learning were both technical (devices, platform, internet) and individual (limited e-learning experience)](technical-individual-barriers-elearning-zambia.md) — related
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
 - [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related
+- [Control-group students most often praised 24/7 availability of digital slides for self-directed learning, while limited server availability and slow internet were the most common problems](digital-microscopy-availability-cg-feedback.md) — a narrower finding that bears on this claim

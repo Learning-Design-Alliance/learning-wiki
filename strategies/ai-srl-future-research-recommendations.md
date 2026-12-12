@@ -55,6 +55,7 @@ Based on identified gaps, the review recommends that future reviews use "broader
 - [Future gamification research should be qualitative or mixed and include educators' perspectives](future-gamification-research-qualitative-educator-perspectives.md)
 - [Use structured query commands for arXiv literature tracing and webpage content extraction](structured-arxiv-webpage-query-commands.md)
 - [Diversify Scandinavian ECEC research methods by incorporating tests and intervention-effect studies alongside the prevailing qualitative designs.](diversify-scandinavian-ecec-research-methods.md)
+- [Combine multiple-case studies with single-case quasi-experimental designs and broaden research perspectives (teacher guidance, digital technology, computing thinking)](future-research-single-case-quasi-experimental-designs.md)
 
 ## Examples
 -

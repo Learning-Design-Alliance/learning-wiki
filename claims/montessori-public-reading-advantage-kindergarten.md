@@ -70,3 +70,5 @@ Experiment 1 follow-up t-test comparing the two Montessori groups on reading. Th
 - [The longitudinal reading advantage of adapted Montessori education emerged only at the end of kindergarten, with no Group × Time interaction on any other skill](montessori-reading-gap-emerges-year3.md) — related
 - [Children admitted by random lottery to high-fidelity Montessori schools performed better or the same as waitlisted controls on academic, executive function, and social measures, never worse](montessori-lottery-studies-better-or-same-outcomes.md) — related
 - [Conventional-public children showed more flexible social problem-solving responses than Montessori children, but only in Bayesian analyses and unpredicted](conventional-flexibility-social-competence.md) — related
+- [Montessori impacts were absent at the end of PK3 and PK4 and emerged only at the end of kindergarten](montessori-impacts-emerge-at-kindergarten.md) — related
+- [The kindergarten reading advantage of adapted Montessori education fades out by 5th grade](montessori-reading-fadeout-grade5.md) — related

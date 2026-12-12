@@ -71,3 +71,4 @@ Second set of models restricted to the 85 participants who received LLM-generate
 - [Blind expert verification shows no overall preference for human over LLM qualitative coding when sources are judged symmetrically](blind-verification-no-overall-human-preference.md) — related
 - [Feedback perceived as coming from experts and from peers did not differ in perceptions, locating the bias in the human-versus-machine distinction](no-perception-difference-expert-versus-peer-perceived.md) — related
 - [Pre-service teachers cannot reliably identify feedback sources, with LLM feedback detected only slightly above chance (36%) and judgements tracking message length rather than coded quality](preservice-teachers-poor-feedback-source-recognition.md) — related
+- [Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only](hybrid-feedback-higher-perceived-usefulness.md) — related

@@ -62,3 +62,4 @@ Longitudinal case study with a pre-, post-, and post–post experimental design 
 - [Metacognitive strategies show a high effect size of ES = 0.69 on student achievement](metacognitive-strategies-high-effect-size.md) — related
 - [No significant group differences on the higher-order (Task 3) assessment, with the control group showing the best performance](no-group-differences-task3-assessment.md) — reports the opposite
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — a narrower finding that bears on this claim
+- [In a comparative study, STEM-based instruction outperformed traditional teaching on communication, teamwork, problem-solving, and critical thinking](stem-instruction-outperforms-traditional-soft-skills.md) — related

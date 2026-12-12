@@ -69,3 +69,4 @@ Descriptive usability assessment using the System Usability Scale administered t
 - [Metabook enables novice users to create 3D books with high usability, and usability and time satisfaction are uncorrelated with education level and waiting time](metabook-high-usability-novice-creation.md) — related
 - [Malinowski's Lens received an overall SUS score of 83/100, in the 'excellent' usability range](malinowskis-lens-sus-83.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
+- [Independent teacher ratings verified student-reported improvements, with engagement and confidence rated very high](teacher-ratings-verify-engagement-confidence-gains.md) — related

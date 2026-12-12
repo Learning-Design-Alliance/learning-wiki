@@ -48,3 +48,7 @@ Three repeated-measures ANOVAs on MIS subscales in the basketball group study (M
 - [A six-week MFP programme improved free-throw performance during training in national-level basketball players compared with a waitlist group](mfp-improves-free-throw-performance-basketball.md) — related
 - [Effects of MFP on mindfulness skills were more disparate in adolescent table tennis players, with refocusing the skill most influenced and no significant improvement in non-reaction](mfp-mindfulness-effects-disparate-adolescents.md) — related
 - [SD-R-based online interventions increase the personal resource mindfulness in higher education students, with effects persisting at follow-up](sdr-intervention-mindfulness-increase.md) — related
+- [An 8-week blended app-based intervention increased awareness of internal states in competitive tennis players relative to a control group](perform-up-increased-awareness.md) — related
+- [An 8-week blended app-based intervention improved refocusing of attention in competitive tennis players relative to a control group](perform-up-increased-refocusing.md) — related
+- [An 8-week blended app-based intervention increased self-confidence in competitive tennis players relative to a control group](perform-up-increased-self-confidence.md) — related
+- [The blended app intervention produced no significant change in non-judgmental attitude, which remained stable in both groups](perform-up-no-change-nonjudgmental.md) — related

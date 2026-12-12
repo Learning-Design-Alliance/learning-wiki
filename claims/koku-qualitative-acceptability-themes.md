@@ -80,3 +80,4 @@ Theme 3 from older-adult interviews and Theme 2 from care-provider interviews (1
 - [Individual teaching and video tutorials are valued for personalised pacing in older adults' digital learning](individual-teaching-video-tutorials-personalised-pacing.md) — related
 - [Learners report that familiarity with the digital self motivates exploration but can also trigger social discomfort](digital-self-familiarity-motivation-discomfort.md) — related
 - [Engagement and motivation outcomes vary by age group and cultural background](engagement-outcomes-vary-by-age-and-culture.md) — related
+- [Adaptability to the AIGC teaching model varied by technical familiarity, with less familiar students facing early hurdles but still improving with support](aigc-adaptability-varies-by-technical-familiarity.md) — related

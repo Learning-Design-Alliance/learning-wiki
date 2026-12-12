@@ -51,3 +51,4 @@ Repeated-measures ANOVA on the memory of digits subtest for both groups across f
 - [After musical training, DD children self-reported higher memory capacity than TD children](mt-selfreport-memory-dd.md) — related
 - [All children improved significantly in working memory and metacognition from pre-test to post-test regardless of condition](all-children-improved-wm-metacognition-over-time.md) — related
 - [Working memory training raises working memory scores of students with dyscalculia](wm-training-raises-working-memory-scores.md) — related
+- [At pre-intervention, the LD-i group scored significantly lower than the TD group on the Digits and Letters and Numbers subtests](ldi-lower-working-memory-than-td.md) — related

@@ -97,3 +97,4 @@ The review reports Chen's (2013) examination of Tablet PC use for informal Engli
 - [The teachers-as-writers intervention changed teachers’ identities and classroom practice and improved students’ motivation and confidence, but did not improve student writing quality](writing-residential-motivation-gain-no-quality-gain.md) — related
 - [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — related
+- [AR applications enhanced EFL academic achievement and fostered intrinsic motivation driven by the activity rather than the tool](ar-enhances-efl-achievement-and-intrinsic-motivation.md) — related

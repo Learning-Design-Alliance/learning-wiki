@@ -50,6 +50,7 @@ The article recommends that educators give students structured guidance on regul
 - [Train trainees, teachers and supervisors in documenting SRL, not only in the technical and assessment aspects of an e-portfolio](srl-documentation-training-for-portfolio-users.md)
 - [Blend collaborative, technological, and self-regulated learning strategies in middle-school math instruction](blend-collaboration-technology-self-regulation-math.md)
 - [Teacher education institutions should provide structured or conjunct SRL strategy courses](structured-srl-course-in-teacher-education.md)
+- [Explicitly introduce diverse SRL strategies and give students structured opportunities to apply them](explicit-introduction-of-diverse-srl-strategies.md)
 
 ## Examples
 -

@@ -53,3 +53,4 @@ Theoretical argument from the article's abstract, presented as the second perspe
 - [A shared attentional resource for storage and processing is the best supported resource theory of WM capacity but faces empirical challenges](shared-resource-storage-processing-wm.md) — related
 - [A dual-channel assumption for emotions is discussed as part of integrating emotion into cognitive load theory](dual-channel-assumption-emotions-clt.md) — related
 - Students regulate feedback emotions through a three-step process: experiencing emotion, reconnecting to the profession, and processing emotion and information — related
+- [Emotional regulation is a prerequisite for deep and sustained learning because emotional disturbances hinder cognitive engagement](emotional-regulation-prerequisite-deep-learning.md) — a broader claim this one bears on

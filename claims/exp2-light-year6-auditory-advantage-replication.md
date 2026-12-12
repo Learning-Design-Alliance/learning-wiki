@@ -54,3 +54,4 @@ Experiment 2 (Light topic, Year 4-6 students) replicated the transfer interactio
 - [Year 6 students with prior knowledge of the topic produced higher transfer scores from auditory-only than from audiovisual presentation in Experiment 1](year6-auditory-only-transfer-advantage-magnetism.md) — related
 - [Year 5 novices showed no significant difference between auditory-only and audiovisual presentations on transfer questions in Experiment 1](year5-no-format-difference-magnetism.md) — related
 - [The expertise reversal effect: a significant knowledge-by-instructional-format disordinal interaction detected using the rapid test](expertise-reversal-interaction-rapid-test.md) — related
+- [Prior knowledge moderates how regulation agency and scaffolding affect comprehension, replicating an expertise reversal pattern](prior-knowledge-moderates-scaffolding-comprehension.md) — related

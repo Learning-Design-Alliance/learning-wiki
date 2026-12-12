@@ -68,3 +68,4 @@ Descriptive aspect-level analysis of the experimental class's SHOM factor means 
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [The between-group advantage of SSI-inquiry learning held for chemical literacy (p = 0.000, 32.2%) but not for SHOM (p = 0.663; d = 0.025, zero effect size)](ssi-inquiry-between-subjects-literacy-yes-shom-no.md) — related
 - [Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related
+- [Inquiry-based teaching increased students' trust in science and reduced critical reservations toward scientific knowledge (medium effect)](ibse-increased-trust-in-science.md) — related

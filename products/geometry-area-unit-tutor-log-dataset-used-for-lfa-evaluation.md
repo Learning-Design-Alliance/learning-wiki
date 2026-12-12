@@ -30,4 +30,4 @@ A 4,102-record student-action log dataset from 24 learners using the Geometry Co
 
 ## Key Sources
 - Hao Cen, Kenneth Koedinger, Brian Junker. (2005). Learning Factors Analysis – A General Method for Cognitive Model Evaluation and Improvement. https://www.carnegielearning.com
-- Cen, H., Koedinger, K., Junker, B. (2006). Learning Factors Analysis – A General Method for Cognitive Model Evaluation and Improvement. In: ITS 2006, LNCS 4053, pp. 164–175, Springer-Verlag Berlin Heidelberg.
+- Cen, H., Koedinger, K., Junker, B. (2006). Learning Factors Analysis – A General Method for Cognitive Model Evaluation and Improvement. In: ITS 2006, LNCS 4053, pp. 164–175, Springer-Verlag Berlin Heidelberg. [doi:10.1007/11774303_17](https://doi.org/10.1007/11774303_17)

@@ -53,3 +53,4 @@ Between-groups MANOVA with eight reading outcome measures, treatment status as t
 - [Treatment condition interacted with time: the paired session had a powerful, stable impact on children's rule use](time-condition-interaction-rule-use.md) — related
 - [A significant multivariate group-by-time effect across the three outcome instruments](rmanova-omnibus-group-time-effect.md) — related
 - [The learning environment has an overall multivariate effect on the combined cognitive, emotional, and motivational outcome set in a gamified digital course RCT](learning-environment-manova-omnibus-gamification-rct.md) — related
+- [MANOVA confirmed PBL had a significant positive impact across multiple learning outcomes, with moderate effect sizes observed](pbl-physics-manova-significant-across-outcomes.md) — related

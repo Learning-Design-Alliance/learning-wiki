@@ -49,3 +49,4 @@ The article's abstract states that the authors "also discuss a dual-channel assu
 - [Emotion may affect intrinsic cognitive load, for example when emotion regulation is part of the learning outcomes](emotion-as-intrinsic-load-emotion-regulation.md) — related
 - [Cognitive Load Theory lacks a motivational focus, which becomes problematic when interpreting interventions that foster effortful learning strategies](clt-motivation-gap.md) — related
 - [Emotion directly affects encoding, storage, and retrieval of information, including before awareness of the material, via broadening or narrowing cognitive resources and mood-dependent and mood-congruent processing](emotion-directly-affects-memory-encoding-storage-retrieval.md) — related
+- [Emotional regulation is a prerequisite for deep and sustained learning because emotional disturbances hinder cognitive engagement](emotional-regulation-prerequisite-deep-learning.md) — related

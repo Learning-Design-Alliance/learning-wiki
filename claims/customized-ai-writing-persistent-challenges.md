@@ -75,3 +75,5 @@ Systematic review synthesis of challenges across the 23 studies (RQ4, Fig. 7), i
 - [AI-generated virtual patients exhibit limitations including inauthentic conversational flow, excessive agreeableness, role departure, and clinical inaccuracy](ai-virtual-patient-limitations-flow-agreeableness-role-departure.md) — related
 - [Learner perceptions of GenAI-supported virtual patients were positive across 14 of the 15 reviewed studies](genai-vp-positive-learner-perceptions.md) — related
 - [Interviews identify CV creation and review challenges: structure confusion, over-describing of skills, inaccuracies and trust issues](interview-cv-creation-review-challenges.md) — related
+- [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](ai-feedback-immediacy-advantage-precision-limitation.md) — related
+- [Integrating AIGC instruction surfaced challenges of inconsistent content quality, limited emotional depth, technical adaptability and overreliance on technology](aigc-implementation-challenges-content-emotion-dependence.md) — related

@@ -49,3 +49,4 @@ Midterm exam conducted November 2024; only antibiotic-related questions analyzed
 - [Puzzle participants outperform intra-group controls on midterm exam accuracy in two of three intervention groups](puzzle-participants-outperform-intragroup-midterm.md) — related
 - [Puzzle intervention groups achieve significantly higher quiz accuracy than control groups in antibiotic pharmacology](puzzle-higher-quiz-accuracy-than-controls.md) — related
 - [Puzzle participants outperform intra-group controls on final exam accuracy in two of three intervention groups](puzzle-participants-outperform-intragroup-final.md) — related
+- [Experimental-group students scored significantly higher than controls on the first (midterm) exam](srl-lms-higher-midterm-exam-score.md) — related

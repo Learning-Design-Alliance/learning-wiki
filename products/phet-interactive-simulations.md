@@ -13,7 +13,7 @@ generated:
 # PhET Interactive Simulations
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 5 studies (2 qualitative, 2 design, 1 theoretical), `q1`–`q2` · 0 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 mixed) · 6 studies (2 qualitative, 2 design, 1 causal, 1 theoretical), `q1`–`q2` · 0 of 6 report an effect size · 8 claims rest on one study
 
 ## Description
 Free, interactive science and mathematics simulation software developed and distributed by the PhET Interactive Simulations project at the University of Colorado Boulder.
@@ -29,6 +29,7 @@ Free, interactive science and mathematics simulation software developed and dist
 - **Projectile Data Lab (PDL): a noise-enhanced PhET simulation for measurement uncertainty**: Projectile Data Lab is a new PhET simulation featuring statistical noise and measurement tools in the context of projectile motion, designed so students explore "systems with uncertainty, the representation of variability, and the connection of physical apparatus with both the source and magnitude of variability". It has four screens — Variability, Sources, Measures, and Sampling — each layering on new capabilities to reduce initial cognitive load, with implicit scaffolding throughout. Since publication in May 2024 it has been run over 850,000 times and translated into 35 languages. (Qiaoyi Liu et al. (2025))
 - **PhET interactive quantum mechanics simulations for the reformed course**: A suite of interactive computer simulations on quantum mechanics developed for this course as part of the PhET Project, incorporated into lecture, clicker questions, and homework with guided inquiry activities. The simulations "provide visual representations of abstract concepts and microscopic processes that cannot be directly observed" and help students build mental models. They reduce cognitive load by focusing attention on essential features, e.g., the Photoelectric Effect simulation illustrates the variable voltage supply as a battery with a slider. (S. B. McKagan et al. (2006))
 - **PhET "Build a Molecule" interactive simulation**: The PhET "Build a Molecule" simulation, developed by researchers at the University of Colorado at Boulder, was the intervention artifact used by the experimental class in this study. The article states the "PhET simulations are highly interactive and provide animated feedback to the user", are freely available on the internet, downloadable for offline use, and therefore accessible to all South Africans. Its stated learning goals include describing the differences between an atom and a molecule, constructing simple molecules from atoms, and recognizing that subscripts and coefficients in molecular formulas indicate atom and molecule counts. (Justin Dunn et al. (2020))
+- **PhET simulator-based physics laboratory practices on projectile and circular motion**: This element is the use of PhET interactive simulators from the University of Colorado as the didactic tool for two first-year physics practical sessions on projectile motion and circular motion, compared against traditional equipment such as flexometers and turntables. In the study, "the experimental group, G2, conducted the practical sessions using PhET simulators", with guiding questions and hypothetical scenarios added for students to solve and justify, and practice reports evaluated using the same grading criteria as the control group. (Álvarez-Siordia et al. (2025))
 
 ### Claims
 - [Interactive simulations with associated homework increased students' explicit discussion and multiple-model use, but not Schrödinger-model use](../claims/simulations-increase-explicit-model-discussion.md) [+M]
@@ -37,6 +38,8 @@ Free, interactive science and mathematics simulation software developed and dist
 - [PhET simulations support meaningful engagement in blended MSS by diverse students with essentially no prior knowledge of the relevant content](../claims/phet-simulations-support-mss-no-prior-knowledge.md) [+M]
 - [Level-2 students from diverse backgrounds use PhET simulations more frequently and productively than students from dominant backgrounds](../claims/diverse-students-use-phet-simulations-more.md) [+M]
 - [Most surveyed physics lab instructors report that the targeted measurement-uncertainty learning goals align with their course objectives](../claims/instructor-survey-alignment-measurement-uncertainty-goals.md) [+M]
+- [PhET simulator-based laboratory practices produced a statistically significant and large pretest–posttest increase in first-year engineering students' motivation (RIMMS)](../claims/phet-simulators-increase-motivation-rimms-engineering.md) [+M]
+- [PhET simulator-based laboratory practices did not significantly change first-year engineering students' self-efficacy (MSLQ)](../claims/phet-simulators-no-significant-self-efficacy-change.md) [~M]
 
 ## Related Products and Programmes
 
@@ -52,3 +55,4 @@ Free, interactive science and mathematics simulation software developed and dist
 - Qiaoyi Liu, Matthew Blackman, Gayle Geschwind, Catherine Carter, Katherine K. Perkins and H. J. Lewandowski. (2025). Integrating noise into PhET simulations to promote student learning of measurement uncertainty. arXiv preprint. https://arxiv.org/abs/2509.25769
 - S. B. McKagan, K. K. Perkins and C. E. Wieman. (2006). Reforming a large lecture modern physics course for engineering majors using a PER-based design. https://arxiv.org/abs/physics/0608239
 - Justin Dunn and Umesh Ramnarain. (2020). The Effect of Simulation-Supported Inquiry on South African Natural Sciences Learners’ Understanding of Atomic and Molecular Structures. Educ. Sci. 10(10), 280. https://doi.org/10.3390/educsci10100280
+- Álvarez-Siordia, F. M., Merino-Soto, C., Rosas-Meléndez, S. A., Pérez-Díaz, M., & Chans, G. M. (2025). Simulators as an Innovative Strategy in the Teaching of Physics in Higher Education. Education Sciences, 15(2), 131. https://doi.org/10.3390/educsci15020131

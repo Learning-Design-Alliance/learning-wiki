@@ -51,3 +51,4 @@ Univariate ANOVA on Task 3 assessment scores in the randomized four-group experi
 - [Flipped learning improves higher-order thinking skills (analyzing, evaluating, creating) of college business ESP students more than traditional teaching](flipped-learning-improves-hots-business-esp-students.md) — reports the opposite
 - [Purposely teaching for higher order thinking skills enhances high school students' critical thinking compared with traditional teaching](hots-teaching-enhances-critical-thinking.md) — reports the opposite
 - [Combined virtual-plus-jaw training groups score higher on the blinded operation assessment than single-method groups](combined-groups-higher-operation-scores.md) — related
+- [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — possibly the same claim (merge candidate)

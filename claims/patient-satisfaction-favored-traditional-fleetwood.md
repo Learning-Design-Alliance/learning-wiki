@@ -47,3 +47,4 @@ One RCT comparing a blend of online modules and small group discussions with sma
 ## Related Claims
 - [Blended learning shows no significant knowledge advantage over traditional learning (pooled SMD=0.20, low-quality evidence)](blended-learning-no-knowledge-advantage.md) — related
 - [No significant difference in learner satisfaction between mLearning and traditional learning (pooled SMD=0.39, very low-quality evidence)](mlearning-satisfaction-no-difference.md) — related
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related

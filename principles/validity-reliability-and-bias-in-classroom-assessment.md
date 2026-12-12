@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 556 claims (308 for, 219 mixed, 29 against) · 418 studies (132 associational, 103 design, 75 causal, 51 review, 35 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 41 of 418 report an effect size · 544 claims rest on one study
+> **Evidence** · 558 claims (310 for, 219 mixed, 29 against) · 419 studies (132 associational, 103 design, 75 causal, 52 review, 35 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 41 of 419 report an effect size · 546 claims rest on one study
 
 ## Conditional relationship
 
@@ -400,6 +400,8 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](../claims/many-tasks-needed-performance-assessment-generalizability.md) [+W] — attached 2026-12-12 from Linn et al. (1994), which proposed "Use evidence of student performance gathered throughout the school year rather than a single examination for individual decisions"; tests this page's relationship.
 - [Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error](../claims/writing-traits-unifactor-halo-interpretation.md) [+W] — attached 2026-12-12 from Thomas Haladyna et al. (1999), which proposed "Ground standard-setting strategy choices in validity evidence rather than the assertions of a single entity"; tests this page's relationship.
 - [Total-score reliability and rater consistency were higher than trait-score values, favoring the compensatory strategy over conjunctive trait decisions](../claims/compensatory-total-score-reliability-advantage.md) [+W] — attached 2026-12-12 from Thomas Haladyna et al. (1999), which proposed "Ground standard-setting strategy choices in validity evidence rather than the assertions of a single entity"; tests this page's relationship.
+- [Shifting from Eurocentric to Inuit-centric assessments enhanced success and engagement outcomes for educationally disadvantaged Inuit students](../claims/inuit-centric-assessment-enhanced-success-engagement.md) [+W] — attached 2026-12-12 from Townend G et al. (2025), which proposed "Use culturally responsive assessments that minimize linguistic and cultural biases and reflect the languages, values, and knowledge of non-dominant cultures".
+- [Curriculum-Based Language Assessment showed linguistic and content bias that did not accurately reflect the mathematical abilities of EAL/D students](../claims/cbla-linguistic-content-bias-eald-mathematics.md) [+W] — attached 2026-12-12 from Townend G et al. (2025), which proposed "Use culturally responsive assessments that minimize linguistic and cultural biases and reflect the languages, values, and knowledge of non-dominant cultures"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

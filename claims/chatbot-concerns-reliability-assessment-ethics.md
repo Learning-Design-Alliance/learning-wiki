@@ -73,3 +73,4 @@ Narrative synthesis in the concerns section of the review. The review reports ch
 - [Medical AI laboratory teaching exhibits three separable structural gaps — modality, authenticity and deployment — each requiring a distinct remedy](three-structural-gaps-medical-ai-lab-teaching.md) — related
 - [PL students expressed ethical concerns about GenAI and awareness of its limitations in complex tasks, accuracy, and context](pl-students-ethical-concerns-genai-limitations.md) — related
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related
+- [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related

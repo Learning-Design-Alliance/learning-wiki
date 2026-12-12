@@ -51,6 +51,7 @@ Before classroom deployment, teachers should reach full understanding of each ga
 - [Partner with and train in-service local teachers to co-instruct AI workshops and become ambassadors for AI education](teacher-co-instruction-ai-workshops.md)
 - [Deploy the module in full, partial, or flipped modes with a minute-by-minute 50-minute timing plan](superposition-module-deployment-modes.md)
 - [Lesson Plans](lesson_plans.md)
+- [Include game-based learning modules in PE teacher training programs, supported by shared practice and action research](gbl-pe-teacher-training-strategy.md)
 
 ## Examples
 -

@@ -67,3 +67,4 @@ Same theme cluster; one participant said it is important that the simulation ena
 - [Nursing students express needs for optimized VS technology and cases: more diverse scenarios, greater realism, multilingual support, flexible training content, and culturally contextualized cases](vs-student-needs-optimization.md) — related
 - [Nursing students perceive simulation-based BLS scenarios as realistic and clinically relevant, which enhances their understanding of BLS procedures and readiness for emergencies](simulation-bls-perceived-realism-clinical-relevance.md) — related
 - [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [VR game interviews showed learners adopting pro-environmental positions after encountering non-player-character perspectives](vr-game-npc-perspectives-foster-pro-environmental-positions.md) — related

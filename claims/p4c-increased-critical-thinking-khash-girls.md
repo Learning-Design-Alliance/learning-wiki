@@ -55,3 +55,4 @@ Independent t-test on pretest-posttest difference scores in a quasi-experimental
 - [Non-traditional teaching methods significantly improve critical thinking dispositions in nursing students compared to control groups](non-traditional-methods-improve-ct-dispositions.md) — a broader claim this one bears on
 - [Descriptive means moved in opposite directions: the treatment group's critical thinking disposition mean rose while the control group's fell](ctd-means-opposite-directions.md) — related
 - [The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course](4c-model-higher-critical-thinking-philosophy-of-science.md) — related
+- [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](ct-course-raises-ctds-nursing-students.md) — related

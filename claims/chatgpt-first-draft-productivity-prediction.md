@@ -46,3 +46,4 @@ Opinion contribution citing research that 41% of a knowledge worker's time is sp
 - [The skills required in a world powered by ChatGPT and related technologies will be different from those demanded previously](chatgpt-era-skills-reorganisation.md) — related
 - [Students regard reduced critical thinking and originality as the biggest threat of ChatGPT use in academia](students-see-reduced-critical-thinking-as-biggest-chatgpt-threat.md) — related
 - [Engineering students come to view mastering GenAI as crucial as other engineering skills, driven by labour-market expectations, alongside widespread uncertainty about over-reliance](genai-mastery-new-learning-objective-engineering.md) — related
+- [Students report using AI tools chiefly for information search and grammar checking, with creating drafts last among listed purposes.](student-ai-use-information-search-first.md) — related

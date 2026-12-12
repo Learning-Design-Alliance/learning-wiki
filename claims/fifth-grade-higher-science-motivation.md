@@ -66,3 +66,4 @@ Adjusted post-means from the same ANCOVA: fifth graders 'exhibited higher adjust
 ## Related Claims
 - [Kahoot! use raised post-intervention general motivation, self-efficacy, and interest and enjoyment, but not connection to daily life or importance to the student](kahoot-post-motivation-self-efficacy-interest-gains.md) — related
 - [Problem based learning, with or without concept cartoons, raises sixth graders' inquiry learning skill perceptions more than the standard science programme](pbl-raises-inquiry-skill-perceptions-middle-school.md) — related
+- [Academic emotions of urban primary school students differ by demographic factors: fifth graders report higher positive emotions than sixth graders, and left-behind students report lower positive arousal](academic-emotion-demographic-differences-urban-primary.md) — related

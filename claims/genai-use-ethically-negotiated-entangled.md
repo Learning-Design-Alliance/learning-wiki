@@ -61,3 +61,4 @@ Focus-group analysis of one participant (Howard, arts/psychology) within a study
 - [Professional agency involves responsibility to do instructional design well and ethically, entangled with credential status and identity concerns](professional-agency-identity-credentials.md) — related
 - [AI guilt among secondary students arises from three dimensions: perceived laziness/inauthenticity, fear of judgment, and identity/self-efficacy concerns](three-dimensions-ai-guilt-secondary-students.md) — related
 - [Students express growing ownership and confidence in their ethical decision-making when invited to write and revisit AI use policies](ai-policy-ownership-agency.md) — related
+- [A majority of students demand involvement in their institutions' AI decision-making, but few believe the university actively seeks their feedback.](students-demand-ai-decision-involvement.md) — related

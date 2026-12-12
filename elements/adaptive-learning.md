@@ -18,7 +18,7 @@ sources:
 # Adaptive Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 44 claims (28 for, 13 mixed, 3 against) · 43 studies (15 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 5 of 43 report an effect size · 43 claims rest on one study
+> **Evidence** · 45 claims (29 for, 13 mixed, 3 against) · 44 studies (16 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 6 of 44 report an effect size · 44 claims rest on one study
 
 ## Description
 Adaptive learning tailors content, pacing, support, or task sequence in response to evidence about a learner's current performance, needs, or prior knowledge.
@@ -97,6 +97,7 @@ Adaptive learning tailors content, pacing, support, or task sequence in response
 - [In a controlled classroom study, StuEDM significantly improves posttest performance and normalized learning gain over an Expert baseline and pretest-adjusted posttest score over StuCQL, while overriding students' decisions less than half as often](../claims/stuedm-classroom-outperforms-expert-and-stucql.md) [+M] — attached 2026-11-21 from Md Mirajul Islam (2026), which proposed "StuEDM: an agency-preserving EDM-induced pedagogical policy that intervenes only on disagreement"; tests this page's relationship.
 - [Overall knowledge scores of operating room nurses rose significantly after needs-based leveled web-application e-learning](../claims/webapp-elearning-knowledge-gain-or-nurses.md) [+W] — attached 2026-12-11 from R. Khorammakan et al. (2024), which proposed "Web application for leveled, personalized continuous training of operating room nurses".
 - [GAI-driven personalized teaching paths raise basic animation knowledge test scores relative to traditional uniform teaching](../claims/gai-paths-basic-knowledge-test-gain.md) [+M] — attached 2026-12-11 from Xu Yao et al. (2025), which proposed "GAI-powered interactive learning platform for animation teaching"; tests this page's relationship.
+- [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](../claims/ai-grammar-tool-posttest-accuracy-ld.md) [+W] — attached 2026-12-12 from Katsarou et al. (2025), which proposed "AI-based Greek grammar assessment tool with NLP, adaptive learning algorithms, and Bayesian Knowledge Tracing".
 
 ## The evidence by question
 - *Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* [Intelligent tutoring systems improve achievement over non-individualised instruction](../claims/adaptive-learning-improves-outcomes.md) [+S]

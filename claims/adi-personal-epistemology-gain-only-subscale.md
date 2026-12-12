@@ -75,3 +75,4 @@ Independent-samples t-test on overall SLA-MB scores in the Results section. No s
 - [No significant difference in motivation for learning science between computer-based and regular-classroom inquiry groups](no-motivation-difference-ibl-environments.md) — related
 - [Explicit teaching increases students' endorsement of criterialist epistemological beliefs about history](explicit-teaching-raises-criterialist-epistemological-beliefs.md) — related
 - [Physics and life-science faculty in one college differed epistemologically over whether scientific theories require ongoing investigation](subculture-epistemological-divide-theories.md) — related
+- [Inquiry-based teaching increased students' trust in science and reduced critical reservations toward scientific knowledge (medium effect)](ibse-increased-trust-in-science.md) — related

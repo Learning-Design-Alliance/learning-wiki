@@ -47,3 +47,4 @@ Random-effects pooled analysis of offline blended learning versus traditional le
 ## Related Claims
 - [Virtual patient blended learning shows a significant positive pooled effect on knowledge outcomes (SMD 0.62)](vp-blended-knowledge-advantage.md) — related
 - [Computer-assisted instruction blended learning improves knowledge outcomes over traditional learning (pooled SMD 1.13), with high heterogeneity](cai-blended-learning-knowledge-effect.md) — related
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related

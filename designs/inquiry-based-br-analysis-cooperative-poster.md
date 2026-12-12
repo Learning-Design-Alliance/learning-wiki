@@ -1,0 +1,51 @@
+---
+type: design
+id: inquiry-based-br-analysis-cooperative-poster
+title: Inquiry-based biosphere-reserve analysis unit consolidated by cooperative elaboration of a scientific poster
+description: "A place-based unit design in which \"a teaching–learning system based on a heuristic model was established, employing an inquiry-based didactic methodology\", with university students taking an active role in problem-so..."
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-12
+sources:
+  - id: cano-ortiz-2025
+    resource: "https://doi.org/10.3390/educsci15060697"
+    title: "Cano-Ortiz, A.; Piñar-Fuentes, J.C.; Musarella, C.M.; Peña-Martínez, J. (2025). Education for Environmental Sustainability Component: Innovative Strategies for Experiential Learning in Natural Contexts. Educ. Sci. 15(6), 697. https://doi.org/10.3390/educsci15060697"
+    author: Cano-Ortiz, A.; Piñar-Fuentes, J.C.; Musarella, C.M.; Peña-Martínez, J
+---
+
+# Inquiry-based biosphere-reserve analysis unit consolidated by cooperative elaboration of a scientific poster
+
+> **Design** · [All designs](index.md)
+> **Evidence** · no claims cited
+
+## Description
+A place-based unit design in which "a teaching–learning system based on a heuristic model was established, employing an inquiry-based didactic methodology", with university students taking an active role in problem-solving activities about their selected reserve. Learning is consolidated through "the cooperative elaboration of a scientific poster as a final product of the research process", produced in small groups with positive inter-dependence and peer collaboration.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Students "organized into small groups, analyzed official information available on Spanish biosphere reserves (institutional websites, management reports, scientific and informational publications)".
+#### Constraints
+- "field trips or in-person visits to these spaces were not systematically incorporated during the course of the experiment".
+
+### Target Learners
+- pre-service teachers (university students)
+
+### Learning Goals
+- scientific argumentation and communication
+- ecological literacy
+- understanding of sustainable management of biosphere reserves
+
+### Claims
+- 
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- Cano-Ortiz, A.; Piñar-Fuentes, J.C.; Musarella, C.M.; Peña-Martínez, J. (2025). Education for Environmental Sustainability Component: Innovative Strategies for Experiential Learning in Natural Contexts. Educ. Sci. 15(6), 697. https://doi.org/10.3390/educsci15060697

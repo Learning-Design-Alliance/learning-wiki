@@ -74,3 +74,4 @@ Third macro-transformation reported in Section 4.3, drawing on distributed cogni
 - [Nurses' role boundaries become blurred under human-machine collaboration due to absent norms and responsibility divisions](blurred-nurse-role-boundaries-under-hmc.md) — related
 - [ChatGPT interactions shifted some groups' awareness of critical aspects of acoustic levitation, sometimes toward unproductive foci](chatgpt-shifts-student-structure-of-awareness.md) — a narrower finding that bears on this claim
 - [Using GenAI as a dialogic agent in secondary school poetry tasks engendered critical thinking and creativity, with students verifying ChatGPT responses through follow-up research](dialogic-genai-engenders-critical-thinking.md) — related
+- [Increased AI support in creative tasks correlates with decreased human creative autonomy](ai-support-agency-tradeoff-creativity.md) — related

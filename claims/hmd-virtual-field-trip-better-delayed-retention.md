@@ -69,3 +69,4 @@ Independent-samples t-test (Hypothesis 5) on the delayed posttest after the full
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — related
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — related
 - [HMD-based VR simulation improves nursing students' post-intervention knowledge of Chemoport insertion surgery nursing more than handout self-learning](hmd-vrp-improves-nursing-knowledge-chemoport.md) — related
+- [VR-based emergency training with automated feedback yielded significantly better 30-day knowledge retention than an equal-duration video seminar](vr-longterm-retention-advantage-emergency-training.md) — related

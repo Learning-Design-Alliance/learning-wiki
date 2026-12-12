@@ -52,3 +52,4 @@ Univariate analysis of the 185-nurse survey using independent t-tests for dichot
 - [NM competence shows no statistically significant differences by gender, age, department, years of work, education or title](no-nm-competence-differences-demographics.md) — related
 - [Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes](demographics-not-associated-with-ltc-training-outcomes.md) — related
 - [Nurses' acceptance of QR codes as a workplace microlearning tool was at a moderate level (M = 66.08, SD = 16.62)](qr-code-microlearning-moderate-acceptance-nurses.md) — related
+- [No significant statistical correlation was found between nursing students’ mean empathy scores and demographic and academic variables](no-demographic-correlation-empathy-scores.md) — related

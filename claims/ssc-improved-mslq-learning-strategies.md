@@ -72,3 +72,4 @@ Practice-effect control analysis using a randomly chosen comparison section (n =
 - [Students reported cognitive benefits of case-based learning, with CBL2 frequencies higher but time-management problems reported](cbl-cognitive-impact-student-opinions.md) — related
 - [Quiz-and-reflection and extended-quiz conditions show no significant difference in self-reported metacognitive self-regulation](quiz-reflection-vs-extended-quiz-self-regulation-no-difference.md) — related
 - [Postgraduate students using the Bashayer chatbot practiced more cognitive and metacognitive self-regulation learning strategies than control-group peers](bashayer-cognitive-metacognitive-strategies.md) — related
+- [Experimental-group students scored significantly higher than controls on all three MSLQ subscales (cognitive, metacognitive, resource management)](srl-lms-raises-all-mslq-subscale-scores.md) — related

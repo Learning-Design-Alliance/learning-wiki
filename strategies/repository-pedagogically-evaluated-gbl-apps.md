@@ -49,6 +49,7 @@ The editorial recommends that, to support educators in the era of shifting to di
 - [Use review-derived criteria to evaluate commercial learning games when educators must select quickly](criteria-evaluating-commercial-learning-games.md)
 - [Categorize quantum games in a maintained repository with evaluation ratings and best practices](quantum-game-repository-evaluation-strategy.md)
 - [Move towards open shared repositories of designs, assembly guides and classroom guidelines improved by teachers](open-shared-repositories-physics-devices.md)
+- [Include game-based learning modules in PE teacher training programs, supported by shared practice and action research](gbl-pe-teacher-training-strategy.md)
 
 ## Examples
 -

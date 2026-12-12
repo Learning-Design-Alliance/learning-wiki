@@ -84,3 +84,4 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [Teamwork attitudes rose from baseline to immediately after virtual reality or live simulation team training, in within-group pre-post comparisons](team-training-increases-teamwork-attitudes-both-modalities.md) — related
 - [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related
 - [Interprofessional communication knowledge and performance did not differ between AI-powered and human-controlled VRS groups, and both groups improved from baseline](communication-knowledge-performance-no-group-difference.md) — related
+- [VR-based emergency training with automated feedback yielded significantly better 30-day knowledge retention than an equal-duration video seminar](vr-longterm-retention-advantage-emergency-training.md) — related

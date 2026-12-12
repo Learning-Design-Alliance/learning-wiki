@@ -48,6 +48,7 @@ The authors recommend that future iterations of GPPs incorporate adaptive hints 
 - [Adaptive systems should deliver prior-knowledge-tailored discrepancy prompts and regular self-assessment calibration prompts](pk-tailored-discrepancy-prompts.md)
 - [Differentiate module pathways by programme so future clinicians practise critical consumption rather than implementation](programme-differentiated-module-pathways.md)
 - [Design balanced IVR learning environments that incorporate SRL elements, explicit metacognitive instruction, and adaptive scaffolds](balanced-ivr-srl-design-strategy.md)
+- [Record self-regulation deficits during learning to intervene adaptively with scaffolds or an adapted degree of system regulation](adaptive-scaffolding-fading-guidance-strategy.md)
 
 ## Examples
 -

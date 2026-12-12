@@ -74,3 +74,4 @@ Post hoc Wald tests comparing boys' and girls' pre-to-post score changes in the 
 - [Girls outperform boys on effortful control, teacher-rated social competence, and achievement in this sample](sex-differences-ec-social-achievement.md) — related
 - [Girls had higher academic results and better selective attention scores than boys, and older children had lower scores, in this disadvantaged cohort](gender-and-age-differences-attention-grades.md) — related
 - [Free school meal status strongly affects performance but not improvement or response to intervention](ses-affects-performance-not-improvement.md) — related
+- [Boys' residual critical thinking scores were higher than girls' across both workshop groups](boys-higher-critical-thinking-residual-than-girls.md) — related

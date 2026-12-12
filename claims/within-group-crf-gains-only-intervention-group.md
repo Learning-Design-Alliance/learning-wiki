@@ -49,3 +49,4 @@ Within-group paired t-tests in the intervention group (n = 56) from pre- to post
 - [Meeting physical activity recommendations every week of the program was associated with larger CRF improvement](meeting-pa-recommendations-all-weeks-larger-crf-gain.md) — related
 - [The PLUS intervention produced significant improvements in aerobic fitness (laps completed, final stage, and estimated CRF) relative to controls during first semester](plus-intervention-improves-aerobic-fitness.md) — related
 - [Cardiorespiratory endurance showed no significant pre-post change in either the control or the experimental group](cardiorespiratory-endurance-unchanged-both-groups.md) — reports the opposite
+- [Coordination exercise produced the largest motor-competence improvement (22.0%), while aerobic exercise produced the largest cardiorespiratory fitness gain (VO2max +15.3%)](coordination-largest-motor-competence-gains.md) — related

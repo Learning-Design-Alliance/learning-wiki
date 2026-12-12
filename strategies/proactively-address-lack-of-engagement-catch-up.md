@@ -53,6 +53,7 @@ The article recommends that educators use longitudinal engagement monitoring rat
 - [Affect-aware CPS systems should monitor local trajectories of confusion and disengagement over time rather than responding to isolated affective signals](monitor-local-affect-trajectories-in-cps-systems.md)
 - [Use school-level data systems to identify which students need which types of support for dropout prevention](school-level-data-systems-identify-student-support-needs.md)
 - [Early identification and preventive school health approaches addressing trauma exposure to improve academic trajectories](early-identification-preventive-school-health-aces.md)
+- [Pair gamification with early-warning systems, academic counseling, and attendance incentives to reach disengaged students](pair-gamification-with-retention-supports.md)
 
 ## Examples
 -

@@ -91,3 +91,4 @@ Grade-by-grade analysis of the external knowledge test means (Figure 5) shows "a
 - [Pupils from standard classes are unable to solve physics problems, with problem-solving records tending to zero across three generations](standard-class-problem-solving-near-zero.md) — related
 - [4th-grade gifted 'physicists' perform on average at grammar-school level on PISA science but with roughly three times the concentration of top performances](physicists-top-performance-concentration-pisa.md) — related
 - [Special physics class pupils show significantly better physics problem-solving abilities than standard and special math classes in the same city](special-physics-class-better-problem-solving-nis.md) — related
+- [Comprehensive-school pupils scored lower on water knowledge and gained less than grammar-school pupils](school-type-knowledge-gap-gewaessercampus.md) — related

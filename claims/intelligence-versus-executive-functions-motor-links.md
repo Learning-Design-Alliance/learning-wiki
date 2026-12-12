@@ -55,3 +55,4 @@ Exploratory mixed-effects regression with a motor × cognitive-skill (intelligen
 - [Total gross motor scores show a very weak to moderate positive association with mathematical skills despite conflicting findings](total-gross-motor-scores-mathematics-association.md)
 - Domain-specific ASQ gains favoured Montessori but were not statistically significant for communication, gross motor, fine motor, or problem solving — related
 - [Whole-body gross motor competence tasks are more consistently related to academic performance than more specific motor competence tasks, per the authors' interpretation](whole-body-motor-tasks-more-consistently-related-academic-performance.md) — reports the opposite
+- [Improvements in motor competence correlated strongly with executive-function gains (r = 0.58–0.72) across intervention groups](motor-competence-ef-correlation-r58-72.md) — related

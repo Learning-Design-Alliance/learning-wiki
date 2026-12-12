@@ -56,3 +56,4 @@ ITT hierarchical linear modeling of the cluster RCT found "No statistically sign
 - [The course produced no significant change in child well-being as measured by the SDQ, with small non-significant declines in hyperactivity and total problems](koppouders-no-significant-child-wellbeing-change.md) — related
 - [Emotion regulation and social competence subscales showed no statistically significant change, and the global QDE-SEC score was not significant](happy-12-16-regulation-social-null-results.md) — related
 - [No significant post-test differences between intervention and control groups on total social skills or most problem-behavior measures](no-posttest-group-difference-social-skills.md) — related
+- [TSIS social intelligence increased within the intervention group, with a significant between-group difference only on the Social Skills subscale](ct-course-social-intelligence-mixed-effects.md) — related

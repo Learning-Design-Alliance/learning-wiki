@@ -46,6 +46,7 @@ Based on the significant Transformational Leadership path, the authors recommend
 
 - [System-level strategies to build enabling conditions for Powerful Learning](system-level-strategies-powerful-learning-conditions.md)
 - [Taper researcher-provided structure and leadership over time so teachers take over design, direction, and agenda setting of their professional community](taper-pd-structure-to-foster-teacher-agency.md)
+- [Professional development programs should cultivate benevolence and achievement values and support teachers' value reflection](values-focused-teacher-pd-programs.md)
 
 ## Examples
 -

@@ -1,0 +1,57 @@
+---
+type: claim
+title: ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)
+description: ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)
+id: chatgpt-negligible-higher-order-effects
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-12
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: gohar-rahman-2025
+    resource: "https://doi.org/10.53761/srkt0510"
+    title: "Gohar Rahman, Eqab Ali A. Almutairi, Mohammad Almutairi, and Badri Abdulhakim Mudhsh. (2025). The Impact of AI-Powered Text Generation Tools on the Critical Thinking Skills of Undergraduate Students. https://doi.org/10.53761/srkt0510"
+    author: Gohar Rahman, Eqab Ali A. Almutairi, Mohammad Almutairi, and Badri Abdulhakim Mudhsh
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The same pre/post assessments showed negligible effects of ChatGPT use on the higher-order Bloom levels of analyzing, evaluating, and creating. [→ Gohar Rahman 2025](#gohar-rahman-2025)
+
+## Evidence
+
+### Gohar Rahman 2025
+
+Gohar Rahman, Eqab Ali A. Almutairi, Mohammad Almutairi, and Badri Abdulhakim Mudhsh. (2025). The Impact of AI-Powered Text Generation Tools on the Critical Thinking Skills of Undergraduate Students. https://doi.org/10.53761/srkt0510
+
+`q2 · i?` · `causal · r1`
+
+The same pre- and post-test assessments revealed the contrasting outcome: ChatGPT use 'showed negligible effects on higher-order critical thinking (analyzing, evaluating, creating)'. No effect size is printed, so the magnitude is unquantified.
+
+> "while ChatGPT significantly enhanced foundational skills (remembering, understanding, applying), it showed negligible effects on higher-order critical thinking (analyzing, evaluating, creating)"
+
+## Discussion
+
+
+## Learner Variables
+- [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [ChatGPT-supported structured exercises significantly enhanced undergraduate foundational cognitive skills (remembering, understanding, applying)](chatgpt-enhanced-foundational-bloom-skills.md) — related
+- [No significant group differences on the higher-order (Task 3) assessment, with the control group showing the best performance](no-group-differences-task3-assessment.md) — possibly the same claim (merge candidate)
+- [Flipped learning improves higher-order thinking skills (analyzing, evaluating, creating) of college business ESP students more than traditional teaching](flipped-learning-improves-hots-business-esp-students.md) — reports the opposite
+- [Attaining higher-order Bloom's skills such as create and plan requires retained lower-order knowledge, so lower skills cannot simply be delegated to lookup tools like ChatGPT](higher-order-bloom-skills-require-lower-order-knowledge.md) — related
+- [Well-constructed context-rich multiple-choice items can assess five of Bloom's six cognitive levels, so the question's phrasing rather than the response format determines the cognitive level tested](context-rich-mcq-higher-order.md) — related
+- [GenAI writing support shows mixed evidence: drafting time falls but accuracy and independent skill development are threatened](genai-writing-support-mixed-evidence.md) — related
+- [Students using GCLA rated their higher-order thinking skills—critical thinking, problem-solving, and creativity—higher than students using traditional ChatGPT](gcla-improves-hots.md) — reports the opposite

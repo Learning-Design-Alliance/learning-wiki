@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 115 claims (84 for, 26 mixed, 5 against) · 74 studies (50 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 21 of 74 report an effect size · 114 claims rest on one study
+> **Evidence** · 117 claims (86 for, 26 mixed, 5 against) · 76 studies (52 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 21 of 76 report an effect size · 116 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -144,6 +144,8 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [The gamified classroom increased total foreign language learning enjoyment (FLLE) significantly more than traditional instruction](../claims/gamified-classroom-flle-total-gain.md) [+W] — attached 2026-12-11 from Jing Cheng et al. (2025), which proposed "16-week gamified EFL reading intervention with points, badges, leaderboards, and three gamified group activities per unit"; tests this page's relationship.
 - [GMCLMS students reported significantly higher post-test engagement than Moodle controls across the engagement factors](../claims/gmclms-engagement-factors-post-test-higher.md) [+W] — attached 2026-12-11 from Ahmed et al. (2025), which proposed "GMCLMS gamified quizzes module with experience points, levels, badges, and leaderboards"; tests this page's relationship.
 - [Students in the gamified condition attained significantly higher calculus learning gains than control students (d = 0.84)](../claims/leaderboard-gamification-higher-calculus-learning-performance.md) [+W] — attached 2026-12-11 from Ortiz-Rojas et al. (2025), which proposed "Top-3 public and relative private leaderboards without scores in a calculus gamification design".
+- [The gamified entrepreneurship and business program significantly increased pharmacy students' total entrepreneurial self-efficacy](../claims/gamified-program-raised-pharmacy-self-efficacy-total.md) [+W] — attached 2026-12-12 from Keshmiri F (2025), which proposed "Gamified Canvas-puzzle entrepreneurship and business education program for pharmacy students".
+- [First-grade high school students in a gamified physics class perceived the classroom environment significantly more positively than students in traditionally taught control classes](../claims/gamification-improves-classroom-environment-perceptions-physics.md) [+W] — attached 2026-12-12 from Gaurina et al. (2025), which proposed "Structural gamification layer for traditional physics lessons (points, leaderboards, badge)".
 
 ## Examples
 

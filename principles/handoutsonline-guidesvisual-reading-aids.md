@@ -18,7 +18,7 @@ sources:
 # Handouts/Online Guides/Visual Reading Aids
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (9 for, 10 mixed, 2 against) · 34 studies (12 causal, 11 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 11 of 34 report an effect size · 12 claims rest on one study
+> **Evidence** · 23 claims (11 for, 10 mixed, 2 against) · 35 studies (13 causal, 11 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 11 of 35 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 
@@ -121,6 +121,8 @@ Learners, materials and outcomes differ across these claims (multimedia lessons,
 ## Further evidence, not yet read against this model
 
 - [Only L1-gloss-L2-ex and L1-in-text-gloss conditions significantly outperform the no-gloss control on all three vocabulary recall tests](../claims/gloss-l2-ex-and-in-text-gloss-beat-control-scheffe.md) [+M]: one experiment with EFL readers (the same study as the two gloss claims in the situation table); in-text and example-carrying first-language glosses beat no gloss on vocabulary tests, and one gloss type did not. Bears on step 5 only.
+- [Studying a summary yields better factual accuracy than studying the full textbook text](../claims/summary-study-beats-full-text-fact-questions.md) [+W] — attached 2026-12-12 from Reder et al. (1980), which proposed "For fact-learning goals, have students study concise summaries rather than full text chapters"; tests this page's relationship.
+- [The summary advantage generalizes across students of varying abilities](../claims/summary-advantage-generalizes-ability-levels.md) [+W] — attached 2026-12-12 from Reder et al. (1980), which proposed "For fact-learning goals, have students study concise summaries rather than full text chapters".
 
 ## Objective and learner-valued goal
 

@@ -49,3 +49,4 @@ A randomized pretest-posttest experiment with 60 intermediate Iranian EFL learne
 - [Iranian EFL learners taught via Telegram held significantly positive attitudes toward using it for English learning](positive-attitudes-toward-telegram-efl.md) — related
 - [Telegram-mediated instruction increased Iranian EFL learners' foreign language motivation relative to traditional instruction](telegram-instruction-increased-efl-motivation.md) — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related
+- [AI-driven personalized foreign language learning reduces college students’ learning anxiety compared with traditional methods](ai-personalized-learning-reduces-anxiety.md) — related

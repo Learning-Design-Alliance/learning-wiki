@@ -62,3 +62,4 @@ Quasi-experimental study (Omlor et al., 2022) summarized in the review's VR tabl
 - [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [IVR shows tentative advantages over practical hands-on exercises for conveying procedural knowledge, with medium to high effects](ivr-advantage-practical-exercise-procedural.md) — related
 - [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — related
+- [Students rated the VR format as significantly more effective for learning than the video seminar](vr-higher-estimated-learning-success-ratings.md) — related

@@ -61,3 +61,4 @@ Focus group interviews with 35 graduate students in seven cross-institutional te
 - [Users report that Disha's Socratic hint-based guidance fosters independent thinking and critical problem-solving](disha-socratic-hints-foster-independent-thinking.md) — related
 - [The Socratic AI Tutor produced a large perceived effect on support for independent thinking compared with the uninstructed chatbot](socratic-tutor-perceived-independent-thinking.md) — related
 - [Assigning explicit roles, active-voice verb sentences and stacked synonyms strongly increased chatbot response alignment with goal fidelity, cognitive guidance and social-emotional support indicators](role-personification-prompts-improve-alignment.md) — related
+- [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related

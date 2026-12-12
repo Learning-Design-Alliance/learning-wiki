@@ -82,3 +82,4 @@ Pre/post survey administration by teachers across the five terms (217 responses 
 - [Students reported the PCTO research experience as formative and as shaping their interest in research careers](pcto-student-reflections-research-career.md) — related
 - [The course shaped career and interest goals for most students, while 15% reported learning they do not want to pursue a research career](phage-discovery-career-goal-influence.md) — related
 - [Pre-service science teachers reported feeling challenged and actively involved when learning Hess' Law through the multiple-representation multimedia](multirepresentation-multimedia-motivation-challenge.md) — a narrower finding that bears on this claim
+- [Most students report positive attitudes toward STEM-based instruction for soft-skills development](student-positive-perceptions-stem-soft-skills.md) — related

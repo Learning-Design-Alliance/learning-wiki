@@ -51,3 +51,4 @@ Observation of six residents in high-fidelity SimMOM scenarios (two per session)
 - [Intraoperative calls for help were infrequent in resident-led cases](resident-imn-low-call-for-help-rate.md) — related
 - [Half of teams did not use suprapubic pressure at all, and no team performed the Gaskin or Zavanelli maneuver](suprapubic-pressure-omitted-gaskin-zavanelli-not-performed.md) — related
 - [Lower simulation fidelity led to discovery of system-level gaps in practice in some instances](lower-fidelity-reveals-practice-gaps.md) — related
+- [Obstetric critical care simulation training improves midwives' core competency for some emergency scenarios but not postpartum haemorrhage](simulation-cpd-improves-emonc-competency.md) — related

@@ -53,3 +53,5 @@ Second-hand statistic reported in the policy-confusions section, attributed by t
 - [Over 80% of surveyed students reported GenAI use driven primarily by perceived usefulness rather than policy](genai-use-driven-by-usefulness-not-policy.md) — related
 - [Student surveys show widespread weekly AI use, requests for instructor guidance, and a substantial minority using AI to produce entire solutions](physics-student-ai-use-survey-findings.md) — related
 - [Institutional AI policy formation lags behind practical AI presence in coursework, leaving many faculty in policy vacuums](institutional-ai-policy-maturity-lags-adoption.md) — related
+- [A large majority of faculty perceive their institutions' AI guidelines for teaching as incomprehensive and unclear.](faculty-find-institutional-ai-guidelines-unclear.md) — related
+- [International student surveys report that large majorities of students already use AI tools in their studies, with UK use rising sharply year on year.](student-majorities-use-ai-in-studies-surveys.md) — possibly the same claim (merge candidate)

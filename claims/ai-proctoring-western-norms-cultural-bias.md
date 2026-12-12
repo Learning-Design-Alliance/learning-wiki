@@ -53,3 +53,4 @@ This is the review's own methodological-limitation argument, offered without emp
 - [Model accuracy of vision-based proctoring systems can vary across demographics, lighting conditions, and hardware setups, potentially disadvantaging some students](proctoring-accuracy-demographic-bias.md) — related
 - Recent ITS research shows a strong WEIRD bias, with approximately 75% of papers having a first author in a Western, Educated, Industrialized, Rich, Democratic country — related
 - [Machine learning models trained on homogenous Western datasets risk algorithmic bias and epistemological dissonance when deployed in nursing education in Asia and Africa](algorithmic-bias-western-trained-health-ai.md) — related
+- [AI writing platforms frequently misflag locally appropriate Pakistani English expressions as errors](ai-flags-pakistani-english-as-errors.md) — related

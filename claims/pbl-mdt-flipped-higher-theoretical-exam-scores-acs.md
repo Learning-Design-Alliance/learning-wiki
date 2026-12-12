@@ -61,3 +61,4 @@ Randomized two-group comparison (n = 50 per group) in a two-week ACS clerkship a
 - [Examination scores did not differ significantly between 2013 NextGenU/flipped classroom students and 2011 lecture-based students](flipped-exam-scores-no-significant-difference.md) — reports the opposite
 - [Flipped classroom produced higher ECG interpretation test scores than lecture-based learning in junior medical undergraduates](flipped-ecg-interpretation-scores-higher.md) — related
 - [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](pbl-cbl-higher-icd-encoding-exam-scores.md) — related
+- [Online PBL combined with lectures (experimental group 1) and the full combined mode (experimental group 2) both scored higher than lecture-only teaching on the theoretical exam, with no significant difference between the two experimental groups](online-pbl-plus-lbl-theoretical-exam-gains.md) — related

@@ -69,3 +69,4 @@ Coding of the same reflections found "most participants (97.14%) responded posit
 - [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
 - [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
+- [In the experimental group, interest rose significantly in learning methodology, active participation, and general attitude, but not in content interest or course relevance](interest-dimensions-methodology-participation-attitude-significant.md) — related

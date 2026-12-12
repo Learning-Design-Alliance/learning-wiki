@@ -87,3 +87,5 @@ ANCOVA row from Table 10 for the critical thinking dimension in the same RCT, sh
 - [82%–89% of students agreed experiential learning courses gave them chances to think creatively and judge data and arguments, and improved their ability to apply knowledge to new problems](el-critical-thinking-gains-82-89-percent.md) — related
 - [A-5E-STEM teaching produced greater higher-order thinking skills than 5E-STEM and conventional didactic methods across collaboration tendency, critical thinking awareness, and problem-solving tendency](a5e-stem-greater-higher-order-thinking-skills.md) — related
 - [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](pbl-improves-creativity-geometric-construction.md) — related
+- [ChatGPT-supported structured exercises significantly enhanced undergraduate foundational cognitive skills (remembering, understanding, applying)](chatgpt-enhanced-foundational-bloom-skills.md) — related
+- [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — reports the opposite

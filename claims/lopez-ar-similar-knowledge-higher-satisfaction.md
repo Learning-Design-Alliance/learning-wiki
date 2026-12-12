@@ -87,3 +87,4 @@ Study of 67 neuropsychology students comparing a mobile AR application for brain
 - [Several studies found no significant difference between I-VR and desktop VR, video, textbook or lecture comparisons](ivr-null-comparisons-no-difference.md) — related
 - [SRL competency improved more in the textbook group than in the AR group after a four-week SRL-based anatomy intervention](srl-competency-textbook-beats-ar-pilot-rct.md) — related
 - [Nursing students overwhelmingly preferred interactive over noninteractive simulation](cl-students-prefer-interactive-simulation.md) — related
+- [VR produced superior learning outcomes than 2D desktop applications for English prepositions of place, but with higher time investment and error rates](vr-superior-to-2d-desktop-prepositions-with-usability-costs.md) — related

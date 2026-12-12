@@ -53,3 +53,4 @@ The white paper reports, citing Woolston 2019, findings from a 2019 Nature surve
 - [Stress, anxiety, and depressive symptoms show predominantly negative associations with academic performance in medical students](stress-anxiety-depression-negative-association-medical-students.md) — related
 - [Distress tolerance and intolerance of uncertainty are consistently associated with mental health problems](distress-tolerance-uncertainty-intolerance-associations.md) — related
 - Patient help-seeking for insomnia is typically prompted by daytime consequences such as fatigue, distress, or discomfort rather than insomnia itself — related
+- [University students experienced elevated depression and anxiety symptoms during the COVID-19 pandemic, with elevated rates persisting at least 12 months beyond the acute phase](pandemic-elevated-depression-anxiety-university-students.md) — related

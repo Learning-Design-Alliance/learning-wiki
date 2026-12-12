@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 318 claims (218 show a difference, 68 mixed, 32 no difference) · 203 studies (74 associational, 66 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 3 quant-synthesis), `q1`–`q4` · 48 of 203 report an effect size · 314 claims rest on one study
+> **Evidence** · 319 claims (219 show a difference, 68 mixed, 32 no difference) · 204 studies (74 associational, 67 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 3 quant-synthesis), `q1`–`q4` · 48 of 204 report an effect size · 315 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -363,6 +363,7 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [A 13-week PERMA-based positive education intervention significantly reduced class-related academic boredom among Chinese college students relative to a control group](../claims/perma-pe-intervention-reduces-class-related-boredom.md) [+M] — measured as an outcome of the instruction studied
 - [The PERMA-based positive education intervention produced a significant multivariate difference across learning-related boredom, class-related boredom, and intrinsic motivation combined](../claims/perma-pe-intervention-omnibus-manova-effect.md) [+M] — measured as an outcome of the instruction studied
 - [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](../claims/tgfu-se-better-sport-enjoyment-tgfu.md) [+M] — measured as an outcome of the instruction studied
+- [CBGC significantly improved positive academic emotions and reduced negative academic emotions in the experimental group, while the control group showed no significant changes](../claims/cbgc-improves-academic-emotions-experimental.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

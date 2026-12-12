@@ -76,3 +76,4 @@ The review attributes to the Alfieri et al. (2011) meta-analysis of 164 primary 
 - [A cited meta-analysis found discovery-method instruction positively affected achievement in 61% of 138 studies](discovery-method-meta-analysis-61-percent-138-studies.md) — related
 - [Meta-analytic evidence cited in the article: enhanced discovery learning outperforms other instruction, while unassisted discovery does not benefit learners](minimal-guidance-inquiry-inferior-explicit-instruction.md) — related
 - [Effectiveness of inquiry-based curricula in K–12 is higher when learners receive more guidance and when learners are older, but meta-analytic findings are mixed and underwhelming](inquiry-k12-effectiveness-higher-with-guidance-and-age.md) — related
+- [Guided inquiry-based teaching yields greater cognitive and affective benefits than completely open inquiry without teacher support (systematic review finding)](guided-inquiry-outperforms-open-inquiry-review.md) — related

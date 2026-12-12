@@ -73,3 +73,4 @@ Interview themes indicated males improved via study schedules and distraction ma
 - [Male students used discourse strategies to assert authority while female students used linguistic and paralinguistic strategies to challenge and assert themselves](gender-discourse-strategies-eap-reading-classroom.md) — related
 - [No significant gender difference in the magnitude of the self-serving attributional bias](no-gender-difference-self-serving-attributional-bias.md) — related
 - [Time-management workshop training significantly improves the academic results of male first-year students but not female students when controlling for prior academic ability](time-management-training-improves-male-academic-results.md) — related
+- [Gender moderated intervention responses: females improved more in coordination-based tasks and males showed greater aerobic performance gains](gender-moderation-ef-pa-effects.md) — related

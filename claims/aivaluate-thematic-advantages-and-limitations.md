@@ -83,3 +83,5 @@ Reflexive thematic analysis (Braun & Clarke) of open-response reflections collec
 - [Contemporary students' main science-related values are social presence, simplicity, multitasking, accessibility of learning instruments, and reduced power distance with educators](ngss-student-science-related-values-thematic-review.md) — related
 - [Learners are more likely to accept an online course they perceive as advantageous, technically easy, and compatible with their values](online-course-acceptance-advantage-ease-compatibility.md) — related
 - [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related
+- [Interview themes also included challenges and limitations and the perceived value of gamification in language learning](interview-themes-challenges-and-gamification-value.md) — related
+- [Extensive reliance on self-paced AI tools was perceived to reduce peer interaction opportunities in ESL classrooms](self-paced-ai-reduces-peer-interaction-esl.md) — related

@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 406 claims (278 show a difference, 79 mixed, 49 no difference) · 268 studies (105 associational, 77 causal, 31 review, 19 qualitative, 17 quant-synthesis, 10 design, 9 theoretical), `q1`–`q4` · 64 of 268 report an effect size · 394 claims rest on one study
+> **Evidence** · 409 claims (281 show a difference, 79 mixed, 49 no difference) · 271 studies (105 associational, 78 causal, 31 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 64 of 271 report an effect size · 397 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -464,6 +464,9 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Maladaptive coping completely mediated the relation between growth mindset and school-related resilience in the total sample](../claims/maladaptive-coping-mediation-mindset-resilience.md) [+M] — learners who differ on it differ in outcomes
 - [Maladaptive coping mediated the mindset–resilience relation only in the growth mindset intervention group, not the control group (exploratory)](../claims/maladaptive-coping-mediation-growth-mindset-group-only.md) [~M] — learners who differ on it differ in outcomes
 - [Co-regulation of emotion is also important for coping with socio-emotional challenges in collaboration, contrary to research emphasizing only socially-shared regulation](../claims/co-regulation-emotion-important-pbcl.md) [+W] — learners who differ on it differ in outcomes
+- [CBT significantly reduced test anxiety — emotional, worry and overall — among adolescents relative to waitlist control](../claims/cbt-reduces-test-anxiety-adolescents-rct.md) [+M] — measured as an outcome of the instruction studied
+- [Emotional regulation is a prerequisite for deep and sustained learning because emotional disturbances hinder cognitive engagement](../claims/emotional-regulation-prerequisite-deep-learning.md) [+W] — learners who differ on it differ in outcomes
+- [Students in grades 5-9 reported generally positive experiences with Brain Agents, citing improvements in self-awareness, focus, and emotional regulation](../claims/brain-agents-positive-student-experience.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

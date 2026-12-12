@@ -54,3 +54,4 @@ Exploratory multilevel model predicting belonging (Table 2): SES beta 0.12, Gend
 - [Indigenous youth and low-achieving, low-SES youth are at elevated NEET risk; school-average SES is protective](neet-risk-predictors-indigenous-achievement-school-ses.md) — related
 - [School belonging at age 15 predicts lower likelihood of NEET status at ages 16-20 controlling for demographics, achievement, and school context](school-belonging-predicts-neet-status.md) — related
 - [Relative sense of belonging does not always align with individual belonging, including a gender-specific pattern among high-belonging girls](relative-belonging-misaligns-with-individual-belonging.md) — related
+- [Urban boys reported significantly higher achievement motivation than rural boys, with no significant urban-rural difference among girls](urban-boys-higher-achievement-motivation.md) — related

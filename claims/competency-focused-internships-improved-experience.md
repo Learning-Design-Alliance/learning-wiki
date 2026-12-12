@@ -53,3 +53,4 @@ Key finding from the two-year study: under the redesigned policy, internships ce
 - [Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity](principal-internships-expert-coaching-value.md) — related
 - [Only 46% of principals reported a preparation internship involving real leadership responsibilities, and few in-service principals had coaching or mentoring](limited-access-job-based-principal-learning.md) — related
 - [Point-accumulation is the most common CPD requirement model, ahead of hour-based and entry-based models](cpd-points-hours-entries-accumulation-models.md) — related
+- [Students shift focus from points to learning and find specifications grading transparent, though some oppose the removal of partial credit](specs-grading-student-reactions.md) — related

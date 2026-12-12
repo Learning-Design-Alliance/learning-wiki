@@ -74,3 +74,4 @@ Multivariable logistic regression (Table 9) of factors influencing mental health
 - [COVID-19 contagion anxiety for oneself or others increases the likelihood of poor academic performance by more than 3 times](contagion-anxiety-predictor-poor-performance.md) — related
 - [Graduate students report notably higher rates of depression and anxiety symptoms than the general population, and many who seek help feel unsupported](grad-mental-health-unsupported-counseling-need.md) — related
 - [Female students reported significantly more anxiety and hypochondria than male students on the SHAI](female-students-higher-health-anxiety-hypochondria.md) — related
+- [University students experienced elevated depression and anxiety symptoms during the COVID-19 pandemic, with elevated rates persisting at least 12 months beyond the acute phase](pandemic-elevated-depression-anxiety-university-students.md) — related

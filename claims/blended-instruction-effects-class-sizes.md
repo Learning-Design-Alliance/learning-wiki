@@ -55,3 +55,4 @@ Moderator analysis comparing pooled effect sizes across four class-size groups i
 - [Group learning yields a larger effect (SMD = 0.678) than independent learning (SMD = 0.584) in blended instruction, without significant between-group difference](group-learning-larger-effect-than-individual-in-blended-instruction.md) — related
 - [Blended instruction yields an above-moderate positive effect on student performance versus traditional teaching (SMD = 0.669)](blended-instruction-above-moderate-effect-smd-0669.md) — a broader claim this one bears on
 - [Embodied intervention groups with more than 50 participants show the best effect on learning performance](embodied-learning-sample-size-moderator.md) — related
+- [Class size and grade level moderate BL's advantage over OL, which fades in classes over 100 and is largest for K-12 students](class-size-grade-level-moderate-bl-vs-ol.md) — reports the opposite

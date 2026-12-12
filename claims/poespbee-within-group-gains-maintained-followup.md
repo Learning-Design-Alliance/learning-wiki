@@ -74,3 +74,4 @@ Repeated measures ANOVA on the experimental group's (n=34) BSTE scores across th
 - Within the experimental group, AAT, EIS and EAS scores rose significantly from pre-test to post-test — related
 - Project based learning has a positive effect on students' attitudes towards classification of organisms — related
 - [The program's effects were permanent: experimental-group scores continued to improve significantly between posttest and the three-week monitoring test](mcep-effects-permanent-monitoring-test.md) — related
+- [A service-learning project in Environmental Education yielded significant pretest–posttest differences on all attitude items and dimensions, with large effect sizes in Environment, Economy, and Education](sl-project-improves-asd-all-dimensions.md) — related

@@ -60,3 +60,4 @@ Moderator analysis of academic risk status in Meta-Analysis 1: "Academic risk st
 - [Achievement level does not appear to moderate the growth mindset–SRL association: positive associations hold for low, average, and high achievers with comparable magnitudes](achievement-level-does-not-moderate-mindset-srl.md) — related
 - [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related
 - [The growth mindset intervention did not significantly increase non-low achievers' GPA across schools](no-gpa-effect-non-low-achievers.md) — related
+- [Growth mindset relates positively to SRL strategy use regardless of achievement level](growth-mindset-srl-association-regardless-achievement-level.md) — related

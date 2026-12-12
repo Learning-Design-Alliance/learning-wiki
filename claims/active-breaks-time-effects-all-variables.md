@@ -53,3 +53,4 @@ The two-way mixed ANOVA on 60 management students showed significant pre/post im
 - In a 14-day randomized pilot, the 'Reverie' intervention group showed significantly lower post-intervention perceived stress than the non-intervention group after controlling for baseline (ANCOVA p=.016) — related
 - [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related
 - [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related
+- [No Time × Treatment interaction effect on resilience or perceived competence in flipped learning with versus without teacher feedback](no-time-treatment-interaction-fl-soft-skills.md) — related

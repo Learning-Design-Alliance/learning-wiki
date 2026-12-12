@@ -51,3 +51,4 @@ Thematic analysis (Braun & Clarke) using Tropes and NVivo on student interviews 
 - [Students attributed competencies in teamwork, time management, quick thinking, critical thinking, communication, and confidence to team-based gamified quizzing](student-reported-competencies-gamified-quizzing.md) — related
 - [Students most frequently named collaborative teamwork as the best aspect of escape room teaching, and suggested more briefing, smaller groups and more playing time](escape-room-teamwork-best-aspect.md) — related
 - [Open-ended reflections most often highlighted realism of the simulation (51.5%), the simulation patient's role (32.0%), and interprofessional collaboration (20.6%)](mcleims-open-ended-themes.md) — related
+- [Interviewed PBL students reported increased motivation and engagement and attributed improved teamwork and communication skills to the collaborative project-based approach](pbl-physics-interview-engagement-collaboration-themes.md) — related

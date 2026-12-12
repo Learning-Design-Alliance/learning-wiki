@@ -53,3 +53,4 @@ Three-condition between-subjects Prolific experiment (247 participants with two 
 - [Single-LLM writing assistance increased idea-level homogenization across writers, while a role-specialized duo of architecturally distinct LLMs preserved baseline diversity](role-specialized-duo-preserves-idea-diversity.md) — related
 - [Adding a second writing agent increased reported cognitive load, and writing confidence did not increase monotonically with support, with the Single condition reporting the lowest confidence](second-agent-increases-cognitive-load-writing.md) — related
 - [GenAI assistance after targeted instruction improves rubric-evaluated writing quality from A- to A](genai-instruction-writing-quality-gain.md) — related
+- [Guided LLM use produced significantly higher academic writing quality than both unguided LLM use and no-LLM control in a randomized undergraduate experiment](guided-llm-use-writing-quality-advantage.md) — related

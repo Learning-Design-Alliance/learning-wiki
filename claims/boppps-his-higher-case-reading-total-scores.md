@@ -88,3 +88,4 @@ Within-group cross-semester comparison from Table 5: image reading Cohen's d = 1
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [BOPPPS-plus-scenario-simulation teaching was associated with significantly higher summative assessment and total scores than traditional lecture-based instruction](boppps-simulation-higher-summative-total-scores.md) — related
 - [BOPPPS-based workshop training yielded higher written-exam total scores than traditional lecture-based training for community pharmacists](boppps-workshop-higher-written-exam-scores.md) — a narrower finding that bears on this claim
+- [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related

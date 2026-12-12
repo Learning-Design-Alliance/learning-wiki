@@ -68,3 +68,4 @@ Subgroup analysis of chronic exercise effects on working memory by age (Q = 18.0
 - [Exercise session time of 30 minutes or less yields a larger working memory effect than longer sessions in chronic exercise interventions](shorter-session-time-larger-working-memory-effect.md) — related
 - [Chronic exercise significantly improves working memory, inhibitory control, and cognitive flexibility in children and adolescents](chronic-exercise-improves-executive-function-children.md) — related
 - [Neither age nor acute-versus-chronic study design moderates the effect of resistance training on academic outcomes](age-and-design-do-not-moderate-resistance-training-effect.md) — related
+- [Age moderated intervention effects: younger children (7–9 years) gained more cognitive flexibility while older children (10–12 years) gained more working memory](age-moderation-ef-pa-effects.md) — related

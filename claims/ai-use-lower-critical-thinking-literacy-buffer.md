@@ -53,3 +53,4 @@ The article reports, citing Kulal (2025), that AI use is associated with lower c
 - [AI support can improve task performance while weakening users' metacognitive accuracy and leaving their own reasoning unimproved](ai-performance-metacognition-dissociation.md) — related
 - [Intensive LLM use in educational contexts may lead to an accumulation of cognitive debt that weakens critical thinking and epistemic ownership](llm-cognitive-debt-weakens-critical-thinking.md) — related
 - [In the SEM, GenAI dependence is positively associated with critical thinking (β = 0.492), human–AI collaboration quality (β = 0.538), and research creativity (β = 0.064), with satisfactory model fit](sem-genai-dependence-positive-paths-creativity.md) — reports the opposite
+- [The positive effect of creative thinking on critical thinking is stronger at higher levels of metacognitive thinking](gai-metacognition-simple-slopes.md) — related

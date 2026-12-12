@@ -13,7 +13,7 @@ generated:
 # STEP-VR
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 STEP-VR is a virtual-reality simulation station developed by ThreeDee GmbH for practicing and assessing management of complex medical-emergency scenarios.
@@ -25,9 +25,11 @@ STEP-VR is a virtual-reality simulation station developed by ThreeDee GmbH for p
 ### Claims
 - [A VR-based OSCE station can be integrated into an established curricular OSCE with 93% of students using the VR technology without issues](../claims/vrs-osce-integration-feasible.md) [+M]
 - [The VR-based OSCE station shows higher item discrimination and discrimination index than the matched physical station](../claims/vrs-higher-discrimination-than-phs.md) [+M]
+- [VR-based emergency training with automated feedback yielded significantly better 30-day knowledge retention than an equal-duration video seminar](../claims/vr-longterm-retention-advantage-emergency-training.md) [+M]
 
 ## Related Products and Programmes
 -
 
 ## Key Sources
 - Mühling T, Schreiner V, Appel M, Leutritz T, König S. (2025). Comparing Virtual Reality–Based and Traditional Physical Objective Structured Clinical Examination (OSCE) Stations for Clinical Competency Assessments: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/55066
+- Lindner Marco, Leutritz Tobias, Backhaus Joy, König Sarah, Mühling Tobias. (2025). Knowledge Gain and the Impact of Stress in a Fully Immersive Virtual Reality–Based Medical Emergencies Training With Automated Feedback: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/67412

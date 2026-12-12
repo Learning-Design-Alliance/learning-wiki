@@ -56,3 +56,4 @@ Full-perspective MSEM indirect effects (Table 2): specific indirect effects via 
 - [No significant direct effects exist between teachers' motivation to promote SRL and students' SRL motivation](no-direct-teacher-student-motivation-effects.md) — related
 - [Student-reported SRL promotion is not significantly associated with students' perceived cost of using strategies at class level, and only negligibly (r = −.04) at student level](srl-promotion-not-linked-to-student-cost.md) — related
 - [Including student-reported SRL promotion is critical for finding indirect teacher-to-student motivation links: teacher-report-only models show none, student-report-only models show significant indirect effects](student-reports-crucial-for-indirect-links.md) — reports the opposite
+- [Teachers' conservation values positively relate to their self-efficacy regardless of motivation type](conservation-values-teacher-self-efficacy.md) — related

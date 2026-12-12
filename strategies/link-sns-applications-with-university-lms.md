@@ -55,6 +55,7 @@ The article recommends integrating social networking site applications with inst
 - [Promote networks of learning spaces in which non-formal and informal learning complement formal institutions](networks-of-learning-spaces.md)
 - [Future SNA e-learning studies should examine two-mode networks and additional communication channels such as chat rooms, wikis, blogs and microblogs](sna-elearning-future-two-mode-networks-channels.md)
 - [Institutions should mine existing LMS login data to map social jet lag and guide schedule choices that minimize its negative impact on learning outcomes](lms-data-mining-chrono-counseling-strategy.md)
+- [Use closed Facebook groups as a low-cost, accessible venue for vlog-based peer feedback where an LMS is unaffordable](facebook-groups-low-cost-peer-feedback-speaking.md)
 
 ## Examples
 -

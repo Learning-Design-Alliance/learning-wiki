@@ -45,6 +45,7 @@ To promote Termbot usage the authors recommend two strategies: "Providing incent
 
 - [Phase-dependent use of extrinsic rewards and external support to start up and then protect the self-rewarding learning cycle](phase-dependent-extrinsic-rewards-knowledge-acquisition.md)
 - [Provide external supports and incentives (grades, learning communities, time-management modules) to drive engagement with self-study tools](factor-iii-external-supports-incentives-self-study-engagement.md)
+- [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
 
 ## Examples
 -

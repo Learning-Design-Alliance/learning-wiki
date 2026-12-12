@@ -67,3 +67,4 @@ MANCOVA on post-test engagement scores (pretest as covariate) among 121 undergra
 - [Technology affordances such as synchronous discussion, video assessment, and mobile or blog support enhance peer feedback outcomes](technology-affordances-enhance-peer-feedback-outcomes.md) — related
 - [Synchronous online learning produces a statistically significant small advantage over asynchronous online learning for cognitive outcomes (g = 0.37)](sol-beats-asynchronous-cognitive-outcomes.md) — related
 - [Non-random assignment studies show larger synchronous learning effects than random-assignment studies](student-equivalence-moderates-sol-effects.md) — related
+- [Mixed online interaction and mixed or group learning activities show the largest BL advantages over OL](interaction-activity-moderates-bl-vs-ol.md) — related

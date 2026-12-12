@@ -48,3 +48,4 @@ Cross-sectional correlational study of 401 Turkish middle school students using 
 ## Related Claims
 - [Computational thinking statistically mediates the association between psychological resilience and mathematics achievement](ct-mediation-resilience-math-achievement.md) — related
 - [Computational thinking statistically mediates the association between psychological resilience and science achievement with a significant direct association remaining](ct-partial-mediation-resilience-science-achievement.md) — related
+- [Psychological resilience is positively correlated with, and positively predicts, positive academic emotions in urban primary school students](resilience-positively-predicts-positive-academic-emotions.md) — related

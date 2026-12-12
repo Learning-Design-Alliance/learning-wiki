@@ -60,3 +60,4 @@ Non-randomized controlled trial in the Infection and Immunity module: 134 PA-PBL
 - [Medical students in a hybrid curriculum perceive no significant difference between PBL and traditional lectures in the amount of basic knowledge recalled](pbl-lectures-no-difference-recalled-basic-knowledge.md) — related
 - [Students who authored MCQs scored significantly higher on the exam's student-question-based MCQ test than a traditionally taught control group](mcq-authoring-higher-exam-mcq-score.md) — related
 - [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — related
+- [Students in the experimental hybrid-learning group demonstrated significantly better academic performance across all four subjects than control-group students](experimental-hybrid-group-higher-grades-four-subjects.md) — related

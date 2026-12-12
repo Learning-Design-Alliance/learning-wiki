@@ -54,3 +54,4 @@ One-way ANOVA in a randomized between-subjects experiment with 88 undergraduates
 - [Strategy guidance in using pause and scrollbar controls yields better immediate comprehension and higher performance efficiency than unguided learner control](strategy-guidance-beats-unguided-learner-control-immediate.md) — related
 - [Strategy guidance yields better delayed recall performance and higher delayed-recall efficiency than continuous presentation](strategy-guidance-beats-continuous-presentation-delayed.md) — related
 - [In a between-subject user study, IRead outperformed the baseline PDF reader system in 8 out of 14 measured dimensions, with 5 reaching statistical significance](iread-outperforms-baseline-8-of-14-dimensions.md) — related
+- [Guided LLM use produced significantly higher academic writing quality than both unguided LLM use and no-LLM control in a randomized undergraduate experiment](guided-llm-use-writing-quality-advantage.md) — related

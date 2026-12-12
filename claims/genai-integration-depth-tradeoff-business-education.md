@@ -59,3 +59,4 @@ Qualitative case study of 17 GenAI adoption cases at one UK Russell Group univer
 - [Persistent research gaps in AI-integrated business education concern curriculum coherence, educator readiness, and assessment validity](persistent-gaps-ai-business-education.md) — related
 - [Student-centered approaches yield enhanced teaching readiness, academic performance, engagement, and self-assessment abilities](student-centered-approach-multiple-advantages.md) — related
 - [GPT-2-based generation of narrative fragments integrated into learning paths showed excellent results in empirical research on learner engagement](gpt2-narrative-fragments-learning-path.md) — related
+- [Current SEL implementations are frequently fragmented into short weekly sessions or standalone modules separated from the academic curriculum](sel-implementations-fragmented-weekly-modules.md) — related

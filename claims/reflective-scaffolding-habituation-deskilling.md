@@ -57,3 +57,4 @@ Theoretical argument in Section 4, consistent with the paper's cited broader fin
 - [Inquiry-based learning has the potential to develop critical thinking, especially when supported by discussion, open-ended questioning and metacognitive reflection (attributed to cited research)](ibl-discussion-questioning-reflection-critical-thinking.md) — related
 - [Learners commonly become dependent on AI tools without developing their own metacognitive capabilities](ai-dependency-undermines-metacognition.md) — related
 - [Reflective journals show experimental-group students integrated AI routinely into study habits and used it as a metacognitive scaffold](reflective-journals-ai-routine-metacognitive-scaffold.md) — related
+- [Reflecting on how they used an AI tool promotes student metacognition, which deepens learning](ai-reflection-metacognition.md) — related

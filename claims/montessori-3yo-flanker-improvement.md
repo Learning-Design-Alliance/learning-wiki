@@ -48,3 +48,4 @@ One-group pre/post quasi-experiment in an urban public Montessori preschool; the
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — related
 - [Children's flanker-task accuracy improved over the summer and showed the expected congruency effect, regardless of intervention group](flanker-accuracy-time-and-congruency-effects.md) — related
 - [Brief pre-class exercise selectively enhanced mathematics-specific inhibitory control while domain-general interference control (Flanker) showed no reliable change, per Zhang et al. (2026)](brief-exercise-selective-math-inhibition-dissociation.md) — related
+- [Three years of public Montessori preschool cost an estimated $13,127 less per child than traditional programs, mainly due to higher child-to-adult ratios in PK3 and PK4](montessori-cost-13127-less-per-child.md) — related

@@ -60,3 +60,4 @@ T-test analysis of the HOTs performance test (75 points across analysis, evaluat
 - [No significant group differences on the higher-order (Task 3) assessment, with the control group showing the best performance](no-group-differences-task3-assessment.md) — reports the opposite
 - [Flipped learning did not significantly improve critical thinking, problem resolution, class time (primary), content interaction (primary), or evaluation-test ratings in physical education](flipped-pe-null-critical-thinking-ratings.md) — related
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — related
+- [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — reports the opposite

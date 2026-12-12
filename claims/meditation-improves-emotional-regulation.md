@@ -74,3 +74,4 @@ The review reports Schonert-Reichl and Lawlor's (2010) non-random experiment tri
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — a broader claim this one bears on
 - [Greater perceived stress is associated with greater emotion dysregulation in teachers](stress-correlates-emotion-dysregulation-teachers.md) — related
 - [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](mental-training-positive-effects-surgical-stress.md) — related
+- [Improved emotion regulation indirectly improved self-acceptance and environmental mastery, with no direct effects on well-being](cl-emowell-mediation-wellbeing-indirect.md) — related

@@ -39,7 +39,7 @@ sources:
 # Cognitive Load Management
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 111 claims (54 for, 54 mixed, 3 against) · 90 studies (43 causal, 18 review, 10 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 28 of 90 report an effect size · 102 claims rest on one study
+> **Evidence** · 112 claims (54 for, 55 mixed, 3 against) · 91 studies (44 causal, 18 review, 10 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 28 of 91 report an effect size · 103 claims rest on one study
 
 ## Conditional relationship
 
@@ -161,6 +161,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [With conceptual material, the isolated-interacting elements condition was superior only at phase 2 for novices (Experiment 3)](../claims/exp3-conceptual-material-phase2-superiority.md) [+W] — attached 2026-12-12 from E. Pollock et al. (2002), which proposed "Two-phase isolated-interacting elements instructional sequence for complex material"; tests this page's relationship.
 - [For more experienced learners the only significant difference between conditions was instruction time (Experiment 2)](../claims/exp2-no-performance-benefit-experienced-learners.md) [~W] — attached 2026-12-12 from E. Pollock et al. (2002), which proposed "Two-phase isolated-interacting elements instructional sequence for complex material"; tests this page's relationship.
 - [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](../claims/exp4-no-benefit-expert-learners.md) [~W] — attached 2026-12-12 from E. Pollock et al. (2002), which proposed "Two-phase isolated-interacting elements instructional sequence for complex material"; tests this page's relationship.
+- [VR game-based learning imposed lower perceived cognitive load than the Web platform on both mental effort and mental load](../claims/vr-dgbl-lower-cognitive-load-than-web.md) [~W] — attached 2026-12-12 from Chuang T-Y et al. (2025), which proposed "Provide clear task structure and easy-to-follow guidance cues to keep cognitive load manageable in immersive VR learning".
 
 ## Objective and learner-valued goal
 

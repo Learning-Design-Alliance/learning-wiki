@@ -58,3 +58,4 @@ Supplementary normalized gain (N-Gain) analysis, computed with Hake's formula an
 - [Children aged 3-6 in a seven-session educational robotics program showed significantly greater computational-thinking gains than a non-equivalent, non-randomised control group](robotics-program-greater-ct-gains-early-childhood.md) — related
 - [Both traditional and blended ALS training produced high normalized learning gain (Hake Index g > 0.7) of similar magnitude](als-hake-index-high-gain-both-groups.md) — related
 - [In a controlled classroom study, StuEDM significantly improves posttest performance and normalized learning gain over an Expert baseline and pretest-adjusted posttest score over StuCQL, while overriding students' decisions less than half as often](stuedm-classroom-outperforms-expert-and-stucql.md) — related
+- [AI-supported PBL students scored significantly higher on academic achievement than traditional PBL students](ai-supported-pbl-achievement-effect.md) — related

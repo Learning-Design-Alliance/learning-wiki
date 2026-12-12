@@ -51,3 +51,4 @@ Faculty survey (November 2023, recruited via APS listserv and Slack) on genAI us
 - [First-year MA translation students adopt a cautious, pragmatic approach to GenAI, combining NMT for drafting with LLMs for support tasks](ma-students-cautious-pragmatic-genai-use.md) — related
 - [Four distinct GenAI chatbot adoption personas emerge: Cautious Achievers, Skeptical Utilitarians, Disengaged Doubters, and Engaged Enthusiasts](four-genai-adoption-personas.md) — related
 - [Mathematics teachers critique ChatGPT-generated generative learning lessons for poor fit to students, boredom, preparation time, missing student-facing materials, mathematical flaws, and required materials](teachers-critique-chatgpt-lesson-output.md) — related
+- [Educators report using AI in teaching most for creating teaching materials and administrative tasks and least for detecting cheating and generating feedback.](faculty-ai-teaching-use-materials-admin.md) — related

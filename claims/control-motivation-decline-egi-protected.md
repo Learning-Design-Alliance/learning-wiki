@@ -51,3 +51,4 @@ Repeated-measures ANOVA of the EGI–CG comparison in the phase 2 quasi-experime
 - [At feature level, goal-oriented motivation was the only feature with significant EGI pre-post improvement, and initiative showed the best pre-post improvement in both groups](sl-sec-feature-level-gains-goal-motivation-initiative.md) — related
 - [The gamified group's motivation increased significantly from pretest to post-test while the control group's did not](amonglish-motivation-significant-increase-experimental.md) — related
 - [Intervention-group engagement did not change significantly, which the authors interpret as a protective effect on motivation](engagement-maintained-intervention-group-ert.md) — possibly the same claim (merge candidate)
+- [Traditional laboratory practices produced no statistically significant pretest–posttest change in motivation or self-efficacy](traditional-labs-no-motivation-self-efficacy-change.md) — related

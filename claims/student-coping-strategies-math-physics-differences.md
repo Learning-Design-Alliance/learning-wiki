@@ -47,3 +47,4 @@ Survey question 12 response counts as printed: 6 use online resources, 5 try to 
 ## Related Claims
 - [Students cited the Dirac delta function and Fourier analysis as topics they never saw presented in math classes and had difficulties with as presented in physics, while dual exposure to 3D vector calculus and differential equations improved understanding](delta-function-fourier-not-in-math-classes.md) — related
 - [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
+- [Students reported coping strategies including self-calming, asking for help, and perseverance, and the authors report game-taught techniques were applied in real life](brain-agents-coping-strategies-real-life.md) — related

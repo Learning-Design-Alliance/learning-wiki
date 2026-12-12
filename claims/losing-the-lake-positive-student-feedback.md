@@ -76,3 +76,5 @@ Post-intervention feedback survey administered only to the experimental group (n
 - [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](gamified-activity-fun-peer-interactive-feedback.md) — related
 - [Students experienced the serious game as fun, interesting, and educational](students-experienced-health-claims-game-as-educational-and-fun.md) — related
 - [Qualitative analysis found students attributed increased motivation, interest and teaching self-confidence to the gamified course](qualitative-gamification-motivation-confidence.md) — related
+- [Participants rated emoWELL positively, most often selecting 4 of 5, and most frequently praised its psychoeducational content](cl-emowell-positive-user-feedback.md) — related
+- [In the experimental group, interest rose significantly in learning methodology, active participation, and general attitude, but not in content interest or course relevance](interest-dimensions-methodology-participation-attitude-significant.md) — related

@@ -50,3 +50,4 @@ Quasi-experimental pre/post comparison of gains on the six-item interest subcons
 - Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
 - [Digital tool use in secondary mathematics and science classes has a medium positive effect on student learning outcomes (g = 0.65)](digital-tools-secondary-math-science-positive-effect.md) — related
 - [The 5E instructional model was followed by a statistically significant improvement in meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](wilcoxon-p008-5e-meaningful-learning-pasco.md) — related
+- [Inquiry-based teaching strengthened students' professional ambitions in science and technology (medium-to-strong effect)](ibse-increased-professional-ambitions-stem.md) — related

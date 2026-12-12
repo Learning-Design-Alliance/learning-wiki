@@ -57,3 +57,4 @@ Hierarchical generalized linear modeling of DFW outcomes for 2312 students in 41
 - [If all ten introductory courses used LAs, an estimated 304±31 student grades per year would move above the WFD level relative to no courses using LAs](la-all-courses-304-students-above-wfd-yearly.md) — related
 - [Instructor experience teaching with LAs is associated with higher student learning gains, and LA support remediates declining gains among faculty without LAs](instructor-la-experience-higher-student-gains.md) — related
 - [LA support is associated with lower DFW rates in introductory STEM gateway courses, with some of the largest changes among students of color](la-support-lower-dfw-gateway-stem-courses.md) — related
+- [Reported impacts of specifications grading on DFW rates are mixed across implementations](specs-grading-dfw-impacts-mixed.md) — related

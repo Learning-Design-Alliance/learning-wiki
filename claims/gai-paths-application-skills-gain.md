@@ -48,3 +48,4 @@ The same 12-week two-group experiment reports the Application Skills Test outcom
 - [GAI-driven personalized teaching paths raise basic animation knowledge test scores relative to traditional uniform teaching](gai-paths-basic-knowledge-test-gain.md) — related
 - [GAI-driven personalized learning paths accelerate learning progress and raise learning satisfaction relative to traditional teaching](gai-paths-progress-satisfaction-gain.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — a broader claim this one bears on
+- [A BPNN-based industry–education integration model raised practical ability relative to traditional teaching in applied-university students](bpnn-integration-practical-ability-gain.md) — related

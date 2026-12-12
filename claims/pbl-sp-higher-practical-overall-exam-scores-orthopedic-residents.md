@@ -53,3 +53,4 @@ Randomized controlled trial of 59 TCM orthopedic residents (control n = 29, stud
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — related
 - [Students in the PBL-SP group perceive the standardized patient as more helpful for learning than LBL-SP students](pbl-sp-students-perceive-sp-more-helpful.md) — related
 - [PBL-SP does not significantly change written exam performance relative to LBL-SP](pbl-sp-written-exam-no-significant-difference.md) — related
+- [Both experimental groups outperformed the lecture-only control group in overall scores combining theoretical and clinical skills assessments](combined-mode-overall-score-superiority.md) — related

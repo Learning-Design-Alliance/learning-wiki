@@ -62,3 +62,4 @@ Post-workshop evaluation surveys from the phase-2 scale-up facilitator training 
 - [Post-event evaluations show high satisfaction, with all survey ratings well over 4 out of 5 across the four rotating workshops](wac-evaluations-over-4-of-5.md) — related
 - [Participants rated the MEJC sessions positively, from good to excellent, across eight assessed aspects](mejc-high-satisfaction-ratings.md) — related
 - [Participants rated the virtual workshop series positively, with more than 90% rating organization, presentation and discussion quality, and relevance as Excellent/Good](virtual-rws-positive-participant-feedback.md) — related
+- [Mentors perceived a moderate impact of the training program across thematic areas and overall](mentors-perceived-moderate-training-impact.md) — related

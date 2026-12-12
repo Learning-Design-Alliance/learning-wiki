@@ -48,3 +48,4 @@ Bivariate Pearson correlation analysis of the experimental group (n = 173); Tabl
 - [Emotion regulation is positively associated with academic motivation among university students](emotion-regulation-positively-associated-academic-motivation.md) — related
 - [External regulation for interpersonal relationships correlates negatively with behavioral and emotional engagement in collaborative learning](external-regulation-negative-correlation-engagement.md) — related
 - [MOOC integration in OT education improved cognitive and affective empathy (d = 0.86) and academic performance versus control](mooc-ot-empathy-academic-performance-gains.md) — related
+- [Perceived mental health and academic engagement showed the strongest bivariate correlation among the study's continuous variables](wellbeing-engagement-correlation-llm-study.md) — related

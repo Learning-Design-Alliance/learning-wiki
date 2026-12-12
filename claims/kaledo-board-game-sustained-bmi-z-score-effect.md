@@ -55,3 +55,4 @@ Cluster-RCT by Viggiano et al. including more than 3000 students aged 9-19 years
 - [A cluster-randomized controlled trial is being conducted to evaluate whether a three-month experiential learning intervention improves nutrition literacy among school-aged children in grades 3–4 compared with standard nutrition education.](cluster-rct-experiential-learning-nutrition-literacy-protocol.md) — related
 - [No between-group behavioral changes occurred, while physical activity decreased and dietary behavior improved over time in both groups](kop-no-behavioral-group-changes.md) — reports the opposite
 - [A 6-week nutrition board game intervention significantly increased grade-7 students' total nutrition knowledge scores](board-game-increased-nutrition-knowledge.md) — related
+- [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related

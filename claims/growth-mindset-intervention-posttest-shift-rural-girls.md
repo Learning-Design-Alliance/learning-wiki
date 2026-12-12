@@ -58,3 +58,4 @@ Randomized controlled trial with 222 10th-grade girls from four rural low-income
 - [Growth mindsets were not associated with school belonging, contrary to predictions](growth-mindsets-no-belonging-effect.md) — related
 - [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](mindset-indirect-effect-grades.md) — related
 - [A short online growth mindset intervention improved ninth-grade core-course GPAs among lower-achieving students in a nationally representative US sample](growth-mindset-raises-lower-achiever-gpas-national-experiment.md) — related
+- [A growth mindset reading–writing intervention significantly enhances growth mindset beliefs in primary school children aged 10–12.](growth-mindset-reading-writing-raises-mindset-beliefs-primary.md) — related

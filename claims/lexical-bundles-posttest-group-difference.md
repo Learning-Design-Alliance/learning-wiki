@@ -50,3 +50,4 @@ Independent-samples t-test comparing posttest means of the 45-student experiment
 ## Related Claims
 - [The fluency gain's cause is unresolved: it may reflect lexical bundles instruction or simply more paragraph writing practice](lexical-bundles-gain-confound-writing-practice.md) — related
 - [Lexical bundles instruction significantly improved Iranian EFL learners' paragraph writing production fluency from pretest to posttest](lexical-bundles-instruction-improved-writing-fluency-pre-post.md) — related
+- [AI-generated corpus instruction improved EFL learners' lexical bundle learning more than traditional textbook instruction over 14 sessions](aidc-improved-lexical-bundle-learning.md) — related

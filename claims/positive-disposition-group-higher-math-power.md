@@ -46,3 +46,4 @@ Post-test comparison of two purposively selected groups of 30 students each afte
 
 ## Related Claims
 - [The dispositional indicators with the largest score differences between positive- and negative-disposition groups were connections, attitude, self-concept, and effort/persistence](disposition-indicator-differences-connections-attitude-self-concept-effort.md) — related
+- [Students with high mathematical disposition scored higher on mathematical communication than students with low disposition](high-disposition-higher-communication.md) — related

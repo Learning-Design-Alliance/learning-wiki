@@ -47,3 +47,4 @@ Repeated-measures model comparing group evolution from pretest to posttest. The 
 ## Related Claims
 - [The programme produced no significant experimental-group changes in the academic, emotional, or physical self-concept dimensions](programme-no-academic-emotional-physical-selfconcept-change.md) — related
 - [A six-session tutor-delivered socio-emotional programme significantly improved the family and social dimensions of adolescent self-concept](socioemotional-programme-family-social-selfconcept-gains.md) — related
+- [Gamified physical activity improved self-concept across physical, social, family, intellectual, personal, and sense-of-control dimensions in primary students](gamification-improves-self-concept-dimensions.md) — related

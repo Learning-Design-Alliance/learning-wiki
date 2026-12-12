@@ -51,3 +51,4 @@ Correlational fixed effect (age) in the mixed-effects models of the 56-participa
 - [Older age is associated with higher probability of adequate academic performance among medical students in Lima](older-age-higher-adequate-performance-medical-students.md) — related
 - [Age negatively predicts expression of alternative conceptions and older students show less fragmented knowledge, but sex has almost no influence](age-fosters-knowledge-integration-sex-no-influence.md) — related
 - [Mathematics self-concept was negatively and significantly associated with student age at each time point](math-self-concept-negatively-associated-with-age.md) — related
+- [Descriptive subgroup trends in CENVE score reductions: the youngest age group and participants with significant grandparent relationships showed larger mean decreases](subgroup-trends-cenve-reduction-descriptive.md) — related

@@ -49,3 +49,4 @@ Descriptive comparison of pre-test and post-test results summarized in Table 2. 
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
 - [Students reported positive attitudes toward QMP-based automated formative evaluations](qmp-student-satisfaction-positive-attitudes.md) — related
 - [The control group started with lower Forces content knowledge than the intervention group before the unit, motivating pre-test-adjusted analyses](pretest-dck-difference-between-conditions.md) — related
+- [No significant intergroup difference in post-test scores between the experimental and control groups](no-intergroup-difference-post-test.md) — related

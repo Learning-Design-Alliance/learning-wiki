@@ -53,3 +53,4 @@ Behavioral and neurophysiological analysis of the Socratic condition during the 
 - [Treatment dyads exchanged more words per message and spent more time on chat than control dyads](clair-dyads-higher-chat-activity.md) — related
 - [Voluntary use of StudentResearcher was retained well as the exam approached, with weekly badge counts dropping only 30% from week one to the last week](studentresearcher-badge-retention-high.md) — related
 - [Learners interacted with the in-video AI tutor via chat messages and responses to proactive questions](ai-tutor-chat-interaction-volume-pilot.md) — related
+- [More time spent with the Socratic chatbot correlates with greater quiz accuracy improvement, while character-count engagement shows no correlation](socratic-time-on-passage-correlates-accuracy-gain.md) — related

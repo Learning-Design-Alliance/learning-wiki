@@ -69,3 +69,4 @@ Same SEM testing indirect pathways through attitudes to behaviors; higher school
 - [Mastery orientation relates to classroom behavioral self-regulation only indirectly via executive functions, while trait beliefs relate mainly directly](sem-differential-paths-mindsets-cbsr.md) — related
 - [Social support partially mediates the relationship between empathy and prosocial behavior](social-support-partial-mediator-empathy-prosocial.md) — related
 - [The belonging intervention reduces absences and behavioral referrals among transitioning sixth graders](belonging-reappraisal-reduces-absences-referrals.md) — related
+- [Improved emotion regulation indirectly improved self-acceptance and environmental mastery, with no direct effects on well-being](cl-emowell-mediation-wellbeing-indirect.md) — related

@@ -53,3 +53,4 @@ Supplementary ML-SEM reported in footnote 3, adding Grade 7 perceived teacher en
 - [Perceived teacher enthusiasm is positively associated with student enjoyment at the within-class (individual student) level, beyond prior enjoyment](enthusiasm-within-class-student-enjoyment.md) — related
 - [Student-perceived teacher enthusiasm mediates the relationship between teacher enjoyment and student enjoyment](teacher-enthusiasm-mediation-enjoyment.md) — related
 - [Teacher enjoyment and student enjoyment in mathematics classrooms are positively related even after controlling for students' prior-year enjoyment](teacher-enjoyment-student-enjoyment-positive-link.md) — related
+- [Value congruence has a significant positive direct effect on teachers' work engagement, mediated by teacher enthusiasm](value-congruence-work-engagement-enthusiasm.md) — related

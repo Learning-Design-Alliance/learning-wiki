@@ -61,3 +61,4 @@ T2 structural mediation model (N = 216) testing H5–H7; the article reports DE 
 - [Math self-efficacy positively predicted behavioral, cognitive, emotional, and social engagement in math](math-self-efficacy-predicts-all-engagement-dimensions.md) — related
 - [Daily automated feedback did not affect intrinsic motivation, effort, or procrastination in daily process data](daily-feedback-no-effect-motivation-effort-procrastination.md) — related
 - [Reflective goal-setting produced no significant growth in self-regulated learning, grit, resilience, engagement, or well-being, and did not mediate the performance effects](no-mediation-srl-grit-resilience-engagement.md) — related
+- [Psychological resilience is positively correlated with, and positively predicts, positive academic emotions in urban primary school students](resilience-positively-predicts-positive-academic-emotions.md) — related

@@ -52,3 +52,4 @@ Theoretical essay's treatment of macrosystem conditions, citing prior literature
 - [Educational social media use carries challenges: cognitive overload, misinformation, distraction, blurred privacy boundaries, and self-esteem effects](social-media-educational-challenges-overload-misinformation-privacy.md) — a broader claim this one bears on
 - [Anti-cheating interventions can cause distraction and evoke negative emotions during online test-taking](interventions-cause-distraction-negative-emotions.md) — related
 - Lack of autonomous learning habits hinders success in fully online writing instruction — related
+- [Online social achievement goals relate to college students' social media interference, with demonstration-approach goals directly linked to severe interference and social development goals buffering against mild interference](online-social-goals-social-media-interference.md) — related

@@ -69,3 +69,4 @@ Simple-slopes analysis of the significant slope × K passage comprehension inter
 - [Higher kindergarten negative expressivity and steeper negative expressivity trajectories each inversely predicted first-grade observed school engagement](negative-expressivity-predicts-engagement.md) — related
 - [Kindergarten level, but not trajectory, of negative expressivity predicted lower teacher-reported academic skills in first grade](negative-expressivity-level-predicts-academic-skills.md) — related
 - [Children's observed negative emotional expressivity in the classroom declined on average from kindergarten to first grade, with significant individual differences in trajectories](negative-expressivity-decline-k-to-g1.md) — related
+- [SEE Learning showed no statistically significant effects on emotional expression (tolerating uncomfortable feelings) or negative orientation to self](see-learning-null-emotional-expression-negative-self-orientation.md) — related

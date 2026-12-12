@@ -52,3 +52,4 @@ Quasi-experiment with 84 students pseudo-randomly assigned to four sections; 61 
 - [The omnibus multivariate test showed an overall treatment effect across eight reading outcomes (Wilks's λ = 0.58)](manova-omnibus-treatment-effect-reading-outcomes.md) — related
 - [Multivariate tests showed a statistically significant effect of instructional method on the combined FCI and CLASS outcomes for Group One, Group Two, and Overall](pbl-manova-omnibus-instructional-method-effect.md) — related
 - [Instruction type had an omnibus multivariate main effect on knowledge outcomes, favouring conceptual over combined instruction](instruction-type-main-effect-retention-math-equivalence.md) — related
+- [MANOVA confirmed PBL had a significant positive impact across multiple learning outcomes, with moderate effect sizes observed](pbl-physics-manova-significant-across-outcomes.md) — related

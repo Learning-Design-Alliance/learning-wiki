@@ -49,3 +49,4 @@ Design description of the polarization device (Section IV.A): the authors state 
 - [Playful study design fosters engagement, flow, and goal attainment, with strongest effects for students high in proactive personality](playful-study-design-engagement.md) — a broader claim this one bears on
 - [First-time builders completed the v4.1 build in a mean of 39.1 minutes with SUS 74.6 (Good), but showed higher assembly Mental Demand than developers and tactile fragility concerns around snap-fit components](first-time-builder-v41-validation.md) — related
 - [During training sessions, experimental-group students were more focused and autonomous while control-group students were more dispersed and often did not complete transfer tasks](4cid-session-engagement-and-task-completion-observations.md) — related
+- [The 3D parts kit proved durable in use, with no parts damaged over 20 hours of student use, keeping its cost unchanged](3d-kit-durability-20-hours-no-damage.md) — related

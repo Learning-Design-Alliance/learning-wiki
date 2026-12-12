@@ -58,6 +58,8 @@ The review identifies several game elements used across studies: "points, badges
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 - [Use immersive novellas and embedding in existing student tracking systems to raise engagement with serious game interventions](novellas-and-tracking-system-embedding-for-game-engagement.md)
 - [Extend gamified POCUS training research using digital game elements and broader populations and assessment](future-digital-gamified-pocus-populations.md)
+- [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
+- [Deliver writing interventions in digital game-based formats to raise engagement and track real-time progress](digital-game-based-writing-app-format.md)
 
 ## Examples
 -
