@@ -50,3 +50,4 @@ Pearson correlations between SESAW and course grades in the same nursing cohort.
 - [Writing self-efficacy is negatively correlated with both state and trait anxiety, but anxiety does not change over a discipline-specific writing course](wse-negatively-correlated-anxiety-stable.md) — related
 - [Online and classroom delivery of discipline-specific writing instruction show no differences on most outcomes, with mixed final-grade results across online sections](online-classroom-writing-instruction-comparable.md) — related
 - [No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — related
+- [At-risk writers reported lower writing self-efficacy than developing writers, stable over time and unaffected by feedback type](at-risk-writers-lower-stable-self-efficacy.md) — related

@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 319 claims (219 show a difference, 68 mixed, 32 no difference) · 204 studies (74 associational, 67 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 3 quant-synthesis), `q1`–`q4` · 48 of 204 report an effect size · 315 claims rest on one study
+> **Evidence** · 320 claims (219 show a difference, 69 mixed, 32 no difference) · 205 studies (74 associational, 68 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 3 quant-synthesis), `q1`–`q4` · 49 of 205 report an effect size · 316 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -364,6 +364,7 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [The PERMA-based positive education intervention produced a significant multivariate difference across learning-related boredom, class-related boredom, and intrinsic motivation combined](../claims/perma-pe-intervention-omnibus-manova-effect.md) [+M] — measured as an outcome of the instruction studied
 - [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](../claims/tgfu-se-better-sport-enjoyment-tgfu.md) [+M] — measured as an outcome of the instruction studied
 - [CBGC significantly improved positive academic emotions and reduced negative academic emotions in the experimental group, while the control group showed no significant changes](../claims/cbgc-improves-academic-emotions-experimental.md) [+M] — measured as an outcome of the instruction studied
+- [At-risk writers reported lower writing enjoyment; enjoyment stayed stable for them but declined significantly for developing writers](../claims/enjoyment-lower-at-risk-declining-developing.md) [~M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 
