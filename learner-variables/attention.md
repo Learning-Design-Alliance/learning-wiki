@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 279 claims (176 show a difference, 62 mixed, 41 no difference) · 206 studies (83 causal, 44 associational, 35 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 46 of 206 report an effect size · 268 claims rest on one study
+> **Evidence** · 281 claims (178 show a difference, 62 mixed, 41 no difference) · 208 studies (85 causal, 44 associational, 35 review, 17 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 48 of 208 report an effect size · 270 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -326,6 +326,8 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Static and dynamic text displays support sustained attention better than mixed text in mobile reading](../claims/static-dynamic-displays-beat-mixed-sustained-attention.md) [+M] — measured as an outcome of the instruction studied
 - [An 8-week blended app-based intervention improved refocusing of attention in competitive tennis players relative to a control group](../claims/perform-up-increased-refocusing.md) [+M] — measured as an outcome of the instruction studied
 - [Post-test BASC scores of the experimental group were significantly more positive than the control group's in the attention, emotion, and self-control sub-dimensions](../claims/basc-subdimension-posttest-group-differences.md) [+M] — measured as an outcome of the instruction studied
+- [Chess instruction significantly improved young children's attention compared with no-instruction controls (Cohen's d = 0.85)](../claims/chess-teaching-improves-attention-young-children.md) [+M] — measured as an outcome of the instruction studied
+- [FMS, attention, and social emotional skills show selective positive partial correlations after the intervention](../claims/fms-attention-social-emotional-correlations.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

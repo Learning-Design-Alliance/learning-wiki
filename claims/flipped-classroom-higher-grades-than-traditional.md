@@ -92,3 +92,4 @@ Quasi-experimental non-equivalent groups comparison of grades in the course "Did
 - [A flipped cohort with repeated review outperformed a lecture cohort without review in retrospective comparison](flipped-cohort-review-outperformed-lecture-cohort.md) — a narrower finding that bears on this claim
 - [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related
 - [Integrating a \"W + flipped classroom\" design with a \"B + BOPPPS\" model raised course scores, final-exam pass rate, and online learning engagement in Biological Separation Engineering](wfc-boppps-integration-improved-academic-performance.md) — related
+- [Online feedback practice yielded higher average final exam scores than face-to-face practice in engineering laboratory courses](online-feedback-practice-higher-final-scores.md) — related

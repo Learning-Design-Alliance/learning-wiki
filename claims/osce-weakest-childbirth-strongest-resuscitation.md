@@ -52,3 +52,4 @@ Cross-sectional OSCE assessment of 97 pre-hospital emergency personnel across fo
 - [Pre-hospital emergency personnel demonstrate moderate knowledge of obstetric emergencies with a mean score of 46.6%](p-hep-moderate-knowledge-obstetric-emergencies.md) — related
 - [Student performance varies by topic, with weakest knowledge on anticoagulants and weakest prescribing skills for pulmonary drugs](prescribing-scores-vary-by-drug-topic.md) — related
 - [Competence was lowest in hands-on clinical procedures, and large proportions of students had never performed key procedures](lowest-competence-in-hands-on-clinical-procedures.md) — related
+- [Emergency documentation was the weakest-performing OSCE station, with the lowest average score and the widest score variability](emergency-documentation-weakest-osce-station.md) — related

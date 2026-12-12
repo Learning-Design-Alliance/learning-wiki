@@ -71,3 +71,4 @@ Pretest/post-test control-group quasi-experiment with 35 experimental and 35 con
 - [Posttest academic achievement differed significantly among real laboratory, virtual laboratory, and lecture-only instructional groups](vlabs-posttest-group-differences.md) — related
 - [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related
 - [Year 6 students taught with the M-PBL method achieved significantly higher post-test academic performance in mathematical problem-solving than students taught conventionally](mpbl-higher-problem-solving-performance-year6.md) — related
+- [Simulation-based concept development activities produced significantly higher chemical kinetics post-activity scores than instructor-centered lecture, with a large effect (Cohen's f = 0.570)](sim-recitation-kinetics-post-activity-large-effect.md) — related

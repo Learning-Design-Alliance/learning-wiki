@@ -62,3 +62,4 @@ Exploratory mediation model (jAMM) with direct effects of group, GCL and prior k
 - [LLM-supported socio-scientific inquiry lowered cognitive load but produced lower-quality reasoning and argumentation than conventional search](llm-inquiry-lower-load-lower-reasoning.md) — a broader claim this one bears on
 - [Lower cognitive load mediates the effect of tool type on conceptual understanding, supporting annotation-based conceptual learning only under low load](cognitive-load-mediates-conceptual-understanding.md) — related
 - [In the SRL condition, germane cognitive load fully mediated the relationship between control and active learning and low-level knowledge](germane-load-mediation-control-active-learning-knowledge.md) — related
+- [Needs matching, reduced cognitive load, and learning focus mediate the effect of ChatGPT-supported personalized learning on outcomes](chatgpt-pal-three-mechanisms-mediation.md) — related

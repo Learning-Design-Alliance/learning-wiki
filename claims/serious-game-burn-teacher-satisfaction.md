@@ -47,3 +47,4 @@ In the randomized trial, teacher satisfaction was rated on the Mini-CEX form's b
 ## Related Claims
 - [Student satisfaction was significantly higher in the serious game group than in the control group (MD 2.02, η² = 0.391)](serious-game-burn-student-satisfaction.md) — related
 - [Adding a serious game to standard burn training produces a large improvement in Mini-CEX total clinical competence scores relative to standard training alone](serious-game-burn-mini-cex-total-score.md) — related
+- [The serious game significantly outperformed the documentary in enhancing learning motivation](serious-game-higher-motivation-than-documentary.md) — related

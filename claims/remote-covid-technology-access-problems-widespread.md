@@ -180,3 +180,4 @@ Structured-response survey item on hardware/software problem frequency; ten perc
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
 - [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related
 - [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — related
+- [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — related

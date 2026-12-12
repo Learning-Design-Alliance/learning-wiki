@@ -72,6 +72,7 @@ The article's concluding recommendation is that one-time training is insufficien
 - [Professional development programs focused on digital collaboration and assessment methodologies](pd-programs-digital-collaboration-and-assessment.md)
 - [Build equitable IVE capacity through faculty training, ambassador roles, institutional incentives, and inclusive technologies](ive-faculty-training-ambassador-inclusive-tech-strategy.md)
 - [Include game-based learning modules in PE teacher training programs, supported by shared practice and action research](gbl-pe-teacher-training-strategy.md)
+- [Integrate innovative digital methodological strategies with institutional professional development and technological resources](institutional-support-digital-tools-science-teaching.md)
 
 ## Examples
 -

@@ -18,7 +18,7 @@ sources:
 # Adaptive Difficulty
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (13 for, 6 mixed, 1 against) · 18 studies (6 causal, 4 design, 3 quant-synthesis, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 5 of 18 report an effect size · 19 claims rest on one study
+> **Evidence** · 21 claims (13 for, 7 mixed, 1 against) · 19 studies (7 causal, 4 design, 3 quant-synthesis, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 5 of 19 report an effect size · 20 claims rest on one study
 
 ## Description
 Adaptive difficulty adjusts task challenge in response to learner performance so work remains demanding enough to promote growth without becoming discouraging or trivial.
@@ -72,6 +72,7 @@ Adaptive difficulty adjusts task challenge in response to learner performance so
 - [Learners with low L2 proficiency (under 700 TOEIC) answer comprehension quizzes more correctly with the adaptive playback speed system than without it](../claims/system-improves-comprehension-low-proficiency.md) [+M] — attached 2026-11-21 from Laugh at Your Own Pace: Basic Performance Evaluation of Language Learning Assistance by Ad, which proposed "Adaptive playback speed system that adjusts video speed by 0.1x steps based on laughter detection in punchline scenes"; tests this page's relationship.
 - [An instance-level adaptive curriculum that promotes problems upon reaching 50% accuracy improves sample efficiency and prevents performance plateaus](../claims/instance-level-curriculum-sample-efficiency.md) [+W] — attached 2026-11-23 from Justin Chih-Yao Chen et al. (2026), which proposed "Cog-DRIFT framework for adaptive reformulation-based curriculum RL"; tests this page's relationship.
 - [The adaptive-difficulty steering game induced a high and stable mean level of Flow across all sessions](../claims/adaptive-steering-game-induces-stable-flow.md) [+W] — attached 2026-12-02 from Cowley BU et al. (2019), which proposed "CogCarSim: an open-source adaptive-difficulty high-speed steering game for Flow research".
+- [Adolescent tennis players who supplemented regular training with an adaptive VR cognitive training program showed significantly greater Universal Tennis Rating improvement than a training-as-usual control group](../claims/vr-cognitive-training-greater-utr-improvement-ancova.md) [~W] — attached 2026-12-12 from Mavragani Amaryllis et al. (2025), which proposed "Mastermind Cognitive Training program: adaptive VR and tablet cognitive training targeting cognitive control".
 
 ## The evidence by question
 

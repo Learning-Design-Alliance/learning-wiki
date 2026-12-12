@@ -72,3 +72,4 @@ Post-hoc power analysis (G*Power) for the L2 ANCOVA reported a large observed ef
 - [Eduball PE produces greater progress in total locomotor skills (galloping, hopping) than traditional PE, with only a trend for object control skills](eduball-improves-locomotor-skills-vs-control.md) — related
 - [The Eduball and control classes showed no significant baseline differences in graphomotor skills](no-baseline-graphomotor-differences-eduball-study.md) — related
 - [Within all Eduball groups, cognitive-skill effect sizes over the year were huge or very large and locomotor effect sizes very large or large](eduball-within-group-effect-sizes-large.md) — related
+- [Two weekly Eduball PE sessions improved eye-hand coordination (Piórkowski apparatus) relative to one weekly session and to traditional PE](eduball-pe-piorkowski-coordination-eg2-advantage.md) — related

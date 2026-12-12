@@ -49,3 +49,4 @@ Two-stage least squares analysis of the full Philadelphia panel with distance fr
 - [The attendance-GPA relationship is more strongly correlated with GPA for middle school students than elementary students](attendance-gpa-stronger-middle-school.md) — related
 - [Among students who stayed at the same residence while matriculating from elementary to middle school, the positive attendance-GPA effect remains positive and significant under IV](attendance-gpa-robust-same-residence-subsample.md) — a narrower finding that bears on this claim
 - [Adding a lagged GPA value-added term keeps the attendance effect positive and significant but reduces its magnitude](value-added-lag-reduces-attendance-coefficient.md) — related
+- [IV estimates of earlier achievement on later school belonging are only slightly larger than OLS and small in magnitude](achievement-to-belonging-iv-slightly-larger-than-ols.md) — related

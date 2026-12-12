@@ -59,3 +59,4 @@ Randomized clinical trial of Preschool PATHS in Head Start: "Twenty classrooms i
 - [Head Start has potentially positive effects on general reading achievement for 3- and 4-year-old children, based on parent-rated emergent literacy](head-start-potentially-positive-reading-achievement.md) — related
 - [Positive preschool interpersonal relationships predict gains in emotion knowledge over the prekindergarten year](preschool-relationships-predict-emotion-knowledge-gains.md) — related
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](paths-primary-effect-teacher-rated-secchi.md) — related
+- [A structured picture-book intervention produced significantly greater gains in emotion-regulation ability than passive exposure in 4–5-year-old preschoolers](picture-book-intervention-ability-gain-advantage.md) — related

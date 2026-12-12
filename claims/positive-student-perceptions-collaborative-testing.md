@@ -47,3 +47,4 @@ End-of-term online Likert survey (Table 1), completed by "The majority of studen
 ## Related Claims
 - [Mean Likert ratings across engagement, collaboration, conceptual understanding, and satisfaction criteria were approximately 4.00 on the 5-point scale](mhw-tbl-mean-likert-4.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related
+- [Experimental-group students reported improved efficiency, reduced stress and stronger engagement with the integrated model](mcd-pbl-student-feedback-benefits.md) — related

@@ -90,6 +90,7 @@ Equity of access is a precondition for the benefits of any instructional design:
 - [Broaden meaningful participation in AIEd system design to equitably serve diverse populations](broaden-participation-aied-design.md)
 - [Design flexible and adaptive technology interventions tailored to the specific socio-technological context of rural areas](context-tailored-rural-technology-design.md)
 - [Use online mentoring to support students in remote areas and socio-economically vulnerable populations](online-mentoring-rural-vulnerable-students.md)
+- [Adapt teacher digital-literacy training to low-connectivity contexts using offline or hybrid modalities and expand to new regions and levels](offline-hybrid-adaptation-rural-teacher-training.md)
 
 ## Examples
 - **[Kolibri](../products/kolibri.md) (Learning Equality)** — an offline-first platform designed for low-connectivity schools and refugee education settings; content syncs without continuous internet (https://learningequality.org/kolibri/)

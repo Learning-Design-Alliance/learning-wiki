@@ -67,3 +67,4 @@ Results-section observation on the unevenness of critical engagement across part
 - [A first evaluation of 3B confirms its conformance to critical usability requirements including safety and comfort, believability, simplicity, acceptability, extensibility, affordability, and mobility](3b-first-evaluation-confirms-usability-requirements.md) — related
 - [Effective AI help-seeking is itself a skill unevenly distributed among students, and access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — related
 - [Students in the R&E AI course reported strong gains in academic agency and preparedness for college-level work (mean = 4.37)](re-ai-course-student-academic-agency-gains.md) — related
+- [Learning gains were uneven and in some cases limited for students in the low and very low performance groups](uneven-gains-low-prior-knowledge-ai-platform.md) — related

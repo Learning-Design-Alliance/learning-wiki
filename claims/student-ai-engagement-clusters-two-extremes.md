@@ -58,3 +58,4 @@ Observational synthesis of the authors' multi-year instructional practice with s
 - [Cluster analysis identifies four tentative moral response profiles: Comfortable Adopters, Guilty Non-Users, Cautious Users, and Morally Distressed Avoiders](four-ai-moral-response-profiles.md) — related
 - [Pilot course observations are consistent with the three-phase inoculation cycle](pilot-course-inoculation-cycle-observations.md) — related
 - [Humans have a tendency to accept AI explanations with a less critical view](humans-accept-explanations-less-critically.md) — related
+- [Adoption barriers for ChatGPT and DeepSeek are structural, institutional, and cultural rather than inherent to the tools](ai-adoption-barriers-structural-institutional-cultural.md) — related

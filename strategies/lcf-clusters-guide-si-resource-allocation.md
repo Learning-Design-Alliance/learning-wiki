@@ -44,6 +44,7 @@ The article recommends using LCF-identified risk subgroups to decide which stude
 - [Choose TBL over PBL when faculty resources are constrained](tbl-resource-efficient-faculty-shortages.md)
 - [Address voluntary-recruitment failure through mandatory or risk-based enrollment structures, while weighing the risk of reducing students' self-recognized need for remediation](risk-based-recruitment-for-supplemental-instruction.md)
 - [Recruit students to voluntary SI sessions with short, targeted multi-media messages](multimedia-targeted-si-recruitment.md)
+- [Adopt a Cluster-First approach: use AI to target dynamic subgroups rather than attempting one-to-one personalization](cluster-first-ai-subgroup-scalability.md)
 
 ## Examples
 -

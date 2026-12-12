@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: weak
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: ozamiz-etxebarria-n-2025
     title: Ozamiz-Etxebarria N 2025
@@ -28,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 theoretical `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The article reports, citing Wolitzky-Taylor et al. (2023), that UCLA's STAND stepped-care programme provided tiered digital and clinical interventions that significantly reduced depression and anxiety symptoms and lowered suicide-risk severity among those receiving higher-intensity care. [→ Ozamiz-Etxebarria N 2025](#ozamiz-etxebarria-n-2025)

@@ -51,3 +51,4 @@ In the same randomized experiment (n = 68), effective teaching was measured with
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — a broader claim this one bears on
 - [Participation in the ME4YOU training program increases teachers' self-efficacy as emotional socializers toward students' emotions](me4you-emotional-socializer-self-efficacy-increase.md) — related
 - [Participation in the ME4YOU training program increases teachers' professional self-efficacy compared with a control group](me4you-professional-self-efficacy-increase.md) — related
+- [The EmpowerTeach program significantly improved all six teacher self-efficacy factors in the experimental group compared to the control group](empowerteach-improves-teacher-self-efficacy-factors.md) — related

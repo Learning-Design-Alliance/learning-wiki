@@ -199,6 +199,7 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - [Use less-structured, multi-part problems with scaffolding that is gradually faded, plus grade incentives, to develop expert-like problem solving](../strategies/less-structured-problems-scaffolding-fading-strategy.md)
 - [Use worked cases, part task practice, hints and gradually increasing task complexity to prepare novices for open cases](../strategies/scaffold-open-cases-worked-examples-hints.md)
 - [Skip or negotiate help delivery to protect independence, but provide help when confidence is low](../strategies/conditional-help-delivery-tactic.md)
+- [Gradually reduce teacher guidance of AI use to hand regulation over to learners](../strategies/gradual-fading-teacher-ai-guidance.md)
 
 ## Key Sources
 - Kupers, E., van Dijk, M., & van Geert, P. (2017). Changing Patterns of Scaffolding and Autonomy During Individual Music Lessons: A Mixed Methods Approach. *Journal of the Learning Sciences, 26*(1), 131-166. [https://doi.org/10.1080/10508406.2016.1259624](https://doi.org/10.1080/10508406.2016.1259624)

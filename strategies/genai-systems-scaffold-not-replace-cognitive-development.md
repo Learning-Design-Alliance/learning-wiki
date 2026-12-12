@@ -49,6 +49,7 @@ The article's design implications section recommends that GenAI-assisted learnin
 - [Use LLMs as learning supports offering immediate feedback and individualized learning experiences, not as replacements for human instruction](llms-immediate-feedback-individualized-support-physics.md)
 - [Design AI companions as co-learners that cannot provide immediate solutions to preserve learner cognitive activity](ai-co-learner-design-avoid-offloading.md)
 - [Configure AI teammates to preserve opportunities for human-human exchange](configure-ai-teammates-to-preserve-human-human-exchange.md)
+- [Multi-tiered adaptive resources with teaching-assistant-mediated remedial task generation in a ChatGPT-supported course](chatgpt-multi-tiered-resources-remedial-loop.md)
 
 ## Examples
 -

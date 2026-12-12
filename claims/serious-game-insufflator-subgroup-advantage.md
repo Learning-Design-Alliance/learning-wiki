@@ -48,3 +48,4 @@ Subgroup analysis by problem type using Pearson Chi-square tests in the randomiz
 - [Surgical residents who follow a game-enhanced curriculum solve more equipment-related problems during live MIS tasks than residents following the regular curriculum](serious-game-improves-equipment-problem-solving.md) — related
 - [Time required to recognize and solve equipment problems did not differ significantly between game-enhanced and regular curriculum groups](serious-game-problem-timing-null.md) — related
 - [Game-enhanced residents recognized a larger proportion of equipment problems than controls, but this difference was not statistically significant](serious-game-problem-recognition-nonsignificant.md) — a broader claim this one bears on
+- [The serious game significantly outperformed the documentary in enhancing learning motivation](serious-game-higher-motivation-than-documentary.md) — related

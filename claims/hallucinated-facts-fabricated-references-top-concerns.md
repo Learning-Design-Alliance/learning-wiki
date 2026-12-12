@@ -96,3 +96,4 @@ RQ3 thematic analysis of focus groups reports these output-quality concerns; par
 - [PL students expressed ethical concerns about GenAI and awareness of its limitations in complex tasks, accuracy, and context](pl-students-ethical-concerns-genai-limitations.md) — related
 - [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [AI-generated educational content may be imprecise, distorted, or fabricated and should be treated as preliminary drafts requiring verification and refinement](ai-outputs-require-teacher-verification.md) — a broader claim this one bears on

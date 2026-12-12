@@ -53,3 +53,4 @@ Randomized experiment with 126 adult beginner EFL learners assigned to control a
 - [Within the experimental groups, phonological memory scores rose significantly from pre-test to post-test on both measures](experimental-prepost-significant-pmc-gains.md) — related
 - [Experimental groups outperformed control groups on the nonword recognition test at post-test](nwrc-posttest-experimental-outperformed-control.md) — a narrower finding that bears on this claim
 - [Experimental groups outperformed control groups on the nonword repetition test at post-test](nwrp-posttest-experimental-outperformed-control.md) — a narrower finding that bears on this claim
+- [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](vwm-intervention-greater-vwm-capacity-gains-sld.md) — related

@@ -71,3 +71,4 @@ Independent t-test on progress scores for achievement – extrinsic enjoyment, w
 - [TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation](tgfu-se-responsibility-mixed-components.md) — related
 - [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — related
 - [In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero, led by Hybrid TGfU-SE (SMD 1.35)](tgfu-se-nonlinear-functional-games-beat-control-under18.md) — related
+- [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related

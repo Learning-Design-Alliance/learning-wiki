@@ -69,3 +69,4 @@ Authors' interpretation of the experimental group's performance, attributed to g
 - [Preliminary study found textbook-only teaching and students whose geometry ability was limited to the visual skill](preliminary-visual-skill-only-finding.md) — related
 - [Preparing for oral assessments changes student study habits toward understanding over memorization](oral-assessments-change-study-habits.md) — related
 - [Experimental group students reached three of four quadratic functions acquisitions at the .75 criterion level while control students reached none, and neither group reached the fourth acquisition](geogebra-group-reached-three-of-four-acquisitions.md) — related
+- [Experimental-group students outperformed control-group students on all three quadratic-function conceptual outcomes of the post-test](geogebra-improves-quadratic-conceptual-outcomes.md) — related

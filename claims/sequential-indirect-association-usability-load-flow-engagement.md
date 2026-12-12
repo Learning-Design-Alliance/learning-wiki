@@ -51,3 +51,4 @@ Bias-corrected bootstrap with 5000 resamples on the 2016-respondent SEM; the thr
 - [The negative load–flow association is stronger among nursing students with lower digital readiness](digital-readiness-moderates-load-flow-association.md) — related
 - [Subjective cognitive load is negatively correlated with achievement scores in nursing digital learning](negative-correlation-cognitive-load-achievement.md) — related
 - [Reduced extraneous load and higher perceived personalization fit both statistically mediate adaptive-training effects on self-efficacy and knowledge, whereas transfer intention runs through fit alone](parallel-cognitive-motivational-pathways.md) — related
+- [Music type indirectly affected task performance through sequential flow–engagement mediation](sequential-flow-engagement-mediation-music.md) — related

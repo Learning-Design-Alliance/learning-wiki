@@ -51,3 +51,4 @@ Hierarchical regression on the high-stakes sample (nHS = 160): covariates (GPA, 
 - [No SJT scale correlated significantly with OSCE performance in the low-stakes sample](sjt-osce-null-low-stakes.md) — related
 - [The agentic scale of the CD-SJT was unrelated to OSCE performance in both samples](cd-sjt-agency-unrelated-osce.md) — related
 - [Reciprocal suppression between HAM-Nat and pre-university educational attainment raises both beta weights in predicting study outcome](reciprocal-suppression-ham-nat-pea.md) — related
+- [GPA positively predicted work engagement and task performance at baseline](gpa-predicts-engagement-performance.md) — related

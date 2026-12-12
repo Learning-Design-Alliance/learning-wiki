@@ -64,3 +64,5 @@ Narrative review attribution: the review reports, citing Beach and Alvarez (2015
 - [Students cite research skill development, collaboration skills, active learning, and increased motivation as the most beneficial aspects of the PBL-based CRE](cre-open-ended-benefits.md) — a narrower finding that bears on this claim
 - [Major student-driven creative projects are widely used in complex systems coursework and were reported as successful and popular with students](student-led-creative-projects-widespread-successful.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [iGEM participants rated active learning items significantly higher than controls](acbl-active-learning-gains.md) — related
+- [ACBL participants reported increased collaboration and communication skills](acbl-collaboration-communication-gains.md) — related

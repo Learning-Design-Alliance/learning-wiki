@@ -50,6 +50,7 @@ Developmental progressions are "sequences of skills and concepts that children a
 ## Examples
 
 - [Use progress monitoring to tailor math instruction to each child's position on a developmental progression](../strategies/progress-monitoring-tailor-early-math-instruction.md)
+- [Sequence number books and activities along known learning trajectories after children learn the cardinal principle](../strategies/sequence-number-books-along-learning-trajectories.md)
 
 ## Key Sources
 - Frye, D., Baroody, A. J., Burchinal, M., Carver, S. M., Jordan, N. C., & McDowell, J. (2013). Teaching math to young children: A practice guide (NCEE 2014-4005). Washington, DC: National Center for Education Evaluation and Regional Assistance (NCEE), Institute of Education Sciences, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/PracticeGuide/18

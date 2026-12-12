@@ -96,3 +96,4 @@ Theoretical argument in the digest, not a tested result. It states that in expec
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
 - [Motivational planning deliberately avoids advancing to a harder topic for low-confidence students who succeed, disagreeing with the domain-based planner](motivational-planner-overrides-domain-traversal-low-confidence.md) — a narrower finding that bears on this claim
 - [Control-group students, unlike gamified students, believed that only the best students could solve the classroom tasks](control-group-only-best-students-belief.md) — a narrower finding that bears on this claim
+- [Active methodologies increase student motivation and engagement, with durability contingent on guided autonomy, meaningful tasks, and regular low-stakes feedback](active-methodologies-motivation-engagement-gains.md) — related

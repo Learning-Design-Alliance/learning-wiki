@@ -72,3 +72,5 @@ PLS-SEM structural analysis of survey data from 842 Lesotho students (bootstrapp
 - [Determinants of behaviour toward restrictive catheter use rose from baseline to follow-up in staff at seven Swiss acute care hospitals in one uncontrolled before-after survey study, with the strongest changes in perceived social expectations](behaviour-determinants-increase.md) — related
 - Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
 - [Perceived usefulness of AI positively and significantly predicted behavioral intention toward AI, with a small effect](perceived-usefulness-predicts-behavioral-intention-ai.md) — related
+- [Price value significantly predicted behavioral intention while social influence did not in the extended UTAUT2 model](price-value-significant-social-influence-null-genai.md) — related
+- [Performance expectancy and effort expectancy showed non-significant effects on behavioral intention, consistent with a hygiene-factor account of GenAI utility](utility-expectancy-hygiene-factor-genai.md) — reports the opposite

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: rakha-ah-2025
     title: Rakha AH 2025
@@ -28,7 +29,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Across pre, post, and follow-up measurements of 30 students, the integration of QR code technology with cooperative learning had a statistically significant large effect on cognitive achievement (η2 = 0.89). [→ Rakha AH 2025](#rakha-ah-2025)

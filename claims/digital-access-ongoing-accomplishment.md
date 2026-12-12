@@ -61,3 +61,4 @@ Ethnographic case study of one participant (Malek) at the Digital Café over a y
 - [One year after ChatGPT's release, introductory physics students still mostly use traditional internet resources rather than AI tools for homework](traditional-sites-beat-ai-in-help-seeking.md) — related
 - [Under Other Skies delivered material infrastructure (internet antennas and an artesian well) to the indigenous village](under-other-skies-infrastructure-outcomes.md) — a narrower finding that bears on this claim
 - [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — related
+- [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — related

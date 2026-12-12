@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 210 claims (143 show a difference, 40 mixed, 27 no difference) · 131 studies (61 causal, 29 associational, 17 review, 16 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 45 of 131 report an effect size · 203 claims rest on one study
+> **Evidence** · 215 claims (146 show a difference, 41 mixed, 28 no difference) · 134 studies (64 causal, 29 associational, 17 review, 16 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 48 of 134 report an effect size · 207 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -254,6 +254,11 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Most posttest emotional intelligence measures significantly predicted final academic achievement, while gender, STEU and adaptability did not](../claims/posttest-ei-measures-predict-achievement-except-steu-adaptability.md) [+M] — learners who differ on it differ in outcomes
 - [Social-emotional impacts were smaller at post-test (0.14 SD) and minimally different at 6- to 12-month follow-up (0.16 SD)](../claims/se-posttest-impacts-smaller-0-14-sd.md) [+M] — measured as an outcome of the instruction studied
 - [Only anecdotal evidence for a Montessori advantage in emotion recognition in 5th grade](../claims/montessori-emotion-recognition-anecdotal.md) [+W] — measured as an outcome of the instruction studied
+- [Gains in socio-emotional competence did not uniquely predict or mediate the reduction in teachers’ perceived stress](../claims/sec-gains-did-not-mediate-stress-reduction.md) [-W] — learners who differ on it differ in outcomes
+- [Open physical games improve children's social emotional skills more than closed physical games, except others' management](../claims/open-games-improve-social-emotional-skills.md) [~M] — measured as an outcome of the instruction studied
+- [Participation in the Online Wellbeing Course changed teachers’ pre-to-post outcomes across perceived stress, socio-emotional competence, and self-efficacy relative to control](../claims/owc-glm-time-group-interaction-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [Teachers in the OWC group showed significantly greater pre-to-post gains in socio-emotional competence and self-efficacy than control teachers](../claims/owc-improved-sec-self-efficacy.md) [+W] — measured as an outcome of the instruction studied
+- [Teaching experience predicted gains in socio-emotional competence but not changes in self-efficacy or perceived stress](../claims/teaching-experience-predicted-sec-gains-only.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

@@ -47,6 +47,7 @@ The article recommends choosing learning content in technology as the course bas
 - [Select theme-set resources that appeal cross-culturally and present content on students' terms](cross-cultural-theme-set-resource-selection.md)
 - [Two-stage research design identifying and integrating cultural and social learning cues (CSLC) into informal STEM programs](two-stage-cslc-research-design.md)
 - [Extend STEM-based learning to technical vocational learning requiring practice and daily-life problem solving](stem-learning-technical-vocational-extension.md)
+- [Incorporate STEM projects, hands-on scientific investigations, and play-based STEM activities to enrich students' conceptions of science and scientific careers](stem-projects-hands-on-activities-scientist-conceptions.md)
 
 ## Examples
 -

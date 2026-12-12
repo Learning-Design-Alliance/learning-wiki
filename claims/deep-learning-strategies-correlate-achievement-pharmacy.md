@@ -49,3 +49,4 @@ Cross-sectional Pearson correlation analysis (Table 3) in a census of 210 underg
 - [Deep approaches to learning correlate positively and surface approaches negatively with academic achievement](deep-approach-positive-surface-negative-correlation.md) — a broader claim this one bears on
 - [Post-game competence, effort, and deep-learning strategy use correlate significantly with pre-game measures, but interest does not](pre-post-motivation-correlations-stability.md) — related
 - [Learning strategy use differs significantly across academic years, with deep strategies lower and surface strategies higher in fifth-year students](learning-strategies-vary-across-academic-years.md) — related
+- [Perceived impact of education on daily life is strongly and positively correlated with perception of education (perceived equity) among Mexican undergraduates (r = 0.72)](enape-relevance-equity-correlation-r072.md) — related

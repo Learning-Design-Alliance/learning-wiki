@@ -56,3 +56,4 @@ Qualitative content analysis of semi-structured interviews with 10 randomly sele
 - [International TPSR-based interventions have shown promising improvements in social outcomes](tpsr-international-positive-findings.md) — a broader claim this one bears on
 - [TPSR students started with significantly lower personal responsibility than controls but the gap disappeared by post-test](tpsr-personal-responsibility-gap-closed.md) — related
 - [Overall personal and social responsibility scores differed from pre-test to post-test in the intervention group of institutionalized youngsters during a six-week TPSR-based football program, significant at 90% confidence](tpsr-football-psr-increase-institutionalized.md) — related
+- [TPSR-based basketball improves the Caring, Leadership, Self-direction, and Value responsibility subscales, but not Effort, Goal, Responsibility, or Respect](cl-tpsr-responsibility-subscales-mixed.md) — a narrower finding that bears on this claim

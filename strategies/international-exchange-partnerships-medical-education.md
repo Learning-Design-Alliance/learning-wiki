@@ -47,6 +47,7 @@ The review recommends that German and American medical schools maintain and grow
 - [Use professional exchange programs and technology-supported CME to extend ID training beyond local provision](exchange-programs-and-cme-technology-id-training.md)
 - [Offer domestic study away alongside study abroad and community-engaged learning to broaden intercultural access](domestic-study-away-program-offering-strategy.md)
 - [Organize telecollaborative partnership environments linking EFL students with university students in English speaking countries](organize-telecollaborative-partnerships.md)
+- [Exploit public–private partnership models with established success criteria to foster university–industry links in Kazakhstan](ppp-models-university-industry-kazakhstan-strategy.md)
 
 ## Examples
 -

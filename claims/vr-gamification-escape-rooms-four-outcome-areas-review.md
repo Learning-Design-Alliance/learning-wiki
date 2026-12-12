@@ -54,3 +54,4 @@ The review's own search and selection: 172 articles retrieved from Google Schola
 - [Educational escape rooms are reported to improve critical thinking, clinical reasoning, teamwork, communication, and soft skills in healthcare students](escape-rooms-improve-healthcare-student-outcomes.md) — a narrower finding that bears on this claim
 - [VR simulation as a teaching strategy improved nursing students' satisfaction, self-confidence, and performance](vr-simulation-nursing-satisfaction-self-confidence-performance.md) — related
 - [Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence](er-engagement-motivation-knowledge-gains.md) — related
+- [Prior escape room game experience relates to knowledge and satisfaction but not teamwork attitudes](escape-room-experience-predicts-knowledge-satisfaction.md) — a narrower finding that bears on this claim

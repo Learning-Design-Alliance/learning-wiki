@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: xu-km-2025
     resource: "https://doi.org/10.3389/feduc.2025.1539639"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Growth mindset shows a medium positive pooled correlation (r = 0.49) with performance-phase SRL strategies, though individual study correlations ranged from negligible to large. [→ Xu KM 2025](#xu-km-2025)

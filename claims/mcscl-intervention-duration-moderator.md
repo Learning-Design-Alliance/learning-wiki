@@ -56,3 +56,4 @@ Random-effects moderator analysis of intervention duration. Table 4 reports g = 
 - For socialisation outcomes, effects hinge on sustained duration and structured pedagogy: >8-week interventions yield g = 1.204 while contextual learning yields g = 0.168 — related
 - [Reporting accuracy is not significantly moderated by medium or use category](no-significant-moderators-of-reporting-accuracy.md) — related
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related
+- [AI intervention effects vary by duration: under three weeks largest (g = 6.538), over six weeks strong (g = 1.535), three to six weeks smallest (g = 0.605)](ai-intervention-duration-moderator.md) — related

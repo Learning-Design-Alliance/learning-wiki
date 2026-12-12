@@ -52,3 +52,5 @@ Distribution analysis of final scores across five evaluation levels for both gro
 - [PBL students achieve significantly higher excellent-rate proportions on EBERs-ISH theoretical assessments than LBL students, with no significant differences in good or fail rates](pbl-higher-theoretical-excellent-rate-ebers-ish.md) — related
 - [A higher proportion of students reached the excellent performance level with the feedback-equipped device than without it](feedback-device-more-excellent-level-cpr.md) — related
 - [Far more simulation-trained students reached good or excellent skill levels than controls](simulation-group-good-excellent-skill-levels.md) — related
+- [Dictionary-integrated PBL produced a far higher excellence rate than traditional PBL (22.9% vs 2.9%)](mcd-pbl-higher-excellence-rate.md) — related
+- [A higher proportion of online feedback practice students reached the top grade level (Level 1) than face-to-face students](online-feedback-practice-more-top-level-scores.md) — related

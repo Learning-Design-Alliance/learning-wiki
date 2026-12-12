@@ -64,3 +64,5 @@ Findings from the developmental evaluation's triangulated survey, interview, foc
 - [Parents' school involvement and perceptions of teacher responsiveness are related to children's academic and social competence in pre-kindergarten](parent-involvement-teacher-responsiveness-prek-competence.md) — related
 - [Students across both programs strongly appreciated face-to-face events with quantum professionals and the communities built within their programs](face-to-face-industry-engagement-appreciation.md) — related
 - [Children engage with other children and adults in community activities through routine and tacit as well as explicit collaboration](children-routine-tacit-explicit-collaboration-community-activities.md) — related
+- [Parental involvement in the transition period has positive results for child security and long-term parent–professional caregiver cooperation](parental-involvement-transition-benefits.md) — related
+- [Children's adaptation to ECEC is a long process co-created with peers, parents, and professional caregivers rather than an event at drop-off](transition-long-co-created-process.md) — related

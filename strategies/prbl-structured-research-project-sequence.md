@@ -52,6 +52,7 @@ This is the concrete PrBL recipe the article implemented: students individually 
 - [Student research project: topic selection, scaffolded reading of related Astrobites articles, and a paper or presentation](method2-student-research-project-astrobites.md)
 - [Sequence a project course as a theoretical-analysis phase, an experimental phase, a written report and an oral presentation](theory-then-experiment-report-and-disputatio-sequence.md)
 - [Structure undergraduate courses so students autonomously carry out smartphone-based experimental research projects on everyday phenomena, with an introductory lesson, feedback, and graded presentations.](mdet-student-research-project-strategy.md)
+- [Support CBLMM-style blended learning with structured schedules, progress tracking, mentorship, faculty training, and offline materials](cblmm-implementation-support-strategy.md)
 
 ## Examples
 -

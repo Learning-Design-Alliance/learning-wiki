@@ -32,7 +32,7 @@ sources:
 # Problem-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 155 claims (68 for, 77 mixed, 10 against) · 93 studies (32 quant-synthesis, 25 causal, 12 review, 8 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 23 of 93 report an effect size · 150 claims rest on one study
+> **Evidence** · 156 claims (68 for, 78 mixed, 10 against) · 94 studies (32 quant-synthesis, 25 causal, 13 review, 8 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 23 of 94 report an effect size · 151 claims rest on one study
 
 ## Conditional relationship
 
@@ -147,6 +147,7 @@ On 2026-10-19 (wave 2) the other claims linked here were read and moved into the
 - [Problem-based learning is more effective than the traditional approach for prospective teachers' understanding of concepts related to solids](../claims/pbl-more-effective-solids-concepts-prospective-teachers.md) [+W] — attached 2026-12-05 from Ramis Bayrak (2020), which proposed "Use problem-based learning rather than traditional instruction when the goal is teaching chemistry concepts related to solids"; tests this page's relationship.
 - [Problem-based learning produced a significant difference in prospective teachers' development of science process skills in favor of the PBL group](../claims/pbl-significant-difference-science-process-skills.md) [+W] — attached 2026-12-05 from Ramis Bayrak (2020), which proposed "Use problem-based learning rather than traditional instruction when the goal is teaching chemistry concepts related to solids"; tests this page's relationship.
 - [Prospective teachers' attitudes towards chemistry differed significantly between groups in favor of problem-based learning](../claims/pbl-significant-difference-attitudes-toward-chemistry.md) [+W] — attached 2026-12-05 from Ramis Bayrak (2020), which proposed "Use problem-based learning rather than traditional instruction when the goal is teaching chemistry concepts related to solids"; tests this page's relationship.
+- [The review identifies educator resistance and resource constraints as PBL implementation challenges in legal education, with advocacy and partnerships as countermeasures](../claims/pbl-legal-implementation-challenges-countermeasures.md) [~W] — attached 2026-12-12 from Pu Zhao (2025), which proposed "Design PBL problems for legal education with complexity, multidimensionality, and openness, drawn from real legal incidents".
 
 ## Objective and learner-valued goal
 

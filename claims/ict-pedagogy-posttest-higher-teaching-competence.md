@@ -49,3 +49,4 @@ Post-test t-test comparison (Table 4) after the four-week treatment, in which th
 - [At baseline, the experimental and control groups did not differ significantly in mathematics teaching competence](mtcs-pretest-baseline-group-equivalence.md) — related
 - [Pre-service teachers who learned ICT spreadsheets via a Semantic Web based learning environment achieved significantly higher post-test scores than those receiving traditional teaching](swbl-higher-ict-achievement-than-traditional-teaching.md) — related
 - [The EmMa continuous professional development course significantly improved early childhood teachers' mathematical pedagogical content knowledge](emma-improves-mpck-early-childhood-teachers.md) — related
+- [A modular three-component instructional framework produced a statistically significant pre–post gain in graphic digital competence in the experimental group, while the control group showed no significant change](cl-eg-prepost-gdc-gain.md) — related

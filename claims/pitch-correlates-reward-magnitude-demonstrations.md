@@ -48,3 +48,4 @@ Spearman correlation analysis (Table 1) between mean pitch and ground-truth cumu
 - [Teachers express prosody more strongly (higher energy and loudness) during negative feedback than positive feedback](stronger-prosody-negative-feedback.md) — related
 - [The positive correlation between tutor Praise rate and total reward is concentrated in NoThink dialogs and localized to closing turns, with null or negative effects under Think variants](praise-reward-correlation-nothink-late-turns.md) — related
 - [Prosody-augmented TAMER statistically significantly outperformed speech-content-only TAMER for three of four participants in offline evaluation](prosody-augmented-tamer-outperforms-baseline.md) — related
+- [Nursing students spoke with significantly increased pitch and loudness after TeamSTEPPS virtual simulation training](cl-nursing-students-pitch-intensity-increase.md) — related

@@ -50,3 +50,4 @@ Pre–post comparison of the personal responsibility dimension within the interv
 - [A 16-lesson TPSR leadership program significantly improved personal and social responsibility scores of sports high school students compared with a control group](tpsr-program-improves-responsibility-scores.md) — related
 - [Social responsibility showed a positive but statistically non-significant change in the TPSR intervention group](tpsr-sr-dimension-not-significant.md) — related
 - [International TPSR-based interventions have shown promising improvements in social outcomes](tpsr-international-positive-findings.md) — a broader claim this one bears on
+- [TPSR-based basketball improves the Caring, Leadership, Self-direction, and Value responsibility subscales, but not Effort, Goal, Responsibility, or Respect](cl-tpsr-responsibility-subscales-mixed.md) — reports the opposite

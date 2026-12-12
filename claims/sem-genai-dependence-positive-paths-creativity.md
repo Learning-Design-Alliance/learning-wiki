@@ -59,3 +59,4 @@ Structural equation modeling in AMOS 24 with a second-order GenAI dependence con
 - [GenAI use is positively associated with GenAI dependence among business students](genai-use-positive-dependence.md) — reports the opposite
 - [AI use is associated with lower critical thinking, with trust strengthening and AI literacy weakening the effect](ai-use-lower-critical-thinking-literacy-buffer.md) — reports the opposite
 - [SEM showed significant positive interrelationships among the five cognitive skills, including a positive effect of creativity on problem-solving](sem-paths-among-cognitive-skills-pbl.md) — related
+- [AI dependency level positively moderates the relationship between critical thinking and creative thinking](ai-dependency-moderates-critical-thinking-creativity-link.md) — related

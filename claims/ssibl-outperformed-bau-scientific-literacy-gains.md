@@ -1,0 +1,51 @@
+---
+type: claim
+title: SSIBL students outperformed business-as-usual students in scientific literacy gains across all three chemistry groups
+description: SSIBL students outperformed business-as-usual students in scientific literacy gains across all three chemistry groups
+id: ssibl-outperformed-bau-scientific-literacy-gains
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-12
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: eleni-a-kyza-and-yiannis-georgiou-2025
+    resource: "https://doi.org/10.3390/educsci15030319"
+    title: "Eleni A. Kyza and Yiannis Georgiou. (2025). Curriculum Redesign to Increase Equity and Promote Active Citizenship in Science Education. Educ. Sci. 15(3), 319. https://doi.org/10.3390/educsci15030319"
+    author: Eleni A. Kyza and Yiannis Georgiou
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# SSIBL students outperformed business-as-usual students in scientific literacy gains across all three chemistry groups
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Mann–Whitney U tests showed that SSIBL students outperformed BAU students in scientific literacy gains in all three chemistry groups. [→ Eleni A. Kyza and Yiannis Georgiou 2025](#eleni-a-kyza-and-yiannis-georgiou-2025)
+
+## Evidence
+
+### Eleni A. Kyza and Yiannis Georgiou 2025
+
+Eleni A. Kyza and Yiannis Georgiou. (2025). Curriculum Redesign to Increase Equity and Promote Active Citizenship in Science Education. Educ. Sci. 15(3), 319. https://doi.org/10.3390/educsci15030319
+
+`q2 · i?` · `causal · r1`
+
+Mann–Whitney U comparison of scientific literacy gains between the SSIBL and BAU conditions across three chemistry groups; in lower secondary chemistry, "SSIBL students outperformed their counterparts in terms of Ecological worldview/social and moral compassion (z = −2.89, p < 0.01)".
+
+> "In lower secondary chemistry, SSIBL students outperformed their counterparts in terms of Ecological worldview/social and moral compassion (z = −2.89, p < 0.01) as well as in terms of the Science and society/Spirit of science/(z = −2.22, p < 0.05)."
+
+## Discussion
+
+
+## Related Claims
+- [Business-as-usual instruction produced no scientific literacy gains and mixed motivation outcomes, including significant motivation decreases in grade 11](bau-no-gains-mixed-motivation.md) — related
+- [Redesigned SSIBL chemistry curricula produced statistically significant pre-to-post scientific literacy gains in all three learning modules](ssibl-curriculum-scientific-literacy-gains.md) — related
+- [The SSIBL redesign was more beneficial for girls than boys, while some BAU comparisons favored boys](ssibl-gender-equity-gains.md) — related
+- [SSIBL students outperformed BAU students in motivational gains across all three chemistry groups](ssibl-outperformed-bau-motivation-gains.md) — related

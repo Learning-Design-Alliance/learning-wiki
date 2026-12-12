@@ -69,3 +69,4 @@ Same thematic analysis: a metacognitive theme in which "crafting effective AI pr
 - [Student self-explanations of GPPs center on task decomposition, rule understanding, and reduced difficulty, with a minority reporting the structure as disruptive](gpp-self-explanation-themes.md) — related
 - [Perceived conceptual clarity was strongly associated with perceived helpfulness of AI-replicated practice problems](pair-clarity-replication-helpfulness-correlation.md) — related
 - [High-achieving students describe selective AI use for clarification, summarisation, and workflow support while verifying outputs and keeping them subordinate to their own judgment](qualitative-selective-verification-intensive-use.md) — related
+- [Experts credit ChatGPT and DeepSeek with explaining complex concepts and personalizing assistance](ai-personalized-explanation-expert-endorsement.md) — related

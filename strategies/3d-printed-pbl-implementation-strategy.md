@@ -52,6 +52,7 @@ The discussion lays out practical steps for institutions adopting the approach: 
 - [Phased implementation, rigorous case development, faculty development, and balanced assessment when adopting BOPPPS-CBL](boppps-cbl-implementation-strategies.md)
 - [Adopt integrated 3D visualization, software-assisted annotation, and PBL for orthopedic training, with multi-institution and longitudinal validation](adopt-3d-annotation-pbl-orthopedic-training-strategy.md)
 - [Integrate ECE into dental curricula through hybrid models balancing simulation and real patient contact](hybrid-ece-curriculum-integration-strategy.md)
+- [Plan resources, preparatory design workshops, and extended implementation time before integrating 3D printing into courses](3dp-implementation-resource-planning-workshops-strategy.md)
 
 ## Examples
 -

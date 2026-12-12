@@ -13,7 +13,7 @@ generated:
 # Technology Integration Levels (SAMR / RAT / PIC-RAT)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 15 claims (8 for, 7 mixed) · 14 studies (3 causal, 3 theoretical, 2 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 3 of 14 report an effect size · 14 claims rest on one study
+> **Evidence** · 16 claims (8 for, 8 mixed) · 15 studies (3 causal, 3 quant-synthesis, 3 theoretical, 2 review, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 3 of 15 report an effect size · 15 claims rest on one study
 
 ## Description
 Several closely related models help teachers and designers judge the *effect* a specific use of technology is having on instruction, rather than whether technology is used at all ([Kimmons, 2018](https://edtechbooks.org/lidtfoundations/k12_tech_frameworks)):
@@ -57,6 +57,7 @@ The shared claim across all three models is that low-value technology integratio
 - [Students viewed WeChat mobile learning as a supplement to, not a substitute for, traditional classroom teaching](../claims/wechat-mobile-learning-supplement-not-substitute.md) [~W]
 - [Digital technology used as a substitution without additional cognitive support shows no significant effect on cognitive learning outcomes in higher education](../claims/tel-substitutions-nonsignificant-effects.md) [~W] — attached 2026-12-02 from Sailer et al. (2024), which proposed "ICAP-inspired SAMR model for classifying technology integration by changes in learning activities"; tests this page's relationship.
 - [Augmentations that add cognitive support through digital technology show significant positive effects on cognitive learning outcomes in higher education](../claims/tel-augmentations-cognitive-support-significant.md) [+W] — attached 2026-12-02 from Sailer et al. (2024), which proposed "ICAP-inspired SAMR model for classifying technology integration by changes in learning activities"; tests this page's relationship.
+- [AI intervention effectiveness does not differ significantly between SAMR Substitution and Augmentation levels, and no included study applied AI at the Modification or Redefinition levels](../claims/samr-level-no-effect-difference-ai-preservice.md) [~W] — attached 2026-12-12 from Antonio et al. (2026), which proposed "SAMR Model of technology integration (Substitution, Augmentation, Modification, Redefinition)".
 
 ## The evidence by question
 - *Where on the substitution-to-redefinition range does educational technology use actually sit?* [Most AI implementations in undergraduate higher education sit at the SAMR Substitution or Augmentation levels, with fewer Modification cases and one Redefinition](../claims/ai-integration-mostly-substitution-augmentation.md) [+M]

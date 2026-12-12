@@ -50,6 +50,7 @@ The authors recommend two concrete refinements for future FC-TBL implementations
 - [Team Based Learning](team-based-learning.md)
 - [Incorporate interactive learning methods such as team-based learning into e-learning for lower-performing students](team-based-learning-for-low-grades-e-learning.md)
 - [Use team-based learning inside the flipped classroom to promote active learning where limited pre-class participation is a risk](tbl-within-flipped-classroom-strategy.md)
+- [Refine the integrated model with richer visual materials, clear team roles, and hyperlinked entry queries](mcd-pbl-improvement-suggestions.md)
 
 ## Examples
 -

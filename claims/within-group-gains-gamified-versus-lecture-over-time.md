@@ -55,3 +55,4 @@ Paired t-tests compared scores before and four weeks after intervention in each 
 - [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — related
 - [A CSLS-based gamified bingo activity improved university students' News English learning performance more than lecture-based instruction](csls-gamified-bingo-improves-news-english-performance.md) — related
 - [In a crossover study, first-year dental students' oral histology cognitive skills scores rose significantly from pre-test to post-test on both topics, with changes measured within study groups](historm-improved-oral-histology-cognitive-skills.md) — related
+- [Medication performance improved significantly from before to after intervention in the gamified group but not in the lecture control group](performance-gain-significant-only-in-gamified-group.md) — reports the opposite

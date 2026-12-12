@@ -50,3 +50,4 @@ Same RCT's mixed ANOVA on percentile-standardized MCA scores found "significant 
 - [Structured sports games produce significantly higher post-intervention locomotor motor competence than psychomotricity activities and control in 5-year-old children](sg-greater-locomotor-mc-post-intervention.md) — related
 - [Neither sports games nor psychomotricity activities differed significantly from control in stability or overall motor competence post-intervention](no-post-group-differences-stability-overall-mc.md) — related
 - [Post-intervention, the sports games group showed significant advantages in standing long jump, throwing velocity, and kicking velocity, though not all pairwise contrasts favored SG](sg-test-level-advantages-three-tests.md) — related
+- [Open physical games improve children's overall FMS more than closed games, but not stability skills](open-games-improve-fundamental-motor-skills.md) — related

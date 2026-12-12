@@ -148,3 +148,4 @@ A systematic review of experimental and quasi-experimental studies of universal 
 - [Participation in the ME4YOU training program increases teachers' self-efficacy as emotional socializers toward students' emotions](me4you-emotional-socializer-self-efficacy-increase.md) — related
 - [Current SEL implementations are frequently fragmented into short weekly sessions or standalone modules separated from the academic curriculum](sel-implementations-fragmented-weekly-modules.md) — related
 - [Research cited in the article links SEL programs to improved student behavior and achievement and supportive classroom climates to reduced teacher burnout](sel-programs-student-teacher-outcomes-evidence.md) — related
+- [Active methodologies in Basic Education improve student performance and academic achievement and foster emotional development](active-methodologies-performance-and-emotional-gains.md) — related

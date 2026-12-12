@@ -48,7 +48,8 @@ The article recommends that initial teacher education incorporate practical, int
 - [Trainee primary teachers rate practical STEM workshops as useful for their training as future teachers](../claims/trainee-teachers-rate-stem-workshops-useful.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Incorporate STEM projects, hands-on scientific investigations, and play-based STEM activities to enrich students' conceptions of science and scientific careers](stem-projects-hands-on-activities-scientist-conceptions.md)
 
 ## Examples
 -

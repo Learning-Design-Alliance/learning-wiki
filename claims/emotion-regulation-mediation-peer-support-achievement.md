@@ -59,3 +59,4 @@ Bias-corrected bootstrapping with 5,000 resamples in the SEM analysis (Table 7).
 - [Learning engagement partially mediates the relationship between social support and academic performance](learning-engagement-partial-mediation-social-support-academic.md) — related
 - [Learning motivation and learning engagement chain-mediate the peer relationship–achievement link, with the motivation pathway strongest](chain-mediation-motivation-engagement-strongest-pathway.md) — related
 - [Learning motivation partially mediates the association between peer relationships and academic achievement](learning-motivation-partial-mediation-peer-achievement.md) — related
+- [Academic engagement partially mediated the relationship between feedback format and academic performance](engagement-mediation-feedback-format-achievement.md) — related

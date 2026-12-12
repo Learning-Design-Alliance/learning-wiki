@@ -53,3 +53,4 @@ Interview study of 15 CALD occupational therapy students; reflexive thematic ana
 - [English-delivered AI explanations impose a double cognitive burden: foreign-language content significantly reduced learning outcomes versus native-language instruction in controlled higher-education studies](double-burden-language-of-ai-instruction.md) — related
 - [Group composition and educator cultural responsiveness shape CALD students' participation and sense of belonging in SBL](peer-educator-relationships-cald-sbl.md) — related
 - [Clinical instructors perceive SBE role-play as mitigating language barriers when teaching international students from non-English-speaking countries](sbe-language-barrier-mitigation.md) — related
+- [AI-powered translation tools can mitigate English-language barriers to the production and consumption of academic knowledge for LMIC teachers and researchers](ai-translation-mitigates-english-barrier-lmics.md) — related

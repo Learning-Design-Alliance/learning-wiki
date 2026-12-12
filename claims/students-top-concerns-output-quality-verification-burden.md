@@ -66,3 +66,4 @@ Questionnaire analysis of problematic aspects, summarized in Table 3 with counts
 - [Students engaged in evaluative and verification practices when encountering unreliable AI-generated writing content](visar-students-verify-ai-outputs.md) — related
 - [AstroTutor exhibited role drift toward unstable authority, including a grade-like mark suggestion and hallucinated or dimensionally problematic physics formulations, creating a verification burden](genai-unstable-authority-role-drift.md) — a narrower finding that bears on this claim
 - [Students' principal concerns about P-A.I.R. were mismatch between AI solutions and in-class methods, and AI accuracy and trust](pair-ai-alignment-accuracy-concerns.md) — related
+- [AI-generated educational content may be imprecise, distorted, or fabricated and should be treated as preliminary drafts requiring verification and refinement](ai-outputs-require-teacher-verification.md) — related

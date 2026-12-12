@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: ahmadpour-n-2025
     resource: "https://doi.org/10.1186/s12909-024-06593-7"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Mean empathy scores in the intervention group increased significantly from 63.35 ± 6.61 to 70.20 ± 10.43 after eight weeks of Gibbs-based narrative writing. [→ Ahmadpour N 2025](#ahmadpour-n-2025)

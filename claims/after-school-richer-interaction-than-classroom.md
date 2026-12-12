@@ -55,3 +55,4 @@ Qualitative comparison drawn from student comments in both project sites. Marlen
 - [Teaching reflective questioning or using graphical representations improves procedural and conceptual knowledge across diverse populations](reflective-questioning-graphical-representations-improve-algebra-outcomes.md) — related
 - [DI students relied on notes rather than exploring the agent-based models, while PF classes showed lively collaborative exploration and questioning](di-passive-note-reliance-vs-pf-exploration.md) — related
 - [Peers have an essential role in promoting SDL through collaboration, motivation and support, though effects are mixed](peers-promote-sdl-collaboration-motivation.md) — related
+- [Peer support and classroom participation are not statistically significant predictors of outcomes under the personalized learning mode](pal-peer-support-classroom-participation-null.md) — related

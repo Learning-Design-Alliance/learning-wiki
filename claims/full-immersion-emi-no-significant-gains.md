@@ -52,3 +52,4 @@ Wilcoxon signed-ranks tests on the immersion group (N=7) across one academic yea
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related
 - No difference in FLCA levels between immersion and non-immersion program students — related
 - [Learning gains did not change significantly over the study despite improved student buy-in](ibis-gains-not-improved-despite-buy-in.md) — related
+- [The experimental group's gains exceeded the control group's on each CAF measure — fluency, accuracy, and complexity (between-group d = 0.93, 0.94, and 0.96)](ai-flashcards-caf-gains-exceed-control.md) — related

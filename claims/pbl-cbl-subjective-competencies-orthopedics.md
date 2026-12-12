@@ -162,3 +162,4 @@ Meta-analysis of 2 studies (162 students) on the critical thinking disposition i
 - [DDBOO students rated learning interest, motivation, self-learning skill, knowledge mastery, teamwork, problem-solving and innovation higher than LBL students](ddboo-higher-self-perceived-competence.md) — related
 - [Students perceived improved comprehension and learning efficiency from Duolingo's concise passages and targeted questions](perceived-comprehension-efficiency-duolingo-passages.md) — related
 - [In a comparative study, STEM-based instruction outperformed traditional teaching on communication, teamwork, problem-solving, and critical thinking](stem-instruction-outperforms-traditional-soft-skills.md) — related
+- [The review asserts PBL in legal education cultivates problem-solving, self-directed learning, teamwork, interest, and critical thinking](pbl-cultivates-legal-practice-competencies.md) — related

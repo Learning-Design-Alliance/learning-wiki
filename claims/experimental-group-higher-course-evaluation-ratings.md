@@ -46,3 +46,4 @@ After the test, students completed a course-effect evaluation scale with five-po
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
 - [MPH students reported high overall satisfaction with the FC+CBL format in Introduction to Environmental Health Science](mph-high-satisfaction-fc-cbl-environmental-health.md) — related
 - [Resident satisfaction with TEE training did not differ significantly among the three teaching methods](no-satisfaction-difference-among-tee-teaching-methods.md) — related
+- [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related

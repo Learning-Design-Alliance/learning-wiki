@@ -52,3 +52,4 @@ Quasi-experimental study of 119 first-year psychology students in virtual mode; 
 - [Flipped classroom instruction produces higher post-test self-regulation scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-srl-saudi-preparatory-2019.md) — related
 - [Speaking anxiety scores decreased significantly from pretest to posttest after self-regulated strategy instruction, in one group of Egyptian EFL university students with no comparison group](srl-strategy-instruction-reduced-speaking-anxiety.md) — related
 - [Chatbot-guided feedback SRL improved university students' learning motivation more than conventional SRL](srl-cgf-improves-learning-motivation.md) — related
+- [First-year students taught by intervention-group tutors showed significantly greater increases in academic motivation and academic self-efficacy than control students](pal-fa-student-motivation-self-efficacy.md) — related

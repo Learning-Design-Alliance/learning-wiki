@@ -56,6 +56,7 @@ The authors propose adaptations for settings with larger classes or limited facu
 - [Adapt case-based learning delivery for resource-limited preclinical settings: simplify cases, phase complexity, standardize facilitation, add low-cost visual aids](context-sensitive-cbl-adaptation-strategy.md)
 - [Key considerations and proposed strategies for better CBL implementation in applied physiology](cbl-implementation-improvement-strategies-applied-physiology.md)
 - [Introduce CBL after foundational lecture-based instruction, with adequate preparation of both students and faculty](cbl-introduction-after-foundational-instruction.md)
+- [Scale the combined OMP/FC model to other medical specialties and run multicenter trials to test broader applicability](omp-fc-scale-to-other-specialties.md)
 
 ## Examples
 -

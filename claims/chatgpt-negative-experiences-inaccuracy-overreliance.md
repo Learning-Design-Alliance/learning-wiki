@@ -165,3 +165,4 @@ Participants also reported "the lack of emotional connection and dependence on t
 - [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](ai-feedback-immediacy-advantage-precision-limitation.md) — related
 - [Integrating AIGC instruction surfaced challenges of inconsistent content quality, limited emotional depth, technical adaptability and overreliance on technology](aigc-implementation-challenges-content-emotion-dependence.md) — related
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — related

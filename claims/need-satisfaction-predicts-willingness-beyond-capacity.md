@@ -55,3 +55,4 @@ Partial correlation analyses in Cycle 2 controlling for all baseline measures, w
 - [AI knowledge and attitudes toward AI did not significantly predict teachers' AI integration ability](ai-knowledge-attitudes-not-significant-predictors.md) — related
 - [Basic psychological need satisfaction is strongly associated with learning engagement among medical undergraduates](need-satisfaction-strongly-associated-learning-engagement.md) — related
 - [Knowledge gains after the first VR training round predict later gains in behavioral intention; attitude and self-efficacy gains do not](knowledge-gain-predicts-intention-gain.md) — related
+- [After training, attitude correlated strongly with self-efficacy (r = 0.64) while TPACK showed no significant correlation with behavioral intention (r = 0.14)](attitude-self-efficacy-correlation-tpack-intention-null.md) — related

@@ -55,3 +55,4 @@ Robust ANCOVA (OLS with HC3 robust standard errors) on 35 students (18 instructo
 - [Individual reviewed studies reported statistically significant knowledge and skill gains from e-learning interventions compared with controls](elearning-significant-gains-individual-studies.md) — reports the opposite
 - [ChatGPT feedback significantly improved university students' answer scores in an AR quantum cryptography lab experiment, with a large effect](chatgpt-feedback-improves-ar-quantum-crypto-lab-scores.md) — related
 - [In the AIEB module, AI tool access showed no statistically significant difference in exam marks versus control, alongside reduced score variability.](aieb-ai-tool-no-score-improvement.md) — related
+- [Negative affect toward received feedback did not differ significantly between the AI-assisted and self-generated feedback groups](no-significant-affect-difference-ai-peer-feedback.md) — related

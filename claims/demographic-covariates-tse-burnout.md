@@ -47,3 +47,4 @@ Covariate regressions in the final cross-lagged path models. The article reports
 
 ## Related Claims
 - [More teaching experience is associated with lower teacher self-efficacy and somewhat lower student-rated classroom management and student self-efficacy](experience-negatively-related-tse.md) — related
+- [Gender had no significant effect on any psychological well-being or teacher self-efficacy factor when included as a covariate](gender-covariate-no-significant-effect-teacher-training.md) — related

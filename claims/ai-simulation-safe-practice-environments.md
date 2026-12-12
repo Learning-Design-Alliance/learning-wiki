@@ -149,3 +149,4 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [Virtual patients positively impacted manual skills and theoretical knowledge while reducing anxiety and building confidence with real patients](virtual-patients-dental-education-benefits.md) — related
 - [Students named repetitive practice the VP's most important feature but wanted dual conversation with the virtual patient](vp-repetitive-practice-valued-dual-conversation-wanted.md) — related
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — possibly the same claim (merge candidate)
+- [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — a narrower finding that bears on this claim

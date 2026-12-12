@@ -53,3 +53,4 @@ Anonymous 5-point Likert questionnaire after rotation: "I would act as a teacher
 - [Residents rated IVR training as more enjoyable, easier to use, and with greater teaching capacity than video training, except for implant-specific steps](resident-experience-ratings-ivr-vs-video.md) — related
 - [Students evaluated the serious game as more engaging but the e-module as easier to use](game-more-engaging-emodule-easier-to-use.md) — related
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
+- [First-year students evaluated the DETerminator learning experience positively, with interest in learning mathematics averaging 3.64 and enjoyment of mathematics 3.26 on a 5-point scale](determinant-gbl-student-attitudes-questionnaire.md) — related

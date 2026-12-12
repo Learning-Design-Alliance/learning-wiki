@@ -58,3 +58,4 @@ Reaction-level technology-acceptance survey using a 21-item questionnaire adapte
 - [Participants rated AHlam Na 2.0 positively on all Technology Acceptance Model constructs, with perceived usefulness the highest and intention to use the lowest](ahlam-na-tam-satisfaction-ratings.md) — related
 - [A 14-week structural gamification course improved preservice primary teachers' attitudes and motivation towards physics and chemistry across the past, present and future dimensions](gamified-course-improved-attitudes-motivation.md) — related
 - [Female students reported positive attitudes toward online active learning strategies across cognitive, emotional, and behavioral dimensions](positive-attitudes-online-active-strategies-pe.md) — related
+- [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — related

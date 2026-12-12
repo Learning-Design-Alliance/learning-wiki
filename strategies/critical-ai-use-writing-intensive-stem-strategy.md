@@ -43,6 +43,7 @@ Drawing on Tate et al.'s study of an AI-facilitated writing tool in writing-inte
 - [Train teachers in prompt engineering, evaluating AI-generated responses, ethical and privacy considerations, and integrating AI outputs into pedagogical decision-making](teacher-training-ai-tools-prompt-evaluation-ethics.md)
 - [Scaffolded AI integration with teacher training and reflective tasks to reduce over-reliance](scaffolded-ai-integration-teacher-training-reflective-tasks.md)
 - [Ground AI integration in higher education on core principles of human agency, academic freedom, transparency, ethics, inclusivity, and critical thinking](core-principles-ai-integration-higher-education.md)
+- [Use a faculty-vetted, partially completed AI prompt aligned with TGAP to scale high-quality peer feedback in large classes](faculty-vetted-ai-prompt-peer-feedback-strategy.md)
 
 ## Examples
 -

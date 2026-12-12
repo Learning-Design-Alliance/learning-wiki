@@ -118,3 +118,4 @@ Qualitative interview findings from the discussion of concerns; faculty worried 
 - [The review reports concerns that inappropriate use of emerging technologies can decrease social interaction and critical thinking](inappropriate-tech-use-social-interaction-critical-thinking.md) — related
 - [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on
 - [Pre-service teachers' perceptions of GAI in instructional training are dual-edged: two-thirds intend to continue use while one-third is reluctant](gai-interviews-dual-edged-perceptions.md) — related
+- [GAI use in higher education raises risks of student overreliance, diminished metacognitive engagement, and demotivation for independent study](gai-overreliance-reduces-metacognitive-engagement.md) — related

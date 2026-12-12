@@ -46,6 +46,7 @@ A tutor-selection routine in which the teacher appoints classmates as helpers on
 ## Related Strategies
 
 - [Peer tutoring reading strategy instruction with tutor selection, tutor training, and reading scenarios](peer-tutoring-reading-strategy-instruction-steps.md)
+- [Select and train high-achieving senior students to full skill proficiency before they serve as peer teachers](peer-teacher-selection-proficiency-training.md)
 
 ## Examples
 -

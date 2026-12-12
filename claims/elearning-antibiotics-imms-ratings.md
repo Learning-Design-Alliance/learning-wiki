@@ -52,3 +52,4 @@ Post-completion IMMS survey among 23 of the 28 residents (56% of participants) w
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
 - [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — related
 - [Achievement groups differ significantly in Attention, Relevance, and Confidence but not Satisfaction on the IMMS](anova-imms-achievement-groups.md) — related
+- [Satisfaction and self-confidence scores do not differ significantly between MyDispense and traditional classroom groups](satisfaction-selfconfidence-no-between-group-difference.md) — related

@@ -62,3 +62,4 @@ Mann-Whitney U tests of post-test Metacognitive Awareness Scale scores in a pre-
 - [Gain scores in metacognitive ability were significantly higher for the CCMT group than the control group](ccmt-gain-scores-significantly-higher.md) — related
 - [Before the intervention, the experimental and control groups showed no significant differences in any metacognition dimension](ccmt-pretest-no-group-differences.md) — related
 - [Metacognitive questioning raises eighth-graders' post-intervention metacognition scores relative to regular classroom activities](metacognitive-questioning-metacognition-gains.md) — related
+- [Only cognitive reconstruction, alternative activities, and self-comfort showed significant between-group differences among the strategy sub-dimensions](picture-book-positive-strategy-subdimension-differences.md) — related

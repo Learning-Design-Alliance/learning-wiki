@@ -68,3 +68,4 @@ ANCOVA treatment*gender analysis in the same quasi-experiment (Table 3) failed t
 - [Gender and the interaction between gender and approach were not significant for basic science performance under home related science activities](gender-and-gender-approach-interaction-not-significant-basic-science.md) — related
 - [Reading comprehension post-test scores differed by gender in favor of female third-grade students](gender-effect-favoring-females-third-grade-reading-comprehension.md) — reports the opposite
 - [No statistically significant gender main effect on EFL reading comprehension post-test scores in the Libyan blended learning study](no-gender-main-effect-reading-posttest-libya.md) — related
+- [GIBLEI promoted gender equity in biology attitudes while gender gaps persisted under traditional instruction](giblei-gender-equity-in-attitudes.md) — related

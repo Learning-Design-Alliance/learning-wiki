@@ -79,3 +79,4 @@ The same correlational analysis tested teacher and child characteristics as mode
 - [A short-term EF training administered by regular preschool teachers improves 5-year-olds' interference suppression more than usual practice](teacher-delivered-ef-training-improves-interference-suppression.md) — related
 - [Children with greater pretest reasoning variability showed greater pretest-to-posttest gains in conservation performance during training, in one group measured before and after with no comparison group](pretest-reasoning-variability-predicts-conservation-learning.md) — related
 - [Baseline fitness level moderated intervention effects, with lower-baseline participants showing accelerated improvements across all outcome measures](baseline-fitness-moderates-pa-effects.md) — related
+- [Individual differences in pre-test performance and executive functions predicted the gains obtained by the training](pretest-performance-and-ef-predict-training-gains.md) — related

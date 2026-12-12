@@ -53,3 +53,4 @@ Observational item-level comparison supporting the secondary hypothesis test; de
 - [Both GenAI models underperform on graph-based questions in the 2024 TAQE, scoring below the passing threshold](genai-graph-based-question-weakness.md) — related
 - [Complex Type C integrative questions distinguish models most: the Deepseek-R1 vs. ChatGPT-4o accuracy gap on Type C was nearly 25%](type-c-questions-distinguish-models.md) — related
 - [DeepSeek achieved the highest overall NMLE performance among the four Chinese LLMs tested](deepseek-highest-chinese-llm-nmle-performance.md) — related
+- [Neither ChatGPT nor DeepSeek is universally superior; model performance across educational contexts is task-contingent](no-universal-model-superiority-task-contingency.md) — a broader claim this one bears on

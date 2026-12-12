@@ -50,3 +50,4 @@ Within-group pre/post t-test for the experimental group in the same quasi-experi
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — related
 - [Experimental group showed significant pre-to-post gains on vocabulary test score](experimental-group-pre-post-vocabulary-gains.md) — possibly the same claim (merge candidate)
 - [Within-condition learning gains appeared only in the adaptive condition: RAFT scores rose significantly pre- to post-test while RoR showed no significant improvement](within-condition-gains-only-raft.md) — related
+- [Differentiated instruction significantly increased overall empowered learning scores from pre-test to post-test in the experimental group](di-boosts-empowered-learning-experimental-group.md) — related

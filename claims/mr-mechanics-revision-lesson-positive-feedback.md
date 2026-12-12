@@ -50,3 +50,4 @@ A post-lesson survey of 25 A-level students (Table 2) reports that for deeper un
 - [The majority of students perceived vodcasts as improving understanding of lecture material both as preview and revision tools.](positive-student-perceptions-of-vodcasts-preview-and-revision.md) — related
 - [Students at both introductory and advanced levels perceived the two-level simulations as useful for improving their understanding](students-perceive-quvis-simulations-useful.md) — related
 - [Most students surveyed agreed that didactic stations helped them understand basic control concepts](students-perceive-stations-clarify-basic-control-concepts.md) — related
+- [Most students agreed the strategy encouraged creative ideas and better lesson understanding, and 71.3% held a satisfactory attitude toward six hats](six-hats-student-opinions-satisfactory.md) — related

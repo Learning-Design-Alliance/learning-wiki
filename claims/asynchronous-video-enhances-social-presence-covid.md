@@ -70,3 +70,4 @@ The article attributes to Lowenthal et al. (2020) the report that "asynchronous 
 - [Video-conferencing platforms make it difficult to observe and interact with other groups, isolating in-group from out-group online](online-inter-group-isolation-boundary.md) — related
 - [Learner preferences shifted from favouring on-site facilitation before COVID-19 to satisfaction with remote facilitation afterwards](remote-facilitation-preferences-shifted-after-covid.md) — related
 - [Students infected with Covid-19 report positive affection toward folkloric gamified dance, describing it as fun, connective and supportive](student-affection-toward-folkloric-gamified-dance.md) — related
+- [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](video-feedback-outperforms-written-academic-achievement.md) — related

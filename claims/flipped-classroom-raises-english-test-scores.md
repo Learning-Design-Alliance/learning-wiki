@@ -51,3 +51,4 @@ Independent t test of English proficiency post-test scores between the flipped c
 - [A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester](flipped-translation-competence-posttest-gain.md) — related
 - [The flipped classroom significantly increased instrumental, integrative and intrinsic motivation factors](flipped-classroom-raises-other-motivation-factors.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher final examination scores and a distribution shift toward higher grade intervals](boppps-flipped-higher-final-exam-scores.md) — a broader claim this one bears on
+- [The flipped classroom strategy significantly increased motivation to learn mathematics among 9th-grade female students compared with traditional instruction](fcs-motivation-9th-grade-female-amman.md) — related

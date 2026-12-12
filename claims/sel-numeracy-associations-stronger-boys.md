@@ -57,3 +57,4 @@ Multi-group two-level MSEMs (known-classes function, MLR estimation) comparing g
 - [The knowledge test showed measurement invariance across gender and school grade, with girls and ninth-graders scoring better at small effect sizes](bls-test-measurement-invariance-gender-grade.md) — related
 - [Teenagers’ gender moderates the links between parental socialization and adjustment and academic performance: the model structure is equivalent across gender but the structural relationships are not invariant](gender-moderates-parenting-academic-performance-links.md) — related
 - [Gender does not significantly moderate the relationship between self-management and academic achievement](gender-no-moderation-self-management-achievement.md) — reports the opposite
+- [At grades 4 and 5 girls perform better in reading and report stronger school belonging, while boys perform better in mathematics](gender-gaps-reading-math-belonging-grades-4-5.md) — related

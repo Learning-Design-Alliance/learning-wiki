@@ -59,6 +59,7 @@ The authors' recommendations for implementing WeChat-based PBL, drawn from their
 - [Refine hybrid BOPPPS structures by stressing course interconnections, clearer online instructions, and students-led summary while reducing self-learning burden](hboppps-refinement-strategy.md)
 - [Allocate at least double the session time and favor oral questions and peer instruction](double-time-oral-questions-peer-instruction.md)
 - [Promote PBL in small classes with a shift from passive learner to learning master and reasonable allocation of teaching resources](pbl-small-class-implementation-strategy.md)
+- [Refine the integrated model with richer visual materials, clear team roles, and hyperlinked entry queries](mcd-pbl-improvement-suggestions.md)
 
 ## Examples
 -

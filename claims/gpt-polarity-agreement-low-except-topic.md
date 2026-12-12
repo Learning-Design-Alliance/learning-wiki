@@ -57,3 +57,4 @@ Polarity agreement analysis with instructor feedback as ground truth across five
 - [GenAI feedback aligned more reliably with LA-based ground-truth SRL data than tutor feedback](genai-feedback-reliability-vs-la-ground-truth.md) — related
 - [GPT-4 achieves moderate-to-high agreement with human annotations when applying the five-aspect math feedback rubric, with 76% average label accuracy and a 0.56 average correlation of rubric scores.](gpt4-rubric-agreement-math-feedback.md) — reports the opposite
 - [In API-based evaluation, ChatGPT consistently assesses the formal and structural aspects of physics laboratory reports](chatgpt-api-consistent-formal-assessment.md) — related
+- [GPT-3.5 and GPT-4 produce more readable and consistent feedback observations than human instructors on open-ended writing tasks](gpt-feedback-more-readable-consistent-than-human.md) — related

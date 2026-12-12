@@ -47,3 +47,4 @@ Repeated measures ANCOVAs on the third-grade subsample tested time-by-group inte
 - [Fourth-grade students gained in child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — related
 - [No intervention effects were found for most self-regulation and communication dimensions across student, family, and teacher reports, and none on peer relations for third graders](no-effects-most-ses-dimensions.md) — reports the opposite
 - [Fourth-grade program students improved in conflict, isolation, cooperation, and cohesion, while mutual affection favored the comparison group](fourth-grade-peer-relations-improvement.md) — related
+- [Six of nine social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — related

@@ -72,3 +72,4 @@ Qualitative analysis of model responses to sample questions at four difficulty l
 - [BingChat outperforms ChatGPT on the VNHSGE in all subjects except literature](bingchat-beats-chatgpt-vnhsge-except-literature.md) — related
 - [BingChat matches ChatGPT in the natural combination and exceeds it in the social combination](bingchat-combination-scores-social-superior.md) — related
 - [ChatGPT outperforms BingChat specifically in literature on the VNHSGE](chatgpt-outperforms-bingchat-literature.md) — related
+- [Neither ChatGPT nor DeepSeek is universally superior; model performance across educational contexts is task-contingent](no-universal-model-superiority-task-contingency.md) — related

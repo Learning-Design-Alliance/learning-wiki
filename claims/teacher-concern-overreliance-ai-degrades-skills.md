@@ -69,3 +69,4 @@ RQ4 theme on concerns about overreliance and degradation of core scientific abil
 - [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — related
 - [AI use raises concerns of excessive dependence and decline in deep comprehension, critical thinking, and autonomous learning](ai-dependence-deep-comprehension-decline-concerns.md) — related
 - [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on
+- [Overreliance on AI-generated content could attenuate learners' critical thinking and deep cognitive engagement if not carefully scaffolded](ai-overreliance-attenuates-critical-thinking.md) — a broader claim this one bears on

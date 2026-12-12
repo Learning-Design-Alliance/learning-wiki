@@ -58,3 +58,4 @@ Qualitative finding from the UChicago Consortium's six focus groups with Chicago
 - [Mentees appreciated the remote REU format for flexibility and developing as independent learners](remote-format-independence-benefits.md) — related
 - [Remote collaboration tools enabled a successful hybrid camp edition and new teaching and mentoring opportunities](remote-tools-hybrid-camp-success.md) — related
 - [Regularly scheduled meetings were a productive norm in remote REU labs, with most mentees meeting their mentors more than once a week](remote-reu-meeting-frequency-norms.md) — related
+- [Children's adaptation to ECEC is a long process co-created with peers, parents, and professional caregivers rather than an event at drop-off](transition-long-co-created-process.md) — related

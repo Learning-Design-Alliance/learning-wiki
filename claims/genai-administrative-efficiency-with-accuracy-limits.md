@@ -73,3 +73,4 @@ The review reports Danahy et al.'s (2024) mixed-methods study of AI-supported ve
 - [Foxglove Elementary distributes leadership across staff roles but has few mechanisms to coordinate the work](foxglove-decentralized-leadership-weak-coordination.md) — related
 - [IDs reported that GenAI enhanced collaboration with team members and stakeholders such as SMEs](genai-collaboration-smes.md) — related
 - [Adoption varied across teams: some integrated GenAI as a team collaborator, others restricted it to isolated use cases, and one group discontinued it](genai-team-adoption-variation.md) — related
+- [AI-generated educational content may be imprecise, distorted, or fabricated and should be treated as preliminary drafts requiring verification and refinement](ai-outputs-require-teacher-verification.md) — related

@@ -71,3 +71,4 @@ The authors interpret this shift as possibly reflecting that citing lack of reso
 - [Tutor-related barriers including lack of motivation, work overload from a shortage of trained tutors, and lack of PBL training and experience impede PBL implementation](dbu-pbl-tutor-related-barriers.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
 - [Demanding curriculum characteristics including overload, mandated flexibility constraints, and lack of time hinder implementation](macro-demanding-curriculum-hinders-implementation.md) — related
+- [The review identifies educator resistance and resource constraints as PBL implementation challenges in legal education, with advocacy and partnerships as countermeasures](pbl-legal-implementation-challenges-countermeasures.md) — related

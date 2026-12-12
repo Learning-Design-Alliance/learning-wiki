@@ -56,3 +56,4 @@ PLS-SEM structural results from the Lesotho survey (n = 842) report hedonic moti
 - [Prior research identifies motivational, cognitive, affective, contextual, and ethical factors influencing GenAI adoption among instructors and students](genai-adoption-influencing-factors-review.md) — a broader claim this one bears on
 - [Habit is the strongest predictor of intention to use eLearning-based CPD (β = 0.473)](habit-strongest-predictor-elcpd-intention.md) — related
 - [Acceptance and positive emotions are the strongest positive predictors of students' intention to use ChatGPT frequently](acceptance-positive-emotions-predict-chatgpt-use-intention.md) — related
+- [Hedonic motivation was the strongest predictor of both habit and behavioral intention in computer science students' GenAI adoption](hedonic-motivation-dominates-genai-adoption.md) — related

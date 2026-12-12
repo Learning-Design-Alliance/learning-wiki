@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 369 claims (244 show a difference, 65 mixed, 60 no difference) · 238 studies (85 associational, 84 causal, 29 review, 15 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 59 of 238 report an effect size · 359 claims rest on one study
+> **Evidence** · 371 claims (246 show a difference, 65 mixed, 60 no difference) · 239 studies (85 causal, 85 associational, 29 review, 15 quant-synthesis, 9 design, 8 qualitative, 8 theoretical), `q1`–`q4` · 59 of 239 report an effect size · 361 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -424,6 +424,8 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [Mental-variable changes under AI-driven personalized learning unfold in phases after an adaptation period](../claims/ai-learning-phased-temporal-pattern.md) [~M] — measured as an outcome of the instruction studied
 - [Pleasure and self-efficacy each mitigate anxiety in AI-driven personalized language learning](../claims/pleasure-and-self-efficacy-mitigate-anxiety.md) [+M] — measured as an outcome of the instruction studied
 - [Self-efficacy enhances pleasure while anxiety diminishes self-efficacy in AI-driven learning](../claims/self-efficacy-pleasure-anxiety-pathways.md) [+M] — learners who differ on it differ in outcomes
+- [Baseline state anxiety significantly predicts postintervention state anxiety](../claims/baseline-state-anxiety-predicts-postintervention-anxiety.md) [+M] — learners who differ on it differ in outcomes
+- [Higher trait anxiety predicted lower postintervention state anxiety in the mixed-effects model](../claims/trait-anxiety-negative-predictor-state-anxiety-lmm.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

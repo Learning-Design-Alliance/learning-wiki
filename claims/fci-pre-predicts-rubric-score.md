@@ -49,3 +49,4 @@ Multiple ordered logistic regression on the same quasi-experimental sample, cont
 - [An ordered logistic regression with treatment as the only predictor finds treatment membership raises the odds of a higher rubric score (OR = 1.30)](treatment-ordered-logit-rubric.md) — related
 - [Dosage significantly predicts intervention effects in a linear model (β = 0.03 per hour), but the dosage main effect is no longer significant after controlling for moderators](dosage-slope-nonsignificant-with-moderators.md) — a broader claim this one bears on
 - Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
+- [No significant treatment-group difference remained on the phases and colligative properties assessments once a treatment*Concept Inventory interaction term was modeled](phases-colligative-no-treatment-effect-cci-interaction.md) — related

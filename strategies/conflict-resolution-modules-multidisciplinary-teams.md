@@ -52,6 +52,7 @@ Based on the conflict and communication breakdowns observed, the authors recomme
 - [Establish Group Norms](establish-group-norms.md)
 - [Team-Building Through Problem-Based Learning](team-building_through_problem-based_learning.md)
 - [Establish group norms and procedural roles, delegate authority, and monitor group dynamics to foster student accountability.](group-roles-norms-accountability.md)
+- [Establish mentor training programmes covering communication, feedback, goal setting, conflict resolution, and cultural competence](mentor-training-programmes-surgical-education-strategy.md)
 
 ## Examples
 -

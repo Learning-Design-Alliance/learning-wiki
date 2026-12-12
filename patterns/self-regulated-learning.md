@@ -160,6 +160,10 @@ This pattern is scoped to regulation attached to subject-matter tasks over a uni
 - [Both SRL strategies improved speaking from pre-test to immediate and delayed post-tests, with gains persisting in the long run](../claims/srl-strategies-short-long-run-speaking-gains.md) [+W]
 - [Students who could already self-regulate their learning had less need for the reflection app](../claims/self-regulating-students-less-need-reflection-app.md) [~W]
 
+## Examples
+
+- [Embed explicit metacognitive scaffolds (Reflective Prompting, Explain-Back training, SRL portfolios) around AI-mediated learning](../strategies/reflective-prompting-explain-back-srl-portfolios.md)
+
 ## Key Sources
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)
 - Lallé, S., Mudrick, N., Conati, C., Taub, M., Azevedo, R. (2017). On the Influence on Learning of Student Compliance with Prompts Fostering Self-Regulated Learning. Proceedings of the 10th International Conference on Educational Data Mining. https://educationaldatamining.org/EDM2017/

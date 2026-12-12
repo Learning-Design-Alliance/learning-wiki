@@ -45,3 +45,6 @@ Narrative review attribution: the review reports, citing Mitchell et al. (2011),
 ## Related Claims
 - [Project-based learning is widely used in SynBio course designs and is associated with improved achievement, motivation, conceptual understanding, and collaboration skills](pbl-synbio-course-effectiveness.md) — a broader claim this one bears on
 - [Interviews with industry and students identified required competencies and shaped three guiding principles for a QIS undergraduate program](qis-program-interviews-competencies.md) — related
+- [ACBL participants reported increased collaboration and communication skills](acbl-collaboration-communication-gains.md) — related
+- [iGEM participants published more research papers, received more research grants, and enrolled in postgraduate education at higher rates than controls](igem-acbl-academic-achievement-outcomes.md) — a narrower finding that bears on this claim
+- [iGEM-based ACBL participants scored higher than matched controls on research-process abilities including literature processing, experimental design, presentation, and grant management](igem-acbl-research-ability-gains.md) — a narrower finding that bears on this claim

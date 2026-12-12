@@ -76,6 +76,7 @@ For curriculum design, the chapter recommends a transdisciplinary approach in wh
 - [Structured cross-disciplinary mechanisms: interdisciplinary laboratories and 'AIGC + discipline' micro-programmes](interdisciplinary-labs-aigc-microprogrammes.md)
 - [Develop modular quantum sensing curricular resources that integrate into existing undergraduate quantum-related courses](modular-quantum-sensing-curricular-resources.md)
 - [Incorporate a module on the ethical use of AI in academic publishing into information-culture coursework](information-culture-module-ethical-ai.md)
+- [Embed project-based AI modules targeting both techno-mathematical literacy and AI self-efficacy in engineering curricula](project-based-ai-modules-tml-ai-self-efficacy.md)
 
 ## Examples
 -

@@ -68,3 +68,4 @@ The same cross-country ranking continues: 'it is followed in the order of import
 - [HR managers prioritize collaboration/team working while academicians prioritize communication and then problem-solving among graduate skills](bakay-hr-collaboration-academic-communication-priority.md) — related
 - [Authentic assessment designs most commonly target knowledge construction and 21st-century skills, with digital literacy rarely addressed](aa-cognitive-challenges-knowledge-and-21st-century-skills.md) — related
 - [Outreach participants report frequent use of and preparation in 21st-century career skills including communication, creativity, and networking](outreach-career-skills-use-preparation.md) — related
+- [Attention to students and their education experiences became increasingly important in the 21st century](attention-to-student-education-experiences-increasing-21st-century.md) — related

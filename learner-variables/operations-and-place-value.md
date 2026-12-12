@@ -13,7 +13,7 @@ generated:
 # Operations and Place Value
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 118 claims (86 show a difference, 19 mixed, 13 no difference) · 76 studies (39 causal, 18 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 17 of 76 report an effect size · 114 claims rest on one study
+> **Evidence** · 119 claims (87 show a difference, 19 mixed, 13 no difference) · 77 studies (39 causal, 19 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 17 of 77 report an effect size · 115 claims rest on one study
 
 ## Description
 This page brings together two factors from the Learner Variability Navigator. Operations covers addition, subtraction, multiplication and division: at first learners treat an operation as an instruction about which calculation to do, and LVN stresses that they also need a conceptual understanding of what each operation means, which lets them estimate an approximate answer as well as calculate an exact one quickly and accurately. Place value is understanding that in the base-ten system the same digit stands for different values (ones, tens, hundreds) depending on its position, which children work out as they explore the size of numbers and how numbers relate.
@@ -165,6 +165,7 @@ Operations are assessed with standardised numerical operations subtests that ask
 - [After a 14-day schema teaching intervention, third-grade students completed mental addition and subtraction post-tests significantly faster than traditionally trained controls](../claims/schema-teaching-faster-mental-arithmetic-posttest.md) [+M] — measured as an outcome of the instruction studied
 - [Instructional sequence led to statistically significant posttest differences at the .01 level, accounting for an estimated .39 of posttest variance](../claims/instructional-sequence-significant-posttest-effect.md) [+M] — measured as an outcome of the instruction studied
 - [Money contexts and iterative lesson ordering each reduced digit alignment errors when adding and subtracting decimals](../claims/money-context-and-iterative-ordering-reduce-alignment-errors.md) [+M] — measured as an outcome of the instruction studied
+- [Gaps in performing arithmetic operations with decimal numbers were particularly evident in written division, where the quotient-comparison task reached only M = 0.42](../claims/written-division-decimals-gap.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Numerical Operations Subtest of the Wechsler Individual Achievement Test (WIAT-III)** (Wechsler, 2009): Standardized test of procedural knowledge of Operations: writing numbers, counting and solving arithmetic problems, up to fractions and negative integers.

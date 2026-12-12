@@ -67,6 +67,7 @@ The authors' forward-looking recommendations for strengthening VSP-based psychia
 - [Integrate more hands-on labs, collaboration, and expanded project time in future camp iterations](qcamp-future-improvements-strategy.md)
 - [Use the diverse e-learning activity repertoire (microlearning, gamification, adaptive quizzes, virtual patients) matched to learning needs](elearning-activity-repertoire-medical-education.md)
 - [Add an emergency dispatching and drill knowledge module to the virtual simulation platform in version 2.0](add-emergency-dispatch-drill-module-platform-v2.md)
+- [Evaluate AI virtual patient training platforms with randomized controlled designs and objective competence assessments](rct-objective-competence-evaluation-strategy.md)
 
 ## Examples
 -

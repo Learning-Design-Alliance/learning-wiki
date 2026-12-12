@@ -54,3 +54,4 @@ The article's summary of validity evidence from the Chicago Public Schools analy
 - [Classroom observations revealed subtle but decisive teaching differences correlated with the difference in learning outcomes](observed-classroom-differences-correlated-with-outcomes.md) — related
 - [All seven dimensions of instructional practice with quantitative data are modestly but significantly related to teachers' value-added scores](observation-dimensions-modestly-significantly-related-to-value-added.md) — related
 - [The three Pittsburgh teacher effectiveness measures are positively, moderately correlated, suggesting they are valid and complementary](pittsburgh-teacher-measures-moderately-correlated.md) — related
+- [Mathematics teaching quality instruments primarily measure enactment of teaching practice, most often through classroom observation, with a smaller set measuring approximations of practice](math-teaching-quality-instruments-enactment-dominant.md) — related

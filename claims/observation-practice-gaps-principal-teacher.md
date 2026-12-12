@@ -52,3 +52,4 @@ Statewide survey of educators from 24 districts (2015). A parallel item found 93
 - [Developers of the principal practice instruments provided only partial information about the instruments' reliability and validity](practice-instrument-partial-reliability-validity-info.md) — related
 - [Effects of collaborative instruction are mostly the same size whether interventions used trained teachers or assistants without teaching qualifications](assistant-vs-trained-teacher-similar-effects.md) — related
 - [Most treatment teachers and principals rated the study's feedback as more useful, specific, objective, and actionable than their districts' existing feedback](educators-rated-study-feedback-more-useful.md) — related
+- [Mathematics teaching quality instruments primarily measure enactment of teaching practice, most often through classroom observation, with a smaller set measuring approximations of practice](math-teaching-quality-instruments-enactment-dominant.md) — related

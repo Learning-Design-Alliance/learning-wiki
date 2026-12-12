@@ -75,3 +75,4 @@ Discouragement item (n=219 responses). The inaccuracy reason was rated 'a lot' b
 - [Trust in ChatGPT's outputs was low overall and correlated positively with usage frequency](chatgpt-trust-correlates-with-usage-frequency.md) — related
 - [Interviews identify CV creation and review challenges: structure confusion, over-describing of skills, inaccuracies and trust issues](interview-cv-creation-review-challenges.md) — related
 - [Perceived benefit of GenAI for learning was positive across all cohorts and by 2025 100% of respondents rated it positive or strongly positive](perceived-benefit-genai-learning-uniformly-positive-2025.md) — related
+- [AI-assisted students uniformly used generative AI, mostly drafting with the provided prompt and then modifying the output](ai-group-usage-prompt-then-modify-pattern.md) — related

@@ -91,6 +91,7 @@ The study's concluding recommendation is that ethical AI use in higher education
 - [Use the synthesized AIL/AITC domain mapping to structure faculty development pathways, curriculum review, and institutional AI governance in higher education](use-domain-mapping-faculty-development.md)
 - [Provide educator training and establish clear ethical guidelines for responsible AI use in science education](ai-teacher-training-ethical-guidelines-strategy.md)
 - [Institutions should implement AI literacy training, ethical guidelines, and curriculum redesign for generative AI adoption](institutional-ai-literacy-ethics-curriculum-strategies.md)
+- [Establish communities of critical AI practice with ongoing institutional support for teachers](communities-of-critical-ai-practice.md)
 
 ## Examples
 -

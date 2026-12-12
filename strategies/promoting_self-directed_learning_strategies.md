@@ -85,6 +85,7 @@ Self-directed learning is not discovery learning: the strategies that make indep
 - [Directly instruct learning strategies in course context: model strategies with think-alouds, explain benefits, and train with practice and feedback over time](direct-instruction-learning-strategies-metacognition.md)
 - [Scaffold reflection prompts in assessment tasks early, then remove the scaffolding to promote autonomy](scaffold-reflection-prompts-assessment-tasks.md)
 - [Teach critical thinking strategies explicitly, within subject matter, with staged practice and fading cues](explicit-contextualized-critical-thinking-strategy-teaching.md)
+- [Embed explicit metacognitive scaffolds (Reflective Prompting, Explain-Back training, SRL portfolios) around AI-mediated learning](reflective-prompting-explain-back-srl-portfolios.md)
 
 ## Related Elements
 - [Think-Aloud](../elements/think-aloud.md) — how teachers make self-regulatory decisions visible

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-12
 sources:
   - id: hayrettin-gümüşdağ-2019
     resource: "https://doi.org/10.13189/ujer.2019.070231"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` In the experimental group, pre-post comparisons were statistically significant (p<0.05) for running, throwing ball, catching ball, long jump and vertical jump, while stopping was not significant. [→ Hayrettin Gümüşdağ 2019](#hayrettin-gumusdag-2019)

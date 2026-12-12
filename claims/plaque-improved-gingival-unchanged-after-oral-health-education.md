@@ -54,3 +54,4 @@ Clinical examinations using Silness & Löe plaque and gingival indices at baseli
 - [Gingival health and caries did not differ between the EL and TL groups; caries increased significantly in both groups at 18 months](gingivitis-caries-no-group-differences.md) — related
 - [Computer-based Fones training yields a significant group×time interaction for gingivitis in a randomized controlled trial](fones-cbt-gingivitis-interaction.md) — related
 - [Fones training effects on skills and gingivitis persist across 6, 12, and 28 weeks, while Bass never differs significantly from control](fones-effects-persist-bass-null.md) — related
+- [Plaque index decreased in both study groups but the between-group difference was not statistically significant, and the group effect remained non-significant after ANCOVA adjustment for baseline plaque](happy-teeth-plaque-no-between-group-difference.md) — related

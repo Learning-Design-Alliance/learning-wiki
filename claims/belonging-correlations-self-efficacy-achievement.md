@@ -48,4 +48,4 @@ The review reports, per Korpershoek et al.'s meta-analysis, that "the correlatio
 - [Belonging](../learner-variables/belonging.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
--
+- [Naive OLS effects in both directions are small, at about 0.1 SD per 1 SD of the predictor](ols-effects-small-about-0-1-sd.md) — related

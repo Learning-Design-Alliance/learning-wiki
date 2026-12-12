@@ -75,3 +75,4 @@ Descriptive n-gain analysis of MAI scores across eight aspects (declarative, pro
 - [Metacognitive strategies embedded in a science methods course increased prospective teachers’ metacognitive awareness](metacognitive-strategies-increased-prospective-teacher-metacognitive-awareness.md) — related
 - [CirGI students' metacognitive skills increased on all indicators, with the largest gain in evaluation and the smallest in planning](cirgi-metacognitive-gains-evaluation-highest-planning-lowest.md) — related
 - [Metacognitive instruction increased students' declarative knowledge of the taught metacognitive skills](metacognitive-instruction-declarative-knowledge-gains.md) — related
+- [Fifteen of 19 studies showed statistically significant posttest differences favoring AI groups, with effect sizes ranging from g = –0.244 to g = 6.470](ai-effect-sizes-favor-experimental-groups-forest-plot.md) — related

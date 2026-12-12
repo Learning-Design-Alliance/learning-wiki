@@ -51,3 +51,4 @@ Compression-quality secondary endpoints from the manikin data at skill assessmen
 - [Pre-training compression frequency and depth averages fell within AHA ranges, but quality was inadequate because the two parameters rarely occurred simultaneously](compression-frequency-depth-within-range-but-quality-inadequate.md) — related
 - [CPR feedback devices during training improve compression rate compliance immediately after training (SMD 0.45)](feedback-devices-improve-rate-compliance-acquisition.md) — reports the opposite
 - [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — related
+- [No significant differences between mixed reality and manikin groups in compression rate, optimal-rate percentage, time to call for a defibrillator, or no-flow time](no-difference-cc-rate-defibrillator-time-noflow.md) — related

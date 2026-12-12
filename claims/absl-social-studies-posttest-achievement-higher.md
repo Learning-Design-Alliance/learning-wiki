@@ -69,3 +69,4 @@ Tukey multiple-comparison post-hoc test on the same post-test data. Mean differe
 - Pre-service teachers taught probability with the ABSL approach achieved significantly higher post-test scores than those taught with traditional methods — related
 - [Summative academic performance in the AI-supported Reproduction module does not significantly differ from traditionally taught modules](no-significant-summative-performance-difference-ai-module.md) — related
 - [Seventh-grade social studies students using an interactive e-book achieved significantly higher post-test knowledge scores than students using printed textbooks](interactive-ebook-higher-posttest-social-studies.md) — related
+- [Fifteen of 19 studies showed statistically significant posttest differences favoring AI groups, with effect sizes ranging from g = –0.244 to g = 6.470](ai-effect-sizes-favor-experimental-groups-forest-plot.md) — a broader claim this one bears on

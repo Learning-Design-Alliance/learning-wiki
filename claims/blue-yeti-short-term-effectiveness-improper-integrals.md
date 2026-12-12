@@ -47,3 +47,4 @@ Quasi-experimental pre- and post-test study of first-year computer science stude
 ## Related Claims
 - [Blue Yeti Medium Term Midterm Outperformance](blue-yeti-medium-term-midterm-outperformance.md)
 - [Experimental-group students reported a very high level of agreement with the effectiveness of game-based learning after playing Blue Yeti](blue-yeti-student-attitudes-gbl.md) — related
+- [Within the experimental group, first-year students' determinant calculation scores rose from 4.38 on the pre-test to 5.82 on the post-test after a single game-based learning session, with effect size r of 0.63](determinant-gbl-short-term-score-improvement.md) — related

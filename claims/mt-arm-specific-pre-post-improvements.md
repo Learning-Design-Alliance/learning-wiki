@@ -55,3 +55,4 @@ Within-group pre-post contrasts from the cluster-randomized trial of secondary s
 - [Perceived acceptance in the group and stress-management strategies are proposed mechanisms for play therapy reducing insecure attachment](group-acceptance-mechanism-insecure-attachment.md) — related
 - [EI mediates the relationship between mindfulness and both well-being and school results](ei-mediates-mindfulness-well-being-achievement.md) — related
 - [Majorities in both arms preferred traditional teacher-led workshops over the self-directed video format, with the instructor-led arm preferring it more](learners-prefer-traditional-instructor-led-workshop.md) — related
+- [The EmpowerTeach program significantly improved all six psychological well-being factors in the experimental group compared to the control group](empowerteach-improves-psychological-well-being-factors.md) — related

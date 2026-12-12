@@ -117,3 +117,4 @@ The review reports, citing Frederiksen et al. (2020) in surgical training, that 
 - [Learner satisfaction, enjoyment, and willingness to repeat training are similar between VR and HFS despite lower VR familiarity](vr-hfs-satisfaction-similar.md) — related
 - [Team-based mixed reality CPR simulation increased nurses' motivation of learning transfer compared with written CPR materials](mr-team-cpr-simulation-learning-transfer-motivation.md) — related
 - [Team-based mixed reality CPR simulation produced higher learning immersion in simulation than written CPR materials](mr-team-cpr-simulation-learning-immersion-increase.md) — related
+- [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — related

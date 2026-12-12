@@ -68,3 +68,4 @@ Descriptive gain statistics from the same quasi-experimental pre/post comparison
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
 - [PBL-treated undergraduates produced higher-quality problem solutions than non-PBL controls](pbl-improves-solution-quality-malaysian-undergraduates.md) — related
 - [Students in both a graphic-organizer/worksheet section and a clicker-case-study section of introductory biology showed significant conceptual learning gains, with no significant between-section difference](similar-learning-gains-graphic-organizers-versus-clicker-cases.md) — related
+- [PBL with professional cloud tools produced significantly higher post-test programming scores than traditional instruction](cl-pbl-cloud-posttest-significant.md) — a narrower finding that bears on this claim

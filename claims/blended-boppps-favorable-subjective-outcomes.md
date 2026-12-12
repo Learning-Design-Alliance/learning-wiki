@@ -99,3 +99,5 @@ Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for 
 - [Blended-group students reported that the model improved their autonomous learning](wechat-tbl-flipped-autonomous-learning.md) — a narrower finding that bears on this claim
 - [DDBOO students rated learning interest, motivation, self-learning skill, knowledge mastery, teamwork, problem-solving and innovation higher than LBL students](ddboo-higher-self-perceived-competence.md) — related
 - [Blended learning students reported significantly greater development of problem-solving skills and ability to work as a team member than online flipped classroom students, both surviving Bonferroni correction](generic-skills-problem-solving-teamwork-higher-blended.md) — related
+- [71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability](cbl-student-perception-favorable.md) — related
+- [The review asserts PBL in legal education cultivates problem-solving, self-directed learning, teamwork, interest, and critical thinking](pbl-cultivates-legal-practice-competencies.md) — related

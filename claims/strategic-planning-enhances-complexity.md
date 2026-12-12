@@ -50,3 +50,4 @@ Narrative review section 5.1.2: the review reports Crookes (1989) found "10- min
 - [Planning effects on performance in test contexts are mixed, appearing for high-proficiency learners and high-load tasks but not overall](planning-in-test-contexts-mixed-effects.md) — related
 - [Written-complexity, accuracy, and fluency measures show non-significant changes after one year of EMI, with descriptive shifts toward more subordinate clauses and longer sentences](emi-caf-writing-non-significant.md) — related
 - [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related
+- [The experimental group's gains exceeded the control group's on each CAF measure — fluency, accuracy, and complexity (between-group d = 0.93, 0.94, and 0.96)](ai-flashcards-caf-gains-exceed-control.md) — related

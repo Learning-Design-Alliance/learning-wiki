@@ -57,3 +57,7 @@ Pretest-posttest control group experiment with 62 tenth-grade students randomly 
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](sage-worksheet-theory-plus-interactive-examples.md) — related
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](geogebra-react-higher-geometry-concept-understanding.md) — related
 - [GeoGebra based teaching produces greater increases in students' self-efficacy than conventional learning](geogebra-teaching-increases-self-efficacy.md) — related
+- [Before the intervention, the GeoGebra and control groups showed no significant difference in prerequisite function knowledge](geogebra-groups-equivalent-pretest-quadratic.md) — related
+- [Experimental-group students outperformed control-group students on all three quadratic-function conceptual outcomes of the post-test](geogebra-improves-quadratic-conceptual-outcomes.md) — a narrower finding that bears on this claim
+- [GeoGebra-integrated instruction produced significantly higher Grade 9 post-test achievement in quadratic functions than traditional chalk-and-talk instruction](geogebra-instruction-improves-quadratic-achievement.md) — related
+- [Students taught with GeoGebra-integrated instruction reported high motivation and positive perceptions toward learning quadratic functions](geogebra-instruction-raises-quadratic-motivation.md) — related

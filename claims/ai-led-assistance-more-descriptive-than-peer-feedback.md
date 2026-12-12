@@ -51,3 +51,4 @@ The review reports, citing Banihashem et al. (2024), that "AI-led assistance ten
 - [Most AI assistance was correct and specific, but most instances lacked justifications](ai-assistance-informativeness-correct-but-lacking-justifications.md) — related
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — related
 - [Uptake of AI assistance in peer feedback was low, with just 9% of AI suggestions leading to revisions](low-uptake-ai-assistance-peer-feedback.md) — related
+- [ChatGPT provides more descriptive feedback while peers excel at identifying problems, and students prefer mixed feedback from ChatGPT, peers, and teachers](chatgpt-descriptive-feedback-peers-problem-identification.md) — related

@@ -50,3 +50,4 @@ The review attributes to Barcaui's (2025) randomized controlled trial, with 120 
 - [Undergraduates learning IoT tasks in VR with ChatGPT-integrated feedback reached significantly higher cognitive levels on memory, understanding, and application tasks than peers receiving traditional VR feedback](gpt-feedback-vr-higher-cognitive-levels.md) — related
 - [VR-based basic life support training shows comparable three-month retention to traditional training despite lower immediate post-training scores](vr-bls-comparable-three-month-retention.md) — related
 - [ChatGPT use can inflate subjective mastery without stronger retention (borrowed competence)](borrowed-competence-chatgpt-mastery-retention.md) — possibly the same claim (merge candidate)
+- [ChatGPT-supported personalized adaptive learning improves knowledge mastery compared with traditional teaching in undergraduate political science](chatgpt-pal-knowledge-mastery-gain.md) — reports the opposite

@@ -60,3 +60,4 @@ Within-group paired sample t tests (Table 3) in the treatment group of the rando
 - [A four-week stressful-constraints soccer program maintained resilience characteristics at follow-up, whereas the control group showed a significant decline](stressful-constraints-maintain-resilience-characteristics.md) — related
 - [A stressful-constraints program reduced worry from preintervention to postintervention, with no significant further change at follow-up](stressful-constraints-reduce-worry.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
+- [Pre-to-post gains in self-efficacy mediated the effect of the OWC on reductions in perceived stress](self-efficacy-gains-mediated-owc-stress-reduction.md) — related

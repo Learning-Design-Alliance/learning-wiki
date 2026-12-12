@@ -67,3 +67,4 @@ Secondary null analysis in the same study comparing term-6 (47 students) and ter
 - [Perceived transformational teacher leadership style is significantly associated with midwifery students' clinical self-efficacy (r=0.55)](transformational-leadership-correlated-midwifery-self-efficacy.md) — related
 - [Perceived transactional leadership also correlates with self-efficacy (r=0.584), while passive-avoidant leadership shows no significant association](transactional-correlated-passive-avoidant-not-self-efficacy.md) — related
 - [Self-efficacy was good in 53.3% of midwifery students, moderate in 42.2%, and poor in 4.3%](midwifery-self-efficacy-distribution-2013-cohort.md) — related
+- [Teachers report being happier working with transformational leaders than with laissez-faire and transactional leaders](transformational-leadership-teacher-happiness.md) — related

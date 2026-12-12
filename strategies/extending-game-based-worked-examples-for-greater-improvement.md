@@ -43,6 +43,7 @@ The authors' forward-looking recommendation, prompted by a gain they call small.
 - [Worked Examples For Game Based Puzzle Problem Solving](../designs/worked-examples-for-game-based-puzzle-problem-solving.md)
 - [Deliver examples with fading (completion strategy) and random (interleaved) sequencing, and promote active processing via self-explanation, subgoal labeling, and comparison](fade-interleave-and-activate-examples-delivery.md)
 - [Add explanations to completed Parsons puzzle blocks to support understanding of difficult details](add-explanations-to-parsons-blocks-strategy.md)
+- [Treat a short-term game-based gain as insufficient and seek additional options to increase the medium-term effect](seek-options-increase-medium-term-gbl-effect.md)
 
 ## Examples
 -

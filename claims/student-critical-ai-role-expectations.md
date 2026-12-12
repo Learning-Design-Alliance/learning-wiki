@@ -125,3 +125,5 @@ Critical-reflection items of the post-course questionnaire (n=29 respondents). S
 - [ChatGPT can engage EFL students in the writing classroom but its use can impose heavy cognitive demands](chatgpt-engagement-cognitive-load-tradeoff.md) — related
 - [Students perceived ChatGPT as a knowledgeable instructor, a friendly learning-context creator, and a passionate learning motivator](ai-three-roles-instructor-context-motivator.md) — related
 - [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
+- [Teachers valued AI-mediated feedback particularly during the joint-construction phase of the Teaching and Learning Cycle](ai-mediated-feedback-valued-joint-construction-tlc.md) — related
+- [ChatGPT and DeepSeek show complementary pedagogical strengths in higher education: ChatGPT in creative ideation and motivation, DeepSeek in analytical accuracy](chatgpt-deepseek-complementary-strengths.md) — related

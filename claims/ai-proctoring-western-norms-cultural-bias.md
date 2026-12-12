@@ -54,3 +54,4 @@ This is the review's own methodological-limitation argument, offered without emp
 - Recent ITS research shows a strong WEIRD bias, with approximately 75% of papers having a first author in a Western, Educated, Industrialized, Rich, Democratic country — related
 - [Machine learning models trained on homogenous Western datasets risk algorithmic bias and epistemological dissonance when deployed in nursing education in Asia and Africa](algorithmic-bias-western-trained-health-ai.md) — related
 - [AI writing platforms frequently misflag locally appropriate Pakistani English expressions as errors](ai-flags-pakistani-english-as-errors.md) — related
+- [Generative AI models trained predominantly on Western corpora risk reproducing and amplifying cultural biases in LMIC educational settings](western-corpora-cultural-bias-risk-lmic-ai.md) — possibly the same claim (merge candidate)

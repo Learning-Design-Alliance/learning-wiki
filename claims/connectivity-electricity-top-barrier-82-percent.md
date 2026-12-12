@@ -58,3 +58,4 @@ Descriptive survey result on barriers to online learning among 824 pre-clinical 
 - [Substantial minorities of faculty and students lacked access to hardware, software and reliable internet during the Spring 2020 online transition](logistical-access-challenges-online-transition.md) — related
 - [Daily access to electricity, internet, and the learning hub were the main obstacles reported by Kakuma students](electricity-internet-hub-access-barriers.md) — related
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
+- [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — related

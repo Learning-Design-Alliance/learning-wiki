@@ -49,3 +49,4 @@ Descriptive hidden decimal task (Resnick et al., 1989) administered for descript
 - [Domain-general cognitive abilities predict at-risk fourth graders' decimal magnitude understanding](cognitive-predictors-decimal-magnitude-at-risk-fourth-graders.md) — related
 - [Cognitive abilities correlate with decimal label use patterns](cognitive-abilities-correlate-decimal-label-use.md) — related
 - [Place value labels correlate positively with decimal magnitude understanding; whole number labels negatively](place-value-labels-correlate-decimal-magnitude.md) — related
+- [Incorrectly determined intermediate decimal numbers prevented students from solving multi-step problems correctly even when an appropriate strategy was selected](intermediate-decimal-errors-block-problem-solving.md) — related

@@ -72,3 +72,4 @@ Fisher's LSD post hoc analysis of interaction effects in the same 2×2 ANOVA fou
 - The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
 - The achievement gain of the multimedia group was statistically significantly higher than the gain of the traditionally taught group — related
 - Pupils taught with the IWB and XERTE resource scored no better on post-tests than pupils taught traditionally — related
+- [Mathematical knowledge on the geometry ethnomathematical task did not increase significantly after the intervention](pbedm-geometry-task-no-significant-gain.md) — reports the opposite

@@ -52,3 +52,5 @@ Quantitative comparison of self-efficacy item 3 between male and female students
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related
 - [Male and female engineering students differ in self-efficacy and perceived difficulty despite equivalent exam performance](gender-belief-gap-without-performance-gap-engineering-cs1.md) — related
 - [Theoretical knowledge scores rose significantly after the hybrid BOPPPS internship, and the pre-internship gender difference was no longer present afterwards](boppps-gyn-prepost-gain-gender-gap-closed.md) — related
+- [AI self-efficacy levels of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-ai-self-efficacy-engineering-candidates.md) — related
+- [TmL scores of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-tml-engineering-candidates.md) — related

@@ -53,3 +53,6 @@ Three meta-analyses of experimental studies (chess, music instruction, WM traini
 - [Longer duration of chess training positively moderates its effect on academic and cognitive outcomes](chess-duration-positive-moderator.md) — related
 - [Chess instruction shows a moderate overall positive effect on children's academic and cognitive skills (g = 0.338)](chess-instruction-moderate-overall-effect.md) — a narrower finding that bears on this claim
 - [N-back training produces very small transfer effects to fluid intelligence and cognitive control tasks](nback-training-very-small-far-transfer-gf-control.md) — a narrower finding that bears on this claim
+- [Chess instruction significantly improved young children's attention compared with no-instruction controls (Cohen's d = 0.85)](chess-teaching-improves-attention-young-children.md) — a narrower finding that bears on this claim
+- [Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)](chess-teaching-improves-math-scores.md) — a narrower finding that bears on this claim
+- [Chess instruction significantly improved young children's patience compared with no-instruction controls (Cohen's d = 0.80)](chess-teaching-improves-patience-self-discipline.md) — a narrower finding that bears on this claim

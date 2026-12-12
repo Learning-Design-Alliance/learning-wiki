@@ -81,3 +81,4 @@ A meta-analysis of 52 studies (125 effects) of whole-classroom reading-strategy 
 - [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — related
 - In the aggregate sample, IC effects on standardized outcomes appear in only one content area exam — related
 - [Effect size is moderated by content domain, being especially weak in humanities and language learning](ere-moderated-by-content-domain.md) — related
+- [Effects of active methodologies are design-dependent, with stronger gains under authentic tasks, explicit scaffolding, and aligned assessment, and a documented risk of cognitive overload](active-methodologies-design-dependent-effects.md) — reports the opposite

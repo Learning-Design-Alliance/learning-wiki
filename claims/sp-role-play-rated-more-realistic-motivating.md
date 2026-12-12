@@ -71,3 +71,4 @@ Overall assessment of the role play on a six-point scale from 1 (insufficient) t
 - [Students reported very high satisfaction with the standardised patient interactions, valuing realism, SP feedback and debrief sessions](sp-workshop-high-satisfaction.md) — related
 - [Role play in CST is reported to increase empathy and provide safe practice, but students note artificiality and poor acting authenticity](role-play-benefits-and-artificiality-cst.md) — related
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
+- [Participants rated CBT Trainer moderately favorably against traditional peer role-play (mean 5.90/10)](cbt-trainer-moderate-favorability-vs-role-play.md) — related

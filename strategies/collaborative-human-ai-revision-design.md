@@ -53,6 +53,7 @@ The article proposes a "Collaborative Human-AI Revision Design" that systematica
 - [Use AI tools to support assessment, feedback and monitoring of learner progress](ai-supported-assessment-and-feedback-strategies.md)
 - [Sequence course quests and gamified GamiChallenges through the planning, composition, and revision phases of scientific writing](quest-gamichallenge-writing-sequence.md)
 - [Draft-first hybrid feedback protocol: unassisted initial draft, guided Copilot interaction, then teacher evaluation](draft-first-copilot-feedback-protocol.md)
+- [Four-phase AI-integrated programming curriculum moving from novelty trigger to collaborative co-creation](four-phase-ai-integrated-programming-curriculum.md)
 
 ## Examples
 -

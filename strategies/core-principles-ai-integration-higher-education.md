@@ -72,6 +72,7 @@ The chapter establishes six core principles (Table 3) to guide AI use in higher 
 - [Six recommendations for educators addressing AI in Physics education](educator-recommendations-ai-physics-education.md)
 - [Educate students on the technical and ethical challenges of generative AI and the critical thinking needed to engage with such tools](ai-literacy-and-ethics-education-strategy.md)
 - [Use a four-dimension stakeholder checklist to assess whether educational AI aligns with cognitive, pedagogical, emotional, and ethical principles](stakeholder-checklist-responsible-educational-ai.md)
+- [Shift institutional professional development toward Pedagogical AI Orchestration and require human validation filters for AI feedback](pedagogical-ai-orchestration-training-and-guardrails.md)
 
 ## Related Principles
 - 

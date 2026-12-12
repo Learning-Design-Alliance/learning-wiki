@@ -63,3 +63,4 @@ This is a well-documented single-site qualitative case study (q2) with real meth
 - [Collectively mourning extinct or near-extinct more-than-human entities facilitates recognition of the more-than-human as co-participants in shared reality](species-eulogy-fosters-more-than-human-recognition.md) — related
 - [Sustaining large-scale online teacher communities of practice is generally more difficult than creating them](sustaining-online-teacher-cops-harder-than-creating.md) — related
 - [The COVID-19 pandemic disrupted relational and tacit knowledge transfer in the cross-continental project, though explicit knowledge transfer continued via communication technologies](covid-disruption-tacit-knowledge-transfer.md) — related
+- [Children's adaptation to ECEC is a long process co-created with peers, parents, and professional caregivers rather than an event at drop-off](transition-long-co-created-process.md) — related

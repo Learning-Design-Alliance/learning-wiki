@@ -63,3 +63,4 @@ Semi-experimental study with 40 EFL learners aged 16-18 in Rasht, Iran, randomly
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related
 - [Students taught by WRD-trained teachers achieve significantly higher learning outcomes than students in control classes](wrd-trained-teachers-boost-student-achievement.md) — related
 - EFL students using Web 2.0 learner-created content scored significantly higher on a vocabulary post-test than a lecture-based control group — related
+- [Dictionary-integrated PBL produced a higher module pass rate than traditional PBL (100% vs 98.6%)](mcd-pbl-higher-pass-rate.md) — related

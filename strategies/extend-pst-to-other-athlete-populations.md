@@ -47,6 +47,7 @@ The authors propose taking the imagery and self-efficacy methodology beyond the 
 - [Teach athletes, especially elite players in sports with the lowest effects, to independently plan specific, achievable training goals and use self-talk, breathing, or meditation to regulate arousal](teach-elite-athletes-goal-planning-and-arousal-regulation-strategies.md)
 - [Adapt and extend the SRCC curriculum to other healthcare provider categories and other chronic conditions](extend-srcc-to-other-hcps-and-conditions.md)
 - [Adapt the 5CardsGame format to other healthcare education contexts, including digital versions for remote and self-paced practice](5cardsgame-adaptation-strategy.md)
+- [Use imagery profiling to design tailored guided imagery interventions embedded in regular training](tailored-guided-imagery-intervention-strategy.md)
 
 ## Examples
 -

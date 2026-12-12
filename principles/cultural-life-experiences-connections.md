@@ -71,7 +71,7 @@ sources:
 # Cultural & Life Experiences Connections
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 69 claims (58 for, 11 mixed) · 63 studies (20 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 3 of 63 report an effect size · 63 claims rest on one study
+> **Evidence** · 72 claims (60 for, 12 mixed) · 65 studies (22 causal, 15 qualitative, 11 design, 6 review, 5 theoretical, 4 quant-synthesis, 2 associational), `q1`–`q4` · 4 of 65 report an effect size · 66 claims rest on one study
 
 ## Conditional relationship
 
@@ -212,6 +212,9 @@ Read 2026-10-19 and moved into the model above: the gateway-mathematics, story-p
 - [The experimental (digital book) group's effectiveness test results were higher than the control group's, which the authors read as the local wisdom digital book improving short story writing results](../claims/digital-book-effectiveness-higher-than-control.md) [+M] — attached 2026-12-11 from Hastuti et al. (2023), which proposed "Incorporate local wisdom elements into short story writing materials to introduce regional cultural heritage and support theme ideas and creativity"; tests this page's relationship.
 - [The authors report the digital textbook made it easier for students to determine the theme and inspired them through its examples](../claims/digital-textbook-eased-theme-determination.md) [+W] — attached 2026-12-11 from Hastuti et al. (2023), which proposed "Incorporate local wisdom elements into short story writing materials to introduce regional cultural heritage and support theme ideas and creativity".
 - [A multicultural and contextual understanding-based textbook effectively improved Buddhist college students' scientific writing skills, with significant differences between the experimental group and control groups 1 and 2 (one-way ANOVA, Fcal > Ftable: 47.74 > 3.09)](../claims/anova-significant-difference-multicultural-textbook-scientific-writing.md) [+M] — attached 2026-12-11 from Sujiono et al. (2023), which proposed "Use textbooks based on multicultural and contextual understanding as learning material for scientific writing"; tests this page's relationship.
+- [Culturally familiar mathematics word problems produce significantly higher problem-solving accuracy than culturally unfamiliar problems in multilingual Ghanaian classrooms](../claims/culturally-familiar-word-problems-higher-math-performance.md) [+W] — attached 2026-12-12 from Simon Ntumi et al. (2026), which proposed "Embed culturally responsive content in mathematics assessments to promote accuracy, emotional engagement and fairness"; tests this page's relationship.
+- [Students in the culturally familiar context reported higher engagement, clarity and confidence and lower cognitive load than unfamiliar-context peers](../claims/familiar-contexts-lower-cognitive-load-higher-clarity.md) [+W] — attached 2026-12-12 from Simon Ntumi et al. (2026), which proposed "Embed culturally responsive content in mathematics assessments to promote accuracy, emotional engagement and fairness"; tests this page's relationship.
+- [Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' mathematical knowledge overall, but not on the geometry task](../claims/pbedm-significant-effect-mathematical-knowledge.md) [~W] — attached 2026-12-12 from Putra ZH et al. (2025), which proposed "Integrate content-specific ethno-didactics strategies into teacher education programs, with focus on exact mathematical domains"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

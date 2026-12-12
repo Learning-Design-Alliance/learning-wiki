@@ -54,3 +54,4 @@ Feasibility evaluation of a pilot non-randomised controlled trial in which all 1
 - [Implementing a simulation-based workshop within an existing CME conference was feasible and well-received](simulation-cme-feasibility.md) — related
 - [A research-intensive constructivist course can be implemented early in the curriculum with a large cohort of 300 students per year](large-cohort-early-research-course-feasibility.md) — related
 - [The parent-mediated FMS intervention met feasibility benchmarks for recruitment, retention, attendance, and safety](fit-families-feasibility-recruitment-retention-attendance.md) — related
+- [The computerized executive function training proved feasible when delivered in nine twice-weekly sessions within the school context during teaching hours](ef-training-feasible-school-context-teaching-hours.md) — related

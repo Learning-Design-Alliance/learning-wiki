@@ -49,3 +49,4 @@ Secondary-outcome analysis of the randomized trial using the 22-item AI Self-Eff
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
 - [PBL interns report higher self-efficacy, instructional satisfaction, and perceived critical-thinking improvement than lecture-taught interns](pbl-self-evaluated-learning-gains-esophageal.md) — related
 - [Reading motivation improved in both groups after the intervention, with a larger (non-significant) gain in the AI-PBL group](arms-both-groups-improved-no-between-group-difference.md) — related
+- [PBL with professional cloud tools produced significantly higher post-test programming scores than traditional instruction](cl-pbl-cloud-posttest-significant.md) — related

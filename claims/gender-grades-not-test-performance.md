@@ -63,3 +63,4 @@ Bivariate correlations in the descriptive analysis of the full sample showed gen
 - [The knowledge test showed measurement invariance across gender and school grade, with girls and ninth-graders scoring better at small effect sizes](bls-test-measurement-invariance-gender-grade.md) — reports the opposite
 - [Girls earn significantly higher and significantly less variable teacher-assigned grades than boys overall](girls-higher-less-variable-grades-overall.md) — related
 - [Academic achievement correlates weakly with Flanker task performance, with somewhat stronger correlations among girls than boys](weak-correlations-achievement-flanker.md) — related
+- [At grades 4 and 5 girls perform better in reading and report stronger school belonging, while boys perform better in mathematics](gender-gaps-reading-math-belonging-grades-4-5.md) — related

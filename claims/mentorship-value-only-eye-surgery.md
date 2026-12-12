@@ -66,3 +66,4 @@ Interview theme on mentoring barriers: participant P8 stated the mentoring role 
 ## Related Claims
 - Surgeons who have lost an only eye describe lasting personal responsibility and blame, and perceive a lack of formal support pathways, with lack of time a barrier to seeking help — related
 - [Interviews with 10 ophthalmic surgeons about only eye surgery yielded five key themes: consent differences, risk reduction, unmet training needs, value of surgical mentor, and emotional impact of unsuccessful outcomes](five-themes-only-eye-surgery-surgeon-experiences.md) — a broader claim this one bears on
+- [The review interprets mentorship as a catalyst for diversity and inclusion in surgery](mentorship-catalyst-diversity-and-inclusion-surgery.md) — related

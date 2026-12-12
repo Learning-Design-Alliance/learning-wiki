@@ -59,3 +59,5 @@ Quasi-experiment in community college technical mathematics: two teachers each t
 - Using a WATS in community college elementary algebra corresponds to a statistically significant 2.59-point post-test gain (Hedges g = 0.32) controlling for pretest — related
 - [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](active-training-best-for-problem-solving.md) — related
 - [Traditional teacher-centered instruction and assessment produced no statistically significant change in prospective teachers' problem-solving self-perception](traditional-instruction-no-problem-solving-change.md) — related
+- [Post-survey problem-solving attitudes did not differ significantly between students who used 3D printing and those who used traditional prototyping methods](aaps-post-scores-no-significant-3dp-control-difference.md) — related
+- [STEM-PBL advanced mathematics instruction produced significantly higher post-test problem-solving scores than traditional teaching in higher vocational engineering students](stem-pbl-advanced-math-improves-psa-post-test.md) — reports the opposite

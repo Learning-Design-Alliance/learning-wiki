@@ -81,3 +81,4 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [Posttest scores exceeded pretest scores on all printed descriptive statistics (mean 15.27 to 17.36, median 15.50 to 18.00, minimum 8 to 11, maximum 19 to 20)](pretest-posttest-descriptives-5e-pasco.md) — related
 - [In a one-class trial, posttest CTA, CT, and SA scores were higher than pretest scores after use of the PjBFL media](pjbf-one-class-trial-pretest-posttest-gains.md) — related
 - [No significant intergroup difference in post-test scores between the experimental and control groups](no-intergroup-difference-post-test.md) — related
+- [Control groups using traditional prototyping showed greater improvement in AAPS scores than experimental groups using 3D printing](control-group-greater-aaps-improvement-3dp-study.md) — reports the opposite

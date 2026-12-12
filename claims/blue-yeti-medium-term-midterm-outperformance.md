@@ -47,3 +47,4 @@ Two-year quasi-experimental study comparing the experimental group’s results o
 ## Related Claims
 - [Blue Yeti Short Term Effectiveness Improper Integrals](blue-yeti-short-term-effectiveness-improper-integrals.md)
 - [Experimental-group students reported a very high level of agreement with the effectiveness of game-based learning after playing Blue Yeti](blue-yeti-student-attitudes-gbl.md) — related
+- [Experimental-group students outperformed control-group students on midterm exam determinant tasks, with a small effect size (means 3.14 vs 2.5 out of 7, r = 0.16)](determinant-gbl-medium-term-midterm-advantage.md) — related

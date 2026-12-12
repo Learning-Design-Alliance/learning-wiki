@@ -53,6 +53,7 @@ A structured mental-practice recipe in which athletes first use external imagery
 - [Mental Training session recipe: video instruction, brief practice, individual mental map, subvocal visualization](mental-training-session-recipe-strategy.md)
 - [Use mental practice as an addition to physical practice for procedural skill learning in medical education](mental-practice-for-procedural-learning-strategy.md)
 - [Mental imagery and mental chronometry drills to probe and develop spatial memory of a race track](visualization-mental-chronometry-track-memory-drills.md)
+- [Use imagery profiling to design tailored guided imagery interventions embedded in regular training](tailored-guided-imagery-intervention-strategy.md)
 
 ## Examples
 -

@@ -74,3 +74,4 @@ The review's synthesis states that "Building capacity is therefore critical," fo
 - [Inclusive school leadership plays a critical role in building teachers' capacity for school improvement](inclusive-leadership-builds-teacher-capacity.md) — a narrower finding that bears on this claim
 - [Technology can play a key role in comprehensive reform, but the adaptive capacity of the institution is equally critical for success](technology-role-adaptive-capacity-reform.md) — related
 - [Research identifies critical components of successful place-based systems change in education](critical-components-successful-place-based-systems-change-education.md) — related
+- [Trilingual reform and English-medium professional training are a specific focus of educational capacity development in Kazakhstan](trilingual-reform-education-capacity-kazakhstan.md) — a narrower finding that bears on this claim

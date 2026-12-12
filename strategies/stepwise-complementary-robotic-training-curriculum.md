@@ -105,6 +105,7 @@ The review recommends that training modalities be combined in a progressive curr
 - [Residency programs should combine simulation-based training, early surgical exposure, enhanced supervision, competency-based benchmarks, and high-risk scenario practice to reduce intraoperative complications](structured-resident-cataract-training-strategy.md)
 - [Proficiency-gated training combining a short theoretical module with supervised surgeries until operative competence is certified](proficiency-gated-supervised-surgery-training.md)
 - [Sequence co-regulated VR practice before instructor-regulated live-tissue training to allow productive struggle](productive-struggle-before-instruction-surgery.md)
+- [Use virtual labs to prepare students for wet lab work rather than interleaving virtual and hands-on work in a single session](virtual-lab-preparation-for-wet-lab-work.md)
 
 ## Examples
 -

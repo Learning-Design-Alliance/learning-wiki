@@ -102,3 +102,4 @@ The review reports, citing Zinke et al. (2012), task-switching training in 10- t
 - [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related
 - [A short-term EF training administered by regular preschool teachers improves 5-year-olds' interference suppression more than usual practice](teacher-delivered-ef-training-improves-interference-suppression.md) — related
 - [ER-Lab training improves response inhibition measures (Little Frogs, Inhibition test) in young school children](er-lab-improves-response-inhibition.md) — related
+- [A computerized cognitive training embedding executive function activities in text comprehension exercises enhanced processes relevant for reading comprehension, verbal updating working memory, and nonverbal reasoning in primary school children](computerized-ef-training-enhanced-comprehension-relevant-processes.md) — related

@@ -71,3 +71,4 @@ Oral presentation of abstract problems to the Kolkata working children. The arti
 - [In the formal test, children fail the same items they solved in the market because school-taught symbol routines replace quantity-based mental strategies](street-math-different-routines-two-settings.md) — related
 - [Limited skill transfer is not explained by stress, stereotype threat, incentives, or hints](transfer-gap-not-explained-by-confounds.md) — related
 - [Context-embedded arithmetic problems are solved far more successfully than context-free operations of the same numbers and operations](street-math-context-embedded-superior-context-free.md) — a broader claim this one bears on
+- [Gaps in performing arithmetic operations with decimal numbers were particularly evident in written division, where the quotient-comparison task reached only M = 0.42](written-division-decimals-gap.md) — related

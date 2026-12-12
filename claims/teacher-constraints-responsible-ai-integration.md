@@ -103,3 +103,4 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [Mathematics educators face limited subject-specific professional development, insufficient time and institutional support, and varying levels of technological proficiency when developing TPACK](tpack-mathematics-implementation-obstacles.md) — related
 - [Integrating AIGC instruction surfaced challenges of inconsistent content quality, limited emotional depth, technical adaptability and overreliance on technology](aigc-implementation-challenges-content-emotion-dependence.md) — related
 - [DST implementation faced technological barriers, digital literacy issues, feasibility concerns, and needs for culturally tailored interventions](dst-implementation-challenges-immigrant-groups.md) — related
+- [Adoption barriers for ChatGPT and DeepSeek are structural, institutional, and cultural rather than inherent to the tools](ai-adoption-barriers-structural-institutional-cultural.md) — related

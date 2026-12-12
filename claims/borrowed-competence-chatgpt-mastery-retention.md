@@ -48,3 +48,4 @@ The review attributes this finding to Barcaui (2025), a randomized controlled tr
 - [Review reports a randomized trial in which unrestricted ChatGPT study produced lower delayed retention than traditional methods](chatgpt-unrestricted-lower-delayed-retention-rct.md) — possibly the same claim (merge candidate)
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related
 - [The authors argue that LLMs such as GPT-3 threaten OBE validity by enabling answers without deep understanding, particularly in unproctored settings](llms-threaten-obe-validity-argument.md) — related
+- [ChatGPT-supported personalized adaptive learning improves knowledge mastery compared with traditional teaching in undergraduate political science](chatgpt-pal-knowledge-mastery-gain.md) — reports the opposite

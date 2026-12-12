@@ -55,3 +55,4 @@ Secondary analyses using the Mann-Whitney U test (sex) and Kruskal-Wallis test (
 - [No significant difference was found in the occurrence of sharp object injuries between male and female dental students](no-sex-difference-sharp-object-injuries.md) — related
 - [Lower-GPA ('Satisfactory') students performed worse in the live lecture setting, with trends favoring flipped formats for lower-GPA subgroups](satisfactory-gpa-students-worse-live-lecture.md) — related
 - [Pre-test OSCE scores differed by age and gender, but post-test scores did not](pre-test-osce-scores-differed-by-age-gender.md) — related
+- [TmL scores of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-tml-engineering-candidates.md) — a narrower finding that bears on this claim

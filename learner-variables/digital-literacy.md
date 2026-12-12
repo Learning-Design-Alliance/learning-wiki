@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 119 claims (88 show a difference, 16 mixed, 15 no difference) · 92 studies (25 associational, 21 causal, 15 qualitative, 12 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 14 of 92 report an effect size · 115 claims rest on one study
+> **Evidence** · 120 claims (89 show a difference, 16 mixed, 15 no difference) · 93 studies (25 associational, 22 causal, 15 qualitative, 12 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 14 of 93 report an effect size · 116 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -154,6 +154,7 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [Students' self-rated competency in clinical informatics roles, computer knowledge and skills, applied computer skills, or wireless device skills did not significantly change from pre-test to post-test after the online course, in one uncontrolled pre-post study](../claims/sanics-practical-skill-factors-unchanged.md) [-M] — measured as an outcome of the instruction studied
 - [A deep-level reasoning questions condition outperformed interactive AutoTutor in computer literacy, with preliminary physics results showing comparable gains](../claims/deep-level-questions-vicarious-beats-interactive-computer-literacy.md) [+M] — measured as an outcome of the instruction studied
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](../claims/gai-risks-over-reliance-superficial-engagement.md) [+W] — learners who differ on it differ in outcomes
+- [Master's students with elementary baseline digital skills showed the largest competence gains](../claims/elementary-baseline-students-largest-dc-gains.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do learners who differ in digital literacy differ in learning, engagement and later outcomes?* [Digital skills gaps span demographic groups and shape e-learning, job performance, and earnings](../claims/digital-literacy-gaps-span-demographics.md) [+M]

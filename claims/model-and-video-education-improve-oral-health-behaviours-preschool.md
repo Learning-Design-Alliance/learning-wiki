@@ -49,3 +49,4 @@ A randomized controlled, single-blind trial in 282 children aged 3–5 across si
 - [No significant difference between short-term (SMD 0.25) and long-term (SMD 0.15) effects of training on patient health behaviours](no-significant-difference-short-versus-long-term-behaviour-effects.md) — a broader claim this one bears on
 - [Model-based education was more effective than video-based education on caries incidence (ICDAS II) and plaque index](model-education-more-effective-caries-plaque.md) — related
 - [The e-learning group showed more positive change than controls in paying attention to fluoride concentration when choosing toothpaste and in not eating or drinking for two hours after brushing](elearning-improves-two-fluoride-use-behaviours.md) — related
+- [Children's toothbrushing frequency did not change significantly after the Happy Teeth intervention in either study group](brushing-frequency-unchanged-both-groups.md) — related

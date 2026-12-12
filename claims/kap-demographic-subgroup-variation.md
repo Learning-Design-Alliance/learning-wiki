@@ -60,3 +60,4 @@ Unadjusted comparisons across participant characteristics in the 931-nurse surve
 - [Gender, age, professional title, work setting and previous training independently predict PICC maintenance knowledge in a generalised linear model](glm-factors-picc-maintenance-knowledge.md) — related
 - [Previous multi-casualty experience, years in service, education level and age do not measurably affect triage accuracy or retention](background-variables-no-effect-on-triage-accuracy.md) — related
 - [Baseline knowledge differed by age and education level, but pre-to-post change scores did not significantly differ between demographic subgroups in a single-group pre-post study of an e-learning course](baseline-demographic-differences-no-subgroup-effect-differences.md) — related
+- [Confidence and task motivation differ significantly across demographic subgroups in non-parametric comparisons](confidence-motivation-differences-familiar-word-problems.md) — related

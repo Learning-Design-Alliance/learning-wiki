@@ -14,7 +14,7 @@ grain_size: lesson
 # Peer Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 60 claims (33 for, 23 mixed, 4 against) · 39 studies (16 causal, 10 quant-synthesis, 4 qualitative, 4 design, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 11 of 39 report an effect size · 57 claims rest on one study
+> **Evidence** · 62 claims (34 for, 24 mixed, 4 against) · 40 studies (17 causal, 10 quant-synthesis, 4 qualitative, 4 design, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 11 of 40 report an effect size · 59 claims rest on one study
 
 ## Description and scope
 
@@ -124,6 +124,8 @@ Do not rank peer teaching above adult small-group or one-to-one teaching from th
 - [Adding a near-peer teaching course to the routine physical examination course significantly improves third-year medical students' OSCE total scores compared to the routine course alone](../claims/near-peer-addition-improves-osce-total-score.md) [+W] — attached 2026-12-01 from Blank Wolfgang A et al. (2013), which proposed "Use near-peer teaching to sustain quality hands-on clinical skills teaching where faculty time and patient resources are constrained"; tests this page's relationship.
 - [The near-peer teaching course was feasible in a resource-constrained setting without disturbing ward routine, and was well accepted by students, tutors and clinicians](../claims/near-peer-course-feasible-accepted.md) [+W] — attached 2026-12-01 from Blank Wolfgang A et al. (2013), which proposed "Use near-peer teaching to sustain quality hands-on clinical skills teaching where faculty time and patient resources are constrained".
 - [Medical students' quiz scores rose from pre-test to post-test across all five peer-taught virtual research workshops, with the greatest gain in Data Collection, Entry and Analysis, in one uncontrolled pre-post study](../claims/virtual-rw-quiz-score-improvement-all-five.md) [+W] — attached 2026-12-10 from Ronika Devi Ukrani et al. (2021), which proposed "Low-cost peer-taught virtual research workshops are a replicable, scalable model for building medical students' research skills in LMICs"; tests this page's relationship.
+- [Nursing students trained by a peer teacher demonstrated significantly higher psychomotor skill levels in intramuscular injection than students trained by a faculty lecturer](../claims/pe-higher-psychomotor-skills-imi-nursing.md) [+W] — attached 2026-12-12 from Baran et al. (2025), which proposed "Integrate peer education into nursing curricula for psychomotor skill development"; tests this page's relationship.
+- [Peer education did not significantly change general self-efficacy compared with traditional lecturer-led education in nursing students](../claims/pe-no-self-efficacy-difference-nursing.md) [~W] — attached 2026-12-12 from Baran et al. (2025), which proposed "Integrate peer education into nursing curricula for psychomotor skill development".
 
 ## Illustrative design instance and observation record
 

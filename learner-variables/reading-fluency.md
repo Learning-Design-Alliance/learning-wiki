@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 176 claims (115 show a difference, 30 mixed, 31 no difference) · 106 studies (59 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 33 of 106 report an effect size · 171 claims rest on one study
+> **Evidence** · 177 claims (115 show a difference, 30 mixed, 32 no difference) · 107 studies (60 causal, 18 associational, 13 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 34 of 107 report an effect size · 172 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -228,6 +228,7 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Text reading speed improved significantly more in the rPA treatment group than in waitlist among adolescents with developmental dyslexia](../claims/text-reading-speed-increased-treatment-group-only-dd.md) [+M] — measured as an outcome of the instruction studied
 - [Per-protocol analysis showed greater improvement in word-reading accuracy with Mila-Learn than with the placebo (5.05 points, Cohen's d = 0.42)](../claims/mila-learn-word-reading-accuracy-pp.md) [+M] — measured as an outcome of the instruction studied
 - [Per-protocol analysis showed greater improvement in word-reading speed with Mila-Learn than with the placebo (5.44 points, Cohen's d = 0.44)](../claims/mila-learn-word-reading-speed-pp.md) [+M] — measured as an outcome of the instruction studied
+- [The VWM intervention did not significantly improve reading speed in students with SLD compared with the control group](../claims/vwm-intervention-no-reading-speed-gain-sld.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

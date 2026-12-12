@@ -1,0 +1,69 @@
+---
+type: claim
+title: "Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention"
+description: "Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention"
+id: dvz-improves-critical-thinking-post-test
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-12
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: aarar-2025
+    resource: "https://doi.org/10.3390/educsci15091204"
+    title: "Aarar, M. and Pérez Valverde, C. (2025). Enhancing Evidence-Based Writing and Critical Thinking Skills of High School Students by Implementing a Debating-via-Zoom Approach. Educ. Sci. 15(9), 1204. https://doi.org/10.3390/educsci15091204"
+    author: Aarar, M. and Pérez Valverde, C.
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+  - id: aarar-2025-2
+    resource: "https://doi.org/10.3390/educsci15091204"
+    title: "Aarar, M. and Pérez Valverde, C. (2025). Enhancing Evidence-Based Writing and Critical Thinking Skills of High School Students by Implementing a Debating-via-Zoom Approach. Educ. Sci. 15(9), 1204. https://doi.org/10.3390/educsci15091204"
+    author: Aarar, M. and Pérez Valverde, C.
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` After the intervention, the experimental group outperformed the control group in all tested critical thinking dimensions (inference, assumption recognition, deduction, interpretation, argument evaluation) and total scores. [→ Aarar 2025](#aarar-2025)
+`q2 i?` Pre-test critical thinking scores did not differ statistically between the experimental and control groups. [→ Aarar 2025 (2)](#aarar-2025-2)
+
+## Evidence
+
+### Aarar 2025
+
+Aarar, M. and Pérez Valverde, C. (2025). Enhancing Evidence-Based Writing and Critical Thinking Skills of High School Students by Implementing a Debating-via-Zoom Approach. Educ. Sci. 15(9), 1204. https://doi.org/10.3390/educsci15091204
+
+`q2 · i?` · `causal · r1`
+
+Mann–Whitney post-test comparison of the experimental and control groups in a quasi-experiment with Palestinian Arab high school EFL students; the experimental group "outperformed the control group in all tested dimensions and scores" on Watson–Glaser critical thinking subskills.
+
+> "The experimental group outperformed the control group in all tested dimensions and scores. Inference, assumption recognition, deduction, interpretation, and argument evaluation were far higher in the experimental group than in the control group."
+
+### Aarar 2025 (2)
+
+Aarar, M. and Pérez Valverde, C. (2025). Enhancing Evidence-Based Writing and Critical Thinking Skills of High School Students by Implementing a Debating-via-Zoom Approach. Educ. Sci. 15(9), 1204. https://doi.org/10.3390/educsci15091204
+
+`q2 · i?` · `causal · r2`
+
+Mann–Whitney pre-test comparison of the same quasi-experimental groups; "The pre-test scores for all critical thinking skills did not differ statistically between groups," establishing baseline equivalence before the DVZ intervention.
+
+> "Table 2 shows pre- and post-test Mann–Whitney tests of critical thinking skills in experimental and control groups. The pre-test scores for all critical thinking skills did not differ statistically between groups."
+
+## Discussion
+
+
+## Related Claims
+- [Debating via Zoom significantly improved students' argumentation (evidence-based) writing from pre-test to post-test, with the experimental group ahead on essay introduction](dvz-improves-argumentation-writing.md) — related
+- [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](4c-critical-thinking-aspect-pattern.md) — related
+- [Debating via Zoom showed mixed effects on nonverbal communication skills, with the overall rating (weighted mean 57.4%) not reaching significance](dvz-nonverbal-communication-mixed.md) — related

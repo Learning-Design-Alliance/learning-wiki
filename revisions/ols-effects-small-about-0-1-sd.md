@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/ols-effects-small-about-0-1-sd.md
+---
+
+# Revision history: [claims/ols-effects-small-about-0-1-sd](../claims/ols-effects-small-about-0-1-sd.md)
+
+### 2026-12-12 · ingest · process:wiki-ingest
+Ingested from oa-w4407564815 (Reciprocal longitudinal effects between sense of school belonging and academic achievement: quasi-experimental estimates using United States primary school data) via eval_harness.py + ingest_extractions.py

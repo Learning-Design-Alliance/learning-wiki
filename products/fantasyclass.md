@@ -13,7 +13,7 @@ generated:
 # FantasyClass
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 quant-synthesis, 1 causal), `q2`–`q3` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 4 studies (2 quant-synthesis, 1 causal, 1 review), `q2`–`q3` · 2 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 FantasyClass is a free digital structural-gamification platform used by instructors to manage classroom behavior and academic progress through points, challenges, rewards, and narrative game features.

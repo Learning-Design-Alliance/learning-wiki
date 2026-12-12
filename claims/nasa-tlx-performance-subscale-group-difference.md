@@ -50,3 +50,4 @@ Exploratory subscale analysis in the randomized trial; "differed significantly b
 - [Serious video game training is statistically non-inferior to mannequin-based simulator training for basic cardiac POCUS hand-eye coordination skills in medical novices](serious-game-noninferior-simulator-cardiac-pocus.md) — related
 - [No difference in perceived workload between Visual Clot and ROTEM temograms in high-fidelity simulation](visual-clot-no-workload-difference-simulation.md) — related
 - [Gamified driving interventions may reduce unsafe driving by reducing boredom, but visual cues can increase cognitive workload and slow reaction times](gamification-reduces-boredom-visual-cues-workload.md) — related
+- [The game group reported higher perceived cognitive load (NASA-TLX 59 vs 50), with no significance test reported](serious-game-higher-cognitive-load-untested.md) — related

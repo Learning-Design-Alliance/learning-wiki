@@ -49,3 +49,4 @@ Pre-post questionnaire on rescue attitude in the RCT: within-group increases wer
 - [Confidence in providing emergency care to a polytrauma patient rose significantly from before to after VR trauma training in the intervention group.](vr-training-increases-trauma-care-confidence.md) — related
 - [An 8-hour online educational program significantly improved emergency nurses' knowledge, skills, and personal preparedness, though scores remained moderate](online-program-improved-knowledge-skills-preparedness.md) — related
 - [Blended and pure e-learning groups do not differ on perceived knowledge improvement, confidence, relevance, or willingness to repeat the training](no-group-differences-other-satisfaction-items.md) — related
+- [No significant between-group differences in rescue knowledge, skills, or confidence between simulation-based and traditional training at post-test](no-posttest-between-group-difference-simulation-vs-traditional.md) — related

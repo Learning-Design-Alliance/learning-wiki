@@ -47,3 +47,4 @@ Multi-group structural equation modelling with stepwise equality constraints on 
 ## Related Claims
 - [In the invariant model, value relates positively to performance through deep learning, resource management and participation, self-efficacy has a positive direct link, and deep learning has a negative direct link to average grade](value-pathway-deep-learning-negative-direct-link.md) — related
 - [The motivation–self-efficacy–innovation model holds invariantly across gender, career stage, and academic discipline](sem-model-invariant-across-demographics.md) — related
+- [SEM regression pathways did not differ based on race in multigroup moderation analysis](sem-regression-paths-no-race-moderation.md) — related

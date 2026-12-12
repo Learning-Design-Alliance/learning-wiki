@@ -40,6 +40,7 @@ In the 25-student implementation, students were split into groups "with mixed an
 
 - [Engage stronger students as informal tutors of weaker peers within a mixed-ability cohort](informal-tutoring-mixed-ability-strategy.md)
 - [Growth-mindset-informed math teaching practices: norms, no fixed labels, mixed-ability grouping, process praise, and formative assessment with retakes](growth-mindset-teaching-practices-list.md)
+- [Form student groups from complementary knowledge backgrounds, ability levels, and personality traits, with clearly defined task roles](heterogeneous-grouping-task-assignment-pbl-legal.md)
 
 ## Examples
 -

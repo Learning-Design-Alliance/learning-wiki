@@ -52,3 +52,4 @@ Pre-post skill assessment of the 90-student cohort showed search strategy compet
 - [The IPS evidence base predominantly addresses information search and selection, with library and ecological-validity biases limiting generalizability to broader IPS competence](ips-evidence-base-search-selection-bias.md) — related
 - [A newly developed 19-item EBM competence test had student scores that rose from 4.8 (SD 1.2) before to 13.5 (SD 3.7) after a comparable EBM course in one uncontrolled pre-post study, and had high interrater reliability](ebm-competence-test-validated.md) — related
 - [Searching and appraisal skills show only modest gains compared with calculation skills after the course](modest-search-appraisal-gains.md) — related
+- [Navigation, search and filtering of information received the highest posttest score among the three mini-competencies, rising from 2.84 to 3.67](navigation-search-filtering-highest-posttest-score.md) — related

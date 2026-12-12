@@ -67,3 +67,4 @@ Chi-square analysis of pass rates across the same three cohorts in the Results s
 - [Average Immunochemistry final-exam scores in the PBL cohorts were significantly higher than in the traditional-expository cohort, while the two PBL cohorts did not differ significantly](pbl-combination-higher-average-scores-immunochemistry.md) — related
 - [PBL+LBL combination does not produce a significantly higher pass rate than LBL alone](pbl-lbl-combination-no-significant-pass-rate-gain.md) — reports the opposite
 - [PBL vs LBL alone produces higher excellence rates than PBL+LBL vs LBL in Chinese medical courses](pbl-alone-higher-excellence-than-pbl-lbl-combination.md) — related
+- [Dictionary-integrated PBL produced a far higher excellence rate than traditional PBL (22.9% vs 2.9%)](mcd-pbl-higher-excellence-rate.md) — related

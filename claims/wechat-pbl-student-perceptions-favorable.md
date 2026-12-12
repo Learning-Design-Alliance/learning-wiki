@@ -69,3 +69,4 @@ Questionnaire (adapted from the Course Experience Questionnaire and Study Proces
 - [The article claims WeChat–PBL stimulates learning interest and enthusiasm, improves self-directed learning and enhances peer collaboration](wechat-pbl-overall-benefits-claim.md) — possibly the same claim (merge candidate)
 - [EFL learners generally hold positive perceptions of PBL, while also reporting time-management and teamwork challenges](efl-learners-positive-pbl-perceptions.md) — related
 - [DPC group rated clinical thinking, satisfaction, and other questionnaire items higher than the traditional group](dpc-higher-self-evaluation-satisfaction.md) — related
+- [71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability](cbl-student-perception-favorable.md) — related

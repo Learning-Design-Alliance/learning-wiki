@@ -65,3 +65,4 @@ Missing-data handling for the same cohort: after technical upload failures, 13% 
 ## Related Claims
 - [State anxiety showed no significant correlation with summative OSCE performance](no-correlation-state-anxiety-osce-performance.md) — related
 - [Repeated simulated patient encounters produced no significant change in state anxiety or LSAS over time among students with repeated responses](no-anxiety-reduction-repeated-simulation-exposure.md) — related
+- [Learning motivation showed no significant correlation with state anxiety](no-correlation-learning-motivation-state-anxiety.md) — related

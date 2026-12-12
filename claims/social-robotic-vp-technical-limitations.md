@@ -49,3 +49,4 @@ Sub-theme 'technical limitations' from the thematic analysis of student intervie
 - [Technical interruptions during conversational pauses and user-related challenges such as language barriers limited the social robotic platform's learning experience](social-robotic-vp-technical-and-user-related-limitations.md) — related
 - [The two virtual patient platforms trained complementary skills: the social robot for history taking and question generation, the computer-based platform for physical examination and laboratory data](vp-platforms-complementary-skill-training.md) — related
 - [Students perceive conversational-agent interventions as disruptive and react to the automatic disruptions differently](agent-interruptions-perceived-disruption-varies.md) — related
+- [Participants most frequently cited missing nonverbal cues and occasionally unrealistic patient responses as platform limitations](cbt-trainer-limitations-nonverbal-cues-unrealistic-responses.md) — related

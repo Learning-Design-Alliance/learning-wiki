@@ -74,3 +74,4 @@ Questionnaire administered to all 102 students after the intervention with 100% 
 - [Experimental-group students rated classroom satisfaction, content acceptance, examination satisfaction, and method effectiveness higher than control-group students](experimental-group-higher-course-evaluation-ratings.md) — related
 - [Instructors reported significantly higher satisfaction teaching the blended approach than the traditional 4-step approach](blended-approach-higher-instructor-satisfaction.md) — related
 - [Students and instructors in the experimental groups reported higher satisfaction with the digital learning environment across all four subscales than control-group participants](experimental-hybrid-group-higher-digital-environment-satisfaction.md) — related
+- [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related

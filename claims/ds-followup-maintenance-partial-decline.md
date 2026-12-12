@@ -75,3 +75,4 @@ Same follow-up analysis of checklist and TEMA-3 effect sizes. The author notes t
 - [The experimental group scored significantly higher than the control group on all five early-math checklist domains at post-test](ds-posttest-checklist-skills-higher.md) — related
 - [An 8-week digital story intervention produced significantly higher post-test TEMA-3 scores than direct instruction control in kindergarten children with mild intellectual disabilities](ds-posttest-tema3-higher-control.md) — related
 - [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related
+- [Chemical kinetics learning gains persisted to the final exam but diminished in magnitude, with a 28.4% decrease in experimental-group mean scores](kinetics-concept-retention-diminished-final-exam.md) — related

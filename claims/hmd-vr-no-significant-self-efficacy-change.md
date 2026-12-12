@@ -50,3 +50,4 @@ Results-text report for the 10-item General Self-Efficacy Scale in the same pre-
 - [SPLINTS-based lecture and video-scenario training significantly raises scrub practitioners' overall self-efficacy in intraoperative non-technical skills one month after training](splints-training-raises-scrub-practitioner-self-efficacy.md) — related
 - [IVR refresher training improved online learning readiness overall, self-directed learning, and motivation/attitude, but learner control did not change significantly](hmd-vr-online-learning-readiness-gains.md) — related
 - [After the IVR refresher, cognitive absorption and perceived system quality improved while the remaining perception subscales showed no significant change](hmd-vr-perception-cognitive-absorption-system-quality.md) — related
+- [Peer education did not significantly change general self-efficacy compared with traditional lecturer-led education in nursing students](pe-no-self-efficacy-difference-nursing.md) — related

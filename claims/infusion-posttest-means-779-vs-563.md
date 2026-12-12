@@ -47,3 +47,4 @@ Descriptive statistics from the same 70-student posttest-only experiment (Table 
 ## Related Claims
 - [Experimental group mean scientific literacy score of 21.3967 versus control group mean of 11.8943](experimental-mean-21-4-versus-control-11-9.md) — related
 - [The storybook group's post-test descriptive statistics outperformed the control group's, with a higher mean and lower variability](storybook-group-descriptives-outperformed-control.md) — related
+- [Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group](di-post-test-empowered-learning-exceeds-control.md) — possibly the same claim (merge candidate)

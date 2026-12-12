@@ -58,3 +58,4 @@ Observational study using the BROMP protocol across four sessions; researchers c
 - [Off-task interactions during assigned tasks drop sharply over the course of the two-week IMPRESS program, from 15% of ties on day 2 to 3% on day 7](off-task-ties-decrease-impress-program.md) — related
 - [The grain level for emotion labels in sensor-free affect detection ranges from seconds to weeks depending on the collection approach](sensor-free-emotion-grain-varies.md) — related
 - [Student affect and behavioural engagement during the school year can be linked to end-of-year outcomes in a longitudinal and fine-grained manner](longitudinal-fine-grained-affect-outcome-correspondence.md) — related
+- [Teachers reported increased classroom engagement and reduced off-task behavior during Game-Learning literacy sessions](game-learning-teacher-reported-engagement.md) — related

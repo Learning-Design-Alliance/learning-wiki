@@ -60,3 +60,5 @@ Self-report online Likert questionnaires (5-point, Cronbach alpha 0.856 and 0.85
 - [Students credited CST with improving information synthesis, logical thinking and independent problem-solving](cst-thinking-abilities-survey.md) — related
 - [Majority of SPOC&TBL students reported the model improved motivation, self-directed learning, teamwork, communication and clinical thinking](spoc-tbl-students-report-eight-ability-gains.md) — related
 - [Students in the PBL cohorts reported improved logical thinking, self-expression, independent problem-solving, enriched knowledge structure and enhanced teamwork in the teaching-evaluation questionnaire](pbl-questionnaire-ability-improvements-immunochemistry.md) — related
+- [71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability](cbl-student-perception-favorable.md) — related
+- [Experimental-group students reported improved efficiency, reduced stress and stronger engagement with the integrated model](mcd-pbl-student-feedback-benefits.md) — related

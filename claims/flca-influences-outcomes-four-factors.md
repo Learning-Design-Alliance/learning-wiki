@@ -66,3 +66,4 @@ Findings from this qualitative case study of two Japanese EFL learners indicated
 - [Self-confidence and self-efficacy are reported as the most significant and powerful influences on persistence with a subject](affect-self-efficacy-persistence.md) — related
 - [Fostering and Collaborative classroom perceptions correlate positively, and Transmitting negatively, with perceived teacher effectiveness and with performance and persistence](fostering-climate-correlates-effectiveness-persistence.md) — a narrower finding that bears on this claim
 - [Academic self-efficacy correlates with academic performance in online learning settings in four of six reviewed studies](ase-correlates-online-performance-four-of-six.md) — related
+- [The educational model positively influenced learning motivation, self-efficacy, student engagement, and academic performance, with durable effects at follow-up](model-improved-motivation-efficacy-engagement-performance.md) — related

@@ -71,3 +71,4 @@ Observational analysis of introductory physics DFW rates reported in this review
 - [Students who had a Learning Assistant in at least one of the ten courses had higher STEM graduation odds, with 5-year and 6-year graduation differences statistically significant (6-year: 61%±5% without LA vs 70%±5% with LA)](la-association-higher-stem-graduation-rates.md) — related
 - [LA support is associated with larger predicted DFW-rate decreases for BIPOC students than for their White peers, achieving equity of individuality](la-support-larger-dfw-decreases-bipoc.md) — related
 - [First-generation students had smaller predicted DFW-rate decreases from LA support than continuing-generation peers](fg-students-smaller-dfw-decreases.md) — related
+- [White and continuing-generation students showed significantly higher STEM course grades than BIPOC and first-generation peers in preliminary descriptive comparisons](stem-grade-gaps-race-generational-descriptive.md) — related

@@ -52,3 +52,4 @@ Cluster-randomized trial of 206 teachers from 43 schools randomized by school to
 - [CARE for Teachers improved teachers' adaptive emotion regulation, mindfulness, psychological distress, and time urgency in a cluster randomized trial](care-teachers-improves-teacher-social-emotional-outcomes.md) — related
 - [Blended digital training improves lay health care workers' acceptability of digital training modalities more than standard training alone](blended-digital-training-acceptability-gains.md) — related
 - [Majorities in both arms preferred traditional teacher-led workshops over the self-directed video format, with the instructor-led arm preferring it more](learners-prefer-traditional-instructor-led-workshop.md) — related
+- [The EmpowerTeach program significantly improved all six psychological well-being factors in the experimental group compared to the control group](empowerteach-improves-psychological-well-being-factors.md) — related

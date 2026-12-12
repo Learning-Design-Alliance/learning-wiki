@@ -72,3 +72,4 @@ Per-lesson comparison of the proportion of time in the attentional state found n
 - [Cognitive control strategies led children to spend more time in neutral emotion and less time in positive emotion](cognitive-control-strategies-neutral-over-positive-emotion.md) — related
 - [Strategy-group children maintained stable attention across lessons while control-group attention varied by lesson](stable-attention-across-lessons-strategy-group.md) — related
 - [Negative emotions were rare during coding learning in both groups, precluding statistical analysis](negative-emotions-rare-young-coders.md) — related
+- [Chess instruction significantly improved young children's attention compared with no-instruction controls (Cohen's d = 0.85)](chess-teaching-improves-attention-young-children.md) — related

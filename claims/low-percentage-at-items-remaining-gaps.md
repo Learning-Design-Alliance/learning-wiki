@@ -68,3 +68,4 @@ Item-level analysis of experimental-group AT responses on environmental issues. 
 - Question difficulty was scored as percentage of correctness, assumed inversely related to difficulty — a broader claim this one bears on
 - [At item level, correct answers improved for 43 of 46 knowledge items after the e-learning program, while three negatively worded items decreased and three items remained mostly answered incorrectly](delirium-knowledge-item-level-prepost-changes.md) — related
 - [Both treatment groups scored below 50% on two posttest items addressing DNA amount through the stages of meiosis, a known common misconception](dna-amount-misconception-persists-both-treatments.md) — related
+- [The control group's knowledge changed significantly between initial and final measurements only on the food chain and soil questions](control-group-gains-limited-food-chain-soil.md) — related

@@ -52,3 +52,4 @@ Quasi-experiment in an inorganic chemistry course: 37 students in the MOOC-based
 - [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](mbfl-no-change-se-srl.md) — related
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — a broader claim this one bears on
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' study engagement more than traditional classroom teaching.](mooc-flipped-study-engagement.md) — related
+- [A MOOC based on flipped classroom methodology significantly improved primary teachers' information and information literacy competence (pretest 2.68 to posttest 3.59)](mooc-flipped-classroom-improved-teacher-information-literacy.md) — related

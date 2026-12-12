@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: mixed
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: descamps-2025
     resource: "https://doi.org/10.1038/s41598-025-02485-y"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In the per-protocol sample, 2-min word-reading accuracy improved 5.05 points more with Mila-Learn than with the placebo (95% CI 0.2 1;10.3, p = 0.046, Cohen's d = 0.42). [→ Descamps 2025](#descamps-2025)

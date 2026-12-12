@@ -54,3 +54,4 @@ The equity-of-individuality comparison of predicted DFW-rate decreases (Fig. 3) 
 - [LA-supported introductory physics courses are associated with lower overall DFW rates than traditional courses taught by the same instructors](la-support-lower-overall-dfw-rates.md) — related
 - [LA support is not associated with smaller performance gaps between demographic groups (p > 0.8, d ~ 0.01)](la-support-no-gap-reduction.md) — related
 - [LA support is associated with lower DFW rates in introductory STEM gateway courses, with some of the largest changes among students of color](la-support-lower-dfw-gateway-stem-courses.md) — related
+- [White and continuing-generation students showed significantly higher STEM course grades than BIPOC and first-generation peers in preliminary descriptive comparisons](stem-grade-gaps-race-generational-descriptive.md) — related

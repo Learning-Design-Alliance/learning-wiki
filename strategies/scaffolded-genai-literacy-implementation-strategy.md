@@ -52,6 +52,7 @@ The article recommends urgent, scaffolded implementation of GenAI literacy in de
 - [Institutional and professional support for teacher educators' GenAI-specific TPK through practical training, policy clarity, and ethical guidelines](institutional-support-genai-tpk-development.md)
 - [Adopt LLMs in higher education only alongside organizational readiness, ethical guidance and professional development](llm-adoption-requires-readiness-ethics-professional-development.md)
 - [Staged institutional implementation: audit interactions, map to teaming levels, build AI literacy, co-design, and evaluate iteratively](staged-teacher-ai-teaming-implementation.md)
+- [Four-phase AI-integrated programming curriculum moving from novelty trigger to collaborative co-creation](four-phase-ai-integrated-programming-curriculum.md)
 
 ## Examples
 -

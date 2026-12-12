@@ -48,3 +48,4 @@ Meta-analytic moderator analysis across the included studies (K = 35 effect size
 - [Chess instruction shows a moderate overall positive effect on children's academic and cognitive skills (g = 0.338)](chess-instruction-moderate-overall-effect.md) — related
 - [Studies showing positive academic performance effects used longer weekly intervention times than studies with null or negative effects](longer-weekly-intervention-time-in-positive-effect-studies.md) — related
 - [Chess, music, and working memory training show small to moderate overall far-transfer effect sizes in typically developing children and young adolescents](chess-music-wm-training-small-moderate-overall-effects.md) — related
+- [The article reports that in Western education systems chess teaching shows significant social-skills and logical-thinking effects but limited long-term cognitive improvement](chess-effects-differ-western-education-systems.md) — related

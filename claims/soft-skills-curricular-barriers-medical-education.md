@@ -95,3 +95,4 @@ The review's second barrier category states institutions "may lack the necessary
 - [Midwifery faculty shortage and heavy workload hindered skills teaching, student supervision and mentoring](midwifery-faculty-shortage-workload-barrier.md) — related
 - [Preschool educators face implementation challenges including misalignment between home and preschool values, cultural diversity, administrative burdens, and a lack of professional development](ve-implementation-challenges-preschool-educators.md) — related
 - [Most students report positive attitudes toward STEM-based instruction for soft-skills development](student-positive-perceptions-stem-soft-skills.md) — related
+- [Adoption of active methodologies faces workload, large-class, schedule, and assessment-alignment barriers, and effective implementation depends on teacher training and ongoing support](active-methodologies-barriers-and-teacher-training.md) — related

@@ -49,3 +49,4 @@ Null covariate findings from the MIMIC model in the cluster-randomized trial; th
 - [Standardized-patient simulation teaching improves clinical judgment more than traditional teaching across all four C-LCJR subdomains in Chinese nursing students](sp-simulation-beats-traditional-teaching-clinical-judgment.md) — related
 - [Teachers rated students higher than students rated themselves on the reflecting subdomain of the C-LCJR](teacher-rater-higher-reflecting-domain.md) — related
 - [The C-LCJR shows a distinct four-factor structure with satisfactory reliabilities in Chinese nursing students](clcjr-four-factor-structure-reliabilities.md) — related
+- [Gender had no significant effect on any psychological well-being or teacher self-efficacy factor when included as a covariate](gender-covariate-no-significant-effect-teacher-training.md) — related

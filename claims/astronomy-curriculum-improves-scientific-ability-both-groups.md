@@ -47,3 +47,4 @@ Simple-effect analysis of the repeated-measures ANOVA: 'the signiﬁcant changes
 - [Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test](both-groups-attitude-gains-significant.md) — related
 - [Both the VM-enriched ePBL group and the traditional PBL group showed statistically significant achievement gains from pre-test to post-test](both-pbl-groups-significant-achievement-gains.md) — related
 - [Time × group interaction effects were significant across metacognition, motivation, and scientific ability outcomes in ADHD students](mcr-time-group-interaction-significant-adhd-outcomes.md) — related
+- [Pre-to-post score gains were significant in both groups but significantly greater in the STEM-PBL group (d ≈ 1.02) than in the control group](stem-pbl-greater-prepost-gain-than-traditional.md) — related

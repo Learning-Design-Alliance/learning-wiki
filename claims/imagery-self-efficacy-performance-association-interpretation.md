@@ -49,3 +49,5 @@ Authors' interpretation stated in the Discussion rather than a tested correlatio
 - [Slalom control-training performance showed a positive trend after the intervention, but the increase in mean performance was not statistically significant](slalom-performance-gain-not-significant.md) — related
 - [The authors conclude that mental rehearsal combined with a balanced diet significantly improves learning and performance of athletes](mental-rehearsal-balanced-diet-improves-learning-performance.md) — related
 - [Novice surgeons who performed a mental imagery rehearsal before physical practice achieved a significantly higher overall hand-sewn intestinal anastomosis score than controls](mental-imagery-rehearsal-higher-anastomosis-overall-score.md) — related
+- [Athletic achievement correlates significantly with skill, strategy, goal, affect and global imagery in the 500-athlete sample](achievement-imagery-pearson-correlations.md) — related
+- [Slalom time differences improved significantly between the second and third control training sessions during the guided imagery intervention](guided-imagery-improves-slalom-performance.md) — related

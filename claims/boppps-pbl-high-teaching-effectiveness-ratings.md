@@ -57,3 +57,4 @@ Descriptive self-report ratings on the 12-item Teaching Effectiveness Evaluation
 - [Students reported high satisfaction with the BOPPPS-flipped classroom model in pediatric dentistry](boppps-flipped-high-student-satisfaction.md) — related
 - [Students in the PBL-ChatGPT group gave highly positive satisfaction feedback, with no dissatisfied responses reported](high-student-satisfaction-pbl-chatgpt-teaching.md) — related
 - [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](spbl-high-learning-satisfaction.md) — related
+- [Self-assessed programming skills rose from 2.76 to 3.73 and project-creation ability reached 4.01 in the experimental group after PBL with cloud tools](cl-pbl-cloud-programming-self-assessment-gains.md) — related

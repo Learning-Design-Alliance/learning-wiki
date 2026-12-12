@@ -46,3 +46,4 @@ Stated limitation in the Discussion: "80.2% of trainee doctors in the experiment
 
 ## Related Claims
 - [Experimental-group students reported strong preference for the BOPPPS-based micro-lecture method, with 23 of 24 preferring it to ordinary teaching, though the authors caution about social desirability bias](boppps-microlecture-student-satisfaction.md) — reports the opposite
+- [Teachers reported reduced teaching pressure and interest in extending the integrated model](mcd-pbl-teacher-reduced-pressure.md) — related

@@ -75,3 +75,4 @@ The same quasi-experimental study's 126 control students, who worked in traditio
 - [BOPPPS/FC-CBL residents self-rated their teamwork and clinical thinking higher than LBL residents on a five-point questionnaire](boppps-fc-cbl-higher-teamwork-clinical-thinking.md) — related
 - [Working in stable formal groups versus changing informal groups shows no significant difference in social-skill development](formal-informal-grouping-no-effect.md) — related
 - [Cooperative learning signiﬁcantly improves overall learning motivation under both grouping methods](cooperative-learning-improves-motivation-both-groupings.md) — related
+- [Self-rated teamwork skills increased far more in the experimental group (2.04 to 3.4) than in the control group (2.0 to 2.14)](cl-pbl-cloud-teamwork-self-assessment-gains.md) — related

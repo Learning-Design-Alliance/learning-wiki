@@ -51,3 +51,4 @@ Case-control study of 64 volunteer medical students randomly divided into an SG 
 - [More serious-game learners report knowledge improvement after assessment than clinical case-MCQ learners](sg-perceived-knowledge-improvement.md) — related
 - [Serious-game assessment is rated more realistic than clinical case-MCQ assessment by medical students](sg-assessment-rated-more-realistic.md) — related
 - [Serious-game assessment is perceived as more difficult to answer and more time-consuming than clinical case-MCQ assessment](sg-perceived-more-difficult-and-time-consuming.md) — related
+- [The serious game significantly outperformed the documentary in enhancing learning motivation](serious-game-higher-motivation-than-documentary.md) — related

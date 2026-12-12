@@ -21,6 +21,7 @@ A self-report questionnaire measuring dimensions of academic motivation, includi
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **Academic Motivation Scale used to measure teacher candidates' motivation**: The Academic Motivation Scale is the data-collection instrument this study used to measure teacher candidates' academic motivation, which it treats as having intrinsic motivation dimensions and "extrinsic motivation external regulation dimensions". It was administered as a pre-test and post-test in the quasi-experimental design so that motivational change could be compared between the experimental and control groups. (Hakkı Kontaş (2016))
+- **Adapted 28-item Academic Motivation Scale (AMS) for master's students**: An adapted version of the Academic Motivation Scale used to measure master's students' motivation. The article notes that "The 28-item scale (Vallerand et al., 1992), based on self-determination theory, was adapted for master's students" with education-level terminology changes. It assesses seven motivational subscales across intrinsic motivation, extrinsic motivation, and amotivation on a 5-point Likert scale, and the adapted scale showed acceptable reliability (Cronbach's α = 0.82). (Bakirova Z et al. (2026))
 
 ### Claims
 - [An education-themed movie significantly improves teacher candidates' intrinsic academic motivation, as reported in a quasi-experimental pre-test/post-test control group study](../claims/edu-themed-movie-intrinsic-motivation-significant.md) [+M]
@@ -31,3 +32,4 @@ A self-report questionnaire measuring dimensions of academic motivation, includi
 
 ## Key Sources
 - Hakkı Kontaş. (2016). The Effect of an Education-Themed Movie on the Academic Motivation of Teacher Candidates and Their Attitude towards Teaching Profession. Journal of Education and Training Studies. https://doi.org/10.11114/jets.v4i6.1483
+- Bakirova Z, Tasova A, Absatova M, Sadirbekova D, Auezov B and Meirbekova G (2026) Enhancing digital competence and learning motivation of master's students: a new educational model for Kazakhstan's higher education system. Frontiers in Education. https://doi.org/10.3389/feduc.2026.1675872

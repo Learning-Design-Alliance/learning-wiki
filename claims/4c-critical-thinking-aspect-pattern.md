@@ -54,3 +54,4 @@ Per-aspect comparison of average critical thinking scores (Table 5) in the same 
 - [STAD-type cooperative learning with an electronic learning tool significantly improved fifth-graders' critical thinking posttest scores relative to lecture-based instruction](stad-elt-raises-critical-thinking-posttest.md) — related
 - [CCTDI scale scores improved more in the experimental group than in the control group across the scales reported in Table 2](cctdi-scale-gains-larger-experimental-group.md) — related
 - [The scientific-approach book group outscored the lecturing group on five scientific-writing aspects but the control group scored higher on the linguistics aspect](scientific-approach-book-aspect-level-writing-gains.md) — related
+- [Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention](dvz-improves-critical-thinking-post-test.md) — related

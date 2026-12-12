@@ -75,6 +75,7 @@ Facilitation works because it supports learners' basic psychological needs for a
 - [Use weekly tutor feedback to move positive leaders toward a facilitation role and negative leaders toward positive leadership](weekly-tutor-feedback-to-shift-leader-roles.md)
 - [PD facilitation design that distances collaborative content discussion from assessment contexts](distancing-pd-task-from-assessment-framing.md)
 - [Teacher roles as motivator, facilitator, guide, and reflector during Networked-based Inquiry](nbi-teacher-roles-motivator-facilitator-guide-reflector.md)
+- [Shift teachers from knowledge transmitters to learning facilitators and strengthen PBL teacher training](teacher-facilitator-role-pbl-legal.md)
 
 ## Examples
 - **Learner-centered teaching (Weimer, 2013)** — a framework in which the instructor progressively transfers responsibility for content, assessment, and course policies to students across a semester.

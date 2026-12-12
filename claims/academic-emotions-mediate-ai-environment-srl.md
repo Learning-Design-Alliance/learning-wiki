@@ -86,3 +86,4 @@ The structural model retained a significant direct path after including the thre
 - [AI-assisted adaptive pretesting increases interest and enjoyment relative to fixed pretesting on a complex exploratory task, but not other motivational dimensions](ai-pretesting-interest-enjoyment-gain.md) — related
 - [The unplugged AI learning path fostered high engagement, with 54.17% of students enjoying the activities very much and 83.33% reporting positive emotions](unplugged-ai-path-high-engagement.md) — related
 - [Emotion-performance correlations are stronger when emotions are measured with the AEQ-M](aeq-m-measure-moderates-emotion-performance-correlations.md) — related
+- [Digital citizenship competency mediated the relationship between AI engagement and character development, accounting for 47.4% of the total effect](digital-citizenship-mediation-ai-character-development.md) — related

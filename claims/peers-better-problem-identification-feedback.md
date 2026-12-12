@@ -52,3 +52,4 @@ MANCOVA result for the identification component (Table 1): peer mean 1.52 (SD 0.
 -
 - [ChatGPT produced more descriptive feedback than peers on argumentative essays](chatgpt-more-descriptive-feedback-than-peers.md) — related
 - [Trained human evaluators provided higher-quality formative feedback than ChatGPT on four of five components, while ChatGPT outperformed humans on criteria-based feedback](chatgpt-feedback-quality-versus-human-raters.md) — related
+- [ChatGPT provides more descriptive feedback while peers excel at identifying problems, and students prefer mixed feedback from ChatGPT, peers, and teachers](chatgpt-descriptive-feedback-peers-problem-identification.md) — possibly the same claim (merge candidate)

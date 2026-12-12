@@ -91,6 +91,7 @@ The ZPD is defined by Vygotsky as "the distance between the actual developmental
 - [Use the CoRP framework to identify students' covariational reasoning resources and target instruction within their zone of proximal development](../strategies/corp-lens-identify-resources-target-instruction.md)
 - [Vygotskian zone of proximal development scaffolding combined with preparation for future learning guides QuILT design](../designs/vygotsky-zpd-scaffolding-quilt-design.md)
 - [Determine children's ability level at program start and adaptively match instruction, for example via dynamic testing](../strategies/adaptive-dynamic-testing-at-program-start.md)
+- [Sequence GeoGebra lessons through the four ZPD levels, from teacher-led introduction to independent problem solving](../strategies/four-level-zpd-geogebra-lesson-sequencing.md)
 
 ## Key Sources
 - McGlonn-Nelson, K. (2005). Looking Outward: Exploring the Intersections of Sociocultural Theory and Gifted Education. The Journal of Secondary Gifted Education, 17(1), 48-55. https://eric.ed.gov/?id=EJ746045. [doi:10.4219/jsge-2005-391](https://doi.org/10.4219/jsge-2005-391)

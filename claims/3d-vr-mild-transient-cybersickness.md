@@ -67,3 +67,4 @@ Descriptive safety outcome of the feasibility RCT. The article reports "3 partic
 - [Both VR conditions were positively viewed, moderately easy to use, and produced virtually no simulator sickness](vr-nrp-both-conditions-positive-usability.md) — related
 - [Virtual reality sickness remained low and unchanged across the MR session, indicating the MR application was well tolerated](mr-vrsq-low-well-tolerated.md) — related
 - [A majority of students experienced side effects such as dizziness, headache or nausea while viewing the 360° VR video](360-vr-video-side-effects-nausea-dizziness.md) — reports the opposite
+- [The mixed reality device was well tolerated, with most participants reporting no symptoms](mr-device-well-tolerated-few-adverse-events.md) — related

@@ -1,0 +1,48 @@
+---
+type: claim
+title: Peer tutors receiving structured formative assessment reported significantly lower teaching anxiety than control tutors (η2 = 0.14)
+description: Peer tutors receiving structured formative assessment reported significantly lower teaching anxiety than control tutors (η2 = 0.14)
+id: pal-fa-tutor-teaching-anxiety-reduced
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-12
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: zhang-d-2025
+    title: Zhang D 2025
+    q: 3
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# Peer tutors receiving structured formative assessment reported significantly lower teaching anxiety than control tutors (η2 = 0.14)
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i3` Teaching anxiety decreased markedly more in intervention-group tutors than in control tutors, with a large printed effect size (η2 = 0.14). [→ Zhang D 2025](#zhang-d-2025)
+
+## Evidence
+
+### Zhang D 2025
+
+Zhang D, Zhang K, Chen J, Shang B, Su Z, Wu Q, Yang L, Xie L and Lv H (2025) Enhancing peer teaching and psychological outcomes in medical education through structured formative assessment: a quasi-experimental study. Front. Psychol. 16:1710203. https://doi.org/10.3389/fpsyg.2025.1710203
+
+`q3 · i3` · `causal · r2`
+
+LMM pre–post analysis of the 33-item Teaching Anxiety Scale completed by the 122 peer tutors, with random intercepts for tutor ID. The same Results sentence states "while teaching anxiety decreased markedly (F = 17.1, p < 0.001, η2 = 0.14)".
+
+> "Teaching self-efficacy among peer tutors also increased significantly compared with the control group (F = 22.3, p < 0.001, η2 = 0.15), while teaching anxiety decreased markedly (F = 17.1, p < 0.001, η2 = 0.14)."
+
+## Discussion
+
+
+## Related Claims
+- [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](pal-fa-group-time-interactions-all-outcomes.md) — a broader claim this one bears on
+- [Experimental-group posttest anxiety scores were significantly lower than control-group posttest scores, with no changes in the control group](peer-tutoring-beats-control-on-anxiety-posttest.md) — related
+- [Peer tutors receiving structured formative assessment reported significantly higher teaching self-efficacy than control tutors (η2 = 0.15)](pal-fa-tutor-teaching-self-efficacy.md) — related

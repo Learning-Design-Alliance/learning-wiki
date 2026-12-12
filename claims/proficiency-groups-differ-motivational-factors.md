@@ -83,3 +83,4 @@ Independent-samples t-tests comparing 67 lower-proficiency (L) and 30 higher-pro
 - [Writing self-efficacy is negatively correlated with both state and trait anxiety, but anxiety does not change over a discipline-specific writing course](wse-negatively-correlated-anxiety-stable.md) — related
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
 - [Task-oriented students value and use deeper processing study strategies more than ego-oriented students](task-orientation-deep-processing-strategies-lepper-1988.md) — related
+- [High- and low-achieving students differed significantly across post-task psychological indicators in the multivariate analysis](achievement-level-main-effect-posttask-outcomes.md) — related

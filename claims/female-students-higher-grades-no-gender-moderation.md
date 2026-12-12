@@ -59,3 +59,4 @@ LMM with gender, math anxiety, and intervention group as fixed factors: "a main 
 - [Pre-test OSCE scores differed by age and gender, but post-test scores did not](pre-test-osce-scores-differed-by-age-gender.md) — related
 - [Gender effects on reflective judgment are inconsistent: males scored higher on the RJI overall, but PRJI gender differences varied by age group](inconsistent-gender-effects-reflective-judgment.md) — related
 - [Patient characteristics (gender, IQ, anxiety/depression comorbidity) did not moderate between-group RT variability differences](patient-characteristics-do-not-moderate-rt-variability.md) — related
+- [Gender does not moderate the effect of video quality on state anxiety](gender-does-not-moderate-video-quality-anxiety.md) — related

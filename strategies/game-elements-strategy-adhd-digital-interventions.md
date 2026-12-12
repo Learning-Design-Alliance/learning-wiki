@@ -60,6 +60,8 @@ The review identifies several game elements used across studies: "points, badges
 - [Extend gamified POCUS training research using digital game elements and broader populations and assessment](future-digital-gamified-pocus-populations.md)
 - [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
 - [Deliver writing interventions in digital game-based formats to raise engagement and track real-time progress](digital-game-based-writing-app-format.md)
+- [Refine gamified health apps with gender-inclusive design features such as customizable avatars, cooperative missions, and story-driven quests](gender-inclusive-game-design-refinements.md)
+- [Integrate assessment questions subtly into gameplay environments instead of explicit question-and-reward formats to preserve immersion and autonomy](subtle-question-integration-game-strategy.md)
 
 ## Examples
 -

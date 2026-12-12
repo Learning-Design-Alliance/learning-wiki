@@ -47,3 +47,6 @@ The review's synthesis of experimental studies on classic stories reports that o
 
 ## Related Claims
 - [Acute experimental studies show inconsistent effects of breakfast on classroom behavior, with three of seven showing an on-task advantage](acute-breakfast-classroom-behavior-inconsistent.md) — related
+- [Moral stories emphasizing negative consequences of lying did not significantly affect honest or lying behaviour compared to control](negative-consequence-moral-stories-no-honesty-effect.md) — a narrower finding that bears on this claim
+- [Moral stories emphasizing positive consequences of honesty significantly promote honest behaviour and suppress lying in children aged 7–11 compared to a control story](positive-consequence-moral-stories-promote-child-honesty.md) — a narrower finding that bears on this claim
+- [The honesty-promoting effect of positive-consequence moral stories is significant for 7–10-year-olds but not for 11-year-olds](positive-story-honesty-effect-ages-7-10.md) — related

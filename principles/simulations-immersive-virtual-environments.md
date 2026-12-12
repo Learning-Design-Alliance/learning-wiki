@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 616 claims (398 for, 193 mixed, 25 against) · 399 studies (189 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 67 of 399 report an effect size · 610 claims rest on one study
+> **Evidence** · 619 claims (400 for, 194 mixed, 25 against) · 402 studies (192 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 68 of 402 report an effect size · 613 claims rest on one study
 
 ## Conditional relationship
 
@@ -614,6 +614,9 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Thematic analysis of student free-text comments yields four themes, with the TEM's unrealistic tooth-bone attachment the most reported difficulty](../claims/tem-fidelity-and-four-comment-themes.md) [~W] — attached 2026-12-11 from Aysegul Erten Taysi et al. (2024), which proposed "Students who have not yet seen patients benefit from increased practice with training models before their first clinical tooth extraction"; tests this page's relationship.
 - [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](../claims/gvdc-knowledge-gains-both-groups.md) [+W] — attached 2026-12-11 from Peanchitlertkajorn et al. (2024), which proposed "Use technology-enhanced learning as a flexible alternative or supplement when real-life practice settings are restricted".
 - [VR-based emergency training with automated feedback yielded significantly better 30-day knowledge retention than an equal-duration video seminar](../claims/vr-longterm-retention-advantage-emergency-training.md) [+W] — attached 2026-12-12 from Lindner Marco et al. (2025), which proposed "Use self-moderated VR-based emergency training with automated feedback as a resource-efficient complement to conventional medical education"; tests this page's relationship.
+- [An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions](../claims/larp-significant-gains-three-sec-dimensions.md) [+M] — attached 2026-12-12 from Zhang J et al. (2025), which proposed "Integrating educational LARPs into co-curricular programs requires pedagogically significant scripts, immersive authentic environments, and trained facilitators".
+- [ICU new nurses were satisfied with escape room training and mostly willing to repeat it](../claims/escape-room-satisfaction-willingness-icu-new-nurses.md) [+W] — attached 2026-12-12 from Qiulan Hu et al. (2025), which proposed "Use low-cost, prop-based escape room training for clinical nursing and medical education".
+- [Manikin-based training produced greater and more guideline-aligned chest compression depth than mixed reality at 1 month](../claims/manikin-greater-compression-depth-than-mr.md) [~W] — attached 2026-12-12 from Barlocco De La Vega S et al. (2025), which proposed "Use mixed reality as a time-efficient, individualized approach to BLS training where overall performance rather than compression depth is the priority"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

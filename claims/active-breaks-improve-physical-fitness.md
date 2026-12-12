@@ -54,3 +54,4 @@ Post hoc paired comparisons in the 100-student trial following significant Time 
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [The active-break program improved the physical competence domain of physical literacy except the plank test](active-breaks-improve-physical-competence-not-plank.md) — related
 - [A 4-week recreational active-break program based on playful games improves overall physical literacy in schoolchildren aged 8–12 compared with a control group](active-breaks-improve-physical-literacy-schoolchildren.md) — related
+- [The MOGBA group showed declining muscular fitness relative to control, with negative effect sizes for standing jump and plank](mogba-rct-muscular-fitness-decline.md) — reports the opposite

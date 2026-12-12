@@ -62,3 +62,4 @@ Table 1 reports mean (SD) five-point Likert ratings for the active-involvement i
 ## Related Claims
 - [Students in the virtual fishbowl group showed longer average active speaking time per 90-minute unit than students in the virtual seminar group.](fishbowl-higher-active-speaking-time.md) — related
 - [Medical students in the virtual fishbowl group achieved significantly higher summative quiz scores than students in the virtual seminar group (p < 0.001).](virtual-fishbowl-higher-quiz-scores-than-seminar.md) — related
+- [iGEM participants rated active learning items significantly higher than controls](acbl-active-learning-gains.md) — related

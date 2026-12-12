@@ -50,3 +50,4 @@ Qualitative analysis of open-ended MEEGA+ responses plus classroom observations 
 - [Classroom observations during the pilot showed students deliberately adjusting motion toward the target graph, spontaneous strategy discussions, and previously passive students becoming actively involved](missionmotion-observations-engagement.md) — a narrower finding that bears on this claim
 - [Students valued the workshop's realism, real-time SP feedback, and paired-observer support in narrative feedback](students-valued-realism-and-feedback.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — a narrower finding that bears on this claim
+- [Teachers reported increased classroom engagement and reduced off-task behavior during Game-Learning literacy sessions](game-learning-teacher-reported-engagement.md) — related

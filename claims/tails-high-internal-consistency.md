@@ -106,3 +106,4 @@ The article's abstract reports the psychometric outcome across the validation sa
 - [SDL instruments show good internal consistency, with Cronbach's alpha above 0.71 and reliability estimates from 0.73 to 0.91](sdl-instruments-internal-consistency-good.md) — related
 - [The DigCompEdu Check-In instrument showed high internal consistency in this sample, with a Cronbach's alpha of 0.949 across the 22 items](digcompedu-checkin-high-reliability-utm-sample.md) — related
 - [The TA self-efficacy questionnaire showed high internal consistency and validity (Cronbach's alpha 0.906; KMO 0.903; two-factor solution explaining 65.57% of variance)](ta-self-efficacy-questionnaire-reliability-validity.md) — related
+- [Pre- and post-test scores correlated strongly (r = 0.791), and the instruments showed adequate internal consistency and content validity](pre-post-instrument-reliability-validity-stem-pbl-study.md) — related

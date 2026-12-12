@@ -70,3 +70,4 @@ Quasi-experimental comparison of 42 observation-group and 38 control-group third
 - [Blended learning showed no benefit for practical clinical examination skills: OSCE scores did not differ between NESTOR users and non-users](osce-no-difference-nestor-users-nonusers.md) — related
 - [The experimental group earned significantly higher grades in all four clinical skills tested in the OSCE than the control group](formative-assessment-osce-score-advantage.md) — related
 - [Midwifery students taught with the \"typical case discussion and scenario simulation\" mode report higher course satisfaction than traditionally taught students](course-satisfaction-higher-case-scenario-mode.md) — related
+- [OMP/FC and traditional teaching show no significant difference in basic skill operation at exit examination](omp-fc-basic-skill-operation-no-difference.md) — related

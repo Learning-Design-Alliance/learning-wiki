@@ -2,14 +2,15 @@
 type: claim
 title: Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes
 id: gamification-has-small-positive-effects-on-learning-outcomes
+aliases: [gamification-small-effects-cognitive-motivational-behavioural]
 description: Adding game design elements to instruction produced small positive pooled effects on cognitive, motivational and behavioral learning outcomes; only the cognitive effect held among the more rigorous studies.
 status: review
 generated:
   by: claude/unspecified
   at: 2026-09-30
 evidence_strength:
-newest_evidence: 2020
-source_checked: 2026-12-04
+newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: sailer-homner-2020
     resource: "https://doi.org/10.1007/s10648-019-09498-w"
@@ -20,13 +21,21 @@ sources:
     n: 38 publications, 40 experiments (cognitive k = 19, N = 1686)
     kind: quant-synthesis
     rigour: 3
+  - id: fahad-ameen-2025
+    resource: "https://doi.org/10.3390/educsci15121568"
+    title: "Fahad Ameen. (2025). Evidence Without Hype, Gamified Quizzing in EFL and ESL Classrooms in Low-Input Contexts, a Critical Review and Minimum Reporting Standards. Education Sciences. https://doi.org/10.3390/educsci15121568"
+    author: Fahad Ameen
+    q: 3
+    i: 2
+    kind: review
+    rigour: 2
 ---
 
 # Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i1` small · n=38 publications, 40 experiments (cognitive k = 19, N = 1686)
-> **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 1 quant-synthesis `r3`, 1 review `r2` · `q3` · `i1`–`i2` · n=38 publications, 40 experiments (cognitive k = 19, N = 1686)
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 2 of 2 entries) · not reviewed by a person
 
 Gamification here means the use of game design elements (points, badges, leaderboards, game
 fiction, competition or collaboration) in non-game instruction, as distinct from learning through
@@ -35,6 +44,8 @@ a full game.
 ## Subclaims
 
 `q3 i1` Random-effects models over studies published 2013–2017 found significant effects of gamification on cognitive (g = .49, 95% CI [0.30, 0.69], k = 19, N = 1686), motivational (g = .36, 95% CI [0.18, 0.54], k = 16, N = 2246) and behavioral learning outcomes (g = .25, 95% CI [0.04, 0.46], k = 9, N = 951), all with substantial heterogeneity; among experiments and pre/post quasi-experiments only the cognitive effect remained significant (g = .42). [→ Sailer & Homner 2020](#sailer-homner-2020)
+
+`q3 i2` Gamification shows significant positive effects on cognitive outcomes (g = 0.49), motivational outcomes (g = 0.36), and behavioural outcomes (g = 0.25) in an education-wide meta-analysis reported by the review. [→ Fahad Ameen 2025](#fahad-ameen-2025)
 
 ## Evidence
 
@@ -48,14 +59,25 @@ A meta-analysis of 38 publications reporting 40 experiments compared gamified in
 
 > "Results from random effects models showed significant small effects of gamification on cognitive (g = .49, 95% CI [0.30, 0.69], k = 19, N = 1686), motivational (g = .36, 95% CI [0.18, 0.54], k = 16, N = 2246), and behavioral learning outcomes (g = .25, 95% CI [0.04, 0.46], k = 9, N = 951)."
 
+### Fahad Ameen 2025
+
+Fahad Ameen. (2025). Evidence Without Hype, Gamified Quizzing in EFL and ESL Classrooms in Low-Input Contexts, a Critical Review and Minimum Reporting Standards. Education Sciences. https://doi.org/10.3390/educsci15121568
+
+`q3 · i2` · `review · r2`
+
+The review reports, citing Sailer and Homner (2020), an education-wide meta-analysis finding "significant positive effects of gamification on cognitive outcomes" (g = 0.49), motivational (g = 0.36), and behavioural (g = 0.25), each with a 95% CI excluding zero.
+
+> "reported significant positive effects of gamification on cognitive outcomes (g = 0.49, 95% confidence interval (CI) [0.30, 0.69]), motivational outcomes (g = 0.36, 95% CI [0.18, 0.54]), and behavioural outcomes (g = 0.25, 95% CI [0.04, 0.46])."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adding a game layer to instruction raise outcomes, and which outcomes?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 quant-synthesis, 2 review), `q2`–`q3`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adding a game layer to instruction raise outcomes, and which outcomes?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **9 distinct studies** (4 causal, 2 quant-synthesis, 2 review, 1 kind not coded), `q2`–`q3`, 4 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Sailer & Homner 2020](https://doi.org/10.1007/s10648-019-09498-w) | q3 · quant-synthesis · r3 | i1 · small effects, g = .25 (behavioral) to g = .49 (cognitive) | this claim |
+| [Fahad Ameen 2025](https://doi.org/10.3390/educsci15121568) | q3 | i2 | this claim |
 | [A. Pradheepa 2025](https://doi.org/10.29140/ajal.v8n1.2073) | q2 · quant-synthesis · r2 | i? | [Quizizz-based gamification improved word memorization over traditional methods for interme](quizizz-gamification-better-memorization.md) (supports); [In one mixed-methods study of university students, reported in a review, gamified vocabula](gamification-raises-motivation-satisfaction.md) (supports) |
 | [Patricia D. Simon 2026](https://doi.org/10.1016/j.caeo.2026.100360) | q2 · review · r3 | i? | [Evidence on gamification's effect on engagement in adaptive learning platforms is mixed, w](gamification-engagement-mixed-evidence.md) (qualifies) |
 | [Ogunsakin IB 2026](https://doi.org/10.3389/feduc.2026.1943906) | q2 · review · r2 | i? | [Behavioural engagement indicators such as platform interaction and task completion do not ](behavioural-engagement-not-cognitive-engagement.md) (qualifies) |
@@ -186,3 +208,4 @@ gamified vocabulary practice.
 - [Gamified ESG instruction raised ESG exam scores by approximately 19 points over traditional teaching in a cluster randomized experiment](esg-gamification-raises-exam-scores.md) — a narrower finding that bears on this claim
 - [Adding the digital platform and certification to gamification improved final grades over gamification alone](platform-plus-gamification-beats-gamification-alone.md) — a narrower finding that bears on this claim
 - [Gamified VR environments enhance extrinsic motivation while AR fosters intrinsic and socially supported motivation in ESL learners](gamified-vr-extrinsic-ar-intrinsic-motivation-esl.md) — a narrower finding that bears on this claim
+- [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — a narrower finding that bears on this claim

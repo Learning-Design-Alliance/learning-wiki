@@ -47,3 +47,4 @@ Descriptive observation from individual pre-/post-test score plots (Fig. 2A, B) 
 ## Related Claims
 - [Risk assessment accuracy and comprehensive differential diagnosis had the lowest pre-training scores and rose the most from pre-test to post-test in one group measured before and after with no comparison group, and differential-diagnosis gains were statistically associated with risk-assessment gains](higher-order-reasoning-largest-gains-interdependent.md) — related
 - [Among students scoring at or below the 50th percentile on the pretest, number of correct answers rose by an average of 12% from pre-test to post-test in one uncontrolled pre-post study, with greatest gains among those most deficient in critical appraisal](caw-lowest-half-12-percent-gain.md) — related
+- [The ratio task was the most challenging ethnomathematical task, with average scores below 25% correct at both test points](pbedm-ratio-task-additive-reasoning.md) — related

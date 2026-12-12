@@ -51,3 +51,4 @@ Multilevel regression (PROC MIXED, individuals nested in families) adjusting for
 - [All three social class indicators (parental education, family cultural capital, family economic capital) positively predict standardized test performance among 15-year-olds](social-class-indicators-positive-predictors-pisa-performance.md) — related
 - [Higher achievement points at each NCEA level in food-secure households reached statistical significance only in females, not males](ncea-points-food-security-females-only.md) — related
 - [Age, household income, and sex predicted writing performance across dimensions](demographic-covariates-writing-performance-age-income-sex.md) — related
+- [Sex, family economic status, and college entrance exam scores are significant predictors of learning outcomes under the personalized learning mode](pal-covariate-sex-income-entrance-exam-effects.md) — related

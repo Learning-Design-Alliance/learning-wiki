@@ -51,3 +51,4 @@ Mixed-design ANOVA on episode-level regulatory-process proportions in the same 2
 ## Related Claims
 - [GenAI availability did not selectively shift participatory focus toward any specific focus type](genai-no-participatory-focus-shift.md) — related
 - [GenAI availability shifted group regulation away from predominantly socially shared regulation towards hybrid CoRL&SSRL and CoRL-only organisation](genai-shifts-ssrl-to-hybrid-coregulation.md) — related
+- [Qualitative findings showed experimental students shifting toward selective, strategic AI use during reading](qualitative-shift-selective-strategic-ai-use.md) — related

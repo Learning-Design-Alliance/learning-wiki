@@ -48,3 +48,4 @@ Descriptive statistics from the survey of 607 aquatic educators; Table 1 prints 
 - [Cognitive, behavioural and MAC methodologies positively predict teaching self-efficacy in aquatic educators](cognitive-behavioural-mac-predict-teaching-self-efficacy.md) — related
 - [Cognitivist and constructivist methodologies positively predict use of the Comprehensive Aquatic Method, while behaviourist and laissez-faire methodologies predict it negatively](cognitivist-constructivist-predict-mac-behaviourist-laissez-faire-negative.md) — related
 - [MAC dimensions correlate positively with active methodologies and self-efficacy dimensions, but the MAC game dimension correlates negatively with the behaviourist methodology](mac-dimension-correlations-aquatic-educators.md) — related
+- [Teachers report being happier working with transformational leaders than with laissez-faire and transactional leaders](transformational-leadership-teacher-happiness.md) — related

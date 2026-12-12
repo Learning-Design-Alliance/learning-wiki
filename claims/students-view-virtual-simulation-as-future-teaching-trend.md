@@ -51,3 +51,4 @@ Single-group questionnaire of the experimental group on the virtual simulation e
 - [Teacher-rated debridement animal experiment reports scored higher for the virtual simulation group than the MOOC group](virtual-simulation-higher-lab-report-ratings.md) — related
 - [All experimental-group students reported the virtual simulation platform was very helpful for learning, and more than 90% liked the teaching method](virtual-simulation-pulpotomy-positive-student-feedback.md) — related
 - [Over 90% of the nursing students expressed satisfaction with the narrative writing-reflection method](over-90-percent-student-satisfaction-narrative-reflection.md) — related
+- [85% of experimental-group students expressed overall satisfaction with the AI-integrated platform's learning experience](85-percent-satisfaction-ai-platform.md) — related

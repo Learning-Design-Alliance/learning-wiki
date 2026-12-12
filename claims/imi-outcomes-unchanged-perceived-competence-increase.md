@@ -73,3 +73,4 @@ Within the same mixed models analysis, all three groups increased in Perceived C
 - [The example-based course increased perceived competence, but neither the course nor the assistant had a significant effect on perceived choice or pressure](course-increases-perceived-competence-journaling.md) — related
 - [No significant group differences emerged on IMI effort/importance or pressure/tension after a single 20-minute play session](tpr-mmf-no-difference-effort-tension.md) — related
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — related
+- [Structured AI training raised perceived usefulness and reduced perceived pressure toward AI integration, while self-directed exploration changed neither](ai-training-usefulness-pressure-effects.md) — related

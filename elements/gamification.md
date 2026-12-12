@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 117 claims (86 for, 26 mixed, 5 against) · 76 studies (52 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 21 of 76 report an effect size · 116 claims rest on one study
+> **Evidence** · 123 claims (92 for, 26 mixed, 5 against) · 79 studies (55 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 22 of 79 report an effect size · 122 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -146,6 +146,12 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Students in the gamified condition attained significantly higher calculus learning gains than control students (d = 0.84)](../claims/leaderboard-gamification-higher-calculus-learning-performance.md) [+W] — attached 2026-12-11 from Ortiz-Rojas et al. (2025), which proposed "Top-3 public and relative private leaderboards without scores in a calculus gamification design".
 - [The gamified entrepreneurship and business program significantly increased pharmacy students' total entrepreneurial self-efficacy](../claims/gamified-program-raised-pharmacy-self-efficacy-total.md) [+W] — attached 2026-12-12 from Keshmiri F (2025), which proposed "Gamified Canvas-puzzle entrepreneurship and business education program for pharmacy students".
 - [First-grade high school students in a gamified physics class perceived the classroom environment significantly more positively than students in traditionally taught control classes](../claims/gamification-improves-classroom-environment-perceptions-physics.md) [+W] — attached 2026-12-12 from Gaurina et al. (2025), which proposed "Structural gamification layer for traditional physics lessons (points, leaderboards, badge)".
+- [Each analysed Escape Room platform produced significant pre-to-post improvements with large effect sizes](../claims/per-platform-er-improvements.md) [+W] — attached 2026-12-12 from Yeray Rodríguez Rincón et al. (2026), which proposed "Four Genially Escape Room platforms reinforcing Mathematical Operations, Matrix Algebra, Functions and Derivatives".
+- [T-TAQ total and all five dimension scores rose from pre-test to post-test after escape room training among ICU new nurses, in one group with no comparison group](../claims/escape-room-ttaq-teamwork-attitudes-icu-new-nurses.md) [+W] — attached 2026-12-12 from Qiulan Hu et al. (2025), which proposed "Seven-step ICU escape room training program for new nurses".
+- [Intensive care knowledge scores rose from pre-test to post-test after escape room training among ICU new nurses, in one uncontrolled pre-post study](../claims/escape-room-intensive-care-knowledge-gains.md) [+W] — attached 2026-12-12 from Qiulan Hu et al. (2025), which proposed "Seven-step ICU escape room training program for new nurses".
+- [ICU new nurses were satisfied with escape room training and mostly willing to repeat it](../claims/escape-room-satisfaction-willingness-icu-new-nurses.md) [+W] — attached 2026-12-12 from Qiulan Hu et al. (2025), which proposed "Seven-step ICU escape room training program for new nurses"; tests this page's relationship.
+- [Nurses in the Kahoot! gamification group showed significantly better post-intervention medication performance than the lecture control group (p < 0.001)](../claims/kahoot-gamified-cme-higher-medication-performance.md) [+W] — attached 2026-12-12 from Ghafouri R et al. (2025), which proposed "Kahoot!-based gamified continuing medical education program for nurses"; tests this page's relationship.
+- [Nurses in the Kahoot! gamification group reported significantly higher education satisfaction than the lecture control group (p < 0.001)](../claims/kahoot-gamified-cme-higher-education-satisfaction.md) [+W] — attached 2026-12-12 from Ghafouri R et al. (2025), which proposed "Kahoot!-based gamified continuing medical education program for nurses"; tests this page's relationship.
 
 ## Examples
 

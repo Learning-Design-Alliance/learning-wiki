@@ -85,3 +85,4 @@ Reflexive thematic analysis (Braun & Clarke) of open-response reflections collec
 - [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related
 - [Interview themes also included challenges and limitations and the perceived value of gamification in language learning](interview-themes-challenges-and-gamification-value.md) — related
 - [Extensive reliance on self-paced AI tools was perceived to reduce peer interaction opportunities in ESL classrooms](self-paced-ai-reduces-peer-interaction-esl.md) — related
+- [Engineering students responded more strongly to structured AI feedback items while language students responded better on reflective items, though the article attributes this partly to measurement bias](faculty-differential-response-structured-reflective-items.md) — related

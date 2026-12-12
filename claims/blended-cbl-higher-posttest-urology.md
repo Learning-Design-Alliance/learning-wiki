@@ -51,3 +51,4 @@ Randomized controlled trial of 258 fifth-year clinical medical students assigned
 - [Medical students taught with combined PBL-CBL scored significantly higher on vascular surgery theoretical tests than students taught with traditional teaching](pbl-cbl-higher-theoretical-test-scores-vascular-surgery.md) — related
 - [Fifth-year medical students taught with the SPOC&TBL blended model scored significantly higher on comprehensive analysis questions than conventionally taught peers](spoc-tbl-higher-comprehensive-analysis-scores.md) — related
 - [A three-hour innovative health literacy instructional module improved fifth-year medical students' health literacy knowledge more than no treatment (12% greater progress margin)](health-literacy-module-knowledge-gain.md) — related
+- [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related

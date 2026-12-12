@@ -68,3 +68,4 @@ Chi-squared tests on profile membership of the 191-teacher sample showed "the pr
 - [Instructors' competence profiles show no significant association with age, gender or academic field in this exploratory small-sample analysis](no-sociodemographic-association-competence-profiles.md) — related
 - [Chi-square tests show demographic variables relate selectively to specific competence areas rather than uniformly](demographic-competence-chi-square-associations-utm.md) — related
 - [Self-perceived digital pedagogy competence differed significantly with the interaction between sex and academic profile](sex-academic-profile-interaction-digital-pedagogy-utm.md) — related
+- [Age and teaching experience relate to small differences in teachers' digital competence](age-seniority-small-effect-digital-competence.md) — reports the opposite

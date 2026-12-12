@@ -92,3 +92,4 @@ Quasi-experimental comparison of a mobile learning group (n=15) and a traditiona
 - [Eighth-grade EFL students taught reading with an Englishgame-based mobile application achieved higher reading post-test scores than students taught conventionally](ebma-improves-reading-achievement-jhs.md) — a narrower finding that bears on this claim
 - [Mobile video online learning improved nursing staff's PPE learning achievement more than lecture-based teaching (d = 0.53)](mvola-improves-ppe-learning-achievement.md) — a narrower finding that bears on this claim
 - [Students taught with Inquiry Collaboration Project Based Learning achieved higher post-test scores in the Indonesian language course than students taught by lecturing](icpbl-posttest-achievement-higher-than-lecture.md) — related
+- [Students in the experimental group achieved higher post-test scores than those in the control group in the 3D modeling course](experimental-group-higher-posttest-than-control.md) — related

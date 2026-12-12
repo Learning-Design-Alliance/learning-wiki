@@ -1,0 +1,49 @@
+---
+type: claim
+title: "A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and problem-solving"
+description: "A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and p..."
+id: quasi-experimental-dc-gains-eta2-046
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-12
+evidence_strength: moderate
+newest_evidence: 2026
+sources:
+  - id: bakirova-z-2026
+    title: Bakirova Z 2026
+    q: 2
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# A 14-week technology-enhanced educational model significantly improved digital competence across all dimensions (η2 = 0.46) among Kazakhstani master's students, with the strongest development in content creation and problem-solving
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i3` Experimental-group master's students showed significant improvements in digital competence across all dimensions (η2 = 0.46), with particularly strong development in content creation and problem-solving competencies. [→ Bakirova Z 2026](#bakirova-z-2026)
+
+## Evidence
+
+### Bakirova Z 2026
+
+Bakirova Z, Tasova A, Absatova M, Sadirbekova D, Auezov B and Meirbekova G (2026) Enhancing digital competence and learning motivation of master's students: a new educational model for Kazakhstan's higher education system. Frontiers in Education. https://doi.org/10.3389/feduc.2026.1675872
+
+`q2 · i3` · `causal · r2`
+
+Quasi-experimental pre/post study with 236 master's students (118 experimental, 118 control); between-group effects assessed with ANCOVA controlling for pretest scores. The article reports "significant improvements in digital competence across all dimensions (effect size η2 = 0.46)" for the experimental group.
+
+> "Results demonstrated significant improvements in digital competence across all dimensions (effect size η2 = 0.46) for students in the experimental group, with particularly strong development in content creation and problem-solving competencies."
+
+## Discussion
+
+
+## Related Claims
+- [Communication and collaboration, content creation, and security improved more in the experimental group, while the control group excelled in information and data management and problem-solving](area-specific-competence-gains-instagram-vs-control.md) — reports the opposite
+- [Gamified virtual dance favors information literacy, digital content creation and problem resolution posttest, but not communication or digital security](gamified-dance-digital-competence-dimensions-mixed-effects.md) — related
+- [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than traditionally taught students](gai-assisted-dst-improves-cps-skills.md) — related
+- [Collaborating with generative AI in a digital content contest enhanced university students’ creative problem-solving more than creating content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related

@@ -51,3 +51,4 @@ Thematic analysis of written autobiographical narratives from 56 female prospect
 - [Discriminatory teacher attitudes, including sexism and fat-phobia, were identified as negative emotional triggers in participants' PE narratives](discriminatory-teacher-attitudes-pe.md) — related
 - [Surprise is the most frequently shared emotion among learners in synchronous online collaborative English discussion tasks](surprise-most-frequent-shared-emotion-esl-cscl.md) — related
 - [Cooperative learning, computer-supported collaborative learning, and digital games probably improve learning.](cooperative-learning-cscl-and-digital-games-probably-improve-learning.md) — related
+- [Collaborative gains from active methodologies rely on structured roles, clear goals, shared rubrics, and teacher guidance](collaborative-gains-rely-on-structure-and-teacher-guidance.md) — related

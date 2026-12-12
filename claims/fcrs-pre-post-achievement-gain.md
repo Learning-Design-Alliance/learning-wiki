@@ -55,3 +55,4 @@ Within-group pre/post comparison for the 30 experimental-group students. Means r
 - [In a cake-decorating art club, students taught with a flipped classroom strategy scored significantly higher on creative product post-tests than students taught with traditional strategies.](flipped-classroom-outperforms-traditional-cake-decorating-creativity.md) — related
 - [Flipped classroom implementation improves grade 9 students' Math achievement but not Science, English or IT achievement](fc-improves-math-not-other-subjects.md) — a narrower finding that bears on this claim
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — related
+- [The flipped classroom strategy significantly increased motivation to learn mathematics among 9th-grade female students compared with traditional instruction](fcs-motivation-9th-grade-female-amman.md) — related

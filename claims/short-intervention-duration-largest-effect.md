@@ -75,3 +75,4 @@ Subgroup analysis of intervention duration: the shortest interventions had the l
 - [Interventions longer than one month showed the largest effect size for robot-assisted STEM learning, though duration was not a significant moderator overall](duration-over-one-month-largest-robotics-effect.md) — related
 - [SEM intervention periods of no more than 18 sessions are effective; periods of 18 or more sessions show no significant effect](sem-period-moderator.md) — related
 - [Psychological skills training effects are larger for archery players training over 12 weeks than under 12 weeks](pst-archery-training-period-moderator.md) — related
+- [AI intervention effects vary by duration: under three weeks largest (g = 6.538), over six weeks strong (g = 1.535), three to six weeks smallest (g = 0.605)](ai-intervention-duration-moderator.md) — reports the opposite

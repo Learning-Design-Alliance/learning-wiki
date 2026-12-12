@@ -48,3 +48,4 @@ Bootstrap mediation model with flow (Flow-Short-Scale, Cronbach's alpha 0.92, ad
 - [Specific self-efficacy mediates a positive indirect effect of positive feedback on subsequent performance quantity](self-efficacy-mediation-performance-quantity.md) — related
 - [Self-efficacy transmits a positive — not negative — indirect effect of positive feedback on performance quality, contrary to perceptual control theory predictions](self-efficacy-mediation-performance-quality-positive.md) — related
 - [The effect of feedback valence on expected effort required is fully mediated by self-efficacy (Experiments 1 and 2) and threat (Experiment 1)](feedback-effort-mediated-by-self-efficacy-threat.md) — related
+- [Flow states predicted work engagement, which subsequently influenced task performance](flow-engagement-performance-path-coefficients.md) — related

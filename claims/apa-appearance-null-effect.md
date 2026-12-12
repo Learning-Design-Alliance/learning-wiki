@@ -59,3 +59,4 @@ Review reports Moreno et al.'s (2001) detailed comparison of two learning condit
 - [No effects of visible instructor on learning outcomes across three field studies](no-visible-instructor-learning-effects.md) — related
 - [No statistically significant difference was found between planar still images and animated stereo images as visual glosses for learning preposition senses](no-difference-planar-animated-visual-glosses.md) — related
 - [Students perceived that video made the PBL scenario seem more real by providing visual cues and context absent from text](vp-pbl-video-makes-scenario-real.md) — related
+- [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](video-feedback-outperforms-written-academic-achievement.md) — related

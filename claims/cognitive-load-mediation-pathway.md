@@ -56,3 +56,4 @@ Bootstrap mediation analysis (5,000 resamples, bias-corrected 95% CIs) in the ra
 - [Academic self-efficacy negatively predicts cognitive load in a blended flipped research-methods course](academic-self-efficacy-negatively-predicts-cognitive-load-blended-flipped.md) — related
 - [Cognitive load negatively predicts enhancement of academic self-confidence in a blended flipped course](cognitive-load-negatively-predicts-academic-self-confidence-blended.md) — related
 - [Cognitive load does not significantly predict learning engagement in a blended flipped research-methods course](cognitive-load-no-significant-effect-learning-engagement-blended-flipped.md) — reports the opposite
+- [Path analysis confirmed an integrated framework in which technology-enhanced pedagogy influenced digital competence, which subsequently affected motivation, self-efficacy, engagement, and academic achievement](path-analysis-confirmed-integrated-framework.md) — related

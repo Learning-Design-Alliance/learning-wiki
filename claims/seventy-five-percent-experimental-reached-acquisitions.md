@@ -47,3 +47,5 @@ Summary result reported in the Result and Discussion section, following the lear
 ## Related Claims
 - [Experimental group students reached three of four quadratic functions acquisitions at the .75 criterion level while control students reached none, and neither group reached the fourth acquisition](geogebra-group-reached-three-of-four-acquisitions.md) — possibly the same claim (merge candidate)
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — a broader claim this one bears on
+- [Experimental-group students outperformed control-group students on all three quadratic-function conceptual outcomes of the post-test](geogebra-improves-quadratic-conceptual-outcomes.md) — possibly the same claim (merge candidate)
+- [Students taught with GeoGebra-integrated instruction reported high motivation and positive perceptions toward learning quadratic functions](geogebra-instruction-raises-quadratic-motivation.md) — related

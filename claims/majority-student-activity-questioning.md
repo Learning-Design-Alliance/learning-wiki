@@ -53,3 +53,4 @@ Categorization of student activities during the MAIC pilot courses (Figure 6). T
 - [Feeling comfortable asking questions in class is the strongest classroom-climate predictor of students' behavioral academic engagement in introductory STEM courses](comfort-asking-questions-predicts-engagement.md) — related
 - Students in the PBL statistics class were active at every observed interval, while some conventional-class students engaged in irrelevant activities — related
 - [LLM question types differed by condition: EDBook prompted more applying and analyzing questions, while webpage-plus-ChatGPT prompted more evaluating and solution-requesting questions](edbook-question-type-differences.md) — related
+- [In the ActivAI pilot, the Participation dimension (M = 4.43) was corroborated by instructor-observed increases in voluntary questioning and time on task](activai-pilot-participation-engagement-m443.md) — related

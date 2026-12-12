@@ -56,3 +56,4 @@ ANCOVA covariate test in the same randomised trial found "no statistically signi
 - [Training type has a significant positive effect on examination scores independent of gender and academic year (ANCOVA)](ancova-training-effect-independent-gender-year.md) — related
 - [A custom educational video adjunct to face-to-face teaching produces significantly greater learning gains in shoulder examination than face-to-face teaching alone in novice medical students](video-adjunct-improves-shoulder-exam-learning-gains.md) — related
 - [Baseline professional competency did not differ significantly between groups; age was the only baseline variable that differed and was adjusted as a covariate](baseline-pc-equivalence-age-covariate.md) — related
+- [The DeepSeek-assisted group's higher scientific writing self-efficacy persisted after covariate adjustment in ANCOVA](ancova-writing-support-self-efficacy-robust.md) — related

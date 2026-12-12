@@ -58,3 +58,4 @@ Structural model (latent-variable SEM) of survey responses from 400 students wit
 - [Performance expectancy, effort expectancy, facilitating condition, hedonic motivation, and computer literacy each positively predict intention to use eLearning-based CPD](utaut2-positive-predictors-elcpd.md) — related
 - [Social influence and price value do not significantly predict intention to use eLearning-based CPD](si-pv-null-predictors-elcpd.md) — related
 - Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
+- [Price value significantly predicted behavioral intention while social influence did not in the extended UTAUT2 model](price-value-significant-social-influence-null-genai.md) — related

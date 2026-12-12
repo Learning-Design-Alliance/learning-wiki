@@ -54,3 +54,4 @@ Descriptive N-gain comparison reported in Results (Table 2 and Figure 1) for the
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related
 - [Students learning chemistry with project-based e-learning show higher critical thinking skills than students learning with direct e-learning](pjbel-higher-critical-thinking-than-del.md) — related
+- [Normalized gain scores on the meta-subject skills assessment revealed a highly significant difference between the classes (p < 0.001)](ngain-highly-significant-difference.md) — related

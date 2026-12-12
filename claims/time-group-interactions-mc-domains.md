@@ -53,3 +53,4 @@ Omnibus mixed ANOVA in the RCT: "Significant interactions between time and group
 - [Post-intervention, the sports games group showed significant advantages in standing long jump, throwing velocity, and kicking velocity, though not all pairwise contrasts favored SG](sg-test-level-advantages-three-tests.md) — related
 - [No post-intervention between-group differences were found in jumping sideways, shifting platforms, or shuttle run performance](no-post-differences-jumping-sideways-shifting-platforms-shuttle-run.md) — related
 - [Locomotor skill gains plateau after about 4 weeks of the high-dosage intervention, while object control gains continue between weeks 4 and 8](motor-intervention-dosage-plateau-pattern.md) — related
+- [Open physical games improve children's overall FMS more than closed games, but not stability skills](open-games-improve-fundamental-motor-skills.md) — related

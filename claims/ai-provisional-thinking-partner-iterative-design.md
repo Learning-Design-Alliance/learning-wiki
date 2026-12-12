@@ -54,3 +54,4 @@ Qualitative strand findings on AI-supported learning design from lesson plans an
 - [The article argues that QIS education needs design-based research, which promotes iterative design, theory building, and evidence-based refinement in authentic learning contexts, beyond simply evaluating whether learning happened.](dbr-needed-for-qis-education.md) — related
 - [A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results](facet-single-iteration-sufficient.md) — related
 - [Professors framed GenAI as a source of knowledge whose reliability they personally vetted and whose output they assigned students to critically evaluate](genai-knowledge-source-vetting-critical-evaluation.md) — related
+- [Pre-service teachers struggled with prompt crafting, AI tool selection, and critical adaptation of AI-generated content](pst-prompt-critical-adaptation-challenges.md) — related

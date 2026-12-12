@@ -73,9 +73,11 @@ Cumulative final exams leverage the testing effect: retrieving knowledge from ea
 - Traditional Lecture-Based Instruction — the terminal assessment event in the conventional course structure
 
 ## Examples
+
 - **AP and IB examinations** — standardized cumulative exams whose items are publicly aligned to published learning objectives; released past papers function as formative preparation
 - **USMLE Step exams** — high-stakes cumulative certification in medical education, paired with question banks (e.g., UWorld) that provide the spaced retrieval practice the exam format demands
 - **Cumulative final with practice testing** — a course design in which instructors administer low-stakes cumulative quizzes throughout the term, so the final exam's cumulative demand is met by an established retrieval habit rather than cramming
+- [Combine formative assessment throughout the course with summative assessment at course end](../strategies/formative-summative-assessment-synergy-pbl-legal.md)
 
 ## Key Sources
 - Roediger, H. L., & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. *Psychological Science, 17*(3), 249–255. [doi:10.1111/j.1467-9280.2006.01693.x](https://doi.org/10.1111/j.1467-9280.2006.01693.x)

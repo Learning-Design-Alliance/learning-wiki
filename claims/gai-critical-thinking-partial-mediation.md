@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-12
 sources:
   - id: yinjie-zhang-2025
     resource: "https://doi.org/10.1186/s40359-025-03404-6"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Creative thinking significantly predicts critical thinking, and both creative and critical thinking significantly predict problem-solving ability, yielding partial mediation. [→ Yinjie Zhang 2025](#yinjie-zhang-2025)
@@ -53,3 +54,4 @@ Mediation effect Model 4 testing found creative thinking significantly predicted
 - [Among pre-service teachers using generative AI, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — related
 - [The positive effect of creative thinking on critical thinking is stronger at higher levels of metacognitive thinking](gai-metacognition-simple-slopes.md) — related
 - [Metacognitive thinking positively moderates the effect of creative thinking on critical thinking among pre-service teachers using GAI](gai-metacognitive-moderation-creative-critical.md) — related
+- [Critical thinking mediates the relationship between MAS and creative thinking, with a significant indirect effect and a non-significant direct effect](mas-critical-thinking-mediation-creativity.md) — related

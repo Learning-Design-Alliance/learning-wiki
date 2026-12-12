@@ -47,3 +47,4 @@ Editorial report, in its cultural considerations section, of a large-scale PISA 
 ## Related Claims
 - [Across cultures, classroom arrangements facilitating cooperative learning are more effective in supporting motivation and achievement than individual or competitive goal structures](cooperative-learning-more-effective-than-competitive-structures.md) — reports the opposite
 - [Peer competition, but not peer cooperation, predicts a proxy measure of performance-approach goals in the PISA sample](competition-predicts-performance-goal-proxy.md) — related
+- [Collaborative gains from active methodologies rely on structured roles, clear goals, shared rubrics, and teacher guidance](collaborative-gains-rely-on-structure-and-teacher-guidance.md) — related

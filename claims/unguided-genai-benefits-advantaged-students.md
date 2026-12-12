@@ -56,3 +56,4 @@ Authors' interpretive argument (type e) in the discussion, not a tested result: 
 - [High teaching guidance in concept mapping yields larger effects than low guidance, though marginal after excluding influential studies](high-teaching-guidance-larger-concept-map-effects.md) — related
 - [Friction-based interventions may widen gaps because justification helps students apply domain knowledge they already have but does not support what they lack](friction-may-widen-domain-knowledge-gaps.md) — related
 - [In most reviewed studies, students were not instructed on how to use generative AI](most-studies-lacked-guidance-on-genai-use.md) — related
+- [AI benefits higher-order learning only within metacognitively scaffolded pedagogy; without scaffolds students use AI passively](ai-benefits-require-metacognitive-scaffolding.md) — a narrower finding that bears on this claim

@@ -50,3 +50,4 @@ Baseline comparisons between users (n=81) and nonusers (n=46) within the interve
 - Only 64% of intervention-group respondents used the Web-based Healthy Weight Assistant at least once, and only 3% used it as often as intended — related
 - Intention-to-treat analyses showed no meaningful significant effects of the HWA intervention on dietary or physical activity behavior — related
 - Increased age and not having a chronic condition increased the odds of using the HWA — related
+- [Dietary behavior scores improved significantly in the intervention group after the Happy Teeth intervention, but the between-group difference was not statistically significant](happy-teeth-diet-score-improved-intervention-only.md) — related

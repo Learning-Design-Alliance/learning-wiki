@@ -68,3 +68,4 @@ Parent interview responses on intervention components in the pilot trial. Parent
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [Midwives rated the compact training highly, with 81% rating it excellent and all stating they would recommend it](high-satisfaction-compact-training.md) — related
+- [The Happy Teeth gamified app was highly acceptable, with 87% of children reporting they liked it and 68% of surveyed parents agreeing they would recommend it to other parents](happy-teeth-high-child-parent-acceptability.md) — related

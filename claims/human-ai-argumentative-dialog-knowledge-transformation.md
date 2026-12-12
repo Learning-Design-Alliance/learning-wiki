@@ -54,3 +54,4 @@ Theoretical position stated in the abstract and elaborated in the discussion. Th
 - [AI involvement at the intermediate feedback level is appropriate only if five non-negotiable boundary principles hold simultaneously](five-boundary-principles-intermediate-ai-feedback.md) — related
 - [GenAI can most effectively support knowledge building in the Collaboration Zone as a dialogic 'sparring partner'](genai-collaboration-zone-sparring-partner.md) — related
 - [Measuring the influence of collaboration scripts on specific argumentative processes is needed to refine process-oriented instructional support](measure-script-influence-to-refine-support.md) — related
+- [Teachers valued AI-mediated feedback particularly during the joint-construction phase of the Teaching and Learning Cycle](ai-mediated-feedback-valued-joint-construction-tlc.md) — related

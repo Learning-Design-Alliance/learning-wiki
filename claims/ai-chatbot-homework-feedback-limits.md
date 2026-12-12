@@ -58,3 +58,4 @@ Small-group hands-on testing during Session 3, in which faculty tried prompts on
 - [Cited pilot trial and transcript-grading work show scenario-dependent strengths and reliability limits of AI in OSCE-adjacent tasks](ai-osce-evidence-mixed-strengths-limits.md) — related
 - [Andes produces learning gains by making graded homework feasible and by encouraging semantically well-formed problem solving with step-based feedback](andes-learning-gains-mechanisms.md) — related
 - [Chatbots facilitate speaking, reading, writing, vocabulary, and grammar learning, but are rarely used for listening practice and limited to argumentative writing](chatbots-facilitate-language-tasks-limited-listening-writing.md) — related
+- [Learning gains were uneven and in some cases limited for students in the low and very low performance groups](uneven-gains-low-prior-knowledge-ai-platform.md) — related

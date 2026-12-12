@@ -53,3 +53,4 @@ Simple effects analysis grouped metacognitive thinking one standard deviation ab
 - [Metacognitive thinking positively moderates the effect of creative thinking on critical thinking among pre-service teachers using GAI](gai-metacognitive-moderation-creative-critical.md) — possibly the same claim (merge candidate)
 - [All metacognitive strategy factors and critical thinking subfactors were significantly and positively correlated with each other and with academic writing](metacognition-critical-thinking-writing-correlations.md) — related
 - [AI use is associated with lower critical thinking, with trust strengthening and AI literacy weakening the effect](ai-use-lower-critical-thinking-literacy-buffer.md) — related
+- [Critical thinking mediates the relationship between MAS and creative thinking, with a significant indirect effect and a non-significant direct effect](mas-critical-thinking-mediation-creativity.md) — related
