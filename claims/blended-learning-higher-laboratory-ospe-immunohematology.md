@@ -72,3 +72,4 @@ Parallel-group randomized controlled study over five fall semesters (2020–2024
 - [Between-group effect sizes favoring SB-VLS over traditional lecture plus video lab demonstration were large for motivation, self-efficacy, and knowledge](sb-vls-between-group-large-effects-vs-vld.md) — related
 - [Posttest academic achievement differed significantly among real laboratory, virtual laboratory, and lecture-only instructional groups](vlabs-posttest-group-differences.md) — related
 - [Blended learning outperformed virtual-only, wet-lab, and regular teaching in laboratory safety knowledge after controlling for prior knowledge](blended-learning-lab-safety-knowledge-advantage.md) — related
+- [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — related

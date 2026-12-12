@@ -72,3 +72,4 @@ LCD post hoc results (Table 2) show SML+AI outscored C by 5.49 points (p = 0.018
 - [Students learning place value with the application achieved higher post-lesson scores than students taught by the traditional method](place-value-app-beats-traditional-posttest.md) — related
 - [Posttest academic achievement differed significantly among real laboratory, virtual laboratory, and lecture-only instructional groups](vlabs-posttest-group-differences.md) — related
 - [No statistically significant difference in posttest achievement between the real laboratory and virtual laboratory groups](vlabs-real-vs-virtual-null.md) — related
+- [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — related

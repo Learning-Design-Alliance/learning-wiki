@@ -51,3 +51,4 @@ Covariate effects within the ANCOVAs on behavioral engagement for the 255 partic
 - [Both the course and the assistant increase behavioral engagement, measured as characters written per journaling prompt](course-and-assistant-increase-writing-engagement.md) — related
 - [University students spent longer processing time watching two complementary videos than reading two complementary digital texts](videos-longer-processing-time-than-texts.md) — related
 - [No significant medium, context, or interaction effects on integration of information across complementary texts or videos](no-medium-context-effect-integration.md) — related
+- [Experimental participants invested more time in learning activities and showed higher voluntary practice than control participants](ai-virtual-lab-behavioral-engagement-time-investment.md) — related

@@ -69,3 +69,4 @@ Policy review in the commentary contrasts the 2020 Ontario mathematics curriculu
 - [Available spatial instruments overrepresent mental rotation and spatial visualization and rarely test children or multiple subcomponents](instrument-gaps-overrepresentation-adult-bias.md) — related
 - [Students in the UK and US show relative weaknesses in shape and space domains on international mathematics assessments](uk-us-weak-shape-space-pisa-timms.md) — related
 - [Curricula recognize development and malleability of spatial skills but not sociodemographic diversity](curricula-recognize-malleability-not-sociodemographic-diversity.md)
+- [Reading-specific anxiety is missing from current theories of reading development](reading-anxiety-missing-from-theories-of-reading-development.md) — related

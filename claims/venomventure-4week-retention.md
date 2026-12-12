@@ -75,3 +75,4 @@ Sign-test analysis of 66 Phase 1 follow-up respondents found pre-to-follow-up qu
 - [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related
 - [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related
 - [Environmental knowledge scores did not change significantly from post-test to the four-month retention measurement in either group](outdoor-pe-knowledge-retention-four-months.md) — related
+- [Knowledge retention four weeks post-intervention was sustained and superior for the AI-enhanced instruction group](ai-enhanced-instruction-knowledge-retention.md) — related

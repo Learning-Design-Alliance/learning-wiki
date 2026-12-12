@@ -48,3 +48,4 @@ Quasi-experimental pre-test/post-test study with control group; 15 female field-
 ## Related Claims
 - [Field-training skill development via AI-based virtual classrooms ranked highest for evaluation strategies and tools and lowest for educational software used](field-training-skill-domain-ranking-virtual-classrooms.md) — related
 - [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
+- [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — related

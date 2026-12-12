@@ -71,3 +71,4 @@ Paired-samples t-test within the ChatGPT-assisted experimental group (n = 30); l
 - [Malaysian matriculation students taught with Disney's NLP-based strategy scored significantly higher on a HOTS post-test than students taught conventionally](disney-nlp-strategy-higher-hots-posttest.md) — related
 - [AI-assisted ChatGPT learning outperformed traditional instruction on CSL academic writing post-test scores](ai-assisted-learning-posttest-writing-advantage-csl.md) — related
 - [AI-assisted instruction produced significantly larger writing score gains than conventional instruction, with an effect size of d = 1.03](ai-writing-gains-pakistani-esl.md) — related
+- [Students taught through traditional lecture-based instruction achieved significantly higher post-test achievement than students taught with an AI assistant](traditional-lectures-outperform-ai-assistants-achievement-test.md) — related

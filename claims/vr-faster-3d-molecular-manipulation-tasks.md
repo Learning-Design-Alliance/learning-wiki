@@ -50,3 +50,4 @@ Controlled user study (n = 32, Latin-square rotation across VR, mouse, touchscre
 - Participants overwhelmingly prefer VR for molecular manipulation tasks, citing depth perception, walking around the molecule, and two-handed control — related
 - Knot-tying in a polypeptide is very difficult with mouse or touchscreen but shows the most dramatic VR advantage, replicated across cohorts — a narrower finding that bears on this claim
 - For the methane-through-nanotube task, VR accomplishment rates and times are approximately a factor of two faster than on other platforms — a narrower finding that bears on this claim
+- [Students in virtual environments reached competency benchmarks faster, with instructors reporting reduced preparation time](virtual-lab-competency-time-efficiency.md) — related

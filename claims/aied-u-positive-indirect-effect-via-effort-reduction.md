@@ -55,3 +55,4 @@ Robust mediation analysis tested whether the experimental condition (relative to
 - [The intervention's advantage on total-score gain was reduced and became non-significant after adjusting for interest in science, which did not formally mediate the effect](science-interest-attenuates-intervention-effect.md) — related
 - [Tests of mediation suggest a large treatment effect on teacher practice and a strong effect of teacher practice on student achievement](teacher-practice-mediation-treatment-effect.md) — related
 - [Small changes in constraint have only subtle and mostly indirect effects on learning of experimental design](constraint-subtle-indirect-effects.md) — related
+- [AI-mediated instruction was associated with greater reduction of prevalent microbiology misconceptions than control instruction](ai-mediated-instruction-misconception-reduction.md) — related

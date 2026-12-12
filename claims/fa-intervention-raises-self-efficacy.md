@@ -54,3 +54,4 @@ In the same cluster-randomized field trial path models, the intervention group s
 - [Neither intervention changed self-efficacy, motivation or anxiety relative to control, though all groups increased perceived competence over time](imi-outcomes-unchanged-perceived-competence-increase.md) — related
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [Post-intervention, students made significantly more comments about perceived progress, attributing improvement to the teacher intervention rather than general progress over time](post-intervention-increase-perceived-progress-comments.md) — related
+- [Experimental participants reported lower laboratory-related anxiety, with more modest self-efficacy gains](ai-virtual-lab-anxiety-reduction-self-efficacy.md) — related

@@ -64,3 +64,4 @@ Item-level analysis of the 11-task checklist at one month in the RCT; Table 4 re
 - [Mixed media education intervention significantly improved nursing students' compliance with standard precautions compared with control at 6-week follow-up](mixed-media-intervention-improved-sp-compliance.md) — related
 - [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — related
 - [Medical technical skills did not improve significantly overall; only the provision of drugs improved statistically significantly](technical-skills-only-drug-provision-improved.md) — related
+- [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related

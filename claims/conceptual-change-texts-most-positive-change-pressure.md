@@ -51,3 +51,4 @@ Pre-test/post-test quasi-experimental study with a nonequivalent control group c
 - [Traditional instruction was associated with increases in some air pressure misconceptions](misconceptions-can-increase-in-traditional-instruction.md) — related
 - [After instruction, none of the students formed new misconceptions about pressure](no-new-misconceptions-after-pressure-instruction.md) — related
 - [Technology enhanced conceptual change texts produced greater conceptual change about buoyant force than traditional instruction in a small quasi-experiment](tecct-greater-conceptual-change-than-traditional.md) — related
+- [AI-mediated instruction was associated with greater reduction of prevalent microbiology misconceptions than control instruction](ai-mediated-instruction-misconception-reduction.md) — related

@@ -72,12 +72,12 @@ The review reports, citing Sailer and Homner (2020), an education-wide meta-anal
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adding a game layer to instruction raise outcomes, and which outcomes?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **9 distinct studies** (4 causal, 2 quant-synthesis, 2 review, 1 kind not coded), `q2`–`q3`, 4 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adding a game layer to instruction raise outcomes, and which outcomes?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **9 distinct studies** (4 causal, 3 review, 2 quant-synthesis), `q2`–`q3`, 4 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Sailer & Homner 2020](https://doi.org/10.1007/s10648-019-09498-w) | q3 · quant-synthesis · r3 | i1 · small effects, g = .25 (behavioral) to g = .49 (cognitive) | this claim |
-| [Fahad Ameen 2025](https://doi.org/10.3390/educsci15121568) | q3 | i2 | this claim |
+| [Fahad Ameen 2025](https://doi.org/10.3390/educsci15121568) | q3 · review · r2 | i2 | this claim |
 | [A. Pradheepa 2025](https://doi.org/10.29140/ajal.v8n1.2073) | q2 · quant-synthesis · r2 | i? | [Quizizz-based gamification improved word memorization over traditional methods for interme](quizizz-gamification-better-memorization.md) (supports); [In one mixed-methods study of university students, reported in a review, gamified vocabula](gamification-raises-motivation-satisfaction.md) (supports) |
 | [Patricia D. Simon 2026](https://doi.org/10.1016/j.caeo.2026.100360) | q2 · review · r3 | i? | [Evidence on gamification's effect on engagement in adaptive learning platforms is mixed, w](gamification-engagement-mixed-evidence.md) (qualifies) |
 | [Ogunsakin IB 2026](https://doi.org/10.3389/feduc.2026.1943906) | q2 · review · r2 | i? | [Behavioural engagement indicators such as platform interaction and task completion do not ](behavioural-engagement-not-cognitive-engagement.md) (qualifies) |

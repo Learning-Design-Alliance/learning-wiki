@@ -53,3 +53,4 @@ Within- and between-group comparison of the rate of healthy tissue removal in th
 - [AI tutoring feedback (VOA) produced significantly higher practice Expertise Scores than remote expert instruction and no-feedback control in simulated tumor resection](voa-feedback-higher-practice-expertise-scores.md) — a broader claim this one bears on
 - [VOA-trained students achieved significantly higher Expertise Scores in the realistic (transfer) resection than instructor and control groups](voa-higher-realistic-resection-expertise.md) — related
 - [Feedback on 4 AI-selected metrics improved 3 trained metrics and generalized to 8 of 16 untrained ICEMS performance metrics](voa-metric-feedback-extended-effect-untrained-metrics.md) — related
+- [Students in virtual environments reached competency benchmarks faster, with instructors reporting reduced preparation time](virtual-lab-competency-time-efficiency.md) — related
