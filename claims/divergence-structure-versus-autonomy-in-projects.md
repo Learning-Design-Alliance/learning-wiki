@@ -51,3 +51,4 @@ Cross-workshop comparison of the faculty and student workshops' differing views 
 - [Students rated real-world projects and discussions with structured or guiding questions as the most beneficial learner-to-content strategies](real-world-projects-structured-questions-top-content-strategies.md) — related
 - [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) — related
 - [Querying, framing, and real-world contextualization deepened clinical reasoning in topic discussions](moderator-topic-discussion-techniques.md) — related
+- [Integration and real-world problems are the core iSTEM principles, while design and inquiry are optional or complementary depending on the problem](integration-real-world-problems-core-istem-principles.md) — related

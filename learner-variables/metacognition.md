@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 212 claims (142 show a difference, 41 mixed, 29 no difference) · 156 studies (80 causal, 24 associational, 17 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 37 of 156 report an effect size · 210 claims rest on one study
+> **Evidence** · 213 claims (142 show a difference, 41 mixed, 30 no difference) · 157 studies (81 causal, 24 associational, 17 review, 12 qualitative, 11 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 37 of 157 report an effect size · 211 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -267,6 +267,7 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Metacognitive instruction increased students' declarative knowledge of the taught metacognitive skills](../claims/metacognitive-instruction-declarative-knowledge-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Self-monitoring during illustration inspection was higher for prompted comparison, with no condition differences during reading or drawing](../claims/self-monitoring-during-illustration-inspection.md) [~M] — measured as an outcome of the instruction studied
 - [The majority of self-monitoring events occurred during drawing construction in the draw condition](../claims/self-monitoring-events-during-drawing-majority.md) [+M] — measured as an outcome of the instruction studied
+- [Metacognitive competencies did not moderate the effects of regulation agency and scaffolding on learning performance](../claims/no-metacognitive-moderation.md) [-W] — an instructional effect differs with it
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

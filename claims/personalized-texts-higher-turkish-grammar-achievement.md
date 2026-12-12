@@ -53,3 +53,4 @@ True experimental pretest-posttest control group design with 24 students (12 per
 - [Grammar consciousness-raising activities produce significantly higher grammar posttest scores than deductive grammar teaching for young EFL learners](gcr-activities-significant-posttest-advantage-young-efl.md) — related
 - The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
 - [Students taught with the developed exposition-text learning material scored higher on a Bahasa Indonesia achievement post-test than students taught with the ordinary book](exposition-material-higher-achievement-posttest.md) — related
+- [AI-generated corpus instruction improved EFL learners' grammatical knowledge more than traditional textbook instruction](aidc-improved-grammar-knowledge.md) — related

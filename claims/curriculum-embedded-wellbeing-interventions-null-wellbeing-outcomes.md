@@ -53,3 +53,4 @@ Random effects meta-analysis pooling four non-randomised intervention–control 
 - [Students did not significantly change their agreement that universities should embed wellbeing in the curriculum](student-views-embedding-wellbeing-unchanged.md) — related
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — related
 - [Non-significant changes in deep and surface learning approaches for intervention versus control groups](curriculum-embedded-interventions-null-learning-approach.md) — related
+- [No significant differences were found in the jealousy/loneliness subdomain after the gamification program](gamification-no-effect-jealousy-loneliness.md) — related

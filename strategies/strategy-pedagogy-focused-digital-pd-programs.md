@@ -57,6 +57,9 @@ The article's practice recommendation is structured training programs that exten
 - [Co-design AI support tools with educators through structured design thinking workshops](codesign-design-thinking-workshop-strategy.md)
 - [Professional development programs focused on digital collaboration and assessment methodologies](pd-programs-digital-collaboration-and-assessment.md)
 - [Integrate digital stories with interactive questions into lessons and train teachers to use the method](integrate-digital-stories-interactive-questions.md)
+- [Institutional adoption recipe: teacher training, content review, diverse-learner support and mixed evaluation](aigc-teacher-training-and-content-review-strategy.md)
+- [Introduce PBL gradually with clear guidelines, mentorship, and institutional backing, supported by dedicated teacher training workshops and preparation time](pbl-physics-gradual-introduction-teacher-support.md)
+- [Train teachers through professional development to teach critical and scientific competencies with active, collaborative pedagogical tools](teacher-pd-critical-scientific-competencies.md)
 
 ## Examples
 -

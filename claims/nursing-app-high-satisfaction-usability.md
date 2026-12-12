@@ -65,3 +65,4 @@ Self-report satisfaction questionnaire completed by the 60 intervention-group st
 - [Participant feedback on ASP2022 was generally positive, with most participants satisfied and willing to recommend ASP to colleagues](asp2022-feedback-generally-positive.md) — related
 - [Both groups were satisfied with the usability and usefulness of the learning materials, and 76.8% of the intervention group found combining DNAT recommendations with reading materials useful](dnat-acceptable-and-useful-to-learners.md) — related
 - [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related
+- [Intervention-group athletes rated the Perform-UP Tennis app positively on the MARS, were highly satisfied, and mostly would recommend it](perform-up-mars-quality-satisfaction.md) — related

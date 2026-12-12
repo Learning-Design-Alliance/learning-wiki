@@ -91,3 +91,7 @@ Qualitative thematic analysis of 30-minute semi-structured interviews with 10 ra
 - [Animation teaching in a GAI environment shows a 21.4% learning-efficiency improvement over traditional methods](gai-animation-efficiency-gain.md) — related
 - [Reflective journals show experimental-group students integrated AI routinely into study habits and used it as a metacognitive scaffold](reflective-journals-ai-routine-metacognitive-scaffold.md) — related
 - [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — a narrower finding that bears on this claim
+- [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
+- [Focus groups revealed four themes: greater instructional confidence, professional identity and commitment, real-world teaching challenges, and collaborative reflection](cop-ls-qualitative-confidence-themes.md) — related
+- [Pre-service teachers' perceptions of GAI in instructional training are dual-edged: two-thirds intend to continue use while one-third is reluctant](gai-interviews-dual-edged-perceptions.md) — related
+- [Interview themes also included challenges and limitations and the perceived value of gamification in language learning](interview-themes-challenges-and-gamification-value.md) — related

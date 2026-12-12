@@ -57,6 +57,7 @@ The article recommends integrating AI-generated evaluations as "new forms of int
 - [Allocate human and AI effort by dimension type: automate explicit-criteria dimensions, retain human review for pedagogical judgment](human-ai-division-of-labor-mcq-generation.md)
 - [Use LLM grading for programmatic assessment and triage, not for unreviewed student-facing feedback](llm-grading-programmatic-assessment-triage.md)
 - [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
+- [Integrate GAI tools like ChatGPT with technical support, pedagogical balance, and instructor guidance](strategy-gai-classroom-integration-support-balance.md)
 
 ## Examples
 -

@@ -44,3 +44,4 @@ Figure-based analysis of the spaghetti plot (Fig 2) of observed composition scor
 
 ## Related Claims
 - [Students in the SRSD and SRSD plus story-tool conditions exhibited higher writing quality than students who wrote week-journals](srsd-conditions-outperform-week-journals-h2.md) — related
+- [Only planning and execution showed a gradual upward trend across the five tasks, while understanding and representation fluctuated and evaluation and reflection developed more slowly](differential-growth-of-p1-p2-p3-problem-solving-processes.md) — related

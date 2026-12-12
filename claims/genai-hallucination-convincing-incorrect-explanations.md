@@ -114,3 +114,5 @@ Observation from the WBA transcripts (e.g. a developmental psychology question i
 - [ChatGPT-3.5's explanations were rated effective, detailed, and comprehensible across four studies](chatgpt-explanations-rated-effective.md) — related
 - [Early prompt versions produced diagnostically unusable outputs through severe hallucinations (V0) and keyword-driven over-tagging (V1)](early-prompt-versions-hallucination-overtagging.md) — related
 - [GenAI-provided scholarly references were largely inaccurate in an author demonstration](genai-reference-hallucination-demonstration.md) — related
+- [AI-generated misinformation adds a fact-checking layer to science communication, with teachers acting as misinformation detectors who help students verify answers](ai-misinformation-detector-teachers.md) — related
+- [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related

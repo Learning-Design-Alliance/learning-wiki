@@ -70,3 +70,4 @@ Robustness re-analysis on the fixed cohort of 17,518 learner–pitch trajectorie
 - Rate of improvement in addition practice shows negative acceleration, with the first half of practice the more productive — a broader claim this one bears on
 - [Individual learning curves rise by irregular increments with occasional losses, with plateau-like periods attributed to changes in method and waning interest](irregular-individual-learning-increments-plateaus.md) — related
 - Multi-sound notation and vocalization program accompaniment is more effective than block flute accompaniment for teaching students to sing a song within its intonation. — related
+- [Learning curves differed by condition: significant Time × Group interactions, with the AI-enhanced cohort improving more steeply during weeks 6–12](time-group-interaction-opera-learning-curves.md) — related

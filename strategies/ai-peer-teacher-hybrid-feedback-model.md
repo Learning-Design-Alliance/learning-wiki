@@ -54,6 +54,7 @@ The article proposes a staged hybrid feedback workflow for L2 writing instructio
 - [Implement AI-assisted report feedback through a four-stage phased pathway beginning with mature low-level tools](phased-four-stage-ai-feedback-implementation.md)
 - [Have students compare their peer-feedback revisions with AI-generated revisions to examine dialogic positioning](compare-peer-and-ai-revisions-dialogic-positioning.md)
 - [Staged hybrid peer-grading pipeline: calibration and back-evaluation first, then consensus, then reputation, with a challenge mechanism](staged-hybrid-peer-grading-strategy.md)
+- [Draft-first hybrid feedback protocol: unassisted initial draft, guided Copilot interaction, then teacher evaluation](draft-first-copilot-feedback-protocol.md)
 
 ## Examples
 -

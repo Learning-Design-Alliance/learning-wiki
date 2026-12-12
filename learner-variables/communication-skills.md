@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 209 claims (149 show a difference, 35 mixed, 25 no difference) · 169 studies (63 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 25 of 169 report an effect size · 206 claims rest on one study
+> **Evidence** · 215 claims (151 show a difference, 38 mixed, 26 no difference) · 171 studies (65 causal, 27 review, 26 associational, 20 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 25 of 171 report an effect size · 212 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -272,6 +272,12 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Groups 1, 3, and 4 improved significantly in public speaking competence, while Group 2's improvement was not significant](../claims/within-group-speaking-competence-gains-by-source.md) [~M] — measured as an outcome of the instruction studied
 - [SCTM improved mathematical communication most, with CI lowest and CAM intermediate](../claims/sctm-communication-performance.md) [+M] — measured as an outcome of the instruction studied
 - [Industry-enriched PBL students showed larger self-reported skill growth than traditional-curriculum peers, particularly in communication (31% vs. 7%) and analytical skills (30% vs. 6%)](../claims/ipbl-skill-growth-communication-analytical-vs-traditional.md) [+M] — measured as an outcome of the instruction studied
+- [English speaking performance showed a slight, non-significant decrease with no statistically significant difference between the Facebook and Brightspace groups](../claims/facebook-brightspace-no-difference-speaking-performance.md) [-M] — measured as an outcome of the instruction studied
+- [Grade XI students taught statistics with differentiated PBL scored higher on mathematical communication than students taught with differentiated DI](../claims/pbl-outperformed-di-communication.md) [+M] — measured as an outcome of the instruction studied
+- [High-disposition students achieved higher mathematical communication scores under differentiated PBL than under differentiated DI](../claims/high-disposition-pbl-advantage.md) [~M] — measured as an outcome of the instruction studied
+- [Instructional model and mathematical disposition interacted significantly in shaping students' mathematical communication skills](../claims/model-disposition-interaction-communication.md) [~M] — measured as an outcome of the instruction studied
+- [Low-disposition students achieved higher mathematical communication scores under differentiated DI than under differentiated PBL](../claims/low-disposition-di-advantage.md) [~M] — measured as an outcome of the instruction studied
+- [Students with high mathematical disposition scored higher on mathematical communication than students with low disposition](../claims/high-disposition-higher-communication.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

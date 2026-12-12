@@ -50,3 +50,4 @@ Prospective pretest–posttest study of 2nd-year MBBS students; paired t-test co
 - [Students reported greater comprehension and confidence in OSPE techniques after using QR-code-linked demonstration videos](students-report-videos-improve-ospe-comprehension.md) — related
 - [Students prefer learning via demonstration videos and recommend them for future batches](students-prefer-and-recommend-demonstration-videos.md) — related
 - [Novice secondary students show large pretest-to-posttest gains in learning and near transfer of probability calculation after studying a video modeling example, regardless of model or observer gender](video-modeling-examples-large-gains-probability-novices.md) — related
+- [QR-code-supported cooperative learning significantly improved cognitive achievement from pre- to post-test, with a large repeated-measures effect, in a higher-education sport-technology course](qr-cooperative-learning-cognitive-gains.md) — related

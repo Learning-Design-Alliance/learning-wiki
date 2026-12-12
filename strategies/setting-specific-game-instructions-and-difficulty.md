@@ -51,6 +51,7 @@ From player feedback, the authors recommend clearer guidance about the game's go
 - [Iterate PAL programs toward interactive, teacher-configurable serious games with home and cross-grade variants](pal-future-serious-game-iteration-strategy.md)
 - [Incorporate game elements such as rewards, adaptive difficulty, immersive environments, and clear feedback into digital interventions for ADHD](game-elements-strategy-adhd-digital-interventions.md)
 - [Introduce simplified game versions to younger learners with rules added gradually alongside the physics](gradual-rule-introduction-simplified-card-game.md)
+- [Deliver writing interventions in digital game-based formats to raise engagement and track real-time progress](digital-game-based-writing-app-format.md)
 
 ## Examples
 -

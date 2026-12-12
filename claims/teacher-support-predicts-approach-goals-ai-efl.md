@@ -60,3 +60,4 @@ Structural equation modeling of survey data from 758 Chinese university EFL lear
 - [Future orientation moderates the first-stage paths from perceived teacher support to mastery approach and performance approach goals, but not to avoidance goals](future-orientation-moderates-approach-goal-paths.md) — related
 - [Both mastery-approach and performance-approach goals positively predict agentic engagement in EFL learning](approach-goals-positively-predict-agentic-engagement.md) — related
 - [Teacher and peer support negatively predict work avoidance, while parent support is not a significant predictor](teacher-peer-support-buffer-work-avoidance.md) — related
+- [Perceived peer acceptance in Co-Curricular Activities predicts gains in academic and non-academic outcomes primarily through mastery-approach goals among Singapore primary students](cca-peer-acceptance-mastery-goals-outcomes-singapore.md) — related

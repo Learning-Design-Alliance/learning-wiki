@@ -48,3 +48,4 @@ Kruskal–Wallis comparison of final exam scores across the three cohorts (Table
 - [Both blended learning groups (flipped physical and flipped virtual) achieved higher histology quiz scores than the traditional learning group](blended-learning-higher-quiz-scores-histology.md) — related
 - [Effect sizes for quiz and final exam scores were largest for the flipped physical classroom blended learning group](effect-size-largest-fpcr-bl.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — a broader claim this one bears on
+- [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related

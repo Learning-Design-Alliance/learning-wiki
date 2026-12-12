@@ -48,6 +48,7 @@ The article describes a concrete program, "Educational Play Activity Towards The
 
 - [Deliver therapeutic gymnastic training in 50-75 minute sessions twice weekly for ten weeks](twice-weekly-50-75-minute-movement-sessions-ten-weeks.md)
 - [Deliver an 8-week music and movement program of twice-weekly 50-minute sessions with tempo-structured phases](eight-week-ras-session-structure-strategy.md)
+- [Combine gymnastics movements with games to enrich teaching and attract young children's participation](combine-gymnastics-with-games.md)
 
 ## Examples
 -

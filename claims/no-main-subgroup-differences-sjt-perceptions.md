@@ -53,3 +53,4 @@ ANOVAs on the survey of 372 applicants, controlling for pu-GPA ≥ 7.5 status, t
 - [Would-do response instructions are perceived as easier to cheat than should-do instructions in an SJT](sjt-would-do-perceived-easier-to-cheat.md) — related
 - [Ethnic minority (non-Western) applicants, but not Dutch majority applicants, prefer should-do over would-do instructions](non-western-applicants-prefer-should-do-instructions.md) — related
 - [Among eleven admission methods, the SJT takes a middle position on process favourability](sjt-middle-position-process-favourability.md) — related
+- [No significant differences in ChatGPT perceptions were found by gender, race, or first-generation college status](no-demographic-differences-chatgpt-perceptions.md) — related

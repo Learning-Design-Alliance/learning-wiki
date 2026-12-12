@@ -50,3 +50,4 @@ FLIPPY teacher subscale comparison between ICM and FT groups; both groups were t
 - [ICM students rated collaborative learning significantly higher than frontal-teaching students, with large effects](icm-higher-collaborative-learning-ratings.md) — related
 - The intervention significantly increases educators' encouragement of student questions and reduces dictation of notes — a narrower finding that bears on this claim
 - [In an early inverted classroom study, female students rated the method more positively than male students (attributed to Lage et al., 2000)](icm-gender-acceptance-differences.md) — related
+- [Teacher engagement in teaching and motivation were significantly higher in the intervention group than in the control group](experimental-hybrid-teachers-higher-engagement-motivation.md) — related

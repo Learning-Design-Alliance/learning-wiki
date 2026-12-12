@@ -55,3 +55,4 @@ Focus-group and observational data from the theme 'Playful and emotionally affec
 - [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](instructor-presence-positive-affective-outcomes.md) — related
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — related
 - [A virtual art-based training program significantly increased participants' presence through their own behavior (medium effect)](virtual-art-based-training-increased-presence.md) — related
+- [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related

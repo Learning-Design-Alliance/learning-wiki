@@ -51,3 +51,4 @@ Heterogeneity test within the multilevel meta-analysis of 19 single-case studies
 - Effect-size heterogeneity across Covid-19 studies is essentially total (I2 = 100%), justifying a random-effects model — a narrower finding that bears on this claim
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — related
 - True effects in the choice-making re-analysis are highly heterogeneous across cases — related
+- [Effect sizes vary substantially across studies of STEM-based soft-skills interventions (Q = 23.865, I2 = 62%)](stem-soft-skills-meta-heterogeneity.md) — related

@@ -62,6 +62,7 @@ The article recommends that institutions develop policies and formal guidance on
 - [Enable phase: update ethics, privacy and academic integrity guidelines, upskill staff and students, and make evaluation GenAI-friendly](genai-enable-phase-guidelines-and-upskilling.md)
 - [Provide university-level GenAI guidance for students, such as a GenAI policy and workshops, since students explicitly request structured guidance on AI use](university-level-student-genai-guidance-workshops.md)
 - [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
+- [Institutions should implement AI literacy training, ethical guidelines, and curriculum redesign for generative AI adoption](institutional-ai-literacy-ethics-curriculum-strategies.md)
 
 ## Examples
 -

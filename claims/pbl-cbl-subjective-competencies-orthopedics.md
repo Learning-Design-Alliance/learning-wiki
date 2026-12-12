@@ -160,3 +160,5 @@ Meta-analysis of 2 studies (162 students) on the critical thinking disposition i
 - [The most common positive perceptions of online CBL concerned accessibility to advanced multimedia content with interactive activities and developing analytical and critical thinking](cl-006-online-cbl-positive-perceptions.md) — related
 - [Students rated the metaverse course's enhancement of team collaboration skills above 80% across all eight dimensions](metaverse-teamwork-satisfaction-above-80.md) — related
 - [DDBOO students rated learning interest, motivation, self-learning skill, knowledge mastery, teamwork, problem-solving and innovation higher than LBL students](ddboo-higher-self-perceived-competence.md) — related
+- [Students perceived improved comprehension and learning efficiency from Duolingo's concise passages and targeted questions](perceived-comprehension-efficiency-duolingo-passages.md) — related
+- [In a comparative study, STEM-based instruction outperformed traditional teaching on communication, teamwork, problem-solving, and critical thinking](stem-instruction-outperforms-traditional-soft-skills.md) — related

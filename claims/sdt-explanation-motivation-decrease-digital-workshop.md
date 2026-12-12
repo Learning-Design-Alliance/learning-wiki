@@ -59,3 +59,4 @@ Authors' theoretical interpretation, drawing on self-determination theory, of wh
 - [Reviewed BCTs leverage SDT to optimise engagement with the technology itself rather than to help users internalise the target behaviour](bcts-sdt-optimise-engagement-not-internalisation.md) — related
 - [The review reports that constructivist approaches foster intrinsic motivation through autonomy over learning](constructivist-approaches-foster-intrinsic-motivation.md) — related
 - [Offering a reward for using self-evaluation tools on multiple days significantly increased continuous study behaviour](rewards-increase-continuous-study-behavior.md) — related
+- [AR applications enhanced EFL academic achievement and fostered intrinsic motivation driven by the activity rather than the tool](ar-enhances-efl-achievement-and-intrinsic-motivation.md) — related

@@ -54,3 +54,4 @@ Random-effects meta-analysis of 6 studies (n=345) comparing blended learning (mL
 - [DPBL may slightly improve postintervention skills compared with traditional PBL](dpbl-skills-versus-traditional-pbl.md) — related
 - [Blended online digital education showed no statistically significant difference from traditional learning in postintervention knowledge (pooled SMD=0.18)](blended-online-de-knowledge-null-smd-018.md) — possibly the same claim (merge candidate)
 - [Patients' satisfaction was slightly higher after traditional small-group discussions than after blended online digital education in one included trial (SMD=–0.43)](patient-satisfaction-favored-traditional-fleetwood.md) — related
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related

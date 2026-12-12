@@ -72,3 +72,4 @@ Interview excerpt (Aaron) illustrating the theme 'Deterministic thought patterns
 - [Teachers' visions most often broadened through wider action strategies, futures thinking, and methodological variety](broadening-markers-teacher-ai-visions.md) — related
 - [Starting the FTW process in the far future (Box 4) frees participants from present technological limitations](ftw-start-far-future-box4.md) — related
 - [Imagining preferable futures, especially via backcasting, was seen by students as creating possibilities for agency](preferable-futures-backcasting-agency.md) — related
+- [Generic-domain AI tasks broaden divergent thinking while domain-specific tasks scaffold expertise but constrain creative exploration](domain-genericity-divergent-thinking-scaffolding.md) — related

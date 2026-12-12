@@ -50,3 +50,4 @@ The 10-item General Self-Efficacy Scale (Cronbach's α = 0.88 baseline, 0.90 pos
 - [General self-efficacy correlates significantly with both e-learning satisfaction and perceived academic performance](gse-correlates-satisfaction-and-performance.md) — related
 - [Both groups gained self-efficacy, but the digital RPP group improved more and more consistently](rpp-digital-platform-self-efficacy-gains.md) — related
 - [PBL produced no significant group effect or change over time in general self-efficacy (GSES)](pbl-no-self-efficacy-effect.md) — related
+- [Gamified reading with Duolingo did not significantly change reading self-efficacy relative to traditional instruction, though self-efficacy rose over time in both groups](no-duolingo-effect-reading-self-efficacy.md) — related

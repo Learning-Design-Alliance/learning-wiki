@@ -50,3 +50,5 @@ Spearman's rho correlation analysis of the 37 experimental-class students' test 
 - [The CORE learning model improves students' mathematical connection skills more than expository learning in grade X trigonometry](core-model-improves-mathematical-connection.md) — related
 - [Spatial, mathematical, fluid-reasoning, and verbal skills intercorrelate moderately, with pooled coefficients from r = .277 to r = .418](pooled-correlations-four-cognitive-variables.md) — related
 - [Academic self-concept factors are remarkably domain-specific, with a mean intercorrelation close to zero, while test scores are substantially more correlated across domains.](asc-domain-specificity-near-zero-intercorrelations.md) — related
+- [Students with high mathematical disposition scored higher on mathematical communication than students with low disposition](high-disposition-higher-communication.md) — related
+- [Instructional model and mathematical disposition interacted significantly in shaping students' mathematical communication skills](model-disposition-interaction-communication.md) — related

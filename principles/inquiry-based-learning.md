@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 119 claims (73 for, 36 mixed, 10 against) · 117 studies (50 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 29 of 117 report an effect size · 105 claims rest on one study
+> **Evidence** · 120 claims (74 for, 36 mixed, 10 against) · 118 studies (51 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 29 of 118 report an effect size · 106 claims rest on one study
 
 ## Conditional relationship
 
@@ -192,6 +192,7 @@ The heading is kept because tools look for it; new links land here unread. Re-re
 - [Guided inquiry learning produces a higher normalized gain in physics concept understanding than conventional learning among vocational high school students](../claims/guided-inquiry-higher-concept-understanding-gain-smk.md) [+W] — attached 2026-12-02 from Maknun (2020), which proposed "Let students independently construct concepts through problem presentation, hypothesis formulation, data collection, analysis, and conclusions"; tests this page's relationship.
 - [Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test](../claims/simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) [+W] — attached 2026-12-04 from Justin Dunn et al. (2020), which proposed "Use simulation-supported inquiry as a viable alternative to physical laboratory experimentation in resource-constrained science classrooms"; tests this page's relationship.
 - [Project-based IBL with the INTe-L strategy produced significantly higher post-test scores than instructivist teaching in third graders](../claims/project-ibl-intel-posttest-significant-advantage.md) [+W] — attached 2026-12-10 from Gerhátová et al. (2021), which proposed "Guide young pupils' inquiry: the teacher sets the problem, pupils propose the solution"; tests this page's relationship.
+- [Gender moderates the effects of an inquiry-based final project, with significant gains for girls in problem-solving self-efficacy and no significant change for boys](../claims/gender-moderation-inquiry-robotics-gains.md) [+W] — attached 2026-12-12 from Rina Zviel-Girshin et al. (2025), which proposed "Use diverse instructional approaches, including early inquiry-based robotics projects, to strengthen girls' technical confidence before later gender gaps emerge".
 
 ## Objective and learner-valued goal
 

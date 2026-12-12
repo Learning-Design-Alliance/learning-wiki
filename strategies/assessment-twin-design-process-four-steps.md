@@ -40,7 +40,8 @@ The article proposes an implementable design process for building assessment twi
 - [Assessment Twins Dual Linked Components](../designs/assessment-twins-dual-linked-components.md)
 
 ## Related Strategies
-- 
+
+- [Three-step assessment redesign: stress-test for AI collusion, map key parameters, then build multidimensional tasks that encourage AI collaboration](three-step-ai-assessment-redesign.md)
 
 ## Examples
 -

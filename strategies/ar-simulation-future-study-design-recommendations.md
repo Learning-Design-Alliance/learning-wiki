@@ -52,6 +52,7 @@ The authors recommend that future research "should incorporate these metrics to 
 - [Incorporate institution-level benchmarking, collaboration process measures, and delayed or performance-based assessments in future CBLC evaluations](cblc-future-evaluation-strategy.md)
 - [Evaluate simulation training with pre- and post-simulation objective tests and delayed retention assessment](pre-post-osats-retention-evaluation-strategy.md)
 - [Target high-importance, low-preparedness procedures for curricular interventions, with simulation as a promising modality](target-gap-procedures-curricular-interventions-simulation.md)
+- [Improve assembly didactic materials and study the tool in controlled, longitudinal settings](improve-assembly-materials-controlled-longitudinal-followup.md)
 
 ## Examples
 -

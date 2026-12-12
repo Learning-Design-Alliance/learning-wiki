@@ -60,6 +60,7 @@ The article recommends integrating AI models into dental education and clinical 
 - [Combine digital assessment systems with traditional teaching methods rather than replacing them](combine-digital-and-traditional-dental-teaching.md)
 - [Design hybrid learning models that integrate LLMs with critical reflection, and establish secondary validation mechanisms for AI-driven clinical decisions](hybrid-llm-learning-secondary-validation-strategy.md)
 - [Combine ChatGPT with human teachers in dialogic teaching rather than replacing human teachers](combine-chatgpt-with-human-teachers-strategy.md)
+- [Integrate routine, supervised chatbot usage into regular EFL lesson cycles](routine-supervised-chatbot-lesson-cycle-integration.md)
 
 ## Examples
 -

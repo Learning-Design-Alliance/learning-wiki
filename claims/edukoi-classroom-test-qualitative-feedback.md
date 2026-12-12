@@ -53,3 +53,4 @@ Qualitative class feedback from the first test at Scuola Media Don Milani with a
 - [The three-site synchronous format made spontaneous questioning difficult and divided the teacher's attention between face-to-face and online groups](synchronous-format-limited-spontaneous-questions.md) — related
 - [Middle-school students recognise colours through Edukoi sonification at near-ceiling accuracy with minimal training](edukoi-colour-recognition-effective.md) — related
 - [Using Edukoi in science classes did not significantly change students' mATSI science-attitude scores](edukoi-no-matsi-engagement-change.md) — related
+- [Students reported high initial stress but agreed the project helped them learn programming](cl-stress-motivation-interview-themes.md) — related

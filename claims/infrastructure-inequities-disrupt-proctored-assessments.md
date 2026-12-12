@@ -81,3 +81,4 @@ Review synthesis of Maboe and Tomas's (2023) qualitative study (n = 17) in South
 - [Technical and infrastructure deficiencies, including unreliable internet, outdated devices, and lack of IT support, hinder consistent digital integration](infrastructure-deficiencies-hinder-digital-integration.md) — related
 - [Infrastructure, educator, socioeconomic, and gender barriers severely constrain STEM education in underdeveloped regions](stem-infrastructure-barriers-underdeveloped-regions.md) — a narrower finding that bears on this claim
 - [Existing Minecraft-in-education research assumes infrastructure and teacher support unavailable in low-resource, multilingual, exam-oriented settings](minecraft-research-assumes-well-resourced-settings.md) — related
+- [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — related

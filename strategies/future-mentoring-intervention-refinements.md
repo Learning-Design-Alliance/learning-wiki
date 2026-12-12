@@ -50,6 +50,7 @@ The article's recommendations section proposes six refinements for future mentor
 - [Embed mentoring into experiential learning training opportunities for teachers to build foundational teaching skills](embed-mentoring-in-experiential-teacher-training.md)
 - [Extend competency-based progress testing to higher-level formats (key feature, situational judgement, OSCE) and richer feedback, with continued student involvement](competency-progress-test-future-formats-strategy.md)
 - [Use week-to-week written reflection rubrics and major-tailored context-rich problems to refine attitudinal categorization](week-to-week-rubric-analysis-strategy.md)
+- [Train mentors to recognize early signs of depression and embed mental health strategies into the mentoring framework](train-mentors-recognize-early-depression-signs.md)
 
 ## Examples
 -

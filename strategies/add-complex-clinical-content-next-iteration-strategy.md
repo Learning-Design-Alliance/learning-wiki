@@ -43,6 +43,7 @@ The article recommends that "The next iteration of the e-learning intervention w
 - [Expand the VSP case library, stratify difficulty, and add richer interactivity and non-verbal cue capture](expand-vsp-case-library-and-nonverbal-cues.md)
 - [Iterate PAL programs toward interactive, teacher-configurable serious games with home and cross-grade variants](pal-future-serious-game-iteration-strategy.md)
 - [Iterative improvements and interdisciplinary integration for the next course iteration](next-iteration-improvements-life-science-physics.md)
+- [Use students' own suggestions to guide iterative improvement of a game-based SEL intervention](brain-agents-student-suggested-improvements.md)
 
 ## Examples
 -

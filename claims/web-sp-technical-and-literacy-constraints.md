@@ -63,3 +63,4 @@ In its drawbacks and challenges section, the review states that web-based simula
 - [An intercontinental MCI triage course can be successfully implemented via telesimulation with wearable/mobile technology](telesimulation-mci-course-feasible.md) — related
 - [Digital training was hampered by technical challenges including poor connectivity, app loading failures, and navigation difficulty](technical-challenges-digital-training-pilot.md) — related
 - [Barriers to e-learning were both technical (devices, platform, internet) and individual (limited e-learning experience)](technical-individual-barriers-elearning-zambia.md) — related
+- [DST implementation faced technological barriers, digital literacy issues, feasibility concerns, and needs for culturally tailored interventions](dst-implementation-challenges-immigrant-groups.md) — related

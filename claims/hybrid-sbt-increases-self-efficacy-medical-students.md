@@ -54,3 +54,4 @@ Wilcoxon signed-rank tests on paired, non-normally distributed SE scores from 94
 - [Self-efficacy scores rose from pre-test to post-test after simulation-based training among Vietnamese nursing students, in one single-group study with no comparison group](simulation-training-increased-self-efficacy-nursing-vietnam.md) — a narrower finding that bears on this claim
 - [After simulation-based training, students report high satisfaction and self-confidence with no difference between genders](high-satisfaction-self-confidence-after-sbt.md) — related
 - [Research staff self-rated recruitment communication skills improve significantly after the GOSCE](gosce-significant-self-rated-skill-improvement.md) — related
+- [Self-efficacy increased significantly from pre-test to post-test within the CoP plus LS group](cop-ls-se-increase-pre-post.md) — related

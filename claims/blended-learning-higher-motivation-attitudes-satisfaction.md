@@ -56,3 +56,4 @@ Randomized Control Group Pretest-Posttest experiment with two randomly drawn cla
 - [First-year medical students who completed an integrated blended-learning course scored higher on a video-based shoulder examination than students in a lecture-and-self-study control group](integrated-blended-learning-improves-shoulder-exam-performance.md) — related
 - [Saudi female secondary EFL students who used Edmodo alongside traditional teaching showed more positive EFL learning attitudes than a control group after six weeks](edmodo-blended-instruction-more-positive-efl-attitudes.md) — a narrower finding that bears on this claim
 - [The project-based learning group’s post-test attitudes towards English were significantly higher than the control group’s](pbl-post-test-attitude-exceeds-control.md) — related
+- [AI-supported PBL students reported significantly higher intrinsic motivation than traditional PBL students](ai-supported-pbl-motivation-effect.md) — related

@@ -50,3 +50,4 @@ Comparative study with historical controls analyzed using the Mann-Whitney U tes
 - [Case-based learning yields significantly higher psychology exam scores than lecture-based teaching, with a pooled Hedges' g of 0.68 under a random effects model](cbl-psychology-exam-scores-pooled-effect.md) — a broader claim this one bears on
 - [The integrated Rain Classroom/CBL approach shifted learning emphasis toward deeper conceptual understanding potentially at the expense of rote memorization](rain-classroom-cbl-shifted-learning-emphasis.md) — related
 - [CBL showed higher scores than lecture-based learning only on higher-order SOLO taxonomy questions in a dental course](cbl-solo-taxonomy-deeper-learning.md) — related
+- [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related

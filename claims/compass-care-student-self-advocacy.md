@@ -54,3 +54,4 @@ Qualitative self-report from students, caregivers, and school staff interviewed 
 - Students reported coaching improved six academic skills, including self-advocacy, grades and GPA, writing, persistence, study skills, and on-time assignment submission — related
 - [Most participants who implemented their training reported increased self-value, empowerment and self-confidence](rvt-implementers-empowerment-confidence.md) — related
 - [Two of three high-attendance, medium-achievement students would not ask the tutor for help because they were shy](hm-group-shyness-avoided-tutor-help.md) — related
+- [Students reported coping strategies including self-calming, asking for help, and perseverance, and the authors report game-taught techniques were applied in real life](brain-agents-coping-strategies-real-life.md) — related

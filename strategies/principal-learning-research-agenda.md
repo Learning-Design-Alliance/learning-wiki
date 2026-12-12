@@ -45,6 +45,7 @@ The report recommends that future research broaden scope to include detailed des
 - [Future RSE research should standardise terminology, fully describe pedagogy, and use rigorous evaluation](rse-future-research-agenda.md)
 - [Future research agenda: detailed implementation data, qualitative study, and cross-setting comparison](future-research-life-wide-learning-agenda.md)
 - [Use a blended programme structure with regular meetings and social events, and evaluate with a longitudinal mixed-methods quasi-experimental design](blended-structure-mixed-methods-evaluation-strategy.md)
+- [Combine multiple-case studies with single-case quasi-experimental designs and broaden research perspectives (teacher guidance, digital technology, computing thinking)](future-research-single-case-quasi-experimental-designs.md)
 
 ## Examples
 -

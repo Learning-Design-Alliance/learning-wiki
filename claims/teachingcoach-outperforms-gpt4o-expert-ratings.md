@@ -56,3 +56,4 @@ Expert evaluation of 200 conversations on a 3-point scale across four dimensions
 - [Including supplemental response context in modified inputs was necessary because human raters scored target responses with access to those responses](supplemental-response-context-modified-inputs.md) — related
 - [GPT-4o-generated student-facing feedback was rated 3 or above on a 5-point scale by two experienced instructors for almost all messages](llm-generated-student-facing-feedback-quality.md) — related
 - [Insight's instructor-verified feedback showed higher selectivity and pedagogical suitability than GPT-4o-generated feedback, while GPT-4o showed higher completeness](insight-feedback-beats-gpt4o-selectivity-suitability.md) — related
+- [External expert rubric assessment rated the service-learning project favorably, with all items scoring 3 or 4 and six items at the maximum](sl-project-rubric-favorable-all-items.md) — related

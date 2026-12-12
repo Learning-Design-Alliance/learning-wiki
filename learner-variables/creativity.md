@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 226 claims (171 show a difference, 39 mixed, 16 no difference) · 125 studies (62 causal, 26 associational, 14 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 31 of 125 report an effect size · 223 claims rest on one study
+> **Evidence** · 231 claims (175 show a difference, 40 mixed, 16 no difference) · 128 studies (63 causal, 26 associational, 16 review, 9 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 31 of 128 report an effect size · 227 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -265,6 +265,11 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Creative thinking showed the greatest improvement of the three skills, with students reaching the maximum score rising from 39.5% to 70.3%](../claims/creative-thinking-greatest-sel-gain.md) [+M] — measured as an outcome of the instruction studied
 - [No significant difference between the experimental and control groups in creativity originality after the intervention](../claims/cps-ball-originality-no-significant-difference.md) [-M] — measured as an outcome of the instruction studied
 - [Sketches scored significantly higher on originality and usefulness after AI use, though the authors judge the improvement minimal](../claims/ai-improves-sketch-originality-usefulness-minimally.md) [+M] — measured as an outcome of the instruction studied
+- [Among pre-service teachers using generative AI, creative thinking is significantly positively associated with problem-solving ability](../claims/gai-creative-thinking-predicts-problem-solving.md) [+W] — learners who differ on it differ in outcomes
+- [Critical thinking partially mediates the relationship between creative thinking and problem-solving ability in GAI-supported teacher training](../claims/gai-critical-thinking-partial-mediation.md) [+W] — learners who differ on it differ in outcomes
+- [Generic-domain AI tasks broaden divergent thinking while domain-specific tasks scaffold expertise but constrain creative exploration](../claims/domain-genericity-divergent-thinking-scaffolding.md) [~M] — measured as an outcome of the instruction studied
+- [Metacognitive thinking positively moderates the effect of creative thinking on critical thinking among pre-service teachers using GAI](../claims/gai-metacognitive-moderation-creative-critical.md) [+W] — learners who differ on it differ in outcomes
+- [The positive effect of creative thinking on critical thinking is stronger at higher levels of metacognitive thinking](../claims/gai-metacognition-simple-slopes.md) [+W] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

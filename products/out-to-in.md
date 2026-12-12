@@ -20,6 +20,7 @@ A 20-session outdoor body-oriented intervention programme for preschool children
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Embodiment account: the intrinsic relationship between motion and emotion as the basis for body-oriented social–emotional intervention**: The program rests on an embodiment account in which bodily sensations, postures, gestures and expressions are inherent components of the emotional experience, making access to somatic information critical for social–emotional development. OUT to IN is "based on embodiment theory", structuring exercise play and relaxation so children integrate interoceptive and proprioceptive feedback, reflect on it, and "express these corporeal experiences, verbally and non-verbally". (Veiga G et al. (2023))
 
 ### Claims
 - [Preschoolers in the OUT to IN group improved significantly more than controls on the Day and Night and HTKS tasks after a 10-week outdoor body-oriented intervention](../claims/out-to-in-improves-preschooler-self-regulation-tasks.md) [+M]

@@ -49,3 +49,4 @@ Preliminary descriptive analysis of mean scores (Table 2) for both intact groups
 - [No significant difference in vocabulary retention scores between humourous-text and non-humourous-text groups across all four sessions](no-retention-difference-all-sessions.md) — related
 - [In Session 1, ESL students exposed to non-humourous text showed significantly higher vocabulary comprehension gain scores than students exposed to humourous text](session1-control-higher-gain-scores.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — a broader claim this one bears on
+- [L2 reading comprehension improved significantly over time in both groups, with gains from pre-test to immediate post-test](time-main-effect-l2-reading-comprehension-gains.md) — related

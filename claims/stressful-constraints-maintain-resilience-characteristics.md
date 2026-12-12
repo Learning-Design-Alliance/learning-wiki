@@ -52,3 +52,5 @@ Quasi-experimental repeated-measures study with two independent groups measured 
 - [The intervention improved both task and social dimensions of group cohesion](tactical-team-building-improves-group-cohesion.md) — related
 - [Within the treatment group, perceived stress dropped significantly from pre-test to post-test and remained stable from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](ree-stress-reduction-maintained-followup.md) — related
+- [Resilience changed differently over time by group: the mentoring group increased while the control group significantly decreased](mentoring-resilience-interaction-case-up-control-down.md) — related
+- [No Time × Treatment interaction effect on resilience or perceived competence in flipped learning with versus without teacher feedback](no-time-treatment-interaction-fl-soft-skills.md) — reports the opposite

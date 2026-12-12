@@ -68,3 +68,4 @@ Group-split correlation analysis (Table 3): post-search, recall correlated with 
 - [Answer-first searching produced no significant group differences in cognitive self-esteem or performance and study time estimations](no-group-differences-metacognitive-judgments.md) — related
 - [Generating answers before searching online improves recall of searched information compared with immediate searching](thinking-before-googling-improves-recall.md) — related
 - [Mindfulness correlates with far transfer performance but not near transfer performance](mindfulness-correlates-far-transfer-only.md) — related
+- [Prior knowledge correlates with transfer performance and metacognitive competencies correlate negatively with recall](pk-transfer-mc-recall-correlations.md) — related

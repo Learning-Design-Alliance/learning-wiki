@@ -48,3 +48,4 @@ Aspin-Welch t-test on final average grades: Control (conventional methods; 11 st
 - [Adding the digital platform and certification to gamification improved final grades over gamification alone](platform-plus-gamification-beats-gamification-alone.md) — related
 - [A gamified approach combined with a digital platform and certification improved final grades over conventional teaching in a graphic design course](gamified-platform-certification-improves-grades-vs-control.md) — related
 - [Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5.](students-satisfied-gamified-crs-anatomy.md) — related
+- [Gamification did not significantly reduce non-attendance; the hypothesis that it lowers non-attendance in final assessments was rejected](gamification-no-effect-non-attendance.md) — related

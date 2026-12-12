@@ -83,3 +83,4 @@ Study 1 thematic network analysis (Attride-Stirling method) of instructor interv
 - [Human connections with instructors and peers were the factors most tied to student satisfaction and performance in pandemic online courses](human-connection-tied-to-online-satisfaction.md) — related
 - [Undergraduate students who produced the relativistic videos report learning research, creative-production and communication skills beyond a normal course](student-video-production-learning.md) — related
 - [Interview themes indicated PBL produced deeper and more meaningful learning, increased specialty knowledge, and provided more enjoyable and active learning](pbl-deeper-meaningful-enjoyable-learning-interviews.md) — related
+- [Students attributed CSG-supported 4 Cs skills development to enjoyment, relevance, and increased self-confidence](csg-skills-factors-enjoyment-relevance-confidence.md) — related

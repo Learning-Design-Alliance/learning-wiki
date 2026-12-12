@@ -72,3 +72,4 @@ The review's synthesis of included studies (RQ1 findings section) reports that i
 - [AI response quality was consistently high across cohorts, with Correct & Helpful responses between 89.39% and 94.67%, and quality loss stemming mainly from correct-but-unhelpful misalignment rather than incorrectness](ai-response-quality-high-and-stable.md) — related
 - Information accuracy has a significant positive effect on trust in AI-generated health information in both experiments — related
 - [Review reports personalized, interactive LLM content has the potential to improve student engagement, retention, and learning outcomes](llm-personalized-tutoring-engagement-outcomes.md) — related
+- [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — reports the opposite

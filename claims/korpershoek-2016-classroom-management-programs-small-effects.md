@@ -53,3 +53,4 @@ The article reports, citing Korpershoek and colleagues (2016), a meta-analysis o
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - CALM improved classroom management efficacy — a narrower finding that bears on this claim
+- [Research cited in the article links SEL programs to improved student behavior and achievement and supportive classroom climates to reduced teacher burnout](sel-programs-student-teacher-outcomes-evidence.md) — related

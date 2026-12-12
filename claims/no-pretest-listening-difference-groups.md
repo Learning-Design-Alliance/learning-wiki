@@ -97,3 +97,4 @@ Independent t-test on the 20-question listening pre-test (Table 5 reports t = 0.
 - [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
 - [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
 - [Prior knowledge did not differ significantly between the AML and CML groups before the intervention](aml-cml-pretest-homogeneity-null.md) — related
+- [Pre-test vocabulary knowledge did not differ significantly between the meaning-first and form-first groups, with a small pooled effect size of 0.26](pretest-equivalence-small-effect-vocabulary-groups.md) — related

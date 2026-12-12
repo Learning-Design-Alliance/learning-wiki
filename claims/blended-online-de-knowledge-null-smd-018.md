@@ -47,3 +47,4 @@ Meta-analysis of two studies comparing blended online digital education with tra
 ## Related Claims
 - [Blended digital education showed no statistically significant difference from traditional learning in postintervention communication skills (pooled SMD=0.15)](blended-de-vs-traditional-skills-null-smd-015.md) — related
 - [Blended learning shows no significant knowledge advantage over traditional learning (pooled SMD=0.20, low-quality evidence)](blended-learning-no-knowledge-advantage.md) — possibly the same claim (merge candidate)
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related

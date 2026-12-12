@@ -70,3 +70,4 @@ Quasi-experimental GLM analysis of the QDE-SEC total score in 903 students; Tabl
 - [PATHS showed no statistically significant primary effects on child-rated SSIS social skills or teacher-rated pro-social behavior](paths-no-primary-effects-child-rated-sec.md) — related
 - [No statistically significant improvement in total socio-emotional competence after the L2B intervention](l2b-no-total-sec-improvement.md) — related
 - [Biofeedback training improved the more sophisticated MAIA sub-abilities (Not Distracting, Attention regulation, Emotional awareness, Self-regulation) but not precursor sub-abilities such as Noticing and Body listening](bf-maia-subscale-differential-improvement.md) — related
+- [TSIS social intelligence increased within the intervention group, with a significant between-group difference only on the Social Skills subscale](ct-course-social-intelligence-mixed-effects.md) — related

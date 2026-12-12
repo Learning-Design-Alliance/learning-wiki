@@ -54,3 +54,5 @@ The review's synthesis of the included studies reports that with integrated virt
 - [Personalized gamification can enhance student cognition in programming courses by improving motivation, engagement, and learning outcomes](personalized-gamification-enhances-cognition-programming-courses.md) — related
 - [The gamified AIER group scored significantly higher learning achievement than the traditional instruction group in a laboratory safety course](gaier-higher-achievement-lab-safety.md) — a narrower finding that bears on this claim
 - [The gamified AIER group showed higher learning motivation than the traditional instruction group](gaier-higher-motivation-lab-safety.md) — a narrower finding that bears on this claim
+- [Gamified VR environments enhance extrinsic motivation while AR fosters intrinsic and socially supported motivation in ESL learners](gamified-vr-extrinsic-ar-intrinsic-motivation-esl.md) — a narrower finding that bears on this claim
+- [The authors interpret virtual laboratories as substantially increasing student engagement and motivation, though the study reports no engagement measure](virtual-lab-engagement-motivation-interpretation.md) — related

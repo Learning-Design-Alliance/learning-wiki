@@ -90,3 +90,4 @@ Focus-group findings (Further development theme, 11 codes). Teachers cited Wi-Fi
 - [Students reported mostly positive experiences with video-based assignments, but technical issues posed a barrier to embracing this approach](vba-positive-experience-technical-barriers.md) — related
 - [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related
 - [Semi-structured interviews identified time and energy demands, lack of realism in simulated scenes, and network connectivity issues as drawbacks of the blended teaching mode](interview-identified-blended-mode-limitations.md) — related
+- [DST implementation faced technological barriers, digital literacy issues, feasibility concerns, and needs for culturally tailored interventions](dst-implementation-challenges-immigrant-groups.md) — related

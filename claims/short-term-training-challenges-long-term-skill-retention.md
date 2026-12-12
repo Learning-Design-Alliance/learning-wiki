@@ -78,3 +78,4 @@ This is the protocol's discussion-section synthesis (authors' interpretation) of
 - [Students familiar with the PBL approach and having prior subject knowledge are not influenced by application duration](pbl-familiarity-buffers-duration-effect.md) — related
 - [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — a narrower finding that bears on this claim
 - [The video refresher's effect may be short-term and intervention students may have sought extra information, per the authors' stated limitations](video-refresher-limitations-short-term-effect.md) — a narrower finding that bears on this claim
+- [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — related

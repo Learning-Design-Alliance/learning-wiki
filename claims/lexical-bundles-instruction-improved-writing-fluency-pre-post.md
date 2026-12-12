@@ -54,3 +54,4 @@ Paired-sample t-test on the experimental group's pretest and posttest scores in 
 - [Iranian EFL learners' correct use of resumptive pronouns in writing rose from pretest to posttest in the blended learning group](blended-learning-improves-resumptive-pronoun-writing.md) — related
 - [Lexical chunks instruction significantly improved the speaking fluency of Iranian EFL intermediate learners compared with a control group](lexical-chunks-instruction-improves-efl-speaking-fluency.md) — related
 - [Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction](lexical-chunk-instruction-prepost-fluency-gain.md) — related
+- [AI-generated corpus instruction improved EFL learners' lexical bundle learning more than traditional textbook instruction over 14 sessions](aidc-improved-lexical-bundle-learning.md) — related

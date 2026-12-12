@@ -58,3 +58,4 @@ Summary statistics from the multiple regression on proportion of exam points ear
 - [Instructors using the percent scale shifted roughly 14% of exam-item grade weight into non-zero F grades, an effect not explained by student GPA](percent-scale-shifts-grade-weight-nonzero-fs.md) — related
 - [Bayes' theorem exam scores showed a pronounced ceiling effect, with roughly 28–31% of students earning perfect scores in both conditions](bayes-exam-ceiling-effect-perfect-scores.md) — related
 - [Bronchopulmonary dysplasia explains 44% of between-study variance in academic performance](bpd-explains-44-percent-academic-variance.md) — related
+- [In a multiple regression on post-test scores, initial academic performance and student engagement significantly predicted post-test success, with the model explaining 65% of variance (R² = 0.65)](pbl-physics-regression-predictors-posttest.md) — related

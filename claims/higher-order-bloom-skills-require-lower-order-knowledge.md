@@ -51,3 +51,4 @@ Theoretical argument, citing Lang's caution that professors assume lower skills 
 - [Overreliance on GenAI risks diminishing higher-order thinking skills and programming logic](genai-overreliance-risks-hots-programming-logic.md) — related
 - [Most learning outcomes in Miami University's cybersecurity curriculum sit at the low Bloom's Taxonomy levels of Remember, Understand, and Apply](cybersec-curriculum-los-low-bloom-distribution.md) — related
 - [AI-assisted ideation was conditionally acceptable when researchers retained decision-making authority, but problematic when it displaced conceptual labour](conditional-ideation-dialogic-aid-vs-outsourcing.md) — related
+- [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — related

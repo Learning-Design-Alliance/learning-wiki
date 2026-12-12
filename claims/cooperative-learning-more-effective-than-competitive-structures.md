@@ -76,3 +76,4 @@ The review reports, citing Jordan (1984), that small group learning improved Haw
 - [Classroom research primarily supports the motivational perspective on cooperative learning effects](classroom-research-supports-motivational-perspective.md) — related
 - [Individualized instruction shows low effects compared to cooperative and collaborative learning](individualized-instruction-low-effects-versus-collaborative.md) — a narrower finding that bears on this claim
 - [In 25 of 28 studies, children in cooperative learning with group rewards fared significantly better than individuals](tudge-slavin-group-rewards-25-of-28.md) — a narrower finding that bears on this claim
+- [Peer competition enhanced motivation in individualist cultures but undermined it in collectivist settings in a large-scale PISA analysis](peer-competition-motivation-individualist-collectivist-pisa.md) — reports the opposite

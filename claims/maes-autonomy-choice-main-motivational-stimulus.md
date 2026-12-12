@@ -52,3 +52,4 @@ Motivation dimension of the survey (n = 174); the item on freedom of choice scor
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [Webinar participants perceive greater freedom of choice than learning-platform participants](webinar-greater-perceived-choice.md) — related
 - [Students whose vote did not select the winning topic report the same intrinsic motivation as students whose choice was received](non-received-choice-no-motivation-deficit.md) — related
+- [Perceived autonomy in choosing activities at Bush School declined at follow-up, particularly for girls](bush-school-perceived-autonomy-decline.md) — related

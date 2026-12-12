@@ -55,3 +55,4 @@ Descriptive item-level comparison in the combined cohort; communication showed "
 - [Perceived importance of interprofessional communication education does not change significantly after training](ipe-importance-attitude-not-significant.md) — related
 - [Interprofessional training is associated with significantly better postcourse communication/teamwork self-efficacy for doctors, but not overall or leadership scores](ip-doctors-communication-teamwork-gain.md) — related
 - [All three OCTQ global ratings showed mean scores greater than 4, raising ceiling-effect concerns](octq-global-ratings-ceiling-effect.md) — related
+- [Post-intervention self-efficacy improved significantly across the De Noble domains, with the smallest change in initiating investor relationships (p = 0.012)](self-efficacy-domain-gains-de-noble-pharmacy.md) — related

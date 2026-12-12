@@ -49,3 +49,4 @@ Cross-sectional SEM analysis of 717 junior high students from two middle schools
 
 ## Related Claims
 - [Learning motivation partially mediates the association between peer relationships and academic achievement](learning-motivation-partial-mediation-peer-achievement.md) — related
+- [Teacher expectations positively and significantly affect junior high school students' academic achievement](teacher-expectations-raise-junior-high-academic-achievement.md) — related

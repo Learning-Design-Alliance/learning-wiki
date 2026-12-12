@@ -60,3 +60,4 @@ Secondary outcome of the feasibility RCT, NASA TLX completed after the video and
 - [Perceived cognitive load did not differ between VR and slideshow learning conditions](no-cognitive-load-difference-vr-slideshow.md) — related
 - [The AR-rendered-cube setup did not add to learners' reported cognitive load compared to a regular cube with video tutorials](ar-setup-no-extra-cognitive-load.md) — related
 - [All modalities met usability expectations, but Game-VR incurred the highest cognitive workload while remaining within tolerable limits](vr-workload-usability-tradeoff.md) — related
+- [VR game-based learning imposed lower perceived cognitive load than the Web platform on both mental effort and mental load](vr-dgbl-lower-cognitive-load-than-web.md) — related

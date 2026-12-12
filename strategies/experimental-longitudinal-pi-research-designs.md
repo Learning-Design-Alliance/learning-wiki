@@ -51,6 +51,7 @@ The review recommends moving beyond descriptive KAP surveys toward more robust a
 - [Develop comprehensive, standardized e-learning programs for nurses in hospitals and clinics, with standardized content and assessment tools](standardized-elearning-programs-pressure-injury-nurse-training.md)
 - [Use large-scale surveys to evaluate ethical components of professional development in assessment](large-scale-surveys-ethical-pdp-evaluation.md)
 - [Prioritise practice-based, active learning over passive exposure to pressure injury material](practice-based-active-learning-pi-education.md)
+- [Improve assembly didactic materials and study the tool in controlled, longitudinal settings](improve-assembly-materials-controlled-longitudinal-followup.md)
 
 ## Examples
 -

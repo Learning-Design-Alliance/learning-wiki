@@ -56,3 +56,4 @@ Meta-analytic regression approach linking per-contrast mean effect sizes for tea
 - Educators tend to perceive meaningful effects of the developers' curricula on student outcomes, but standardized measures tend not to reflect the same level of impact as proximal assessments — related
 - [Intervention effects are stronger for proximal teacher outcomes than for student learning](proximal-outcomes-stronger-than-student-learning.md) — related
 - [Traditional and digital curricula with limited professional development, and benchmark assessment programs, found few positive effects](limited-pd-curricula-benchmark-assessment-few-effects.md) — related
+- [Rigorously evaluated K–12 mathematics teacher PD programs show a statistically significant small effect (g = 0.228) on students' math achievement.](pd-math-pooled-effect-g-0-228.md) — related

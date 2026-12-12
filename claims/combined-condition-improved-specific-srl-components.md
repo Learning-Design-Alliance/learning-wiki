@@ -72,3 +72,4 @@ Outcome results from the randomised control study of 73 university students, in 
 - [Transfer of trained skills historically failed, occurring only under specific conditions and seldom spontaneously](transfer-seldom-occurs-spontaneously.md) — related
 - [Strategy training produced significantly greater gains in elaborating the main ideas of the text](bielaczyc-1995-main-idea-elaboration-gains.md) — related
 - [Students learned from the electronic text in the Technology Management study, but the aid conditions showed no overall effect on learning outcomes](tm-study-learning-gains-no-condition-effect.md) — related
+- [Experimental-group students scored significantly higher than controls on all three MSLQ subscales (cognitive, metacognitive, resource management)](srl-lms-raises-all-mslq-subscale-scores.md) — related

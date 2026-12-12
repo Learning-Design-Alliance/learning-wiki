@@ -73,3 +73,4 @@ Pre-institute survey of ten participants (Tables 9 and 10) with multiple-respons
 - [Educators raised concerns about virtual communication being unengaging and high cheating possibility in online assessments](educator-concerns-virtual-communication-cheating.md) — related
 - [Students and faculty both cite personalized learning support as the top benefit and misinformation as the top risk of genAI in STEM education](genai-stem-benefits-risks-perceptions.md) — related
 - [Early-CS instructors widely regulate AI use, cite student over-reliance as their top concern, and rate teaching pedagogical prompting as important for novices](instructors-support-teaching-pedagogical-prompting.md) — related
+- [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on

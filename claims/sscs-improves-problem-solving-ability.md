@@ -52,3 +52,4 @@ Quasi-experimental non-equivalent control group study of 129 high school student
 - [Problem-solving ability differs among students taught with online problem posing, problem posing, and conventional learning](anova-difference-three-problem-posing-conditions.md) — related
 - [Infusion learning strategy produces significantly higher mathematical argumentation post-test scores than conventional instruction among prospective mathematics teachers](infusion-strategy-improves-mathematical-argumentation.md) — related
 - [The integrated intervention group outperformed the conventionally taught control group on the follow-up word problem test](integrated-group-outperformed-control-followup.md) — related
+- [Year 6 students taught with the M-PBL method achieved significantly higher post-test academic performance in mathematical problem-solving than students taught conventionally](mpbl-higher-problem-solving-performance-year6.md) — related

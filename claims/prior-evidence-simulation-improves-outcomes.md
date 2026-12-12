@@ -80,3 +80,4 @@ The article reports, citing a 2016 study by the Issenberg team on 12 years of on
 - [Multidisciplinary simulation training for shoulder dystocia reduced neonatal brachial plexus injury rates (RR 0.37), but the effect declined over time](shoulder-dystocia-simulation-brachial-plexus-reduction.md) — related
 - [Diagnosed shoulder dystocia rates increased after training introduction, from 0.9/1000 deliveries to 1.8 and 2.5/1000, without changes in maternal risk factors](diagnosed-shoulder-dystocia-increase-post-training.md) — related
 - [The PROMPT simulation training program in England was associated with eliminating obstetric brachial plexus injuries and over one billion dollars in NHS cost savings over 12 years](prompt-simulation-12-year-outcomes.md) — related
+- [Obstetric critical care simulation training improves midwives' core competency for some emergency scenarios but not postpartum haemorrhage](simulation-cpd-improves-emonc-competency.md) — related

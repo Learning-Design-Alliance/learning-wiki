@@ -63,3 +63,4 @@ In the DHHS ACF (2010) randomized controlled trial, three social-emotional outco
 - [Early Head Start 3-year-olds were rated by their parents as lower in aggressive behavior than control children](ehs-age3-lower-aggressive-behavior.md) — related
 - [No significant post-test differences between intervention and control groups on total social skills or most problem-behavior measures](no-posttest-group-difference-social-skills.md) — related
 - [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](ac1-trained-skills-improvement.md) — related
+- [TSIS social intelligence increased within the intervention group, with a significant between-group difference only on the Social Skills subscale](ct-course-social-intelligence-mixed-effects.md) — related

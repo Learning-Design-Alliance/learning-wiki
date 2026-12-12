@@ -50,7 +50,8 @@ The article closes by proposing that "The following 5-point manifesto provides a
 - [The deficit model of education remains the most common paradigm in AIED systems and falls short in promoting inclusive practices.](../claims/aied-deficit-model-limits-inclusion.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Close climate-action learning sequences with an action phase culminating in a collectively drafted and signed manifesto](signed-manifesto-climate-action-strategy.md)
 
 ## Examples
 -

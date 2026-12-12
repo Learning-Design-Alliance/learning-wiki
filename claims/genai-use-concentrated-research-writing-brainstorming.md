@@ -71,3 +71,4 @@ Design-activity checklist (n=221 respondents, 1076 unique answers). Searching fo
 - [Conversation/discussion (62%) and brainstorming (61%) were the most frequent teaching techniques in the program](folktale-program-technique-frequencies-discussion-brainstorming.md) — related
 - [Students view GenAI use on a spectrum from unethical to ethical, with a vast middle grey area of uses such as paraphrasing AI-generated text or generating ideas](genai-use-ethical-spectrum-grey-area.md) — related
 - [Students most enjoyed creating images with AI, followed by generating text, with video creation least favoured](students-enjoyed-image-creation-most.md) — reports the opposite
+- [Students report using AI tools chiefly for information search and grammar checking, with creating drafts last among listed purposes.](student-ai-use-information-search-first.md) — related

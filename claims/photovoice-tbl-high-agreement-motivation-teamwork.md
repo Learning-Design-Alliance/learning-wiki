@@ -55,3 +55,4 @@ Quantitative descriptive component: a researcher-developed 10-item, 5-point Like
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
 - [91% of students reported improved confidence working in a team and 90% reported teamwork developed interpersonal skills](el-teamwork-confidence-gains-91-percent.md) — related
 - [Teamwork, collaboration, and real-world design application items drew the strongest agreement within the Establish Connections subscale](teamwork-realworld-strongest-connections-items.md) — related
+- [Interviewed PBL students reported increased motivation and engagement and attributed improved teamwork and communication skills to the collaborative project-based approach](pbl-physics-interview-engagement-collaboration-themes.md) — related

@@ -56,3 +56,4 @@ The review's synthesis of 27 well-described qualitative evaluations, which used 
 - [Among well-described quantitative NM programme evaluations, statistically significant impacts were reported for increased empathy (three programmes) and increased perspective-taking/reflection (one programme)](nm-significant-gains-empathy-perspective-taking.md) — related
 - [Innovative andragogical strategies — simulation, narrative medicine, reflective writing — enhance empathy, compassion, and communication skills in medical students](innovative-teaching-practices-soft-skills-medical-students.md) — a broader claim this one bears on
 - [Reflective writing interventions significantly changed student empathy in all analysed studies](reflective-writing-empathy-change.md) — related
+- [Over 90% of the nursing students expressed satisfaction with the narrative writing-reflection method](over-90-percent-student-satisfaction-narrative-reflection.md) — related

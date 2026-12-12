@@ -92,3 +92,4 @@ Graph-grading across the groups; among the junior physics/astronomy majors in Gr
 - [Very few students accounted for the changing force orientation and centripetal acceleration when reasoning about the normal force, and most drew n and mg magnitudes inconsistent with their 𝑎𝑦 graphs](normal-force-question-student-difficulties.md) — related
 - [Students cannot reason with graphs, missing physical implications such as the rolling condition v = rω](graphical-reasoning-difficulty.md) — related
 - [Symmetry-based kinematic problems are particularly useful for stimulating students' reasoning on richer physical situations such as central force motion](symmetry-problems-stimulate-reasoning-richer-situations.md) — related
+- [Confusion between force and velocity and associating acceleration only with increasing speed are recurring student difficulties across educational levels](cl-n2l-force-velocity-misconception-persistence.md) — related

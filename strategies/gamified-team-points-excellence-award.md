@@ -43,6 +43,7 @@ The article reports a "low-tech and transparent" gamified incentive: student tea
 - [Gamification](gamification.md)
 - [Use school credit, apprenticeship-hour recognition and material awards to incentivize student and teacher participation in a reading program](asimov-prize-incentives-pcto-credits-awards.md)
 - [Award extra credit and small rewards to sustain engagement in an optional review game](extra-credit-incentives-optional-game.md)
+- [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
 
 ## Examples
 -

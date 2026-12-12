@@ -71,3 +71,4 @@ Repeated-measures ANOVA on the in-game tasks found significant time, group, and 
 - [Many children in the RCT played GG Rime far less than intended, motivating the top-half re-analysis on playing-density grounds](gg-rime-play-density-rationale.md) — related
 - [Real word reading progressed to an equivalent extent for the top-half GG Rime players and the business-as-usual control group](gg-rime-real-word-reading-equivalent-top-half.md) — related
 - [For the top half of GraphoGame Rime players in the RCT, playing the game led to significantly more progress in phonic decoding than business-as-usual, with a small effect size](gg-rime-top-half-phonic-decoding-gains.md) — related
+- [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related

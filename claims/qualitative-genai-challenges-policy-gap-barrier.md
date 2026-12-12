@@ -60,3 +60,4 @@ Qualitative interview strand of the convergent mixed-methods study, in which 15 
 - [Four current challenges impede AI literacy implementation: inconsistent policies, uneven knowledge, resistance, and cost barriers](four-challenges-ai-literacy-implementation.md) — related
 - [Assessment design, perceived assessment value, self-confidence, and fear of wrongful plagiarism accusations were the most frequently cited reasons for students' GenAI adoption decisions](reasons-students-cite-genai-assessment-decisions.md) — related
 - [Ethical uncertainty around academic integrity and misconduct accusations was a key barrier to full student engagement with the AI learning assistant](ai-ethical-uncertainty-engagement-barrier.md) — related
+- [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on

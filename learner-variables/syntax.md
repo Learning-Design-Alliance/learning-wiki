@@ -13,7 +13,7 @@ generated:
 # Syntax
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 91 claims (59 show a difference, 14 mixed, 18 no difference) · 68 studies (42 causal, 9 associational, 7 review, 5 quant-synthesis, 3 design, 2 theoretical), `q1`–`q3` · 6 of 68 report an effect size · 88 claims rest on one study
+> **Evidence** · 92 claims (60 show a difference, 14 mixed, 18 no difference) · 69 studies (43 causal, 9 associational, 7 review, 5 quant-synthesis, 3 design, 2 theoretical), `q1`–`q3` · 7 of 69 report an effect size · 89 claims rest on one study
 
 ## Description
 Syntax is knowledge of how sentences work: how the order of words, the arrangement of clauses and the use of punctuation change what a sentence means. Readers draw on it to work out who did what to whom in a long sentence, and writers draw on it to turn an idea into a sentence that says what they intend. It is assessed through samples of a learner's speech or writing, coded for features such as words per clause and clauses per sentence, and through standardised language batteries with syntax subtests.
@@ -154,6 +154,7 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [Instagram feed-based tasks improved EFL learners' grammar post-test performance relative to webinar-based online instruction](../claims/instagram-feed-based-tasks-improve-efl-grammar.md) [+M] — measured as an outcome of the instruction studied
 - [Learners perceived social media use as developing grammar skills, particularly through watching videos](../claims/social-media-videos-perceived-grammar-gains.md) [+M] — measured as an outcome of the instruction studied
 - [EFL students who took a grammar course remotely via Blackboard during the COVID-19 pandemic scored higher on the same grammar test than a control group taught the same course in person](../claims/virtual-grammar-blackboard-outperformed-face-to-face.md) [+M] — measured as an outcome of the instruction studied
+- [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](../claims/ai-grammar-tool-posttest-accuracy-ld.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measures of syntactic complexity** (Beers & Nagy, 2007): Student writing samples are coded to identify how many words per clause and clauses per T-units (sentences) students use.

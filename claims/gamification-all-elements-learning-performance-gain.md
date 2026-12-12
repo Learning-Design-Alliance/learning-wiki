@@ -59,3 +59,4 @@ Post-hoc Tukey comparison from the RCT Results section, comparing the combined-e
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — related
 - [Gamified practice tests produced an initial total-point advantage at the start of the semester that diminished over time and eventually turned over](ba-gamified-practice-test-initial-point-advantage-faded.md) — related
 - [Adding the digital platform and certification to gamification improved final grades over gamification alone](platform-plus-gamification-beats-gamification-alone.md) — related
+- [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related

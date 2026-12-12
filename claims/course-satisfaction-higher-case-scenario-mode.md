@@ -51,3 +51,4 @@ Same semiexperimental comparison (n = 100) using a 21-item course satisfaction q
 - [After the intervention, midwifery students' truth-seeking disposition remained non-positive, and Inquisitiveness and Cognitive maturity did not differ significantly between groups](truth-seeking-remained-non-positive-case-scenario-mode.md) — related
 - [The teaching mode raises four CTDI-CV dimensions — Open-Mindedness, Analyticity, Systematicity and Critical Thinking Self-Confidence — relative to traditional teaching](four-ctdi-cv-dimensions-higher-case-scenario-mode.md) — related
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
+- [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related

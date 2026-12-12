@@ -59,3 +59,4 @@ The review reports Hulleman et al.'s (2008) examination of antecedents and conse
 - [Perceived value of creativity informs judgments and expectancies primarily indirectly through task-specific variables, especially task interest](value-of-creativity-indirect-through-interest.md) — related
 - [The effects on math self-efficacy, math utility value and STEM vocational interest do not persist at the 6-month follow-up](srl-intervention-followup-nonpersistence-utility-interest.md) — related
 - [Mastery-approach goals remained a statistically significant predictor of all 16 outcomes when controlling for the four antecedents](map-goals-unique-prediction-beyond-antecedents.md) — related
+- [Perceived peer acceptance in Co-Curricular Activities predicts gains in academic and non-academic outcomes primarily through mastery-approach goals among Singapore primary students](cca-peer-acceptance-mastery-goals-outcomes-singapore.md) — related

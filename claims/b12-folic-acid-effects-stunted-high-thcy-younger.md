@@ -68,3 +68,4 @@ Post hoc subgroup analysis by age at end of study: children /C2024 months at end
 - [Combined vitamin B12 and folic acid supplementation shows a borderline significant improvement in total ASQ-3 score](b12-folic-acid-total-asq3-borderline.md) — related
 - [Six months of combined vitamin B12 and folic acid supplementation improves gross motor and problem-solving scores in young North Indian children](b12-folic-acid-improve-gross-motor-problem-solving.md) — related
 - [Supplementation with either vitamin B12 or folic acid alone has no significant effect on developmental outcomes other than the vitamin B12 gross motor gain](single-vitamin-no-effect-other-domains.md) — related
+- [Providing supplementary food was associated with lower adjusted odds of gross motor developmental delay (OR = 0.238)](supplementary-food-lower-gmd-delay-odds-or-0-238.md) — related

@@ -70,3 +70,4 @@ The review reports, citing Essien et al. on UK business schools, that AI text ge
 - [Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation](genai-hallucination-convincing-incorrect-explanations.md) — a narrower finding that bears on this claim
 - [Large language models can produce fluent but factually inaccurate or fabricated outputs (AI hallucination), posing risks for uncritical users in science education](llm-hallucination-risk-science-education.md) — a broader claim this one bears on
 - [A systematic literature review of 71 studies found that the majority reported positive findings for GenAI use in computing education](slr-71-genai-studies-majority-positive.md) — related
+- [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](chatgpt-negligible-higher-order-effects.md) — related

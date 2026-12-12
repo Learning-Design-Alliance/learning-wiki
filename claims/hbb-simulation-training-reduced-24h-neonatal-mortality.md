@@ -68,3 +68,4 @@ Single-center prospective before–after study in Tanzania with 9708 newborns ac
 - [LDHF/m-mentoring trainees reported reductions in maternal and neonatal morbidity and mortality and improved knowledge and skills in qualitative follow-up](qualitative-trainee-reported-outcome-improvements.md) — related
 - [Resuscitation skills deteriorate after one-day HBB workshops, and ongoing low-dose high-frequency practice maintains skills and is associated with reduced mortality](skills-decay-after-workshop-low-dose-high-frequency-practice.md) — a broader claim this one bears on
 - [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related
+- [Low-dose high-frequency onsite clinical mentorship in EmONC improved referral and breech delivery outcomes in a rural Kenyan hospital](ldhf-clinical-mentorship-improved-emonc-outcomes-kenya.md) — related

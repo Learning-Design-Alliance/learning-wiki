@@ -55,3 +55,4 @@ Theoretical argument in the attainment value section, with no new data: attainme
 - [Teachers' subjective task values for TSRs—intrinsic, attainment, utility, and cost—shape their motivation to build relationships](teacher-values-shape-tsr-motivation.md) — related
 - Teachers' disbelief about curricular change effectiveness reduces willingness to implement it — a narrower finding that bears on this claim
 - [Participants' intrinsic motivation to improve safety culture and the programme's evidence base drove implementation enthusiasm](intrinsic-motivation-evidence-base-networkz.md) — a narrower finding that bears on this claim
+- [Identity acts as a selective filter on role expectations; conflict arises from perceived obligation rather than lack of competence](identity-selective-filter-role-expectation-internalization.md) — related

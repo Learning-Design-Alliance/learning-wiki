@@ -48,3 +48,4 @@ Theoretical argument from the article's abstract, the third of four perspectives
 - [A dual-channel assumption for emotions is discussed as part of integrating emotion into cognitive load theory](dual-channel-assumption-emotions-clt.md) — related
 - [Emotions may act as extraneous cognitive load by competing for limited working memory resources with task-irrelevant processing](emotion-as-extraneous-cognitive-load.md) — related
 - [Emotion directly affects encoding, storage, and retrieval of information, including before awareness of the material, via broadening or narrowing cognitive resources and mood-dependent and mood-congruent processing](emotion-directly-affects-memory-encoding-storage-retrieval.md) — related
+- [Emotional regulation is a prerequisite for deep and sustained learning because emotional disturbances hinder cognitive engagement](emotional-regulation-prerequisite-deep-learning.md) — related

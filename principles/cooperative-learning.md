@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 72 claims (41 for, 29 mixed, 2 against) · 57 studies (30 causal, 16 quant-synthesis, 6 review, 2 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 17 of 57 report an effect size · 65 claims rest on one study
+> **Evidence** · 73 claims (42 for, 29 mixed, 2 against) · 59 studies (32 causal, 16 quant-synthesis, 6 review, 2 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 18 of 59 report an effect size · 65 claims rest on one study
 
 ## Conditional relationship
 
@@ -93,6 +93,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Cooperative learning outperformed competitive learning on English vocabulary development among Iranian intermediate EFL learners](../claims/cooperative-outperforms-competitive-vocabulary-efl.md) [+W] — attached 2026-12-02 from Neda Fekri (2016), which proposed "Use cooperative learning structures in EFL vocabulary instruction because they motivate, reduce stress, and support interaction"; tests this page's relationship.
 - [The CIRC technique significantly affected students' reading descriptive text achievement compared with the classical method (t-observed 4.539 > t-table 1.671, df = 58)](../claims/circ-significant-reading-descriptive-text-achievement.md) [+W] — attached 2026-12-02 from Zainuddin (2015), which proposed "Pair genre-based reading materials with an innovative cooperative technique to encourage reading motivation"; tests this page's relationship.
 - [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](../claims/cooperative-methods-raise-cct-skills-over-lecture.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Cooperative learning effectiveness depends on teacher structuring, interaction and feedback".
+- [QR-code-supported cooperative learning significantly improved cognitive achievement from pre- to post-test, with a large repeated-measures effect, in a higher-education sport-technology course](../claims/qr-cooperative-learning-cognitive-gains.md) [+W] — attached 2026-12-12 from Rakha AH (2025), which proposed "Effectiveness of QR-supported cooperative learning depends on thoughtful instructional design, teacher readiness, and high-quality resources".
 
 ## Objective and learner-valued goal
 

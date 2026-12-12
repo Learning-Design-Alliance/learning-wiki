@@ -81,3 +81,4 @@ Simple slope analysis of PSS in the same GLMM framework; both groups' declines w
 - [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
 - [Peer mentoring reduced stress levels of operating room students compared with traditional clinical training](peer-mentoring-reduces-stress-or-students.md) — related
+- [Depression scores increased significantly in the control group while remaining stable in the mentoring group over the semester](mentoring-protective-against-depression-worsening.md) — related

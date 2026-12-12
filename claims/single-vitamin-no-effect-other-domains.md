@@ -49,3 +49,4 @@ Linear regression in the same trial: for groups receiving "folic acid or vitamin
 - [Combined vitamin B12 and folic acid supplementation shows a borderline significant improvement in total ASQ-3 score](b12-folic-acid-total-asq3-borderline.md) — related
 - [No subgrouping variable significantly modifies the effect of combined supplementation on ASQ-3 scores, and the folic acid by vitamin B12 interaction is not significant](no-significant-subgroup-modification-asq3.md) — related
 - [Combined supplementation reduces the odds of low ASQ-3 scores in stunted children, children with elevated tHcy, and children under 24 months at end of study](b12-folic-acid-effects-stunted-high-thcy-younger.md) — related
+- [Providing supplementary food was associated with lower adjusted odds of gross motor developmental delay (OR = 0.238)](supplementary-food-lower-gmd-delay-odds-or-0-238.md) — related

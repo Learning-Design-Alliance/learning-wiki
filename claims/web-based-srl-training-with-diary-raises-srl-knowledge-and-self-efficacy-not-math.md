@@ -137,3 +137,4 @@ Planned gain contrasts on the seven SRL questionnaire subscales. "Group TD showe
 - [The increase in self-regulation after online learning is not statistically significant](online-learning-self-regulation-non-significant-increase.md) — related
 - [Higher education students' academic self-efficacy scores rose from pre-test to post-test after a collaborative intervention with a professor, in one single-group pre-post study](collaborative-teacher-intervention-raises-academic-self-efficacy.md) — related
 - [A 21-h SRL teacher training program did not significantly change university teachers' knowledge about self-regulated learning](srl-teacher-training-no-knowledge-gain.md) — related
+- [An SRL-enhanced LMS raised college students' overall self-reported SRL compared with a conventional LMS in a blended mathematics course](srl-lms-raises-self-reported-srl.md) — related

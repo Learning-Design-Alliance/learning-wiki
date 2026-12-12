@@ -70,3 +70,4 @@ Survey analysis also identified formative evaluation (8/29), critical thinking s
 - [Pre-service teachers rate ChatGPT-generated texts higher on structure but often fail to identify AI authorship, indicating limited critical AI literacy](preservice-teachers-limited-critical-ai-literacy.md) — related
 - [Pre-service teachers integrated ChatGPT into lesson plans spanning five science knowledge domains, with biology most frequent (9/29)](chatgpt-lesson-plans-five-science-domains.md) — related
 - [The co-designed health education unit is anticipated to increase preservice teachers’ HL and eHL levels (anticipated, not yet tested)](anticipated-hl-ehl-increase-pilot-unit.md) — related
+- [Students in ChatGPT-integrated classroom activities found ChatGPT easy to use and beneficial for learning, but did not believe it could replace instructors in addressing individual needs](chatgpt-easy-use-beneficial-not-instructor-replacement.md) — related

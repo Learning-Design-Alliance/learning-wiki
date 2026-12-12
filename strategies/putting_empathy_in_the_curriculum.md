@@ -61,9 +61,11 @@ Empathy is teachable but not automatic: explicit instruction combined with persp
 6. Revisit and refine the definition over the term, using students' own examples as the curriculum unfolds.
 
 ## Related Strategies
+
 - [Acting-Role-Play](../strategies/acting-role-play.md) — the primary practice vehicle for rehearsing empathic responses
 - [Active Listening](active-listening.md) — the conversational skill empathy instruction should feed into
 - ['What's My Emotion?' Game Check-In](../strategies/whats_my_emotion_game_check-in.md) — a low-stakes routine for building emotion vocabulary that underpins empathic accuracy
+- [Embed emotional exploration in subject content and use experiential practices such as journaling, role-playing, and project-based learning](cross-disciplinary-emotional-literacy-practices.md)
 
 ## Examples
 - **[Roots of Empathy](https://rootsofempathy.org)** — an evidence-based Canadian program that brings an infant and parent into classrooms across a school year, with structured lessons observing the baby's development to teach empathic understanding; evaluations show reduced aggression and increased prosocial behavior [~M].

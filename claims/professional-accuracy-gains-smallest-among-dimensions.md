@@ -73,3 +73,4 @@ The authors' interpretation from the Discussion section, attributing lower profe
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [Evidence on learning effects of generative AI is contradictory, whereas studies on learning with smartphone experiments alone are coherently positive](contradictory-generative-ai-learning-evidence.md) — related
 - [The largest posttest gain occurred in the regularity-and-equivalence dimension and the smallest relative advance in shape-and-movement](dimension-gains-regularity-largest.md) — related
+- [AI competency gains varied across the six domains, with the largest effects in basic AI knowledge, AI awareness, and basic AI skills and the smallest in problem-solving and AI teaching practice](ai-competency-gains-vary-across-six-subdomains.md) — related

@@ -100,3 +100,4 @@ The report cites a 2011 meta-analysis of 213 SEL programs reporting positive eff
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — a broader claim this one bears on
 - [ALCs increase engagement in learning across studies, with no consistent detriment to academic performance](alc-engagement-increased.md) — related
 - [Universal school-based SEL programs produce statistically significant positive effects on social-emotional and related outcomes, per two comprehensive meta-analyses](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on
+- [Research cited in the article links SEL programs to improved student behavior and achievement and supportive classroom climates to reduced teacher burnout](sel-programs-student-teacher-outcomes-evidence.md) — related

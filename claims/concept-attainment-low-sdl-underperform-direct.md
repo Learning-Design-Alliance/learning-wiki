@@ -67,3 +67,4 @@ The article's conclusion from that test: "the mathematics learning outcomes of s
 - [Model Sdl Interaction Math Outcomes](model-sdl-interaction-math-outcomes.md)
 - [High-SDL students taught with the concept attainment model outperform high-SDL students taught with direct instruction](concept-attainment-high-sdl-outperform-direct.md) — related
 - [Grade-10 mathematics learning outcomes are higher under the concept attainment model than under direct instruction](concept-attainment-higher-math-outcomes-than-direct.md) — reports the opposite
+- [Low-disposition students achieved higher mathematical communication scores under differentiated DI than under differentiated PBL](low-disposition-di-advantage.md) — related

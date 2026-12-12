@@ -47,3 +47,4 @@ Instructor survey at UMass Boston; 18 of 492 emailed professors (3.66% response 
 ## Related Claims
 - [Among instructors who redesigned courses, the most common estimate was that 20-40% of assignments changed due to generative AI concerns, with some reporting more than 60%](assignment-redesign-proportion-20-40-percent.md) — a narrower finding that bears on this claim
 - [Institutions have expanded student access to generative AI tools faster than they have developed policies, guidance, and shared learning goals for their use](ai-access-outpaced-guidance.md) — related
+- [International student surveys report that large majorities of students already use AI tools in their studies, with UK use rising sharply year on year.](student-majorities-use-ai-in-studies-surveys.md) — related

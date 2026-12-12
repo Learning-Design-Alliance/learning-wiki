@@ -55,3 +55,5 @@ A 12-week randomized controlled pilot with 60 management students (30 per group)
 - [A 12-week classroom-based physical activity break program significantly increases scholastic self-efficacy in adolescents compared with regular lessons](active-breaks-increase-scholastic-self-efficacy.md) — related
 - [The active-break program improved motivation and confidence and knowledge and understanding domains, but not daily activity behaviour](active-breaks-improve-motivation-knowledge-not-daily-activity.md) — related
 - [Significant time-by-group interactions indicate the two conditions produced different development in vocabulary knowledge and self-regulatory capacity](time-group-interaction-vocabulary-and-self-regulation.md) — related
+- [The intervention's effect on psychological resilience significantly interacted with group membership, indicating effectiveness varied between the CBGC and control groups](cbgc-resilience-intervention-group-interaction.md) — related
+- [Resilience changed differently over time by group: the mentoring group increased while the control group significantly decreased](mentoring-resilience-interaction-case-up-control-down.md) — related

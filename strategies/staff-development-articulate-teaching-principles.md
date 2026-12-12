@@ -51,6 +51,7 @@ The article recommends that university teachers articulate their theories and be
 - [Institutional design review to reduce pressure transmitted through assessment, communication, and workload systems](need-supportive-system-design-review.md)
 - [Professional development for emerging DBER researchers should account for DBER's close ties with disciplinary science and make norms explicit](pd-support-emerging-dber-researchers-strategy.md)
 - [Higher education institutions should promote faculty continuous training in active methodologies](strategy-hei-faculty-training-active-methodologies.md)
+- [Train teachers through professional development to teach critical and scientific competencies with active, collaborative pedagogical tools](teacher-pd-critical-scientific-competencies.md)
 
 ## Examples
 -

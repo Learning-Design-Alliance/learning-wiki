@@ -50,3 +50,4 @@ Authors' stated limitation in the conclusion of the Dehloran study: the design c
 ## Related Claims
 - [Lexical bundles instruction significantly improved Iranian EFL learners' paragraph writing production fluency from pretest to posttest](lexical-bundles-instruction-improved-writing-fluency-pre-post.md) — related
 - [Experimental group outperformed control group on paragraph writing fluency at posttest](lexical-bundles-posttest-group-difference.md) — related
+- [AI-generated corpus instruction improved EFL learners' lexical bundle learning more than traditional textbook instruction over 14 sessions](aidc-improved-lexical-bundle-learning.md) — related

@@ -62,3 +62,4 @@ Cross-sectional online survey of 153 medical postgraduates at Zhejiang Universit
 - [Moderate-to-severe stress and depression are highly prevalent among the sampled medical students](high-stress-depression-prevalence-ksu-medical-students.md) — related
 - [Pooled burnout prevalence was slightly lower during the COVID-19 pandemic (11.5%) than before it (12.2%)](burnout-prevalence-covid-19-pandemic-stratification.md) — related
 - [COVID-related stress exposure was associated with more school burnout symptoms during the pandemic, controlling for pre-pandemic burnout](covid-stress-exposure-school-burnout.md) — related
+- [University students experienced elevated depression and anxiety symptoms during the COVID-19 pandemic, with elevated rates persisting at least 12 months beyond the acute phase](pandemic-elevated-depression-anxiety-university-students.md) — reports the opposite

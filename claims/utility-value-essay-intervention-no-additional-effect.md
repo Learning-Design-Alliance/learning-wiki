@@ -54,3 +54,4 @@ Repeated-measures ANCOVA in the same 179-participant online quasi-experiment com
 - [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) — related
 - [Giving students a choice between self-focused and other-focused utility-value assignments produced higher course grades than fixing the assignment type](uv-choice-structure-higher-grades.md) — related
 - [A UV essay in the final unit of the course promotes enrollment in the second biology course, especially for high-performing students](uv-third-essay-promotes-continuation-for-high-performers.md) — related
+- [Utility value showed significant time and group main effects across the Moonshot intervention](utility-value-time-and-group-main-effects-moonshot.md) — related

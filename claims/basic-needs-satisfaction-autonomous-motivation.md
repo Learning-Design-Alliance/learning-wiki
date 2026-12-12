@@ -78,3 +78,5 @@ Meta-analysis reported in the self-determination theory section "confirmed that 
 - [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
 - [Players' perceived justice, collective efficacy and satisfaction with the coach showed no significant group-by-time change, while perceived autonomy and competence need-support rose over time in both groups](player-justice-collective-efficacy-no-change.md) — related
 - [No intervention effect on perceived autonomy or relatedness; both groups increased perceived autonomy over time](no-intervention-effect-autonomy-relatedness.md) — related
+- [Under formative assessment, autonomy was the strongest motivational predictor of EFL achievement (β = 0.19)](autonomy-strongest-achievement-predictor-under-fa.md) — related
+- [Motivation predicted EFL achievement under formative assessment but not under conventional instruction](motivation-predicts-achievement-only-under-fa.md) — related

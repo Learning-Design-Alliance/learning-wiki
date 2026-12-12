@@ -50,3 +50,4 @@ Repeated measures ANOVA in a quasi-experimental pretest-posttest nonequivalent c
 - [Academic procrastination correlates positively with irrational beliefs at pretest, posttest, and follow-up](procrastination-irrational-belief-correlation.md) — related
 - [Use of AI-empowered educational applications significantly reduces EFL learners' academic procrastination after controlling for pretest scores](ai-apps-procrastination-multivariate-reduction.md) — related
 - [AI-application use significantly reduces procrastination on writing term assignments](ai-apps-writing-procrastination-reduction.md) — related
+- [CBT significantly reduced procrastination among adolescents facing academic problems relative to waitlist control](cbt-reduces-procrastination-adolescents-rct.md) — related

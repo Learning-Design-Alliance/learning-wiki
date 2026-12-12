@@ -47,3 +47,5 @@ Longitudinal Experiment 2 (N = 70) short-term memory measure (Corsi Block forwar
 ## Related Claims
 - [The longitudinal reading advantage of adapted Montessori education emerged only at the end of kindergarten, with no Group × Time interaction on any other skill](montessori-reading-gap-emerges-year3.md) — reports the opposite
 - [Adapted public Montessori education showed no advantage over conventional education on math, executive functions, or social skills in disadvantaged kindergarteners](montessori-public-null-academic-cognitive-social.md) — related
+- [Public Montessori preschool raised end-of-kindergarten reading, executive function, short-term memory, and theory of mind scores in a national RCT (ITT Hedges' g = 0.222 to 0.297)](montessori-itt-kindergarten-impacts.md) — related
+- [No long-term Montessori advantages in arithmetic fluency, short-term memory, working memory, or sharing in 5th grade](montessori-no-longterm-other-outcomes.md) — related

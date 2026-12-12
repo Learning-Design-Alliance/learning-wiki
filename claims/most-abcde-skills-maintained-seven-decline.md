@@ -61,3 +61,4 @@ Wilcoxon signed-rank analyses of 40 separate skills and competences across the t
 - [Knowledge gains from the KOP game were maintained over 4 weeks and matched the control group's performance immediately after its own game play](kop-knowledge-maintenance-4-weeks.md) — related
 - [Knowledge scores relapsed significantly from immediately after the intervention to one-month follow-up in both groups, with a significantly greater reduction in the lecture group.](knowledge-relapse-t2-to-t3-greater-in-lecture-group.md) — related
 - [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — related
+- [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related

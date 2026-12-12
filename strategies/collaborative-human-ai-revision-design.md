@@ -52,6 +52,7 @@ The article proposes a "Collaborative Human-AI Revision Design" that systematica
 - [Teach genAI operations, prompt engineering, failure modes, and supervised overreliance before graded genAI-assisted writing](genai-writing-instruction-before-use-strategy.md)
 - [Use AI tools to support assessment, feedback and monitoring of learner progress](ai-supported-assessment-and-feedback-strategies.md)
 - [Sequence course quests and gamified GamiChallenges through the planning, composition, and revision phases of scientific writing](quest-gamichallenge-writing-sequence.md)
+- [Draft-first hybrid feedback protocol: unassisted initial draft, guided Copilot interaction, then teacher evaluation](draft-first-copilot-feedback-protocol.md)
 
 ## Examples
 -

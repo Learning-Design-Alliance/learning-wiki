@@ -52,3 +52,4 @@ In the randomized controlled study, the m-learning group rated global satisfacti
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Mobile application supplement improves global palpation OSCE scores](mobile-app-improves-palpation-osce-physiotherapy.md) — related
 - [Mobile application supplement improves global ultrasound OSCE scores in physiotherapy students](mobile-app-improves-ultrasound-osce-physiotherapy.md) — related
+- [Intervention-group athletes rated the Perform-UP Tennis app positively on the MARS, were highly satisfied, and mostly would recommend it](perform-up-mars-quality-satisfaction.md) — related

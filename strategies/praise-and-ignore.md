@@ -59,9 +59,11 @@ The strategy rests on operant principles: teacher attention reliably functions a
 6. Monitor your own praise-to-reprimand ratio (self-counting or a coach tallying works) and adjust.
 
 ## Related Strategies
+
 - **Behavior-specific praise** — the reinforcement half of the pairing; the component most often implemented poorly
 - **Planned ignoring (extinction)** — the withholding half; only effective when the maintaining reinforcer is actually removed
 - **Group contingencies (e.g., Good Behavior Game)** — a structured, game-based extension of the same differential reinforcement logic
+- [Immediate verbal praise and reflective guiding questions during games to reinforce character behaviors](in-game-teacher-praise-and-reflective-questions.md)
 
 ## Examples
 - A first-grade teacher ignores a student's calling out but immediately names a nearby student who raised her hand: "Marcus waited with his hand up — that helps me hear everyone." The calling out typically extinguishes within days when the contingency is consistent.

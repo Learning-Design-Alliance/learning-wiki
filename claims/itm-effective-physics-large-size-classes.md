@@ -54,3 +54,4 @@ Quasi-experiment within-subject analysis of studied-group freshmen taking both i
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Flipped classroom combined with a human anatomy web-based learning system produced higher post-quiz anatomy scores than traditional classroom teaching in medical freshmen](flipped-classroom-web-system-higher-anatomy-post-quiz.md) — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — related
+- [Physics learning increased significantly within both the control and experimental groups, but normalized learning gains did not differ significantly between groups](learning-gains-both-groups-no-between-group-difference.md) — related

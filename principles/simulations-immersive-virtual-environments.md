@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 615 claims (397 for, 193 mixed, 25 against) · 398 studies (188 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 67 of 398 report an effect size · 609 claims rest on one study
+> **Evidence** · 616 claims (398 for, 193 mixed, 25 against) · 399 studies (189 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 3 associational), `q1`–`q4` · 67 of 399 report an effect size · 610 claims rest on one study
 
 ## Conditional relationship
 
@@ -613,6 +613,7 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Dental students trained on a tooth extraction model felt significantly more prepared for their first clinical tooth extraction than untrained students](../claims/tem-training-feeling-ready-first-extraction.md) [+W] — attached 2026-12-11 from Aysegul Erten Taysi et al. (2024), which proposed "Students who have not yet seen patients benefit from increased practice with training models before their first clinical tooth extraction"; tests this page's relationship.
 - [Thematic analysis of student free-text comments yields four themes, with the TEM's unrealistic tooth-bone attachment the most reported difficulty](../claims/tem-fidelity-and-four-comment-themes.md) [~W] — attached 2026-12-11 from Aysegul Erten Taysi et al. (2024), which proposed "Students who have not yet seen patients benefit from increased practice with training models before their first clinical tooth extraction"; tests this page's relationship.
 - [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](../claims/gvdc-knowledge-gains-both-groups.md) [+W] — attached 2026-12-11 from Peanchitlertkajorn et al. (2024), which proposed "Use technology-enhanced learning as a flexible alternative or supplement when real-life practice settings are restricted".
+- [VR-based emergency training with automated feedback yielded significantly better 30-day knowledge retention than an equal-duration video seminar](../claims/vr-longterm-retention-advantage-emergency-training.md) [+W] — attached 2026-12-12 from Lindner Marco et al. (2025), which proposed "Use self-moderated VR-based emergency training with automated feedback as a resource-efficient complement to conventional medical education"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

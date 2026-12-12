@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 206 claims (116 show a difference, 58 mixed, 32 no difference) · 167 studies (69 causal, 37 associational, 28 review, 17 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 35 of 167 report an effect size · 197 claims rest on one study
+> **Evidence** · 208 claims (117 show a difference, 58 mixed, 33 no difference) · 169 studies (71 causal, 37 associational, 28 review, 17 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 36 of 169 report an effect size · 199 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -252,6 +252,8 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [No difference between instructional groups on low-element interactivity knowledge for novices (Experiment 1)](../claims/exp1-low-element-knowledge-no-difference.md) [-M] — an instructional effect differs with it
 - [Novices in the isolated-interacting elements condition rated mental load lower across both phases (Experiment 1)](../claims/exp1-reduced-mental-load-novices.md) [+M] — measured as an outcome of the instruction studied
 - [With conceptual material, the isolated-interacting elements condition was superior only at phase 2 for novices (Experiment 3)](../claims/exp3-conceptual-material-phase2-superiority.md) [~M] — an instructional effect differs with it
+- [No long-term Montessori advantages in arithmetic fluency, short-term memory, working memory, or sharing in 5th grade](../claims/montessori-no-longterm-other-outcomes.md) [-M] — measured as an outcome of the instruction studied
+- [Public Montessori preschool raised end-of-kindergarten reading, executive function, short-term memory, and theory of mind scores in a national RCT (ITT Hedges' g = 0.222 to 0.297)](../claims/montessori-itt-kindergarten-impacts.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

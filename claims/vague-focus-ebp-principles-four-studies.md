@@ -50,3 +50,4 @@ The review's own synthesis finding: "Four of the seven analysed studies included
 - [Only 2 of the 20 included studies adopted an online approach to teach EBP, and both concluded that technology to teach research skills can facilitate EBP teaching](online-ebp-teaching-in-infancy-two-studies.md) — related
 - [Interventions covered different steps of the EBP domains: research question, sources of evidence, evidence appraisal, and implementation into practice](ebp-domain-steps-covered-by-interventions.md) — related
 - [Seven of the 20 included studies reported an overall increase across all EBP domains indicating higher EBP competence, and two studies focused on the searching databases skill](seven-studies-overall-ebp-domain-increase.md) — related
+- [Most research studies on EBPs for marginalized K-12 students found positive or beneficial effects for all students in the study](most-studies-positive-ebp-effects-marginalized-students.md) — related

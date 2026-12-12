@@ -49,3 +49,4 @@ Quasi-experimental comparison of enrollment and final scores across academic yea
 - [Medical students taught embryology with a gamification platform added to routine instruction scored significantly higher on the final exam than students taught by routine instruction alone](gamification-final-exam-scores-higher-embryology.md) — related
 - The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance) — related
 - [Task completion rate was higher on gamified platforms than in the non-gamified condition](gamified-higher-task-completion-rate.md) — related
+- [Semester-long gamification significantly improved pass, failure, and first-time pass rates in two business courses, consistently favoring the gamified cohorts](gamification-improves-pass-failure-first-time-pass-rates.md) — related

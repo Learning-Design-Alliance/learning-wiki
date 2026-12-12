@@ -109,3 +109,4 @@ Pretest administration of the researcher-devised 50-item vocabulary test to both
 - [Before the intervention, the treatment and control groups did not differ significantly in collaboration level](pbl-collaboration-pretest-no-difference.md) — related
 - [The control and experimental groups were equivalent in academic achievement at pretest](sags-groups-equivalent-pretest.md) — related
 - [No significant pre-experiment difference in medical terminology test performance between the control and experimental groups](termbot-pretest-no-significant-difference.md) — related
+- [Pre-test vocabulary knowledge did not differ significantly between the meaning-first and form-first groups, with a small pooled effect size of 0.26](pretest-equivalence-small-effect-vocabulary-groups.md) — related

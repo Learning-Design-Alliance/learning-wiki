@@ -69,3 +69,4 @@ The review attributes these longitudinal findings to the named studies, reportin
 - [Mindfulness and stress management skills may produce positive effects on educator sleep, self-regulation, self-compassion, and job satisfaction](mindfulness-positive-effects-educator-wellbeing.md) — related
 - [TSESE, NVI and enthusiastic teaching show no significant direct or longitudinal effects on student interest once baseline interest is controlled](no-direct-effects-on-interest-controlling-baseline.md) — related
 - [Occupational commitment is the strongest positive consequence and turnover intentions the strongest negative consequence of teacher wellbeing](wellbeing-consequences-commitment-turnover.md) — related
+- [Value congruence has a significant positive direct effect on teachers' work engagement, mediated by teacher enthusiasm](value-congruence-work-engagement-enthusiasm.md) — related

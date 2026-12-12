@@ -52,6 +52,7 @@ The article describes a concrete training recipe: gymnastics activities performe
 - [Structured Music and Dance Activities](structured_music_and_dance_activities.md)
 - [Deliver an 8-week music and movement program of twice-weekly 50-minute sessions with tempo-structured phases](eight-week-ras-session-structure-strategy.md)
 - [Explain PE exercises by imitation, using visual instruction, when teaching children with ASD](visual-imitation-instruction-asd-pe.md)
+- [Combine gymnastics movements with games to enrich teaching and attract young children's participation](combine-gymnastics-with-games.md)
 
 ## Examples
 -

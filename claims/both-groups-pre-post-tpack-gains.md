@@ -70,3 +70,4 @@ Paired pre-post t-tests within each group of 30 teachers showed significant impr
 - [Knowledge scores increased significantly from pre- to post-test within each of the three study groups](within-group-knowledge-gains-all-three-groups.md) — related
 - [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related
 - [Both the segmented and traditional teaching groups showed significantly higher post-training operational assessment scores compared to their pre-training scores](both-groups-operational-scores-improved-post-training.md) — related
+- [Both the experimental and control groups showed significant intragroup score gains from pretest to post-test](intragroup-digital-competence-gains-both-groups.md) — related

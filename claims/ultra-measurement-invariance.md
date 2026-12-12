@@ -56,3 +56,4 @@ In phase 3, the authors tested measurement bias in the ULTrA using measurement i
 - [Scalar measurement invariance of the GenAI-RTS holds across gender, first-generation status, and STEM/non-STEM majors](genai-rts-scalar-invariance-demographic-groups.md) — related
 - [No differences in classroom anxiety by gender, ethnicity, or year in school were detected](no-anxiety-differences-demographics.md) — related
 - [AI-generated hint use was equitable across gender and race/ethnicity groups, with most students trying at least one hint](ai-hints-use-equitable-across-groups.md) — related
+- [No significant differences in ChatGPT perceptions were found by gender, race, or first-generation college status](no-demographic-differences-chatgpt-perceptions.md) — related

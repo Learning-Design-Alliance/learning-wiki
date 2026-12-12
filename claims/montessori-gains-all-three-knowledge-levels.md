@@ -47,3 +47,4 @@ MANCOVA of posttest scores from the 62-student quasi-experiment reports printed 
 ## Related Claims
 - [Teaching 4th grade science with activities based on the Montessori approach produced significantly higher whole-test science achievement than conventional teaching, with η² = .707 for the whole test.](montessori-activities-raise-grade-4-science-achievement.md) — a broader claim this one bears on
 - [Before the intervention, the experimental and control groups were not equivalent in science achievement, differing significantly on the whole test and on the application level.](montessori-study-pretest-nonequivalence.md) — related
+- [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related

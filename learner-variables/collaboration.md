@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 232 claims (176 show a difference, 37 mixed, 19 no difference) · 200 studies (77 causal, 31 review, 27 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 200 report an effect size · 230 claims rest on one study
+> **Evidence** · 234 claims (178 show a difference, 37 mixed, 19 no difference) · 202 studies (79 causal, 31 review, 27 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 202 report an effect size · 232 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -288,6 +288,8 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' cooperation ability more than traditional classroom teaching.](../claims/mooc-flipped-cooperation-ability.md) [+M] — measured as an outcome of the instruction studied
 - [Interpersonal-skills scores did not change significantly from pre-test to post-test in one group with no comparison group after BCBL; students' lowest self-reported scores were in sharing information and working with others](../claims/bcbl-interpersonal-skills-no-improvement.md) [-W] — measured as an outcome of the instruction studied
 - [Teamwork challenges were the most frequently reported socio-emotional challenge type in project-based collaborative learning](../claims/pbcl-challenges-teamwork-most-frequent.md) [~M] — measured as an outcome of the instruction studied
+- [Communication and collaboration, content creation, and security improved more in the experimental group, while the control group excelled in information and data management and problem-solving](../claims/area-specific-competence-gains-instagram-vs-control.md) [+M] — measured as an outcome of the instruction studied
+- [Participation in an inquiry-based final robotics project is associated with more positive attitudes toward peer collaboration among first graders](../claims/inquiry-final-project-peer-collaboration-attitudes.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

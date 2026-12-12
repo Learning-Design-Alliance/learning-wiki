@@ -18,7 +18,7 @@ sources:
 # Sociomaterial Agency of Tools
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 35 claims (25 for, 10 mixed) · 28 studies (13 qualitative, 5 causal, 5 theoretical, 2 review, 2 design, 1 quant-synthesis), `q1`–`q3` · 3 of 28 report an effect size · 35 claims rest on one study
+> **Evidence** · 36 claims (26 for, 10 mixed) · 29 studies (13 qualitative, 5 causal, 5 theoretical, 3 review, 2 design, 1 quant-synthesis), `q1`–`q3` · 3 of 29 report an effect size · 36 claims rest on one study
 
 ## Description
 Drawing on new materialist and posthumanist theory (Barad's concept of intra-action, in which matter and meaning co-constitute each other rather than matter being a passive backdrop to human intention), this perspective treats instructional tools and materials as active participants in learning, not neutral vehicles for a lesson's content. Materials carry forward cultural histories and associations — including gendered ones, such as sewing being coded feminine and circuit-building coded masculine — that shape who feels invited to use them and how they think while using them. The practical implication for design is that choosing "neutral" materials is not actually possible; material choices always carry some cultural coding, and thoughtful design can use that fact deliberately (e.g., pairing historically feminine-coded craft materials with rigorous technical content) rather than pretending it away.
@@ -71,6 +71,7 @@ Drawing on new materialist and posthumanist theory (Barad's concept of intra-act
 - [Students perceived that HoloLens increased engagement, but immersion was fragile and contingent on technical reliability and physical comfort](../claims/hololens-engagement-fragile-immersion.md) [~W]
 - [3D printed bone models created opportunities for peer teaching, instructor modeling, and self-discovery during a clinical skills laboratory](../claims/3d-printed-models-classroom-interactivity.md) [+W] — attached 2026-11-17 from Lisk Kristina (2024), which proposed "Affordances and embodied cognition as an account of how physical models support cognitive integration".
 - [All four GenAIbots could function as agents-to-think-with, fostering critical thinking, problem-solving, concept comprehension, personalised learning, and displaying subject-matter knowledge.](../claims/genaibots-function-as-agents-to-think-with.md) [~W] — attached 2026-11-19 from dos Santos (2023), which proposed "Agents-to-think-with: GenAIbots as active participants in a hybrid human-AI cognitive network".
+- [Increased AI support in creative tasks correlates with decreased human creative autonomy](../claims/ai-support-agency-tradeoff-creativity.md) [+W] — attached 2026-12-12 from Urmeneta A et al. (2025), which proposed "Three-mode typology of AI's role in the creative process along a learner-agency gradient".
 
 ## The evidence by question
 - *Does the choice of physical materials for a hands-on task change what learners come to understand and who takes part?* [Material choice shapes conceptual learning and who feels invited to learn](../claims/material-choice-shapes-conceptual-learning-and-participation.md) [+M]

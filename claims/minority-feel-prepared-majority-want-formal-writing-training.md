@@ -49,3 +49,4 @@ Free-response questions coded by the author into positive/negative or yes/mixed/
 - [Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education](icu-nurses-mental-health-training-gap.md) — related
 - [Most European final‐year medical students lack confidence in prescribing skills and feel inadequately prepared and dissatisfied with their undergraduate CPT education](low-confidence-and-dissatisfaction-with-cpt-teaching.md) — related
 - [Final-year students report low confidence in prescription writing and feel underprepared for prescribing](students-underprepared-prescription-writing-confidence.md) — related
+- [More experimental-group than control-group pre-service teachers felt sufficiently prepared to teach and assess writing](hybrid-feedback-greater-perceived-assessment-preparedness.md) — related

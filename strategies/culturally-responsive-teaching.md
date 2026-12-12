@@ -92,6 +92,7 @@ CRT treats students' cultural knowledge as an instructional asset rather than a 
 - [Use culturally inclusive pedagogies, such as incorporating indigenous language and values authentically into HPE lessons](culturally-inclusive-hpe-pedagogy-strategy.md)
 - [Targeted interventions using structured intergroup contact, diverse patient care experiences and education on structural determinants of health to foster critical consciousness](interventions-structured-intergroup-contact-critical-consciousness.md)
 - [Raise teachers' awareness of culturally responsive pedagogy uniquely tailored to Māori students to nurture their mathematics self-concept](culturally-responsive-pedagogy-maori-math-self-concept.md)
+- [Adopt inclusion and equity-oriented frameworks that address the specific needs of marginalized and at-risk student groups](equity-oriented-inclusive-mental-health-framework.md)
 
 ## Examples
 

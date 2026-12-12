@@ -50,3 +50,4 @@ Wilcoxon signed-rank tests within the ETE experimental group found no significan
 - [Experimental science teachers showed significantly greater self-efficacy gains than control science teachers across all test comparisons](trails-science-experimental-vs-control-self-efficacy-differences.md) — related
 - [Science teachers' self-efficacy increased significantly from pretest to delayed posttest after TRAILS professional development and lesson implementation](trails-science-teacher-self-efficacy-pretest-delayed-posttest-increase.md) — related
 - [Experimental and control groups differed significantly in self-efficacy score changes from pretest to posttest and pretest to delayed posttest](trails-experimental-vs-control-all-teachers-rank-sum.md) — related
+- [PhET simulator-based laboratory practices did not significantly change first-year engineering students' self-efficacy (MSLQ)](phet-simulators-no-significant-self-efficacy-change.md) — related

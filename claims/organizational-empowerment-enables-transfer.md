@@ -63,3 +63,4 @@ Qualitative descriptive interview study of 32 participants (15 neurosurgical spe
 - [Managers describe a mutual responsibility between managers and nurses for continued learning](mutual-responsibility-continued-learning-managers-nurses.md) — related
 - [Recruiting surgeons was the main political challenge in establishing multidisciplinary team training](surgeon-recruitment-political-barrier.md) — related
 - [The participatory development process yielded a nursing role profile structured into four competence areas focused on direct resident care](pepa-role-profile-four-competence-areas.md) — related
+- [Interviews attributed successful skills transfer to scaffolds (mentorship, collaborative problem-solving environment, autonomy, guided checklists) and failed transfer to constraints (unfamiliarity with game rules, limited time, lack of practice, established cognitive patterns)](csg-transfer-scaffolds-constraints-interviews.md) — related

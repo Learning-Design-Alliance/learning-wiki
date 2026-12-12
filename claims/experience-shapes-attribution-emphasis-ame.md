@@ -48,3 +48,4 @@ Qualitative case study comparing four participant groups (IMT, IET, PMT, EPT) vi
 ## Related Claims
 - [Teachers' attributions for students' mathematics success and struggle fall into four categories, with personal attributions most frequently cited and educational attributions least](ame-four-attribution-categories-personal-most-frequent.md) — related
 - [Innate ability was the most prominent genetic-attribution code, mentioned by all participant groups](innate-ability-prominent-genetic-code.md) — a narrower finding that bears on this claim
+- [Pre-service teachers in both groups named linguistic knowledge as their main area for improvement, with group-specific subskills emphasized](linguistic-knowledge-main-improvement-area-both-groups.md) — related

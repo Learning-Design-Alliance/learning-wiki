@@ -53,3 +53,4 @@ Authors' summary finding from the qualitative case study: although attention mom
 - [NGI functioned as a mechanism for emotional coordination, restoring individual members' affective states through shared laughter](ngi-emotional-coordination-shared-affect.md) — related
 - [Episodes of off-task play with maker materials caused temporal fragmentation of groups' joint attention on the learning challenge](temporal-fragmentation-joint-attention-makerspace.md) — reports the opposite
 - [Teachers' attention easily diverts to English learners' grammar, vocabulary, and pronunciation even when unrelated to the day's learning goal](teacher-attention-diverted-el-grammar.md) — related
+- [Gameplay distraction and class time constraints were reported as challenges to acquiring 4 Cs knowledge in CSG](gameplay-distraction-time-constraints-knowledge.md) — related

@@ -50,3 +50,4 @@ Student-reported failure analysis from the Fall 2025 course experiment. The arti
 - [LLM-generated lessons produced inauthentic references even when combined with RAG over verified academic papers](rag-does-not-ensure-citation-authenticity.md) — related
 - [AI output errors are frequent: 44.5% fabricated references in drafted research proposals and 5–13% unsafe chatbot medical answers](ai-output-error-rates-fabricated-unsafe.md) — related
 - [Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation](genai-hallucination-convincing-incorrect-explanations.md) — related
+- [AI-generated misinformation adds a fact-checking layer to science communication, with teachers acting as misinformation detectors who help students verify answers](ai-misinformation-detector-teachers.md) — related

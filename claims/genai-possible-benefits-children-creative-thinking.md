@@ -58,3 +58,4 @@ The review's narrative synthesis of 22 primary empirical studies, summarized des
 - [Self-assessed creative performance correlates moderately with divergent thinking, but self-assessed idea creativity does not](performance-self-assessment-tracks-dt-idea-self-assessment-does-not.md) — related
 - [ChatGPT use boosts university students' self-efficacy for task resolution, but self-efficacy barely tracks actual performance](chatgpt-boosts-self-efficacy-not-performance.md) — related
 - [Individual engagement with an educational robot yielded greater divergent-thinking gains than pair work](individual-robot-engagement-beats-pairs-divergent-thinking.md) — related
+- [Generic-domain AI tasks broaden divergent thinking while domain-specific tasks scaffold expertise but constrain creative exploration](domain-genericity-divergent-thinking-scaffolding.md) — related

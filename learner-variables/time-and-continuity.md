@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 295 claims (187 show a difference, 73 mixed, 35 no difference) · 247 studies (107 causal, 63 associational, 26 review, 20 quant-synthesis, 15 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 46 of 247 report an effect size · 290 claims rest on one study
+> **Evidence** · 297 claims (188 show a difference, 73 mixed, 36 no difference) · 249 studies (108 causal, 63 associational, 27 review, 20 quant-synthesis, 15 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 46 of 249 report an effect size · 292 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -385,6 +385,8 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [Dosage predicted growth in WIAT-III Word Reading, intervention regular word reading, and SfV in the SfV condition only](../claims/dosage-predicts-growth-word-reading-sfv.md) [+M] — learners who differ on it differ in outcomes
 - [CAP Head Start attendance showed essentially no significant high school outcomes, with only marginally better attendance](../claims/tulsa-head-start-high-school-null-outcomes.md) [~M] — measured as an outcome of the instruction studied
 - [In the SE-Coach evaluation, the experimental group's average time on task significantly exceeded the control group's, and time on task showed no significant correlation with post-test scores](../claims/se-coach-time-on-task-difference.md) [+M] — measured as an outcome of the instruction studied
+- [A Safe Delivery mHealth application supports continuous learning about childbirth complications without interrupting health services](../claims/safe-delivery-mhealth-app-continuous-learning-rwanda.md) [+M] — measured as an outcome of the instruction studied
+- [Gamification did not significantly reduce non-attendance; the hypothesis that it lowers non-attendance in final assessments was rejected](../claims/gamification-no-effect-non-attendance.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

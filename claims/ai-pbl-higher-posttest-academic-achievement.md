@@ -78,3 +78,4 @@ Simple main effects follow-up from the same ANCOVA study reported in the Results
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [Mean student test scores rose from pretest 62.46 to posttest 81.21 after using the PBL-based civic education material](pbl-civic-pretest-posttest-gain.md) — related
+- [AI-supported PBL students scored significantly higher on academic achievement than traditional PBL students](ai-supported-pbl-achievement-effect.md) — related

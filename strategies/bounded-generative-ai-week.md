@@ -41,6 +41,7 @@ Rather than banning generative AI tools, the course designates one week in which
 ## Related Strategies
 
 - [Balance GenAI integration by permitting documented use while steering students toward deliberate engagement in user research and feedback analysis](balanced-genai-integration-hci-courses.md)
+- [Implement guided-use AI policies that specify when and how AI may be used, with documented assistance and reflection](guided-use-ai-policy-disclosure.md)
 
 ## Examples
 -

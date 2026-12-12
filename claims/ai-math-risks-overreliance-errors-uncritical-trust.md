@@ -247,3 +247,5 @@ Review synthesis on uncritical trust in AI outputs. The authors conclude that "u
 - [In a simulated interaction, the NuPaD skill file's structural constraints override a GenAI's default tendency toward immediate, superficial answers](nupad-skill-file-overrides-answer-tendency.md) — related
 - [Humans have a tendency to accept AI explanations with a less critical view](humans-accept-explanations-less-critically.md) — a narrower finding that bears on this claim
 - [Students accept GenAI output uncritically, producing work with false information and made-up sources](students-accept-genai-output-uncritically.md) — a narrower finding that bears on this claim
+- [Outsourcing too much thinking to AI risks bypassing the cognitive processes by which deep learning and scientific reasoning develop](ai-overreliance-bypasses-deep-learning.md) — related
+- [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related

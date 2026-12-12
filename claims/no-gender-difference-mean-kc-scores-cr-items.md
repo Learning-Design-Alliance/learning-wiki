@@ -52,3 +52,4 @@ Mean raw-score analysis of ACORNS constructed-response responses from undergradu
 - [Females used fewer types of naïve ideas than males, but only for one item strand (MSLG), with a moderate effect size](ni-score-female-advantage-mslg-only.md) — related
 - [On oral explanation tasks, males used more KCs for animal-taxa items (d = −0.40), and females had significantly more difficulty with the Opossum trait-loss item (d = 0.67)](oral-explanation-gender-dif-opossum.md) — related
 - [Response verbosity was equivalent between genders on average, but males' explanations were significantly shorter for particular items such as trait loss in Penguins](response-verbosity-gender-item-specific.md) — related
+- [Female pupils reported higher Preservation and male pupils higher Utilization of nature](gender-preservation-utilization-gewaessercampus.md) — related

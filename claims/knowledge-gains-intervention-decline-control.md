@@ -48,3 +48,4 @@ Within-group paired-samples t-tests in the cluster-randomized trial. Table 2 rep
 - Measured climate science knowledge significantly decreased pre- to post-intervention in all three groups, including controls — reports the opposite
 - [Writing achievement decreased significantly in the control group but did not change significantly in the Facebook experimental group over the 14-week course](facebook-writing-achievement-control-decreased-experimental-unchanged.md) — related
 - [Puzzle-based reinforcement is associated with higher post-test knowledge scores than no reinforcement in first-year nursing students](puzzle-reinforcement-higher-knowledge-nursing.md) — a broader claim this one bears on
+- [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ communication skill scores over eight weeks, while control-group scores changed minimally and non-significantly](gibbs-narrative-writing-communication-increase.md) — related

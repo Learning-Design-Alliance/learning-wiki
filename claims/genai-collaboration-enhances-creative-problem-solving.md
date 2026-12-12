@@ -56,3 +56,4 @@ Quasi-experimental comparison of two intact course groups taught by the same ins
 - [GAI-assisted DST creation produced significantly better team creativity performance than traditional methods, particularly in novelty and user experience](gai-assisted-dst-improves-team-creativity.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — a broader claim this one bears on
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
+- [Among pre-service teachers using generative AI, creative thinking is significantly positively associated with problem-solving ability](gai-creative-thinking-predicts-problem-solving.md) — related

@@ -50,6 +50,7 @@ The article recommends using large language models to enhance language skills, p
 - [On resubmission, never take rejection personally, use reviewer feedback to improve, make the proposal clearer and shorter, strengthen the science case, and spread referee risk across applications](resubmission-improvement-strategy.md)
 - [Verify LLM outputs against primary sources, cross-check models against each other, prompt for reasoning, and start a new chat when errors persist](llm-research-verification-practices-strategy.md)
 - [ChatGPT proofread-and-edit writing routine with explained suggestions and before-and-after snapshots](chatgpt-proofread-edit-explain-writing-procedure.md)
+- [Treat AI output as raw material that students edit, critique, and build on as a learning exercise](editing-ai-output-learning-exercise.md)
 
 ## Examples
 -

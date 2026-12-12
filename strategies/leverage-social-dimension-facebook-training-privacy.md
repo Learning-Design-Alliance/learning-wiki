@@ -52,6 +52,7 @@ The article recommends incorporating Facebook into university learning resources
 
 - [Institutions should gently promote pre-registration hall and departmental Facebook groups while avoiding aggressive marketing, teaching or pastoral interventions in students' social space.](gentle-promotion-preregistration-facebook-groups.md)
 - [Use social media affordances to scaffold problem finding and solution generation in problem-centered learning](social-media-affordances-scaffold-problem-solving.md)
+- [Use closed Facebook groups as a low-cost, accessible venue for vlog-based peer feedback where an LMS is unaffordable](facebook-groups-low-cost-peer-feedback-speaking.md)
 
 ## Examples
 -

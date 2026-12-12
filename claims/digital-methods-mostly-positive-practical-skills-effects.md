@@ -57,3 +57,4 @@ The review's narrative synthesis across its 292 included studies. It reports tha
 - [Performance differences among formats hold in most courses but not orthodontics](format-performance-differs-by-course.md) — a narrower finding that bears on this claim
 - [Health science staff and students consistently express a desire for blended teaching of practical clinical skills in the post-pandemic era](staff-students-desire-blended-clinical-skills-teaching.md) — related
 - [Professional reasoning and procedural knowledge were the clinical skill components most integrated into digital learning in OT education](clinical-skills-procedural-knowledge-professional-reasoning-integrated.md) — a narrower finding that bears on this claim
+- [VR, AR, and ALT implementations consistently improve English vocabulary acquisition in ESL education](vr-ar-alt-improve-esl-vocabulary-acquisition.md) — related

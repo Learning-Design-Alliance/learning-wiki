@@ -46,3 +46,4 @@ One-semester quasi-experiment in which the only change from control terms was re
 
 ## Related Claims
 - [Implementing the full high-structure format with reading-based preparation (experiment 2) produced no change in exam performance or DFW rates relative to lecturing](exp2-full-high-structure-no-change.md) — related
+- [Reported impacts of specifications grading on DFW rates are mixed across implementations](specs-grading-dfw-impacts-mixed.md) — a broader claim this one bears on

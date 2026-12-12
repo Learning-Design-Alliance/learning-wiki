@@ -53,6 +53,7 @@ The article recommends that, because peer relationships carry the indirect path 
 - [Create inclusive, supportive, process-oriented sports environments that prioritize participation experience over competition for adolescents with high BMI](inclusive-supportive-sports-environments-high-bmi.md)
 - [Integrate physical activity into daily school curricula to support students' health and academic development](integrate-pa-school-curricula-strategy.md)
 - [Build supportive classroom and home environments and use constructive feedback to strengthen self-efficacy and engagement](supportive-environment-feedback-self-efficacy-strategy.md)
+- [Add social-inclusion and peer-emotional-support dynamics to gamified physical education](add-emotional-support-dynamics-gamification.md)
 
 ## Examples
 -

@@ -71,3 +71,4 @@ Same post-survey open-ended responses: "six students expressed reluctance or occ
 - [Trainees report high satisfaction with simulation-based training and willingness to continue using simulators](trainees-satisfied-sbt-lapsim.md) — related
 - [Medical students report willingness to adopt ALERT STUDENT as a reference study tool](alert-student-adoption-willingness.md) — related
 - [All participants intended to continue integrating AI into teaching and to recommend the institute, and 70% had already begun implementing AI-enhanced tools or assignments](ubridge-implementation-intentions.md) — related
+- [Pre-service teachers' perceptions of GAI in instructional training are dual-edged: two-thirds intend to continue use while one-third is reluctant](gai-interviews-dual-edged-perceptions.md) — related

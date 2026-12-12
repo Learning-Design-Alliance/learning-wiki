@@ -85,3 +85,4 @@ The same workshop position paper, which runs no study and has no review method, 
 - [Chatbot users transition from a 'Chatbot as Machine' mental model to 'Chatbot as Human' after initial prompts](chatbot-mental-model-shift-machine-to-human.md) — related
 - [Inquiry-based learning has the potential to develop critical thinking, especially when supported by discussion, open-ended questioning and metacognitive reflection (attributed to cited research)](ibl-discussion-questioning-reflection-critical-thinking.md) — related
 - [AI diagnostic tool outperformed physicians without improving their clinical reasoning](ai-diagnostic-tool-outperformed-physicians-no-reasoning-gain.md) — a narrower finding that bears on this claim
+- [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related

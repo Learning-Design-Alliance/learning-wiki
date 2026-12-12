@@ -104,3 +104,4 @@ The editorial reports that Scarborough, Sabatini, Shore, Cutting, Pugh, and Katz
 - [Math outcomes did not differ significantly between Tools and control classes, though Tools classes tended to be better](tools-rct-math-null-result.md) — related
 - [Instructional program (explicit instruction, guide, or both) had no direct effect on socio-scientific content learning in either topic](no-direct-instructional-effect-content-learning.md) — possibly the same claim (merge candidate)
 - [Significant Time x Intervention Condition interaction for all 10 outcome measures in both conditions](time-condition-interaction-all-ten-outcomes.md) — reports the opposite
+- [Financial interest increased only temporarily and group-independently: no significant interaction or group effect, a significant time effect, and a return to initial levels at follow-up](financial-interest-group-independent-temporary-increase.md) — related

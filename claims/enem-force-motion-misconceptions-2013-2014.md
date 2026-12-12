@@ -91,3 +91,4 @@ Distractor analysis of ENEM 2014 question 82 (satellite/circular motion), with d
 - [ENEM 2012_Q60 shows completers still confuse position with velocity and struggle to represent motion graphically](enem-position-velocity-confusion-2012-q60.md) — related
 - [On ENEM 2009_Q27, most completers chose a distractor reflecting the misconception that gravity requires an atmosphere, and the item showed slightly negative discrimination](enem-gravity-atmosphere-misconception-2009-q27.md) — related
 - [The conception that friction always opposes movement persists among secondary completers and even among beginning university physics students](friction-always-opposes-motion-persistence.md) — related
+- [Confusion between force and velocity and associating acceleration only with increasing speed are recurring student difficulties across educational levels](cl-n2l-force-velocity-misconception-persistence.md) — a broader claim this one bears on

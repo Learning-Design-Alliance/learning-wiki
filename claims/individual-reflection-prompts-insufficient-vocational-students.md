@@ -59,3 +59,4 @@ Post-hoc comparisons in the four-condition quasi-experiment (N = 144) showed no 
 - [Deconstructing theory into smaller concepts alone is insufficient for deep theoretical understanding](deconstructing-theory-alone-insufficient.md) — related
 - [Meta-analysis finds collaboration, computer use, and learning environments/tools/scaffolds each have significantly positive effects on knowledge acquisition in CSCL](chen-2018-meta-analysis-cscl-positive-effects.md) — related
 - [Short joint mapping workshops plus one-on-one counselling supported lecturers, while mapping alone frequently led to incomplete tasks](workshops-plus-one-on-one-mapping-support.md) — related
+- [Combining strategic game mechanics with direct reflection prompts significantly increases upper secondary students' utility value for a financial literacy game over time](utility-value-interaction-strategic-mechanics-direct-prompts.md) — related

@@ -47,3 +47,4 @@ Chi-square goodness-of-fit tests over 8 semesters of PHYS 104 grades (186 procto
 ## Related Claims
 - [Proctored exam scores are normally distributed while proctored-plus-out-of-class scores are not, indicating bias from out-of-class assignments](proctored-scores-normal-out-of-class-not.md) — related
 - [Out-of-class assignments shift specific grade proportions upward: the A proportion rises from 16.9% to 24.2% while the D proportion falls from 15.5% to 7.5%](grade-proportion-shifts-a-and-d.md) — a narrower finding that bears on this claim
+- [Final letter grade distributions shift toward more A and B grades in the majority of published specifications grading implementations](specs-grading-grade-distribution-shift.md) — related

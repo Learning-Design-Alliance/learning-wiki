@@ -49,6 +49,7 @@ In the Recommendation section the authors suggest that "the use of learning mode
 - [Exercise caution when selecting a single teaching method; consider disciplinary characteristics and student demographics, and weigh combined approaches](caution-single-method-selection-neurology.md)
 - [Combine CBL and PBL approaches in clinical teaching settings to target both theory and practical outcomes](combine-cbl-pbl-clinical-teaching.md)
 - [Adopt an eclectic approach combining diverse vocabulary instruction types in early foreign language teaching](eclectic-approach-preschool-vocabulary-teaching.md)
+- [Vary the initial problem type across design-based, inquiry-based, or combined approaches to decentralize the reliance on engineering and design in iSTEM projects](vary-problem-type-decentralize-engineering-istem.md)
 
 ## Examples
 -

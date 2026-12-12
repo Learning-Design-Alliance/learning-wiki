@@ -122,3 +122,4 @@ Reliability analysis of essay scoring by three high school physics teachers of 1
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related
 - [Biology faculty produced experimental designs in UED that the study's scoring algorithms rated as perfect, validating the scoring interpretation](faculty-designs-validate-ued-scoring.md) — related
 - [Implementation of the three levels of inquiry was rated very good with high inter-observer reliability](three-levels-inquiry-implementation-very-good-reliability.md) — related
+- [The problem-solving level analysis framework's indicators were rated appropriate by experts (means above 2.7) with an inter-rater consistency coefficient of 0.882](framework-indicators-expert-rated-and-interrater-consistent.md) — related

@@ -48,3 +48,4 @@ Results section of the comparative qualitative interview study (control group n=
 - [Interacting with an eco-feedback LLM interface surfaces gaps in students' understanding of digital sustainability and supports learning about the environmental impact of everyday LLM use](eco-feedback-interface-supports-sustainability-learning.md) — related
 - [Cost reduction competencies focus on operational efficiency, resource optimization, and economic evaluation of digital health solutions](cost-reduction-digital-health-competencies.md) — related
 - [A two-week footprinting unit in a college energy course left every student able to independently complete process-based carbon footprint calculations, and students reported changed perspectives on energy use](footprinting-unit-independent-calculations.md) — related
+- [Web-group students engaged in rational, policy-level and pluralistic deliberation about environmental issues](web-group-rational-policy-deliberation.md) — related

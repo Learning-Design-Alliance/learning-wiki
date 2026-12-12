@@ -77,3 +77,4 @@ Cluster randomized efficacy study (STeLLA-II) with 77 schools, 137 teachers, and
 - [STeLLA VbPD significantly improved teachers' science content knowledge, pedagogical content knowledge, and teaching practice relative to a content deepening comparison](stella-vbpd-improves-teacher-outcomes.md) — related
 - [Preliminary RESPeCT scale-up results show significant teacher and student learning gains when STeLLA VbPD is led by teacher leaders in an urban district](respect-scale-up-preliminary-gains.md) — a narrower finding that bears on this claim
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](effective-pd-seven-features.md) — a broader claim this one bears on
+- [PD combining content and pedagogy is associated with a higher student achievement effect size than pedagogy-only PD.](content-and-pedagogy-pd-higher-effect-than-pedagogy-only.md) — a broader claim this one bears on

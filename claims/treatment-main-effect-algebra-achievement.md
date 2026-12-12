@@ -49,3 +49,5 @@ Quasi-experimental pretest-posttest non-equivalent control group study of 388 se
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - [Treatment and gender did not interact significantly in their effects on algebra achievement](no-treatment-gender-interaction-algebra.md) — related
 - The utilization of educational technology techniques and innovations has a high effect size on academic achievement (η² = 0.916, D = 6.60) — related
+- [AI-supported PBL produced a large multivariate effect on the combined outcomes of engagement, motivation, and achievement compared with traditional PBL](ai-supported-pbl-multivariate-effect.md) — related
+- [Online active learning techniques produced a statistically significant main effect on cognitive achievement in an online physical education methods e-course](online-active-learning-cognitive-achievement-effect.md) — a narrower finding that bears on this claim

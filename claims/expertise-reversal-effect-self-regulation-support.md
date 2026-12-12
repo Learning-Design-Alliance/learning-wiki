@@ -59,3 +59,4 @@ The review cites established research on the expertise-reversal effect: "student
 - [Low variability materials enhanced learning regardless of guidance; expertise reversal found for variability in Experiment 2](variability-effect-expertise-reversal-two-experiments.md) — related
 - [Feedback benefits are stronger for children with low prior knowledge, resembling an expertise-reversal effect](feedback-stronger-for-low-prior-knowledge-children.md) — related
 - [Instructional procedures effective for novices become less effective, and may reverse, as expertise increases (expertise reversal effect)](expertise-reversal-element-status-change.md) — related
+- [Prior knowledge moderates how regulation agency and scaffolding affect comprehension, replicating an expertise reversal pattern](prior-knowledge-moderates-scaffolding-comprehension.md) — a narrower finding that bears on this claim

@@ -60,3 +60,5 @@ The paper reports, citing Gerlich (2025), Lee et al. (2025), and Kosmyna et al. 
 - [The article argues that fading scaffolding and non-expert constraints mitigate the risk that AI assistance erodes critical thinking](scaffolding-fade-mitigates-ai-dependence-risk.md) — related
 - [High dependence on AI correlates with lower critical-thinking performance, mediated by cognitive offloading, and AI tools that minimize cognitive struggle risk weakening critical thinking](ai-cognitive-offloading-lower-critical-thinking.md) — related
 - [Naive use of LLM assistants in educational game design risks opaque automation that diminishes instructor agency and increases educators' verification workload](opaque-llm-automation-diminishes-instructor-agency.md) — a narrower finding that bears on this claim
+- [Increased AI support in creative tasks correlates with decreased human creative autonomy](ai-support-agency-tradeoff-creativity.md) — related
+- [Students reported using AI for proofreading, assignment structuring, and literature summarization, freeing cognitive bandwidth for higher tasks](ai-use-frees-cognitive-bandwidth.md) — related

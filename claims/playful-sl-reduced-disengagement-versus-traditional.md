@@ -70,3 +70,4 @@ Intra-subject rmANOVA results reported in the Results section: "changes in all v
 - [The autonomy-supportive intervention program increased students' classroom engagement and decreased their disengagement over the semester](asip-improved-engagement-disengagement.md) — related
 - [A 12-session game-based learning program improves secondary students' engagement, including reducing disengagement, in socially deprived communities](gbl-improves-engagement-znts.md) — related
 - [Engagement decreased significantly in the control group over the academic term during emergency remote teaching](engagement-decreased-control-group-ert-term.md) — related
+- [Game-based PE reduced deviant behavior and raised appropriate engagement versus conventional teaching](gbl-pe-deviant-behavior-and-engagement.md) — related

@@ -50,3 +50,8 @@ PEM analysis of MIS and FFMQ subscales for seven participants in the single-case
 - [A six-week MFP programme improved free-throw performance during training in national-level basketball players compared with a waitlist group](mfp-improves-free-throw-performance-basketball.md) — related
 - [MFP improved sport-specific mindfulness skills (awareness, acceptance, refocusing) relative to waitlist, with gains retained six weeks post-intervention](mfp-improves-mis-mindfulness-skills-basketball.md) — related
 - [A 7-week MAIC mindfulness training program raises mindfulness (FFMQ) in male college basketball athletes, with significant between-group, within-group, and time-by-group interaction effects](mindfulness-training-raises-ffmq-mindfulness-college-basketball.md) — related
+- [An 8-week blended app-based intervention increased awareness of internal states in competitive tennis players relative to a control group](perform-up-increased-awareness.md) — related
+- [An 8-week blended app-based intervention improved refocusing of attention in competitive tennis players relative to a control group](perform-up-increased-refocusing.md) — related
+- [An 8-week blended app-based intervention increased self-confidence in competitive tennis players relative to a control group](perform-up-increased-self-confidence.md) — related
+- [The blended app intervention produced no significant change in non-judgmental attitude, which remained stable in both groups](perform-up-no-change-nonjudgmental.md) — related
+- [An 8-week blended app-based intervention reduced cognitive anxiety in competitive tennis players relative to a control group](perform-up-reduced-cognitive-anxiety.md) — related

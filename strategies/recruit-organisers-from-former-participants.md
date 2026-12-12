@@ -45,6 +45,7 @@ CzAO sustains its organising team by recruiting graduates of the competition its
 - [Recruit volunteer trainers with dedicated ring-fenced time and embed micro-teaching in daily care routines](volunteer-trainers-ringfenced-time-microteaching.md)
 - [Refine competition-based tournaments by adding group-stage matches, spaced post-event quizzes, student question-writing and collaborative formats](pharmacotrophy-design-refinements-strategy.md)
 - [Use competition between colleagues, more than between organisations, to motivate skills practice](colleague-competition-motivate-skills-practice.md)
+- [Organise sandbox gaming as an esports event with structured, measurable team competition](organising-sandbox-gaming-as-esports.md)
 
 ## Examples
 -

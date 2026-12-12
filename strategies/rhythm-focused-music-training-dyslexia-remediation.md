@@ -54,6 +54,7 @@ A specific implementable program: twice-weekly one-hour group sessions of 5–6 
 ## Related Strategies
 
 - [Use beat synchronization assessment and early music and rhythm training as early indicators and supports of reading readiness](beat-synchronization-early-reading-indicator-strategy.md)
+- [Deliver rhythm-based serious-game training as home-based 25-minute tablet sessions five times a week for eight weeks](mila-learn-home-training-dosage-strategy.md)
 
 ## Examples
 -

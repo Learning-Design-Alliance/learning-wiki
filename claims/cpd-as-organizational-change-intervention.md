@@ -49,3 +49,4 @@ Authors' interpretation in the discussion section of the scoping review. The aut
 - Most CPD evaluations focus on lower-level outcomes (knowledge and competence) with few studies examining patient and population health outcomes — related
 - [Teacher activities in CHSRI small schools' professional communities were primarily oriented toward supportive rather than developmental practices](chrsi-teachers-oriented-toward-supportive-practices.md) — related
 - [Sustained interventions with regular reinforcement show more substantial improvements than short-term CPD programs](sustained-cpd-reinforcement-superior-outcomes.md) — related
+- [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — related

@@ -57,3 +57,4 @@ Bootstrap analysis of the 2,661-student survey showed "the sequential pathway of
 - [Social anxiety is positively associated with social media addiction among college students](social-anxiety-social-media-addiction-link.md) — related
 - [SOBOSM is negatively associated with educational achievement, directly and via heightened social media use and addiction](sobosm-negative-association-grades.md) — related
 - [Social anxiety is negatively related to academic engagement](social-anxiety-reduces-academic-engagement.md) — related
+- [Online social achievement goals relate to college students' social media interference, with demonstration-approach goals directly linked to severe interference and social development goals buffering against mild interference](online-social-goals-social-media-interference.md) — related

@@ -54,3 +54,4 @@ Structural equation modeling of self-report data from 632 Chinese university EFL
 - [Positive academic emotions strongly predict agentic engagement](pae-predict-agentic-engagement.md) — related
 - [All three perceived teaching styles correlate positively with agentic engagement, except controlling shows no significant correlation with mastery-approach goals](teaching-style-bivariate-correlations-agentic-engagement.md) — a broader claim this one bears on
 - [Mastery-approach goals are most strongly associated with well-being outcomes](map-goals-wellbeing-outcomes-strongest-pisa2018.md) — related
+- [Perceived peer acceptance in Co-Curricular Activities predicts gains in academic and non-academic outcomes primarily through mastery-approach goals among Singapore primary students](cca-peer-acceptance-mastery-goals-outcomes-singapore.md) — related

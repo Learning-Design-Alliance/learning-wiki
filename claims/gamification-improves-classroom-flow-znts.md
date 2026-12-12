@@ -48,3 +48,4 @@ MANCOVA on differential scores (post-test/pre-test) with pre-test scores as cova
 - [Gamified group improved significantly from pre to post on all variables with medium-to-large effects, while the control group showed no significant changes](gamification-within-group-flow-gains-control-unchanged.md) — related
 - [Gamification improved academic achievement in the Spanish language more than directive teaching, with a large effect size](gamification-improves-spanish-academic-achievement-znts.md) — related
 - [No sex differences in the effect of the gamification program on class flow or academic gains](no-sex-differences-gamification-flow-achievement.md) — related
+- [Students in the gamified physics class cooperated with each other and competed more than control-group students](gamified-group-cooperated-and-competed-more.md) — related

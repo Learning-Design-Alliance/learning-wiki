@@ -77,6 +77,7 @@ The framework applies participatory design principles to educational change: sol
 - [Engage community stakeholders as equal partners to design, pilot, and deliver bias training](community-stakeholder-co-design-bias-training-strategy.md)
 - [Iterative teacher–researcher focus-group co-design of progress-monitoring tools](iterative-teacher-researcher-focus-group-co-design.md)
 - [Use an R&D methodology to incorporate internet-sourced perspectives into an innovative educational program for teacher learning](internet-sourced-perspectives-r-and-d-program-development.md)
+- [Co-design participatory mental health interventions with students, such as peer mentoring, student-led platforms, and literacy campaigns](participatory-co-created-mental-health-interventions.md)
 
 ## Examples
 - A school district convened a team of students, district administrators, teachers, community organizations, and the Center for Inclusive Innovation to address an equity-related problem; students led professional development on racialized experiences that educators rated as highly impactful.

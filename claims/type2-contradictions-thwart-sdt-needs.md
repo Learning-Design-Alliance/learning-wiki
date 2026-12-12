@@ -54,3 +54,4 @@ CHAT contradiction analysis mapping interview-identified barriers onto activity 
 - [Experienced effort-by-need frustration is neither a necessary requirement nor a typical concomitant of high-quality learning](need-frustration-not-necessary-for-learning.md) — related
 - [A key divergence: SDT theorizes need thwarting as an active, independent dimension predicting unique negative outcomes, while HET focuses on positive teaching dimensions](need-thwarting-divergence-het-sdt.md) — related
 - [Residents experience EPAs as compliance-driven documentation that thwarts autonomy](epas-experienced-as-compliance-documentation.md) — related
+- [Cross-domain identity-role conflict operates through three primary sources: neoliberal instrumentalism, utilitarian evaluation systems, and digital transformation](three-sources-of-identity-role-cross-domain-conflict.md) — related

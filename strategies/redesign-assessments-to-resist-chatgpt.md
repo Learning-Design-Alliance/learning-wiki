@@ -63,6 +63,7 @@ The article recommends that university staff design assessments that are harder 
 - [Students should learn to solve problems both with and without AI tools, and carefully benchmark AI solutions against their own understanding](student-ai-benchmarking-and-dual-skill-strategy.md)
 - [Use students' comparison of explanations from different AI models as an activity to build critical evaluation of AI-generated content](compare-llm-explanations-critical-thinking.md)
 - [Pair GAI-allowed and GAI-discouraged assignment portions with no-electronics proctored exams to incentivize independent mastery](hybrid-gai-assignments-with-no-electronics-exams.md)
+- [Three-step assessment redesign: stress-test for AI collusion, map key parameters, then build multidimensional tasks that encourage AI collaboration](three-step-ai-assessment-redesign.md)
 
 ## Examples
 -

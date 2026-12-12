@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 113 claims (70 for, 39 mixed, 4 against) · 89 studies (48 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 17 of 89 report an effect size · 105 claims rest on one study
+> **Evidence** · 114 claims (71 for, 39 mixed, 4 against) · 90 studies (49 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 18 of 90 report an effect size · 106 claims rest on one study
 
 ## Conditional relationship
 
@@ -194,6 +194,7 @@ Claims read against the model on 2026-10-19 that do not change it. Each says why
 - [The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course](../claims/4c-model-higher-critical-thinking-philosophy-of-science.md) [+W] — attached 2026-12-06 from Supena et al. (2021), which proposed "Use collaborative-constructivist learning models to develop students' critical thinking rather than lecture-dominated teaching"; tests this page's relationship.
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](../claims/4c-critical-thinking-aspect-pattern.md) [+W] — attached 2026-12-06 from Supena et al. (2021), which proposed "Use collaborative-constructivist learning models to develop students' critical thinking rather than lecture-dominated teaching"; tests this page's relationship.
 - [Blackboard Collaborate breakout groups produced higher cognitive achievement of physical education teaching styles than online lectures alone](../claims/blackboard-breakout-groups-superior-cognitive-achievement.md) [+W] — attached 2026-12-11 from Rakha AH (2023), which proposed "Integrate active learning strategies such as collaborative learning into online lecturing rather than relying on webinars alone"; tests this page's relationship.
+- [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](../claims/brainstorming-outperforms-conventional-geometry-posttest.md) [+W] — attached 2026-12-12 from Danlami KB et al. (2025), which proposed "Integrate brainstorming into mathematics classrooms"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -49,3 +49,4 @@ Narrative synthesis of Bai and Guo (2021), which examined low, average, and high
 - [In 26 countries growth mindsets benefited higher-SES students more, while in 7 countries they benefited lower-SES students more](ses-moderation-direction-split-26-7.md) — related
 - [Growth mindset is positively associated with SRL strategies overall, with a medium pooled correlation of r = 0.40 and substantial between-study heterogeneity](growth-mindset-positively-associated-with-srl-overall.md) — related
 - [The operationalization of mindset measures may moderate the mindset–SRL association: separate growth/fixed measurement and domain-specific (SRL-focused) mindset beliefs show different association patterns](mindset-operationalization-moderates-srl-association.md) — related
+- [Growth mindset relates positively to SRL strategy use regardless of achievement level](growth-mindset-srl-association-regardless-achievement-level.md) — possibly the same claim (merge candidate)

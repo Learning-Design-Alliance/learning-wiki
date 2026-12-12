@@ -63,3 +63,4 @@ The grading-range distribution shows the highest frequency "with didactic statio
 - [Undergraduate control course groups using didactic stations obtained a higher overall final course average than groups without the stations](didactic-stations-higher-overall-course-average.md) — related
 - [Grade dispersion was lower in experimental groups using didactic stations than in control groups across academic periods](didactic-stations-lower-grade-variability.md) — related
 - [Most students surveyed agreed that didactic stations helped them relate control theory to practice](students-perceive-stations-relate-theory-practice.md) — related
+- [Final letter grade distributions shift toward more A and B grades in the majority of published specifications grading implementations](specs-grading-grade-distribution-shift.md) — related

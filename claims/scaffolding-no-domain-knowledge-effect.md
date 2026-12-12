@@ -50,3 +50,4 @@ Planned comparisons of the control group against both scaffolding conditions on 
 - [Problematizing scaffolds produced a small significant positive effect on individual metacognitive knowledge compared to structuring scaffolds](problematizing-scaffolds-metacognitive-knowledge.md) — related
 - [Metacognitive scaffolding produced a small significant positive effect on the individual metacognitive knowledge students acquired](scaffolding-small-effect-metacognitive-knowledge.md) — related
 - [Metacognitive activities mediate the effects of metacognitive scaffolds on both domain and metacognitive knowledge](metacognitive-activities-mediate-scaffolding-effects.md) — related
+- [Scaffolding improves recall of learning content but not comprehension or transfer](scaffolding-improves-recall-not-comprehension-transfer.md) — related

@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 520 claims (329 show a difference, 135 mixed, 56 no difference) · 376 studies (144 associational, 121 causal, 49 review, 17 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 99 of 376 report an effect size · 507 claims rest on one study
+> **Evidence** · 525 claims (334 show a difference, 135 mixed, 56 no difference) · 380 studies (144 associational, 124 causal, 49 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 101 of 380 report an effect size · 512 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -596,6 +596,11 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [GMCLMS students reported significantly higher post-test engagement than Moodle controls across the engagement factors](../claims/gmclms-engagement-factors-post-test-higher.md) [+M] — measured as an outcome of the instruction studied
 - [PBL produces significantly higher overall student engagement than CTM across the four engagement dimensions in EFL speaking classes](../claims/pbl-significant-overall-engagement-manova.md) [+M] — measured as an outcome of the instruction studied
 - [Intrinsically motivated students use more efficient and more logical strategies than extrinsically motivated students on complex tasks](../claims/intrinsically-motivated-students-more-logical-strategies.md) [+W] — learners who differ on it differ in outcomes
+- [A growth mindset reading–writing intervention significantly enhances growth mindset beliefs in primary school children aged 10–12.](../claims/growth-mindset-reading-writing-raises-mindset-beliefs-primary.md) [+M] — measured as an outcome of the instruction studied
+- [Achievement motivation partially mediates the effect of teacher expectations on academic achievement](../claims/achievement-motivation-partially-mediates-expectations-achievement.md) [+M] — learners who differ on it differ in outcomes
+- [Growth mindset relates positively to SRL strategy use regardless of achievement level](../claims/growth-mindset-srl-association-regardless-achievement-level.md) [+M] — learners who differ on it differ in outcomes
+- [Growth mindset shows a medium pooled correlation (r = 0.49) with performance-phase SRL strategies](../claims/growth-mindset-performance-phase-r049.md) [+M] — learners who differ on it differ in outcomes
+- [The authors interpret virtual laboratories as substantially increasing student engagement and motivation, though the study reports no engagement measure](../claims/virtual-lab-engagement-motivation-interpretation.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

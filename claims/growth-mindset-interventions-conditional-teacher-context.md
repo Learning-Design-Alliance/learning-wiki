@@ -92,3 +92,4 @@ The review reports that meta-analyses find benefits concentrated among "economic
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — possibly the same claim (merge candidate)
 - [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — related
 - [The growth mindset intervention significantly increased low-achieving 9th graders' GPA by 0.213 grade points in the population of schools, with significant between-school variation in the impact](nslm-gpa-gain-low-achievers-0-213.md) — related
+- [Automated, interactive feedback in mathematics was particularly effective in enhancing engagement and academic performance among educationally disadvantaged students](automated-interactive-feedback-disadvantaged-engagement.md) — related

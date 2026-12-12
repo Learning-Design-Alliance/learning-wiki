@@ -66,3 +66,4 @@ Within-group results for the self-guided group (n = 11) in the same study: "Cohe
 ## Related Claims
 - [Self Guided Robotics Significant Self Efficacy Gain](self-guided-robotics-significant-self-efficacy-gain.md)
 - [Scaffolded Robotics Significant Self Efficacy Gain](scaffolded-robotics-significant-self-efficacy-gain.md)
+- [Scaffolding improves learners' self-efficacy after learning](scaffolding-improves-self-efficacy.md) — related

@@ -53,6 +53,7 @@ Based on the synthesis, the review recommends that a virtual productivity app im
 
 - [Gamification](gamification.md)
 - [Gamified Practice](gamified-practice.md)
+- [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
 
 ## Examples
 -

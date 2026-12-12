@@ -70,3 +70,4 @@ Univariate analyses in the same survey (Table 2); satisfaction differed by compu
 - [Schools where principals reported fewer technology barriers had higher student access and use and higher teacher access, use, assignments, and professional development](principal-barrier-reports-track-teacher-student-technology.md) — related
 - [Gender, age and English proficiency show nuanced group differences in chatbot attitudes and concerns](gender-age-proficiency-chatbot-differences.md) — related
 - [VM users cited internet access and its cost as the main obstacles to using virtual microscopy](vm-users-internet-cost-obstacles.md) — related
+- [Teacher expectations showed a significant grade-by-region interaction, with urban second- and third-year students perceiving lower expectations than first-year students](grade-region-interaction-teacher-expectations.md) — related

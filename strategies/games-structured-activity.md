@@ -65,6 +65,7 @@ Games can raise engagement and time-on-task, but meta-analytic evidence shows th
 - [Gradual introduction of board-game-based learning to support inexperienced teachers](gradual-board-game-introduction-teachers.md)
 - [Use repeated computer-based map-game play as an engaging practice routine for social studies achievement](repeated-computer-game-practice-for-social-studies.md)
 - [Use a familiar-object starter activity to introduce modeling trade-offs before demanding content](familiar-object-starter-modeling-tradeoffs.md)
+- [Immediate verbal praise and reflective guiding questions during games to reinforce character behaviors](in-game-teacher-praise-and-reflective-questions.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — the structured follow-on that consolidates what play introduced

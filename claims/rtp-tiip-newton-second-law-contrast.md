@@ -48,3 +48,4 @@ Curriculum-comparison discussion in the motion and force unit, used to guide gra
 - [None of twelve interviewed students could solve a non-equilibrium Newton's second/third law problem without help, and they showed systematic difficulties with Newton's third law and free-body-diagram system choice](newton-third-law-interview-difficulties.md) — related
 - [After working through the tutorial, all eight interviewed students drew correct free body diagrams and Newton's second law equations for a near-transfer three-box problem](post-tutorial-near-far-transfer-success.md) — related
 - [Students' choice of mental model for Newton's second law depends on the problem context rather than being fixed for a given student](newton-second-law-models-context-dependent.md) — related
+- [No single instructional approach is sufficient for teaching Newton's second law; combinations of interconnected strategies are required](cl-n2l-combined-strategies-required.md) — related

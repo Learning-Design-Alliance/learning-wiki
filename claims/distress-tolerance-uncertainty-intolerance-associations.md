@@ -65,3 +65,4 @@ Narrative review attribution: the article reports that empirical studies have "c
 - [Lower tolerance of ambiguity or uncertainty is associated with reduced psychological well-being in medical students and doctors](ambiguity-intolerance-wellbeing-association.md) — a narrower finding that bears on this claim
 - [Different components of intolerance of uncertainty are linked to burnout in different physician populations](pru-components-burnout-vary.md) — a narrower finding that bears on this claim
 - [Medical students with psychological distress show higher intolerance of uncertainty but no difference in tolerance of ambiguity](student-distress-uncertainty-not-ambiguity.md) — related
+- [Integrated, well-evaluated strategies sustained and even enhanced university mental health support in crisis contexts, offering scalable models for other institutions](integrated-stepped-care-sustained-support-crisis.md) — related

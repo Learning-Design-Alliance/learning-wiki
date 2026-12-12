@@ -71,3 +71,4 @@ One-way ANOVA on post-test RDT scores reported in Table 7; between-groups sum of
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity — related
 - [Interactive engagement students achieved higher mean quantum physics scores than traditional-lecture students among senior secondary students](interactive-engagement-higher-quantum-achievement.md) — related
+- [Year 6 students taught with the M-PBL method achieved significantly higher post-test academic performance in mathematical problem-solving than students taught conventionally](mpbl-higher-problem-solving-performance-year6.md) — related

@@ -51,3 +51,4 @@ Mann-Whitney U tests comparing final examination submodules between experimental
 - [Single-choice and short-answer examination scores did not differ significantly between the experimental and control groups](boppps-no-difference-single-choice-short-answer.md) — reports the opposite
 - [Exam gains under the integrated model concentrated in essay, calculation, case-study, and innovative/creative questions, while multiple-choice and fill-in-the-blank performance was significantly inferior](wfc-boppps-exam-question-type-mixed-effects.md) — related
 - [The written-exam advantage of the BOPPPS-based workshop lay in application-type questions, not single-answer basic-concept items](boppps-workshop-application-question-advantage.md) — reports the opposite
+- [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related

@@ -92,3 +92,5 @@ Student long-term-effects sub-theme from the interviews. A participant described
 - [Concerns that AI undermines educational values showed mostly non-significant condition differences, with future learning risk only approaching significance (β = 0.41)](future-learning-risk-concern-marginal.md) — related
 - [AI dependency and overtrust erode learner agency: excessive reliance undermines independent problem-solving, and explicit instruction about AI's statistical nature can restore critical engagement](ai-dependency-overtrust-erode-agency.md) — related
 - [The article classifies unmediated GenAI's pedagogical risks in physics education as two illusions and two erosions](genai-illusions-erosions-physics-education.md) — related
+- [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on
+- [Pre-service teachers' perceptions of GAI in instructional training are dual-edged: two-thirds intend to continue use while one-third is reluctant](gai-interviews-dual-edged-perceptions.md) — related

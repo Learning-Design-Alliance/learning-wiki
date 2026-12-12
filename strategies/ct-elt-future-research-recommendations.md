@@ -46,6 +46,7 @@ The article recommends directions for future research on critical thinking in En
 - [Strengthen the evidence base with comparative and longitudinal designs and include rural, underserved, and low-resource communities before presenting GenAI as democratizing](genai-children-future-comparative-longitudinal-equity-research.md)
 - [Future AI-WTC research should use longitudinal designs, triangulated WTC measures, diverse samples, comparative tool research, pedagogically guided AI integration, and theory-driven models](ai-wtc-future-research-directions.md)
 - [Prioritise equity-centred approaches, methodological diversity, contextual specificity, implementation science and interdisciplinary collaboration in GenAI research](equity-centred-genai-research-priorities.md)
+- [Combine multiple-case studies with single-case quasi-experimental designs and broaden research perspectives (teacher guidance, digital technology, computing thinking)](future-research-single-case-quasi-experimental-designs.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ One-way MANOVA testing the joint effect on independence and writing competence; 
 - [MANOVA shows a significant multivariate class effect favoring the video group on SPS and concept mastery combined](manova-significant-class-effect-sps-cm.md) — related
 - Learning method has a significant multivariate effect on the combined personal intelligence outcomes (interpersonal and intrapersonal) — related
 - [Problem-based learning together with problem-solving skills significantly influences students' scientific writing skills](pbl-and-problem-solving-influence-scientific-writing.md) — related
+- [Formative assessment produced a significant multivariate effect on EFL students' motivation at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related

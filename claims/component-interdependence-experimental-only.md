@@ -47,3 +47,4 @@ A secondary correlational analysis of the experimental group's component results
 ## Related Claims
 - [Baseline intercorrelations among the six tests were small, suggesting the battery covered relatively independent cognitive processes](baseline-intercorrelations-independent-processes.md) — related
 - [Cognitive inquiry skills are positively intercorrelated, but the functional thinking–CVS correlation diminishes when controlling for content knowledge](cognitive-skill-intercorrelations-conditional.md) — related
+- [Soft-skill indicators correlate positively and significantly in STEM-based instruction (r = 0.472 to 0.581)](soft-skills-intercorrelations-stem-instruction.md) — related

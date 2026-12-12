@@ -101,3 +101,4 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Teachers and children reported positive perceptions of the digital story intervention's social validity](ds-social-validity-positive.md) — related
 - [A 14-week structural gamification course improved preservice primary teachers' attitudes and motivation towards physics and chemistry across the past, present and future dimensions](gamified-course-improved-attitudes-motivation.md) — related
 - [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related
+- [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related

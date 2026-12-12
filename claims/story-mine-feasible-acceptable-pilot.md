@@ -54,3 +54,4 @@ Acceptability assessment (n=13) within the pilot feasibility RCT of STORY MINE a
 - [Intervention engagement (narratives consumed) showed no clear association with outcome changes](story-mine-engagement-outcome-null-association.md) — related
 - [The FC/TPS pilot demonstrated high feasibility and learner acceptability but not proven efficacy](fc-tps-pilot-feasibility-not-efficacy.md) — related
 - [Practitioners rated MEYA as acceptable, understandable, and feasible on the URP-I](meya-implementation-outcomes-urp-i.md) — related
+- [Evidence for DST's effectiveness in health promotion is limited, with no included large-scale randomized controlled trial](dst-evidence-base-limited-no-large-rct.md) — related

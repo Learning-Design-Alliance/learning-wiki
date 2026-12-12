@@ -55,3 +55,4 @@ Narrative review synthesizing 16 experimental and 4 correlational studies of jou
 - [UV writing assignments showed more personal focus, more social and cognitive process content, and higher articulated utility value than control summary assignments](uv-writing-style-content-versus-control.md) — related
 - Tenth-grade students who wrote structured reflective science journals significantly outperformed control students on overall self-regulation strategies — related
 - [Students who wrote about the GRF in their unguided final reflections described favorable experiences with reflection](final-reflections-positive-on-grf.md) — related
+- [Combining strategic game mechanics with direct reflection prompts significantly increases upper secondary students' utility value for a financial literacy game over time](utility-value-interaction-strategic-mechanics-direct-prompts.md) — related

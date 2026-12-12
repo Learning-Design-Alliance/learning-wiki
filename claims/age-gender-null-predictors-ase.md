@@ -52,3 +52,4 @@ Covariate analysis within the SEM of the 450-student sample, with age and gender
 - [Age and sex do not significantly predict academic self-efficacy or CGPA in the conditional process models](age-sex-nonsignificant-ase-cgpa.md) — a broader claim this one bears on
 - [Female students obtain higher academic achievement in most models, but sex shows no significant differences in mathematics](sex-female-advantage-not-mathematics.md) — related
 - [Gender and age group negatively predict academic achievement, with females and older adolescents at disadvantage in this sample](gender-age-negatively-predict-adolescent-achievement.md) — related
+- [No significant differences in students' learning or self-efficacy scores by gender, academic year, or age](no-gender-year-age-differences-learning-self-efficacy.md) — related

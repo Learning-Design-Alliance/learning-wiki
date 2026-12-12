@@ -58,3 +58,4 @@ Descriptive reporting of Table 1 means, standard deviations and standard error m
 - [Formative evaluation raised adult ESL learners' achievement scores over one semester while traditional teaching produced no noticeable change](formative-evaluation-raises-adult-esl-achievement.md) — related
 - [The constructive teaching method produced better quality performance than the explicit method in a university mathematics classroom experiment](constructive-method-better-quality-performance-university-math.md) — related
 - [The significant difference on the integrative achievement test does not by itself demonstrate better performance because task content differed between groups](integrative-test-difference-not-interpretable.md) — related
+- [A BPNN-based industry–education integration model raised academic performance relative to traditional teaching in applied-university students](bpnn-integration-academic-performance-gain.md) — related

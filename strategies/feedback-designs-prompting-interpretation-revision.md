@@ -44,6 +44,7 @@ The authors' forward-looking design recommendation arising from their null feedb
 ## Related Strategies
 
 - [Explicitly guide students to use contrasting cases as grounded feedback by prompting intuitive predictions](guide-contrasting-case-use-predictions.md)
+- [Incorporate additional tasks on STEM and global challenges into inquiry-based activities](incorporate-stem-global-challenges-tasks-into-ibse.md)
 
 ## Examples
 -

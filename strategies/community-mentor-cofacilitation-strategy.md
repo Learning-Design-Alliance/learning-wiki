@@ -44,6 +44,7 @@ Each program session is delivered by a study-team group facilitator partnered wi
 
 - [Provide adult support through group facilitators, mentors, and a school advocate for transitioning at-risk youth](adult-support-facilitators-mentors-advocate.md)
 - [Adopt power-sharing and reciprocity strategies such as mentoring and cooperative learning to strengthen social bonds and build protective factors](power-sharing-strategies-build-protective-factors.md)
+- [Co-design participatory mental health interventions with students, such as peer mentoring, student-led platforms, and literacy campaigns](participatory-co-created-mental-health-interventions.md)
 
 ## Examples
 -

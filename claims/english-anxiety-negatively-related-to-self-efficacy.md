@@ -53,3 +53,4 @@ SEM path analysis in the same longitudinal sample; the anxiety-to-self-efficacy 
 - [LLMs simulating survey respondents under AI-assistant instructions report higher mathematics self-efficacy and lower anxiety than under human-shadow conditioning](ai-assistant-mode-inflates-math-self-efficacy.md) — related
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
 - [Past English learning performance is positively related to self-efficacy among management students](past-english-performance-positively-predicts-self-efficacy.md) — related
+- [Pleasure and self-efficacy each mitigate anxiety in AI-driven personalized language learning](pleasure-and-self-efficacy-mitigate-anxiety.md) — related

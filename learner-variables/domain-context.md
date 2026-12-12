@@ -13,7 +13,7 @@ generated:
 # Domain Context
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 164 claims (108 show a difference, 40 mixed, 16 no difference) · 139 studies (36 causal, 31 qualitative, 23 design, 22 review, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 19 of 139 report an effect size · 159 claims rest on one study
+> **Evidence** · 165 claims (108 show a difference, 41 mixed, 16 no difference) · 141 studies (36 causal, 31 qualitative, 24 review, 23 design, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 19 of 141 report an effect size · 159 claims rest on one study
 
 ## Description
 The sector, role or setting a scenario must be placed in before a learner recognises it as theirs. This is the course-specific dimension: what counts as a recognisable case differs by subject in a way the other dimensions do not. It changes who appears in a scenario and what a task is *about*, not how hard it is — and it is the dimension most likely to be filled with the designer's own context by default.
@@ -206,6 +206,7 @@ The sector, role or setting a scenario must be placed in before a learner recogn
 - [Relevant context was not convincingly better than irrelevant context for posttest performance](../claims/relevant-context-not-convincingly-better.md) [-W] — learners who differ on it differ in outcomes
 - [A familiar, comfortable workplace with peer support, an empathetic supportive relationship and adequate reflective time supports MCP; peer criticism and removed reflection time are barriers](../claims/workplace-environment-supports-and-barriers-mcp.md) [+M] — learners who differ on it differ in outcomes
 - [Students experienced SLI-based experiments as making chemistry more relevant by connecting classroom theory to daily-life contexts.](../claims/sli-experiments-made-chemistry-relevant.md) [+M] — measured as an outcome of the instruction studied
+- [Generic-domain AI tasks broaden divergent thinking while domain-specific tasks scaffold expertise but constrain creative exploration](../claims/domain-genericity-divergent-thinking-scaffolding.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does setting problems in contexts drawn from learners' interests raise engagement and performance?* [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](../claims/personalized-problem-contexts-boost-engagement-grades-4-8.md) [+W]

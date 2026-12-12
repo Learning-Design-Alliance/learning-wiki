@@ -67,3 +67,4 @@ Regression on BEG-coded behavior of the same 72-student subsample showed compari
 - UDL treatment students interacted more frequently with peers and adults and spent less time not interacting — related
 - UDL implementation shifted instructional grouping: treatment classes spent significantly more time in small groups while control classes spent more time in whole class and independent structures — related
 - [Within intervention classrooms, students were more collaboratively engaged during the interdependent phase 2 than phase 1](phase2-interdependence-raises-engagement.md) — related
+- [Classroom supportiveness declined in both groups but declined significantly less under SEE Learning](see-learning-classroom-supportiveness-smaller-decline.md) — related

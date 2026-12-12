@@ -50,3 +50,4 @@ Narrative synthesis of the review's search results. The review states online EBP
 - [Seven of the 20 included studies reported an overall increase across all EBP domains indicating higher EBP competence, and two studies focused on the searching databases skill](seven-studies-overall-ebp-domain-increase.md) — related
 - [Four of the seven reviewed studies included only a vague focus on teaching EBP principles, with research utilisation dominating](vague-focus-ebp-principles-four-studies.md) — related
 - [Video is a credible teaching method when a learner is mastering clinical psychomotor skills in nursing, with six of eight included studies concluding video is beneficial](video-teaching-psychomotor-skills-nursing-review.md) — related
+- [Most research studies on EBPs for marginalized K-12 students found positive or beneficial effects for all students in the study](most-studies-positive-ebp-effects-marginalized-students.md) — related

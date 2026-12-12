@@ -60,3 +60,4 @@ Ethnographic case study of one participant (Malek) at the Digital Café over a y
 - Half of the pilot's users forgot the password protecting their private key between installation and actual use — a narrower finding that bears on this claim
 - [One year after ChatGPT's release, introductory physics students still mostly use traditional internet resources rather than AI tools for homework](traditional-sites-beat-ai-in-help-seeking.md) — related
 - [Under Other Skies delivered material infrastructure (internet antennas and an artesian well) to the indigenous village](under-other-skies-infrastructure-outcomes.md) — a narrower finding that bears on this claim
+- [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — related

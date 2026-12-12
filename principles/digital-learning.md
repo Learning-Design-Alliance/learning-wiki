@@ -31,7 +31,7 @@ sources:
 # Digital Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 107 claims (47 for, 53 mixed, 7 against) · 116 studies (32 causal, 24 review, 19 theoretical, 16 quant-synthesis, 10 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 116 report an effect size · 96 claims rest on one study
+> **Evidence** · 108 claims (47 for, 54 mixed, 7 against) · 117 studies (33 causal, 24 review, 19 theoretical, 16 quant-synthesis, 10 associational, 8 qualitative, 7 design), `q1`–`q4` · 14 of 117 report an effect size · 97 claims rest on one study
 
 ## Conditional relationship
 
@@ -175,6 +175,7 @@ Claims read against this model that bear on it only at the edges, or not at all.
 - [Self-reported change in clinical practice did not differ significantly between Web-based and face-to-face groups (linear regression P = .89)](../claims/web-face-to-face-practice-change-equivalent.md) [~W] — attached 2026-12-01 from Maloney S et al. (2011), which proposed "Let practical considerations drive choice between Web-based and face-to-face CPD delivery when outcomes are equivalent"; tests this page's relationship.
 - [Girls faced disadvantaged access when household phones were shared, and women shouldered a larger household-work burden than men during online teaching](../claims/gendered-device-access-and-household-burden.md) [+W] — attached 2026-12-01 from V. Madhurima et al. (2021), which proposed "Online teaching requires institutional infrastructural and financial support so teachers and students do not fund resources personally".
 - [LINE ChatBot contextual conversation exercises were followed by slightly higher speaking and listening post-test scores in both the competition and no-competition groups](../claims/line-chatbot-speaking-listening-gains.md) [~W] — attached 2026-12-10 from Chien Y-C et al. (2022), which proposed "Use mobile chatbot environments to extend English conversation practice beyond the classroom, at any time and place".
+- [Peer feedback interactions on Facebook and Brightspace produced no statistically significant difference in learners' peer feedback self-efficacy](../claims/facebook-brightspace-no-difference-peer-feedback-self-efficacy.md) [~W] — attached 2026-12-12 from Lucia Urena-Rodriguez et al. (2025), which proposed "Design the learning experience—repetition, modeling, social interaction, and feedback—rather than relying on platform choice to determine peer feedback outcomes"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

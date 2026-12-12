@@ -53,3 +53,4 @@ Descriptive follow-up comparison within the three-group quasi-experiment two wee
 - [Retention of the target medical terms declined significantly over the month across all teaching methods](retention-declines-over-time-all-groups.md) — reports the opposite
 - [The intervention group was significantly more expert (higher CWS) than controls at the 2-week follow-up, but the groups did not differ on CWS immediately post intervention](oracles-cws-expertise-higher-at-follow-up-only.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
+- [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related

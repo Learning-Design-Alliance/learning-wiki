@@ -49,3 +49,4 @@ Quasi-experimental skill assessment using researcher-developed checklists (SAFs)
 - [Flipped classroom skill advantages persisted at final follow-up for BPM and DP, but persistence of BGM and NTI skills was not evaluated in the control group](fcm-skill-persistence-bpm-dp-only.md) — related
 - [First-year nursing students taught with a flipped classroom scored significantly higher on knowledge post-test and persistence tests than students taught by traditional lecture](fcm-higher-knowledge-posttest-persistence-nursing.md) — related
 - [Students taught with identical flipped active-learning instruction show no performance difference between a SCALE-UP–type classroom and a traditional lecture hall](scale-up-classroom-no-performance-advantage.md) — related
+- [The FCM group scored significantly higher than the control group on the general science academic achievement test at post-test](fcm-academic-achievement-improvement-psts.md) — related

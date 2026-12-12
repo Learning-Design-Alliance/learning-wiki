@@ -54,3 +54,4 @@ The report states that "research widely recommends the use of nonstandardized as
 - [Learning behaviors of typical multilingual development can resemble those of disability, complicating accurate identification](language-development-disability-behavior-overlap.md) — related
 - [State assessment design decisions inevitably shape classroom instruction, often narrowing curriculum and teaching practices](state-assessments-shape-instruction.md) — related
 - [Educators' efforts to support SEL are hampered by a lack of available, unbiased measures of related competencies](sel-measurement-lack-unbiased-measures.md) — related
+- [Curriculum-Based Language Assessment showed linguistic and content bias that did not accurately reflect the mathematical abilities of EAL/D students](cbla-linguistic-content-bias-eald-mathematics.md) — a narrower finding that bears on this claim

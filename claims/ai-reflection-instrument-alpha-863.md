@@ -104,3 +104,4 @@ Psychometric analysis of the study's 12-item, 5-point Likert reflection instrume
 - [The argumentation post-test instrument showed item correlations of 0.709 and 0.770 and Cronbach's Alpha of 0.782](argumentation-test-validity-reliability-0782.md) — related
 - [The DigCompEdu Check-In instrument showed high internal consistency in this sample, with a Cronbach's alpha of 0.949 across the 22 items](digcompedu-checkin-high-reliability-utm-sample.md) — related
 - [SSKT items showed internal consistency, with Cronbach's alpha of 0.701 in the study's reliability test](sskt-cronbach-alpha-0701.md) — related
+- [The ad hoc pre/post questionnaire on biosphere reserves shows good internal consistency, with a Cronbach's alpha of 0.838](br-questionnaire-cronbach-alpha-0-838.md) — related

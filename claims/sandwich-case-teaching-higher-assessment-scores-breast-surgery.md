@@ -51,3 +51,4 @@ Comparison of 80 breast surgery interns (40 per group) taught by traditional ver
 - [MDT-CDIO integrated teaching yields higher theoretical assessment scores than traditional teaching in orthopedic clinical education](mdt-cdio-higher-theoretical-assessment-scores.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related
+- [Both experimental groups outperformed the lecture-only control group in overall scores combining theoretical and clinical skills assessments](combined-mode-overall-score-superiority.md) — related

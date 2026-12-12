@@ -80,3 +80,4 @@ Table 1 paired comparisons (N = 28) show professional knowledge improved 12.4 po
 - [Simulation training enhances psychomotor skills and supports the transition from classroom learning to clinical practice in obstetrics and gynaecology](simulation-enhances-psychomotor-skills-obgyn.md) — related
 - [SIREN participants showed large pre-to-post gains across all 12 assessed skill domains, with Cohen's d ranging from 1.10 to 2.52](siren-pre-post-skill-gains-large-effects.md) — related
 - [Post-training PCSMN competency scores were higher than pre-training but the difference was not statistically significant](pcsmn-gains-not-significant-military-nurse-cpd.md) — related
+- [Learning curves differed by condition: significant Time × Group interactions, with the AI-enhanced cohort improving more steeply during weeks 6–12](time-group-interaction-opera-learning-curves.md) — related

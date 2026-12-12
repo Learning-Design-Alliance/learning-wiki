@@ -52,3 +52,4 @@ Mixed ANCOVA with baseline growth mindset as covariate in the 144-participant ra
 - [Motivational interventions can lower perceived cognitive load and improve retention and transfer, indicating load perception is partly independent of task difficulty](motivation-intervention-lowers-perceived-load.md) — reports the opposite
 - [Learning biologically primary words is rated as more enjoyable and more interesting than learning biologically secondary words](primary-words-more-enjoyable-interesting.md) — related
 - [Growth-mindset learners who perform self-compassion perceive the task as more difficult (Study 2)](self-compassion-hurts-growth-mindset-perceived-difficulty.md) — related
+- [Combining the growth mindset reading–writing intervention with effort-based praise showed no significant interaction effect on retention or transfer performance.](no-mindset-praise-interaction-learning-performance.md) — related

@@ -53,3 +53,4 @@ The article's framing statement, based on prior research, that technology's impa
 - [ID/ET professionals report that cross-disciplinary skills and dispositions are crucial and under-emphasized in existing competency lists](cross-disciplinary-skills-dispositions-underemphasized.md) — related
 - [A scoping review found no existing teacher-education digital frameworks include more than passing mention of dispositions or safety/wellbeing considerations](existing-frameworks-omit-dispositions-safety.md) — related
 - [Coached teachers report more frequent impactful technology use practices developing student skills](coaching-increases-impactful-technology-use-practices.md) — related
+- [Teachers' core values most frequently shape teaching practices, with classroom management styles also value-linked](teacher-values-shape-teaching-practices-most.md) — a narrower finding that bears on this claim

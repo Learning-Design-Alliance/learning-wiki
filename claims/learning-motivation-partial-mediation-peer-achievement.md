@@ -73,3 +73,5 @@ Structural model path coefficient from the same SEM of 717 students. The article
 - [Learning engagement partially mediates the relationship between social support and academic performance](learning-engagement-partial-mediation-social-support-academic.md) — related
 - [Peer relationships are directly and positively associated with academic achievement among junior high school students](peer-relationships-direct-positive-academic-achievement.md) — related
 - [Student engagement partially mediates the association between positive affective teacher–student relationships and achievement](engagement-partially-mediates-positive-tsr-achievement.md) — related
+- [Achievement motivation partially mediates the effect of teacher expectations on academic achievement](achievement-motivation-partially-mediates-expectations-achievement.md) — related
+- [Teacher expectations positively and significantly affect junior high school students' academic achievement](teacher-expectations-raise-junior-high-academic-achievement.md) — related

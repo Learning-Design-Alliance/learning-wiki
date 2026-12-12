@@ -53,3 +53,4 @@ A national survey statistic reported in the in-service career development sectio
 - [Teachers' access to and professional use of technology improved considerably from 2001 to 2003, but did not translate into proportionate increases in technology-rich student assignments](teacher-access-use-rose-assignments-modest.md) — related
 - [Pre-study survey found most art teachers spend 1-3 hours daily planning and struggle to integrate and assess teaching resources across platforms](art-teachers-resource-integration-challenges-prestudy.md) — related
 - The teacher welcomed AR integration but did not feel prepared to create AR content and preferred publisher-provided materials — related
+- [More experimental-group than control-group pre-service teachers felt sufficiently prepared to teach and assess writing](hybrid-feedback-greater-perceived-assessment-preparedness.md) — related

@@ -49,6 +49,7 @@ The article's concluding recommendation is that educators design "creative and c
 - [Future experiential learning interventions should apply self-efficacy-enhancing strategies such as self-regulation development, social support and playful motor-creativity activities](self-efficacy-strategies-future-experiential-pa-interventions.md)
 - [Combine wakeful TMR with other contextual or cognitive facilitation strategies such as motor imagery to accelerate motor learning](combine-tmr-with-cognitive-facilitation-strategies.md)
 - [Use twice-weekly coordinative exercise in school physical education as a candidate intervention to support adolescent cognitive skills relevant to academic achievement](twice-weekly-coordinative-exercise-school-strategy.md)
+- [Tailor physical activity interventions to children's age, gender, and baseline fitness and motor-competence levels](tailor-pa-interventions-age-gender-fitness.md)
 
 ## Examples
 -

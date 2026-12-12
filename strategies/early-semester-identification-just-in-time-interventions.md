@@ -52,6 +52,7 @@ The article recommends that universities use depressive symptom trajectory findi
 - [Monitor modifiable risk factors for poor academic performance during distance education and support students through university counselling services](monitor-modifiable-risk-factors-de-counselling-support.md)
 - [Institutional screening, prevention and gender-oriented mental health support for students in wartime universities](wartime-student-mental-health-screening-strategy.md)
 - [Provide timely mental health detection and comprehensive educational support for pupils with depression, addressing shared precursors rather than single risk factors](timely-detection-comprehensive-support-depressed-pupils.md)
+- [Train mentors to recognize early signs of depression and embed mental health strategies into the mentoring framework](train-mentors-recognize-early-depression-signs.md)
 
 ## Examples
 -

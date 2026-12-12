@@ -46,3 +46,4 @@ Reliability analysis of the adapted MSLQ across the three survey translations: a
 
 ## Related Claims
 - [Most subscale reliabilities of the task-specific questionnaire were moderate to low (three of four subscales with 16 students, all four with 190), despite acceptable full-instrument reliability](task-specific-questionnaire-low-subscale-reliabilities.md) — related
+- [Spanish-translated RIMMS and MSLQ self-efficacy scales demonstrated high internal consistency in Mexican engineering students](spanish-rimms-mslq-reliability-validation.md) — related

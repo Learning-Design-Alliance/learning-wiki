@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/ai-feedback-immediacy-advantage-precision-limitation.md
+---
+
+# Revision history: [claims/ai-feedback-immediacy-advantage-precision-limitation](../claims/ai-feedback-immediacy-advantage-precision-limitation.md)
+
+### 2026-12-12 · ingest · process:wiki-ingest
+Ingested from oa-w4416198877 (What’s Next for Feedback in Writing Instruction? Pre-Service Teachers’ Perceptions of Assessment Practices and the Role of Generative AI) via eval_harness.py + ingest_extractions.py

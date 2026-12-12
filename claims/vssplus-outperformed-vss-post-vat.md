@@ -48,3 +48,4 @@ Quasi-experiment with two intact classes of first-level female EFL students (n =
 - [The VSSPlus experimental group improved significantly from pre-test to post-test on the vocabulary achievement test](vssplus-pre-post-vat-gain.md) — related
 - [Multimedia glosses improve EFL students' immediate vocabulary acquisition relative to reading the same texts without glosses](multimedia-glosses-improve-efl-vocabulary-acquisition.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
+- [Meaning-first vocabulary instruction significantly outperformed form-first instruction on post-test vocabulary acquisition and sentence-level use in Grade 4 bilingual learners (d = 1.37)](meaning-first-beats-form-first-posttest-vocabulary.md) — related

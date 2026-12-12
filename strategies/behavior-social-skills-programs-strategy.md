@@ -48,6 +48,7 @@ The guide's fourth recommendation has students 'establish attainable academic an
 - [Model Empathy and Explain](model_empathy_and_explain.md)
 - [Personalize the learning environment and instructional process to foster belonging](personalize-learning-environment-belonging-strategy.md)
 - [Provide rigorous and relevant instruction connecting academics to postsecondary options](rigorous-relevant-instruction-postsecondary-strategy.md)
+- [Embed a small set of classroom practices that lower cognitive load and strengthen belonging, connected to campus support services](wellbeing-classroom-practices-strategy.md)
 
 ## Examples
 -

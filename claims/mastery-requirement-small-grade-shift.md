@@ -47,3 +47,4 @@ Course-level observational report from the authors' semesters of use: with ~97% 
 ## Related Claims
 - [Mastery learning shifted the post-test score distribution upward: 69.08% of mastery students scored 80% and above versus 17.53% of control students](mastery-learning-score-distribution-shift-chemistry.md) — related
 - [In CPS ninth-grade math sections using mastery-based or weekly grading, those categories determined nearly all of the final grade; otherwise assessments carried the highest weight, with a median of 60 percent exceeding the CPS/CTU 50 percent recommendation](cps-gradebook-category-weights-assessments-dominate.md) — related
+- [Final letter grade distributions shift toward more A and B grades in the majority of published specifications grading implementations](specs-grading-grade-distribution-shift.md) — related

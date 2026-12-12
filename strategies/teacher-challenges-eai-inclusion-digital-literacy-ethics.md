@@ -47,6 +47,7 @@ The review identifies challenges teachers must take on when including AI in educ
 - [Manage ethical risks of AI-driven TEFL tools through data protection policies, fairness audits, human oversight, and balanced-use design](ethical-safeguards-ai-tefl-tools-strategy.md)
 - [Pursue inclusive digital strategies, educator professional development, and ethical AI governance for AI in adult education](inclusive-digital-strategies-ai-adult-education-policy.md)
 - [Foster communities of practice for AI governance instead of rigid top-down policies](communities-of-practice-for-ai-governance.md)
+- [Plan for teacher assistance, training, interface design and the digital divide when deploying classroom digital technologies](address-teacher-training-digital-divide-classroom-tech.md)
 
 ## Examples
 -

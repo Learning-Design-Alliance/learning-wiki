@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 177 claims (101 for, 65 mixed, 11 against) · 148 studies (62 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 18 of 148 report an effect size · 176 claims rest on one study
+> **Evidence** · 178 claims (102 for, 65 mixed, 11 against) · 149 studies (63 causal, 25 review, 18 design, 16 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 18 of 149 report an effect size · 177 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.
@@ -218,6 +218,7 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [Wearing Xiaomi 8 smart bracelets during physical education classes improved 50-meter sprint performance in college freshmen (SMD = 0.24)](../claims/wearable-iot-sprint-speed-improvement.md) [+W] — attached 2026-12-11 from Xu et al. (2024), which proposed "Xiaomi 8 smart bracelet worn during physical education classes for real-time physiological feedback".
 - [Wearing Xiaomi 8 smart bracelets during physical education classes improved aerobic endurance in college freshmen (SMD 0.19 for the male 1000-meter run; 0.16 for the female 800-meter run)](../claims/wearable-iot-aerobic-endurance-improvement.md) [+W] — attached 2026-12-11 from Xu et al. (2024), which proposed "Xiaomi 8 smart bracelet worn during physical education classes for real-time physiological feedback".
 - [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](../claims/chatgpt-dual-feedback-error-correction-idea-inspiration.md) [+W] — attached 2026-12-11 from Chen Chen et al. (2025), which proposed "ChatGPT as an AI-assisted learning tool for CSL academic writing".
+- [Three weeks of chatbot-assisted practice produced a statistically significant pre-to-post score gain in the experimental group](../claims/chatbot-practice-significant-gain-experimental-group.md) [+W] — attached 2026-12-12 from Abdullah Alenezi et al. (2025), which proposed "GPT-3.5-turbo chatbot with education-specific browser interface for supervised EFL conversation practice"; tests this page's relationship.
 
 ## The evidence by question
 - *Does putting instruction on a digital medium change learning by itself, or only through the method, time and teaching it carries?* [Media comparison studies produce uninterpretable "no significant difference" findings.](../claims/media-comparison-studies-produce-uninterpretable-results.md) [+M]

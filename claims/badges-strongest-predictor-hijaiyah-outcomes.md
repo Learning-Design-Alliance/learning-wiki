@@ -58,3 +58,4 @@ A multiple linear regression analysis was performed to isolate the impact of spe
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — related
 - [Gamified practice tests produced an initial total-point advantage at the start of the semester that diminished over time and eventually turned over](ba-gamified-practice-test-initial-point-advantage-faded.md) — related
 - [Number of replays correlated with total points achieved in the health claims game (r=0.77)](replay-count-correlates-with-game-points-r77.md) — related
+- [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related

@@ -71,3 +71,4 @@ Qualitative case study based on an 11-question Qualtrics survey of academic lead
 - [Faculty perceive support for improving teaching as higher at the local unit level than at the UBC leadership level.](local-unit-support-exceeds-leadership-support.md) — related
 - [Many Hong Kong schools lack specific AI-use guidelines, leaving students uncertain whether AI use is permitted and to what extent](hk-schools-lack-ai-guidelines-student-uncertainty.md) — related
 - [Conceptual ambiguity of personalized learning is a main gap that can lead to superficial implementation and leaves educators uncertain about roles and the extent of student freedom](pl-ambiguity-gap-superficial-implementation.md) — related
+- [A large majority of faculty perceive their institutions' AI guidelines for teaching as incomprehensive and unclear.](faculty-find-institutional-ai-guidelines-unclear.md) — related

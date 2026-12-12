@@ -100,3 +100,4 @@ Simple ANOVA follow-up on amotivation within each group; the article reports amo
 - [A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)](classcraft-gamification-intrinsic-motivation-increase.md) — related
 - [Extrinsic motivation changed in both groups, with identified and introjected regulation rising in the gamified group and introjected and external regulation rising in the control group](extrinsic-regulation-changes-both-groups.md) — reports the opposite
 - [Gamification effects in PE vary by design: significant cognitive and motor learning gains without motivation change in judo, and intrinsic motivation gains with unchanged extrinsic motivation with ClassDojo](gamification-pe-heterogeneous-motivation-learning-effects.md) — related
+- [Amotivation was lower under game-based PE, with significant group and learning effects](gbl-pe-amotivation-lower.md) — related

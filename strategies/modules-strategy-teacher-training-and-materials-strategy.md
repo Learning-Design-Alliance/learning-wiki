@@ -47,6 +47,7 @@ Based on the study's results, the authors recommend institutional actions to spr
 - [Train science teachers in the cognitive conflict strategy through courses and workshops](train-science-teachers-cognitive-conflict-workshops.md)
 - [Adopt brain-based learning methods and teacher workshops in chemistry and science teaching](adopt-bbl-methods-and-teacher-workshops.md)
 - [Train teachers to create educational games with iPad applications through school workshops and an application-specific teacher manual](teacher-training-ipad-game-workshops.md)
+- [Include game-based learning modules in PE teacher training programs, supported by shared practice and action research](gbl-pe-teacher-training-strategy.md)
 
 ## Examples
 -

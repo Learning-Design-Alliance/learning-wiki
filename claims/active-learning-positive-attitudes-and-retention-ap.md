@@ -57,3 +57,4 @@ Anonymous Likert-scale attitude survey administered to the treatment group and a
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related
 - [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — a narrower finding that bears on this claim
 - [Flipped classroom instruction had a medium effect on higher-education students' attitudes towards the English course compared with traditional instruction](flipped-classroom-medium-effect-attitudes-english-course.md) — related
+- [Students reported strongly positive attitudes toward QR-code-supported cooperative learning across cognitive, affective, and behavioral dimensions](positive-attitudes-qr-cooperative-learning.md) — related

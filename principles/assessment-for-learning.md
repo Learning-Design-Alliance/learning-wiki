@@ -31,7 +31,7 @@ sources:
 # Assessment for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (18 for, 14 mixed, 2 against) · 40 studies (14 causal, 8 quant-synthesis, 6 review, 5 theoretical, 4 associational, 2 qualitative, 1 design), `q1`–`q4` · 9 of 40 report an effect size · 27 claims rest on one study
+> **Evidence** · 35 claims (18 for, 15 mixed, 2 against) · 41 studies (15 causal, 8 quant-synthesis, 6 review, 5 theoretical, 4 associational, 2 qualitative, 1 design), `q1`–`q4` · 9 of 41 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 
@@ -101,6 +101,7 @@ Claims read against the model on 2026-10-15 and found not to bear on its relatio
 - [Students largely rejected peer marks contributing to grades but accepted a small near-peer contribution](../claims/students-reject-peer-grades-accept-small-np-contribution.md) [+W] — attached 2026-11-09 from Fitzgerald K (2018), which proposed "Frame peer and near-peer assessment as an additional feedback source rather than a graded component".
 - [Students given explicit grade incentives to correct midterm exam mistakes significantly outperform comparison students on identical problems repeated on the final exam](../claims/grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) [+M] — attached 2026-11-17 from Benjamin R. Brown et al. (2016), which proposed "Instructors should give students explicit grade incentives to correct their exam mistakes as a formative assessment tool"; tests this page's relationship.
 - [Self-assessment alone may not significantly impact academic performance; effects depend on integration into a broader formative framework](../claims/sa-alone-insufficient-for-performance.md) [~W] — attached 2026-12-02 from Zheng B et al. (2024), which proposed "Implement self-assessment with ample support, clear guidelines, and feedback-encouraging contexts to enhance learning outcomes".
+- [Autonomy and competence gains under formative assessment were modest and non-significant at Time 3](../claims/fa-autonomy-competence-gains-non-significant.md) [~W] — attached 2026-12-12 from Zhang H et al. (2025), which proposed "Embed timely feedback, peer or self-assessment, and reflective opportunities into instruction".
 
 ## Objective and learner-valued goal
 

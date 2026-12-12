@@ -31,7 +31,7 @@ sources:
 # Technology should augment, not supplant, learning processes in student-centered environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 190 claims (122 for, 55 mixed, 13 against) · 157 studies (36 causal, 31 review, 30 qualitative, 30 theoretical, 17 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 10 of 157 report an effect size · 185 claims rest on one study
+> **Evidence** · 194 claims (125 for, 56 mixed, 13 against) · 160 studies (38 causal, 31 review, 31 theoretical, 30 qualitative, 17 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 10 of 160 report an effect size · 189 claims rest on one study
 
 ## Conditional relationship
 
@@ -284,6 +284,10 @@ Claims this page cited that the model above does not use. Each keeps its old mar
 - [The simple use of IT-DL is not an additional value per se; it should have an enhancement effect or overcome limits of face-to-face activities](../claims/itdl-no-value-per-se-needs-enhancement.md) [+W] — attached 2026-12-01 from Gianfranco Martucci et al. (2023), which proposed "Plan online palliative care curricula by working through key questions on theory of reference, added value of technology, curricular position, and time"; tests this page's relationship.
 - [Medical students taught neurological examination with VRNET alongside a standardized patient achieved higher Neurologic Physical Exam scores than students taught with conventional SP methods](../claims/vrnet-higher-npe-score-vs-conventional-sp.md) [+W] — attached 2026-12-06 from Sang Gil Han et al. (2021), which proposed "Use VR alongside standardized patients to portray involuntary neurological findings that SPs cannot express"; tests this page's relationship.
 - [Daily assessment and final examination scores are significantly higher for oral medicine trainees taught with bedside plus WeChat CBL than with bedside instruction alone](../claims/wechat-cbl-higher-assessment-final-exam-scores.md) [+W] — attached 2026-12-11 from He Hong et al. (2023), which proposed "Combine bedside teaching with app-based case discussion so that theory and practice reinforce each other across the rotation"; tests this page's relationship.
+- [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](../claims/gai-risks-over-reliance-superficial-engagement.md) [+W] — attached 2026-12-12 from Gohar Rahman et al. (2025), which proposed "Use AI to complement rather than replace human-guided instruction in undergraduate teaching".
+- [Pre-service teachers who received hybrid AI and teacher feedback rated the feedback as more useful than those who received teacher feedback only](../claims/hybrid-feedback-higher-perceived-usefulness.md) [+W] — attached 2026-12-12 from Maria Navío-Inglés et al. (2025), which proposed "Combine immediate AI-generated feedback with delayed teacher feedback so each source serves a complementary function in writing instruction".
+- [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](../claims/ai-feedback-immediacy-advantage-precision-limitation.md) [~W] — attached 2026-12-12 from Maria Navío-Inglés et al. (2025), which proposed "Combine immediate AI-generated feedback with delayed teacher feedback so each source serves a complementary function in writing instruction".
+- [Outsourcing too much thinking to AI risks bypassing the cognitive processes by which deep learning and scientific reasoning develop](../claims/ai-overreliance-bypasses-deep-learning.md) [+W] — attached 2026-12-12 from Küçükuncular A (2025), which proposed "Redefine the teacher's role as mentor and curator who provides what AI cannot and makes the final pedagogical judgment".
 
 ## Objective and learner-valued goal
 

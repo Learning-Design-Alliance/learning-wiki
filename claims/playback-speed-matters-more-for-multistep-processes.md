@@ -46,3 +46,4 @@ Authors' interpretation offered in the discussion, based on participant errors o
 
 ## Related Claims
 - [Common language teaching methods such as oral drills, memorization, and fast-paced competitive activities disadvantage older learners](rote-drills-disadvantage-older-learners.md) — related
+- [Web-group students used accelerated playback as a response to platform-level information overload and instructional pacing](accelerated-playback-response-information-overload.md) — related

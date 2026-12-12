@@ -66,3 +66,4 @@ Same PLS-SEM path analysis (Table 6). MOV was the strongest direct predictor of 
 - [Self-efficacy, resilience, optimism, and responsibility each positively predict student engagement among Chinese undergraduates](psycap-dimensions-positive-predictors-engagement-chinese-undergraduates.md) — related
 - [Self-efficacy strongly predicts learning achievement (β=0.647, p<0.001)](self-efficacy-predicts-achievement-sem.md) — related
 - [In the invariant model, value relates positively to performance through deep learning, resource management and participation, self-efficacy has a positive direct link, and deep learning has a negative direct link to average grade](value-pathway-deep-learning-negative-direct-link.md) — related
+- [AI platform engagement was the strongest predictor of performance gain in a regression model accounting for 68% of variance](ai-engagement-strongest-predictor-opera-performance.md) — related

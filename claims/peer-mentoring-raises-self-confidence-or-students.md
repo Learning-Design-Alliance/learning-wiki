@@ -73,3 +73,4 @@ ANCOVA adjusting for pre-test scores compared the two groups after the intervent
 - [Higher stress is associated with lower academic progress among operating room students](stress-associated-lower-academic-progress-or-students.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
+- [Near-peer mentoring participation is associated with a significant increase in resilience scores among medical students compared to controls](near-peer-mentoring-increases-resilience-medical-students.md) — related

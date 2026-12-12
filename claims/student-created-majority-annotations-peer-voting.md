@@ -66,3 +66,4 @@ Categorical analysis of student annotation subjects (Table 2): multi-cellular st
 ## Related Claims
 - [Students' perceived understanding of microscopic morphology rose from before to after annotation activities in one uncontrolled pre-post study, in both junior and senior cohorts](annotation-activities-improve-perceived-understanding.md) — related
 - [Students rated the intervention elements favorably, with annotated digital slides valued most and the entrance examination rated poor or fair by about one-fourth of students](favorable-evaluations-annotated-slides.md) — related
+- [Intervention students most commonly reported better slide recall through associations of tissue shapes and outlines with optical similarities](visual-mnemonics-shape-association-self-reported-benefit.md) — related

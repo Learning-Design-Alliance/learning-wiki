@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 106 claims (71 for, 34 mixed, 1 against) · 86 studies (47 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 28 of 86 report an effect size · 97 claims rest on one study
+> **Evidence** · 107 claims (72 for, 34 mixed, 1 against) · 88 studies (49 causal, 19 quant-synthesis, 7 review, 6 design, 4 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 29 of 88 report an effect size · 97 claims rest on one study
 
 ## Description and scope
 
@@ -146,6 +146,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [In the Management course, students in CL intervention groups reported significantly higher personal and social development outcomes than lecture-based control students (d = 0.52)](../claims/cl-higher-personal-social-development-management-ethiopia.md) [+W] — attached 2026-12-11 from Tadesse et al. (2024), which proposed "Five cooperative learning variants for structuring classroom engagement".
 - [Cooperative learning produced statistically significant pre-to-post gains in overall creative writing in 6th graders, whereas traditional lecture did not](../claims/cooperative-learning-gains-creative-writing-grade6.md) [+W] — attached 2026-12-11 from Silva et al. (2024), which proposed "Use cooperative graffiti and roundtable to increase creative writing skills and self-efficacy beliefs"; tests this page's relationship.
 - [Cooperative learning significantly increased 6th graders' self-efficacy in Portuguese](../claims/cooperative-learning-raises-portuguese-self-efficacy.md) [+W] — attached 2026-12-11 from Silva et al. (2024), which proposed "Use cooperative graffiti and roundtable to increase creative writing skills and self-efficacy beliefs"; tests this page's relationship.
+- [QR-code-supported cooperative learning significantly improved cognitive achievement from pre- to post-test, with a large repeated-measures effect, in a higher-education sport-technology course](../claims/qr-cooperative-learning-cognitive-gains.md) [+W] — attached 2026-12-12 from Rakha AH (2025), which proposed "Lesson-level design pattern: five cooperative learning techniques each supported by QR code technology".
 
 ## Illustrative design instance and observation record
 

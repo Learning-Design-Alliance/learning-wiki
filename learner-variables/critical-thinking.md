@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 258 claims (191 show a difference, 38 mixed, 29 no difference) · 181 studies (96 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 35 of 181 report an effect size · 256 claims rest on one study
+> **Evidence** · 263 claims (195 show a difference, 38 mixed, 30 no difference) · 184 studies (99 causal, 27 review, 20 associational, 12 design, 9 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 35 of 184 report an effect size · 261 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -316,6 +316,11 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Critical thinking skills significantly predicted in-depth learning performance, while GAI use alone did not, in hierarchical regression](../claims/critical-thinking-predicts-in-depth-learning-gai-use-alone-does-not.md) [+M] — learners who differ on it differ in outcomes
 - [GAI use interacted positively with critical thinking skills in predicting in-depth learning, amplifying effects for students with high critical thinking](../claims/gai-amplifies-critical-thinking-interaction-in-depth-learning.md) [+M] — an instructional effect differs with it
 - [University students used higher-order thinking skills more frequently after interacting with ChatGPT-4o during complex design problem solving](../claims/ai-use-increases-hots-frequency-diversity.md) [+M] — measured as an outcome of the instruction studied
+- [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](../claims/ct-course-raises-ctds-nursing-students.md) [+M] — measured as an outcome of the instruction studied
+- [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](../claims/chatgpt-negligible-higher-order-effects.md) [-M] — measured as an outcome of the instruction studied
+- [Critical thinking partially mediates the relationship between creative thinking and problem-solving ability in GAI-supported teacher training](../claims/gai-critical-thinking-partial-mediation.md) [+M] — learners who differ on it differ in outcomes
+- [Metacognitive thinking positively moderates the effect of creative thinking on critical thinking among pre-service teachers using GAI](../claims/gai-metacognitive-moderation-creative-critical.md) [+M] — measured as an outcome of the instruction studied
+- [The positive effect of creative thinking on critical thinking is stronger at higher levels of metacognitive thinking](../claims/gai-metacognition-simple-slopes.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 305 claims (213 show a difference, 56 mixed, 36 no difference) · 225 studies (88 causal, 51 associational, 41 review, 18 quant-synthesis, 12 qualitative, 12 theoretical, 3 design), `q1`–`q4` · 45 of 225 report an effect size · 294 claims rest on one study
+> **Evidence** · 309 claims (215 show a difference, 56 mixed, 38 no difference) · 229 studies (92 causal, 51 associational, 41 review, 18 quant-synthesis, 12 qualitative, 12 theoretical, 3 design), `q1`–`q4` · 46 of 229 report an effect size · 297 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -364,6 +364,10 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Think-aloud self-monitoring did not interact with task complexity in its effect on problem-solving performance](../claims/no-interaction-self-monitoring-task-complexity-performance.md) [-W] — an instructional effect differs with it
 - [Self-monitoring during illustration inspection was higher for prompted comparison, with no condition differences during reading or drawing](../claims/self-monitoring-during-illustration-inspection.md) [~M] — measured as an outcome of the instruction studied
 - [The majority of self-monitoring events occurred during drawing construction in the draw condition](../claims/self-monitoring-events-during-drawing-majority.md) [+M] — measured as an outcome of the instruction studied
+- [Academic goal setting increased for SEE Learning students but not for wait-list controls](../claims/see-learning-academic-goal-setting-gain.md) [+W] — measured as an outcome of the instruction studied
+- [Agency of regulation (system vs. self) has no main effect on learning performance or self-efficacy](../claims/no-agency-of-regulation-main-effect.md) [-S] — learners who differ on it differ in outcomes
+- [Experimental students reported more balanced and frequent SRL strategy use across all three categories, while nearly half of controls relied primarily on a single strategy type](../claims/srl-lms-balanced-strategy-use.md) [+M] — measured as an outcome of the instruction studied
+- [No interaction between agency of regulation and scaffolding on learning performance or self-efficacy](../claims/no-agency-scaffolding-interaction.md) [-M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

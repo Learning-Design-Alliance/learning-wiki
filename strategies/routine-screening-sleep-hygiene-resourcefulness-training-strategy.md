@@ -54,6 +54,7 @@ The article recommends that educational institutions routinely use early-detecti
 - [Implement institutional sleep guidelines, clarify 24-hour team responsibility with designated champions, and provide continuous evidence-based sleep education for night nurses](sleep-promotion-guidelines-education-strategy.md)
 - [Sleep hygiene practices such as consistent bedtime routines may support sleep, academic performance and mental health in children](sleep-hygiene-consistent-bedtime-routine.md)
 - [Provide timely mental health detection and comprehensive educational support for pupils with depression, addressing shared precursors rather than single risk factors](timely-detection-comprehensive-support-depressed-pupils.md)
+- [Train mentors to recognize early signs of depression and embed mental health strategies into the mentoring framework](train-mentors-recognize-early-depression-signs.md)
 
 ## Examples
 -

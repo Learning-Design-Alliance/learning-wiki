@@ -55,3 +55,4 @@ Step 3 ML-SEM mediation model (Figure 1) in the same 71-classroom longitudinal f
 - [Instructor body posture shows no direct effects on students' situational interest, but indirect-only mediation effects through perceived enthusiasm](posture-interest-indirect-enthusiasm-mediation.md) — related
 - [Enthusiasm for teaching the subject shows no significant relationship with students' performance, only a positive trend](enthusiasm-for-teaching-no-significant-relationship.md) — related
 - [Teachers' subject-specific enthusiasm is significantly positively related to students' performance](subject-specific-enthusiasm-positive-student-performance.md) — related
+- [Value congruence has a significant positive direct effect on teachers' work engagement, mediated by teacher enthusiasm](value-congruence-work-engagement-enthusiasm.md) — related

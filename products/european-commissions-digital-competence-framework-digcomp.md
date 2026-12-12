@@ -21,6 +21,7 @@ A European Commission framework that defines digital competence through five com
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 - **DigComp five-component framework of digital competence**: The European Commission's Digital Competence Framework (DigComp), established to identify and support EU citizens' digital competence, presents five components: information and data literacy, communication and collaboration, digital content creation, safety, and problem solving. It was updated into Digcomp 2.1 in 2017 with the same key dimensions, and sub competences can be evaluated across different levels of proficiency. In this review it is the most-used basis for assessment instruments in higher education. (Zhao Yu et al. (2021))
+- **DigComp 2.2 five-area framework of digital competence for citizens**: The Digital Competence Framework for Citizenship version 2.2 (DigComp 2.2) organises digital competence into "five areas—searching and managing information and data (formerly known as information and media literacy); communication and collaboration; content creation; safety; and problem-solving". The study targets Area 2 (communication and collaboration) through the Instagram intervention and aligns this focus with Area 6.2 of the Spanish MRCDD, communication, collaboration, and digital citizenship. (José Antonio Martínez-Domingo et al. (2025))
 
 ### Claims
 
@@ -36,3 +37,4 @@ A European Commission framework that defines digital competence through five com
 
 ## Key Sources
 - Zhao Yu, Pinto Llorente Ana María, Sánchez Gómez María Cruz. (2021). Digital competence in higher education research: A systematic literature review. Computers & Education, 168, 104212. https://doi.org/10.1016/j.compedu.2021.104212
+- José Antonio Martínez-Domingo, Inmaculada Aznar-Díaz, José María Romero-Rodríguez and Juan José Victoria-Maldonado (2025). Use of Instagram as an Educational Tool with Pre-Service Teachers and the Impact on Digital Competence in Communication and Collaboration. Educ. Sci. 15(2), 149. https://doi.org/10.3390/educsci15020149

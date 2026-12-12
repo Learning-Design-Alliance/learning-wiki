@@ -54,3 +54,4 @@ Limitation identified through student feedback and instructor observation. Stude
 - [Purely peer groups working purposefully out-of-reach problems did not fully succeed but still made significant progress, internalizable by individual members](peer-groups-did-not-fully-succeed-out-of-reach-problems.md) — related
 - [Virtual labs increase confidence but cannot fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
 - [A conceptually productive group does not ensure equitable discourse](conceptual-productivity-not-sufficient-for-equity.md) — related
+- [Some Crocodile Chemistry item pairings showed minimal progress, suggesting the virtual lab alone may not address all learning gaps](some-crocodile-chemistry-item-pairings-minimal-progress.md) — related

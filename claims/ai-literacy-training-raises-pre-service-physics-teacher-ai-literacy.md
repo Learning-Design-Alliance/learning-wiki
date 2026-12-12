@@ -64,3 +64,4 @@ Bayesian RM ANCOVA in a pre-test/post-test controlled quasi-experiment with 136 
 
 ## Related Claims
 - [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](eq-training-sel-ancova-large-effect.md) — related
+- [Pre-service teachers who completed all five AI courses scored significantly higher on total AI competency than those who had not, with a large effect size](ai-courses-significant-total-ai-competency-gain.md) — related

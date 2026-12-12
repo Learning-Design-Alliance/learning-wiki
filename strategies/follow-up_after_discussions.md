@@ -64,6 +64,7 @@ Discussion alone risks producing awareness without agency; follow-up activities 
 - [Action Research](action-research.md) — extends follow-up into sustained inquiry-and-action cycles
 - [Active Listening](active-listening.md) — the discussion skill that surfaces the issues follow-up addresses
 - [Use equity-oriented extracurricular clubs as spaces for sustained peer dialogue on urgent civic issues](gsa-dialogue-space-civic-issues-strategy.md)
+- [Close climate-action learning sequences with an action phase culminating in a collectively drafted and signed manifesto](signed-manifesto-climate-action-strategy.md)
 
 ## Related Elements
 - [Application](../elements/application.md) — follow-up actions are application of discussed content to authentic contexts

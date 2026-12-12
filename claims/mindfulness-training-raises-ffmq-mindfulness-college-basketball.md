@@ -100,3 +100,5 @@ Repeated measures ANOVA over the whole sample showed a significant "interaction 
 - [Seven-week MAIC mindfulness training reduced cognitive state anxiety in sprinters](maic-reduces-cognitive-state-anxiety-sprinters.md) — related
 - [MAIC reduced total CSAI-2 competition anxiety scores in sprinters](maic-reduces-csai2-total-sprinters.md) — related
 - [Seven-week MAIC mindfulness training reduced somatic state anxiety in sprinters](maic-reduces-somatic-state-anxiety-sprinters.md) — related
+- [An 8-week blended app-based intervention increased self-confidence in competitive tennis players relative to a control group](perform-up-increased-self-confidence.md) — related
+- [An 8-week blended app-based intervention reduced cognitive anxiety in competitive tennis players relative to a control group](perform-up-reduced-cognitive-anxiety.md) — related

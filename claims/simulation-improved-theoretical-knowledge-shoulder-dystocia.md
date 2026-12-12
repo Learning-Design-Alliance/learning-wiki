@@ -58,3 +58,4 @@ Pre-test/post-test assessment of 42 candidates in a structured simulation progra
 - [NKLM learning objectives for shoulder dystocia were achieved by most participants, with recognition of the turtle phenomenon the weakest objective](nklm-objectives-achieved-turtle-phenomenon-weakest.md) — related
 - [Simulation-based assessment revealed a 40% pass rate for interns managing failed obstetric intubation despite prior emergency training](simulation-assessment-failed-intubation-pass-rate.md) — related
 - [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related
+- [Obstetric critical care simulation training improves midwives' core competency for some emergency scenarios but not postpartum haemorrhage](simulation-cpd-improves-emonc-competency.md) — a broader claim this one bears on

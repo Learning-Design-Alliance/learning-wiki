@@ -45,6 +45,7 @@ The strategy runs think-aloud sessions in which students verbalize thoughts and 
 - [Write Alouds](write_alouds.md)
 - [Self Talk Logging](self-talk-logging.md)
 - [Develop tutorials iteratively through one-on-one think-aloud interviews and classroom refinement](quilt-iterative-development-interviews.md)
+- [Use students' own suggestions to guide iterative improvement of a game-based SEL intervention](brain-agents-student-suggested-improvements.md)
 
 ## Examples
 -

@@ -60,3 +60,4 @@ Independent-samples t-test on pre-test scores of the CAVI (n=16) and TVI (n=19) 
 - Game-based and traditional-instruction students show no significant difference in learning achievement at pre-test — related
 - [The two groups were statistically homogeneous in low knowledge of the target words before the experiment](pretest-homogeneity-semantic-mapping-rote-groups.md) — possibly the same claim (merge candidate)
 - [Before training, the experimental and control groups did not differ significantly in vocabulary knowledge achievement](grade11-pretest-vocabulary-equivalence.md) — related
+- [Pre-test vocabulary knowledge did not differ significantly between the meaning-first and form-first groups, with a small pooled effect size of 0.26](pretest-equivalence-small-effect-vocabulary-groups.md) — related

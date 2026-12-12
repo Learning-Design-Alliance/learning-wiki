@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 211 claims (99 for, 97 mixed, 15 against) · 118 studies (46 causal, 33 quant-synthesis, 13 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 29 of 118 report an effect size · 206 claims rest on one study
+> **Evidence** · 212 claims (100 for, 97 mixed, 15 against) · 119 studies (47 causal, 33 quant-synthesis, 13 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 30 of 119 report an effect size · 207 claims rest on one study
 
 ## Description and scope
 
@@ -183,6 +183,7 @@ The twelve claims listed here before that wave were read against the model on 20
 - [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](../claims/pbl-thesis-skills-autonomy-dignity-interviews.md) [+W] — attached 2026-12-11 from Kaeedi et al. (2023), which proposed "Teach postgraduate research methods through problem-based learning rather than lecture-based instruction".
 - [A 15-week PBL geometry course significantly improved problem-solving skills compared with traditional instruction](../claims/pbl-improves-problem-solving-geometric-construction.md) [+W] — attached 2026-12-11 from Tursynkulova E et al. (2023), which proposed "Four-stage PBL cycle for geometric construction problems: problem identification, research and analysis, problem-solving, reflection and evaluation"; tests this page's relationship.
 - [A 15-week PBL geometry course significantly improved creativity skills compared with traditional instruction](../claims/pbl-improves-creativity-geometric-construction.md) [+W] — attached 2026-12-11 from Tursynkulova E et al. (2023), which proposed "Four-stage PBL cycle for geometric construction problems: problem identification, research and analysis, problem-solving, reflection and evaluation".
+- [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](../claims/pbl-physics-large-gains-conceptual-problem-solving.md) [+W] — attached 2026-12-12 from Wang C et al. (2025), which proposed "Four course design principles for PBL in university physics: realism and relevance, alignment with curriculum standards, operability and focus, and a supportive environment"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

@@ -51,3 +51,4 @@ Cross-context descriptive comparison of pilot observations in Italy (N_IT = 12) 
 - [Cross-cultural study of university websites found similar technical features and audience-significant cultural emphases](callahan-university-websites-similar-features.md)
 - [The commentary poses harmony as IDC's boldest and most challenging concept for Western readers](harmony-boldest-idc-concept.md) — related
 - [Cultural context shapes preschool educators' VE priorities: Chinese teachers emphasize getting along and social harmony, while Turkish educators emphasize character traits for responsible citizenship](cultural-context-shapes-ve-priorities.md) — related
+- [Cultural and policy context moderates which teacher values are emphasized, with benevolence dominant in Western contexts and conformity and security emphasized in China](culture-moderates-teacher-value-emphasis.md) — related

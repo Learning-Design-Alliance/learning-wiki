@@ -72,3 +72,4 @@ Subgroup analysis of subject discipline under the random-effects model: science 
 - [Digital technology-assisted STEM education shows a significantly larger effect on science achievement (d=2.838) than on mathematics achievement (d=1.255)](stem-digital-effect-science-larger-than-math.md) — related
 - [Digital game-based STEM learning outperforms traditional STEM learning with a larger-than-medium pooled effect (g = 0.624)](meta1-dgbl-stem-medium-large-general-effect.md) — related
 - [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — reports the opposite
+- [BL's advantage over OL is larger for non-STEM than for STEM subjects](subject-moderates-bl-vs-ol.md) — related

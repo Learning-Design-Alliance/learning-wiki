@@ -58,3 +58,4 @@ Topic-prevalence analysis of Layers responses (N = 7,429 sentence rows) against 
 - [Participants spent much of their out-of-school time alone at home](vi-students-alone-at-home-out-of-school.md) — related
 - [Building relationships with students is a foundational social justice pedagogy in HPE, enacted through knowing students personally and caring teaching strategies](relationships-foundation-social-justice-hpe.md) — related
 - [Coaches position personalized, relationship-centered instruction as their primary value over freely available online content](personalized-coaching-value-over-free-content.md) — related
+- [Interview data indicate interdisciplinary thematic tasks drew on three-dimensional support: student foundation, subject resources, and social environment](three-dimensional-support-in-interdisciplinary-tasks.md) — related

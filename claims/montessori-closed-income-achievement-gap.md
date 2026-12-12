@@ -57,3 +57,4 @@ The review reports the Lillard et al. (2017) longitudinal lottery study in Hartf
 - [Montessori preschool children show steeper academic achievement growth than lottery-loser controls, with significant differences emerging by ages 4 and 5](montessori-preschool-academic-achievement-growth.md) — related
 - [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — possibly the same claim (merge candidate)
 - [Montessori preschool children show greater mastery orientation by the latter half of preschool](montessori-preschool-mastery-orientation.md) — related
+- [Exploratory moderator analyses suggest Montessori effects were stronger among lower-income children and boys](montessori-effects-stronger-lower-income-boys.md) — related

@@ -66,3 +66,5 @@ Visual inspection and PEM analysis for participant 1 in the single-case study; t
 - [All table tennis participants improved their adherence to individually defined foci of attention during the MFP intervention](mfp-improves-adherence-to-attentional-foci.md) — related
 - [Effects of MFP on mindfulness skills were more disparate in adolescent table tennis players, with refocusing the skill most influenced and no significant improvement in non-reaction](mfp-mindfulness-effects-disparate-adolescents.md) — related
 - [Free-throw success in competition games rose from 50% to 69% in the MFP group versus 50% to 53% in the waitlist group](mfp-game-free-throw-rate-increase.md) — related
+- [An 8-week blended app-based intervention increased awareness of internal states in competitive tennis players relative to a control group](perform-up-increased-awareness.md) — related
+- [An 8-week blended app-based intervention improved refocusing of attention in competitive tennis players relative to a control group](perform-up-increased-refocusing.md) — related

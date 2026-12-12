@@ -52,6 +52,7 @@ Because participation is optional and the game runs near the final-exam period, 
 - [Add a professor team to a course review game to heighten healthy competition](professor-team-boosts-competition-strategy.md)
 - [Offer participation incentives sized to the data burden, consulting the advisory board or IRB to avoid undue influence](sized-incentives-avoid-undue-influence.md)
 - [Run the PhysioPursuit review game with instructor-balanced teams, chapter-grouped question decks, and exam-linked incentives in the last week of class](physiopursuit-team-game-run-recipe.md)
+- [Use reward-based incentives such as points and badges to sustain motivation in grammar practice](ai-reward-incentives-grammar-motivation.md)
 
 ## Examples
 -

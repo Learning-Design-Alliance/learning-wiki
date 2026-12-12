@@ -56,6 +56,7 @@ The article's procedure: students receive explicit genre instruction, draft inde
 - [Support interactional cycles that integrate explanation, testing, and revision during collaborative AI system design](support-explanation-testing-revision-cycles.md)
 - [ChatGPT proofread-and-edit writing routine with explained suggestions and before-and-after snapshots](chatgpt-proofread-edit-explain-writing-procedure.md)
 - [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
+- [Draft-first hybrid feedback protocol: unassisted initial draft, guided Copilot interaction, then teacher evaluation](draft-first-copilot-feedback-protocol.md)
 
 ## Examples
 -

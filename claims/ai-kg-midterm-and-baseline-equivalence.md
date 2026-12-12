@@ -76,3 +76,5 @@ Table 1 of the cluster-randomized trial reports baseline prerequisite (Human Ana
 - [Post-treatment progress in topic development did not differ significantly between simulation and control groups](topic-development-progress-non-significant.md) — related
 - [FC physiology teaching yields higher scores in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
 - [No significant difference between DPC and traditional groups in basic knowledge mastery ratings](dpc-basic-knowledge-mastery-no-difference.md) — related
+- [Experimental-group students scored significantly higher than controls on the first (midterm) exam](srl-lms-higher-midterm-exam-score.md) — related
+- [No significant difference between groups on the second (final) exam, with the control group's median higher](srl-lms-no-final-exam-difference.md) — related

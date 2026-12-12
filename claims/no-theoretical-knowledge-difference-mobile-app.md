@@ -52,3 +52,4 @@ In the randomized controlled study, the m-learning group scored 7.21 ± 1.988 an
 - [Students using the busuu mobile app alongside lessons improved language test performance (+2.2%) while the control group declined (-3.1%), a statistically significant post-measurement difference (p=.013)](busuu-experimental-group-gains-control-declines.md) — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
 - [Hybrid standardized patient simulation plus mobile application training produced higher clinical surgical nursing competence scores than a mobile-app-only hospital course](hybrid-sim-mobile-app-clinical-competence-gain.md) — related
+- [No significant intergroup difference in post-test scores between the experimental and control groups](no-intergroup-difference-post-test.md) — related

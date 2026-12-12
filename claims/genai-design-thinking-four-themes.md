@@ -70,3 +70,4 @@ Qualitative thematic analysis of 112 student reflections from the 12-week course
 - [Teachers transitioned from using AI for basic routine tasks to leveraging it as a tool for innovation](ai-use-transition-routine-to-innovation.md) — related
 - [Emergency nurses hold a cautious acceptance attitude toward human-machine collaboration and manually verify AI outputs](nurses-cautious-acceptance-verify-ai-outputs.md) — related
 - [Qualitative themes converged with the quantitative profile on usefulness and enthusiasm but diverged on output quality, surfacing a reliability-sceptical minority](qualitative-divergence-output-quality-reliability-sceptics.md) — related
+- [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related

@@ -56,3 +56,4 @@ FER output aligned across group members showed surprise was the most shared emot
 - [Students were surprised at how physics and dance came together and valued the plushies, collaboration, and final end product](student-feedback-physics-dance-connection.md) — related
 - [Qualitative observation: app users expressed more frequent and intense emotions during graph matching, while students in both conditions were highly collaborative and on task](app-use-more-intense-emotions-collaboration-both-groups.md) — related
 - [Confronting Bell's theorem violations generated productive cognitive conflict rather than resistance to conceptual change](productive-cognitive-conflict-bell-theorem.md) — related
+- [Anger was the emotion students most frequently reported as leading to loss of control](anger-most-frequent-loss-of-control-emotion.md) — related

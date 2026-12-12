@@ -197,3 +197,4 @@ Cross-unit thematic findings from the seven-respondent survey case study; the ar
 - [Teachers evaluate digital professional development positively overall, though often with criticism or suggestions for improvement](otpd-positive-teacher-evaluations.md) — related
 - [AI curricular integration is constrained by four barrier domains: infrastructure deficiencies, financial costs, data privacy concerns, and faculty digital readiness gaps, varying by institutional resource level](socio-technical-barriers-ai-curricula.md) — related
 - [Mathematics educators face limited subject-specific professional development, insufficient time and institutional support, and varying levels of technological proficiency when developing TPACK](tpack-mathematics-implementation-obstacles.md) — related
+- [Science communication in the AI era must actively counteract bias in AI outputs to remain inclusive](ai-bias-inclusive-science-communication.md) — related

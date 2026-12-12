@@ -50,3 +50,4 @@ Between-group standardized mean differences from the six-week randomized control
 - [Wearable IoT device use showed minimal effects on explosive leg strength and small effects on upper-body and core strength measures in college freshmen](wearable-iot-strength-measures-minimal-effects.md) — related
 - [A one-academic-year HIIT-style vigorous physical activity intervention delivered during school PE did not significantly improve cardiorespiratory fitness in young adolescents](fit-to-study-null-crf.md) — related
 - [Specialist PE teachers were more effective in improving anaerobic abilities than generalist teachers, while no difference in aerobic abilities was observed](specialist-pe-anaerobic-not-aerobic-advantage.md) — related
+- [Gender moderated intervention responses: females improved more in coordination-based tasks and males showed greater aerobic performance gains](gender-moderation-ef-pa-effects.md) — related

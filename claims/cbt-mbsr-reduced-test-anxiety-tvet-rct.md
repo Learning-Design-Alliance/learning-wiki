@@ -62,3 +62,4 @@ Mixed repeated-measures ANOVA in an RCT of 483 TVET students randomized to treat
 - [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related
 - [CBCS produced a significant posttest reduction in PSS scores versus waitlist control](cbcs-significant-posttest-pss-reduction-vs-waitlist.md) — related
 - [SD-R-based online interventions increase the personal resource mindfulness in higher education students, with effects persisting at follow-up](sdr-intervention-mindfulness-increase.md) — related
+- [CBT significantly reduced test anxiety — emotional, worry and overall — among adolescents relative to waitlist control](cbt-reduces-test-anxiety-adolescents-rct.md) — related

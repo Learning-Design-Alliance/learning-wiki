@@ -49,3 +49,4 @@ Heterogeneity assessment across the 16 pooled randomized controlled trials using
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [PBL's examination-score advantage holds across student majors, publication years, and class sizes, but heterogeneity remains high in all subgroups](pbl-exam-subgroup-analyses-heterogeneity.md) — related
 - [High heterogeneity (I2=93%, p<0.00001) among the studies of case-based learning effectiveness](high-heterogeneity-i2-93-cbl-studies.md) — related
+- [Pharmacy students achieved high learning scores on the project-based business canvas examination](high-project-based-learning-scores-canvas-exam.md) — related

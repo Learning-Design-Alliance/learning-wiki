@@ -89,3 +89,4 @@ The review reports Sisk et al.'s (2018) meta-analysis of mindset-achievement cor
 - [In the highest-quality evidence (six studies meeting at least 60% of best-practices criteria), the effect of growth mindset interventions on achievement is non-significant (d = 0.02)](highest-quality-studies-null-effect.md) — related
 - [Mind-set interventions show weak overall effects on achievement, with some support that low-SES or academically at-risk students might benefit](mindset-intervention-effects-weak-subgroup-benefit.md) — related
 - [Growth mindset correlates positively with grit and grit correlates positively with mathematics achievement](growth-mindset-grit-correlations.md) — related
+- [Mindset interventions show small and contested effects on academic achievement, challenging robustness claims](mindset-intervention-effects-small-and-contested.md) — possibly the same claim (merge candidate)

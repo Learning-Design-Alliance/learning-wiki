@@ -49,3 +49,4 @@ Reported in this article's discussion, attributing the survey finding to Chung e
 - [Most surveyed college leaders report written GenAI responsible-use policies, but decision-making is largely left to educators](majority-college-leaders-written-genai-policies.md) — related
 - [Qualitative findings identified plagiarism, student overreliance on AI, and a barrier of reconciling institutional policy gaps with personal ethical values](qualitative-genai-challenges-policy-gap-barrier.md) — related
 - [A 2024 global survey found 86% of students use AI tools while 80% report institutional policies are unclear or inadequate](survey-86-percent-students-use-ai-80-percent-policies-unclear.md) — related
+- [International student surveys report that large majorities of students already use AI tools in their studies, with UK use rising sharply year on year.](student-majorities-use-ai-in-studies-surveys.md) — related

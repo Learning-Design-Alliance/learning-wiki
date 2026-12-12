@@ -47,3 +47,4 @@ Qualitative evidence from student interviews on topics such as fluid dynamics an
 ## Related Claims
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — a broader claim this one bears on
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](sticky-expectations-impede-reform.md) — related
+- [Students shift focus from points to learning and find specifications grading transparent, though some oppose the removal of partial credit](specs-grading-student-reactions.md) — a narrower finding that bears on this claim

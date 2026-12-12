@@ -50,3 +50,4 @@ Descriptive analysis of the 398-student sample (224 boys, 174 girls; Table 2) co
 
 ## Related Claims
 - [A significant time-by-condition-by-gender interaction in self-efficacy during training: girls rose in experimental conditions and fell in control, boys the opposite](time-condition-gender-interaction-self-efficacy.md) — related
+- [Urban boys reported significantly higher achievement motivation than rural boys, with no significant urban-rural difference among girls](urban-boys-higher-achievement-motivation.md) — related

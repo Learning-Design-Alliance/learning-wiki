@@ -53,3 +53,4 @@ Dynamic structural equation modelling of 20 school days of ambulatory assessment
 - [Daily self-regulation and mastery goals uniquely contribute to daily perceived academic success, but daily WM does not](daily-self-regulation-mastery-goals-predict-daily-academic-success.md) — related
 - [Daily WM is not significantly associated with daily self-regulation at either level in either study](daily-wm-not-associated-with-daily-self-regulation.md) — related
 - [Daily mastery goals predict same-day academic success in Grade 5 students](daily-mastery-goals-predict-same-day-academic-success.md) — related
+- [Perceived peer acceptance in Co-Curricular Activities predicts gains in academic and non-academic outcomes primarily through mastery-approach goals among Singapore primary students](cca-peer-acceptance-mastery-goals-outcomes-singapore.md) — related

@@ -69,3 +69,4 @@ Working memory under vestibular stimulation in the repeated study: the female-ma
 - [VR-aided basketball training produces statistically and actually greater semester gains in psychophysiological performance indicators than traditional training](vr-training-greater-psychophysiological-gains.md) — related
 - [VR-aided basketball training improves athlete mental health (WEMWBS) more than traditional training, for both male and female students](vr-training-greater-mental-health-gains.md) — related
 - [Simulator sickness shows significant gender differences in VR trauma simulation acceptance, with women more susceptible to nausea and dizziness.](vr-simulator-sickness-gender-differences.md) — related
+- [Gender moderated intervention responses: females improved more in coordination-based tasks and males showed greater aerobic performance gains](gender-moderation-ef-pa-effects.md) — reports the opposite

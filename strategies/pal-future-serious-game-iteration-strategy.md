@@ -50,6 +50,7 @@ Based on teacher and student feedback, the article recommends developing the nex
 - [Iteratively add complex clinical content and refine difficulty level before a full trial](add-complex-clinical-content-next-iteration-strategy.md)
 - [Provide more direct instructions and adapt game difficulty and content to the setting and audience](setting-specific-game-instructions-and-difficulty.md)
 - [Design serious games to mirror the real clinical environment and increase interaction speed and feedback](realistic-environment-fast-feedback-game-design.md)
+- [Use students' own suggestions to guide iterative improvement of a game-based SEL intervention](brain-agents-student-suggested-improvements.md)
 
 ## Examples
 -

@@ -123,3 +123,4 @@ One student's account in the ethics theme of the same 25-student interview study
 - [AI use interacts with self-efficacy in a self-reinforcing dependency cycle, and produces AI guilt and AI entitlement reflecting normative tension around effort and authorship](ai-emotional-harms-self-efficacy-guilt.md) — related
 - [Productive genAI use was associated with limiting it to small, well-understood steps and double-checking its output](productive-genai-use-small-steps-verification.md) — related
 - [The authors hypothesize that artifact-level GenAI guidance will increase students' sense of agency and engagement with their own learning](artifact-level-guidance-student-agency-hypothesis.md) — related
+- [A majority of students demand involvement in their institutions' AI decision-making, but few believe the university actively seeks their feedback.](students-demand-ai-decision-involvement.md) — related

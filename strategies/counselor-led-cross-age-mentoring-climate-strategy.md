@@ -51,6 +51,7 @@ The article recommends school counselors deliver cross-age peer mentoring—pair
 - [Use older students as tutors in resource-limited settings to enhance academic outcomes](older-students-as-tutors-resource-limited-settings.md)
 - [Recommend students read quality books as one possible way to improve mental health](recommend-quality-books-mental-health.md)
 - [Use experiential learning strategies alongside blended learning, including cross-age peer tutoring, pro and con grids, games, and mnemonics](experiential-plus-blended-learning-strategies.md)
+- [Co-design participatory mental health interventions with students, such as peer mentoring, student-led platforms, and literacy campaigns](participatory-co-created-mental-health-interventions.md)
 
 ## Examples
 -

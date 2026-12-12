@@ -48,3 +48,4 @@ One-way ANOVA of TGMD-3 scores in the Results section for 817 children aged 3–
 ## Related Claims
 - [Screen time predicts gross motor movement total score after controlling for age and gender (β = -0.689)](screen-time-predicts-gross-motor-regression-left-behind-children.md) — related
 - [Average daily screen time of left-behind children increases with age, with >2 h/d detection rates ranging from 22.43% to 33.73%](screen-time-increases-with-age-left-behind-children.md) — related
+- [The likelihood of gross motor developmental delay increased with age in multivariable regression (OR = 2.8 and OR = 6.635)](age-increases-gmd-delay-risk-or-6-635.md) — related

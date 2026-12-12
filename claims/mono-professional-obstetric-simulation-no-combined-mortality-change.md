@@ -66,3 +66,4 @@ Stepped-wedge cluster randomized trial at Mulago National Referral Hospital, Uga
 - [The authors hypothesize simulation-based LDHF/m-Mentoring will yield better satisfaction, knowledge and skill outcomes and greater cost-effectiveness than group-based training](ldhf-hypothesis-better-outcomes-cost.md) — related
 - [mLearning did not significantly reduce perinatal mortality or stillbirth rates in the one patient-outcome study](mlearning-patient-outcomes-not-significant.md) — related
 - [The education effect was driven by reductions in non-administration for reasons other than patient refusal](education-reduced-non-administration-for-other-reasons.md) — related
+- [Low-dose high-frequency onsite clinical mentorship in EmONC improved referral and breech delivery outcomes in a rural Kenyan hospital](ldhf-clinical-mentorship-improved-emonc-outcomes-kenya.md) — reports the opposite

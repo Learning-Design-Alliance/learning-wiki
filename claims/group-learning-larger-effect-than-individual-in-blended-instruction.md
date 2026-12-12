@@ -51,3 +51,4 @@ Moderator analysis comparing two learning organization forms coded across the po
 - [Online teaching proportion significantly moderates effects, with 50% online composition yielding the largest effect (SMD = 0.792) and both extremes the smallest](fifty-percent-online-proportion-largest-blended-effect.md) — related
 - [Teaching period significantly moderates blended instruction effects, with one to three months producing the largest effect (SMD = 0.845)](teaching-period-moderates-blended-instruction-effects.md) — related
 - [Blended instruction most strongly improves learning motivation (SMD = 0.936), with effects across six performance dimensions not significantly different](blended-instruction-dimension-effects-motivation-strongest.md) — related
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related

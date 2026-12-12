@@ -48,3 +48,4 @@ In the RCT, 371 Grade 7–9 students were randomly assigned to utility value ref
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [A personal utility prompt in journal writing improves learning motivation and comprehension](personal-utility-prompt-motivation-comprehension.md) — related
 - [Combining utility value of distinguishing with conditional knowledge fosters interleaving of confusable categories (Abel et al., 2024)](utility-value-conditional-knowledge-foster-interleaving.md) — related
+- [Combining strategic game mechanics with direct reflection prompts significantly increases upper secondary students' utility value for a financial literacy game over time](utility-value-interaction-strategic-mechanics-direct-prompts.md) — related

@@ -68,3 +68,4 @@ Perception data from the mixed-methods study of 30 first-year EAP students, anal
 - [Students did not show a clear preference for writing hints with or without the GPT-4 scaffold](no-clear-preference-gpt4-scaffold.md) — related
 - [Students valued the balance, clarity, specificity, and immediacy of AI feedback, but reported mixed emotions, context-recognition failures, and technical problems](student-perceptions-of-ai-feedback-mixed.md) — related
 - [Teachers often believe their feedback is clear and constructive, but students frequently perceive it as insufficiently tailored, actionable, or too grade-focused](teacher-student-feedback-perception-mismatch.md) — related
+- [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](ai-feedback-immediacy-advantage-precision-limitation.md) — related

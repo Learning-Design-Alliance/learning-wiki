@@ -55,3 +55,4 @@ Cross-profile comparison of reported resource-use frequencies in the discussion 
 - [Relationship-centered near-peer support from young adults (ages 18-24) creates conditions for student engagement with mental health support across YMHC sites](near-peer-support-drives-youth-engagement-ymhc.md) — related
 - [Senior tutors in a structured near-peer program enacted five major domains of tutoring practice spanning academic, behavioral, and emotional support](five-domains-peer-tutoring-practice.md) — related
 - [When given the choice, fourth graders doing math exercises online request help from classmates about three times more often than from their teacher](classmates-chosen-over-teacher-threefold.md) — related
+- [Student well-being is impacted by instructor and peer relationships, course design, and academic resources, and the relationship with learning is bi-directional](curriculum-design-impacts-student-wellbeing.md) — related

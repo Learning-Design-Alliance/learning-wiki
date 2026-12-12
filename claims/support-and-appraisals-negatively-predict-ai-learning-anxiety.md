@@ -58,3 +58,4 @@ SEM structural model in the same 547-student sample. The article reports that "A
 - [Academic self-efficacy does not significantly predict academic stress, and social influence does not directly predict AI dependence](ase-stress-and-si-dependence-null-paths.md) — related
 - [Instructors' self-efficacy positively affects perceived ease of use of e-learning platforms in Nigerian universities](self-efficacy-predicts-ease-of-use-nigerian-instructors.md) — related
 - [Student self-reported anxiety is negatively correlated with perceived instructor support in large introductory biology classes](anxiety-negatively-correlated-perceived-instructor-support.md) — related
+- [Self-efficacy enhances pleasure while anxiety diminishes self-efficacy in AI-driven learning](self-efficacy-pleasure-anxiety-pathways.md) — related
