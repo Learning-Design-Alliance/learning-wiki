@@ -50,3 +50,4 @@ Posthoc comparison following ANOVA of post-test MSLQ self-efficacy scores (Table
 - [Grid Model curriculum raises task value post-test scores of public-school students relative to controls](grid-model-raises-task-value-public-schools.md) — related
 - [Within the public-school experimental group, internal goal orientation and self-efficacy increased from pre-test to post-test](grid-model-public-within-group-gains.md) — related
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
+- [Experimental participants reported lower laboratory-related anxiety, with more modest self-efficacy gains](ai-virtual-lab-anxiety-reduction-self-efficacy.md) — related

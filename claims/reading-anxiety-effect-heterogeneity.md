@@ -47,3 +47,4 @@ The meta-analysis examined between-study heterogeneity with the Q and I2 statist
 ## Related Claims
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — a broader claim this one bears on
 - [Poor readers show moderately elevated anxiety compared to typical readers (d = 0.41)](poor-readers-elevated-anxiety.md) — related
+- [Reading anxiety–reading achievement effect sizes were significantly heterogeneous (Q = 996, p < .001)](significant-heterogeneity-in-reading-anxiety-effect-sizes.md) — possibly the same claim (merge candidate)

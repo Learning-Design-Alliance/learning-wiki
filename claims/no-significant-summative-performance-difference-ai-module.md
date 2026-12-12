@@ -54,3 +54,4 @@ One-way ANOVA comparing final grades across three modules for the same cohort (n
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - Students taught with a VFT module show significantly higher overall achievement gains than students taught with conventional methods for Colonization and Succession in Mangrove Ecosystems — related
 - A significant Group x Time interaction indicates the VFT group's overall achievement improved more from pre-test to post-test than the conventional group's — related
+- [Pre-test academic achievement showed no statistically significant difference between the AI-assisted experimental group and the traditionally taught control group](pretest-no-significant-difference-ai-assisted-versus-traditional-groups.md) — related

@@ -71,3 +71,4 @@ Heterogeneity assessment in the CHE meta-analysis of 60 effect sizes nested in n
 - [Effects of writing interventions are highly heterogeneous across Turkish thesis studies (I² = 88.2% for all outcomes)](substantial-heterogeneity-writing-intervention-effects.md) — related
 - [Effects of AWE feedback are significantly heterogeneous, so automated feedback is not a single-consistent intervention](awe-feedback-heterogeneous-effects.md) — a narrower finding that bears on this claim
 - [Effect sizes for mathematics game-based learning are heterogeneous in magnitude and direction](gbl-math-effect-size-heterogeneity.md) — a narrower finding that bears on this claim
+- [Reading anxiety–reading achievement effect sizes were significantly heterogeneous (Q = 996, p < .001)](significant-heterogeneity-in-reading-anxiety-effect-sizes.md) — related

@@ -65,3 +65,4 @@ The review's synthesis of controlled studies found that "most studies with contr
 - [The review reports domain-specific benefits of VR over traditional teaching approaches in road safety, basketball, Hajj training and abstract subjects](vr-domain-specific-benefits-over-traditional-teaching.md) — related
 - [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related
 - [Most comparative studies report PBL superior or equal to traditional methods for learning and knowledge acquisition, with heterogeneous designs](pbl-academic-performance-mostly-favorable.md) — reports the opposite
+- [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — related

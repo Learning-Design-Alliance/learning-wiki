@@ -47,3 +47,4 @@ Results section of the randomized quasi-experiment (SB-VLS n = 18 vs VLD n = 17)
 - [Intrinsic motivation, self-efficacy, and knowledge showed large pre-to-post increases in the SB-VLS group during a molecular cloning unit](sb-vls-large-within-group-gains-motivation-efficacy-knowledge.md) — related
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
+- [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — related

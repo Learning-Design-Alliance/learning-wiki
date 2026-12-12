@@ -89,3 +89,4 @@ Meta-analysis of 2 studies (100 students) on aseptic awareness. The pooled estim
 - [PBL-CBL improves physical examination and case analysis performance relative to LBL](pbl-cbl-physical-exam-case-analysis.md) — related
 - [SOM-PBL improves monitoring technology application and adverse-event management subdomains but not clinical decision-making or aseptic technique](som-pbl-subdomain-mixed-results.md) — related
 - [Experimental group outperformed control in clinical case synthesis, emergency management, and aseptic compliance on instructor evaluations](flipped-boppps-instructor-evaluation-advantages.md) — related
+- [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related

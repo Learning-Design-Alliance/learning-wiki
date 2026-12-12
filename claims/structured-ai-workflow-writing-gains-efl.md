@@ -100,3 +100,4 @@ Baseline equivalence analysis using independent-samples t-tests on pretest score
 - [ChatGPT feedback produced greater English academic writing gains than traditional teacher feedback over 16 weeks](chatgpt-feedback-greater-writing-gains-than-teacher-feedback.md) — related
 - [WhatsApp-based task instruction produced significantly higher overall paragraph writing performance than conventional process-writing teaching after one semester.](whatsapp-tasks-outperform-conventional-writing-instruction.md) — related
 - [AI-assisted instruction produced significantly larger writing score gains than conventional instruction, with an effect size of d = 1.03](ai-writing-gains-pakistani-esl.md) — related
+- [Students taught through traditional lecture-based instruction achieved significantly higher post-test achievement than students taught with an AI assistant](traditional-lectures-outperform-ai-assistants-achievement-test.md) — related

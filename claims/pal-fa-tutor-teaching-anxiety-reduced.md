@@ -46,3 +46,4 @@ LMM pre–post analysis of the 33-item Teaching Anxiety Scale completed by the 1
 - [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](pal-fa-group-time-interactions-all-outcomes.md) — a broader claim this one bears on
 - [Experimental-group posttest anxiety scores were significantly lower than control-group posttest scores, with no changes in the control group](peer-tutoring-beats-control-on-anxiety-posttest.md) — related
 - [Peer tutors receiving structured formative assessment reported significantly higher teaching self-efficacy than control tutors (η2 = 0.15)](pal-fa-tutor-teaching-self-efficacy.md) — related
+- [Experimental participants reported lower laboratory-related anxiety, with more modest self-efficacy gains](ai-virtual-lab-anxiety-reduction-self-efficacy.md) — related

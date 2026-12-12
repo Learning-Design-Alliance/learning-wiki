@@ -70,3 +70,4 @@ Document analysis within the review: the authors note the 1998 CLT theory articl
 - [The article attributes anxiety's inhibiting effect on e-learning adaptation to cognitive load: mental effort spent on anxiety reduces effort available for e-learning](cognitive-load-explanation-anxiety-elearning.md) — related
 - [Bringing desirable difficulties into real-world education requires addressing motivational factors, including learners' expectations, goals, and motivation to adopt the strategies](motivation-required-to-adopt-desirable-difficulties.md) — related
 - [KLI frames the desirable-difficulties versus cognitive-load opposition as resolvable by differences in kinds of knowledge components, learning events, and assessment events](kli-desirable-difficulties-cognitive-load-opposition.md) — related
+- [Reading-specific anxiety is missing from current theories of reading development](reading-anxiety-missing-from-theories-of-reading-development.md) — related

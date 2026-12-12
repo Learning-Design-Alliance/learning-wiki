@@ -50,3 +50,4 @@ Quasi-experimental comparison in three classes of an Anatolian Vocational High S
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Dominant misconceptions persisted from pre-test to post-test, concentrated in questions on Newton's second and third laws, zero vector-sum of forces, and circular motion](persistent-dms-newton-laws-vector-circular.md) — related
 - [The EJS PbI treatment produced no significant advantage over traditional instruction on Newton's 3rd Law post-test items](ejs-pbi-no-significant-newtons-third-law-gain.md) — related
+- [AI-mediated instruction was associated with greater reduction of prevalent microbiology misconceptions than control instruction](ai-mediated-instruction-misconception-reduction.md) — related

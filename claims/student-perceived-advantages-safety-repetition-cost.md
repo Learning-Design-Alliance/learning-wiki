@@ -49,3 +49,4 @@ Structured questionnaire of all 1282 participants (Table 2). Standardized experi
 - [The most frequently reported challenge of virtual simulation teaching is its lack of realism, alongside operational complexity, English-language demands, cultural mismatch, and adverse physical reactions](vs-challenges-realism-and-usability.md) — related
 - [Training intensity was not equivalent between groups, confounding the comparison of VR versus mannequin-based training](vr-training-intensity-confound.md) — related
 - [Simulation cost reporting in medical education research is severely deficient, with only a small fraction of comparative studies mentioning costs](simulation-cost-reporting-deficient.md) — related
+- [Virtual laboratories achieved an 80.9% reduction in per-student course delivery costs while providing unlimited access](virtual-lab-course-delivery-cost-reduction.md) — related

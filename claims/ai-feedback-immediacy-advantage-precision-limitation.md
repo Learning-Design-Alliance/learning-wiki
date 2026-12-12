@@ -71,3 +71,4 @@ Same question, negative aspects of AI feedback: "the most commonly reported issu
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
 - [Persistent challenges include feedback inaccuracy, learner overreliance, and limited transparency](customized-ai-writing-persistent-challenges.md) — related
 - [Experimental-group pre-service teachers mostly valued the combination of AI and teacher feedback as serving different roles, though a minority preferred teacher feedback](eg-valued-complementary-ai-teacher-feedback-roles.md) — related
+- [Focus group participants valued AI-assisted learning for efficiency, immediacy, and independence but reported it lacked the empathy and relational warmth of human instruction](focus-groups-ai-efficiency-versus-human-empathy.md) — related

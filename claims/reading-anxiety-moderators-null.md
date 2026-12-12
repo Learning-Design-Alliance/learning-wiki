@@ -3,6 +3,7 @@ type: claim
 title: Learning disability status, gender, reading domain, and age do not significantly moderate the reading anxiety–achievement correlation
 description: Learning disability status, gender, reading domain, and age do not significantly moderate the reading anxiety–achievement correlation
 id: reading-anxiety-moderators-null
+aliases: [no-significant-moderators-of-reading-anxiety-achievement-association]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -27,7 +28,10 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q4 i?` None of the four theory-driven moderators (learning disability status, gender, reading domain, age) significantly moderated the association. [→ Johnson Rachelle M. 2026](#johnson-rachelle-m-2026)
+
+`q3 i?` Learning disability status, gender, reading domain, and age were not significant moderators. [→ Rachelle M. Johnson 2026](#johnson-rachelle-m-2026)
 
 ## Evidence
 
@@ -41,13 +45,28 @@ Moderator analyses were performed using robust variance estimation for the prere
 
 > "Learning disability status, gender, reading domain, and age were not significant moderators."
 
+<!-- merged 2026-12-12 from no-significant-moderators-of-reading-anxiety-achievement-association: that page's entry for this study, which differed from the one above, kept verbatim.
+### Rachelle M. Johnson 2026
+
+Rachelle M. Johnson, Maxine Schaefer, Cynthia U. Norris, Richard K. Wagner, & Sara A. Hart. (2026). The Association between Reading Anxiety and Reading Achievement: A Meta-Analysis and Systematic Review. Psychological Bulletin. https://doi.org/10.1037/bul0000517
+
+`q3 · i?`
+
+Moderator analyses were performed using robust variance estimation, and no statistically significant moderation was found for any of the four moderators; equivalence was not tested.
+
+> "Learning disability status, gender, reading domain, and age were not significant moderators."
+-->
+
 ## Discussion
 
 
+
 ## Learner Variables
+
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
 - [Demographic moderators (child gender, parent gender, ethnicity, sample type, socio-economic status) show limited moderating effects on the self-efficacy–partnership association](limited-demographic-moderators.md) — related
 - [Age, gender, developmental status, SES, and sample region do not significantly moderate the inhibitory control–mathematical ability correlation](no-demographic-moderation-inhibitory-control-math.md) — related
 - [Exploratory moderation analyses found no significant moderators (age, gender, SES, baseline self-control, baseline life events) of the life events–self-control relation](no-moderators-life-events-self-control.md) — related
