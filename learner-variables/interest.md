@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 349 claims (252 show a difference, 54 mixed, 43 no difference) · 240 studies (106 causal, 64 associational, 23 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 61 of 240 report an effect size · 342 claims rest on one study
+> **Evidence** · 350 claims (252 show a difference, 55 mixed, 43 no difference) · 241 studies (107 causal, 64 associational, 23 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 62 of 241 report an effect size · 343 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -394,6 +394,7 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Combining strategic game mechanics with direct reflection prompts significantly increases upper secondary students' utility value for a financial literacy game over time](../claims/utility-value-interaction-strategic-mechanics-direct-prompts.md) [+M] — measured as an outcome of the instruction studied
 - [Post hoc comparisons show group III (strategic, direct) higher in utility value than group II (random, open) after r1, g2, and r2, and group I higher than group II after g1 and r1](../claims/post-hoc-group-iii-higher-utility-value-than-group-ii.md) [+M] — measured as an outcome of the instruction studied
 - [Utility value showed significant time and group main effects across the Moonshot intervention](../claims/utility-value-time-and-group-main-effects-moonshot.md) [+M] — measured as an outcome of the instruction studied
+- [At-risk writers reported lower writing enjoyment; enjoyment stayed stable for them but declined significantly for developing writers](../claims/enjoyment-lower-at-risk-declining-developing.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

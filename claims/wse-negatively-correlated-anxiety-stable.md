@@ -53,3 +53,4 @@ Pearson correlations in the same quasi-experimental nursing cohort using the STA
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related
 - [Students entering nursing with only high school credits earn the lowest writing grades while reporting similar WSE and anxiety, suggesting inexperienced students over-inflate self-assessed writing self-efficacy](high-school-entry-lowest-grades-similar-wse.md) — related
 - [Online and classroom delivery of discipline-specific writing instruction show no differences on most outcomes, with mixed final-grade results across online sections](online-classroom-writing-instruction-comparable.md) — related
+- [At-risk writers reported lower writing self-efficacy than developing writers, stable over time and unaffected by feedback type](at-risk-writers-lower-stable-self-efficacy.md) — related

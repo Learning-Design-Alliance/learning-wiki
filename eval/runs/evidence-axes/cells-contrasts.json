@@ -147430,5 +147430,29 @@
  "media-design\tvisual-presence video feedback\twritten feedback": {
   "label": "video feedback vs written feedback",
   "treatment_is_a": true
+ },
+ "feedback-presence\tin-text comments\tlearning unit without additional feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\trubric plus exemplar feedback and in-text comments\tlearning unit without additional feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tin-text comments\tlearning unit without additional feedback": {
+  "label": "in-text comments vs no additional feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\trubric plus exemplar feedback\tlearning unit without additional feedback": {
+  "label": "rubric plus exemplar feedback vs no additional feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\trubric plus exemplar feedback and in-text comments\tlearning unit without additional feedback": {
+  "label": "rubric plus exemplar feedback and in-text comments vs no additional feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpost-intervention enjoyment\tpre-intervention enjoyment": {
+  "label": "post-intervention vs pre-intervention",
+  "treatment_is_a": true
  }
 }
