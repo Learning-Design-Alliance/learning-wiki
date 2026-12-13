@@ -209,3 +209,4 @@ gamified vocabulary practice.
 - [Adding the digital platform and certification to gamification improved final grades over gamification alone](platform-plus-gamification-beats-gamification-alone.md) — a narrower finding that bears on this claim
 - [Gamified VR environments enhance extrinsic motivation while AR fosters intrinsic and socially supported motivation in ESL learners](gamified-vr-extrinsic-ar-intrinsic-motivation-esl.md) — a narrower finding that bears on this claim
 - [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — a narrower finding that bears on this claim
+- [Gamification shows a large statistically significant overall positive effect on student learning outcomes in educational settings (g = 0.822)](gamification-large-overall-effect-learning-outcomes.md) — related

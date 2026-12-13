@@ -48,3 +48,4 @@ In the same prospective pre-post study, a study team member present at every pro
 - [Errors during selective neck dissection were most likely to occur during dissection of the internal jugular vein](errors-most-likely-internal-jugular-vein-dissection.md) — related
 - [In one single-group pre-post study, the number of surgical errors residents committed during selective neck dissection fell from 91 to 41 after exposure to a high definition video teaching module](hdvm-reduces-surgical-errors-neck-dissection.md) — related
 - [Simulation training showed no statistically significant differences on secondary operating-room endpoints (operation time, resident operating proportion, takeovers, conversion)](no-significant-secondary-endpoint-differences.md) — related
+- [OCHRA detects reduced technical errors after training interventions such as video teaching modules and self-administered checklists](ochra-detects-training-intervention-error-reduction.md) — related

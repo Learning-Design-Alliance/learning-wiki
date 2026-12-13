@@ -90,3 +90,4 @@ Control-variable estimates in the DID models; "The positive impact of college en
 - [Demographic variables showed negligible relationships with content knowledge posttests and teaching method](demographics-negligible-relationship-achievement-treatment.md) — reports the opposite
 - [All five thematic subtests of the MCQ entrance exam are significant predictors of academic success in the Master of Public Health program](mcq-subtests-significant-predictors-mph.md) — a broader claim this one bears on
 - [Female sex is independently associated with higher odds of achieving University Entrance than male sex in the Pacific Islands Families cohort](female-sex-higher-university-entrance-odds.md) — related
+- [Proxies of teachers' cognitive abilities (college entrance exam and basic skills test scores) show at most small positive relations with teacher effectiveness](cognitive-ability-proxies-small-positive-relations.md) — related

@@ -56,3 +56,4 @@ Second-hand finding reported in the review's discussion of plagiarism concerns: 
 - [AI-detection tools can detect raw ChatGPT output but provide a weak standard of evidence, raising false-allegation concerns](ai-detection-tools-weak-evidence-standard.md) — related
 - [AI essays passed plagiarism detection, scoring 2 ± 1% on Grammarly and 7 ± 2% on TurnitIn](ai-essays-pass-plagiarism-detection.md) — a narrower finding that bears on this claim
 - [Similarity-based detection of AI-generated code (MOSS, JPlag) is weak when few submissions are AI-generated and significantly more accurate when AI submissions reach 50%](similarity-detection-depends-on-ai-submission-rate.md) — related
+- [A cited case study found ChatGPT-generated assignments easily passed plagiarism detection tools like Turnitin, leading the review to report that traditional performance-based evaluation is insufficient](chatgpt-work-passes-turnitin-plagiarism-checks.md) — related

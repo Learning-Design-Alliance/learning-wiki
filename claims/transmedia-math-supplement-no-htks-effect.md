@@ -53,3 +53,4 @@ The HTKS, described as a validated measure of young children's behavioral self-r
 - The Building Blocks condition showed sizeable early treatment effects on pretest measures collected after the school year began — reports the opposite
 - [Body-oriented programs increase preschoolers' behavioral self-regulation (HTKS) within groups over 12 weeks](body-oriented-programs-increase-preschool-self-regulation-htks.md) — reports the opposite
 - [Preschoolers in the OUT to IN group improved significantly more than controls on the Day and Night and HTKS tasks after a 10-week outdoor body-oriented intervention](out-to-in-improves-preschooler-self-regulation-tasks.md) — reports the opposite
+- [YMP interventions improved behavioral self-regulation as measured by the HTKS task](ymp-improve-htks-behavioral-self-regulation.md) — reports the opposite

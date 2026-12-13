@@ -68,3 +68,4 @@ Country subgroups of the same attitude meta-analysis. All six country diamonds w
 - [Blended learning yields significantly higher learning achievement than non-blended learning overall (d = 0.30) and in each of eight countries meta-analyzed](blended-learning-higher-achievement-all-countries.md) — related
 - [Blended learning does not significantly improve student engagement in China, the USA, or overall](blended-learning-no-engagement-benefit-china-usa.md) — related
 - [A blended learning program did not differ in effectiveness from face-to-face lessons for nurses' fever management learning, but produced higher satisfaction](blended-vs-face-to-face-fever-education-no-effectiveness-difference.md) — related
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — related

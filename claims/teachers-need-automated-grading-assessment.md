@@ -50,3 +50,4 @@ Qualitative thematic analysis of open-ended questionnaire responses from 410 Bra
 - [Teachers report a burden of daily bureaucratic tasks and a desire to automate them](teachers-want-bureaucratic-task-automation.md) — related
 - [Teachers report a need for faster lesson planning and material preparation to gain time for higher-value activities](teachers-need-faster-lesson-planning.md) — related
 - [Dot voting produced no single dominant category; teachers collectively prioritized motivation and buy-in, removing roadblocks, and building resilience](dot-voting-three-priorities-persistence.md) — related
+- [AI offers teachers advantages in three categories — planning, implementation, and assessment — with timely monitoring of learning processes the most prominent (f = 12)](ai-advantages-planning-implementation-assessment.md) — related

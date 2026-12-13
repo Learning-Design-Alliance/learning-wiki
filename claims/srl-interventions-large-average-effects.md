@@ -51,3 +51,5 @@ A conceptual article comparing volitional personality-change and SRL interventio
 - [The pooled effect of self-regulated learning does not differ significantly by school level](srl-effect-no-school-level-difference.md) — related
 - [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — related
 - [Self-assessment and peer-assessment interventions have positive effects on self-regulated learning strategies and affective outcomes (Hedges' g = 0.205 to 0.683)](sa-pa-positive-effects-srl-strategies-affective-outcomes.md) — related
+- [Combining metacognitive strategies with cognitive or motivational strategies benefited students more than cognitive strategies alone, per the meta-analysis the review reports](combined-meta-cog-motiv-strategies-benefit.md) — a narrower finding that bears on this claim
+- [SRL interventions were more effective for primary school students' mathematics performance (d = 0.96) than secondary school students (d = 0.23), per the meta-analysis the review reports](primary-more-effective-than-secondary-math-srl.md) — a narrower finding that bears on this claim

@@ -52,3 +52,5 @@ Multiple mediation model on pooled z-scored data from all 201 children, with sch
 - [Montessori and traditional schoolchildren show no global executive-function differences except working memory, which favors Montessori](montessori-ef-only-working-memory-difference.md) — related
 - [Montessori-schooled children outperform traditionally-schooled children on both divergent and convergent creativity tests](montessori-higher-divergent-convergent-creativity.md) — related
 - [Montessori schoolchildren score higher than traditionally schooled peers on language and math at both kindergarten and elementary age](montessori-higher-language-math-both-ages.md) — related
+- [Montessori shows positive effects on executive function (g = 0.36) and creativity (g = 0.26) with moderate-quality evidence, and on inner experience of school (g = 0.41) and social skills (g = 0.23) with low-quality evidence](montessori-executive-function-creativity-effects.md) — related
+- [Montessori Education shows no statistically significant effects on cognitive abilities, creativity, or motor skills](montessori-no-significant-effect-cognitive-creativity-motor.md) — related

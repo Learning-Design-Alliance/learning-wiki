@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 230 claims (150 show a difference, 42 mixed, 38 no difference) · 162 studies (79 causal, 32 associational, 23 quant-synthesis, 23 review, 3 theoretical, 2 design), `q1`–`q4` · 50 of 162 report an effect size · 226 claims rest on one study
+> **Evidence** · 233 claims (153 show a difference, 42 mixed, 38 no difference) · 164 studies (79 causal, 32 associational, 25 review, 23 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 50 of 164 report an effect size · 228 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -310,6 +310,9 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Language proficiency moderates the cultural familiarity effect, with benefits amplified among students with higher language skills](../claims/language-proficiency-moderates-cultural-familiarity-effect.md) [+M] — an instructional effect differs with it
 - [Online digital storytelling improved Grade 7 EFL learners' comprehension of authentic listening materials more than conventional instruction](../claims/odst-authentic-listening-comprehension-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Within the ODST group, gains in listening comprehension were positively associated with increases in overall engagement (r = .47)](../claims/odst-listening-engagement-gain-correlation.md) [+M] — learners who differ on it differ in outcomes
+- [Fine motor skills relate to language outcomes, but fewer studies test fine motor skills, so conclusions about relative importance cannot be drawn](../claims/fine-motor-language-evidence-limited.md) [+M] — measured as an outcome of the instruction studied
+- [Gross motor skills show concurrent and longitudinal relations with language outcomes across infancy to early childhood, with 75% of reviewed articles reporting significant links even with covariates](../claims/gross-motor-language-relations-review.md) [+M] — measured as an outcome of the instruction studied
+- [Growth in duration of independent sitting from 3 to 5 months predicts receptive vocabulary at 10 and 14 months even controlling for concurrent general motor skills](../claims/sitting-growth-predicts-receptive-vocabulary.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

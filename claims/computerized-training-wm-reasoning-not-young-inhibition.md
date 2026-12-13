@@ -89,3 +89,4 @@ Narrative review reporting failed computerized inhibitory-control training in 4-
 - [Working-memory and executive-function training do not differ reliably in their effects, and gains do not vary with training time, adaptivity, or control type](no-moderator-effects-training-type-time-adaptivity.md) — related
 - [LEAPS produced small significant improvements in children's working memory (Cohen's d = 0.1) and inhibitory control (Cohen's d = 0.2)](leaps-executive-function-small-effects.md) — a narrower finding that bears on this claim
 - [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related
+- [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related

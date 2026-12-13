@@ -63,3 +63,4 @@ Publication-bias-corrected meta-regression assuming average bias severity (η = 
 - [Publication bias is present in the embodied vocabulary learning literature, suggesting pooled effects may overestimate the true benefit](publication-bias-embodied-vocabulary-meta-analysis.md) — related
 - [Funnel-plot asymmetry ran contrary to small-study effects because larger-sample studies reported larger effect sizes, likely reflecting longer training programs](funnel-asymmetry-contrary-to-small-study-effects.md) — related
 - [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — related
+- [Publication bias is present in the blended-versus-traditional outcomes literature, with positive results over-published](publication-bias-blended-outcomes.md) — related

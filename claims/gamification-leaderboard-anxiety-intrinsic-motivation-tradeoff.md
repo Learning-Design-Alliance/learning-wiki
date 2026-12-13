@@ -74,3 +74,5 @@ Second-hand finding from the same section, attributed to Simsek and Yilmaz (2025
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — a narrower finding that bears on this claim
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](superfluous-extrinsic-incentives-undermine-later-interest.md) — related
 - [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related
+- [Competition and social comparison in gamified designs can negatively affect some students' motivation and increase anxiety](gamification-competition-social-comparison-negative.md) — a broader claim this one bears on
+- [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — a narrower finding that bears on this claim

@@ -113,3 +113,4 @@ Design-tier stratification of the review's included studies: 3 RCTs assessed wit
 - [Using the VR application significantly improved patient safety management knowledge compared with the control group](vr-app-patient-safety-knowledge-gain.md) — related
 - [Sepsis care performance did not differ significantly between nursing students trained with an AI-powered doctor versus a human-controlled doctor in virtual reality simulation](sepsis-care-performance-no-difference-ai-vs-human-vrs.md) — related
 - [Learning gains were uneven and in some cases limited for students in the low and very low performance groups](uneven-gains-low-prior-knowledge-ai-platform.md) — related
+- [Comparisons between different digital education modalities show no significant differences in knowledge, attitudes, or patient outcomes, though feedback increases engagement](digital-versus-digital-no-difference-feedback-engagement.md) — related

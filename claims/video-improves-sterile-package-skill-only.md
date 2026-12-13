@@ -70,3 +70,4 @@ Same laboratory assessment (Table 5): for the other three skills the means were 
 - [SOM-PBL improves monitoring technology application and adverse-event management subdomains but not clinical decision-making or aseptic technique](som-pbl-subdomain-mixed-results.md) — related
 - [Knowledge of sterile spatula use rose from regular (0.30) to good (0.76) from pre-test to post-test in one uncontrolled pre-post study, but did not reach ideal agreement](spatula-knowledge-regular-to-good.md) — related
 - [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — related

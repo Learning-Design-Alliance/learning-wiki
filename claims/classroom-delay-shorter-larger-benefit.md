@@ -50,3 +50,4 @@ Moderator analysis across the 50 coded classroom experiments, comparing effect s
 - [The testing effect is largest at a retention interval of 1–6 days (g = 0.82) and robust across all intervals](retention-interval-one-to-six-days-largest.md) — reports the opposite
 - [Retrieval practice effects are larger at retention intervals greater than 1 day (g = 0.69) than at intervals less than 1 day (g = 0.41) in Rowland's (2014) meta-analysis](retrieval-practice-effects-larger-at-retention-intervals-over-one-day.md) — reports the opposite
 - [The retrieval (TTST) advantage appeared at both short (5 min) and long (24 h) retention delays, with no reliable evidence that it differed between them](ttst-advantage-not-different-at-5min-24h.md) — related
+- [Context effects are larger at the longest retention interval (1 day to 1 week, d = .63) than at shorter intervals](long-retention-interval-larger-context-effects.md) — related

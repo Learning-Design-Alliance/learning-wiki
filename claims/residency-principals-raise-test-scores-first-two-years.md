@@ -50,3 +50,4 @@ Quasi-experimental event-study analysis of CPS principals and residency particip
 - [Residency-completer principals remained in CPS at similar rates as other principals, with no evidence of differential exit or transfer](residency-completers-retention-similar-rates.md) — related
 - [Effective principals have positive effects on student outcomes including grades, test scores, attendance, discipline, and long-term attainment](effective-principals-positive-student-outcomes.md) — a broader claim this one bears on
 - [The treatment effect size of .09 is within expectation for high school interventions tested with broadly focused standardized tests](effect-size-within-expectation-broad-standardized-test.md) — related
+- [A 1 standard deviation increase in principal effectiveness raises typical student achievement by 0.13 standard deviations in math and 0.09 in reading](principal-effectiveness-achievement-effect-size.md) — related

@@ -72,3 +72,5 @@ Heterogeneity assessment in the CHE meta-analysis of 60 effect sizes nested in n
 - [Effects of AWE feedback are significantly heterogeneous, so automated feedback is not a single-consistent intervention](awe-feedback-heterogeneous-effects.md) — a narrower finding that bears on this claim
 - [Effect sizes for mathematics game-based learning are heterogeneous in magnitude and direction](gbl-math-effect-size-heterogeneity.md) — a narrower finding that bears on this claim
 - [Reading anxiety–reading achievement effect sizes were significantly heterogeneous (Q = 996, p < .001)](significant-heterogeneity-in-reading-anxiety-effect-sizes.md) — related
+- [Beneficial effects vary widely across constructs, with large effects for task cohesion (d = 1.00), self-efficacy (d = 0.82), and a very large effect for mindfulness (d = 1.35)](construct-variation-task-cohesion-self-efficacy-mindfulness-large-effects.md) — related
+- [All meta-analytic models exhibit null or low true heterogeneity, explained by control type, transfer distance, and statistical artifacts](wm-training-null-true-heterogeneity.md) — reports the opposite

@@ -56,3 +56,4 @@ Three meta-analyses of experimental studies (chess, music instruction, WM traini
 - [Chess instruction significantly improved young children's attention compared with no-instruction controls (Cohen's d = 0.85)](chess-teaching-improves-attention-young-children.md) — a narrower finding that bears on this claim
 - [Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)](chess-teaching-improves-math-scores.md) — a narrower finding that bears on this claim
 - [Chess instruction significantly improved young children's patience compared with no-instruction controls (Cohen's d = 0.80)](chess-teaching-improves-patience-self-discipline.md) — a narrower finding that bears on this claim
+- [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related

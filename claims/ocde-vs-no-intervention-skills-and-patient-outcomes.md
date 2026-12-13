@@ -68,4 +68,5 @@ Systematic review synthesis of patient outcomes in the OCDE versus no-interventi
 - [The effect of offline computer-based digital education on medical doctors' cognitive skill gain compared with face-to-face learning is uncertain (very low grade evidence)](ocde-vs-face-to-face-cognitive-skills-uncertain.md) — related
 - [Offline computer-based digital education may improve medical doctors' knowledge gain compared with no intervention (low grade evidence)](ocde-vs-no-intervention-knowledge-gain.md) — related
 - [The effect of offline computer-based digital education on cognitive skill gain compared with text-based learning is uncertain (very low grade evidence)](ocde-vs-text-based-cognitive-skills-uncertain.md) — related
+- [Offline digital education may have little or no effect on patient-centered outcomes compared with blended learning or no intervention](offline-education-patient-outcomes-little-effect.md) — related
 

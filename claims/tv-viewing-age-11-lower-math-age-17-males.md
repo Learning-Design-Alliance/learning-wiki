@@ -61,3 +61,4 @@ Negative binomial regression of Millennium Cohort Study data, stratified by sex,
 - [Each additional hour of self-reported screen time at 14.5y is associated with 9.3 fewer GCSE points at 16y](screen-time-negative-gcse-points.md) — related
 - [Adolescents at lower secondary schools report higher TV/video and game console consumption than highest secondary school students, while physical activity and PC/mobile use do not differ by school type](school-type-differences-in-screen-time-and-activity.md) — related
 - [ICT leisure use is negatively and significantly related to high school academic achievement](ict-leisure-use-negative-achievement.md) — a broader claim this one bears on
+- [Higher TV viewing is associated with less homework, studying and leisure reading, which may decrease academic achievement in children and youth](tv-viewing-homework-academic-achievement.md) — related

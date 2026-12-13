@@ -51,3 +51,4 @@ Moderator analysis of 78 studies across six implementation-period groups. Table 
 - [The effect of computer-based teaching on academic success does not differ significantly by publication year of the studies](cbt-effect-no-difference-by-publication-year.md) — related
 - [Effect of MIT-based instruction does not differ significantly by course type, though foreign-language courses show the largest point estimate (d = 1.958)](mit-effect-homogeneous-course-type.md) — related
 - [Creative drama's effect on achievement does not significantly differ by implementation period (QB = 7.63, df = 4, p > .05), though the 9–18-week group showed the largest descriptive ES (2.55)](creative-drama-effect-no-implementation-period-difference.md) — related
+- [Within-group intervention duration shows mixed effects on ES: largest at 10–12 weeks (1.67), with two-semesters-or-more studies (0.87) near the shortest period (0.84)](mall-within-group-duration-mixed-es.md) — related

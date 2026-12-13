@@ -69,3 +69,6 @@ Moderator analysis of treatment duration across six coded bands in the 29 studie
 - [Long AWE interventions show a large significant effect while short interventions show a small non-significant effect, but the difference is not statistically significant](awe-treatment-duration-moderator.md) — related
 - [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related
 - [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](brief-gamification-interventions-more-effective-than-years.md) — related
+- [Interventions lasting three months to one year showed the greatest effects, while most interventions under three months showed no significant effects](intervention-duration-three-months-to-one-year.md) — reports the opposite
+- [Within-group intervention duration shows mixed effects on ES: largest at 10–12 weeks (1.67), with two-semesters-or-more studies (0.87) near the shortest period (0.84)](mall-within-group-duration-mixed-es.md) — related
+- [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related

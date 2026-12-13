@@ -71,3 +71,4 @@ Authors' interpretive argument in the framework section, not a tested result: th
 - [Practitioners recommended replacing quiz-style comprehension checks with interactive follow-up activities and separate behavior tracking](comprehension-separate-from-behavior-tracking.md) — related
 - [Screening alone does not improve depression outcomes without organizational changes](screening-alone-no-outcome-improvement.md) — a narrower finding that bears on this claim
 - [Success rate in the data set must be interpreted with care because the adaptive system actively targets a predetermined success rate](slepemapy-success-rate-complicates-interpretation.md) — related
+- [Comparing blended learning outcomes without considering the implementation processes that produced them is problematic](outcomes-without-process-problematic.md) — a narrower finding that bears on this claim

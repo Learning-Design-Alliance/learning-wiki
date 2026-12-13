@@ -53,3 +53,4 @@ Between-group independent samples t test (Table 2, Time 3) from the same randomi
 - [Experimental-group mean stress continued to decrease from post-test to follow-up, indicating a sustained CTI effect](cti-posttest-to-followup-continued-decrease.md) — related
 - [A critical thinking intervention reduces perceived stress more than a waitlist control at post-test among adult education and extramural studies undergraduates](cti-reduces-stress-posttest-adult-education-undergraduates.md) — related
 - [A four-week stressful-constraints soccer program maintained resilience characteristics at follow-up, whereas the control group showed a significant decline](stressful-constraints-maintain-resilience-characteristics.md) — related
+- [Generalized stress-directed resiliency training programs improve resilience within 3 months of follow-up (pooled SMD 0.37)](resiliency-training-improves-resilience-three-months.md) — related

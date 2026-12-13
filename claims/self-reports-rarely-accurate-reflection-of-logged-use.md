@@ -66,3 +66,4 @@ Ratio-of-means meta-analysis across the 49 comparisons. The pooled ratio was R =
 
 ## Related Claims
 - [Self-reported media use correlates only moderately with logged measurements (r = 0.38)](self-reported-media-use-moderately-correlates-with-logs.md) — related
+- [Self-report measures of time spent with social media correlate only moderately with log-based measures, and log-based measures have their own validity threats](self-report-log-measure-moderate-correlation-smu.md) — related

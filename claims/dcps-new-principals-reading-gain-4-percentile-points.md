@@ -55,3 +55,5 @@ Quasi-experimental analysis comparing achievement changes in DCPS schools before
 - [Effective principals have positive effects on student outcomes including grades, test scores, attendance, discipline, and long-term attainment](effective-principals-positive-student-outcomes.md) — a broader claim this one bears on
 - [DC math impacts of about one-third of a standard deviation are similar in magnitude to New Orleans reforms and larger than some well-known interventions](dc-math-impacts-one-third-sd-new-orleans-comparison.md) — related
 - [Residency-trained principals raised math and reading test scores more than non-residency new principals in their first two years](residency-principals-raise-test-scores-first-two-years.md) — related
+- [A 1 standard deviation increase in principal effectiveness raises typical student achievement by 0.13 standard deviations in math and 0.09 in reading](principal-effectiveness-achievement-effect-size.md) — related
+- [Replacing a below-average principal with an above-average one adds about 2.9 months of math and 2.7 months of reading learning per year](principal-replacement-25th-75th-months-learning.md) — related

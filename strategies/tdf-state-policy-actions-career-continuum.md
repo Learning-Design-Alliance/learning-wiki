@@ -58,6 +58,7 @@ The document enumerates concrete state policy actions organized in three section
 - [Invest in retention efforts for teachers of color that improve working conditions and provide personal and professional growth opportunities](invest-retain-teachers-of-color.md)
 - [Form partnerships with community organizations, higher education, and CTE programs to expand emergency staffing and build the talent pipeline](partnerships-for-staffing-pipeline.md)
 - [Multi-pronged state investments to diversify and retain the educator workforce](state-investments-diversify-educator-workforce.md)
+- [Focus principal preparation, pipeline, and in-service programs on high-leverage practice areas](principal-prep-high-leverage-practice-areas.md)
 
 ## Examples
 -

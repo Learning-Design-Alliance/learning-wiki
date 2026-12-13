@@ -53,3 +53,4 @@ Parent-completed EDAH scale scores (attention deficit, hyperactivity/impulsivity
 - [Impulsivity decreased in the abacus group but increased in the control group over the intervention](abacus-impulsivity-decreased-in-eg.md) — reports the opposite
 - [VRG training improved attentional awareness, self-regulation, and motivation in people with ADHD across eight reviewed studies](vrg-adhd-attention-self-regulation-gains.md) — reports the opposite
 - [VRG training improved memory, perception, and self-control in people with intellectual disabilities across four studies with 167 participants](vrg-id-memory-self-control-gains.md) — related
+- [All reviewed studies examining behavioral regulation reported positive change in children who participated in MBIs](mbi-positive-behavioral-regulation.md) — related

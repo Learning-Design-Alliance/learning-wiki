@@ -47,3 +47,4 @@ Non-parametric analysis of Head-Toes-Knees-Shoulders scores in the 12-week quasi
 - [No significant effects of the intervention were detected on children's behavioral self-regulation (HTKS)](transmedia-math-supplement-no-htks-effect.md) — reports the opposite
 - [Effects of the body-oriented programs on preschoolers' social competence were mixed across programs, reporters, and measures](mixed-effects-social-competence-body-oriented-programs.md) — related
 - [Loose parts play and relaxation programs each increase preschoolers' positive emotion expression relative to a waitlist control over 12 weeks](lpp-relaxation-increase-positive-emotion-expression.md) — related
+- [YMP interventions improved behavioral self-regulation as measured by the HTKS task](ymp-improve-htks-behavioral-self-regulation.md) — related

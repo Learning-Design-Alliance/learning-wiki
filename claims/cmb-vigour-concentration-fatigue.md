@@ -62,3 +62,4 @@ Single-group intervention–control study (Blasche et al., n = 66) comparing 6 m
 - [Students' concentration reportedly fades after 15-20 minutes during a traditional lecture](concentration-fades-15-20-minutes-traditional-lecture.md) — related
 - [Students in philosophy for children sessions showed few signs of reluctance or fatigue and were eager to continue discussion](p4c-sessions-showed-high-engagement-low-fatigue.md) — related
 - [Classroom concentration after Bush School showed no significant overall change, with a marginal gender difference in trajectories](bush-school-concentration-no-change-gender-pattern.md) — related
+- [Micro-breaks significantly but modestly reduce fatigue (d = .35)](micro-breaks-reduce-fatigue.md) — related

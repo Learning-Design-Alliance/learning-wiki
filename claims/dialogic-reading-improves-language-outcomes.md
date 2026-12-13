@@ -141,3 +141,4 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - [Dialogic reading style was associated with better understanding of book content but not with applying the content, per the authors' interpretation of control-question performance](dialogic-reading-facilitates-understanding-not-application.md) — related
 - [Children assessed with the 4–5-year-old PELI book version scored significantly higher, by 41.26 points, than children administered the 3–4-year-old version](older-book-version-higher-peli-scores.md) — related
 - [A school-based SBR intervention with free books and parent information significantly increases shared book reading frequency](rct-sbr-frequency-increase-8-percentage-points.md) — related
+- [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — related

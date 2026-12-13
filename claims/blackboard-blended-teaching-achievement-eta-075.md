@@ -80,3 +80,4 @@ Effect-size estimation reported in the Results and Discussion section of the sam
 - [A retracted study examined the effectiveness of using a flipped classroom strategy on academic achievement and self-efficacy among education students of Princess Nourah bint Abdulrahman University](retracted-flipped-classroom-achievement-self-efficacy-study.md) — related
 - [Integrating flipped learning with ICT tools produced significantly higher academic achievement than traditional instruction in a secondary ADT computing module](flipped-learning-ict-higher-adt-achievement.md) — related
 - [Blended teaching significantly enhances college students’ overall English proficiency by 9.2% relative to traditional teaching](blended-teaching-9-percent-overall-efl-gain.md) — related
+- [Effect sizes of mathematical software do not differ meaningfully by research class level, with all three levels showing very high effects](software-effect-by-class-level.md) — related

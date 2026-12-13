@@ -52,3 +52,4 @@ Meta-analytic moderator analysis of intervention duration. The article reports "
 - [ITS effect sizes decrease as intervention duration increases](its-effects-decrease-longer-duration.md) — related
 - Tokenizer vocabulary size exhibits a concave-down (Goldilocks) relationship with LLM scoring agreement, with diminishing returns beyond moderate sizes — a narrower finding that bears on this claim
 - [Practice length optimization: optimal study duration found by maximizing LE weight per unit time under diminishing marginal returns](practice-length-optimization-diminishing-returns.md) — related
+- [Interventions lasting three months to one year showed the greatest effects, while most interventions under three months showed no significant effects](intervention-duration-three-months-to-one-year.md) — reports the opposite

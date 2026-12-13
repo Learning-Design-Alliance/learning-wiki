@@ -88,3 +88,4 @@ Same RCT, per the review: completion time was "significantly shorter in the VR g
 - [IVR-trained residents made fewer critical procedural errors in guide pin insertion, glenoid reaming, and baseplate sizing than video-trained controls](ivr-training-fewer-critical-errors-rsa.md) — related
 - [HMD VR training showed no statistically significant difference in OSATS score or completion time versus traditional training for unicompartmental knee arthroplasty, with most participants valuing VR (review reports, citing Zaid et al.)](vr-uka-null-osats-zaid-rct.md) — related
 - [IVR-trained residents scored higher on verbal questioning about pathology recognition and procedural decision-making than video-trained controls](ivr-training-higher-verbal-questioning-scores.md) — related
+- [Immersive virtual reality and simulation-based education outperformed standard video in the studies that compared them](vr-outperforms-standard-video-surgical-skills.md) — related

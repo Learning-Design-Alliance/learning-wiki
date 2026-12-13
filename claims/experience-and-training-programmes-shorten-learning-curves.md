@@ -85,4 +85,5 @@ The review attributes this finding to Guend and colleagues, describing it as bas
 - [Greater ease of training is associated with shorter total SCIG training time and shorter preparation duration](ease-of-training-associated-with-shorter-training-and-preparation-times.md) — related
 - [Prior published studies report SILC learning curves ranging from 5 to 75 cases, without differentiating surgeons by prior training or experience](prior-silc-learning-curve-5-to-75-cases.md) — related
 - [Increasing surgeon laparoscopic experience had no notable effect on conversion odds in either arm, suggesting surgeons were already expert at laparoscopic surgery](rolarr-laparoscopic-experience-negligible-effect.md) — reports the opposite
+- [OCHRA can quantify proficiency–gain curves marking a trainee's attainment of the proficiency zone, and P-GCs are surgeon- and operation-specific](ochra-proficiency-gain-curves.md) — related
 

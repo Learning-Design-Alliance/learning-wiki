@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 123 claims (92 for, 26 mixed, 5 against) · 79 studies (55 causal, 8 review, 7 quant-synthesis, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 22 of 79 report an effect size · 122 claims rest on one study
+> **Evidence** · 124 claims (93 for, 26 mixed, 5 against) · 80 studies (55 causal, 8 quant-synthesis, 8 review, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 22 of 80 report an effect size · 123 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -152,6 +152,7 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [ICU new nurses were satisfied with escape room training and mostly willing to repeat it](../claims/escape-room-satisfaction-willingness-icu-new-nurses.md) [+W] — attached 2026-12-12 from Qiulan Hu et al. (2025), which proposed "Seven-step ICU escape room training program for new nurses"; tests this page's relationship.
 - [Nurses in the Kahoot! gamification group showed significantly better post-intervention medication performance than the lecture control group (p < 0.001)](../claims/kahoot-gamified-cme-higher-medication-performance.md) [+W] — attached 2026-12-12 from Ghafouri R et al. (2025), which proposed "Kahoot!-based gamified continuing medical education program for nurses"; tests this page's relationship.
 - [Nurses in the Kahoot! gamification group reported significantly higher education satisfaction than the lecture control group (p < 0.001)](../claims/kahoot-gamified-cme-higher-education-satisfaction.md) [+W] — attached 2026-12-12 from Ghafouri R et al. (2025), which proposed "Kahoot!-based gamified continuing medical education program for nurses"; tests this page's relationship.
+- [Points, competition, leaderboards/rankings and badges are the most commonly used game elements in educational gamified learning strategies](../claims/gamification-most-used-elements-points-competition-leaderboards-badges.md) [+W] — attached 2026-12-13 from Ratinho et al. (2023), which proposed "Gamified learning platforms and applications used in educational settings (Kahoot!, Gradecraft, EchoLu, Codeacademy)".
 
 ## Examples
 

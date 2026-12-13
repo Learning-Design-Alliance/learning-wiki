@@ -48,9 +48,10 @@ The article's concluding suggestions call for future research beyond academic ac
 - [Repeat flipped-learning studies across diverse subject areas and contexts before generalising effects](repeat-flipped-learning-studies-diverse-contexts-strategy.md)
 - [Future meta-analytic research should examine concept mapping effects on attitude, retention, anxiety, and computer-based concept mapping](concept-mapping-future-research-directions.md)
 - [Future flipped-classroom research should diversify samples, extend outcomes, include female students, and lengthen the study period](jdaitawi-2019-future-flipped-research-recommendations.md)
+- [Extend meta-analytic research on flipped learning to attitudinal, motivational, and self-efficacy outcomes and to non-Turkish samples](extend-flipped-learning-meta-analysis-outcomes.md)
 
 ## Examples
 -
 
 ## Key Sources
-- Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687
+- Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687. [doi:10.17718/tojde.849878](https://doi.org/10.17718/tojde.849878)

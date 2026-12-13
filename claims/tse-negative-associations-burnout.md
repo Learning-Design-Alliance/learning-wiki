@@ -55,3 +55,4 @@ Synthesis of 165 eligible articles on teacher self-efficacy via a criteria-based
 - [A prolonged period of forced online teaching does not necessarily lead to increased adoption; regression of adoption may occur due to stress and burnout](forced-online-teaching-not-increase-adoption.md) — related
 - [Changes in self-efficacy are negatively related to changes in learning burnout](self-efficacy-change-negatively-related-to-burnout-change.md) — a narrower finding that bears on this claim
 - [Magnitude of competency change correlated positively with age and job satisfaction and negatively with burnout and complaints](change-magnitude-correlates-sociodemographic-organizational.md) — related
+- [Teacher burnout is associated with more frequent illness in four of six reviewed studies, but the longitudinal study found no association with diagnosed illnesses](teacher-burnout-illnesses.md) — related

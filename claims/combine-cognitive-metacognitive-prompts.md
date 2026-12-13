@@ -76,3 +76,4 @@ The same review's summary of Nückles et al. (2009), a replication experiment (N
 - [Cognitive and metacognitive prompts did not increase self-reported online strategy use, the quality of strategies in learners' notes, or learning outcomes in hypermedia learning](prompts-no-effect-strategy-use-outcomes-hypermedia.md) — reports the opposite
 - [A personal utility prompt in journal writing improves learning motivation and comprehension](personal-utility-prompt-motivation-comprehension.md) — related
 - [Combining reading comprehension and writing strategy instruction in an ITS is significantly more effective than either strategy alone](combined-reading-writing-strategy-instruction-its.md) — a narrower finding that bears on this claim
+- [Combining metacognitive strategies with cognitive or motivational strategies benefited students more than cognitive strategies alone, per the meta-analysis the review reports](combined-meta-cog-motiv-strategies-benefit.md) — related

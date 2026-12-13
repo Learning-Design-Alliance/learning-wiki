@@ -48,3 +48,4 @@ Qualitative thematic analysis of teacher and student interviews; participants de
 - [Teachers and students apply human-to-human communication scripts, using teacher communication as the baseline, when outlining desired PA communication](human-to-human-scripts-baseline-pa-communication.md) — related
 - [Teachers and students identify neurodivergent students, students with learning difficulties, gifted students, and socially inhibited students as groups that would particularly benefit from PA support](pa-beneficiary-student-groups.md) — related
 - [Students warn that overly perfect, anthropomorphic PA communication can be unsettling and produce uncanny valley effects](pa-anthropomorphism-uncanny-valley-caution.md) — related
+- [Non-task messages can initially aid learning but excessive non-task communication harms learning and creates uncanny-valley unease](pa-non-task-messages-uncanny-valley.md) — related

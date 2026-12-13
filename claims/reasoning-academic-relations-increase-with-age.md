@@ -48,3 +48,4 @@ A meta-analysis of 680 studies spanning ages 3–80 found that reasoning–readi
 - [Cognitive abilities and academic achievement predict each other longitudinally](cognitive-academic-longitudinal-bidirectionality.md) — related
 - [Relations between reading and working memory increase with grade level](reading-working-memory-relations-increase-with-grade.md) — related
 - [Cross-sectional age relations show monotonic decline in fluid cognition (age-reasoning correlation about −0.40) but stability followed by decline for acquired knowledge](age-fluid-decline-knowledge-stable.md) — related
+- [Nonverbal reasoning shows a small but significant DD-control difference that does not predict word reading effect sizes](nonverbal-reasoning-small-deficit-no-reading-prediction.md) — related

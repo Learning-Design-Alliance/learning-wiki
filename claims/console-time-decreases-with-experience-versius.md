@@ -72,3 +72,4 @@ Predictive linear mixed-effects model built on Senior 1's data, plotting estimat
 - [Reconstruction time showed minimal variability from the early phase of the series (median 26 min, IQR 22–30 min), which the authors interpret as stable procedural performance without a prolonged learning curve](hj-reconstruction-time-stable-early-phase.md) — reports the opposite
 - [On-scene time decreases with increasing physician experience, from a median of 33 to 28 minutes](on-scene-time-decreases-with-cumulative-experience.md) — related
 - [Operative time for radical prostatectomy is shorter in advanced learning curves than in initial learning curves](shorter-operative-time-advanced-learning-curve.md) — related
+- [OCHRA can quantify proficiency–gain curves marking a trainee's attainment of the proficiency zone, and P-GCs are surgeon- and operation-specific](ochra-proficiency-gain-curves.md) — related

@@ -64,3 +64,4 @@ Robust variance random-effects meta-analysis pooling reduced-efficacy–achievem
 - [Interventions show no significant effects on exhaustion, cynicism, or reduced efficacy in students](interventions-nonsignificant-burnout-symptoms.md) — related
 - [Academic self-efficacy has the strongest positive meta-analytic effect on high school students' academic achievement](academic-self-efficacy-strongest-predictor-high-school-achievement.md) — related
 - [Academic self-efficacy has a moderate positive pooled association with academic engagement (d = 0.54)](se-academic-engagement-moderate-pooled-effect.md) — related
+- [Teacher burnout is associated with worse student academic achievement in most reviewed studies, especially for the exhaustion dimension](teacher-burnout-worse-academic-achievement-review.md) — related

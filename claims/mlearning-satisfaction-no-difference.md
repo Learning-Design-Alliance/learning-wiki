@@ -52,3 +52,4 @@ Random-effects meta-analysis of 2 studies (n=167) comparing mLearning with tradi
 - [VR shows no difference from traditional learning on postintervention attitude scores, and satisfaction findings are inconclusive](vr-attitude-satisfaction-inconclusive.md) — related
 - [In the blended digital education comparison, attitudes toward skills acquisition were mixed and student satisfaction showed no difference](blended-attitude-mixed-satisfaction-null.md) — related
 - [Patients' satisfaction was slightly higher after traditional small-group discussions than after blended online digital education in one included trial (SMD=–0.43)](patient-satisfaction-favored-traditional-fleetwood.md) — related
+- [Blended education produced greater postintervention satisfaction than digital education alone in one trial](blended-education-greater-satisfaction-smoking-cessation.md) — related

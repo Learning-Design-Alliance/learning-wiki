@@ -53,3 +53,4 @@ Longitudinal Experiment 2 followed 70 public-school children (33 Montessori, 37 
 - [Montessori impacts were absent at the end of PK3 and PK4 and emerged only at the end of kindergarten](montessori-impacts-emerge-at-kindergarten.md) — related
 - [Public Montessori preschool raised end-of-kindergarten reading, executive function, short-term memory, and theory of mind scores in a national RCT (ITT Hedges' g = 0.222 to 0.297)](montessori-itt-kindergarten-impacts.md) — related
 - [The kindergarten reading advantage of adapted Montessori education fades out by 5th grade](montessori-reading-fadeout-grade5.md) — related
+- [Montessori education outperforms traditional education on a composite of academic outcomes (g = 0.24)](montessori-academic-composite-positive-effect.md) — related

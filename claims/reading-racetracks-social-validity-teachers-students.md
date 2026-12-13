@@ -66,3 +66,4 @@ Student social validity questionnaire (6-point Likert) for the 22 tutees: "the a
 ## Related Claims
 - [A class-wide peer-tutorial reading racetracks intervention with motivational components produced a significant Time × Group interaction in words read correctly (partial η2 = 0.76).](peer-tutorial-reading-racetracks-improve-sight-word-fluency.md) — related
 - [Sight word fluency gains of the reading racetracks group persisted at the five- and ten-week follow-ups relative to pretest, but words read correctly declined from posttest to follow-up 2.](racetrack-fluency-gains-persist-then-decline.md) — related
+- [Teachers generally found MBIs feasible, acceptable, and desirable, but parent-teacher rating discrepancies and low parent participation limit generalization evidence](mbi-social-validity-parent-discrepancy.md) — related

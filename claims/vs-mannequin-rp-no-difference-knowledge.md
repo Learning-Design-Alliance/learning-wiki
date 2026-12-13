@@ -60,3 +60,4 @@ Random-effects meta-analysis of 8 RCTs assessing knowledge, conducted per Cochra
 - [Prior studies found Web-based simulations at least as good as, if not better than, mannequin-based simulations for teaching nursing skills and knowledge](web-simulation-at-least-as-good-as-mannequin-review.md) — related
 - [VR education is more effective than control conditions in improving knowledge among nursing students and staff (pooled SMD=0.58)](vr-improves-knowledge-nursing-education.md) — related
 - [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — related
+- [High-fidelity mannequin or physical-environment simulation showed larger effects than VR sensory-environment simulation, with VP case-based T-ES showing the largest EMM of any modality](mannequin-physical-simulation-larger-effect-than-vr.md) — related

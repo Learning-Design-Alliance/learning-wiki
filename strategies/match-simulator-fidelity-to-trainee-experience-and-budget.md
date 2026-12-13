@@ -49,7 +49,8 @@ The review recommends choosing "the most appropriate simulator for the target au
 - [Cadaveric specimens are rated the most beneficial PTED simulation modality and low-fidelity bench-top models the least](../claims/cadaveric-specimens-preferred-pted-simulation-modality.md) [-W]
 
 ## Related Strategies
-- 
+
+- [Use a progressive curriculum from low-fidelity to high-fidelity simulation, reserving high-fidelity simulation for refining performance](progressive-low-to-high-fidelity-simulation-curriculum.md)
 
 ## Examples
 -

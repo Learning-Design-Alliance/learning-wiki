@@ -54,3 +54,4 @@ Descriptive analysis of the survey data (Table 1) reported moderate subscale mea
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](competence-strongest-need-predictor-student-motivation.md) — related
 - [In agentic AI-supported online learning, perceived autonomy, competence, and relatedness are each positively associated with learning motivation](sdt-needs-positive-learning-motivation-agentic-ai.md) — related
 - [Academic self-efficacy does not significantly mediate or directly predict successful academic identity in this model](self-efficacy-no-mediation-academic-identity.md) — related
+- [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related

@@ -52,3 +52,4 @@ Linear mixed-effects analysis of seven-day pedometer data collected yearly from 
 - [Specialist PE teachers delivered more lessons per week and were more actively engaged in teaching than generalist classroom teachers](specialist-teachers-more-engaged-lessons-look.md) — related
 - [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related
 - [No differences in daily light physical activity were found between EOtC and comparison groups](eotc-no-lpa-difference.md) — related
+- [Most reviewed interventions significantly increased physical activity, but BMI reductions did not reach significance and sedentary-lifestyle results were mixed](pa-increased-bmi-not-significant.md) — related

@@ -94,3 +94,4 @@ The paper cites Basori et al. (2011) for the claim that realistic avatars commun
 - [Moderate adaptivity, but not high adaptivity, significantly increases visual attention to the AI tutor avatar relative to a non-adaptive baseline](moderate-adaptivity-increases-avatar-dwell-time.md) — related
 - [ITS and RTS occupy complementary strengths: software-based systems excel in cognitive adaptability and scalability while robot-based systems excel in emotional and social engagement](its-rts-complementary-strengths.md) — related
 - [Learning companion systems extend intelligent tutoring systems by adding social presence through a simulated companion agent](lcs-extends-its-with-social-presence.md) — related
+- [Social presence is associated with positive communication outcomes including trust, enjoyment, persuasion, and attraction](social-presence-positive-outcomes-association.md) — related

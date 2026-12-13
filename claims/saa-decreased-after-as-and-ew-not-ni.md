@@ -50,3 +50,4 @@ General linear model for repeated measures on salivary alpha-amylase in the cros
 - [Expressive writing did not reduce exam anxiety; state anxiety increased from baseline through exam day and was indistinguishable from the no-intervention condition](expressive-writing-no-anxiety-reduction-this-trial.md) — related
 - [Cortisol, alpha-amylase, and sIgA differences across simulation time points are not statistically significant](cortisol-amylase-siga-differences-not-significant.md) — related
 - [Team leaders show lower cortisol and alpha-amylase than other team members during high-fidelity simulation](team-leaders-lower-cortisol-alpha-amylase.md) — related
+- [Teacher burnout is associated with inflammatory markers (lower IL-4, higher TNF-alpha/IL-4 ratio) but not with salivary alpha-amylase](teacher-burnout-cytokines-autonomic-markers.md) — related

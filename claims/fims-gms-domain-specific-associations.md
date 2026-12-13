@@ -55,3 +55,5 @@ In the domain model, all FiMS and GMS associations were significantly above zero
 - Domain-specific ASQ gains favoured Montessori but were not statistically significant for communication, gross motor, fine motor, or problem solving — related
 - [Whole-body gross motor competence tasks are more consistently related to academic performance than more specific motor competence tasks, per the authors' interpretation](whole-body-motor-tasks-more-consistently-related-academic-performance.md) — reports the opposite
 - [Longitudinal observational evidence for domain-specific and global associations between motor competence and cognitive and social-emotional development is indeterminate](motor-competence-cognitive-observational-evidence-indeterminate.md) — related
+- [Fine motor skills relate to language outcomes, but fewer studies test fine motor skills, so conclusions about relative importance cannot be drawn](fine-motor-language-evidence-limited.md) — related
+- [Gross motor relations with language attenuate at older ages and when controlling for fine motor, cognitive, and demographic covariates](gross-motor-effects-attenuate-older-ages.md) — related

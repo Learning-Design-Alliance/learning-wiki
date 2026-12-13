@@ -49,7 +49,8 @@ The article proposes two coach and educator strategies arising from the ironic e
 - [Non-ironic error throws and target throws do not differ across anxiety conditions](../claims/target-and-non-ironic-throws-unchanged-across-anxiety.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Create pressurized training environments to help performers adjust to pressure](pressurized-training-environments-strategy.md)
 
 ## Examples
 -

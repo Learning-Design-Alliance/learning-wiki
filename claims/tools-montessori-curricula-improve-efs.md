@@ -80,3 +80,4 @@ The review reports a lottery-based comparison of children entering an AMI-approv
 - [Montessori preschool children show greater mastery orientation by the latter half of preschool](montessori-preschool-mastery-orientation.md) — related
 - [Montessori preschool children are relatively more positive about academic tasks than controls](montessori-preschool-school-enjoyment.md) — related
 - [Public Montessori preschool raised end-of-kindergarten reading, executive function, short-term memory, and theory of mind scores in a national RCT (ITT Hedges' g = 0.222 to 0.297)](montessori-itt-kindergarten-impacts.md) — related
+- [Montessori Education produces a large, statistically significant improvement in children's academic achievement compared with other pedagogical approaches](montessori-large-effect-academic-achievement.md) — related

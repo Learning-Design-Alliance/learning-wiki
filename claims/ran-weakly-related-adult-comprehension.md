@@ -54,3 +54,4 @@ Random effects meta-analysis across the 16 included studies found RAN's average 
 - [Six component reading skills show strong average relationships with reading comprehension in struggling adult readers (rs ≥ .50)](six-strong-component-skills-adult-reading-comprehension.md) — reports the opposite
 - [In reading-related outcomes, group differences involving RD or RDMD are largest for reading tasks and phonological processing and smallest for RAN](reading-group-differences-phonological-vs-ran.md) — related
 - [Pseudoword decoding, orthographic knowledge, and phonological awareness show moderate relationships with adult reading comprehension (rs .34–.42)](moderate-metalinguistic-pseudoword-adult-comprehension.md) — related
+- [Dyslexic readers show significant deficits in rapid automatized naming and in short-term/working memory](ran-and-wm-deficits-meta-analytic.md) — related

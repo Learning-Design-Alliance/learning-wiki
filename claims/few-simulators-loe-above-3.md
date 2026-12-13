@@ -56,3 +56,4 @@ Synthesis across all 34 simulators in the systematic review using an adapted McG
 - [Evidence on transfer to clinical behavior and patient outcomes is scarce: only 2 studies reached Kirkpatrick level 3 and 1 reached level 4](transfer-and-patient-outcomes-scarce.md) — related
 - [The simulation model achieved Level 1 (internal acceptability) and Level 2 (contained effects) on McGaghie's translational outcomes framework](mcgaghie-level-1-and-2-achieved.md) — related
 - [Validity evidence for technology-enhanced simulation-based assessments is sparse and concentrated in relations with learner characteristics](sim-assess-validity-evidence-sparse-concentrated.md) — related
+- [No included study reached translational outcomes beyond the clinical-context level: no evidence of effects on patient or systemic outcomes](no-patient-outcome-evidence-video-surgical-education.md) — related

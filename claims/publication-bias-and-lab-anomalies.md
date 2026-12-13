@@ -67,3 +67,4 @@ Meta-analytic identification of two anomalous laboratories: the Padua laboratory
 - [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — related
 - [GMT as a standalone intervention shows small average effects that approach zero when publication bias is controlled, per the review's account of Macnamara and Burgoyne's meta-analysis](gmt-standalone-small-mixed-effects.md) — related
 - [Between-studies variability in cognitive-training far-transfer effects is artifactual, not true heterogeneity](far-transfer-variability-artifactual.md) — related
+- [All meta-analytic models exhibit null or low true heterogeneity, explained by control type, transfer distance, and statistical artifacts](wm-training-null-true-heterogeneity.md) — related

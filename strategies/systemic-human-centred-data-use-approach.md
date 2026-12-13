@@ -49,6 +49,7 @@ Following research on human-centred learning analytics, the authors suggest "the
 - [Educators should treat themselves as philosophers of teaching, learning, and digital objects](educators-as-philosophers-of-digital-objects.md)
 - [Prioritise analytics for learning over accountability, testing, organisational change or financial efficiency, with user-centred tools for stakeholders](prioritise-analytics-for-learning.md)
 - [Develop ethical guidelines addressing data privacy, algorithmic biases, and responsible AI use in education](develop-ethical-guidelines-for-responsible-ai-use-in-education.md)
+- [Involve teachers beyond algorithm training in decision-making on how AI systems for teaching are developed](involve-teachers-in-ai-development-decisions.md)
 
 ## Examples
 -

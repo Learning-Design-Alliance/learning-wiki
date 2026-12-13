@@ -13,7 +13,7 @@ generated:
 # Team-Based Learning (TBL)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 12 claims (11 for, 1 mixed) · 7 studies (5 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 7 report an effect size · 12 claims rest on one study
+> **Evidence** · 14 claims (13 for, 1 mixed) · 8 studies (5 causal, 2 review, 1 quant-synthesis), `q2`–`q3` · 2 of 8 report an effect size · 14 claims rest on one study
 
 ## Description
 A structured collaborative-learning framework supported by the Team-Based Learning Collaborative that organizes preparation, readiness assurance, feedback, team application activities, and peer evaluation.
@@ -27,6 +27,7 @@ A structured collaborative-learning framework supported by the Team-Based Learni
 - **Modified two-phase team-based learning intervention with IRAT and GRAT using an audience response system**: The article implemented a modified TBL focusing on Phases 1 and 2 of the pure TBL method: students read preparatory material independently, then completed an Individual Readiness Assurance Test on clinical scenarios using an electronic audience response system, followed by a Group Readiness Assurance Test in randomly assigned teams of 4-5 students. Teams discussed for three minutes, "simultaneously display their consensus answer on a card", justified answers, and could appeal. The same design served as the active intervention against a self-reading passive learning control in neurological emergencies and neurological localization. (Tan Nigel CK et al. (2011))
 - **TBL four-phase instructional model**: Team-based learning, invented by Michaelsen in the 1980s, is operationalized in this review as a four-phase sequence: "teacher-guided pre-class preparatory learning", readiness assurance through individual and team tests, application of knowledge to authentic problems with teacher-led discussion, and peer evaluation. The review required included studies to implement TBL "according to the conceptual model's principles and main methodological phases". It allows large numbers of students to learn with few expert facilitators and shifts class time toward problem-solving and critical thinking. (Zhang Q et al. (2023))
 - **Team-Based Learning as an active teaching methodology implemented in nursing education**: Team-Based Learning (TBL) is described in the review as "an active teaching methodology, recently implemented also in the field of nursing education". The review treats TBL as the intervention under appraisal, examining its effectiveness for learning outcomes, generic competencies, and student reactions and attitudes in undergraduate nursing programmes through experimental and quasi-experimental primary studies. (Alberti et al. (2021))
+- **Team-based learning instructional sequence: pre-class preparation, readiness assurance tests, feedback and problem-solving within the 4S framework**: The review describes team-based learning as an active-learning pedagogy originating in 1970 with Larry Michaelson, in which students work in teams of fewer than ten on a "significant problem, the same problem, where they had to make a specific choice and make a simultaneous report" under his 4S framework. Its operational sequence is that "TBL comprises pre-class preparation, individual readiness assurance test (IRAT), team readiness assurance test (TRAT), followed by feedback and problem-solving activities". Teachers act as facilitators while participants work in groups to solve problems through peer engagement, in contrast to tutor-centered didactic lecture. (Joshi Tilak et al. (2022))
 
 ### Claims
 - [Faculty at one osteopathic medical school reported wide variation in how often they implemented the standard steps and components of the TBL process, with peer evaluation and appeals least frequently implemented](../claims/faculty-variation-tbl-implementation.md) [+M]
@@ -41,6 +42,8 @@ A structured collaborative-learning framework supported by the Team-Based Learni
 - [TBL produces significant results in favour of academic performance and skills development in nine of 12 reviewed studies in undergraduate nursing education](../claims/tbl-effective-learning-outcomes-nursing.md) [+M]
 - [Seven reviewed studies highlight TBL effectiveness in improving communication skills, interprofessional learning, and self-directed learning](../claims/tbl-generic-competencies-nursing.md) [+M]
 - [TBL promoted classroom engagement but did not seem associated with better learning outcomes](../claims/tbl-engagement-not-better-outcomes.md) [~M]
+- [More than two-thirds of included studies report improved academic performance with team-based learning compared to traditional lecture-based teaching across health professions](../claims/tbl-improves-academic-performance-health-professions.md) [+M]
+- [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](../claims/tbl-improves-engagement.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -53,3 +56,4 @@ A structured collaborative-learning framework supported by the Team-Based Learni
 - Tan Nigel CK, Kandiah Nagaendran, Chan Yiong Huak, Umapathi Thirugnanam, Lee Sze Haur, Tan Kevin. (2011). A controlled study of team-based learning for undergraduate clinical neurology education. BMC Medical Education. https://doi.org/10.1186/1472-6920-11-91
 - Zhang Q, Tang X, Zhao Y and Wang Z. (2023). Team-based learning vs. lecture-based learning in nursing: A systematic review of randomized controlled trials. Front. Public Health 10:1044014. https://doi.org/10.3389/fpubh.2022.1044014
 - Alberti, Sara; Motta, Paolo; Ferri, Paola; Bonetti, Loris. (2021). The effectiveness of team-based learning in nursing education: A systematic review. https://hdl.handle.net/11379/592326
+- Joshi Tilak, Budhathoki Pravash, Adhikari Anurag, Poudel Ayusha, Raut Sumit, Shrestha Dhan B. (2022). Team-Based Learning Among Health Care Professionals: A Systematic Review. Cureus. https://doi.org/10.7759/cureus.21252

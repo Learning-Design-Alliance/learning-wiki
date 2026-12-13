@@ -54,3 +54,4 @@ Stage 2 of a SMART: before implementation, students were randomly assigned to th
 - Texting parents about tests, homework and lesson content produced a small positive effect on maths attainment (ES 0.067) in a cluster RCT — related
 - Implementation of assigned communication was incomplete but high for weekly messages — related
 - [In Botswana piloting, a text message followed by a call yielded the highest pick-up rates, while about 70% answered calls alone and few replied to texts alone](text-then-call-highest-pickup-rates.md) — related
+- [Design principles for educational gamification significantly moderate effects: combining mechanics, dynamics, and esthetics yields the largest effect, while dynamics plus esthetics alone shows a negative effect](gamification-mda-design-principles-moderator.md) — related

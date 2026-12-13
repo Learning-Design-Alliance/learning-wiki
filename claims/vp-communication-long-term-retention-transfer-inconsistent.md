@@ -74,3 +74,4 @@ Narrative synthesis in the Discussion contrasting two included reviews' retentio
 - [Using competency frameworks alongside standards of practice facilitates improvement in pharmacists’ performance, with sustained gains reported at up to 12 months](competency-frameworks-improve-pharmacist-performance.md) — reports the opposite
 - [Communication practice improvements were statistically significant but small](hds-communication-improvements-significant-but-small.md) — related
 - [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — a narrower finding that bears on this claim
+- [Excessively short and long training durations obtain poorer empathy results, and the optimum training time remains undetermined](empathy-training-duration-middle-term.md) — related

@@ -72,3 +72,4 @@ Inductive coding of roles not captured by the existing framework found that the 
 - [Teachers perceive their role shifting from knowledge transmitters to facilitators, co-investigators, and ethical supervisors of AI use](teacher-role-shift-facilitator-ethical-supervisor.md) — related
 - [Student participation in scientific exhibitions shifts teachers from knowledge transmitters to mediators and makes students protagonists of teaching-learning](exhibition-student-protagonism-mediation.md) — related
 - [Local teachers reconfigured their role from content creators to content deliverers and conducted targeted efforts that enabled students to absorb streamed content](local-teacher-role-reconfiguration-lsrc.md) — related
+- [AI offers teachers advantages in three categories — planning, implementation, and assessment — with timely monitoring of learning processes the most prominent (f = 12)](ai-advantages-planning-implementation-assessment.md) — related

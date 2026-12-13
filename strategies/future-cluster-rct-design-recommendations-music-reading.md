@@ -46,6 +46,7 @@ The authors' conclusion sets design parameters for future trials of music educat
 - [Future school-based nutrition and PA studies in low-resource settings should use longer supplementation periods and more cognitively demanding assessments](longer-supplementation-demanding-cognitive-assessments-strategy.md)
 - [Use robust causal research designs (What Works Clearinghouse guidelines) for future emotion and digital learning studies](wwc-guidelines-emotion-digital-learning-research.md)
 - [Future active-classroom research should use adequately powered, well-randomized trials measuring a wide range of student outcomes](active-classroom-research-design-recommendations.md)
+- [Future music-training literacy studies should control IQ, SES, control-intervention content, training type and duration, and use random assignment](music-literacy-study-design-recommendations.md)
 
 ## Examples
 -

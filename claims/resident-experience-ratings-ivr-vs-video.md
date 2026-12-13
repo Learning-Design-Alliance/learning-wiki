@@ -70,3 +70,4 @@ Null result on the implant-specific surgical steps Likert domain (difference 0.3
 - [Students evaluated the serious game as more engaging but the e-module as easier to use](game-more-engaging-emodule-easier-to-use.md) — related
 - [Participants rated AR training higher than video on perceived usefulness, engagement, and behavioral intention, with no difference in ease of use](ar-higher-tam-ratings-than-video.md) — related
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
+- [Students' learning experiences favored IVR in 67% of studies, but the binomial test did not reach statistical significance](ivr-learning-experience-favored-not-significant.md) — related

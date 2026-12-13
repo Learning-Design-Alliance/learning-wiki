@@ -49,3 +49,4 @@ Independent-samples t-test across the five ESL Composition Profile categories in
 - [Blogging and pen-and-paper groups show no significant difference in posttest overall essay writing performance](blogging-pen-paper-no-posttest-overall-difference.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [Iranian graduate students find blogging more motivating than pen-and-paper but not easier to use](blogging-motivating-not-easier.md) — related
+- [Digital tools were found to have a positive effect on writing motivation](digital-tools-positive-effect-writing-motivation.md) — related

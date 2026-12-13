@@ -102,3 +102,5 @@ Grade level significantly moderated self-efficacy effects (F(4.00, 6.83) = 11.42
 - [Motivational pedagogical agents did not significantly improve posttest scores or error rates in an adaptive algebra system after controlling for pretest](motivational-pa-null-conceptual-gains.md) — related
 - [Even the AB-only version of the agent showed potential to enhance learners' WTC to some extent](ab-only-partial-wtc-enhancement.md) — related
 - [Low self-efficacy students significantly increased their self-efficacy when matched with a low self-efficacy tutee and increased it less, not significantly, with a high self-efficacy tutee; the match-mismatch difference was not significant](se-match-increases-low-se-students.md) — related
+- [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](pa-communication-intrapersonal-processes.md) — a broader claim this one bears on
+- [Reviews report only slight or small positive effects of pedagogical agents on learning, with inconsistent and contradictory results](pa-small-slight-learning-effects-reviews.md) — related

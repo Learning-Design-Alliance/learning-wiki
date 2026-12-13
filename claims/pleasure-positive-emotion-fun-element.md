@@ -51,3 +51,4 @@ Focus group thematic analysis: students enjoyed singing new songs and melodies, 
 - [Student disengagement in adaptive learning platforms is linked to technical problems, boredom with long or irrelevant content, insufficient challenge and feedback, and declining engagement over time](disengagement-factors-adaptive-platforms.md) — related
 - [Students perceive a low-stress climate—supportive teacher behavior and an undistressed social environment—as a critical condition for fun in learning](low-stress-climate-fun-element.md) — related
 - [Focus group interviews indicated higher engagement in GBL and gamification conditions than in traditional teaching](fgi-higher-engagement-gbl-gamification.md) — related
+- [Reviewed interventions produced positive effects on fun with boredom reduction in 10/45 studies and on perceived usefulness in several others](fun-boredom-usefulness-effects.md) — related

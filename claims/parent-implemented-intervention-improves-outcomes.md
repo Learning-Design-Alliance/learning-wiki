@@ -128,3 +128,4 @@ Open questions for future enrichment: whether parent-delivered and professional-
 - [The review reports, citing Didehbani et al., that young adults with high-functioning autism showed significant increases on social cognitive measures after VR social cognition training](vr-social-cognition-training-autism-significant-gains.md) — related
 - [Protocol hypothesizes TeachTown will improve cognitive ability, language, school readiness, and social skills of students with autism](teachtown-student-outcome-hypotheses.md) — related
 - [Intervention programs designed to promote parents' involvement show weaker and sometimes negative effects in internally valid studies](involvement-interventions-weak-effects.md) — reports the opposite
+- [Treatment effect sizes do not differ significantly by who implements the intervention (clinician, parent, or school staff)](implementer-type-no-significant-difference-social-communication.md) — related

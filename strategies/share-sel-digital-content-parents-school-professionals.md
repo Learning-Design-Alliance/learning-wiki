@@ -50,6 +50,7 @@ A forward-looking recommendation from the authors for strengthening mindfulness-
 - [Whole-school generalization of socio-emotional learning through the full teaching team, teacher training, and family involvement](whole-school-generalization-socio-emotional-program.md)
 - [Train rural sociologists, counselors, language and communication experts, child educators, and public-health professionals in EDSI procedures](train-professionals-edsi-procedures.md)
 - [Review the number and content of sessions so activities target specific constructs, and involve families and other community stakeholders](focused-sessions-family-involvement-strategy.md)
+- [Train teachers in mindfulness, integrate practices into daily classroom schedules, and extend training to parents and caregivers](mbi-teacher-training-integration-parent-extension-strategy.md)
 
 ## Examples
 -

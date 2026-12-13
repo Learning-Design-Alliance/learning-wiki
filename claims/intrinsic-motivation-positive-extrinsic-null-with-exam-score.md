@@ -74,3 +74,4 @@ Spearman correlation analysis in the same 179-student pilot study relating motiv
 - [Positive parental involvement predicted children's conscientiousness and intrinsic motivation](parental-involvement-predicts-conscientiousness-motivation.md) — related
 - [Extrinsic motivation was not significantly correlated with online learning outcomes in two of six studies](extrinsic-motivation-null-online.md) — related
 - [Reading motivation plays a significant role in reading literacy, with intrinsic motivation positively and extrinsic motivation negatively related to later reading literacy](reading-motivation-role-in-reading-literacy.md) — related
+- [Writing motivation was positively associated with writing performance in 29 of 32 studies, with associations generally weak to moderate](motivation-positively-associated-writing-performance.md) — a broader claim this one bears on

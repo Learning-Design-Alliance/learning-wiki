@@ -47,3 +47,4 @@ The review reports Van Dijk-Wesselius et al.'s quasi-experiment (n = 2031): "Sel
 ## Related Claims
 - [School-led nature interventions increase positive affect in school students, though not in all studies](school-nature-interventions-increase-positive-affect.md) — related
 - [Effects on secondary behavioural outcomes (conduct problems, delinquency, substance use) are negligible or non-significant](secondary-behavioural-outcomes-negligible-nonsignificant.md) — related
+- [Sustained TV exposure of at least 2 hours per day is a significant risk factor for behavioural problems in children](tv-over-2-hours-behavioural-problems.md) — related

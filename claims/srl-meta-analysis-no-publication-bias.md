@@ -112,3 +112,4 @@ Publication-bias assessment of the 15 included studies using a funnel plot and E
 - [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — reports the opposite
 - [Effect sizes in the grade-retention literature are heterogeneous across studies, and the funnel plot and Q statistic indicate a lack of publication bias](retention-effect-sizes-heterogeneous-no-publication-bias.md) — related
 - [A funnel-plot analysis found no study selection bias inflating the online-in-person exam correlation](funnel-plot-no-selection-bias-online-exams.md) — related
+- [Publication bias inflates the pooled SA and PA effects; bias-adjusted estimates are 0.343 (SA) and 0.406 (PA)](publication-bias-in-sa-pa-meta-analysis.md) — related

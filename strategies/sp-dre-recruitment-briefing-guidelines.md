@@ -51,6 +51,7 @@ The article derives a set of action guidelines from the SP interviews for the re
 ## Related Strategies
 
 - [Stakeholder-recommended improvements: better SP compensation and breaks, backup rosters, hybrid training, and clinical faculty involvement](stakeholder-sp-programme-improvement-strategies.md)
+- [Foundations for psychiatric simulated patient work: professional actors, psychiatric-context introduction, careful recruitment and monitoring for psychological effects](psychiatric-sp-recruitment-and-support-foundations.md)
 
 ## Examples
 -

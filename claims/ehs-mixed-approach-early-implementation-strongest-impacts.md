@@ -50,3 +50,4 @@ The article's summary statement of its subgroup impact findings: "The strongest 
 - [The effect of the offer of Head Start differs by the alternative child care type a child would otherwise receive](head-start-effect-varies-by-alternative-care-type.md) — related
 - [Suggestive evidence of no beneficial effect of Head Start relative to other center care](no-benefit-head-start-versus-center-care.md) — related
 - [Positive Early Head Start impacts on children and families were observed in 24 of the 27 demographic subgroups studied](ehs-positive-impacts-24-of-27-subgroups.md) — related
+- [Quasi-experimental evidence on complementarity is mixed: Head Start and K-12 funding appear complementary, while Danish preschool and nurse-home visiting programs appear to be substitutes](quasi-experimental-complementarity-evidence-mixed.md) — related

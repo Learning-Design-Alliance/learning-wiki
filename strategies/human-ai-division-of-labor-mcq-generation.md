@@ -64,6 +64,7 @@ The article's central design recommendation is a principled division of labor: a
 - [Use LLM grading for programmatic assessment and triage, not for unreviewed student-facing feedback](llm-grading-programmatic-assessment-triage.md)
 - [Delay the automated photometry pipeline so students analyse raw data first, then compare with the reference pipeline](delayed-pipeline-student-analysis-first.md)
 - [Use embeddings for exploratory organization and human-in-the-loop review of student solutions, with external validation before any grading use](embeddings-exploratory-human-in-the-loop-review.md)
+- [Develop AI/ML-based automatic assessment of unedited operation videos to overcome OCHRA's labor-intensive analysis and widen clinical uptake](ai-ml-automatic-ochra-assessment-strategy.md)
 
 ## Examples
 -

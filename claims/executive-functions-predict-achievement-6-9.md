@@ -58,3 +58,4 @@ Linear regressions using the step forward method in a convenience sample of 133 
 - [Behavioral regulation (inhibition, self-monitoring) and emotional regulation (flexibility, emotional control) scales were not significant predictors of academic achievement at ages 6–9](behavioral-emotional-ef-scales-not-significant-6-9.md) — related
 - [Poorer self-reported daily EF correlates with poorer academic progress, strongest for plan/organize (r = −.57)](brief-a-correlations-academic-progress-asd.md) — a narrower finding that bears on this claim
 - [Changes in inhibition control and working memory, but not cognitive flexibility, predict change in children's emotional competence](ic-wm-change-predicts-ec-change.md) — related
+- [The HTKS is more strongly associated with children's mathematics performance than with language arts performance, both between and within studies](htks-stronger-mathematics-than-language-arts.md) — related

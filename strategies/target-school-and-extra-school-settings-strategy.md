@@ -46,6 +46,7 @@ Based on the null cognitive findings, the authors recommend that future interven
 - [Add physical activity to the school day via PA breaks, extra PA sessions, more intense PE lessons, or PA integrated into academic lessons](add-pa-to-school-day-math.md)
 - [Future physical activity intervention studies should report activity intensity and include physical fitness measures as objective indicators](report-pa-intensity-and-fitness-measures-in-interventions.md)
 - [Future classroom-based physical activity studies should match outcome measures to intervention period and use objective physical activity measures](future-cbpa-study-design-recommendations.md)
+- [Design future school PA interventions with durations of three months to one year, web-based reinforcement, active breaks, and focus on female adolescents](future-school-pa-intervention-recommendations.md)
 
 ## Examples
 -

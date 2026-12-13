@@ -48,3 +48,4 @@ Second ANCOVA comparing high-proficiency sub-groups (Group 1H, n=19; Group 2H, n
 - [For the sample as a whole, elaborative feedback and knowledge of response feedback showed no significant difference in enhancing online L2 reading comprehension](no-overall-difference-elaborative-vs-kor-feedback-l2-reading.md) — a broader claim this one bears on
 - [Reading proficiency level moderates incidental vocabulary gains: higher-proficiency readers gained more, consistent with i+1](proficiency-level-moderates-incidental-vocabulary-gains.md) — related
 - [The review reports that readers' proficiency, not the kind of schemata activated, moderates the benefit of pre-reading approaches](proficiency-moderates-prereading-benefit.md) — related
+- [When provided directly after reading, elaborate and knowledge-of-correct-response feedback outperform knowledge-of-response feedback](feedback-type-after-reading-ef-kcr-beat-kor.md) — related

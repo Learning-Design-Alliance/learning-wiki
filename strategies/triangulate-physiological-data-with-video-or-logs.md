@@ -52,6 +52,7 @@ The article recommends combining physiological sensors with other data sources t
 - [Use simultaneous high-arousal episodes to locate emotionally relevant moments in collaborative learning](track-high-arousal-critical-moments.md)
 - [Combine subjective and objective multimodal measurement (self-report, facial expression, physiological data) to capture academic emotions during learning](multimodal-academic-emotion-measurement.md)
 - [Combine vertical and horizontal approaches into integrated analyses that temporally align multimodal data streams, using AI-based methods and human-AI synergies](align-multimodal-streams-integrated-srl-analysis.md)
+- [Enrich AI-based education systems with multimodal data, including physiological data, to better understand teaching and learning processes](multimodal-data-for-teacher-ai-systems.md)
 
 ## Examples
 -

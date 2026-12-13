@@ -49,3 +49,4 @@ Subgroup analysis within the meta-analysis compared training periods. The differ
 - [Psychological skills training shows a significant overall positive effect on archery players' outcomes (ES = 0.469, characterized as a small effect)](pst-archery-small-positive-overall-effect.md) — a broader claim this one bears on
 - [Psychological skills training effects on archery players do not differ significantly between 1~2 times and 3 times or more training frequency](pst-archery-training-frequency-null-moderator.md) — related
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related
+- [Within-group intervention duration shows mixed effects on ES: largest at 10–12 weeks (1.67), with two-semesters-or-more studies (0.87) near the shortest period (0.84)](mall-within-group-duration-mixed-es.md) — reports the opposite

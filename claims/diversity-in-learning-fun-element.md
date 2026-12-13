@@ -56,3 +56,4 @@ Thematic analysis of the four student focus groups (N = 12): students valued exp
 - [Joy was the predominant emotion in compulsory primary education PE, linked to diverse content, cooperative games, absence of competitiveness and cathartic release](joy-predominant-cpe-pe.md) — related
 - Few studies position diversity among learners as a primary focus in online simulation‐based learning — related
 - [Participants' belief that ChatGPT can improve their learning was strongly associated with emotional factors and with perceived competence, clarity, helpfulness, and desire for classroom integration.](improve-learning-belief-correlates-emotional-factors.md) — related
+- [Reviewed interventions produced positive effects on fun with boredom reduction in 10/45 studies and on perceived usefulness in several others](fun-boredom-usefulness-effects.md) — related

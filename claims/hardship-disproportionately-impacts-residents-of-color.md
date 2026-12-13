@@ -77,3 +77,4 @@ Spring 2021 Partnership Team survey (68% response rate): "financial barriers wer
 - Apprentices desired clearer, more consistent program communication, especially about financial obligations — related
 - [Early childhood credential candidates face financial, time, and navigation barriers that fall hardest on candidates of color](ec-credential-barriers-cost-time-navigation.md) — possibly the same claim (merge candidate)
 - [Access to student teaching and residency pathways is unequal: only 46% of Black and 50% of Native American completers participated, and fewer than one third of education specialists did so](unequal-access-clinical-pathways-race-specialists.md) — related
+- [Principals of color appear especially likely to have positive impacts on students and teachers of color](principals-of-color-positive-impacts.md) — related

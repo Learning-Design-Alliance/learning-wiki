@@ -47,3 +47,4 @@ Pooled analysis of 2 randomized trials (467 participants) using scenario-based s
 ## Related Claims
 - [VR modestly improves postintervention knowledge compared with other digital education (SMD=0.43), with high heterogeneity](vr-knowledge-versus-other-digital-education.md) — related
 - [VR's score advantage over traditional methods (SMD = 0.81) does not hold against other 2D digital methods (SMD = 0.35, non-significant)](vr-anatomy-advantage-depends-on-comparator.md) — related
+- [Compared with no intervention, offline digital education (CD-ROM) may increase nurses' knowledge (SMD 1.88, low certainty evidence)](cdrom-offline-education-increases-nurse-knowledge.md) — related

@@ -88,3 +88,4 @@ The report's synthesis of research on professional development lists these seven
 - [Leaders providing individualized support and facilitation (time, money, resources) enhances sustainability of educational innovations](leader-individualized-support-facilitation-sustainability.md) — related
 - [Both the high-intensity coached and low-intensity uncoached PD groups showed statistically significant intra-group pre-test to post-test gains in all code-focused reading variables](prepost-gains-both-pd-groups-code-skills.md) — related
 - [PD modality (workshop only, workshop plus coaching, workshop plus other support) showed no significant impact on student achievement.](pd-modality-no-significant-achievement-effect.md) — related
+- [Professional development focused on how to use curriculum materials is associated with larger student outcomes](pd-focus-on-using-curriculum-materials-larger-effects.md) — a narrower finding that bears on this claim

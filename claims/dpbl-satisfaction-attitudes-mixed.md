@@ -72,3 +72,4 @@ Across the nine included RCTs, "no studies reported cost-related outcomes or adv
 - [DPBL shows little or no difference from traditional PBL in postintervention knowledge outcomes](dpbl-knowledge-equivalent-traditional-pbl.md) — related
 - [DPBL may slightly improve postintervention skills compared with traditional PBL](dpbl-skills-versus-traditional-pbl.md) — related
 - [In the blended digital education comparison, attitudes toward skills acquisition were mixed and student satisfaction showed no difference](blended-attitude-mixed-satisfaction-null.md) — related
+- [Evidence on costs and adverse effects of offline digital education is nearly absent: only 1 study reported costs and none reported adverse or unintended effects](offline-education-costs-adverse-effects-evidence-gap.md) — related

@@ -65,6 +65,7 @@ Drawing on the converging gaps across the reviewed literature, the review recomm
 - [Future research priorities: adolescents, experimental paradigms, and intervention studies of epistemic stances](epistemic-trust-future-research-priorities.md)
 - [Future educational LLM deployments: interactive multimodal environments, collaborative teacher-AI tools, and longitudinal feedback mechanisms](llm-education-future-enhancements-strategy.md)
 - [Develop and adopt standardized guidelines for implementing and reporting LLM assessments in medical domains](standardized-llm-medical-reporting-guidelines.md)
+- [Develop pedagogical agent communication toward adaptive, adequate, relational, and logical communication using AI, affective computing, and psychometric assessment](pa-communication-development-recommendations.md)
 
 ## Examples
 -

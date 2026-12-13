@@ -50,3 +50,4 @@ Multigroup SEM comparison (Hypotheses 2 and 3) of 140 male and 418 female traine
 - [In the whole sample, task climate relates negatively and ego climate positively to anxiety, and both climates relate positively to average mark](sem-whole-sample-climate-anxiety-mark.md) — a broader claim this one bears on
 - [The indirect association between AI anxiety and academic motivation through emotion regulation is significant for both male and female students but stronger among male students](moderated-mediation-indirect-effect-stronger-male-students.md) — related
 - [The two motivational climates show a negative reciprocal relationship in the whole sample and in both gender submodels](negative-reciprocal-task-ego-climates.md) — related
+- [Sport psychology constructs hypothesized to be detrimental to performance show a small pooled negative effect (d = -0.21)](sport-psychology-negative-constructs-small-negative-effect.md) — related

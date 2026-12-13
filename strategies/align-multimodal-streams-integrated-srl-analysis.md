@@ -51,6 +51,7 @@ The review recommends that future SRL research move beyond sequential analysis o
 - [Use multimodal data channels combining subjective and objective measures to overcome single-channel constraints in SSRL research](multimodal-multichannel-ssrl-measurement.md)
 - [Triangulate physiological data with other CSCL data streams ( such as video or logfile traces ) to uncover otherwise unidentifiable psychophysiological reactions](triangulate-physiological-data-with-video-or-logs.md)
 - [Pursue seamless, effective multimodal data integration as the future direction of MMLA](mmla-seamless-integration-future-direction.md)
+- [Enrich AI-based education systems with multimodal data, including physiological data, to better understand teaching and learning processes](multimodal-data-for-teacher-ai-systems.md)
 
 ## Examples
 -

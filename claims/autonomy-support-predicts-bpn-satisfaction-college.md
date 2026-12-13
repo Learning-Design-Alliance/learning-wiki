@@ -58,3 +58,5 @@ Structural equation model (SEM) with the MLR estimator in a survey of 443 Sports
 - [Perceived autonomy-supportive teaching positively predicts students' basic psychological need satisfaction in physical education classes](autonomy-supportive-teaching-predicts-need-satisfaction-pe.md) — related
 - [Trait mindfulness positively predicts need satisfaction and negatively predicts need frustration among PE students](mindfulness-predicts-need-satisfaction-frustration.md) — related
 - [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related
+- [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related
+- [The review concludes school-context interventions have an important medium effect on the most autonomous forms of motivation, with changes mostly predicted by BPN support and satisfaction](medium-effect-autonomous-motivation.md) — related

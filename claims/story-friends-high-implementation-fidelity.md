@@ -50,3 +50,4 @@ Trained observers scored a seven-item fidelity checklist of listening-center com
 - [All participating students completed 100% of simulation checklist items, supporting feasibility of the program.](simulation-checklist-completion-feasibility.md) — related
 - [The existential P4C intervention was feasible and positively received in elementary classrooms](p4c-feasibility-acceptability-elementary-classrooms.md) — related
 - [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related
+- [Teachers generally found MBIs feasible, acceptable, and desirable, but parent-teacher rating discrepancies and low parent participation limit generalization evidence](mbi-social-validity-parent-discrepancy.md) — related

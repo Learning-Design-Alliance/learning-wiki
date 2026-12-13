@@ -53,3 +53,4 @@ Meta-regression over the 8 studies that reported administration duration (five w
 - [Attending to students' learning pace was a significant moderator of TPR vocabulary effects in one meta-analysis, but only one study implemented it: ES=2.745 versus 1.021 for the 12 studies that did not](tpr-learning-pace-moderator-significant.md) — related
 - [Teaching the written form of words significantly moderates TPR effects: studies teaching written forms averaged ES=1.777 versus 0.770 for those that did not](tpr-written-form-moderator-significant.md) — related
 - [Participant age and physical education exposure do not significantly moderate the effect of physical education on motor competence](age-and-pe-exposure-non-significant-moderators.md) — related
+- [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](dosage-duration-null-social-communication-asd.md) — reports the opposite

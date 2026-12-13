@@ -13,7 +13,7 @@ generated:
 # Processing Speed
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 131 claims (75 show a difference, 36 mixed, 20 no difference) · 95 studies (46 causal, 32 associational, 9 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 31 of 95 report an effect size · 128 claims rest on one study
+> **Evidence** · 133 claims (77 show a difference, 36 mixed, 20 no difference) · 96 studies (46 causal, 32 associational, 10 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 32 of 96 report an effect size · 130 claims rest on one study
 
 ## Description
 Processing speed (the LVN calls it speed of processing) is how quickly a learner perceives and processes information and formulates a response. Reading and mathematics both require it constantly: a reader takes in letters, words, punctuation and layout, a mathematics learner numbers, shapes and symbols, and each has to choose and apply the right skills fast enough to keep the whole task in view. It grows quickly in the early years and keeps improving through adolescence, may dip during puberty, and declines with age in older adults. It is measured with timed tasks, such as pattern-matching and cancellation subtests of cognitive batteries and rapid automatised naming, though naming tasks also draw on vocabulary. It is related to [working memory](working-memory.md), since faster processing lets more be rehearsed and held, and to fluid reasoning in [general cognitive ability](general-cognitive-ability.md). Slow processing is also reported in learners with hearing loss and with dyslexia, which overlaps [learning disabilities](learning-disabilities.md).
@@ -171,6 +171,8 @@ Processing speed (the LVN calls it speed of processing) is how quickly a learner
 - [Text reading speed improved significantly more in the rPA treatment group than in waitlist among adolescents with developmental dyslexia](../claims/text-reading-speed-increased-treatment-group-only-dd.md) [+M] — measured as an outcome of the instruction studied
 - [Encoding novel related associations slowed primary-task reaction times relative to control associations](../claims/encoding-novel-related-pas-slower-primary-task-reaction-times.md) [+M] — measured as an outcome of the instruction studied
 - [Growth within the intervention period correlated with phonological awareness (r = .31), RAN (r = .34), word reading (r = .35), oral language (r = .19), and spelling/orthography (r = .38)](../claims/blc-correlations-with-growth-within-intervention.md) [+M] — measured as an outcome of the instruction studied
+- [Acute physical activity significantly improves processing speed, attention and inhibition, but not cognitive flexibility or working memory](../claims/acute-pa-domain-effects.md) [+M] — measured as an outcome of the instruction studied
+- [Chronic physical activity interventions improve processing speed, attention, cognitive flexibility, working memory and language skills, with the largest effect on working memory (g = 0.59)](../claims/chronic-pa-domain-effects.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock-Johnson Tests of Cognitive Abilities** (Schrank, Mather, & McGrew, 2014): includes number-pattern matching, pair cancellation and letter-pattern matching subtests of processing speed.

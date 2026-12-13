@@ -56,3 +56,4 @@ The review reports, citing Deng and Yu (2023), that "Chatbot technology demonstr
 - [The authors report that prior knowledge has a positive impact on acquiring new information and that motivation appears to facilitate this association](prior-knowledge-motivation-facilitate-new-learning.md) — related
 - [AI yields overall learning gains that are attenuated or negative for higher-order skills, and decline under prolonged or substitutive use](ai-learning-gains-attenuated-higher-order-skills.md) — a broader claim this one bears on
 - [GAI use interacted positively with critical thinking skills in predicting in-depth learning, amplifying effects for students with high critical thinking](gai-amplifies-critical-thinking-interaction-in-depth-learning.md) — related
+- [The review reports a 32% increase in student retention rates in AI-integrated learning environments, citing prior studies](llm-ai-integrated-32-percent-retention-increase.md) — related

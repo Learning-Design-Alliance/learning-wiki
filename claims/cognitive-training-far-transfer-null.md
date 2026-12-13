@@ -74,3 +74,4 @@ Second-order meta-analysis integrating 14 independent first-order meta-analyses 
 - [Because almost no study included an active control group, the effects of chess instruction could have been systematically overestimated via placebo effects](chess-placebo-overestimate-risk.md) — a broader claim this one bears on
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](expertise-depends-on-domain-specific-pattern-base.md) — related
 - [No evidence of publication bias in the far-transfer meta-analysis; duration of training is marginally inversely related to effect sizes](no-publication-bias-far-transfer-meta-analysis.md) — related
+- [All meta-analytic models exhibit null or low true heterogeneity, explained by control type, transfer distance, and statistical artifacts](wm-training-null-true-heterogeneity.md) — related

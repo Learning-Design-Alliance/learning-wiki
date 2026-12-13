@@ -94,3 +94,4 @@ Model 3 of the same meta-regression added instructional focus, outcome proximity
 - [Tested covariates do not significantly predict the effects of SEL interventions for teachers](sel-teacher-intervention-covariates-non-significant.md) — related
 - [The number of training sessions did not predict or moderate reading gains](training-sessions-not-predicting-reading-gains.md) — reports the opposite
 - [Teachers' mediation skills at the 10th session correlated moderately with children's language improvement, suggesting a dose–response relation](mediation-dose-response-language-gains.md) — related
+- [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](dosage-duration-null-social-communication-asd.md) — reports the opposite

@@ -51,3 +51,4 @@ Narrative review synthesis attributing these comorbidity findings to multiple ci
 ## Related Claims
 - [ADHD is associated with poor academic outcomes, including lower grade point average, increased grade retention, and lower rates of high-school graduation and post-secondary education](adhd-poor-academic-outcomes-longitudinal.md) — related
 - [About 25–40% of patients with ADHD have major reading and writing difficulties, many show co-existing language disorders, and there is considerable overlap with arithmetical skills disorders](adhd-reading-writing-difficulties-comorbidity.md) — related
+- [Poor readers show a large deficit in reading/writing/spelling self-concept (SMD −1.03, a possible large association)](poor-readers-reading-writing-spelling-self-concept-deficit.md) — related

@@ -79,3 +79,4 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [The authors state the model's effectiveness evidence is limited to one subject and level, with psychological variables uncontrolled](nbi-effectiveness-limits-future-research.md) — related
 - [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — related
 - [Science and engineering are the two main pillars for iSTEM problem formulation, with mathematics primarily serving as a tool](science-engineering-lead-problem-formulation-math-tool.md) — related
+- [Educational discipline significantly moderates gamification effects, with science showing the strongest effect and business the weakest](gamification-discipline-moderator.md) — related

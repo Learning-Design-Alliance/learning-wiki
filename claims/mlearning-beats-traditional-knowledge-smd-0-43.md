@@ -50,3 +50,4 @@ Random-effects meta-analysis of 11 studies (n=1828) comparing mLearning with tra
 - [mLearning modestly improves postintervention attitudes (self-confidence) versus traditional learning (pooled SMD=0.51, low-quality evidence)](mlearning-improves-attitudes-smd-0-51.md) — related
 - [No significant difference in learner satisfaction between mLearning and traditional learning (pooled SMD=0.39, very low-quality evidence)](mlearning-satisfaction-no-difference.md) — related
 - [Cost-effectiveness evidence for mLearning is conflicting: one study favored traditional learning, another favored mLearning](mlearning-cost-effectiveness-conflicting.md) — related
+- [Digital education improves diabetes management–related knowledge and skills of health care professionals more than traditional education, though evidence is heterogeneous and low quality](digital-education-beats-traditional-diabetes-knowledge-skills.md) — a broader claim this one bears on

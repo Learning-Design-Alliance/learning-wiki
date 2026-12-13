@@ -48,3 +48,6 @@ Random-effects meta-analysis of 8 trials (608 participants) comparing various VR
 - [More interactive VR interventions improve knowledge and skills more than less interactive VR](vr-interactivity-improves-knowledge-and-skills.md) — related
 - [VR slightly improves postintervention knowledge of health professionals compared with traditional learning (SMD=0.44)](vr-improves-knowledge-versus-traditional-learning.md) — related
 - [VR improves postintervention skills compared with other digital education, favoring the VR group (SMD=0.5)](vr-skills-versus-other-digital-education.md) — related
+- [Compared with no intervention, offline digital education (CD-ROM) may increase nurses' knowledge (SMD 1.88, low certainty evidence)](cdrom-offline-education-increases-nurse-knowledge.md) — related
+- [Compared with traditional training, offline digital education may have little effect or no difference on satisfaction scores in nurses and mental health therapists (SMD –0.07, low certainty evidence)](offline-education-little-effect-satisfaction.md) — related
+- [Compared with traditional learning, PowerPoint presentations may improve knowledge of patient care personnel and pharmacists (SMD 0.76, low certainty evidence)](powerpoint-offline-education-improves-knowledge.md) — related

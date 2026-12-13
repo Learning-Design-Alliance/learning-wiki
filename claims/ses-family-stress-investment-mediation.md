@@ -60,3 +60,4 @@ The umbrella review's thematic analysis identifies mediating processes including
 - [Lower family income is associated with higher parental economic stress about needs and wants and lower parental SSS](income-parent-stress-sss.md) — a narrower finding that bears on this claim
 - [Mothers of low SES children report higher depression and more unhealthy behaviors, while mothers of high SES children report higher work- and family-transition stress](maternal-depression-unhealthy-behaviors-low-ses.md) — a narrower finding that bears on this claim
 - [Poverty indicators show no direct effects on executive function or IQ at age 3; their relations run indirectly through parenting and household risk](poverty-indirect-parenting-household-risk.md) — a narrower finding that bears on this claim
+- [Children from low-SES families are 68–115% more likely to meet criteria for a clinically significant mental disorder](low-ses-clinical-disorder-risk-increase.md) — related

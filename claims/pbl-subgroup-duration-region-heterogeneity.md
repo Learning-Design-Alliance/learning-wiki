@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2022
+source_checked: 2026-12-13
 sources:
   - id: manuaba-ida-bagus-amertha-putra-2022
     resource: "https://doi.org/10.1371/journal.pone.0277339"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Subgroup analysis found low heterogeneity for interventions longer than six months and Western-country comparisons (I2 = 0%), but high heterogeneity for shorter interventions (I2 = 96%) and Asian countries (I2 = 95%), with no statistical difference between PBL and conventional methods in any subgroup. [→ Manuaba Ida Bagus Amertha Putra 2022](#manuaba-ida-bagus-amertha-putra-2022)

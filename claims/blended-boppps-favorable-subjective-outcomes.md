@@ -101,3 +101,4 @@ Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for 
 - [Blended learning students reported significantly greater development of problem-solving skills and ability to work as a team member than online flipped classroom students, both surviving Bonferroni correction](generic-skills-problem-solving-teamwork-higher-blended.md) — related
 - [71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability](cbl-student-perception-favorable.md) — related
 - [The review asserts PBL in legal education cultivates problem-solving, self-directed learning, teamwork, interest, and critical thinking](pbl-cultivates-legal-practice-competencies.md) — related
+- [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](tbl-improves-engagement.md) — related

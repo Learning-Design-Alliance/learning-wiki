@@ -48,3 +48,4 @@ One-way ANOVAs comparing synchronization groups on preliteracy measures, with se
 - [Children who synchronize at only one beat rate fall statistically between the other two groups, with mostly non-significant differences](synchronizers-one-rate-only-intermediate.md) — related
 - [A meta-analysis attributes the strongest predictors of nonresponsiveness to rapid naming and problem behavior](meta-analysis-predictors-of-nonresponsiveness.md) — related
 - [Synchronizers outperform Non-synchronizers on musical rhythm discrimination but not on melody discrimination](synchronizers-rhythm-not-melody-subtest.md) — related
+- [Dyslexic readers show significant deficits in rapid automatized naming and in short-term/working memory](ran-and-wm-deficits-meta-analytic.md) — related

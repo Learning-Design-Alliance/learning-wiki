@@ -55,3 +55,4 @@ RCT post-training comparison of phonological awareness: music exceeded painting 
 - [Music training improves temporal processing (rhythm reproduction and temporal anisochrony detection) more than painting training](music-training-temporal-processing-dyslexia.md) — related
 - [Music training halves the proportion of children still very poor at text reading compared with painting training](music-training-text-reading-accuracy-dyslexia.md) — related
 - [The phonological training improved narrow phonological awareness with small effect sizes, and adding the musical training added no significant benefit](phonological-training-improves-narrow-awareness.md) — reports the opposite
+- [Music training leads to small but significant gains in children's phonological awareness skills relative to control groups](music-training-gains-phonological-awareness.md) — related

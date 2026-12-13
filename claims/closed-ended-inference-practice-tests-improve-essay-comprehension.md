@@ -49,3 +49,4 @@ Experiment 1 randomly assigned 116 undergraduates to multiple-choice, true—fal
 - [The multiple-choice practice advantage over true—false practice on comprehension outcomes was consistently observed across Experiments 2, 3, and 4](mc-over-tf-advantage-consistent-across-experiments.md) — related
 - [Competitive true-false questions can produce benefits similar to competitive multiple-choice questions for previously asked and related questions](competitive-true-false-similar-benefits.md) — related
 - [Adding feedback to closed-ended practice tests yields no added comprehension benefit, while the multiple-choice advantage over true—false persists (Experiment 3)](feedback-no-added-benefit-mc-advantage-persists.md) — related
+- [Computer-delivered feedback benefits learning from text more than non-computer-delivered feedback, especially during reading](computer-delivered-feedback-more-beneficial.md) — related

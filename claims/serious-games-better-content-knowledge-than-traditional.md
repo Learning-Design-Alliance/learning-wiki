@@ -87,3 +87,4 @@ The review reports, citing Wouters et al. (2013) and Clark et al. (2016), that s
 - [Digital game-based STEM learning outperforms traditional STEM learning with a larger-than-medium pooled effect (g = 0.624)](meta1-dgbl-stem-medium-large-general-effect.md) — related
 - [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related
 - [The serious game significantly outperformed the documentary in enhancing learning motivation](serious-game-higher-motivation-than-documentary.md) — a narrower finding that bears on this claim
+- [The review reports that 64% of students who used AI tools outperformed their peers in traditional settings in learning outcomes, per a 2022 World Economic Forum survey](wef-2022-64-percent-ai-tool-users-outperformed.md) — related

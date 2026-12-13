@@ -70,3 +70,4 @@ The article reports that question-generation prompts like "who," "why," and "how
 - [Teachers and students expect PAs to scaffold self-regulated learning by providing hints and questions rather than directly giving solutions](pa-scaffolding-hints-not-solutions.md) — related
 - [Pedagogical interventions and scaffolds increase learners' use of self-regulated reading strategies](pedagogy-increases-self-regulated-reading-strategies.md) — related
 - [In group think-aloud interviews, students collaboratively solved conceptual spherical-unit-vector problems that previous students had found difficult to solve individually](groups-solve-difficult-spherical-unit-vector-problems.md) — related
+- [At the interpersonal level, pedagogical agents scaffold learning by giving feedback, prompts, hints, and task-related messages](pa-interpersonal-scaffolding-feedback-prompts.md) — a narrower finding that bears on this claim

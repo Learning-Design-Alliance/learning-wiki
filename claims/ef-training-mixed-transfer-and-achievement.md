@@ -62,3 +62,4 @@ Meta-analyses of EF training reviewed in the training section show "near-transfe
 - [The EF training produced far transfer gains in early literacy skills in preschoolers](ef-training-far-transfer-literacy.md) — reports the opposite
 - [Brain Games showed no significant impacts on teacher-reported teacher–student relationships or on direct assessments of inhibitory control, short-term and working memory, or an alternative global EF measure](bg-no-impacts-direct-assessments-teacher-relationship.md) — a narrower finding that bears on this claim
 - [Far transfer to untrained tasks and daily functioning defines cognitive stimulation effectiveness beyond near transfer, but far transfer is reported to a lesser degree](far-transfer-reported-to-lesser-degree.md) — related
+- [The size of near-transfer effects is a function of transfer distance: nearest-transfer effects exceed less-near-transfer effects](wm-training-transfer-distance-moderates-near-transfer.md) — related

@@ -47,6 +47,7 @@ The review closes with design recommendations for future studies of resilience i
 - [Future MBI trials for youth should use scaled-up definitive designs with active intervention controls and embedded mechanism measures](definitive-mbi-trials-active-controls-mechanisms.md)
 - [Future psychiatry education technology studies should use active comparators, standardized assessment tools, and long-term follow-up](psychiatry-ed-tech-future-research-strategy.md)
 - [Future active-learning research should use randomised controlled designs with larger samples and standardised outcome measures](rigorous-rct-design-future-active-learning-research.md)
+- [Future resiliency research should define the construct, standardize measurement, and evaluate theoretically grounded programs in larger trials with longer follow-up](future-resiliency-research-agenda.md)
 
 ## Examples
 -

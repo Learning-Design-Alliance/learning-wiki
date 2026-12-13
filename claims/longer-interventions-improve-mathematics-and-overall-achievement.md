@@ -83,3 +83,4 @@ Subgroup analysis by intervention duration for overall academic achievement. The
 - [Interventions lasting longer than half a year show a non-significantly higher effect than shorter interventions](cbl-duration-subgroup-non-significant.md) — related
 - [Courses shorter than one semester show larger synchronous learning effects than semester-long or longer courses](course-duration-moderates-sol-effects.md) — related
 - [Intervention duration of at least 24 academic hours had negligible impact on reported positive outcomes, except a low-medium association with social-domain outcomes](intervention-duration-negligible-impact-except-social.md) — reports the opposite
+- [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related

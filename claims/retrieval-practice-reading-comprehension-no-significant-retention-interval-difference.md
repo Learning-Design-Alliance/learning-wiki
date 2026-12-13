@@ -56,3 +56,4 @@ Between-subjects factor of the classroom experiment: 100 undergraduates randomly
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
 - [All three instructional methods reduced misconceptions, and comprehension and transfer effects were stable at delayed testing one week later](misconception-reduction-stable-delayed-testing.md) — related
 - [The effect of dynamic assessment on EFL reading comprehension persisted over a five-week interval, with no significant decrease at delayed post-test](dynamic-assessment-delayed-effect-persists-five-weeks.md) — related
+- [Story-to-test interval does not significantly moderate word comprehension](story-test-interval-not-a-moderator.md) — related

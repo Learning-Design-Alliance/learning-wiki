@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 206 claims (93 for, 102 mixed, 11 against) · 144 studies (60 causal, 25 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 36 of 144 report an effect size · 193 claims rest on one study
+> **Evidence** · 207 claims (93 for, 103 mixed, 11 against) · 145 studies (60 causal, 26 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 37 of 145 report an effect size · 194 claims rest on one study
 
 ## Conditional relationship
 
@@ -169,6 +169,7 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](../claims/srl-intervention-increased-srl-efl-undergraduates.md) [+W] — attached 2026-12-11 from Oportus-Torres R et al. (2024), which proposed "Design EFL courses with SRL instruction as a backbone intertwined with speaking practice"; tests this page's relationship.
 - [Two years of SRL instruction increased classical Chinese reading strategy use more than teacher-centered instruction, with no additional benefit from out-of-class eLearning](../claims/srl-instruction-strategy-use-classical-chinese.md) [+W] — attached 2026-12-11 from Kit-Ling Lau et al. (2025), which proposed "Embed SRL instruction in subject-specific intervention designs rather than delivering generic SRL training"; tests this page's relationship.
 - [Metacognitive instruction improved eighth graders' near-transfer problem solving across both intervention rounds](../claims/metacognitive-instruction-near-transfer-packet-problems.md) [+M] — attached 2026-12-12 from Zepeda et al. (2015), which proposed "Teach planning, monitoring, and evaluation together with conditional knowledge of how they interrelate"; tests this page's relationship.
+- [SRL interventions were more effective for primary school students' mathematics performance (d = 0.96) than secondary school students (d = 0.23), per the meta-analysis the review reports](../claims/primary-more-effective-than-secondary-math-srl.md) [~W] — attached 2026-12-13 from Wang Y et al. (2020), which proposed "Design mathematics SRL interventions for older learners that are more intense and incorporate cognitive, motivational, and metacognitive elements"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

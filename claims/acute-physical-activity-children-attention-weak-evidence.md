@@ -63,3 +63,4 @@ Systematic review per PRISMA of English studies from PubMed, Sportdiscus and Psy
 - [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — reports the opposite
 - [Evidence for beneficial effects of PA interventions on cognitive and overall academic performance in children is currently inconclusive](pa-cognitive-academic-evidence-inconclusive.md) — a broader claim this one bears on
 - [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — related
+- [In acute interventions, shorter exercise bouts are associated with greater improvements in attention and cognitive flexibility](acute-shorter-bouts-more-effective.md) — related

@@ -66,3 +66,4 @@ Repeated-measures ANOVA rows in Table 3: the intervention group's mean resilienc
 ## Related Claims
 - [Positive thinking training increased life satisfaction in Iranian older adults (randomized controlled trial)](pt-training-life-satisfaction-iranian-older-adults.md) — related
 - [Positive thinking training increased positive thinking scores in Iranian older adults (randomized controlled trial)](pt-training-positive-thinking-iranian-older-adults.md) — related
+- [Generalized stress-directed resiliency training programs improve resilience within 3 months of follow-up (pooled SMD 0.37)](resiliency-training-improves-resilience-three-months.md) — related

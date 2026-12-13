@@ -57,3 +57,4 @@ The review's synthesis of the six studies (12%) examining gender reports that ge
 - [No gender differences were found in any dimension according to teacher SEL training](ruler-no-gender-differences.md) — related
 - [No significant differences in self‐efficacy beliefs across teachers' disciplines](no-discipline-differences-university-teacher-self-efficacy.md) — related
 - [No significant gender differences in examination performance within any of the three teaching-modality groups](no-gender-difference-anatomy-modality-groups.md) — related
+- [Self-efficacy was the motivational variable that most consistently uniquely predicted writing performance in regression models](self-efficacy-independent-predictor-writing-performance.md) — related

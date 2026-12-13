@@ -50,3 +50,4 @@ Randomized controlled trial (stratified randomization within school, grade level
 - [Raw effect size quartiles for STEM education interventions overall are 0.21, 0.48, and 0.86 at the 25th, 50th, and 75th percentiles](stem-raw-overall-benchmark-quartiles.md) — related
 - [The feedback intervention improved teachers' classroom practice as measured by the CLASS rubric (50th to 57th percentile) but had no statistically significant impact on practice measured by the FFT rubric](feedback-improved-classroom-practice-class-not-fft.md) — related
 - [Classroom nesting within schools shows no significant school-level effects on end-of-year achievement in this trial](mtp-s-no-school-level-effects.md) — related
+- [The overall effect corresponds to students moving from the 50th to the 88th percentile in mathematical ability](software-effect-percentile-shift.md) — related

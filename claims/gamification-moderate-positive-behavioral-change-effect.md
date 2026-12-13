@@ -51,3 +51,4 @@ Random-effects meta-analysis pooling effect sizes from controlled gamification s
 - [Gamification improved CPR learning among younger learners compared with conventional teaching methods](gamification-effective-cpr-younger-learners.md) — related
 - [Game-based learning shows significant positive pooled effects on cognitive, social, emotional, motivation, and engagement outcomes in early childhood education](gbl-moderate-effects-early-childhood-five-outcomes.md) — related
 - [PBL and flipped classrooms frequently show better post-test performance and knowledge retention than traditional methods](pbl-flipped-better-post-test-performance.md) — related
+- [Gamification shows a large statistically significant overall positive effect on student learning outcomes in educational settings (g = 0.822)](gamification-large-overall-effect-learning-outcomes.md) — related

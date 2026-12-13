@@ -51,3 +51,4 @@ Quasi-experimental study of 53 children at İhsan Doğramacı Applied Nursery Sc
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](montessori-social-skills-training-improves-social-problem-solving.md) — related
 - [Experimental-group post-test and six-week follow-up scores on both tests showed no significant difference six weeks after the program ended](montessori-social-skills-gains-maintained-six-weeks.md) — related
 - [Children admitted by random lottery to high-fidelity Montessori schools performed better or the same as waitlisted controls on academic, executive function, and social measures, never worse](montessori-lottery-studies-better-or-same-outcomes.md) — related
+- [Montessori Education produces a statistically significant improvement in children's social skills compared with other pedagogical approaches](montessori-significant-effect-social-skills.md) — related

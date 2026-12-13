@@ -56,3 +56,4 @@ Self-report survey on a 5-point Likert scale administered via WeChat to the 86 e
 - [Students in the blended PBL-CBL-seminar group report higher teaching-mode evaluation, internship-effect self-evaluation, and satisfaction than LBL students](blended-group-higher-questionnaire-satisfaction.md) — related
 - [Students report high satisfaction with both interactive video and traditional demonstration approaches](high-satisfaction-both-video-and-demonstration.md) — related
 - [Students evaluated the remote experimental model positively, reporting improved understanding, motivation, and self-directed learning, while noting time cost, resource limitations, and video quality issues](student-evaluation-remote-model-strengths-weaknesses.md) — related
+- [Video-based interventions improved trainee satisfaction, with 3 of 22 studies scoring LOE 1 and 6 of 7 survey studies favourable](video-surgical-education-trainee-satisfaction.md) — related

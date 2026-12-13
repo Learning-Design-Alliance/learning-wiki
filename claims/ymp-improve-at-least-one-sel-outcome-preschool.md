@@ -1,0 +1,52 @@
+---
+type: claim
+title: Most reviewed yoga and mindfulness interventions improved at least one social-emotional outcome in preschool-aged children
+description: Most reviewed yoga and mindfulness interventions improved at least one social-emotional outcome in preschool-aged children
+id: ymp-improve-at-least-one-sel-outcome-preschool
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-13
+evidence_strength: moderate
+newest_evidence: 2021
+sources:
+  - id: sun-yaoyao-2021
+    resource: "https://doi.org/10.3390/ijerph18116091"
+    title: "Sun Yaoyao, Lamoreau Renee, O'Connell Samantha, Horlick Raquel, Bazzano Alessandra N. (2021). Yoga and Mindfulness Interventions for Preschool-Aged Children in Educational Settings: A Systematic Review. International Journal of Environmental Research and Public Health. https://doi.org/10.3390/ijerph18116091"
+    author: "Sun Yaoyao, Lamoreau Renee, O'Connell Samantha, Horlick Raquel, Bazzano Alessandra N."
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 3
+---
+
+# Most reviewed yoga and mindfulness interventions improved at least one social-emotional outcome in preschool-aged children
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · review `r3` · `q2`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Of 16 included studies, 13 reported that yoga and mindfulness programs improved at least one social emotional outcome in preschool-aged children. [→ Sun Yaoyao 2021](#sun-yaoyao-2021)
+
+## Evidence
+
+### Sun Yaoyao 2021
+
+Sun Yaoyao, Lamoreau Renee, O'Connell Samantha, Horlick Raquel, Bazzano Alessandra N. (2021). Yoga and Mindfulness Interventions for Preschool-Aged Children in Educational Settings: A Systematic Review. International Journal of Environmental Research and Public Health. https://doi.org/10.3390/ijerph18116091
+
+`q2 · i?` · `review · r3`
+
+Systematic review of 16 trials (10 RCTs, 5 QEDs, 1 pre-post) in early childhood settings; the narrative synthesis reports that 13 studies found improvement in at least one social-emotional outcome. "Almost all (n = 13) studies" reported favorable results; no pooled effect size was computed.
+
+> "Almost all (n = 13) studies [15,33,34,35,36,37,38,39,40,42,43,44,45] reported that yoga and mindfulness programs improved at least one social emotional outcome in preschool-aged children."
+
+## Discussion
+
+
+## Related Claims
+- [Children with lower baseline social-emotional functioning showed the largest gains from YMP](ymp-lower-baseline-children-benefit-most.md) — related
+- [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — related
+- [Mindfulness and yoga interventions improved self-regulation in 4 of 8 interventions (50%), mostly applied within the adolescent age group.](mindfulness-yoga-interventions-improved-sr-4-of-8.md) — related
+- [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
+- [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related

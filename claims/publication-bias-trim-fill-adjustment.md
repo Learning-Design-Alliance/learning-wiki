@@ -53,3 +53,5 @@ Publication bias assessment for the main blended-versus-traditional comparison (
 - [The presence of exercises in blended courses is associated with larger knowledge gains than courses without exercises](exercises-yield-larger-effects.md) — related
 - [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — possibly the same claim (merge candidate)
 - [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — related
+- [Blended learning outcomes are significantly higher than traditional learning outcomes with a medium pooled effect size (d = 0.522)](blended-outcomes-higher-than-traditional-meta.md) — related
+- [Flipped classroom shows a significant positive effect on higher education students' learning outcomes (g = 0.45; 0.37 after trim-and-fill adjustment)](flipped-classroom-positive-effect-second-order-meta-analysis.md) — related

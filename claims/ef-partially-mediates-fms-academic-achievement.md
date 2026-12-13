@@ -55,3 +55,4 @@ Structural equation modeling with bootstrapping (5000 samples) in Amos, controll
 - [In the total sample of children, executive functions partially mediate the positive association between gross motor competence and academic achievement](efs-partially-mediate-gmc-aa-total-sample.md) — related
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and mathematics grades](ef-mediate-crf-math-grades.md) — related
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and grammar, spelling, and vocabulary grades](ef-mediate-crf-gsv-grades.md) — related
+- [Self-locomotor exploration partially mediates the relation between walking age and spatial language production](self-locomotor-exploration-mediation-spatial-language.md) — related

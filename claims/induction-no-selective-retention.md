@@ -50,3 +50,4 @@ Analysis of district stayers after three years comparing treatment and control t
 - [Comprehensive teacher induction produced no measurable improvements whether delivered as a one-year or two-year program](induction-null-impacts-one-and-two-year-programs.md) — related
 - [Comprehensive teacher induction generated no significant improvements in student achievement in the first year](comprehensive-induction-no-student-achievement-gains-first-year.md) — related
 - [Comprehensive teacher induction did not measurably increase the percentage of teachers remaining in their district or in the profession compared to business-as-usual induction](comprehensive-induction-no-retention-gains-year-two.md) — related
+- [Proxies of teachers' cognitive abilities (college entrance exam and basic skills test scores) show at most small positive relations with teacher effectiveness](cognitive-ability-proxies-small-positive-relations.md) — related

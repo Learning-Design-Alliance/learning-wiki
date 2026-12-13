@@ -53,3 +53,4 @@ The report's review cites studies of successful programs at Bank Street College,
 - [In Irving ISD, 56% of educators who served as program coaches since 2017 were promoted to new positions](irving-isd-56-percent-coaches-promoted.md) — related
 - [California residency program completers are more likely to identify as candidates of color than completers of other preparation pathways](residency-completers-more-likely-candidates-of-color.md) — related
 - [KIPP identifies principal candidates primarily from a talent pool of assistant principals, similar to the approach used by school districts](kipp-principal-candidates-from-ap-talent-pool.md) — related
+- [Principals of color appear especially likely to have positive impacts on students and teachers of color](principals-of-color-positive-impacts.md) — related

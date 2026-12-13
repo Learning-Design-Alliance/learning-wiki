@@ -71,3 +71,4 @@ Meta-analytic unconditional model of 69 RAN effect sizes from 29 studies. The po
 - [People with MLD show a large pooled deficit in mathematics performance versus typically performing peers (g = 1.52)](mld-large-pooled-math-deficit.md) — related
 - [People with MLD show lower number sense than typically developing peers (g = 0.88), with the largest deficits on mapping tasks](mld-number-sense-deficit-mapping-largest.md) — related
 - [Children with MLD show pervasive working memory deficits while both LA groups score in the average range on all three working memory components](mld-pervasive-working-memory-deficits.md) — related
+- [Dyslexic readers show significant deficits in rapid automatized naming and in short-term/working memory](ran-and-wm-deficits-meta-analytic.md) — related

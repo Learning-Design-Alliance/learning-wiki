@@ -79,3 +79,4 @@ Descriptive survey data from DLP coached teachers on coaching dosage: "more than
 - [Full Algebra Toolkit implementation requires roughly 14–22 hours of educator time across PD sessions, preparation, and classroom implementation](algebra-toolkit-educator-time-requirements.md) — related
 - [Developing professional learning communities appears to hold considerable promise for capacity building for sustainable improvement](plcs-hold-promise-for-capacity-building.md) — related
 - [Extended professional development of 50 or more hours is needed before teachers substantially change their practice](fifty-hour-professional-development-practice-change.md) — related
+- [Professional development contact hours and timespan show no significant association with student outcomes](pd-contact-hours-no-significant-association.md) — related

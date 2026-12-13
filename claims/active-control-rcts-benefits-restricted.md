@@ -62,3 +62,4 @@ Separate random effects meta-analysis of the 17 studies (n = 1,762) using an RCT
 - [Large-scale RCTs show school mindfulness training does not benefit overall well-being or social-emotional functioning and can harm those most at risk](mindfulness-rcts-no-benefit-possible-harm.md) — related
 - [The elaboration intervention increases self-reported mindfulness during learning with worked examples](elaboration-intervention-increases-mindfulness.md) — related
 - [Across the 16 reviewed RCTs, 15 of 32 assessed executive control outcomes showed significant effects favoring mindfulness training](mindfulness-rcts-outcome-count-15-of-32.md) — related
+- [MBIs had positive effects on cognitive self-regulation in almost all reviewed studies of young children](mbi-positive-cognitive-regulation.md) — reports the opposite

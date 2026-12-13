@@ -81,3 +81,6 @@ Narrative review synthesis of narrative and meta-analytic reviews of acute exerc
 - [Acute aerobic exercise shows inconsistent short-term cognitive effects in crossover trials of children and adolescents](acute-apa-crossover-inconsistent-cognitive-effects.md) — reports the opposite
 - [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](cognitively-engaging-exercise-ef-mixed-evidence.md) — related
 - [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](executive-function-most-consistent-pa-domain.md) — related
+- [Acute physical activity significantly improves processing speed, attention and inhibition, but not cognitive flexibility or working memory](acute-pa-domain-effects.md) — a narrower finding that bears on this claim
+- [Acute physical activity interventions produce a moderate overall improvement in cognitive outcomes in adolescents and young adults (Hedges's g = 0.31)](acute-pa-moderate-cognitive-effect.md) — a narrower finding that bears on this claim
+- [Chronic physical activity interventions improve processing speed, attention, cognitive flexibility, working memory and language skills, with the largest effect on working memory (g = 0.59)](chronic-pa-domain-effects.md) — related

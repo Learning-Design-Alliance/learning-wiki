@@ -55,3 +55,4 @@ Thematic coding of risks across RFI submissions (N=185 tagged responses, per Fig
 - [Reviewed studies identify data privacy, algorithmic bias, unequal access, and epistemic trust as central ethical concerns in educational AI](ai-education-ethical-governance-concerns.md) — related
 - [Dataset 1 identified challenges in current teaching (resources, knowledge, digital tools) alongside opportunities for emerging technologies to clarify complex concepts and teach critical skills](dataset1-challenges-and-opportunities-themes.md) — related
 - [Ethical concerns were the most commonly stated risk of ChatGPT, mentioned by 33 records (55.0%), especially risk of bias (18 records) and plagiarism (14 records)](chatgpt-ethical-concerns-33-records.md) — related
+- [Teachers face nine challenges in AI use, led by limited reliability of AI algorithms (f = 6) and limited technical capacity of AI (f = 3)](nine-challenges-teacher-ai-use.md) — related

@@ -53,3 +53,4 @@ Verbal questioning covered pathology identification, wear-pattern recognition, g
 - [Trial evidence for procedural VR is limited by small sample size and use of a cadaveric RARP surrogate for live surgery](procedural-vr-trial-limitations-small-sample-cadaver-surrogate.md) — related
 - [HMD VR glenoid exposure training showed no composite OSATS benefit but significantly better instrument handling and faster completion (review reports, citing Lohre et al.)](vr-glenoid-exposure-instrument-handling-lohre-rct.md) — related
 - [HMD VR training yielded higher OSATS scores and lower error rates than instructional video preparation for reverse shoulder arthroplasty in senior residents (review reports, citing Lohre et al.)](vr-rsa-osats-superiority-lohre-rct.md) — related
+- [Immersive virtual reality and simulation-based education outperformed standard video in the studies that compared them](vr-outperforms-standard-video-surgical-skills.md) — related

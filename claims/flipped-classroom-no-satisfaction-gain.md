@@ -51,3 +51,4 @@ Meta-analysis of 69 samples measuring student satisfaction. The article reports 
 - [Evidence on flipped-classroom effectiveness is inconsistent across disciplines, with some studies showing no gains in satisfaction, motivation, or exam results](flipped-classroom-evidence-inconsistent.md) — related
 - [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related
 - [Flipped learning has a small but significant effect on self-directedness in nursing education (Hedges' g = 0.37)](flipped-learning-self-directedness-effect-0-37.md) — related
+- [Flipped classroom shows a significant positive effect on higher education students' learning outcomes (g = 0.45; 0.37 after trim-and-fill adjustment)](flipped-classroom-positive-effect-second-order-meta-analysis.md) — related

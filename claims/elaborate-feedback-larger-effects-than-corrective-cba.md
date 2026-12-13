@@ -50,3 +50,4 @@ The review reports a meta-analysis of quantitative achievement improvement for t
 - [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
 - [Feedback combining metacognitive information with performance and correctness information outperforms no or corrective feedback](metacognitive-plus-correctness-feedback-greater-effects.md) — related
+- [Feedback style effects are moderated by learner knowledge and preferences: politeness helped low-knowledge learners only, and elaborate feedback outperformed simple feedback](pa-feedback-style-moderators.md) — related

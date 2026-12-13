@@ -53,3 +53,4 @@ Planned pairwise contrast from the MANOVA profile analysis comparing the two ina
 - [Phonological awareness and phonological memory are the skills that contributed most to initial reading and writing performance in third-grade students](phonological-awareness-memory-most-contribute-reading-writing.md) — related
 - [Inadequate responders were more likely to have identified disabilities and limited English proficiency than adequate responders or typical readers](inadequate-responders-demographic-disproportionality.md) — related
 - [Cognitive profiles of inadequate responders to Tier 3 intervention reflect a continuum of severity, with greater prior language and reading impairment rather than qualitative differences](tier3-inadequate-responders-continuum-of-severity.md) — related
+- [Dyslexic readers show significant deficits in rapid automatized naming and in short-term/working memory](ran-and-wm-deficits-meta-analytic.md) — related

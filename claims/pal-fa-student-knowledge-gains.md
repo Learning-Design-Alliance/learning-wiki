@@ -47,3 +47,4 @@ LMM pre–post analysis of a researcher-developed 10-item multiple-choice knowle
 - [Low-performing high school students who received peer tutoring obtained significantly higher first partial exam grades in English than low-performing students who did not](peer-tutoring-first-partial-grade-advantage.md) — related
 - [First-year students taught by intervention-group tutors showed significantly greater increases in academic motivation and academic self-efficacy than control students](pal-fa-student-motivation-self-efficacy.md) — related
 - [Peer tutors receiving structured formative assessment reported significantly higher teaching self-efficacy than control tutors (η2 = 0.15)](pal-fa-tutor-teaching-self-efficacy.md) — related
+- [Peer-assessment interventions significantly improve academic performance compared with control conditions (g = 0.613)](pa-intervention-improves-academic-performance.md) — related

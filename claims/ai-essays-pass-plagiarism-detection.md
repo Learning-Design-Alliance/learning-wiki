@@ -48,3 +48,4 @@ Reported plagiarism percentages for the ten AI submissions (Table 1): "2 ± 1%" 
 ## Related Claims
 - [Plagiarism detection software does not detect AI-generated essays because the text is original, not copied](plagiarism-software-fails-on-generated-text.md) — related
 - [Popular plagiarism detection tools detect plagiarism in AI-assisted essays in less than 15% of cases](plagiarism-detectors-below-15-percent-ai-essays.md) — a broader claim this one bears on
+- [A cited case study found ChatGPT-generated assignments easily passed plagiarism detection tools like Turnitin, leading the review to report that traditional performance-based evaluation is insufficient](chatgpt-work-passes-turnitin-plagiarism-checks.md) — possibly the same claim (merge candidate)

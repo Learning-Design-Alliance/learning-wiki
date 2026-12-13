@@ -47,3 +47,4 @@ Within the review's burnout forest plot (Fig 2), the single RCT contributing dat
 ## Related Claims
 - [Observational studies showed statistically significant improvement in all burnout subscales, with pooled emotional-exhaustion SMD of -0.67](observational-burnout-meta-analysis-significant.md) — related
 - [There is weak evidence to support one resilience intervention over another for physicians who have completed training](weak-evidence-resilience-interventions-physicians.md) — related
+- [Generalized stress-directed resiliency training programs improve resilience within 3 months of follow-up (pooled SMD 0.37)](resiliency-training-improves-resilience-three-months.md) — related

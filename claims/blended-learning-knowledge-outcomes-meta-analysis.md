@@ -56,3 +56,4 @@ Random-effects meta-analysis of 56 studies (N=9943) comparing blended to traditi
 - [Blended learning shows a large positive pooled effect on knowledge acquisition compared with no intervention in health professions education](blended-learning-large-effect-versus-no-intervention.md) — related
 - [Blended learning is more effective than or at least as effective as nonblended learning for knowledge acquisition, with the adjusted effect small after publication-bias correction](blended-versus-nonblended-pooled-effect.md) — related
 - [The presence of exercises in blended courses is associated with larger knowledge gains than courses without exercises](exercises-yield-larger-effects.md) — a narrower finding that bears on this claim
+- [Blended education produces large improvements in knowledge and communication skills versus traditional education, but not in patient outcomes](blended-education-large-knowledge-skill-gains.md) — a narrower finding that bears on this claim

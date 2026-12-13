@@ -61,3 +61,4 @@ Publication-bias assessment in the review's search-results section: the funnel p
 - [Funnel plot asymmetry indicates potential publication bias in trials of verbal feedback versus no feedback](feedback-funnel-plot-publication-bias.md) — related
 - [Publication bias in the peer learning effect-size distribution is low](low-publication-bias-peer-learning-meta-analysis-turkiye.md) — reports the opposite
 - [Publication bias is present in the blended-learning effect-size literature this meta-analysis pools](publication-bias-present-blended-learning-meta-analysis.md) — related
+- [Publication bias is present in the blended-versus-traditional outcomes literature, with positive results over-published](publication-bias-blended-outcomes.md) — related

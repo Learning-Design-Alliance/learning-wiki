@@ -52,3 +52,4 @@ Regression analyses restricted to the weak-skills subsample (N = 100, selected b
 - [Adding musical support to a phonological training program showed no significant benefit over the same program without music in young EFL readers](no-added-benefit-music-support-phonological-training.md) — related
 - [Neither the phonological nor the combined training produced significant gains in broad phonological awareness from t3 to t4](no-training-effect-broad-awareness-t3-t4.md) — reports the opposite
 - [The phonological training improved narrow phonological awareness with small effect sizes, and adding the musical training added no significant benefit](phonological-training-improves-narrow-awareness.md) — related
+- [Music training leads to small but significant gains in children's phonological awareness skills relative to control groups](music-training-gains-phonological-awareness.md) — related

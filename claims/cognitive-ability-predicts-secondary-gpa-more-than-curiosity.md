@@ -77,3 +77,4 @@ Bivariate correlations with self-reported, degree-corrected secondary GPA (N = 4
 - [Domain-general cognitive skills correlate positively with vibe-coding performance, CS achievement, and writing skills](cognitive-skills-correlate-with-vibe-coding-and-predictors.md) — related
 - [Teacher-observed emotion regulation correlates with academic outcomes more strongly than performance-tested ERA does](teacher-observed-er-stronger-academic-correlations.md) — related
 - [Cognitive ability is the strongest pretraining predictor of academic and military GPA](cognitive-ability-best-predictor-academic-military-gpa.md) — related
+- [Teachers' intelligence test scores show no or negative associations with teacher effectiveness in the few studies that used them](intelligence-test-scores-no-or-negative-teacher-effectiveness.md) — related

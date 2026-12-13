@@ -55,6 +55,7 @@ The review's stated forward methodological path is to widen data channels toward
 - [Adopt multi-level, multimodal and observational research designs to study integrated regulation of learning](multimodal-ethnographic-regulation-research-strategy.md)
 - [Integrate server-log network analysis with other methodological approaches to capture student learning strategies](integrate-log-network-analysis-with-other-methods.md)
 - [Combine vertical and horizontal approaches into integrated analyses that temporally align multimodal data streams, using AI-based methods and human-AI synergies](align-multimodal-streams-integrated-srl-analysis.md)
+- [Enrich AI-based education systems with multimodal data, including physiological data, to better understand teaching and learning processes](multimodal-data-for-teacher-ai-systems.md)
 
 ## Examples
 -

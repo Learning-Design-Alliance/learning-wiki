@@ -114,3 +114,5 @@ RAND matched students in NGLC schools implementing PL practices (adaptive softwa
 - [Care bundles implemented as a cohesive set yield better outcomes than their components applied individually, per evidence the review cites](care-bundles-cohesive-set-better-outcomes.md) — related
 - [Local implementation of PROMPT varied widely across units, including omission of core components such as fetal monitoring](heterogeneous-local-prompt-implementation.md) — a narrower finding that bears on this claim
 - [Effect-size magnitude for pre-test to post-test changes was larger for the Mixtures unit than the Variables unit, while implementation measured from student notebooks was higher for Mixtures than Variables](effect-size-varies-with-unit-implementation.md) — a narrower finding that bears on this claim
+- [Insufficient data exist to identify which components of digital education interventions drive the greatest learning gains](insufficient-data-digital-education-active-components.md) — related
+- [Comparing blended learning outcomes without considering the implementation processes that produced them is problematic](outcomes-without-process-problematic.md) — related

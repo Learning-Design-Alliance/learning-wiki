@@ -62,3 +62,4 @@ Review synthesis of frequency-domain HRV findings; the LF/HF ratio was the most 
 - [The AI-personalized group was associated with larger HRV improvement than standardized and control groups (HRV d = 1.13)](ai-personalized-hrv-improvement.md) — related
 - [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](hrv-hr-no-difference-btsf-em-residents.md) — related
 - [Physiological stress markers (SCL and nsSCR) increased significantly from baseline during VR emergency scenarios, peaking in the repetition phase](eda-stress-markers-elevated-vr-emergency-training.md) — related
+- [Teacher burnout is associated with higher sympathetic and lower parasympathetic activity but not heart rate variability](teacher-burnout-heart-function.md) — related

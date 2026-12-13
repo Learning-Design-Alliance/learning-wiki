@@ -80,3 +80,4 @@ Dynamic assessment of morphological analysis administered individually to 29 stu
 - [Conflation of the instructed word's meaning with the root's meaning was more frequent among intervention students than control students](conflation-more-frequent-intervention-students.md) — related
 - [Control students used the indirect route—inferring meaning via root-related words—more frequently than intervention students](indirect-route-control-students-more-frequent.md) — related
 - [A 6-week computerized Latin and Greek root-word program improved SAT verbal scores (Holmes & Keffer, 1995; effect size 0.49)](root-word-computer-program-improves-sat-verbal-holmes-keffer.md) — related
+- [Effect sizes are significantly larger for context-bound outcome measures than for semi-generalized and generalized measures](context-bound-measures-larger-effect-sizes.md) — a broader claim this one bears on

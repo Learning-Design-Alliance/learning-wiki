@@ -53,3 +53,4 @@ Narrative review assertion summarizing a literature on overjustification effects
 - [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — related
 - [Gamification shows a double-edged dynamic: controlling rewards can undermine intrinsic interest, and leaderboards cause anxiety more pronounced in undergraduates than graduate students](gamification-leaderboard-anxiety-intrinsic-motivation-tradeoff.md) — related
 - [Detrimental effects of extrinsic rewards on strategy use persist after rewards are removed](reward-induced-strategy-effects-persist-without-rewards.md) — a narrower finding that bears on this claim
+- [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — a narrower finding that bears on this claim

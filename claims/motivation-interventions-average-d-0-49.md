@@ -47,3 +47,4 @@ Meta-analysis of 74 published and unpublished papers that experimentally manipul
 ## Related Claims
 - [Field-based motivation interventions produce on average a medium overall effect size (0.49), with quasi-experimental designs yielding larger effects than randomized designs, and studies using multiple theoretical frameworks averaging 0.41](field-motivation-interventions-medium-effect-0-49.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
+- [Gamification shows a large statistically significant overall positive effect on student learning outcomes in educational settings (g = 0.822)](gamification-large-overall-effect-learning-outcomes.md) — related

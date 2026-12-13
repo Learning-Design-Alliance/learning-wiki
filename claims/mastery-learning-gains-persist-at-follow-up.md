@@ -64,3 +64,4 @@ Eight weeks is a short horizon for a course-level design, and only 11 of 108 stu
 
 - [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — the same synthesis, overall effect
 - [Group-based mastery learning improves retention of learned material, with an average effect size of .62 across four studies](mastery-improves-retention.md) — related
+- [T-ES effects were larger when no simultaneous instruction was given by clinical academics than when instruction was given](no-simultaneous-instruction-larger-tes-effect.md) — related

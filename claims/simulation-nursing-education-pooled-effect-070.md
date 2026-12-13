@@ -49,3 +49,4 @@ Meta-analysis of 40 experimental or quasi-experimental studies of simulation-bas
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — related
 - [High-fidelity simulation training improves knowledge acquisition among practising registered nurses (moderate pooled effect)](hfs-knowledge-acquisition-practising-nurses.md) — a narrower finding that bears on this claim
 - [VR education is more effective than control conditions in improving knowledge among nursing students and staff (pooled SMD=0.58)](vr-improves-knowledge-nursing-education.md) — a narrower finding that bears on this claim
+- [Digital technology-enhanced simulation outperforms traditional teaching with a large overall effect across 59 randomized studies of physicians and nurses](tes-large-overall-effect-vs-traditional-teaching.md) — related

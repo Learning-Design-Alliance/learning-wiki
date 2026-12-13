@@ -64,6 +64,7 @@ The review recommends that future research and learning-technology design exploi
 - [Future SRL chatbots should elicit evolving internal conditions and incorporate digital trace-data alongside self-reports](chatbot-trace-data-internal-conditions-strategy.md)
 - [Combine LMS log data with self-reports or other measures, since LMS data alone reflects only a uni-dimensional aspect of engagement](combine-lms-data-with-self-reports.md)
 - [Use log data to capture PjBL learning processes and student profiles](log-data-for-pjbl-learning-processes.md)
+- [Enrich AI-based education systems with multimodal data, including physiological data, to better understand teaching and learning processes](multimodal-data-for-teacher-ai-systems.md)
 
 ## Examples
 -

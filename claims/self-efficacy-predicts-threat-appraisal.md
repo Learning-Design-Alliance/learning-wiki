@@ -66,3 +66,4 @@ Binary logistic regression predicting the dichotomy was significant (χ2(4) = 18
 ## Related Claims
 - [Challenge state correlates positively with academic self-efficacy, resilience, grit, and growth mindset](challenge-state-correlates-noncognitive.md) — related
 - Higher attainment value with higher academic self-efficacy predicts challenge appraisal, whereas higher attainment value with lower academic self-efficacy predicts threat appraisal — related
+- [Ratio measures of demand/resource appraisals conflate distinct locations in evaluative space and are nonlinearly distributed](challenge-threat-ratio-measure-limitations.md) — related

@@ -95,3 +95,4 @@ The California study found that students in schools led by early-career principa
 - [Principals' access to professional development is positively related to student gains in both ELA and mathematics, with the strongest and most consistent relationships in mathematics](principal-pd-access-student-achievement.md) — a narrower finding that bears on this claim
 - [School leaders in higher-wealth schools are more likely to attend high-quality principal preparation programs, creating inequitable access](prep-quality-varies-by-school-wealth.md) — related
 - [Effectiveness of principal leadership behaviors has a significant positive influence on teacher performance in five Tenggarong senior high schools](principal-leadership-effectiveness-influences-teacher-performance.md) — related
+- [Principal effects on student achievement are nearly as large as teacher effects but reach all students in a school](principal-effects-nearly-as-large-as-teacher-effects.md) — related

@@ -54,3 +54,4 @@ A PRISMA systematic review of 48 studies (2023–March 2026) of the roles agenti
 - [Eight AI-driven factors positively influence learner satisfaction and engagement in online higher education](eight-ai-factors-positive-engagement-satisfaction.md) — related
 - [Adaptive educational hypermedia systems are reported effective at tailoring instruction for heterogeneous groups in higher education and K-12](aeh-effective-tailoring-heterogeneous-groups.md) — related
 - [Personalized adaptive learning increased student engagement in 25 of 69 studies (36%), while 44 studies (64%) did not report engagement as an outcome](adaptive-learning-increased-engagement-25-of-69-studies.md) — related
+- [The review reports a 2023 study finding a 40% increase in students' self-reported emotional well-being with AI-powered conversational systems, while noting the mechanisms remain unvalidated](ai-conversational-systems-40-percent-emotional-wellbeing.md) — related

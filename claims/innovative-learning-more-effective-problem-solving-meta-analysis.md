@@ -55,3 +55,4 @@ Meta-analysis of 31 experimental and control group comparisons of junior high sc
 - [Innovative learning models produce a large pooled effect on mathematical and statistical critical thinking compared with conventional instruction](innovative-models-large-effect-critical-thinking-math-stat.md) — related
 - [Open problems improve mathematical problem-solving ability more than closed problems](open-problems-improve-math-problem-solving-ability.md) — related
 - [Creative problem-solving learning through open-ended experiments improved vocational students' understanding of separation of mixtures more than conventional learning](cps-open-ended-experiment-improved-understanding.md) — related
+- [Learning with mathematical software produces a very high overall effect on students' mathematical ability compared with conventional approaches in Indonesian studies](mathematical-software-overall-effect-indonesia.md) — related

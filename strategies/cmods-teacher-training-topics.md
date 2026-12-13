@@ -46,6 +46,7 @@ The article recommends specific topics for inclusion in qualification-improvemen
 ## Related Strategies
 
 - [Future research and program design: online collaboration activities, in-service ICT training needs follow-up, and investigating characteristics of best blends](future-research-online-collaboration-best-blends.md)
+- [Conduct more empirical studies on pre-service teachers' AI use to build AI awareness and skills for future classrooms](more-research-preservice-teacher-ai-use.md)
 
 ## Examples
 -

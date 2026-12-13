@@ -48,7 +48,8 @@ The review recommends that developers of computer-based interventions give great
 - [CBIs that mention a broad theory are more likely to measure theoretical constructs than those that mention only a construct or technique](../claims/theory-mention-predicts-construct-measurement.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Ground digital education intervention design in learning theory](ground-digital-education-design-in-learning-theory.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ ANOVAs on attendance and satisfaction in the randomized trial found no overall a
 - [Parents rated the XtraMath math training as more generally feasible than the Cogmed control training (d = 0.56)](xtramath-higher-parent-rated-feasibility.md) — related
 - [Participants rated all three training programs favorably on feasibility, acceptability, and adoption, with appropriateness ranked lowest](satisfaction-ratings-favorable-appropriateness-lowest.md) — related
 - [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — related
+- [Teachers generally found MBIs feasible, acceptable, and desirable, but parent-teacher rating discrepancies and low parent participation limit generalization evidence](mbi-social-validity-parent-discrepancy.md) — related

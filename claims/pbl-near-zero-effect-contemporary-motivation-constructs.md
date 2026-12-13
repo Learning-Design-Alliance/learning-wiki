@@ -46,3 +46,4 @@ A meta-analysis (Wijnia et al. 2019) pooling subsamples comparing PBL with teach
 
 ## Related Claims
 - [Meta-analytic effects of PBL on expectancy-value constructs: self-efficacy/control d = 0.403, task value d = 0.587, attitude toward learning d = 0.240](pbl-meta-analysis-expectancy-value-effects.md) — related
+- [School-based PA interventions grounded in SDT or AGT produced changes in motivation in all 45 reviewed studies, with autonomous-motivation changes in 31.1%](school-pa-motivational-interventions-change-motivation.md) — related

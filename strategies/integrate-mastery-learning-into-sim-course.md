@@ -53,6 +53,7 @@ The authors recommend that simulation courses with fixed module time adopt maste
 - [Use interruptible simulation in a safe environment so errors can be pointed out and corrected during practice](interruptible-safe-environment-simulation-strategy.md)
 - [Use the validated VR TTE test as the final checkpoint of a mastery learning training program](vr-tte-test-mastery-learning-program-strategy.md)
 - [Progressively wean trainees off virtual guidance aids during simulator training](wean-trainees-off-virtual-guides.md)
+- [Use a progressive curriculum from low-fidelity to high-fidelity simulation, reserving high-fidelity simulation for refining performance](progressive-low-to-high-fidelity-simulation-curriculum.md)
 
 ## Examples
 -

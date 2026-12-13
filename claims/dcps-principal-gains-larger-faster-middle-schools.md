@@ -52,3 +52,4 @@ School-level subgroup contrast from the DCPS principal-replacement analysis. The
 - [After three years with a new principal, the average DCPS student's reading achievement increased by 4 percentile points (0.09 standard deviations) relative to retained-principal comparison schools](dcps-new-principals-reading-gain-4-percentile-points.md) — related
 - [It took three years for new DCPS principals to achieve measurable achievement gains, with no evidence of even temporary declines](dcps-principal-gains-took-three-years-no-declines.md) — related
 - [DC math impacts of about one-third of a standard deviation are similar in magnitude to New Orleans reforms and larger than some well-known interventions](dc-math-impacts-one-third-sd-new-orleans-comparison.md) — related
+- [Replacing a below-average principal with an above-average one adds about 2.9 months of math and 2.7 months of reading learning per year](principal-replacement-25th-75th-months-learning.md) — related

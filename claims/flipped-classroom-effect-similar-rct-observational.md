@@ -49,3 +49,4 @@ Univariate metaregression across 127 studies found no significant association be
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — related
 - [Flipped classroom advantage holds across research designs but is much smaller in quasi-experiments than historical-control studies](flipped-pharmacy-design-subgroups.md) — related
 - [The flipped classroom effect is robust to research design and controls for student and instructor equivalence](flipped-effect-robust-to-design-and-equivalence-controls.md) — related
+- [Research design moderates the flipped classroom effect: RCT-based meta-analyses show g = 1.094 versus g = 0.412 for predominantly quasi-experimental ones](flipped-classroom-research-design-moderator.md) — reports the opposite

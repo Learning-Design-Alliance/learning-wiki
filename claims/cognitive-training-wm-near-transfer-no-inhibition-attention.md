@@ -66,3 +66,4 @@ Meta-analysis of laboratory outcomes across the 16 RCTs (8 trials verbal WM, 5 v
 - [ER-Lab training improves response inhibition measures (Little Frogs, Inhibition test) in young school children](er-lab-improves-response-inhibition.md) — related
 - [Working memory training improves verbal working memory performance (near-transfer)](wm-training-verbal-wm-near-transfer.md) — possibly the same claim (merge candidate)
 - [Working memory training improves visuospatial working memory performance (near-transfer)](wm-training-visuospatial-near-transfer.md) — related
+- [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related

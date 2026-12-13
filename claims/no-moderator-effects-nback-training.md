@@ -51,3 +51,4 @@ Moderation analyses in the multi-level meta-analysis of n-back training randomiz
 - [Control-group type (active vs. passive) slightly but significantly moderates n-back training transfer, with passive-control estimates higher](control-group-type-moderates-nback-transfer.md) — related
 - [Task-specific transfer to untrained n-back tasks is significantly larger than transfer to all other cognitive domains](nback-transfer-larger-than-other-domains.md) — related
 - [Instructional moderators: effects significant against passive controls and for researcher-delivered, high-dose, and experimenter-designed trained-item tasks, but moderator contrasts not significant](morphology-moderators-control-type-dose-instructor-task.md) — related
+- [Control-group type is the only significant categorical moderator of far-transfer effects; age, outcome measure, and training-task type are not](wm-training-far-transfer-moderators-control-type-only.md) — related

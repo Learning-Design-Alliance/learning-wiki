@@ -2,7 +2,7 @@
 
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
-**6665 entries** · 0 stable · 6665 in review · 0 drafts
+**6667 entries** · 0 stable · 6667 in review · 0 drafts
 
 ---
 
@@ -188,6 +188,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [AHABI (Self-rated skills for research-based learning) questionnaire](ahabi-self-rated-skills-for-research-based-learning-questionnaire.md) - A 20-item Likert-scale self-administered questionnaire developed by Cobos Alvarado et al.
 * [AHaH — Appreciating Hubble at Hyper-speed Java visualization tool](ahah-appreciating-hubble-at-hyper-speed-java-visualization-tool.md) - A Java-based interactive three-dimensional visualization tool developed by Liam J.
 * [AHlam Na 2.0](ahlam-na-20.md) - A free mobile adolescent-health educational game developed by the Iloilo State College of Fisheries with POPCOM Region VI for Filipino high school students, using progressive quiz-game levels, feedback, and avatar rewards.
+* [AHP-based quality assessment checklist for educational chatbots](ahp-based-quality-assessment-checklist-for-educational-chatbots.md) - An Analytic Hierarchy Process checklist developed by Pavel Smutny for teachers to assess educational chatbot quality across teaching, humanity, affect, and accessibility criteria.
 * [AI & Data Acumen Learning Outcomes Framework](ai-data-acumen-learning-outcomes-framework.md) - A University of Arizona faculty, student, and staff task force framework that crosses seven AI-and-data knowledge dimensions with four cognitive proficiency levels to support higher-education curriculum development and assessment.
 * [AI adaptive learning environment perception scale (15 items, three dimensions)](ai-adaptive-learning-environment-perception-scale-15-items-three-dimensions.md) - A 15-item Likert self-report scale developed by Li J et al.
 * [AI Certificate Pedagogical Transformation Effectiveness Evaluation Indicator System (20 indicators, S1–S20)](ai-certificate-pedagogical-transformation-effectiveness-evaluation-indicator-system-20-ind.md) - A 20-indicator, TPACK-mapped evaluation framework developed by Zijing Wu et al.
@@ -1900,6 +1901,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Evaluating the Relationships Between Poverty and School Performance interactive data visualization gallery](evaluating-the-relationships-between-poverty-and-school-performance-interactive-data-visua.md) - An interactive data-visualization gallery released and operated by NWEA Research to let users explore relationships between school poverty, achievement, and growth in the report's sample.
 * [Evaluation dataset of 63 physics simulations from PhET and Golabz with gold-standard variables](evaluation-dataset-of-63-physics-simulations-from-phet-and-golabz-with-gold-standard-varia.md) - A study-created benchmark dataset of 63 PhET and Golabz physics simulations with manually derived gold-standard instructional variables for evaluating SimPal's variable-identification performance.
 * [Evaluation scale of gerontological nursing competence for higher vocational nursing students (35 items, four dimensions)](evaluation-scale-of-gerontological-nursing-competence-for-higher-vocational-nursing-studen.md) - A 35-item five-point Likert self-assessment developed by the research team to measure higher vocational nursing students’ gerontological nursing competence across practice, professional development, communication and cooperation, and legal-ethical quality.
+* [Evaluative Space Grid (ESG) and Griffin ambivalence formula](evaluative-space-grid-esg-and-griffin-ambivalence-formula.md) - The Evaluative Space Grid and Griffin formula are self-report measurement tools used by researchers to assess independent positivity and negativity, and their ambivalence, in challenge–threat appraisals.
 * [EVER](ever.md) - An open-ended, formative template proposed by Natalia Kucirkova and colleagues for evaluating and strengthening evidence about educational technology, intended to complement internal research and national standards.
 * [Every Circuit](every-circuit.md) - Every Circuit is a web-based and mobile interactive circuit simulator developed by MuseMaze that lets learners construct circuits and observe electrical quantities and behavior.
 * [Every Learner Everywhere Lighthouse Institution Program and Technical Assistance Model](every-learner-everywhere-lighthouse-institution-program-and-technical-assistance-model.md) - A Gates Foundation-funded Every Learner Everywhere initiative in which a network of organizations helps participating colleges implement adaptive courseware in gateway courses through technical assistance, communities of practice, subgrants, and research support.

@@ -56,3 +56,5 @@ Multiple meta-regression across the 53 included studies controlling for other mo
 - [Publication year and instructional duration do not significantly predict variation in small-group learning effect sizes in metaregression](metaregression-year-duration-nonsignificant-predictors.md) — related
 - [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — related
 - [Number of treatment sessions received was not associated with end-of-treatment performance](dosage-not-associated-with-outcomes.md) — reports the opposite
+- [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](dosage-duration-null-social-communication-asd.md) — reports the opposite
+- [Transfer effects of music training on rhyming outcomes grow stronger with increased hours of training, with a modeled minimum of about 40 hours needed for a significant effect](training-hours-moderate-rhyming-transfer.md) — related

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2021
 sources:
   - id: aydin-2021
-    resource: "https://eric.ed.gov/?id=EJ1283687"
-    title: "Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687"
+    resource: "https://doi.org/10.17718/tojde.849878"
+    title: "Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687. [doi:10.17718/tojde.849878](https://doi.org/10.17718/tojde.849878)"
     author: "Aydin, M., Okmen, B., Sahin, S., & Kilic, A."
     q: 3
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Aydin 2021
 
-Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687
+Aydin, M., Okmen, B., Sahin, S., & Kilic, A. (2021). The Meta-Analysis of the Studies About the Effects of Flipped Learning on Students' Achievement. Turkish Online Journal of Distance Education-TOJDE, 22(1), Article 3. https://eric.ed.gov/?id=EJ1283687. [doi:10.17718/tojde.849878](https://doi.org/10.17718/tojde.849878)
 
 `q3 · i?` · `quant-synthesis · r3`
 
@@ -49,3 +49,4 @@ Findings from the random effects model analysis of 28 datasets from 25 studies; 
 - Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713 — related
 - [Flipped learning has a medium positive effect on students' academic achievement in Turkish experimental studies after publication-bias correction (Hedges's g = 0.713)](flipped-learning-medium-effect-turkey-meta-analysis.md) — related
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — related
+- [All 28 datasets show a positive relationship between flipped learning and success, statistically significant in 20 of them](flipped-learning-positive-in-all-28-datasets.md) — possibly the same claim (merge candidate)

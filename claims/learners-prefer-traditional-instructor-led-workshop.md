@@ -55,3 +55,4 @@ Secondary endpoint asked at the end of the competency test in the randomised tri
 - [Nurses enjoyed the asynchronous self-directed training, with no one reporting dissatisfaction with self-directed learning or learning without an instructor](nurses-enjoy-asynchronous-self-directed-training.md) — reports the opposite
 - [Participants' self-reported learning experience favours the Virtual Patient format in engagement, stimulation, general opinion and expectations, though group discrepancies were generally small](vp-higher-learning-experience-appraisals.md) — related
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
+- [Video-based interventions outperformed conventional teaching methods in 7 of 9 comparison studies](video-beats-conventional-surgical-teaching.md) — related

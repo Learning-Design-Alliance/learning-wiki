@@ -55,3 +55,5 @@ Three-level meta-analysis with CHERVE of PA-versus-non-PA comparisons measuring 
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related
 - [Motivational pedagogical agents did not significantly improve posttest scores or error rates in an adaptive algebra system after controlling for pretest](motivational-pa-null-conceptual-gains.md) — related
 - [Focus-group participants report that VR-based pedagogical agents positively impacted their learning through engagement and deep understanding](vr-pas-focus-groups-positive-learning-experience.md) — reports the opposite
+- [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](pa-communication-intrapersonal-processes.md) — related
+- [Reviews report only slight or small positive effects of pedagogical agents on learning, with inconsistent and contradictory results](pa-small-slight-learning-effects-reviews.md) — related

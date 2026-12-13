@@ -47,3 +47,4 @@ Brunner-Langer model analysis of gown-and-glove knowledge scores (Table 4) showe
 ## Related Claims
 - [Video-assisted teaching improves the skill of opening a sterile package but not other aseptic skills compared with demonstration](video-improves-sterile-package-skill-only.md) — related
 - [Video-assisted teaching and skill demonstration produce equivalent post-test knowledge of surgical aseptic technique in first-year nursing students](video-vs-demonstration-equivalent-aseptic-knowledge.md) — reports the opposite
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — related

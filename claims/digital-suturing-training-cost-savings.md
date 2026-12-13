@@ -52,3 +52,4 @@ The review attributes this cost analysis to Nathan et al. (2022), a randomised t
 - [Approximately 86.61% of trainees prioritize suturing and knot-tying practice as the most critical simulator training component](suturing-knot-tying-most-critical-component.md) — related
 - [The riAniMO approach was cost-saving, training 322 more HCPs and saving €61.7 per participant versus standard BLSD retraining](rianimo-cost-savings-per-participant.md) — related
 - [Virtualizing research seminars saves substantial funds that can be redirected to research positions](virtual-seminars-save-travel-costs.md) — related
+- [Evidence on costs and adverse effects of offline digital education is nearly absent: only 1 study reported costs and none reported adverse or unintended effects](offline-education-costs-adverse-effects-evidence-gap.md) — related

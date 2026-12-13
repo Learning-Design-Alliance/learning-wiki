@@ -52,3 +52,4 @@ Benchmark derived from the phase analysis of the single-surgeon retrospective se
 - [Perioperative outcomes vary significantly across learning-curve phases, with morbidity peaking at 80% in the Proficiency phase when major resections begin](outcomes-vary-across-learning-phases-morbidity-peaks-phase-2.md) — related
 - [Surgeons' previous experience and participation in structured training programmes are associated with shorter robot-assisted learning curves](experience-and-training-programmes-shorten-learning-curves.md) — related
 - [Prior laparoscopic surgery experience predicted better performance in the second and third training blocks, though based on only four experienced subjects](prior-laparoscopic-experience-better-early-blocks.md) — related
+- [OCHRA can quantify proficiency–gain curves marking a trainee's attainment of the proficiency zone, and P-GCs are surgeon- and operation-specific](ochra-proficiency-gain-curves.md) — related

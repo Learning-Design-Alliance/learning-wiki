@@ -147538,5 +147538,313 @@
  "explicit-instruction\texplicit instructions, untimed\tstandard instructions, untimed": {
   "label": "explicit instruction vs less explicit instruction",
   "treatment_is_a": true
+ },
+ "active-learning\tactive learning instructional activities\tnot specified in the frequency analysis": {
+  "label": "active learning vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "active-learning\tactive learning instructional approach\tother or traditional instruction": {
+  "label": "active learning vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative phase (CP)\tindividual phase (IP)": {
+  "label": "collaborative learning vs individual learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative team resuscitation exercise\tindividual medical or nursing performance": {
+  "label": "collaborative learning vs individual learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom module\tlecture": {
+  "label": "flipped classroom vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with online pre-class learning and active in-class activities\ttraditional non-flipped classroom with lecture-based in-class instruction": {
+  "label": "flipped classroom vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning instructional intervention\tcontrol instruction": {
+  "label": "problem-based learning vs control instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tproblem-based learning instructional intervention\tcontrol-group instruction": {
+  "label": "problem-based learning vs control instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\trevised curriculum with team learning\tlecture-only curriculum": {
+  "label": "team-based learning vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\ttraditional lecture-based or other learning": {
+  "label": "team-based learning vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\ttraditional lecture-based teaching": {
+  "label": "team-based learning vs traditional lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tT-ES without simultaneous clinical-academic instruction\tT-ES with simultaneous clinical-academic instruction": {
+  "label": "simultaneous clinical-academic instruction vs no simultaneous clinical-academic instruction",
+  "treatment_is_a": false
+ },
+ "explicit-instruction\tinstruction on providing appropriate peer feedback\tno guidance or training": {
+  "label": "peer-feedback instruction vs no peer-feedback instruction",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tWeb-based intervention with feedback\tWeb-based intervention without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcomputer-delivered feedback after reading\tno feedback after reading": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcomputer-delivered feedback during reading\tno feedback during reading": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback directly after reading\tno feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback during or after reading\tno feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback during reading\tno feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tnon-computer-delivered feedback after reading\tno feedback after reading": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tnon-computer-delivered feedback during reading\tno feedback during reading": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpeer feedback\tnot stated": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpeer feedback during problem-based learning\tnot stated": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tpeer feedback in collaborative learning\tvaried or not stated": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treading with individualized feedback\treading without feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tsimulated web-based learning without physician opinion leader feedback\tsimulated case-based learning with physician opinion leader feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": false
+ },
+ "feedback-timing\tfeedback directly after reading\tfeedback during reading": {
+  "label": "feedback after reading vs feedback during reading",
+  "treatment_is_a": true
+ },
+ "feedback-type\telaborate feedback\tknowledge-of-correct-response feedback": {
+  "label": "elaborate feedback vs knowledge-of-correct-response feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\telaborate feedback\tknowledge-of-response feedback": {
+  "label": "elaborate feedback vs knowledge-of-response feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\telaborate feedback\tsimple feedback": {
+  "label": "elaborate feedback vs simple feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\telaborate feedback or knowledge-of-correct-response feedback\tknowledge-of-response feedback": {
+  "label": "elaborate feedback or knowledge-of-correct-response feedback vs knowledge-of-response feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\temotional feedback\tperformance feedback": {
+  "label": "emotional feedback vs performance feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tknowledge-of-correct-response feedback\tknowledge-of-response feedback": {
+  "label": "knowledge-of-correct-response feedback vs knowledge-of-response feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tknowledge-of-response feedback\tno feedback": {
+  "label": "knowledge-of-response feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpeer assessment with feedback guidance\tnot stated": {
+  "label": "peer assessment with feedback guidance vs unspecified guidance",
+  "treatment_is_a": true
+ },
+ "feedback-type\tpolite feedback and hints\tdirect feedback and hints": {
+  "label": "polite feedback and hints vs direct feedback and hints",
+  "treatment_is_a": true
+ },
+ "feedback-type\trecursive feedback\tdirect feedback from competitive agents": {
+  "label": "recursive feedback vs direct feedback from competitive agents",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tWeb-based learning plus Diabetes Needs Assessment Tool\tWeb-based learning without the tool": {
+  "label": "Diabetes needs-assessment tool vs no tool",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tcombined self- and peer-assessment intervention\tcontrol group": {
+  "label": "Combined self- and peer-assessment vs control/no intervention",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tcombined self- and peer-assessment intervention\tno intervention or different intervention": {
+  "label": "Combined self- and peer-assessment vs control/no intervention",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmultiple peer assessments across learning contexts\tone peer assessment": {
+  "label": "Multiple peer assessments vs single peer assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpeer-assessment intervention\tcontrol": {
+  "label": "Peer assessment vs control/no intervention",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tpeer-assessment intervention\tno intervention or different intervention": {
+  "label": "Peer assessment vs control/no intervention",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment intervention\tcontrol or pre-intervention": {
+  "label": "Self-assessment vs control/no intervention",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tself-assessment intervention\tno intervention or different intervention": {
+  "label": "Self-assessment vs control/no intervention",
+  "treatment_is_a": true
+ },
+ "gamification\t> one semester of gameful experience\t1 month–3 months of gameful experience": {
+  "label": "longer-term gamification exposure vs shorter-term gamification exposure",
+  "treatment_is_a": true
+ },
+ "gamification\tGamified learning strategies\tNon-gamified or traditional learning conditions where present": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tLonger-term exposure to gamification\tShort-term or initial exposure to gamification": {
+  "label": "longer-term gamification exposure vs shorter-term gamification exposure",
+  "treatment_is_a": true
+ },
+ "gamification\tcompetitive gamification with rankings, points and badges\tcontrol or non-gamified learning": {
+  "label": "competitive gamification vs non-gamified learning",
+  "treatment_is_a": true
+ },
+ "gamification\tcomplex gamified designs\tless complex gamified designs": {
+  "label": "complex gamified design vs less complex gamified design",
+  "treatment_is_a": true
+ },
+ "gamification\tcontinued exposure to gamified learning strategies\tnon-gamified or traditional learning": {
+  "label": "longer-term gamification exposure vs shorter-term gamification exposure",
+  "treatment_is_a": true
+ },
+ "gamification\tcontinued or longer exposure to gamification\tshort-term or initial exposure": {
+  "label": "longer-term gamification exposure vs shorter-term gamification exposure",
+  "treatment_is_a": true
+ },
+ "gamification\tdynamics + esthetics\tmechanics": {
+  "label": "dynamics plus aesthetics vs mechanics",
+  "treatment_is_a": true
+ },
+ "gamification\tdynamics + esthetics\tmechanics + dynamics": {
+  "label": "dynamics plus aesthetics vs mechanics plus dynamics",
+  "treatment_is_a": true
+ },
+ "gamification\tdynamics + esthetics\tmechanics + dynamics + esthetics": {
+  "label": "dynamics plus aesthetics vs mechanics plus dynamics plus aesthetics",
+  "treatment_is_a": true
+ },
+ "gamification\tdynamics + esthetics\tmechanism": {
+  "label": "dynamics plus aesthetics vs mechanics",
+  "treatment_is_a": true
+ },
+ "gamification\tfour chatbots with a point-system game element\tother educational chatbots": {
+  "label": "point-system gamified chatbots vs other educational chatbots",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification\tno gamification": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification in educational settings\tno gamification": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification in engineering/computing\tno gamification in engineering/computing": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification in math\tno gamification in math": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification in offline learning environment\tgamification in hybrid learning environment": {
+  "label": "offline gamification vs hybrid gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification in offline learning environment\tgamification in online learning environment": {
+  "label": "offline gamification vs online gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification in science\tno gamification in science": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified educational setting\tnon-gamified educational setting": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning strategies\tnon-gamified or traditional learning": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning strategies\ttraditional or non-gamified learning": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning strategies emphasizing competition and social comparison\ttraditional or non-gamified learning": {
+  "label": "competitive gamification vs non-gamified learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning with badges, points, leaderboards, competition, and coins\tcontrol group": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified social platform with badges, points, leaderboards, competition, and cooperation\tcontrol group": {
+  "label": "gamification vs no gamification",
+  "treatment_is_a": true
+ },
+ "gamification\tlong-term exposure to gamification\tshort-term or initial exposure": {
+  "label": "longer-term gamification exposure vs shorter-term gamification exposure",
+  "treatment_is_a": true
+ },
+ "gamification\tlow leaderboard position or inability to unlock peer-matched badges\thigher leaderboard position or successful badge unlocking": {
+  "label": "lower leaderboard position or unsuccessful badge unlocking vs higher leaderboard position or successful badge unlocking",
+  "treatment_is_a": true
+ },
+ "gamification\tonline game\tface-to-face lectures and activities": {
+  "label": "online game-based learning vs face-to-face instruction",
+  "treatment_is_a": true
+ },
+ "gamification\tshort-term exposure to gamification\tfurther or long-term exposure to gamification": {
+  "label": "longer-term gamification exposure vs shorter-term gamification exposure",
+  "treatment_is_a": false
+ },
+ "learner-difference\t2019/20, 2020/21 and 2021/22 cohort comparison\tother school-year cohorts": {
+  "label": "specified school-year cohorts vs other school-year cohorts",
+  "treatment_is_a": true
+ },
+ "media-design\tgreater behavioral realism, including mutual gaze or responsive behavior\tless behavioral realism": {
+  "label": "greater behavioral realism vs less behavioral realism",
+  "treatment_is_a": true
+ },
+ "media-design\thigh-definition video teaching module\tbefore exposure to the module": {
+  "label": "high-definition video teaching module vs before exposure to the module",
+  "treatment_is_a": true
  }
 }

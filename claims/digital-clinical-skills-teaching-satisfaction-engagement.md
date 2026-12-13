@@ -62,3 +62,4 @@ Narrative synthesis of satisfaction findings across the 27 included studies. The
 - [VR-trained students showed a significantly smaller gain in self-efficacy for understanding the material than control students, despite better objective performance](vr-smaller-self-efficacy-understanding-gain.md) — related
 - [Students engaging with an AI-supported virtual patient tool showed better diagnostic accuracy, reasoning, and engagement than conventional instruction](ai-virtual-patients-better-diagnostic-accuracy.md) — related
 - [Serious gaming is at least as effective as other digital education modalities for knowledge and skills, and may improve satisfaction](serious-gaming-equivalent-other-digital-education.md) — related
+- [Comparisons between different digital education modalities show no significant differences in knowledge, attitudes, or patient outcomes, though feedback increases engagement](digital-versus-digital-no-difference-feedback-engagement.md) — related

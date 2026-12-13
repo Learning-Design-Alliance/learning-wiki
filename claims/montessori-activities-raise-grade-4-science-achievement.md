@@ -71,3 +71,4 @@ The authors' own effect-size statement about the MANCOVA results in Table 4: the
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](brainstorming-outperforms-conventional-geometry-posttest.md) — related
+- [Montessori Education produces a large, statistically significant improvement in children's academic achievement compared with other pedagogical approaches](montessori-large-effect-academic-achievement.md) — a broader claim this one bears on

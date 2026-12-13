@@ -52,6 +52,7 @@ A forward-looking recommendation from the article's conclusions: education leade
 - [Promote physical activity within academic settings through institutional policies, flexible scheduling, and active breaks](physical-activity-promotion-academic-settings-strategy.md)
 - [Schools and sports organizations should create active lifestyles and facilitate access to physical practice for children and adolescents](schools-facilitate-access-physical-practice.md)
 - [Integrate the sport education model into physical education courses to promote healthy lifestyles](strategy-integrate-sport-education-pe-courses.md)
+- [Design future school PA interventions with durations of three months to one year, web-based reinforcement, active breaks, and focus on female adolescents](future-school-pa-intervention-recommendations.md)
 
 ## Examples
 -

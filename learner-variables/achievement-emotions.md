@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 321 claims (220 show a difference, 69 mixed, 32 no difference) · 206 studies (74 associational, 68 causal, 18 review, 17 qualitative, 15 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 50 of 206 report an effect size · 317 claims rest on one study
+> **Evidence** · 322 claims (221 show a difference, 69 mixed, 32 no difference) · 207 studies (74 associational, 68 causal, 19 review, 17 qualitative, 15 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 50 of 207 report an effect size · 318 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -366,6 +366,7 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [CBGC significantly improved positive academic emotions and reduced negative academic emotions in the experimental group, while the control group showed no significant changes](../claims/cbgc-improves-academic-emotions-experimental.md) [+M] — measured as an outcome of the instruction studied
 - [At-risk writers reported lower writing enjoyment; enjoyment stayed stable for them but declined significantly for developing writers](../claims/enjoyment-lower-at-risk-declining-developing.md) [~M] — measured as an outcome of the instruction studied
 - [Emotional factors show a small positive relationship with academic achievement in children aged 6–12 years (r = 0.172)](../claims/emotional-factors-small-positive-academic-achievement-r0172.md) [+W] — learners who differ on it differ in outcomes
+- [Reviewed interventions produced positive effects on fun with boredom reduction in 10/45 studies and on perceived usefulness in several others](../claims/fun-boredom-usefulness-effects.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

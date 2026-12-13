@@ -64,3 +64,4 @@ Begg's funnel plots and Egger's regressions conducted for each meta-analysis. Th
 - Publication bias is present in the OSCE reliability literature, with funnel plot asymmetry detected by Egger's regression test (p < 0.001) — related
 - No significant publication bias was detected for the knowledge and skill outcomes — related
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — reports the opposite
+- [The evidence base for MBIs for teachers is limited by small samples, insufficient statistical power, absence of active controls, and possible selection and publication bias](mbi-teacher-evidence-base-limitations.md) — related

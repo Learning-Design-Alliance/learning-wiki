@@ -57,3 +57,4 @@ Theoretical assertion made in the paper's discussion of quadrant-one instruction
 - [Pursuing unrealistic goals can lead to discouragement and frustration, so goals should balance rigor with realism](unrealistic-goals-lead-discouragement.md) — a narrower finding that bears on this claim
 - [Initial PF activities were too frustrating and were refined with moderate metacognitive support so students struggled without giving up](pf-moderate-support-refinement.md) — a narrower finding that bears on this claim
 - [Starting novices with code-from-scratch exercises produces a blank-page problem that can frustrate and demotivate students](code-from-scratch-blank-page-novices.md) — related
+- [Applying active learning without sufficient experience or knowledge may fail to yield expected learning results and may demotivate students](active-learning-without-expertise-may-backfire.md) — related

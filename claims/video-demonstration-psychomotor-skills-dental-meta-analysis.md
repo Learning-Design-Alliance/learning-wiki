@@ -49,3 +49,4 @@ Meta-analysis of seven studies of undergraduate dental students comparing video 
 - [Meta-analysis of three trials finds knowledge scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.28), with heterogeneity attributable to one study](video-demonstration-knowledge-scores-dental-meta-analysis.md) — related
 - [Procedural grading scores favor live demonstration over video demonstration, but the difference is not statistically significant](ld-grading-nonsignificant-advantage-dental.md) — reports the opposite
 - [Student attitudes toward instructional multimedia and live demonstration do not significantly differ for psychomotor skill learning](no-attitude-difference-multimedia-vs-live-demo-pt-skills.md) — related
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — related

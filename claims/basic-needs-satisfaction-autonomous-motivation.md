@@ -82,3 +82,6 @@ Meta-analysis reported in the self-determination theory section "confirmed that 
 - [Motivation predicted EFL achievement under formative assessment but not under conventional instruction](motivation-predicts-achievement-only-under-fa.md) — related
 - [Each of the three basic psychological needs demonstrates incremental predictive validity for psychological growth, internalization, and well-being](basic-needs-incremental-predictive-validity-sdt-work.md) — related
 - [Satisfaction of the need for competence does not incrementally predict work engagement beyond autonomy and relatedness](competence-no-incremental-engagement.md) — related
+- [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related
+- [The review concludes school-context interventions have an important medium effect on the most autonomous forms of motivation, with changes mostly predicted by BPN support and satisfaction](medium-effect-autonomous-motivation.md) — related
+- [School-based PA interventions grounded in SDT or AGT produced changes in motivation in all 45 reviewed studies, with autonomous-motivation changes in 31.1%](school-pa-motivational-interventions-change-motivation.md) — related

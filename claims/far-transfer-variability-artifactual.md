@@ -67,3 +67,4 @@ The authors report testing the hypothesis that intervention types differ in far-
 - [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — possibly the same claim (merge candidate)
 - [General-mechanism theories of cognitive training (brain plasticity, primitive elements, learning to learn) are incorrect with respect to far transfer](general-mechanism-theories-refuted.md) — related
 - [Publication bias is small in the cognitive-training literature, but two laboratories report anomalous effect sizes](publication-bias-and-lab-anomalies.md) — related
+- [All meta-analytic models exhibit null or low true heterogeneity, explained by control type, transfer distance, and statistical artifacts](wm-training-null-true-heterogeneity.md) — a broader claim this one bears on
