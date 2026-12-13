@@ -51,3 +51,4 @@ MANCOVA on posttest motivation constructs for 13 STEAM and 19 conventional grade
 - [Using a STEAM approach produced no statistically significant difference in overall motivation towards learning geography among grade-10 students compared with conventional teaching](steam-no-significant-effect-total-motivation-geography.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [The STEAM approach significantly lowered class anxiety towards learning geography in favor of the experimental group](steam-significantly-lowered-class-anxiety.md) — related
+- [Teacher-rated obedience, academic performance, attention, punctuality, behavior with friends and behavior with teachers improved in both groups](teacher-rated-behavior-improved-both-groups.md) — related

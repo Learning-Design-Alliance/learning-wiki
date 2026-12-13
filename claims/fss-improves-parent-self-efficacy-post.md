@@ -69,3 +69,4 @@ Post hoc covariate analyses at follow-up controlling for baseline scores found n
 - [FSS improved the quality of the parent-teacher relationship relative to CARE at 3-month follow-up (ES = 0.28)](fss-improves-parent-teacher-relationship-followup.md) — related
 - [Among medicated children at follow-up, FSS outperformed CARE on homework productivity/nonadherence (ES = 0.56), with no difference among unmedicated children](fss-homework-productivity-medicated-subgroup.md) — related
 - [Parents rated FSS as more acceptable than CARE at post treatment (ES = 0.42), while teacher and child acceptability ratings did not differ](fss-parent-acceptability-superior.md) — related
+- [No significant time, group or interaction effects were found for any of the five quality of life dimensions rated by parents or the child](no-quality-of-life-effects-either-training.md) — related

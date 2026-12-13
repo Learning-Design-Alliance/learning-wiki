@@ -59,3 +59,4 @@ A randomized controlled trial randomly assigned low-performing first-graders in 
 - The Year 3 pilot is a randomized control trial assigning at-risk first graders within schools to FUSION or at-risk control, with an additional average control condition — related
 - A tutoring-based psychological and pedagogical support program produced a statistically significant improvement in first-year students' adaptation level in the experimental group but not in the control group — related
 - [A short-term supplemental reading intervention significantly improves growth in decodable word fluency for at-risk first graders](short-term-intervention-decodable-word-fluency-growth.md) — related
+- [Academic performance measures showed no significant treatment effects, and the only time effect was a decrease over time on the math division subtest](no-academic-performance-effects-cwmt-pac.md) — reports the opposite

@@ -78,3 +78,4 @@ Cost-benefit analyses cited in the Pay for Success planning phase report benefit
 - [CPC preschool participation is associated with lower rates of depressive symptoms in adulthood (d = .20, p = .057)](cpc-preschool-lower-adult-depressive-symptoms.md) — related
 - [CPC preschool participation is associated with a lower rate of felony arrest by age 24 (d = .23)](cpc-preschool-lower-adult-felony-arrest.md) — a narrower finding that bears on this claim
 - [ECE participation has a positive and statistically significant average effect across special education placement, grade retention, and high school graduation combined](ece-significant-average-effect-all-educational-outcomes.md) — related
+- [Extended Chicago Child-Parent Center participation through second or third grade is associated with higher achievement and lower remedial education than preschool and kindergarten services alone](cpc-extended-intervention-higher-achievement-lower-remediation.md) — related

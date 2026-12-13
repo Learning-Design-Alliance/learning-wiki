@@ -49,3 +49,4 @@ Group-comparison simulations from the confidence database resampling; ratio meas
 - Logistic mixed-model regression of confidence on accuracy shows dramatically inflated false positive rates when random slopes are omitted, but an adequate rate when random slopes are included — related
 - Distributions of meta-d′/d′ and meta-da/da deviate substantially from normality, motivating log transformation before parametric testing — related
 - [Summary-statistic measures of metacognitive accuracy (gamma, type 2 ROC, meta-d′, meta-da) maintain a false positive rate consistent with the nominal 5% alpha level in group comparisons](summary-statistics-metacognitive-accuracy-adequate-false-positive-rate.md) — related
+- [Mann-Whitney is generally superior to ANCOVA for data with an extreme asymmetry distribution](mann-whitney-superior-extreme-asymmetry.md) — related

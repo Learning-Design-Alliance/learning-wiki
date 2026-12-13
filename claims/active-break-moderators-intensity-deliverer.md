@@ -50,3 +50,4 @@ Authors' discussion interpretation from the systematic review, not a tested mode
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
 - [Exercise intensity differentially moderates acute exercise cognitive benefits, with moderate intensity favoring executive functions and high intensity favoring information processing](exercise-intensity-moderates-cognitive-benefits.md) — related
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — related
+- [Teachers preferred moderate-intensity over vigorous-intensity active breaks, which they considered disruptive](acti-break-moderate-intensity-preference.md) — related

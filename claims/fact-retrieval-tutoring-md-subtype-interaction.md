@@ -58,3 +58,6 @@ Randomized controlled trial of 139 third graders blocked by site and MD subtype 
 - [Math fact retrieval (MFR) fluency training before Wayang tutoring improved math learning (Wayang vs. no-Wayang d = 0.39), with the Wayang-MFR combination scoring highest](mfr-fluency-training-improves-learning.md) — related
 - [Both Math Flash (NC) tutoring and Pirate Math (WP) tutoring outperform no tutoring on number-combination fluency, and the two tutoring groups do not differ](nc-and-wp-tutoring-improve-nc-fluency.md) — related
 - [Tutoring efficacy does not differ for students with mathematics difficulty alone versus mathematics plus reading difficulty](no-differential-tutoring-response-by-difficulty-status.md) — reports the opposite
+- [Fact retrieval tutoring produced higher posttest fact retrieval skill than the procedural/estimation, combined, and word-identification tutoring conditions](fuchs-2008-fact-retrieval-tutoring-fact-retrieval-gain.md) — related
+- [At pretest, tutoring condition and difficulty status interacted significantly for story problems](fuchs-2008-pretest-story-problems-interaction.md) — related
+- [Procedural/estimation tutoring, whether alone or combined with fact retrieval tutoring, enhanced computational estimation skill at posttest](fuchs-2008-procedural-estimation-tutoring-estimation-gain.md) — related

@@ -84,3 +84,4 @@ MLM analysis of SCAS, MFQ, SEQ-SS, and SEQ-RSAP outcomes in the feasibility samp
 - [SDQ total difficulties and external symptoms showed the largest between-group improvements after Quiet Time, while prosocial behavior and internal symptoms did not differ significantly](sdq-subscales-qt-between-group-pattern.md) — related
 - [The Quiet Time Transcendental Meditation program reduced teacher-rated emotional and behavioral difficulties in primary school children compared to a waiting list condition](qt-meditation-reduces-sdq-difficulties.md) — related
 - [The course produced no significant change in child well-being as measured by the SDQ, with small non-significant declines in hyperactivity and total problems](koppouders-no-significant-child-wellbeing-change.md) — reports the opposite
+- [No significant group-by-time interactions on the SDQ emotional symptoms, conduct problems, or peer problems subscales](calm-space-null-behavior-subscale-interactions.md) — related

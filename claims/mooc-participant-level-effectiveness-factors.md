@@ -53,3 +53,4 @@ Narrative synthesis of participant-side factors from the included studies, categ
 - [Behavioural engagement indicators such as platform interaction and task completion do not by themselves establish cognitive engagement with mathematical ideas](behavioural-engagement-not-cognitive-engagement.md) — related
 - [Pre-tests reduced adult learners' persistence in a MOOC, though they improved post-test scores among those who completed it](pretesting-can-harm-motivation.md) — related
 - [Students with more positively oriented academic mindsets show better academic behaviors and earn better grades than students for whom the mindset beliefs do not feel true](positive-mindsets-better-behaviors-grades.md) — related
+- [Pre-course attitude differences by prior healthcare experience levelled out after the e-learning course](prior-experience-attitude-differences-levelled-elpas.md) — related

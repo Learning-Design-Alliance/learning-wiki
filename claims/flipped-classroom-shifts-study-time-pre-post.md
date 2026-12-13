@@ -60,3 +60,4 @@ Time-use comparison from the questionnaire of the two groups of 16 students; Tab
 - [Reducing the face-to-face lecture proportion from 1/2 to 1/3 of class time did not affect student achievement in flipped physics classes](lecture-proportion-no-achievement-effect.md) — related
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — possibly the same claim (merge candidate)
 - [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related
+- [TBL students spent significantly more time learning and used more diverse learning methods than lecture-based students](tbl-increases-learning-time-and-method-diversity.md) — reports the opposite

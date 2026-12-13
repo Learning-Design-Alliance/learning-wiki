@@ -60,3 +60,4 @@ Randomised control study of 73 university students from mixed disciplines and st
 - [Individual reviewed studies reported statistically significant knowledge and skill gains from e-learning interventions compared with controls](elearning-significant-gains-individual-studies.md) — related
 - [Students and oral surgeons at every experience level agreed that combining model practice with clinical experience is the best preparation and that the model cannot replace clinical experience](combination-model-and-clinic-best-model-cannot-replace-clinic.md) — related
 - [SRL competency improved more in the textbook group than in the AR group after a four-week SRL-based anatomy intervention](srl-competency-textbook-beats-ar-pilot-rct.md) — related
+- [Combining mental practice with modeling improved the key events checklist beyond either strategy alone, but added no further gains on the other two clinical performance measures](combined-strategy-key-events-gain-only.md) — related

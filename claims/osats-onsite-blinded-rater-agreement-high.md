@@ -58,3 +58,4 @@ Reliability analysis in which a blinded expert ureteroscopist reassessed a subse
 - [Medical students who trained with the Touch Surgery chest tube insertion module scored significantly higher on directly observed OSATS performance than students trained with an irrelevant module](serious-game-osats-direct-performance.md) — related
 - [Blinded video-based GOALS assessment of cadaver task performance showed significant interrater reliability between two assessors](interrater-reliability-blinded-video-goals-assessment.md) — related
 - [The teaching-evaluation questionnaire showed inter-rater reliability ICCs of 0.81/0.80 and criterion validity ICCs of 0.42/0.34 across Grades 2019–2020](pbl-questionnaire-reliability-iccs-immunochemistry.md) — related
+- [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](rater-agreement-and-rater-differences-rime-elements.md) — related

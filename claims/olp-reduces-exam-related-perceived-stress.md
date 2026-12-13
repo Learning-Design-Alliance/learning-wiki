@@ -53,3 +53,4 @@ General linear mixed model on pre-post changes in PSQ20 total stress score in th
 - [Open-label placebos improve resource change motivation but not perceived social support](olp-resource-change-motivation-only.md) — related
 - [Stress, negative mood, somatization, anxiety, depression, sleep impairment, and caffeine consumption rose from baseline to pre-exam during exam preparation in a pre-post comparison of the total sample](exam-preparation-increases-distress-measures.md) — related
 - [Open-label placebos improve self-management skills more than a no-treatment control group](olp-improve-self-management-skills.md) — related
+- [Open-label placebo reduces back-related disability more than treatment as usual alone over 3 weeks](olp-reduces-back-related-disability.md) — related

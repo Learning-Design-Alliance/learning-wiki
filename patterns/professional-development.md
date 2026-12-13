@@ -38,7 +38,7 @@ sources:
 # Professional Development
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 65 claims (41 for, 19 mixed, 5 against) · 59 studies (19 causal, 11 review, 10 qualitative, 8 quant-synthesis, 4 design, 4 theoretical, 3 associational), `q1`–`q4` · 9 of 59 report an effect size · 59 claims rest on one study
+> **Evidence** · 66 claims (42 for, 19 mixed, 5 against) · 60 studies (20 causal, 11 review, 10 qualitative, 8 quant-synthesis, 4 design, 4 theoretical, 3 associational), `q1`–`q4` · 9 of 60 report an effect size · 60 claims rest on one study
 
 ## Description and scope
 
@@ -146,6 +146,7 @@ Read against the model on 2026-10-19. Of the twelve claims that had gathered her
 - [BEST in CLASS significantly increased teachers' observed use of rules, precorrection, opportunities to respond, behavior-specific praise, corrective feedback, and instructive feedback with focal children](../claims/best-in-class-increased-teacher-instructional-practices.md) [+W] — attached 2026-11-01 from Maureen A. Conroy et al. (2019), which proposed "Cyclical weekly practice-based coaching cycle of goal setting, focused observation, and reflection with performance feedback"; tests this page's relationship.
 - [Within the intervention group, teacher practices, child engagement, and problem behaviors improved from baseline to post-test and were maintained at four weeks](../claims/best-in-class-within-group-maintenance.md) [+W] — attached 2026-11-03 from Conroy et al. (2014), which proposed "Pair one-time training with sustained practice-based coaching and performance feedback to change and maintain teacher practice".
 - [A single KDIGO-based training session did not significantly improve composite care quality (40.6% to 44.4%; OR 1.17, p=0.802), a null result attributed to underpowering.](../claims/single-training-session-no-significant-composite-improvement.md) [~W] — attached 2026-11-04 from Rugamba Gilbert et al. (2026), which proposed "Sustained improvement in pediatric AKI care requires moving beyond one-time training to quarterly refresher sessions, case-based learning, simulation, and mentorship.".
+- [Teachers and coaches implemented the MQI Coaching routines with high fidelity and dosage](../claims/mqi-coaching-implementation-fidelity.md) [+W] — attached 2026-12-13 from Kraft et al. (2019), which proposed "The biweekly MQI coaching cycle: film, clip selection, stock-clip calibration, joint analysis, and action planning".
 
 ## Illustrative design instance and observation record
 

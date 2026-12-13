@@ -69,3 +69,6 @@ Follow-up analysis of the same randomized trial using the same model. The JASPER
 - [JASPER improves functional play diversity and highest play level at post-treatment, but these gains do not maintain at follow-up](jasper-play-gains-not-maintained.md) — related
 - [Both treatment groups made large developmental language gains over the study, with no differences between JASPER and PEI](language-gains-both-groups-no-treatment-difference.md) — related
 - [Parent Coaching Outperforms Information Only](parent-coaching-outperforms-information-only.md) — a broader claim this one bears on
+- [Parent-rated adherence and competence and concurrent service hours do not predict treatment outcomes in the caregiver-mediated trial](adherence-services-not-predict-outcomes.md) — related
+- [Among toddlers with autism in the immediate treatment group, joint engagement and responsiveness to joint attention did not change from posttreatment to one-year follow-up, while types of functional play acts rose over that period](gains-maintained-one-year.md) — related
+- [Supplementing a comprehensive intervention with a social curriculum significantly improves socially engaged imitation in toddlers with ASD at follow-up (d = 0.86)](sei-treatment-effect-interpersonal-synchrony-toddlers.md) — related

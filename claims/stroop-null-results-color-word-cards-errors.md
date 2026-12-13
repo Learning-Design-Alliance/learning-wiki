@@ -49,3 +49,4 @@ Kruskal–Wallis analyses of the Victoria Stroop test across the four groups fou
 - [No significant group difference in working memory as measured by the Digit Span Backward subtest](no-group-difference-working-memory-dsb.md)
 - [Victim group children take longer on Trail Making Test Part B than bullies, indicating lower cognitive flexibility in victims](victims-longer-tmt-b-lower-cognitive-flexibility.md)
 - [Bully group children complete the Stroop color-word card faster than victim and bully-victim children](bullies-faster-stroop-color-word-card.md) — related
+- [Groups × States interactions were significant for plate tapping time and Stroop color T scores](groups-states-interaction-plate-tapping-color-t.md) — related

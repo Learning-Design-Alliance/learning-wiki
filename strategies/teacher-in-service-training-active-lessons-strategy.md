@@ -55,6 +55,7 @@ A implementable training recipe for classroom-delivered active lessons: "Teacher
 - [Deliver classroom-management training as feedback on teachers' own observation data followed by a short presentation of four essential steps for managing behaviour](four-essential-steps-managing-behaviour.md)
 - [Improve classroom-based physical activity interventions via remote teacher training, activity-monitor feedback, shared delivery, and higher-intensity lessons](apaac-future-design-recommendations.md)
 - [Design physically active academic lessons as a low-burden, minimal-cost intervention to support sustained teacher adoption](low-burden-active-lessons-sustained-adoption-strategy.md)
+- [Four-day teacher training course developing teachers' own abilities to design physically active math lessons](active-math-teacher-training-course.md)
 
 ## Examples
 -

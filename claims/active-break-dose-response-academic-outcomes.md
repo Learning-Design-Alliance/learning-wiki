@@ -81,3 +81,5 @@ Narrative synthesis of two dose studies: Janssen et al. compared no break, passi
 - [The authors' hypothesis that acute cognitive effects of short exercise bouts accumulate over time was not confirmed](acute-exercise-effects-do-not-accumulate-9-weeks.md) — related
 - [A 9-week daily 10-min classroom exercise break program did not improve 9–12-year-old children's cognitive performance in selective attention, inhibition, or memory retrieval](daily-10-min-exercise-breaks-no-cognitive-improvement.md) — related
 - [Daily 10-min classroom exercise breaks increased children's moderate-to-vigorous physical activity during school hours by 2.9 min per day](exercise-breaks-increase-school-mvpa-2-9-min.md) — related
+- [Time-on-task was significantly higher after F&V lessons than after regular control lessons (ES = 0.41), with effects emerging at the midway and end observations](fv-lessons-increase-time-on-task.md) — a narrower finding that bears on this claim
+- [Evidence is insufficient on whether curriculum-integrated PA breaks or content-free PA breaks more effectively improve academic performance in children](pa-breaks-academic-performance-evidence-gap.md) — related

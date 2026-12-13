@@ -52,3 +52,4 @@ One-way ANOVA, Kruskal–Wallis H-tests and a correlation matrix exploring relat
 - [Course evaluation scores did not differ significantly across occupational groups](course-evaluation-no-occupational-difference.md) — related
 - [No significant differences between stakeholder groups except for communication, where curriculum coordinators scored higher than experts and nurses](group-differences-only-communication-competency.md) — related
 - [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related
+- [Pre-course attitude differences by prior healthcare experience levelled out after the e-learning course](prior-experience-attitude-differences-levelled-elpas.md) — related

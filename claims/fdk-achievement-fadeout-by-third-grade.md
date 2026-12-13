@@ -56,3 +56,4 @@ The meta-analysis reports that the kindergarten-year achievement advantage of "a
 - [Teacher-induced learning has low persistence, with three-quarters or more fading out within one year](teacher-induced-learning-low-persistence.md) — related
 - [The rescaling artifact cannot by itself explain the majority of fadeout of early interventions or of teacher effects](rescaling-artifact-cannot-explain-majority-of-fadeout.md) — related
 - [Pre-K effects on standardized test scores faded to null by the end of high school while absenteeism effects remained generally durable](tulsa-prek-test-score-fadeout-attendance-durability.md) — related
+- [Abecedarian children receiving both preschool and school-age intervention surpassed preschool-only peers by one-third of a standard deviation at age 8, with the advantage fading by age 21](abecedarian-extended-intervention-dosage-effect.md) — related

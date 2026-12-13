@@ -57,3 +57,4 @@ Theoretical illustration plus simulation study by the authors showing conditions
 - [Under time-varying treatment-confounder feedback, outcome regression is biased while IPTW yields unbiased estimates](iptw-unbiased-under-treatment-confounder-feedback.md) — related
 - [Studies using the strongest research designs find that standard teacher value-added estimates are not meaningfully biased by student-teacher sorting](vam-strong-designs-little-bias.md) — related
 - [Falsification tests based on future teachers' inability to influence past achievement can be used to evaluate value-added model specifications](falsification-tests-future-teachers-vam.md) — related
+- [ANCOVA provides an essentially unbiased estimate of treatment effect for shift effects, and a mean-baseline-patient estimate for ratio effects](ancova-treatment-effect-estimate-unbiased.md) — related

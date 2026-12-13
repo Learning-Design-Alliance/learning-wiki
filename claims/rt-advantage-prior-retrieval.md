@@ -68,3 +68,4 @@ Phase 4 RT analysis in the same experiment. The article reports "a significant e
 - [Repeated test-restudy trials produced higher final cued recall than study-only or single test-restudy controls across both experiments](test-restudy-beats-controls.md) — related
 - [Repeated test examples are answered faster and more accurately than unique examples, supporting retrieval of specific examples](repeated-example-advantage-skill-acquisition.md) — related
 - [Retrieval practice alone (two rounds) did not enhance 48-h-delayed vocabulary test performance relative to restudying (Experiment 1)](exp1-no-testing-effect-without-keyword-48h.md) — related
+- [Both groups responded faster on correct relational-memory trials than item-memory trials, with no group differences in reaction time](cl-faster-rt-relational-condition.md) — related

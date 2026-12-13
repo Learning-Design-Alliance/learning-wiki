@@ -52,3 +52,4 @@ Randomized two-group study of 50 urology residents; practical operation assessme
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [The 3D-printed PBL group outperformed the traditional PBL group on operative skill assessments including incision design, columella deformity improvement, and upper lip symmetry](3d-printed-pbl-outperformed-operative-skills.md) — related
 - [Game-based instruction outperformed traditional teaching on OSCE surgical-set performance](game-based-outperformed-traditional-osce-performance.md) — related
+- [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in topographical understanding by 16% (p<0.0001).](3d-animation-topographical-understanding-gain.md) — related

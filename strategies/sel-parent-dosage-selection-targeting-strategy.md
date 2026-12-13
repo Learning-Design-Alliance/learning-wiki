@@ -46,6 +46,7 @@ Because parent dosage is not randomly assigned, this strategy uses inverse proba
 
 - [Use CACE analysis alongside ITT to estimate effects of teacher coaching accounting for implementation compliance](cace-alongside-itt-for-coaching-trials.md)
 - [Estimate teacher compliance propensity from baseline covariates across experimental groups](compliance-propensity-estimation-baseline-covariates-strategy.md)
+- [Measure the dose and type of concurrent services in parent-mediated intervention trials](measure-concurrent-services-dose-type.md)
 
 ## Examples
 -

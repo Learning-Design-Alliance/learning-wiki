@@ -50,6 +50,7 @@ The authors recommend making Web-based interventions as easy as possible to star
 - [Cultivate curiosity and lower psychological barriers by opening each project with real-world motivation cases and simple accessible AI examples](curiosity-cases-and-simple-examples-lower-barriers.md)
 - [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](email-mms-personal-guidance-cme.md)
 - [Use email reminders, with up to two reminders, to support completion in asynchronous Web-based e-learning studies](email-reminders-asynchronous-elearning-completion.md)
+- [Support at-home delivery of visual speed of processing training with automated weekly engagement reminders or a web-based platform](strategy-at-home-vsp-adherence-supports.md)
 
 ## Examples
 -

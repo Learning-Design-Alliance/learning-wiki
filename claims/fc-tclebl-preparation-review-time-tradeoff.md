@@ -74,3 +74,4 @@ Same self-reported time data; total time (80.625 ± 9.483 min vs. 76 ± 15.425 m
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — related
 - [Flipped classroom students invested more study time before class while LBL students invested more after class](fc-shifts-study-time-before-class.md) — related
 - [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related
+- [TBL students spent significantly more time learning and used more diverse learning methods than lecture-based students](tbl-increases-learning-time-and-method-diversity.md) — reports the opposite

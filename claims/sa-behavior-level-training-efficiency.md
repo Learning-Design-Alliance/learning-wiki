@@ -72,3 +72,4 @@ The review reports a randomized control study (Palvia et al.) in which the video
 - [Medical students training MIS RYGB on a VR trainer in pairs reached proficiency with significantly fewer exercise repetitions than students training solo](pair-training-fewer-repetitions-rygb-proficiency.md) — related
 - [In all three groups, time decreased and smoothness values rose significantly from pre-test to later tests, with no significant group differences in handedness or distance between instrument tips](within-group-improvement-all-groups.md) — related
 - [VR-trained surgical residents outperform non-VR-trained peers in laparoscopic procedures](vr-trained-residents-fewer-errors-laparoscopy.md) — related
+- [Learning-curve literature suggests a certain number of repetitions is required for proficiency, favouring trainees with a workplace to themselves](learning-curve-repetitions-favour-solo-workplace.md) — related

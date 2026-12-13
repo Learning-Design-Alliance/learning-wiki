@@ -48,3 +48,4 @@ Interview theme on feasible PA types. The article reports "Most teachers (n = 13
 ## Related Claims
 - [Staff consider feasible PA programmes to be short (1–5, up to 10 minutes), classroom-based, teacher-delivered, and provided in ready-to-use materials](feasible-pa-short-classroom-ready-to-use.md) — related
 - [Teachers and principals hold positive attitudes toward additional physical activity and are willing to implement it when it benefits learning](positive-staff-attitudes-pa-academic-benefits.md) — related
+- [Teachers preferred moderate-intensity over vigorous-intensity active breaks, which they considered disruptive](acti-break-moderate-intensity-preference.md) — related

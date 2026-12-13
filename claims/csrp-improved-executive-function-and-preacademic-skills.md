@@ -75,3 +75,4 @@ Direct assessments of vocabulary, letter-naming, and math showed significant CSR
 - [Cross-lagged analyses support the direction of effects from EF to pre-math rather than the reverse](ef-premath-direction-crosslagged.md) — related
 - [SSEL participation directly increased preschool spring executive functioning relative to control in both SEM models](ssel-increased-preschool-executive-functioning.md) — related
 - [With both child and classroom covariates, Brain Games showed positive impacts on global EFs, prosocial behavior, and attention control and impulsivity](bg-model4-positive-impacts.md) — related
+- [Among children who attended high-performing schools, the CSRP Head Start intervention raised kindergarten language and literacy scores by 0.58 points (0.53 SDs), with no significant effect on mathematical thinking](csrp-language-literacy-gains-high-performing-schools.md) — related

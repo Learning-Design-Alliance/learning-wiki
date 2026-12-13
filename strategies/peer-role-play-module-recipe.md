@@ -55,6 +55,7 @@ The article describes a concrete peer role-play recipe: students work in groups 
 - [Train patient instructors in examination recognition and feedback skills before first deployment](two-session-pi-examination-feedback-training.md)
 - [Standardized 360° feedback sequence: self-reflection, peer feedback, SP feedback, then trainer synopsis](standardized-360-feedback-sequence-strategy.md)
 - [Use small-group role-play sessions with observer note-taking and instructor feedback to develop dialogue skills](role-play-dialogue-corner-group-procedure.md)
+- [Dyad practice protocol with alternating active and observer roles](dyad-practice-alternating-roles-protocol.md)
 
 ## Examples
 -

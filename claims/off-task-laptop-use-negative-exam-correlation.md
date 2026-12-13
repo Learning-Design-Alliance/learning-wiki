@@ -69,3 +69,4 @@ Hierarchical regression entering standardized test scores in step one and off-ta
 - [Laptop note-taking duration shows no reliable correlation with exam scores in a lecture course](laptop-note-taking-null-exam-correlation.md) — related
 - [Viewing lecture slides during class is positively correlated with exam scores, predicting 6.0% of variance beyond standardized test scores](slide-viewing-positive-exam-correlation.md) — related
 - [Off-task laptop use decreased by about 7 minutes after monitoring surveys, but its negative relationship with exam scores was unchanged](offtask-use-drops-after-monitoring-surveys.md) — related
+- [Self-reported tendencies to take class notes on paper or on a laptop did not correlate significantly with TUT rate](paper-laptop-note-tendencies-null-tut.md) — related

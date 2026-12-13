@@ -49,3 +49,4 @@ Chi square tests in the randomised evaluation (N = 180 at T1) assessed attrition
 - [Starting interaction with the Empathetic chatbot is associated with the least attrition in the six-week study](empathetic-condition-least-attrition.md) — related
 - [Online attrition during Orientation Week is twice that of onground classes' first week](orientation-week-attrition-double-online.md) — related
 - [A serious game version of a parents’ sex and relationships communication programme is acceptable to parents on both cognitive and emotional dimensions](serious-game-acceptable-parents-sr-communication.md) — related
+- [Children with higher ADHD severity scores were more likely to drop out of the serious game trial](higher-adhd-severity-predicts-dropout-serious-game-trial.md) — related

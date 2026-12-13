@@ -53,3 +53,4 @@ Systematic review and meta-analysis by Lonsdale and colleagues of interventions 
 - [A pilot with fifteen adolescents wearing heart rate monitors indicated that the intervention's warm-up and infusions produced heart rates in the vigorous zone](vpa-warm-up-infusions-pilot-heart-rate-vigorous-zone.md) — related
 - [Enriched and traditional PE lessons did not differ in exercise intensity, supporting that effects reflect PE quality rather than quantity](pe-intensity-did-not-differ-between-conditions.md) — related
 - [CLIL Physical Education lessons produce higher moderate-to-vigorous physical activity than non-CLIL lessons](clil-pe-higher-mvpa-than-non-clil.md) — a narrower finding that bears on this claim
+- [F&V lessons generated MVPA during on average 60% of lesson time, with high intensity exercise during only about 1%](fv-lessons-60-percent-mvpa.md) — related

@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 622 claims (401 for, 196 mixed, 25 against) · 405 studies (194 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 4 associational), `q1`–`q4` · 70 of 405 report an effect size · 615 claims rest on one study
+> **Evidence** · 625 claims (404 for, 196 mixed, 25 against) · 406 studies (195 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 4 associational), `q1`–`q4` · 70 of 406 report an effect size · 618 claims rest on one study
 
 ## Conditional relationship
 
@@ -620,6 +620,9 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [High fidelity and low fidelity simulation training produce statistically similar improvement in written exam and Megacode scores for undergraduate neonatal resuscitation training](../claims/hifi-vs-lofi-similar-improvement-neonatal-resuscitation.md) [~W] — attached 2026-12-13 from Nimbalkar A et al. (2015), which proposed "For new students learning technical and cognitive neonatal resuscitation skills, high fidelity simulators offer no added advantage over low fidelity mannequins, so due diligence on cost-benefit is warranted before acquisition".
 - [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](../claims/three-month-retention-similar-both-groups.md) [~W] — attached 2026-12-13 from Nimbalkar A et al. (2015), which proposed "For new students learning technical and cognitive neonatal resuscitation skills, high fidelity simulators offer no added advantage over low fidelity mannequins, so due diligence on cost-benefit is warranted before acquisition".
 - [Partial replacement of nursing-home clinical hours with simulation training yields larger knowledge gains than traditional clinical practice for first-year nursing students](../claims/simulation-partial-replacement-knowledge-gains-nursing-homes.md) [+W] — attached 2026-12-13 from Olaussen C et al. (2022), which proposed "Use simulation training as a partial replacement of clinical hours in nursing homes to improve first-year students' knowledge acquisition and meet unmet learning needs".
+- [VR-trained novices scored significantly higher than standard-guide trainees in all Global Assessment categories for a simulated tibial IMN procedure](../claims/vr-higher-global-assessment-scores-phase1.md) [+W] — attached 2026-12-13 from Blumstein Gideon et al. (2020), which proposed "Use interactive VR simulation training as an active adjunct to passive technique guides when teaching surgical procedures to novices"; tests this page's relationship.
+- [VR-trained novices completed a significantly higher percentage of procedure-specific checklist steps correctly than standard-guide trainees](../claims/vr-more-checklist-steps-correct-phase1.md) [+W] — attached 2026-12-13 from Blumstein Gideon et al. (2020), which proposed "Use interactive VR simulation training as an active adjunct to passive technique guides when teaching surgical procedures to novices"; tests this page's relationship.
+- [VR-trained novices again scored significantly higher than standard-guide trainees in phase-II evaluation two weeks after training](../claims/vr-advantage-persists-phase2.md) [+W] — attached 2026-12-13 from Blumstein Gideon et al. (2020), which proposed "Use interactive VR simulation training as an active adjunct to passive technique guides when teaching surgical procedures to novices"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

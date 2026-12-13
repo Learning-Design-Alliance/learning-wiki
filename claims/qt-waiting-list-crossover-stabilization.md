@@ -57,3 +57,4 @@ Repeated-measures GLM with post-hoc contrasts on the 38 waiting-list students ac
 - [Repeated-measures analysis yielded p < 0.001 group differences in autonomy, PMI, teacher and school climate, prosocial behaviours, and general climate, with eta-squared effects up to 0.073](tpsr-between-group-prepost-differences.md) — related
 - [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related
 - [Sitting meditation significantly improved social/behavioral problems in 7 of 9 reviewed youth studies, including absenteeism, rule infractions, externalizing and attentional problems](sitting-meditation-youth-social-behavioral-improvements.md) — related
+- [No significant group-by-time interactions on the SDQ emotional symptoms, conduct problems, or peer problems subscales](calm-space-null-behavior-subscale-interactions.md) — related

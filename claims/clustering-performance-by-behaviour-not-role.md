@@ -51,3 +51,4 @@ Exploratory affinity-propagation clustering on standardised mean Vte and median 
 - [In hidden-first participants ventilating a term manikin, visible RFM feedback significantly increased mean expired tidal volume](visible-rfm-feedback-increases-mean-vte-term-manikin.md) — related
 - [Most ventilation adjustments occurred when RFM feedback was visible, suggesting real-time feedback prompted corrective action](ventilation-adjustments-occur-under-visible-rfm-feedback.md) — related
 - [A significant difference in mean ventilation rate across configurations was observed among health professionals at the final assessment, with the high-fidelity passive group closest to the reference rate](professionals-final-bpm-difference.md) — related
+- [Real-time feedback improved tidal volume compliance and reduced mask leak in simulated neonatal ventilation](ventilation-quality-improved-real-time-feedback.md) — related

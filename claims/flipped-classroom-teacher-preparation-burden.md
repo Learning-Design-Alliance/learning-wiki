@@ -47,3 +47,4 @@ Survey of the instructor, two teaching assistants, and five observing teachers; 
 ## Related Claims
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — related
 - [The lowest-rated aspects of the flipped classroom concerned time: students most wanted more time per topic and noted long preparation and conduction time](flipped-classroom-time-related-lowest-ratings.md) — related
+- [Teachers reported a higher class-preparation workload under TBL but a more active classroom atmosphere and positive attitudes toward TBL](tbl-teacher-workload-and-attitudes.md) — related

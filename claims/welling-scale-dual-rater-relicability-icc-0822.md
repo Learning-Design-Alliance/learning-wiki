@@ -61,3 +61,4 @@ Reliability/agreement analysis reported in the statistical analysis and Table II
 - [Implementation of the three levels of inquiry was rated very good with high inter-observer reliability](three-levels-inquiry-implementation-very-good-reliability.md) — related
 - [Inter-rater agreement on the criterion-referenced sociolinguistic competence test was moderate, with a Cohen Kappa coefficient of .721](sociolinguistic-test-cohen-kappa-moderate.md) — related
 - [Blinded dual assessment of shoulder examination performance showed strong inter-rater agreement (κ = .839)](strong-inter-rater-reliability-blinded-shoulder-assessment.md) — related
+- [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](rater-agreement-and-rater-differences-rime-elements.md) — related

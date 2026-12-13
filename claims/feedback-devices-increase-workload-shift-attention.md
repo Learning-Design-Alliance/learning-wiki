@@ -51,3 +51,5 @@ Narrative synthesis citing Wagner et al. (2022), which investigated the effect o
 - [Feedback from trained humans was in some settings as effective as mechanical feedback devices for CPR quality](human-feedback-equivalent-to-mechanical-devices.md) — related
 - [Simulation-based mock code training was associated with increased pediatric resuscitation survival rates, from 33% to 50% within one year](mock-code-training-pediatric-survival-increase.md) — related
 - [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related
+- [Experience did not change the quality benefit of feedback but predicted workload and device dwell time](expertise-moderates-workload-and-attention-not-benefit.md) — related
+- [The feedback-related workload increase did not reduce actual resuscitation quality](workload-increase-did-not-reduce-resuscitation-quality.md) — related

@@ -60,3 +60,4 @@ Meta-analysis of two RCTs (Dovis 2015; Medina 2021) found "CBTT Backward (MD = 1
 - [A 12-week coordinative ability training program improves adolescent visuospatial working memory more than general wellness training (Corsi span, large effect)](coordinative-training-improves-corsi-span-adolescents.md) — related
 - [Cognitive training did not produce measurable working memory gains beyond the control condition for either digit span or picture span](cognitive-training-no-working-memory-gains-gifted.md) — related
 - [Exergames signiﬁcantly improved visuospatial skills](exergames-improve-visuospatial-skills.md) — related
+- [A significant group effect on the visual spatial working memory Span Board task favored CWMT over the active PAC control condition, with the effect confined to the Forward condition](cwmt-group-effect-span-board-forward-condition.md) — related

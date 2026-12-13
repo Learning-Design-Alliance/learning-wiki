@@ -47,3 +47,4 @@ Item-level comparison across the two HFS courses in the same 43 practitioners. T
 ## Related Claims
 - [In a cohort of 43 practitioners, three Flow State Scale subscales — merging of action and awareness, unambiguous feedback, and loss of self-consciousness — had significantly higher self-reported scores at the second than the first high-fidelity simulation course in one uncontrolled pre-post study](hfs-improves-fss-subscales-delivery-room.md) — related
 - [Seven of 36 individual self-rated Flow State Scale item scores were significantly higher at the end of M2 than M1 in one uncontrolled pre-post study of practitioners, chiefly items concerning performance awareness and reduced self-consciousness](seven-fss-items-improved-m1-m2.md) — related
+- [No significant difference between AR-based and web-based groups in perceived balance between ability level and challenge](no-difference-challenge-skill-balance-ar-web.md) — related

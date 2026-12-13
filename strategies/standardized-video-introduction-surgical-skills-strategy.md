@@ -44,6 +44,7 @@ Before any hands-on practice, all participants in both arms receive the same vid
 
 - [Provide two consecutive half days of suturing practice plus refresher sessions to build and maintain laparoscopic suturing proficiency](two-half-days-suturing-training-with-refreshers.md)
 - [Pair trainees for real-time competency assessment and feedback during skills practice](paired-training-real-time-peer-assessment-strategy.md)
+- [Open a skills course with a standardized online learning introduction and announce the ensuing knowledge test to raise motivation](announced-mc-test-online-introduction-strategy.md)
 
 ## Examples
 -

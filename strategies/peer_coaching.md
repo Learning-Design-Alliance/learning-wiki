@@ -76,6 +76,7 @@ Peer coaching works because articulating feedback to a peer forces the coach to 
 - [Adopt peer-coaching and faculty learning community models in which instructors regularly observe and support one another](peer-coaching-faculty-learning-communities.md)
 - [Use PSOT at small institutions with one-on-one weekly content preparation sessions to improve or change LA-faculty working relationships](psot-small-institution-use-strategy.md)
 - [Use immediate online feedback, shared materials, and online discussion during clinical practice to support self-management and satisfaction](blended-coaching-immediate-feedback-strategy.md)
+- [Dyad practice protocol with alternating active and observer roles](dyad-practice-alternating-roles-protocol.md)
 
 ## Related Elements
 - [Coaching](../elements/coaching.md) — the general element; peer coaching removes the expert/novice asymmetry

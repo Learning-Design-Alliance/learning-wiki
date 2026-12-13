@@ -57,3 +57,4 @@ Meta-analysis of a single study (Egger et al., two intervention arms, n = 188 st
 - [In the prior PAAC trial, a secondary analysis showed significant improvements in reading, math and spelling for students in physically active lessons but not control students](paac-secondary-analysis-academic-gains.md) — related
 - [Integrating task-relevant physical activity into academic lessons improves achievement and health outcomes](integrated-pa-lessons-improve-achievement.md) — related
 - [The earlier PAAC trial observed significantly greater academic improvement in intervention students, motivating the powered A+PAAC trial](paac-prior-trial-positive-achievement-exploratory.md) — related
+- [Evidence is insufficient on whether curriculum-integrated PA breaks or content-free PA breaks more effectively improve academic performance in children](pa-breaks-academic-performance-evidence-gap.md) — related

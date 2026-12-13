@@ -42,6 +42,7 @@ The article recommends several support strategies for undergraduates transitioni
 - [Provide reliable Internet/Wi-Fi and sufficient devices when implementing mobile learning](provide-internet-wifi-and-devices-mobile-learning-implementation.md)
 - [Adapt e-learning training with time estimates, blended learning, and peer mentoring to support communication-strategy delivery](e-solas-future-adaptations-blended-peer-mentor.md)
 - [Lower the barriers to first use and stimulate adherence with new content, reminders, and explicit usage expectations](reduce-startup-barriers-reminders-new-content.md)
+- [Support at-home delivery of visual speed of processing training with automated weekly engagement reminders or a web-based platform](strategy-at-home-vsp-adherence-supports.md)
 
 ## Examples
 -

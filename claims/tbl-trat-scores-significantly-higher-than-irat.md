@@ -57,3 +57,4 @@ One-way between groups ANOVA with Tukey's HSD compared IRAT and TRAT scores from
 - [Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education](flipped-classroom-higher-irat-scores-dental-rct.md) — related
 - [Instructional style was positively correlated with team readiness assurance test (TRAT) scores after adjustment](instructional-style-positively-correlated-trat.md) — related
 - [Lecture group showed larger IRAT-to-TRAT score gains (98% vs 65%) while the total TRAT difference between formats was not statistically significant](trat-gains-lecture-group-98-percent.md) — related
+- [Within the TBL group, both terminal test scores were significantly higher than the individual baseline readiness test score](tbl-terminal-tests-exceed-irat-baseline.md) — related

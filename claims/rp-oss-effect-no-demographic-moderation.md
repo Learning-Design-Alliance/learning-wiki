@@ -51,3 +51,4 @@ Preregistered moderation analysis in the same CRCT multilevel models (n = 5,878 
 - [Intersecting identities compound suspension risk: 0.1% of Asian girls without special education services in elementary schools were suspended versus 27% of Black boys with disabilities in secondary schools](intersectional-suspension-risk.md) — related
 - [The RP intervention reduced the likelihood of out-of-school suspension for students with a prior suspension history](rp-reduced-oss-prior-suspension-students.md) — related
 - [The treatment effect did not differ by gender, limited English proficiency, or special education status](no-treatment-effect-moderation-gender-lep-special-education.md) — related
+- [CSRP treatment effects on job stressors and confidence were not moderated by teacher race/ethnicity, education, teaching experience, or teacher type](no-moderation-csrp-stressor-effects.md) — possibly the same claim (merge candidate)

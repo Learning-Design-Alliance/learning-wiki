@@ -48,3 +48,4 @@ The review reports, citing Halliwell et al. (2018), a randomized study of 344 UK
 - [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — related
 - [Non-cardio exercise (yoga, tai chi, walking) shows predominantly positive but questionable acute and chronic effects in children with ADHD](non-cardio-exercise-effects-questionable-adhd.md) — related
 - [A 7-month exercise intervention programme significantly increased adolescent psychosocial adjustment scores from pre-test to post-test in the experimental group](7-month-exercise-intervention-increased-psychosocial-adjustment.md) — related
+- [The yoga group showed significant increases in total, general and parental self-esteem over three months](yoga-improved-total-general-parental-self-esteem.md) — related

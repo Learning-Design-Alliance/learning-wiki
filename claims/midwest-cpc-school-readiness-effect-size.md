@@ -50,3 +50,4 @@ Quasi-experimental propensity-score matched analysis of the Midwest CPC expansio
 - [CPC families participated in far more school events than comparison families in year 1 of the Midwest expansion](cpc-parent-involvement-events-12-4-vs-2-7.md) — related
 - CPC intervention preschool sites show higher mastery across all domains at kindergarten entry compared to comparison preschool settings — related
 - [CPC preschool participation is associated with a lower rate of felony arrest by age 24 (d = .23)](cpc-preschool-lower-adult-felony-arrest.md) — related
+- [Extended Chicago Child-Parent Center participation through second or third grade is associated with higher achievement and lower remedial education than preschool and kindergarten services alone](cpc-extended-intervention-higher-achievement-lower-remediation.md) — related

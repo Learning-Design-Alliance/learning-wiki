@@ -75,3 +75,4 @@ Review synthesis of four acute-effect studies in which 20–30-min PA sessions t
 - [The hourly fatigue effect is stronger for mathematics and older children, with limited heterogeneity in break effects](hour-effect-stronger-math-older-children.md) — related
 - [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — related
 - [Exercise showed a dose-response benefit on mathematics achievement but only partial support for an exercise-vs-control benefit, and no benefit to reading](exercise-dose-response-math-achievement-partial.md) — related
+- [Evidence is insufficient on whether curriculum-integrated PA breaks or content-free PA breaks more effectively improve academic performance in children](pa-breaks-academic-performance-evidence-gap.md) — related

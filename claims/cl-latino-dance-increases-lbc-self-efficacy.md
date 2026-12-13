@@ -53,3 +53,4 @@ Paired t-tests compared pre- and post-intervention questionnaire scores of left-
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
 - [Self-esteem acted as a partial mediator between student academic self-efficacy and general self-efficacy among left-behind children](cl-self-esteem-partial-mediator-ase-gse.md) — related
 - [Higher education students' academic self-efficacy scores rose from pre-test to post-test after a collaborative intervention with a professor, in one single-group pre-post study](collaborative-teacher-intervention-raises-academic-self-efficacy.md) — related
+- [The yoga group showed significant increases in total, general and parental self-esteem over three months](yoga-improved-total-general-parental-self-esteem.md) — related

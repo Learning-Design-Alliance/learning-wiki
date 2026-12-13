@@ -51,3 +51,4 @@ Posttest analysis of covariance on the NC factor score in the randomized trial, 
 - [Tutoring efficacy does not differ for students with mathematics difficulty alone versus mathematics plus reading difficulty](no-differential-tutoring-response-by-difficulty-status.md) — related
 - [MD-only students outperform MDRD students in fact retrieval skill overall](md-only-outperform-mdrd-fact-retrieval.md) — related
 - [Both Math Flash (NC) tutoring and Pirate Math (WP) tutoring outperform no tutoring on number-combination fluency, and the two tutoring groups do not differ](nc-and-wp-tutoring-improve-nc-fluency.md) — related
+- [Remediation effects did not differ between students with mathematics difficulty alone (MD) and mathematics difficulty with reading difficulty (MDRD)](fuchs-2008-remediation-not-differential-by-difficulty-status.md) — reports the opposite

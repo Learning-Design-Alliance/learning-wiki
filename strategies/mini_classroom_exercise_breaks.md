@@ -79,6 +79,7 @@ Brief aerobic activity acutely improves subsequent attention and executive funct
 - [Integrate short daily rhythm routines into the kindergarten classroom day to improve students' rhythmic skills](daily-rhythm-routine-classroom-strategy.md)
 - [Embedding active breaks in the school day via between-class minutes, lesson-start activations, and outdoor activity routes](embed-active-breaks-school-day-strategy.md)
 - [Deploy three types of classroom active breaks: Tabata routines, engaging videos, and cognitively engaging activities](three-active-break-types-classroom-strategy.md)
+- [Teacher-delivered classroom PA breaks with teacher autonomy over content and timing](teacher-autonomy-classroom-pa-break-implementation.md)
 
 ## Examples
 - **[Take 10!®](https://www.take10.net)** — Classroom-based physical activity program with 10-minute curriculum-linked activity routines for K–5; evaluated in multiple school studies.

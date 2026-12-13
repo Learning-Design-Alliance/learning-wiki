@@ -51,3 +51,4 @@ Baseline equivalence and missingness analyses in the N=662 intention-to-treat sa
 - [App benefits on distress are as large or larger among participants with elevated baseline anxiety and depressive symptoms](hmp-benefits-elevated-baseline-symptoms.md) — related
 - [Most participants assigned to the app downloaded it, but fewer engaged, averaging about 11 days and 128 minutes of practice over four weeks](hmp-app-engagement-adherence-pattern.md) — related
 - Inverse-probability weights for attrition, non-consent, and non-response improved validity only to the extent the missing-data assumptions held — related
+- [Retention was higher among intervention families than among waiting-list control families](abc-higher-retention-intervention-group.md) — related

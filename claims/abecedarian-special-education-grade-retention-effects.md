@@ -70,3 +70,4 @@ The same passage reports Abecedarian grade retention rates of 34% (treatment) an
 - [Early childhood education attendance is associated with statistically significant reductions in special education placement and grade retention](ece-reduces-special-education-retention.md) — a broader claim this one bears on
 - [The Abecedarian early childhood program was associated with significantly more years of education completed by age 30 (d = .62)](abecedarian-more-education-years-age-30.md) — related
 - [Perry Preschool's IQ impact faded from .75 sd to an insignificant .08 sd by age 8, while the Abecedarian Project's IQ impacts persisted well beyond age 8](perry-iq-fadeout-abecedarian-persistence.md) — related
+- [Abecedarian children receiving both preschool and school-age intervention surpassed preschool-only peers by one-third of a standard deviation at age 8, with the advantage fading by age 21](abecedarian-extended-intervention-dosage-effect.md) — related

@@ -54,3 +54,4 @@ Three-item IOP measure (video viewings, slide use, note-taking) assessed before 
 - [TCLEBL shifted extracurricular time toward pre-class preparation, with significantly less post-class review and writing time and no difference in total time](tclebl-time-reallocation-no-total-difference.md) — related
 - [Flipped classroom shifts study time toward pre-class preparation and away from post-class review, with no difference in total studying time](fc-study-time-reallocation-total-equal.md) — related
 - [Gamified flipped classroom did not significantly improve nursing students' skills performance compared with conventional flipped classroom](gamified-fc-no-skills-performance-gain.md) — related
+- [TBL students spent significantly more time learning and used more diverse learning methods than lecture-based students](tbl-increases-learning-time-and-method-diversity.md) — related

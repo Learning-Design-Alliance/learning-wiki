@@ -66,3 +66,4 @@ Correlational analysis within the same algebra study, relating Leppink et al.'s 
 - [Question interest correlated negatively with difficulty for students but positively for teachers](pharmacotrophy-interest-difficulty-divergence.md) — related
 - [Germane load showed a degree of negative correlation with total score and CA2, suggesting assessment policies may not reward deep reflection](germane-load-negative-correlation-ca2.md) — reports the opposite
 - [Interest, probability of success, and prior knowledge each correlated positively with knowledge scores or knowledge change](motivation-prior-knowledge-knowledge-correlations.md) — related
+- [Statistics-interest subscale scores correlated negatively with TUT rate and positively with posttest scores](statistics-interest-subscale-tut-posttest-correlations.md) — related

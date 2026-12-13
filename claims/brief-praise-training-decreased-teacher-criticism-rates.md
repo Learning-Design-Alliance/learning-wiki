@@ -69,3 +69,4 @@ The same ANOVA showed the significant post-test decrease extended to criticism f
 - [The brief praise training significantly increased experimental-group teachers' reported use of behavioural classroom management praxis](praise-training-increased-behavioural-praxis-use.md) — related
 - [Experimental-group teachers reported high social validity for the brief praise training programme](high-social-validity-brief-praise-training.md) — related
 - [The brief praise training did not significantly change teachers' job satisfaction scores](praise-training-no-job-satisfaction-change.md) — related
+- [An autonomy-supportive training programme increased PE teachers' use of praise compared with control teachers](pe-autonomy-training-increased-praise.md) — related

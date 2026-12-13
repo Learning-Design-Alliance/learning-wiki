@@ -61,3 +61,4 @@ A paired samples t-test compared the four-item composite behavior score (number 
 - [Perceived importance of patient empowerment showed a positive but statistically non-significant trend after e-learning](elpas-patient-empowerment-nonsignificant-trend.md) — related
 - [Self-reported pre/post feedback on a Docker training event showed a perceived improvement in knowledge, but the measure only probes self-reported learning](docker-training-self-reported-knowledge-gain.md) — related
 - [The VOC learning benefit is retained at 12 months, with the original intervention group scoring on average 1.6 more questions correctly than controls](voc-12-month-retention-benefit.md) — related
+- [The VP group showed a greater increase than the control group in ability to correctly diagnose the sub-diagnostic distress case, a difference that approached significance (P = .054)](vp-greater-subdiagnostic-distress-diagnosis-gain.md) — related

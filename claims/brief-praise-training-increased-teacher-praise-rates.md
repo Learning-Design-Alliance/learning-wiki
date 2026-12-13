@@ -72,3 +72,4 @@ The same mixed repeated-measures ANOVA found a significant interaction for socia
 - [The brief praise training did not significantly change teachers' job satisfaction scores](praise-training-no-job-satisfaction-change.md) — related
 - [Teachers' praxis scores were negatively correlated with their average disapproval rate per minute](praxis-score-negatively-correlated-disapproval.md) — related
 - [Feasibility study found that teachers' self-rated self-efficacy rose from pre-test to post-test after WHS, in one uncontrolled pre-post study](whs-feasibility-self-efficacy-increase.md) — related
+- [An autonomy-supportive training programme increased PE teachers' use of praise compared with control teachers](pe-autonomy-training-increased-praise.md) — related

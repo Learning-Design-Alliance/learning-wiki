@@ -54,3 +54,4 @@ The review reports, citing Dunston et al., that VR training platforms with equip
 - [Training and evaluation results on a Japanese otoscopy teaching model are comparable with results attained using real patients](otoscopy-model-comparable-real-patients.md) — related
 - [VR-integrated training outperformed full VR training for difficult welding positions in a reviewed comparison](vr-integrated-beats-full-vr-difficult-positions.md) — related
 - [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related
+- [Virtual Library Task scores correlate highly with real-world library task performance and differentiate TBI patients from controls where the WCST does not](vlt-real-world-correlation-and-tbi-differentiation.md) — related

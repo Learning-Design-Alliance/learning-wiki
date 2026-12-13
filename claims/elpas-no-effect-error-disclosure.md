@@ -48,3 +48,5 @@ Repeated-measures analysis of the GAPSQ error reporting confidence subscale in t
 - [At baseline, control-group students felt slightly better prepared for safe patient actions than intervention-group students (d = 0.46)](baseline-preparedness-difference-control-higher.md) — related
 - [E-learning produced a small immediate effect on situation-monitoring attitudes that was not sustained at one-year follow-up](elpas-situation-monitoring-effect-not-sustained.md) — related
 - [Physiotherapists' self-reported confidence in supporting patient behaviour change rose from pre-training to post-training and remained higher at 6-month follow-up in one uncontrolled pre-post study](mecc-hcs-increased-physiotherapist-confidence.md) — related
+- [Attitudes towards patient safety improved on several GAPSQ dimensions after the e-learning course](elpas-attitude-dimension-gains.md) — related
+- [Error reporting confidence and the perceived importance of patient safety in the curriculum did not change significantly after the course](gapsq-subscales-unchanged-elpas.md) — related

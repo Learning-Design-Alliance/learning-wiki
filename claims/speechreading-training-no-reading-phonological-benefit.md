@@ -64,3 +64,4 @@ Intention-to-treat ANCOVAs across the language and literacy battery in the RCT r
 - [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related
 - [Dyslexia arises principally from a weakness in phonological skills and can be ameliorated by systematic phonic teaching combined with phonological awareness training](dyslexia-phonological-deficit-phonic-intervention.md) — related
 - [After 9 weeks, the intervention produced small-to-moderate effects on letter knowledge, phoneme awareness and taught vocabulary, but no effect on most language and literacy measures](rali-nine-week-small-effects-foundational-skills.md) — related
+- [Neither programme produced statistically significant gains in early literacy (letter-sound knowledge and word reading)](neli-no-early-literacy-gains.md) — related

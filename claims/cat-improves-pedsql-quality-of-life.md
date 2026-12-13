@@ -72,3 +72,4 @@ ANCOVA on PedsQL emotional, social, and school functioning scores in the RCT. Ad
 - [Cognitive activity training significantly improved reading speed in refugee children while controls showed no change](cat-improves-reading-speed.md) — related
 - [Children using RMT long-term report greater improvement in quality of life, with no group differences on parent- or teacher-rated outcomes](rmt-improves-child-rated-quality-of-life.md) — related
 - [The SBEP intervention group scored significantly higher than controls on total health-related quality of life and most Kid-KINDL sub-dimensions, but not on the friends sub-dimension](sbep-higher-hrql-subdimensions.md) — related
+- [No significant time, group or interaction effects were found for any of the five quality of life dimensions rated by parents or the child](no-quality-of-life-effects-either-training.md) — reports the opposite

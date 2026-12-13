@@ -13,7 +13,7 @@ generated:
 # Operations and Place Value
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 120 claims (87 show a difference, 20 mixed, 13 no difference) · 78 studies (40 causal, 19 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 18 of 78 report an effect size · 116 claims rest on one study
+> **Evidence** · 122 claims (89 show a difference, 20 mixed, 13 no difference) · 79 studies (41 causal, 19 associational, 6 design, 4 quant-synthesis, 4 review, 4 theoretical, 1 qualitative), `q1`–`q4` · 18 of 79 report an effect size · 118 claims rest on one study
 
 ## Description
 This page brings together two factors from the Learner Variability Navigator. Operations covers addition, subtraction, multiplication and division: at first learners treat an operation as an instruction about which calculation to do, and LVN stresses that they also need a conceptual understanding of what each operation means, which lets them estimate an approximate answer as well as calculate an exact one quickly and accurately. Place value is understanding that in the base-ten system the same digit stands for different values (ones, tens, hundreds) depending on its position, which children work out as they explore the size of numbers and how numbers relate.
@@ -167,6 +167,8 @@ Operations are assessed with standardised numerical operations subtests that ask
 - [Money contexts and iterative lesson ordering each reduced digit alignment errors when adding and subtracting decimals](../claims/money-context-and-iterative-ordering-reduce-alignment-errors.md) [+M] — measured as an outcome of the instruction studied
 - [Gaps in performing arithmetic operations with decimal numbers were particularly evident in written division, where the quotient-comparison task reached only M = 0.42](../claims/written-division-decimals-gap.md) [+M] — measured as an outcome of the instruction studied
 - [Targeted instruction matched to the child's learning level improves place value and fractions relative to control, though targeted and non-targeted instruction do not differ significantly](../claims/targeted-instruction-place-value-fractions-gains.md) [~M] — measured as an outcome of the instruction studied
+- [Fact retrieval tutoring produced higher posttest fact retrieval skill than the procedural/estimation, combined, and word-identification tutoring conditions](../claims/fuchs-2008-fact-retrieval-tutoring-fact-retrieval-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Procedural/estimation tutoring, whether alone or combined with fact retrieval tutoring, enhanced computational estimation skill at posttest](../claims/fuchs-2008-procedural-estimation-tutoring-estimation-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Numerical Operations Subtest of the Wechsler Individual Achievement Test (WIAT-III)** (Wechsler, 2009): Standardized test of procedural knowledge of Operations: writing numbers, counting and solving arithmetic problems, up to fractions and negative integers.

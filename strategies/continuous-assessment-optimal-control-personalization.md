@@ -47,7 +47,8 @@ The article's forward-looking recommendation is that once continuous assessment 
 - [Simulation studies show standard IEV factor analysis yields well-fitting solutions bearing no resemblance to participants' idiosyncratic personal factor models](../claims/iev-factor-analysis-insensitive-to-heterogeneity-simulations.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use micro-randomized trials to compare implementations of behavior-change techniques and to elucidate the temporal dynamics of theoretical constructs](mrt-compare-implementations-theory-dynamics.md)
 
 ## Examples
 -

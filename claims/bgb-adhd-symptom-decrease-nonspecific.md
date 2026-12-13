@@ -51,3 +51,6 @@ Repeated measures MANOVA on parent and teacher DBDRS Inattention and Hyperactivi
 - [Internalizing symptoms decreased in all three intervention arms whereas externalizing symptoms decreased only in the full-package arm](internalizing-decreased-all-arms-externalizing-group-c-only.md) — related
 - [Parent-rated behavior differences favoring the intervention were significant unadjusted but only the Cognitive Problems/Inattention scale remained significant after adjustment](cprs-inattention-favors-intervention-adjusted.md) — related
 - [CWMT Active shows no benefit over a well-controlled CWMT Placebo on parent- or teacher-rated ADHD symptoms](cwmt-no-benefit-adhd-symptoms.md) — related
+- [Parent and teacher ratings of attention problems improved over time in both groups, with no significant group or interaction effects](behavior-problem-ratings-time-effects-no-group-effect.md) — related
+- [Teacher ratings on the Direct Learning Condition scale showed no significant time, group or interaction effects, and the CWMT-group decrease on the indirect scale did not differ from PAC](no-treatment-effects-direct-learning-conditions.md) — related
+- [OST was superior to the performance-based intervention PATHKO only on parent-rated organizational functioning, with the treatments largely comparable on other outcomes](ost-pathko-differ-only-parent-coss.md) — related

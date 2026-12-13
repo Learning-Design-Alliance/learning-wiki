@@ -61,3 +61,4 @@ Attendance outcome from the same matched-comparison evaluation of Kauffman stude
 - [Prior randomized studies of Future Forward/SPARK met WWC standards Without Reservations and found positive impacts on literacy and attendance](future-forward-prior-rct-evidence.md) — related
 - [Days lost to suspension at the Kauffman School are small on average relative to instructional time added by its extended school day and year](kauffman-suspension-days-small-versus-extended-time.md) — related
 - [Kauffman students were less likely to be suspended than other similar students in Kansas City](kauffman-students-less-likely-suspended.md) — related
+- [Incentivized students were less likely to attend zero PASS sessions and more likely to attend 8+ sessions, with attendance of 1–4 or 5–7 sessions unaffected](pass-incentive-attendance-bunching-thresholds.md) — related

@@ -49,6 +49,7 @@ The authors recommend extending the tested case study approach beyond the pilot 
 - [Evaluate whole-school CPD with implementation measures tied to specific programme components](measure-implementation-components-whole-school-cpd.md)
 - [Pilot multi-component interventions before trial and choose outcome tests that capture the targeted skill](pilot-multicomponent-interventions-and-align-outcome-test.md)
 - [Prioritise implementation research, monitoring, and identification of essential components when adopting whole school interventions](whole-school-implementation-research-strategy.md)
+- [Assisted delivery rollout with staged researcher support to improve intervention adherence](acti-break-assisted-delivery-rollout.md)
 
 ## Examples
 -

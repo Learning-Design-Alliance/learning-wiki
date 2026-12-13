@@ -68,3 +68,4 @@ Response-latency analysis of correct verifications from the same 150-participant
 - [Cognitive conflict varies linearly with accuracy: latency lags are largest in domains where inconsistent statements are verified most accurately](speed-varies-linearly-with-accuracy.md) — related
 - [Scientists with a Ph.D. in physics respond more slowly to incongruent statements than to matched congruent statements, with a response-time increase in physics twice as large as in biology](phd-physicists-slower-incongruent-statements.md) — related
 - [The latency lag for inconsistent statements does not differ between true and false statements, holding regardless of response type](lag-same-true-false-statements.md) — related
+- [Verification was slower and less accurate for higher-level subject terms in Experiment 1 (category-size effect)](exp1-level-category-size-effect.md) — related

@@ -72,3 +72,4 @@ The review attributes this long-term finding to a second reanalysis of the same 
 - [Having a teacher highly effective for Black students shows no detrimental effect on non-Black students' test scores](no-detrimental-effect-non-black-students.md) — related
 - [Students of color show fewer absences and less exclusionary discipline when taught by race-matched teachers](race-matched-teacher-discipline-absence-benefits.md) — related
 - [Race-specific value-added scores predict teachers' subsequent effects: Black students taught by a teacher with high prior effectiveness for Black students show gains of about one standard deviation when the teacher moves schools or grades](race-specific-value-add-predicts-subsequent-effects.md) — related
+- [Small classes in the early elementary grades raise test scores, with estimated STAR effects of about .15 standard deviations four years after program completion](early-grades-small-classes-higher-test-scores.md) — related

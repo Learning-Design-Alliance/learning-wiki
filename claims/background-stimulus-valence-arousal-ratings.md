@@ -67,3 +67,4 @@ Repeated-measures ANOVA of arousal ratings in the main experiment found "no sign
 - [Learning with out-of-tune fast background music produces stronger alpha event-related synchronization 1600-2000 ms after word presentation](outtune-fast-music-stronger-ers.md) — related
 - [Film ratings differed by group: college music educators and nonmusic students gave the lowest ratings while music students and high-school instructors gave the highest over-all ratings](music-film-ratings-group-differences.md) — related
 - [Background music varying in tempo and consonance has no influence on verbal learning performance](no-background-music-effect-verbal-learning.md) — related
+- [The type of content influences its reproduction: melodies return persistently while forms and colors return with noticeable loss of clearness.](content-type-shapes-reproduction-melodies-forms-colors.md) — related

@@ -52,3 +52,4 @@ Synthesis of the 34 experimental studies' causal and parallel analyses of motor 
 - [Motor skill interventions show medium-to-large effects versus no treatment or academic instruction and small effects versus aerobic PA, with one comparison favoring traditional PE](motor-skill-interventions-effects-by-comparator.md) — related
 - [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — related
 - [Intervention responsiveness is not moderated by baseline motor coordination, executive function, creative thinking, or sex](no-baseline-moderators-motor-creativity.md) — reports the opposite
+- [Enriched, cognitively demanding physical activity is expected to yield greater improvements in cognitive processes and motor competence than standardized and repetitive exercises (MOVI-da10! rationale)](enriched-pa-breaks-greater-cognitive-motor-gains-rationale.md) — related

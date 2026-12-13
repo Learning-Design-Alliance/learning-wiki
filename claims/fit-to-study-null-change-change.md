@@ -49,3 +49,4 @@ Change-change linear models with cluster-robust standard errors in the cluster R
 - [Cardiorespiratory fitness (VO2max) is the physical fitness measure most strongly correlated with cognitive functioning in adolescents](vo2max-best-correlated-cognition.md) — related
 - [A one-academic-year HIIT-style vigorous physical activity intervention delivered during school PE did not significantly improve cardiorespiratory fitness in young adolescents](fit-to-study-null-crf.md) — related
 - [The HIIT-style VPA intervention did not significantly improve internalising or externalising symptoms or self-esteem in young adolescents](fit-to-study-null-mental-health.md) — related
+- [The 1-year intervention improved cardiorespiratory fitness, with a significant linear group × time interaction for VO2 max](vo2-max-significant-linear-group-time-interaction.md) — related

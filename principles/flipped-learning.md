@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 260 claims (165 for, 89 mixed, 6 against) · 169 studies (109 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 48 of 169 report an effect size · 248 claims rest on one study
+> **Evidence** · 263 claims (167 for, 90 mixed, 6 against) · 170 studies (110 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 48 of 170 report an effect size · 251 claims rest on one study
 
 ## Conditional relationship
 
@@ -301,6 +301,9 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Flipped classroom teaching improves nursing students' self-directed learning](../claims/fc-improves-self-directed-learning.md) [+W] — attached 2026-12-13 from Liu Y-Q et al. (2018), which proposed "The flipped classroom is effective for developing self-directed learning in nursing education"; tests this page's relationship.
 - [Flipped classroom shows a significant positive effect on higher education students' learning outcomes (g = 0.45; 0.37 after trim-and-fill adjustment)](../claims/flipped-classroom-positive-effect-second-order-meta-analysis.md) [+M] — attached 2026-12-13 from Hew et al. (2021), which proposed "Educators should consider adopting the flipped classroom because it increases learning performance compared with conventional non-flipped teaching, while weighing the start-up effort against reusable resources"; tests this page's relationship.
 - [Medical students taught by the flipped classroom model scored higher on clinical-vignette HOCS post-tests than students taught by traditional lecture](../claims/flipped-classroom-higher-hocs-posttest-scores.md) [+W] — attached 2026-12-13 from Paralikar S et al. (2022), which proposed "Flipped classroom session structure: pre-class videos and questions, in-class facilitated group discussion with roles, post-class feedback"; tests this page's relationship.
+- [Flipped classroom teaching of respiratory pathophysiology raised December exam scores relative to a historic lecture-taught cohort, while traditionally taught blood pathophysiology scores did not change](../claims/fc-pathophysiology-exam-gain.md) [+W] — attached 2026-12-13 from J. Ignacio Herrero (2019), which proposed "Flipped classroom session structure for large-group pathophysiology: pre-class videos plus a four-part active in-class session"; tests this page's relationship.
+- [The flipped classroom benefit in respiratory pathophysiology was significant only for students scoring below the median in general pathology](../claims/fc-benefit-below-median-students.md) [+W] — attached 2026-12-13 from J. Ignacio Herrero (2019), which proposed "Target flipped classroom implementation at students in the mid-low performance range, who appear to benefit more"; tests this page's relationship.
+- [After the flipped classroom, 20-year-old students but not older students improved significantly in respiratory pathophysiology, with the maximum gain in male below-median 20-year-olds](../claims/fc-age-academic-delay-moderation.md) [~W] — attached 2026-12-13 from J. Ignacio Herrero (2019), which proposed "Target flipped classroom implementation at students in the mid-low performance range, who appear to benefit more"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

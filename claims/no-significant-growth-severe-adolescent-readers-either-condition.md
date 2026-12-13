@@ -67,3 +67,4 @@ Authors' interpretation of the repeated measures ANOVA of pre/post standard scor
 - [Control-group struggling readers made small to no gains in reading skills over a school year despite most receiving alternative literacy interventions](control-group-minimal-reading-gains.md) — related
 - [At-risk readers who received the intervention narrowed the fluency gap with typically reading peers only marginally](tier2-intervention-fluency-gap-narrowed-typical-readers.md) — related
 - [All treatment groups improved classical Chinese reading comprehension similarly; neither SRL instruction nor added eLearning produced larger reading gains than teacher-centered instruction](reading-comprehension-gains-similar-across-groups.md) — related
+- [Children with the most severe language difficulties responded to the intervention to the same degree as children with less severe difficulties](equal-response-across-severity-neli.md) — related

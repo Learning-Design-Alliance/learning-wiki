@@ -116,3 +116,5 @@ Summary of adherence, dosage, and satisfaction data across the three Developing 
 - [Teachers implemented SEE Learning with high completion and fidelity and minimal preparation time](see-learning-high-implementation-fidelity-feasibility.md) — related
 - [Fidelity observations found movement assessment and individual feedback in fewer than half of lessons, while class engagement increased over the intervention](mogba-fidelity-observation-adherence.md) — a narrower finding that bears on this claim
 - [After initial implementation support ended, reported changes in program implementation were mixed: 19 studies reported lower levels, 17 an increase, and 3 no change](post-support-implementation-changes-mixed.md) — related
+- [Teachers implemented CalmSpace with high fidelity, delivering the core gong practice three times daily and about two optional activities per day](calm-space-high-implementation-fidelity.md) — related
+- [Audiotaped fidelity checks showed near-complete implementation of essential lesson points at the distal Houston site](fuchs-2008-high-fidelity-distal-site.md) — related

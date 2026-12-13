@@ -49,6 +49,7 @@ The article recommends that interventions to improve trainee doctors' prescribin
 
 - [Behaviour change workshops for clinicians built on an implementation of change model, the Theoretical Domains Framework, and selected behaviour change techniques](bci-workshop-design-tdf-behaviour-change-techniques.md)
 - [Four-step TDF process for diagnosing and remediating curriculum implementation barriers](four-step-tdf-barrier-diagnosis-process.md)
+- [Use micro-randomized trials to compare implementations of behavior-change techniques and to elucidate the temporal dynamics of theoretical constructs](mrt-compare-implementations-theory-dynamics.md)
 
 ## Examples
 -

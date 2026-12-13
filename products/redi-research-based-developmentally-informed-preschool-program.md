@@ -19,7 +19,7 @@ sources:
 # REDI (Research-Based, Developmentally Informed) preschool program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (3 causal), `q3` · 3 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 A preschool intervention developed by researchers that combines the Preschool PATHS social-emotional learning curriculum with interactive literacy activities, phonological-awareness training, and teacher training and mentoring for disadvantaged children.
@@ -30,6 +30,7 @@ A preschool intervention developed by researchers that combines the Preschool PA
 - **Pairing social-emotional learning with interactive storybook reading and phonological awareness activities in preschool**: REDI's instructional design combines an SEL curriculum with structured early-literacy activities: "an interactive storybook reading and retelling approach, along with phonological awareness training and alphabet center activities." The pattern pairs self-regulation and emotional-control teaching with language and print activities in the same preschool day. (REDI (Research Based (2024))
 - **Head Start REDI: a multi-component preschool SEL enrichment program**: REDI enriched Head Start classrooms with an evidence-based SEL curriculum (Preschool PATHS) providing weekly lessons in emotional understanding, social skills, self-control, and problem-solving; a coordinated interactive reading program using two books per week to extend PATHS themes and strengthen oral language; sound games and alphabet centers for phonemic awareness and print knowledge. Teachers received "4 days of workshop training and weekly mentoring visits", and parents received weekly PATHS handouts and three DVDs. Teachers delivered most planned lessons (M = 86%). (Bierman Karen L. et al. (2025))
 - **Head Start REDI program: enriched curriculum components plus professional development support**: REDI is a multi-component Head Start intervention integrating evidence-based curriculum components (interactive reading with targeted vocabulary, Sound Games for phonological awareness, alphabet centers, and the 33-lesson Preschool PATHS curriculum) with teaching strategies and sustained professional development. The article describes it as including "explicit curriculum-based lessons, center-based extension activities, and 'teaching strategies' designed to be used throughout the day to generalize key intervention concepts." It was delivered within existing Creative Curriculum and High/Scope programs using crosswalk tables. Trainers rated implementation quality between "adequate" and "strong" (e.g., overall REDI program M = 4.55). (Domitrovich et al. (2009))
+- **Head Start REDI: integrated language-emergent literacy and social-emotional preschool curriculum with teacher professional development**: Head Start REDI was a one-year preschool intervention combining "four evidence-based components targeting language-emergent literacy skills and social-emotional functioning" — dialogic reading, sound games, an alphabet center, and the Preschool PATHS curriculum — with extensive professional development. Teachers reported completing 84-88% of scheduled activities across components, and blind observers documented moderate to large intervention-control differences in teacher language use and classroom management practices. (Nix et al. (2016))
 
 ### Claims
 - REDI effects largely fade by end of kindergarten, with significant positive effects only on TOWRE Phonetic Decoding Efficiency [-W] — (also cited [~M])
@@ -37,6 +38,7 @@ A preschool intervention developed by researchers that combines the Preschool PA
 - [The REDI intervention improves positive emotional climate in Head Start classrooms.](../claims/redi-improves-positive-emotional-climate.md) [+M]
 - [The REDI intervention improves classroom management, especially proactive-preventive strategies.](../claims/redi-improves-classroom-management.md) [+M]
 - [The REDI intervention increases Head Start teachers' child-directed talk, decontextualized utterances, and richness-sensitivity of language.](../claims/redi-increases-teacher-talk-quality.md) [+M]
+- [Head Start REDI increased the likelihood that children followed optimal social-emotional developmental trajectories through third grade across six domains](../claims/redi-optimal-social-emotional-trajectories-six-domains.md) [+M]
 
 ## Related Products and Programmes
 
@@ -49,6 +51,7 @@ A preschool intervention developed by researchers that combines the Preschool PA
 - REDI (Research Based, Developmentally Informed). (2024). Program description page, Evidence Rating: promising. http://www.pathseducation.com/
 - Bierman Karen L., Heinrichs Brenda S., Welsh Janet A., Jones Damon E., Crowley D. Max. (2025). How a Preschool Intervention Affected High School Outcomes: Longitudinal Pathways in a Randomized‐Controlled Trial. Child Development. https://doi.org/10.1111/cdev.14235
 - Domitrovich, C. E., Gest, S. D., Gill, S., Bierman, K. L., Welsh, J., & Jones, D. (2009). Fostering High-Quality Teaching with an Enriched Curriculum and Professional Development Support: The Head Start REDI Program. American Educational Research Journal. https://doi.org/10.3102/0002831208328089
+- Nix, R. L., Bierman, K. L., Heinrichs, B. S., Gest, S. D., Welsh, J. A., & Domitrovich, C. E. (2016). The Randomized-Controlled Trial of Head Start REDI: Sustained Effects on Developmental Trajectories of Social-Emotional Functioning. Journal of Consulting and Clinical Psychology, 84(4), 310-322. https://doi.org/10.1037/a0039937
 
 # REDI preschool program combining social-emotional learning with early literacy activities
 

@@ -71,3 +71,4 @@ The review's discussion reports that studies of websites and online modules had 
 - [Digital education on clinical practice guidelines improves healthcare professionals' knowledge more than no intervention (pooled SMD 0.85)](digital-education-guidelines-knowledge-vs-no-intervention.md) — related
 - [In the few trials comparing them, virtual patients showed no significant knowledge differences versus other digital education, and skills differences in only one of three studies](vp-vs-other-digital-no-difference.md) — related
 - [Spaced online education shows no statistically significant knowledge advantage over no intervention](spaced-online-education-no-significant-knowledge-gain-versus-no-intervention.md) — related
+- [A gamified website experience increased usage of the ONESELF intervention among rheumatoid arthritis patients](gamification-increased-website-use-ra-rct.md) — related

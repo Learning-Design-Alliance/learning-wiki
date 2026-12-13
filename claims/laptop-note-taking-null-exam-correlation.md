@@ -50,3 +50,4 @@ Observational correlation of tracked note-taking duration with exam average; the
 - [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than longhand note-takers in one set of experiments, but a direct replication found no consistent difference in test performance](laptop-notes-verbatim-shallower.md) — related
 - [Viewing lecture slides during class is positively correlated with exam scores, predicting 6.0% of variance beyond standardized test scores](slide-viewing-positive-exam-correlation.md) — related
 - [Laptop versus longhand note-taking effects are mixed: typing benefited memory in some studies but longhand benefited conceptual questions in others](laptop-longhand-divergent-effects.md) — related
+- [Self-reported tendencies to take class notes on paper or on a laptop did not correlate significantly with TUT rate](paper-laptop-note-tendencies-null-tut.md) — related

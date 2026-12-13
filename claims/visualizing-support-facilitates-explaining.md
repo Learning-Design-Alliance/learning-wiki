@@ -111,3 +111,4 @@ Narrative review attributing this to Fiorella and Kuhlmann (2020): college stude
 - [Diagram condition did not affect scores on inference questions in Experiment 1](no-diagram-effect-inference-questions-exp1.md) — related
 - [Simplified diagrams best supported factual learning: simplified-diagram learners outperformed detailed-diagram and text-only learners on general knowledge and memory](simplified-diagrams-best-factual-learning.md) — a narrower finding that bears on this claim
 - [Textbook-style molecular-level diagrams failed to enhance equilibrium learning beyond text-only instruction](textbook-molecular-diagrams-failed-to-enhance-equilibrium-learning.md) — related
+- [The AR-based application improved posttest scores on visualization questions but not on theoretical questions relative to the web-based application](ar-improves-visualization-not-theoretical-scores.md) — related

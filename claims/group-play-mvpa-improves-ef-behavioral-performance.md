@@ -46,3 +46,4 @@ Pilot cluster RCT with 62 preschoolers in two classes; 3 (test points) × 2 (con
 - [The group-play MVPA intervention produced faster decreases in reaction time on EF tasks than usual activity](group-play-mvpa-improves-ef-reaction-time.md) — related
 - [Aerobic exercise improves executive functioning, most notably inhibitory control, in typically developing children, though evidence is tentative and one week-long study found no main effect](aerobic-exercise-improves-executive-function-children.md) — a broader claim this one bears on
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — related
+- [Increased functional connectivity was associated with greater improvement in executive function](increased-functional-connectivity-associated-executive-function-improvement.md) — related

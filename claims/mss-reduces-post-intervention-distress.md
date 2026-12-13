@@ -1,0 +1,51 @@
+---
+type: claim
+title: The mindfulness course reduced distress immediately after the course compared with support as usual
+description: The mindfulness course reduced distress immediately after the course compared with support as usual
+id: mss-reduces-post-intervention-distress
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-13
+evidence_strength: moderate
+newest_evidence: 2018
+sources:
+  - id: galante-julieta-2018
+    resource: "https://doi.org/10.1016/s2468-2667(17)30231-1"
+    title: "Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B. (2018). A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial. The Lancet Public Health. https://doi.org/10.1016/s2468-2667(17)30231-1)30231-1"
+    author: Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 3
+---
+
+# The mindfulness course reduced distress immediately after the course compared with support as usual
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r3` · `q3`
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Distress measured immediately after the MSS course was reduced compared with support as usual. [→ Galante Julieta 2018](#galante-julieta-2018)
+
+## Evidence
+
+### Galante Julieta 2018
+
+Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B. (2018). A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial. The Lancet Public Health. https://doi.org/10.1016/s2468-2667(17)30231-1)30231-1
+
+`q3 · i?` · `causal · r3`
+
+Prespecified secondary outcome (CORE–OM post-intervention) in the same randomised trial, analysed by regression modelling of imputed datasets: the article reports mindfulness training "reduced distress immediately after the course compared with support as usual".
+
+> "In analysis of secondary outcomes, mindfulness training reduced distress immediately after the course compared with support as usual (table 3)."
+
+## Discussion
+
+
+## Related Claims
+- [MSS participants reported fewer problems affecting study and university experience, with no difference in how often they would consider leaving their course](mss-fewer-problems-affecting-study-experience.md) — related
+- [MSS improved wellbeing after the course and during the examination period compared with support as usual](mss-improves-wellbeing-wemwbs.md) — related
+- [MSS participants were a third less likely to be in the clinical range of distress during the examination period, with a number needed to treat of about six](mss-reduces-clinical-range-distress-nnt-six.md) — related
+- [An 8 week mindfulness course for university students (MSS) reduced psychological distress during the examination period compared with support as usual, with a moderate effect size](mss-reduces-exam-period-distress.md) — related

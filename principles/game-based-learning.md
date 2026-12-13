@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 151 claims (93 for, 55 mixed, 3 against) · 117 studies (62 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 36 of 117 report an effect size · 143 claims rest on one study
+> **Evidence** · 153 claims (94 for, 56 mixed, 3 against) · 118 studies (63 causal, 19 quant-synthesis, 19 review, 9 design, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 36 of 118 report an effect size · 145 claims rest on one study
 
 ## Conditional relationship
 
@@ -214,6 +214,8 @@ Claims read against this model that do not change it. Each says what it is and w
 - [In-game productive responses to negativity predicted misconception resolution in the GBL group alone, with no relationship in the SIM group and none at one-year follow-up](../claims/cl-pn-quality-predicts-change-gbl.md) [~W] — attached 2026-12-11 from Gauthier (2024), which proposed "Implement productive negativity within simulations through game design elements that create negativity states and delay advancement".
 - [Playing Blue Yeti significantly improved immediate improper-integral test scores among first-year computer science students, with Cohen’s d = 0.78](../claims/blue-yeti-short-term-effectiveness-improper-integrals.md) [+W] — attached 2026-12-12 from Szilágyi et al. (2025), which proposed "Staff game-based learning sessions with a more knowledgeable other (MKO) player who verifies pairs and answers questions"; tests this page's relationship.
 - [Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)](../claims/chess-teaching-improves-math-scores.md) [+W] — attached 2026-12-12 from Yuhan Ye (2025), which proposed "Integrate chess into early childhood education as a supplement to traditional methods, with teacher training, parental involvement, and individualized programs"; tests this page's relationship.
+- [Children with ADHD who played Plan-It Commander showed significantly greater improvements in parent-rated time management skills than the crossover control group after 10 weeks](../claims/plan-it-commander-greater-parent-rated-time-management-gains.md) [+W] — attached 2026-12-13 from Bul Kim CM et al. (2016), which proposed "Teach daily-life behavioral strategies through a narrative serious game rather than repeated executive function drills".
+- [Between-group effects of Plan-It Commander on total social skills and teacher-reported planning/organizing skills were nonsignificant](../claims/plan-it-commander-null-total-social-skills-planning-between-groups.md) [~W] — attached 2026-12-13 from Bul Kim CM et al. (2016), which proposed "Teach daily-life behavioral strategies through a narrative serious game rather than repeated executive function drills".
 
 ## Objective and learner-valued goal
 

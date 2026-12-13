@@ -48,3 +48,4 @@ One-month phase of the randomized simulation study; Table 1 reports total compre
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — a broader claim this one bears on
 - [Hand placement for compressions was performed more correctly in the BLS group at six months, while compression depth and rate showed no significant group differences](web-education-no-compression-quality-advantage.md) — related
+- [Real-time feedback improved total CC score and CC rate compliance in simulated pediatric resuscitation](cc-quality-improved-real-time-feedback.md) — related

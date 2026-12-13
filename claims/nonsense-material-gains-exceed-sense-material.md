@@ -51,3 +51,4 @@ Three-observer practice study comparing material classes. The results section re
 - Delayed-recall errors greatly exceeded immediate-recall errors, more so under the orderly procedure (4.33 times) than the random procedure (2.6 times) — related
 - In immediate recall, an orderly (fixed spatial-temporal) procedure for spelling word groups produced fewer errors than a random procedure, by 9.4% — related
 - [Practice effects in visual reproduction are specific: they transfer to new conditions only in proportion to identical ability-conditioning factors.](practice-effects-specific-to-conditions.md) — related
+- [Vocabularies, discourses, and poems of any length cannot be learned by a single repetition, even with maximal concentration by a highly able individual.](lengthy-content-single-repetition-insufficient.md) — related

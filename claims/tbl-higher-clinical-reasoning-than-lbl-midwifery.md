@@ -94,3 +94,5 @@ Cluster RCT in Indonesian midwifery students (TBL = 62; LBL = 53) reported in th
 - [TBL's positive effect on students' perception of the methodology disappeared one month later in the Sakamoto trial](tbl-perception-benefit-fades-one-month.md) — related
 - [Team-based learning is associated with higher student attainment and practice development, especially amongst lower achieving nursing and midwifery students](tbl-higher-student-attainment-and-practice-development.md) — related
 - [The literature on team-based learning in nursing and midwifery higher education is limited and inconclusive, with no significant negative student experiences identified](tbl-literature-limited-and-inconclusive-no-negative-experiences.md) — related
+- [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — related
+- [Team-based learning produced significantly higher test scores than lecture-based learning on a test taken one week after class (ITT2)](tbl-itt2-retention-advantage-over-lbl.md) — related

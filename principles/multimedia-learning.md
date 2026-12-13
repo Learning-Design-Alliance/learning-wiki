@@ -27,7 +27,7 @@ sources:
 # Multimedia Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 139 claims (64 for, 71 mixed, 4 against) · 110 studies (65 causal, 17 review, 15 quant-synthesis, 5 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 26 of 110 report an effect size · 129 claims rest on one study
+> **Evidence** · 142 claims (67 for, 71 mixed, 4 against) · 111 studies (66 causal, 17 review, 15 quant-synthesis, 5 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 26 of 111 report an effect size · 132 claims rest on one study
 
 ## Conditional relationship
 
@@ -162,6 +162,9 @@ Claims linked to this page later go here until they are read against the model. 
 - [Local culture-based storybook instruction produced a statistically significant effect on sixth graders' reading competence compared with text-based story instruction](../claims/storybook-significant-effect-reading-competence.md) [+M] — attached 2026-12-02 from Ratminingsih et al. (2020), which proposed "Teachers should regularly use stories, particularly local culture-based storybooks with pictures, for improving young learners' reading competence"; tests this page's relationship.
 - [Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching](../claims/multimodal-receptive-vocabulary-gains-thai-primary.md) [~M] — attached 2026-12-11 from Bansong et al. (2023), which proposed "Include multimodal resources and activities in textbooks, online platforms, and teaching materials to support vocabulary acquisition"; tests this page's relationship.
 - [Adding diagram application explanations to practice showed no additive learning benefits over diagram interaction alone](../claims/diagram-application-explanations-no-additive-benefit.md) [~W] — attached 2026-12-12 from Butcher et al. (2004), which proposed "Integrate student interaction with relevant visual information into problem-solving practice, at critical moments during solution, to support deep learning"; tests this page's relationship.
+- [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in topographical understanding by 16% (p<0.0001).](../claims/3d-animation-topographical-understanding-gain.md) [+W] — attached 2026-12-13 from A Prinz et al. (2005), which proposed "Accompany surgical videos with 3D animated sequences of the same operations, keeping narration identical, to improve students' understanding."; tests this page's relationship.
+- [Medical students taught with 3D animations plus surgical videos outperformed video-only peers in theoretical understanding by 7% (p<0.003).](../claims/3d-animation-theoretical-understanding-gain.md) [+W] — attached 2026-12-13 from A Prinz et al. (2005), which proposed "Accompany surgical videos with 3D animated sequences of the same operations, keeping narration identical, to improve students' understanding."; tests this page's relationship.
+- [Women in the 3D animation group gained most, by 19% over the video-only control group (p<0.0001).](../claims/3d-animation-largest-gain-among-women.md) [+W] — attached 2026-12-13 from A Prinz et al. (2005), which proposed "Accompany surgical videos with 3D animated sequences of the same operations, keeping narration identical, to improve students' understanding."; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

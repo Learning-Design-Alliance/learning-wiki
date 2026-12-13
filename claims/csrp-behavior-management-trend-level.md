@@ -48,3 +48,4 @@ Intent-to-treat HLM analysis of the CLASS behavior management scale in the clust
 - [CSRP intervention improved teacher sensitivity (d = 0.53), significant only once covariates were included](csrp-improved-teacher-sensitivity.md) — related
 - [CSRP intervention significantly reduced negative classroom climate (teacher harshness or sarcasm), d = 0.64](csrp-reduced-negative-climate-head-start.md) — related
 - [CSRP intervention significantly improved Head Start classrooms' positive emotional climate, with an effect size of d = 0.89](csrp-improved-positive-climate-head-start.md) — related
+- [The CSRP intervention decreased teachers' confidence in behavior management (d = -.51)](csrp-decreased-confidence-behavior-management.md) — related

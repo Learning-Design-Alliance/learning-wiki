@@ -61,3 +61,4 @@ Subgroup analyses extended the main OLS model with treatment-by-characteristic i
 - [The treatment effect did not differ by gender, limited English proficiency, or special education status](no-treatment-effect-moderation-gender-lep-special-education.md) — related
 - [None of the moderator subgroup comparisons (sample, intervention, outcome characteristics) reached statistical significance](awe-moderator-comparisons-non-significant.md) — related
 - [The MOOC treatment showed positive and significant effects across student subgroups defined by ethnicity, gender, economic disadvantage, ELL status, special education status, and grade](mooc-effects-across-student-subgroups.md) — related
+- [CSRP treatment effects on job stressors and confidence were not moderated by teacher race/ethnicity, education, teaching experience, or teacher type](no-moderation-csrp-stressor-effects.md) — possibly the same claim (merge candidate)

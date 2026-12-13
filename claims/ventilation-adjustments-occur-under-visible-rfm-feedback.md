@@ -53,3 +53,4 @@ Video-recorded adjustment analysis across both manikins in the crossover simulat
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [Real-time feedback training does not improve ventilation quality; both groups fail the 500–600 mL tidal volume target](real-time-feedback-no-ventilation-improvement.md) — related
 - [The proportion of successful attempts on key PBLS actions rose significantly from pre-test to post-test after training, in one uncontrolled pre-post study](simulation-pbls-increases-successful-attempts.md) — related
+- [Real-time feedback improved tidal volume compliance and reduced mask leak in simulated neonatal ventilation](ventilation-quality-improved-real-time-feedback.md) — related

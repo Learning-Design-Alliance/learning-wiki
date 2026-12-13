@@ -72,3 +72,4 @@ Meta-analysis of 28 studies comparing TBL and LBL final examination scores in me
 - [A supplementary team-based learning class improved fourth- and fifth-year medical students' key-feature problem examination performance in neurology](supplementary-tbl-improves-key-feature-examination-neurology.md) — a narrower finding that bears on this claim
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related
 - [Post-class quiz scores were significantly higher in the DDBOO group than in the LBL group](ddboo-higher-post-quiz-scores.md) — related
+- [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — reports the opposite

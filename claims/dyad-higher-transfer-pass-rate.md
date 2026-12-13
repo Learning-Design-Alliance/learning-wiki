@@ -49,3 +49,4 @@ Chi-squared comparison of pass rates on the next-day clinical transfer test in t
 - [Group size (one to four trainees) did not significantly affect transfer test performance on OSAUS or GRS scores after simulation-based ultrasound training](group-size-no-effect-skills-transfer.md) — reports the opposite
 - [Simulation-based ultrasound training improves OSAUS performance from pre- to post-test in both groups, with no interaction with training type](simulation-training-pre-post-gain-no-interaction.md) — related
 - [A far greater proportion of simulation-trained residents passed a pre-established OSAUS pass/fail level than clinically trained controls](simulation-tvs-training-pass-fail-proportion.md) — related
+- [Dyad practice yields higher patient-encounter performance test scores than single practice 2 weeks after training](dyad-training-higher-patient-encounter-performance.md) — related

@@ -52,3 +52,4 @@ Longitudinal analysis of matched pre/post E-CLASS responses across three require
 - [Students who self-selected into the optional lab course scored higher on the overall physics 2 final exam than students who did not](lab-takers-higher-overall-exam-self-selection.md) — related
 - [Preliminary comparison suggests longitudinal E-CLASS trends are similar for physics majors and non-physics majors](longitudinal-trends-similar-across-majors.md) — related
 - [Presentation quality stays roughly constant with a slight decline across each semester, and correlates weakly negatively with number of peer evaluations completed](presentation-quality-declines-across-semester.md) — related
+- [Students who self-select into laboratory experiments showed no difference in risk or social preferences from the original course population (reported by the article, citing Cleave et al. 2013)](self-selection-no-preference-difference.md) — related

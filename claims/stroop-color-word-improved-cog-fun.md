@@ -50,3 +50,4 @@ In the same A-B-A single-subject study, Stroop color-word scores were graphed pe
 - [Parent-reported homework problems decreased after Cog-Fun intervention, with continued improvement at follow-up for two participants](hpc-homework-problems-decreased-cog-fun.md) — related
 - [Stroop Effect shows no statistically significant correlation with university students' grade averages](stroop-effect-grade-average-null-correlation.md) — related
 - [Stroop reaction time decreased in both groups across all three phases, with no difference between standing desk and control classes](stroop-reaction-time-time-effect-no-group-difference.md) — related
+- [Three months of yoga or physical exercise improved Stroop word, color and color-word scores in both groups, with altered interference scores in the physical exercise group](stroop-improvement-both-groups-interference-physical-exercise.md) — related

@@ -55,3 +55,4 @@ A synthesis statement in the commentary's assessment question on how we learn, d
 - [Students reported an overall increased awareness of their cognitive and emotional processes after the contemplative practices](contemplative-practices-awareness-cognitive-emotional-processes.md) — a narrower finding that bears on this claim
 - [Many students described a naturally emergent sense of curiosity in response to their observations during the contemplative practices](contemplative-practices-emergent-curiosity-observations.md) — related
 - [Students described a sudden awakening of the senses and heightened somatic, sensory, and environmental awareness during the contemplative practices](sensory-meditation-heightened-embodiment-sensory-awareness.md) — related
+- [Students engaged with and reported benefits from the daily classroom meditation practice](student-journal-acceptability-mindfulness-module.md) — related

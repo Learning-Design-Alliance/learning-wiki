@@ -51,3 +51,4 @@ GLM repeated-measures on faculty SEGUE ratings of first interviews with standard
 - [External empathy ratings do not differ significantly between students who trained with an incognito simulated patient and those who trained with a real patient](care-incognito-vs-real-patient-no-difference.md) — related
 - [Self-assessed empathy (JSPE and IRI subscales) does not differ significantly between students trained with a simulated, incognito, or real patient](no-self-assessed-empathy-difference-sp-ip-rp.md) — related
 - [Standardized patients rate student venipuncture communication skills lower than real patients do](sp-patients-rate-communication-differently.md) — related
+- [Women reported higher empathy than men across all three measurements in Study 2](women-report-higher-empathy-than-men-study2.md) — related

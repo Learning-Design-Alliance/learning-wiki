@@ -49,3 +49,4 @@ Mann–Whitney U-test comparison of efficiency (final-attempt simulator score di
 - [In initial dyad-versus-individual simulation training, individuals show larger increases in anxiety and stress than dyads](dyad-training-lower-stress-anxiety-increase.md) — related
 - [Most medical students prefer individual over dyad simulation training despite higher stress](students-prefer-individual-simulation-training.md) — related
 - [Cognitive load is similar for dyad and individual trainees in a complex non-procedural simulation scenario](dyad-cognitive-load-similar-complex-task.md) — related
+- [Dyad practice yields higher patient-encounter performance test scores than single practice 2 weeks after training](dyad-training-higher-patient-encounter-performance.md) — related

@@ -148478,5 +148478,261 @@
  "media-design\tinstructor-present video\tinstructor-absent video": {
   "label": "instructor-present video vs instructor-absent video",
   "treatment_is_a": true
+ },
+ "active-learning\tFlipped classroom in respiratory pathophysiology in 2018\tTraditional didactic lecture in 2017": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tPASS attendance\tless or no PASS attendance": {
+  "label": "PASS attendance vs less or no PASS attendance",
+  "treatment_is_a": true
+ },
+ "active-learning\tPASS attendance\tlower or no PASS attendance": {
+  "label": "PASS attendance vs less or no PASS attendance",
+  "treatment_is_a": true
+ },
+ "active-learning\tTBL teaching followed by terminal testing\tindividual baseline readiness test before teaching": {
+  "label": "Team-based learning vs individual baseline testing",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\tusual master class/traditional lecture": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom for respiratory pathophysiology\tdidactic lectures": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom for respiratory pathophysiology\ttraditional didactic lecture": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom for respiratory pathophysiology\ttraditional didactic lecture in the previous year": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom for respiratory pathophysiology\ttraditional didactic teaching": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom in respiratory pathophysiology\ttraditional lecture in the previous year": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom in respiratory pathophysiology for female students\ttraditional lecture in the previous year for female students": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom in respiratory pathophysiology for male students\ttraditional lecture in the previous year for male students": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped-classroom cohort in respiratory pathophysiology\tprior-year cohort taught with traditional lectures": {
+  "label": "Flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive case-based internet CME\ttext-based clinical updates": {
+  "label": "Interactive case-based learning vs text-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive play-based child sessions plus family workshops\twaiting-list control": {
+  "label": "Play-based sessions with family workshops vs waiting-list control",
+  "treatment_is_a": true
+ },
+ "active-learning\tpaired training\tindividual training": {
+  "label": "Paired training vs individual training",
+  "treatment_is_a": true
+ },
+ "active-learning\tphysical activity integrated into math teaching\ttraditional physically inactive classroom teaching": {
+  "label": "Physically active integrated teaching vs sedentary traditional teaching",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy-supportive teacher training\tcontrol condition": {
+  "label": "autonomy-supportive teacher training vs control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy-supportive teacher training and individualized guidance\tcontrol teachers without the training": {
+  "label": "autonomy-supportive teacher training vs control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy-supportive training\tcontrol teachers": {
+  "label": "autonomy-supportive teacher training vs control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tautonomy-supportive training and individualized guidance\tcontrol teachers without the training": {
+  "label": "autonomy-supportive teacher training vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tOrganizational Skills Training (OST)\tbaseline": {
+  "label": "Organizational skills training vs no training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tOrganizational Skills Training (OST)\twait-list control": {
+  "label": "Organizational skills training vs no training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tOrganizational Skills Training (OST)\twait-list control (WL)": {
+  "label": "Organizational skills training vs no training",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback device visible\tfeedback device hidden": {
+  "label": "visible feedback device vs hidden feedback device",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tflow-sensor real-time feedback\tno feedback": {
+  "label": "feedback present vs absent",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treal-time feedback device\tno-feedback condition": {
+  "label": "feedback present vs absent",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treal-time ventilation feedback device\tno-feedback condition": {
+  "label": "feedback present vs absent",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tvisible real-time feedback\tno visible feedback": {
+  "label": "feedback present vs absent",
+  "treatment_is_a": true
+ },
+ "gamification\tPlan-It Commander during the first 10 weeks\ttreatment-as-usual-only follow-up period": {
+  "label": "Plan-It Commander vs treatment as usual",
+  "treatment_is_a": true
+ },
+ "gamification\tPlan-It Commander plus treatment as usual\ttreatment as usual": {
+  "label": "Plan-It Commander plus treatment as usual vs treatment as usual",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified website experience\twebsite without gaming": {
+  "label": "Gamified website vs non-gamified website",
+  "treatment_is_a": true
+ },
+ "gamification\tgaming without social support features\tbaseline": {
+  "label": "Gaming without social support vs baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tinformational sections plus gaming experience\tinformational sections only": {
+  "label": "Gamified website vs informational-only website",
+  "treatment_is_a": true
+ },
+ "gamification\tsocial support features plus gaming\tbaseline": {
+  "label": "Gaming with social support vs baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tsocial support features plus gaming\tcontrol with no website access": {
+  "label": "Gaming with social support vs no website access",
+  "treatment_is_a": true
+ },
+ "gamification\tsocial support sections plus gaming\tcontrol with no website access": {
+  "label": "Gaming with social support vs no website access",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2021 blended learning group\t2019 face-to-face cohort": {
+  "label": "Blended learning vs face-to-face learning",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2021 blended learning group\t2021 e-learning group": {
+  "label": "Blended learning vs e-learning",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2021 blended online plus onsite formative practice\t2019 face-to-face onsite learning": {
+  "label": "Blended online-plus-onsite learning vs face-to-face learning",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2021–2022 academic year\t2020–2021 academic year": {
+  "label": "Later academic year vs earlier academic year",
+  "treatment_is_a": true
+ },
+ "learner-difference\t25–36 months\t1–12 months": {
+  "label": "Older age group vs younger age group",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2nd graders\t4th graders": {
+  "label": "4th graders vs 2nd graders",
+  "treatment_is_a": false
+ },
+ "learner-difference\t2–5, 6–10, and 11–20 years of special-education experience\t0–1 years of special-education experience": {
+  "label": "More special-education experience vs less special-education experience",
+  "treatment_is_a": true
+ },
+ "learner-difference\t3-year-olds in the DCCS pass group\t3-year-olds in the perseverate group": {
+  "label": "DCCS pass group vs perseverate group",
+  "treatment_is_a": true
+ },
+ "learner-difference\t30 first-university participants\t28 second-university participants": {
+  "label": "First-university participants vs second-university participants",
+  "treatment_is_a": true
+ },
+ "learner-difference\t3D animations plus surgical videos\tsurgical videos only": {
+  "label": "3D animations plus surgical videos vs surgical videos only",
+  "treatment_is_a": true
+ },
+ "learner-difference\t4-year-old children\t3-year-old children": {
+  "label": "4-year-olds vs 3-year-olds",
+  "treatment_is_a": true
+ },
+ "learner-difference\t40 fourth-grade students with LD\tnormative group of typical fourth-grade students": {
+  "label": "Learners with LD vs typically developing learners",
+  "treatment_is_a": true
+ },
+ "learner-difference\t4–5-year-old book version\t3–4-year-old book version": {
+  "label": "4–5-year-old book version vs 3–4-year-old book version",
+  "treatment_is_a": true
+ },
+ "learner-difference\t6-week high-intensity training in met66 carriers\tactive control in met66 carriers": {
+  "label": "High-intensity training vs active control",
+  "treatment_is_a": true
+ },
+ "learner-difference\t6th-year pharmacy students\t5th-year pharmacy students": {
+  "label": "6th-year pharmacy students vs 5th-year pharmacy students",
+  "treatment_is_a": true
+ },
+ "learner-difference\t6–10 years of special-education experience\t0–1 years of special-education experience": {
+  "label": "More special-education experience vs less special-education experience",
+  "treatment_is_a": true
+ },
+ "learner-difference\t7th-semester students\t3rd- and 5th-semester students": {
+  "label": "7th-semester students vs 3rd- and 5th-semester students",
+  "treatment_is_a": true
+ },
+ "learner-difference\tA1+ migrant-background student\tA2+ migrant-background student": {
+  "label": "A2+ proficiency vs A1+ proficiency",
+  "treatment_is_a": false
+ },
+ "learner-difference\tA2+ level students\tB1 level students": {
+  "label": "B1 proficiency vs A2+ proficiency",
+  "treatment_is_a": false
+ },
+ "learner-difference\tA2+ students\tpeers at other proficiency levels": {
+  "label": "A2+ proficiency vs other proficiency levels",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD group\tASD group": {
+  "label": "ADHD vs ASD",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD group\ttypically developing group": {
+  "label": "ADHD vs typically developing learners",
+  "treatment_is_a": true
+ },
+ "learner-difference\tADHD participants without psychiatric comorbidities\ttypically developing comparisons": {
+  "label": "ADHD without psychiatric comorbidities vs typically developing learners",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-assisted audio-learning\tcontrol condition": {
+  "label": "AI-assisted audio learning vs control",
+  "treatment_is_a": true
+ },
+ "learner-difference\tAI-assisted writing for lower achievers\tAI-assisted writing for higher achievers": {
+  "label": "Lower achievers vs higher achievers",
+  "treatment_is_a": true
+ },
+ "media-design\tVirtual Classroom with distractors\tVirtual Classroom without distractors": {
+  "label": "Virtual Classroom with distractors vs without distractors",
+  "treatment_is_a": true
+ },
+ "media-design\treconciliation radio soap opera\thealth radio soap opera": {
+  "label": "Reconciliation radio soap opera vs health radio soap opera",
+  "treatment_is_a": true
  }
 }

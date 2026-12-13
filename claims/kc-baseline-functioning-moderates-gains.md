@@ -54,3 +54,4 @@ ANOVA moderator analyses using change in social competence total score as outcom
 - [Kindness Curriculum children earned higher end-of-year grades in Approaches to Learning, Health and Physical Development, and Social and Emotional Development, but not in Cognition or Language](kc-higher-grades-three-domains.md) — related
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
 - [Control-group children became more selfish over time on a sharing task while the Kindness Curriculum group did not](kc-sharing-task-control-more-selfish.md) — related
+- [UOT produced greater flexibility gains than SS on the Challenge Task and BRIEF Shift ratings](uot-flexibility-greater-gains.md) — related

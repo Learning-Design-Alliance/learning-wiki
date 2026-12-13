@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 241 claims (157 show a difference, 44 mixed, 40 no difference) · 169 studies (81 causal, 32 associational, 27 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 53 of 169 report an effect size · 236 claims rest on one study
+> **Evidence** · 249 claims (159 show a difference, 47 mixed, 43 no difference) · 173 studies (85 causal, 32 associational, 27 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 54 of 173 report an effect size · 244 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -321,6 +321,14 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [The caregiver-implemented intervention produced no improvement in broad-based expressive language (adjusted mean difference 0.37, P = .88)](../claims/caregiver-emt-no-broad-expressive-language-effect.md) [-M] — measured as an outcome of the instruction studied
 - [The intervention improved observational expressive vocabulary (number of different word roots, adjusted mean difference 11.4, effect size 0.38) but not parent-report or norm-referenced expressive vocabulary](../claims/caregiver-emt-observational-expressive-vocabulary-gain.md) [~W] — measured as an outcome of the instruction studied
 - [The intervention improved receptive vocabulary (PPVT-4 adjusted mean difference 5.3, effect size 0.35)](../claims/caregiver-emt-improves-receptive-vocabulary-ppvt.md) [+W] — measured as an outcome of the instruction studied
+- [Both a 20-week and a 30-week TA-delivered oral language intervention produced significantly greater oral language gains than an untreated waiting control, maintained at delayed follow-up](../claims/neli-improves-oral-language-vs-control.md) [+M] — measured as an outcome of the instruction studied
+- [Both intervention groups improved over time on all outcomes, with the IS group showing significant growth on every outcome and the Non-IS group only on expressive language](../claims/greater-growth-during-intervention-period-is-group.md) [~M] — measured as an outcome of the instruction studied
+- [ESDM produced larger 2-year receptive and expressive language gains than community intervention (18.9 vs 10.2 and 12.1 vs 4.0 points)](../claims/esdm-language-gains-2-year.md) [+M] — measured as an outcome of the instruction studied
+- [FPI benefited children's expressive language only when baseline expressive language was below 11.3 months, with a medium to large conditional treatment effect](../claims/fpi-benefits-children-below-12-month-language.md) [~M] — an instructional effect differs with it
+- [FPI did not produce a significant main effect on children's expressive language gains from baseline to 12-month follow up](../claims/fpi-no-main-effect-expressive-language.md) [-M] — measured as an outcome of the instruction studied
+- [No overall between-group differences in expressive language or nonverbal cognition, despite moderate effect sizes favoring the IS group](../claims/no-group-difference-expressive-language-nonverbal-cognition.md) [~M] — measured as an outcome of the instruction studied
+- [Short-term gains in maternal synchronization did not significantly predict long-term expressive language gains, and no moderation of this link was found](../claims/no-mediation-synchronization-to-language-gains.md) [-M] — measured as an outcome of the instruction studied
+- [The 30-week programme starting in nursery did not produce significantly larger oral language gains than the 20-week programme starting in Reception](../claims/no-difference-30-vs-20-week-neli.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

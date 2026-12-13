@@ -46,6 +46,7 @@ The article recommends testing new instructional approaches against another acti
 
 - [Compare discovery-based activities to a lecture on identical content to isolate the benefit of direct manipulation](compare-daa-to-lecture-same-content.md)
 - [Convert the same activities into teacher-and-student solved questions for the traditional comparison condition](convert-activities-to-solved-questions-strategy.md)
+- [Use an active control condition matched for novelty, enjoyment, and experiential character when testing school-based interventions](matched-novel-experiential-active-control.md)
 
 ## Examples
 -

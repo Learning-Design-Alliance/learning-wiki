@@ -130,3 +130,4 @@ In five experiments, adults read a short passage and then took tests of affectiv
 - [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
 - [Expressively oriented literary programs improved ToM, emotion understanding, and self-reported insight in children and adolescents](expressive-literary-programs-improve-tom-empathy.md) — related
 - [Lifetime exposure to narrative fiction correlates with ToM and empathy, but correlational designs preclude causal conclusions](fiction-exposure-correlates-tom-empathy.md) — related
+- [Fiction-transportation interaction on one-week empathy replicated in Study 2 with a different story, controlling for reading emotions](saramago-fiction-transportation-empathy-replication.md) — related

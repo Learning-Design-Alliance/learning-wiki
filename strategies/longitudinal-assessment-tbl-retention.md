@@ -47,6 +47,7 @@ The article recommends that future studies assess knowledge retention and clinic
 - [Incorporate institution-level benchmarking, collaboration process measures, and delayed or performance-based assessments in future CBLC evaluations](cblc-future-evaluation-strategy.md)
 - [Evaluate simulation training with pre- and post-simulation objective tests and delayed retention assessment](pre-post-osats-retention-evaluation-strategy.md)
 - [Choose study strategies based on long-term learning, not performance while studying](choose-strategies-based-on-long-term-learning.md)
+- [Assess outcomes of fictional narrative experiences with a temporal design measuring delayed rather than only immediate effects](temporal-design-fiction-narrative-outcomes.md)
 
 ## Examples
 -

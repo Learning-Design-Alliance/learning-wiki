@@ -53,3 +53,4 @@ The review reports a randomized controlled trial of grief support training in De
 - [There is weak evidence to support one resilience intervention over another for physicians who have completed training](weak-evidence-resilience-interventions-physicians.md) — related
 - [The single behavior-change study found physicians prescribed fewer proton pump inhibitors after a podcast, but the change was not statistically significant compared to written synopses](podcast-behavior-change-not-significant-vs-synopses.md) — related
 - [Undergraduate and postgraduate training of physicians, pharmacists, and nurses is insufficient to prepare them to use psychotropics safely and effectively](training-insufficient-safe-psychotropic-use.md) — related
+- [Pre-post diagnostic ability was equivalent between groups for the acute stress disorder and bereavement cases, and neither group improved significantly on the PTSD case](vp-sp-equivalent-diagnostic-ability-live-cases.md) — related

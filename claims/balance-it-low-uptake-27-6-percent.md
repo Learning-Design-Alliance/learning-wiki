@@ -66,3 +66,4 @@ Dropout analysis via logistic regression and chi-square/t tests in the cluster r
 ## Related Claims
 - [Longitudinal subject attrition produces systematic baseline differences among continuing, dropout, and non-participating students](longitudinal-attrition-systematic-baseline-differences.md) — related
 - [Ethnic minority (non-Western) applicants, but not Dutch majority applicants, prefer should-do over would-do instructions](non-western-applicants-prefer-should-do-instructions.md) — related
+- [Children with higher ADHD severity scores were more likely to drop out of the serious game trial](higher-adhd-severity-predicts-dropout-serious-game-trial.md) — related

@@ -68,3 +68,4 @@ Poisson hurdle model of symbolic play types in the randomized trial. No group di
 - [Time 1 initiating joint attention and initiating behavior requests did not moderate HMTW treatment effects on child communication gains](ija-ibr-did-not-moderate-hmtw-effects.md) — related
 - [A brief multi-component communication intervention immediately improves initiated joint attention in preverbal preschoolers with autism](multicomponent-intervention-improves-joint-attention-post.md) — related
 - [The joint attention advantage of the intervention group does not maintain at 4-month follow-up](joint-attention-effect-not-maintained-follow-up.md) — related
+- [Caregiver-mediated intervention improves responsiveness to joint attention but not initiations of joint attention or symbolic play diversity](it-greater-rja-not-initiations.md) — related

@@ -50,3 +50,4 @@ Mixed effects regression of the randomized trial found a significant effect of t
 - [CWMT Active shows no significant benefit over CWMT Placebo on complex working memory (storage plus processing/manipulation) in children with ADHD](cwmt-no-benefit-complex-working-memory.md) — related
 - [CWMT Active shows no benefit over a well-controlled CWMT Placebo on parent- or teacher-rated ADHD symptoms](cwmt-no-benefit-adhd-symptoms.md) — related
 - [Active training time remained significantly lower in CWMT Placebo than CWMT Active despite titration efforts, limiting full equivalence of treatment components](cwmt-placebo-training-time-inequivalence.md) — related
+- [Academic performance measures showed no significant treatment effects, and the only time effect was a decrease over time on the math division subtest](no-academic-performance-effects-cwmt-pac.md) — related

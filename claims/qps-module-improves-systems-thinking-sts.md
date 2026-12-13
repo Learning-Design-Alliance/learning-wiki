@@ -48,3 +48,5 @@ Paired analysis of the validated 20-item Systems Thinking Scale (0–80 range) a
 - [Knowledge gains from the QPS module are larger for interns without prior patient safety training, while systems thinking and efficacy gains are comparable across groups](qps-gains-larger-without-prior-training.md) — related
 - [A structured Quality and Patient Safety module significantly improves medical interns' knowledge test scores across graduating cohorts](qps-module-improves-intern-knowledge-scores.md) — related
 - [The QPS module significantly improves interns' self-assessed knowledge efficacy, with the largest gain in hospital error reporting knowledge](qps-module-improves-knowledge-efficacy.md) — related
+- [Medical students' systems thinking scores rose modestly from pre-test to post-test after the e-learning course, in one single-group pre-post study](elpas-systems-thinking-gain.md) — related
+- [Post-course systems thinking correlated moderately with patient safety knowledge and satisfaction with the e-learning modules](systems-thinking-correlates-elpas-outcomes.md) — related

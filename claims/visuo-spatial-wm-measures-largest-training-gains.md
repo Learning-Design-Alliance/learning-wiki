@@ -57,3 +57,5 @@ Within-treatment-group Cohen's d comparisons across T1, T2 and T3 (no control-gr
 - [ASTM significantly improves digit span performance in preschool children with SLI while controls show no such increase](astm-improves-digit-span-sli.md) — related
 - [8 weeks of street-dance training significantly promotes working memory in preschool children on the backward digit span task](street-dance-training-promotes-working-memory.md) — related
 - [In older adults, the multimodal intervention group improved working memory significantly more than the cognitive training and waiting control groups during the first intervention phase](mmi-working-memory-better-than-ct-and-wcg.md) — related
+- [A significant group effect on the visual spatial working memory Span Board task favored CWMT over the active PAC control condition, with the effect confined to the Forward condition](cwmt-group-effect-span-board-forward-condition.md) — related
+- [Both training groups showed significant effects of time on verbal working memory, visual spatial working memory, planning and inhibition measures at post-treatment and follow-up](time-effects-neurocognitive-both-training-groups.md) — related

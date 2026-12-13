@@ -70,3 +70,4 @@ Same between-condition analysis for the subjective measures: flow via ANOVA and 
 - [Task difficulty strongly determined task performance: boredom conditions scored highest and overload conditions lowest in both ICL studies](difficulty-determines-task-performance-boredom-highest.md) — related
 - [Difficulty adjustment method shows no statistically testable influence on practice behavior; only a descriptive trend links Self-det to the board-clearers cluster](difficulty-method-practice-behavior-no-testable-link.md) — related
 - [Satisfaction in learning and self-confidence in learning did not differ significantly between the three simulation groups (p > 0.05)](no-group-difference-in-satisfaction-and-self-confidence.md) — related
+- [No significant difference between AR-based and web-based groups in perceived balance between ability level and challenge](no-difference-challenge-skill-balance-ar-web.md) — related

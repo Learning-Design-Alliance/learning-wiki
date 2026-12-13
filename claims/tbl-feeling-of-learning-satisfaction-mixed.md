@@ -76,3 +76,4 @@ Umbrella review synthesis: three reviews (13%) reported on student preferences f
 - [Students report positive accountability, preference for TBL over lectures, and satisfaction on the TBL-SAI after the course](tbl-sai-positive-student-assessment.md) — possibly the same claim (merge candidate)
 - [Student preference for TBL over traditional lectures improved significantly after the intervention but remained one of the lowest-rated survey items](tbl-preference-improved-but-still-low.md) — related
 - [Most Extensive-section students report positive attitudes toward the active-learning pedagogies and judge the preparation workload worthwhile](extensive-section-positive-pedagogy-attitudes.md) — related
+- [Teachers reported a higher class-preparation workload under TBL but a more active classroom atmosphere and positive attitudes toward TBL](tbl-teacher-workload-and-attitudes.md) — a narrower finding that bears on this claim

@@ -47,3 +47,4 @@ Mixed ANOVA on Social Skills (EG n = 28, CG n = 34) found no significant time ef
 - [Neither time nor the condition-by-time interaction significantly affected goal attainment over the five-week intervention](no-time-or-interaction-effect-goal-attainment.md) — related
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](no-academic-performance-improvement.md) — related
 - [Total modified SABS scores did not change significantly after the e-learning, despite significant changes on individual items](elearning-total-sabs-no-significant-change.md) — related
+- [Social skills improved equivalently under UOT and SS, with no group difference on SRS or CT social measures](equivalent-social-gains-uot-ss.md) — related

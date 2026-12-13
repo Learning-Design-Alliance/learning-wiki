@@ -71,3 +71,4 @@ Second teacher-report outcome from the same trial: treatment children showed "si
 - [CSRP intervention services significantly reduced preschool teachers' feelings of stress on the job](csrp-reduced-teacher-job-stress.md) — related
 - [End-of-preschool evaluations of CSRP reported reduced behavioral problems (ds = 0.53–0.89) and boosted EF, reading, language, and math skills (ds = 0.20–0.63)](csrp-end-of-preschool-initial-impacts.md) — related
 - [CSRP showed no long-run effects on adolescent internalizing or externalizing behavioral problems](csrp-no-long-term-behavior-effects.md) — related
+- [Among children who attended high-performing schools, the CSRP intervention reduced teacher-rated internalizing and externalizing behavior problems in kindergarten](csrp-behavior-problem-reductions-high-performing-schools.md) — related

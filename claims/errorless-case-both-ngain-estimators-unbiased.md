@@ -46,3 +46,4 @@ Analytical derivations in Section III (central limit theorem, delta method, towe
 
 ## Related Claims
 - [Measurement errors in pretest and posttest scores induce a spurious negative pretest-ngain correlation even when prior knowledge and learning rate are independent](measurement-errors-induce-spurious-pretest-ngain-correlation.md) — related
+- [ANCOVA provides an essentially unbiased estimate of treatment effect for shift effects, and a mean-baseline-patient estimate for ratio effects](ancova-treatment-effect-estimate-unbiased.md) — related
