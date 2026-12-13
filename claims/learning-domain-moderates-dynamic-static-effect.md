@@ -49,3 +49,4 @@ Meta-analytic moderator analysis of learning domain (QB(5) = 12.95, p = 0.02) co
 - [Dynamic visualizations show a small average benefit over static visualizations, with gender among the moderators](dynamic-vs-static-visualization-meta-analysis-small-benefit.md) — a broader claim this one bears on
 - [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — a broader claim this one bears on
 - [The mental integration task showed no general advantage of the dynamic over the static visual design in overall accuracy](no-general-dynamic-advantage-mental-integration.md) — related
+- [Dynamically tailored interventions (iterative assessment and feedback) outperform statically tailored interventions, especially at long-term follow-up](dynamic-tailoring-outperforms-static-longitudinally.md) — related

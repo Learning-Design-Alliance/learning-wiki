@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-13
 sources:
   - id: lubans-david-r-2017
     resource: "https://doi.org/10.1186/s12966-017-0479-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A systematic review and meta-analysis found PE interventions produced on average a 24% relative increase in lesson time spent in MVPA, with fitness infusion the most effective strategy (61% more MVPA time vs 14% for other interventions). [→ Lubans David R. 2017](#lubans-david-r-2017)

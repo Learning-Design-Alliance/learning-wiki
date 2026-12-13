@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 357 claims (230 show a difference, 73 mixed, 54 no difference) · 254 studies (105 causal, 50 review, 49 associational, 20 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 68 of 254 report an effect size · 345 claims rest on one study
+> **Evidence** · 362 claims (234 show a difference, 74 mixed, 54 no difference) · 257 studies (106 causal, 52 review, 49 associational, 20 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 69 of 257 report an effect size · 350 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -412,6 +412,11 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [About two-thirds of empathy training studies demonstrate statistically significant empathy improvement](../claims/two-thirds-empathy-interventions-significant-improvement.md) [~M] — measured as an outcome of the instruction studied
 - [Experiential empathy training interventions show improvement across studies, with further evidence of effectiveness against humanistic educational strategies](../claims/experiential-empathy-training-improvement-health-students.md) [+M] — measured as an outcome of the instruction studied
 - [Empathy and compassion training curricula for physicians and physicians-in-training improved empathy or compassion on at least one outcome measure in 75% of included studies](../claims/empathy-compassion-training-curricula-effective-75-percent.md) [~W] — measured as an outcome of the instruction studied
+- [Book-sharing training improves carer sensitivity, elaborations and reciprocity during book-sharing with infants](../claims/book-sharing-training-improves-carer-interactions.md) [+M] — measured as an outcome of the instruction studied
+- [Book-sharing training increases infant prosocial helping in the Help Task](../claims/book-sharing-training-increases-prosocial-helping.md) [+M] — measured as an outcome of the instruction studied
+- [Book-sharing training tends to increase infant imitation of an interpersonal social interaction, with no effect on non-social functional imitation](../claims/book-sharing-training-social-imitation-tendency.md) [+M] — measured as an outcome of the instruction studied
+- [Cooperative goal structures are associated with higher achievement and more positive peer relationships than competitive or individualistic structures](../claims/cooperative-goal-structures-achievement-peer-relationships.md) [+M] — measured as an outcome of the instruction studied
+- [Medical students' empathy increases in the first year but declines after the third year of medical school](../claims/medical-student-empathy-decline-training.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Devereux Student Strengths Assessment (DESSA)** (LeBuffe, Naglieri & Shapiro, 2012): parent or teacher rating of social-emotional competencies, including social awareness and relationship skills, from kindergarten to grade 8, with a short screening form (DESSA-mini).

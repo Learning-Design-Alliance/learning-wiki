@@ -51,3 +51,4 @@ Cox models in the same Finnish register cohort (Model 2, all covariates adjusted
 - [Higher school achievement is associated with a lower risk of psychiatric comorbidity, following a dose-response gradient](school-achievement-comorbidity-dose-response.md) — related
 - [Substance use disorders show the largest GPA deficit while eating disorders are associated with slightly higher achievement](substance-use-largest-deficit-eating-disorders-higher-gpa.md) — related
 - [Better school achievement is associated with a higher subsequent risk of eating disorders, in the opposite direction to all other disorders examined](better-achievement-higher-eating-disorder-risk.md) — related
+- [School dropout increases risk of subsequent substance use and substance use disorders](school-dropout-predicts-substance-use.md) — related

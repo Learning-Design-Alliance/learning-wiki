@@ -41,6 +41,7 @@ The article describes how the disco ball idea disseminated and recommends channe
 ## Related Strategies
 
 - [Disseminate research to practitioners through knowledge brokers and accessible formats such as short videos and social media threads](disseminate-via-knowledge-brokers.md)
+- [Disseminate and revise reporting standards through open-access posting, journal endorsement, and community feedback](disseminate-reporting-standards-openly.md)
 
 ## Examples
 -

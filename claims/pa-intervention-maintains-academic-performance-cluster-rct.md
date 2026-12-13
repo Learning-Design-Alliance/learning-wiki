@@ -50,3 +50,4 @@ Mixed linear regression model (Model 3) on 663 children from eight schools in a 
 - [Girls had higher academic results and better selective attention scores than boys, and older children had lower scores, in this disadvantaged cohort](gender-and-age-differences-attention-grades.md) — related
 - [The combined PA + MMNS intervention did not significantly improve academic achievement compared with placebo](combined-intervention-no-academic-advantage-placebo.md) — related
 - [Socially disadvantaged children do not differ in physical fitness but score significantly lower on academic performance than non-disadvantaged peers](sdc-lower-academic-performance-equal-fitness.md) — related
+- [The physical activity group showed additional within-group gains in VO2 max beyond age-related increases, with no group × time interaction](vo2max-gains-pa-group-marginal.md) — related

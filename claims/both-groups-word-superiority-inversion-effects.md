@@ -51,3 +51,4 @@ Authors' summary interpretation of the combined pattern across Experiments 1 and
 - [In a same/different word-pair task, response times increase with stimulus inversion, letter jumbling and word length for both dyslexic and control readers (Experiment 1)](exp1-rt-main-effects-inversion-orthography-length.md) — related
 - [With a blocked design and shorter words, controls are significantly faster than dyslexic students for upright stimuli but the groups do not differ for inverted stimuli (Experiment 2)](exp2-group-orientation-upright-only-difference.md) — related
 - [Dyslexic students are slower than controls across conditions but show comparable sensitivity (d') in the word-pair task (Experiment 1)](exp1-dyslexic-slower-comparable-sensitivity.md) — related
+- [Dyslexic and reading-level-matched normal readers do not differ in word recognition ability](no-word-recognition-difference-dyslexics-matched-normals.md) — related

@@ -67,6 +67,7 @@ Movement breaks leverage the link between acute physical activity and subsequent
 - [Deliver PAL as short (about 10-minute) moderate-intensity movement bursts embedded in normal lessons, using simple, randomly presented movements](short-simple-random-pal-lesson-strategy.md)
 - [Embedding active breaks in the school day via between-class minutes, lesson-start activations, and outdoor activity routes](embed-active-breaks-school-day-strategy.md)
 - [Deploy three types of classroom active breaks: Tabata routines, engaging videos, and cognitively engaging activities](three-active-break-types-classroom-strategy.md)
+- [Select exercise break content via a pilot measuring heart rate intensity, fun and difficulty ratings, and classroom feasibility](pilot-select-exercise-break-videos-strategy.md)
 
 ## Examples
 - **GoNoodle** (https://www.gonoodle.com) — short guided movement and mindfulness videos widely used for K–5 classroom breaks.

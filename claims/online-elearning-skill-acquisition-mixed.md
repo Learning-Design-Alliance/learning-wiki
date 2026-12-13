@@ -67,3 +67,4 @@ Narrative synthesis of the same skills comparison; one full-eLearning study favo
 - [No included study reported student attitudes significantly favouring online eLearning over traditional learning](online-elearning-attitudes-no-advantage.md) — related
 - [Online eLearning produces significantly higher knowledge gains than traditional learning in a minority of trials, with most trials showing no significant difference](online-elearning-knowledge-gains-mixed.md) — related
 - [Individual reviewed studies reported statistically significant knowledge and skill gains from e-learning interventions compared with controls](elearning-significant-gains-individual-studies.md) — related
+- [Offline eLearning produces skill gains at least equal to traditional learning, with significantly greater acquisition in 8 of 13 studies and none favouring traditional learning](offline-elearning-skill-gains-equivalent-or-higher.md) — related

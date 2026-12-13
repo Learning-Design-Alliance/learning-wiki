@@ -100,3 +100,4 @@ Relative weight analysis of need satisfaction predicting intrinsic motivation fr
 - [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
 - [Each of the three basic psychological needs demonstrates incremental predictive validity for psychological growth, internalization, and well-being](basic-needs-incremental-predictive-validity-sdt-work.md) — related
 - [Satisfaction of the need for competence does not incrementally predict work engagement beyond autonomy and relatedness](competence-no-incremental-engagement.md) — related
+- [Competence satisfaction positively predicts exercise participation across a range of adult samples and settings](competence-satisfaction-predicts-exercise.md) — related

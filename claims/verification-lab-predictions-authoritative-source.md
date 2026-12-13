@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2017
+source_checked: 2026-12-13
 sources:
   - id: emily-m-smith-and-ng-holmes-2017
     resource: "https://doi.org/10.48550/arXiv.1712.03174"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Verification-lab predicted outcomes come from applying authoritative sources rather than students' individual ideas, so students may never directly confront their incorrect ideas. [→ Emily M. Smith and N.G. Holmes 2017](#emily-m-smith-and-ng-holmes-2017)

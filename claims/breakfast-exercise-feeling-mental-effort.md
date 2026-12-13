@@ -50,3 +50,4 @@ Subjective ratings in the randomized trial: B-E feeling improved versus all grou
 - [Combined breakfast and exercise improves mathematics test score over a morning in adolescents compared with fasting and sedentary behavior](breakfast-exercise-improve-math-score-adolescents.md) — related
 - [No effects of combined breakfast and exercise on working memory (Digit-Span) or oral word fluency](no-effect-digit-span-oral-word-fluency.md) — related
 - [Blood glucose falls over the morning in fasted groups relative to the combined breakfast-and-exercise group](fasted-groups-blood-glucose-decline.md) — related
+- [A high-SAG breakfast improved word recall at 150 and 210 minutes after breakfast compared with a high-RAG breakfast, but not earlier](high-sag-breakfast-delayed-word-recall.md) — related

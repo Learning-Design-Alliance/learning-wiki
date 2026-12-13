@@ -53,3 +53,4 @@ Meta-analysis of 12 RCTs (n = 2,000) assessing attitudes in the review. The pool
 - [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
 - [Self-rated attitudes towards communication did not change significantly from pre-test to post-test in one group after the SP simulation programme](sp-simulation-no-attitude-improvement.md) — reports the opposite
 - [Meta-analysis of interventions to foster motivation in Natural Sciences learning shows a significant favorable effect for experimental groups](motivation-smd-meta-analysis-natural-sciences.md) — related
+- [Effects are larger at acute posttreatment than at follow-up, but pooled follow-up effects remain medium-to-large (g = 0.73)](acute-versus-followup-treatment-effects-early-disruptive.md) — related

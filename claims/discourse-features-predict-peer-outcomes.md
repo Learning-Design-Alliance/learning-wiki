@@ -71,3 +71,4 @@ Individual-level correlations in the peer condition, with printed coefficients r
 - [In a TBL physiology course, higher-level questions were associated with more re-evaluation among student teammates](higher-level-questions-more-re-evaluation.md) — related
 - [In young students' collaborative PF, dyads that produced more constructive utterances generated more solution ideas](constructive-utterances-solution-ideas-correlation.md) — related
 - [Non-scaffolding teacher utterances offering affirmation and positive feedback (T:NS) trigger student curiosity](non-scaffolding-affirming-utterances-trigger-curiosity.md) — related
+- [Student engagement with each other's ideas, not just giving detailed explanations, is predictive of achievement in elementary mathematics classrooms](engagement-with-others-ideas-predicts-achievement.md) — related

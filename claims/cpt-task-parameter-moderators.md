@@ -49,3 +49,4 @@ Exploratory meta-regressions across task characteristics (trials, target percent
 - [Effect sizes in previous ADHD CPT reviews were significantly attenuated because of uncorrected measurement artifacts](artifact-attenuation-prior-reviews.md) — related
 - [Effect sizes for performance over time (POT) in CPT studies of ADHD are only small to moderate](small-pot-effect-sizes-adhd.md) — related
 - [Corrected population effect sizes for children with ADHD's overall CPT performance are large, ranging from δ = 0.61 (RT) to δ = 1.34 (omissions)](large-corrected-cpt-effect-sizes-adhd.md) — related
+- [Child age and gender composition moderate treatment response, with larger effects in older and more male samples; minority composition does not moderate](age-gender-moderate-minority-does-not.md) — related

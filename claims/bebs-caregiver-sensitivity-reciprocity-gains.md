@@ -107,3 +107,6 @@ Observed reciprocity during free play was coded in the same RCT. The article rep
 - [Book-sharing interventions produce a large improvement in caregiver book-sharing competence (d=1.01)](book-sharing-caregiver-competence-large-effect.md) — a broader claim this one bears on
 - [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related
 - [A school-based SBR intervention with free books and parent information significantly increases shared book reading frequency](rct-sbr-frequency-increase-8-percentage-points.md) — related
+- [Improvements in book-sharing carer behaviour, not toy-play behaviour, mediate intervention effects on infant language and attention](book-sharing-interactions-mediate-cognitive-gains.md) — related
+- [Book-sharing training improves carer sensitivity, elaborations and reciprocity during book-sharing with infants](book-sharing-training-improves-carer-interactions.md) — possibly the same claim (merge candidate)
+- [Book-sharing training generalises to a smaller improvement in carer sensitivity during toy play](book-sharing-training-toy-play-sensitivity-generalisation.md) — a narrower finding that bears on this claim

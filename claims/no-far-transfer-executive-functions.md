@@ -53,3 +53,5 @@ Pre/post group comparisons on Stroop, Flanker, go/no-go, WM updating, and Raven'
 - [ONTRAC training improves response inhibition and Stroop interference relative to control, while sustained attention and short-term memory show nonsignificant improvement trends](ontrac-cognitive-gains-inhibition-stroop.md) — related
 - [8 weeks of street-dance training significantly promotes response inhibition (IC) in preschool children on the go-nogo task](street-dance-training-promotes-response-inhibition.md) — related
 - [Musical training produced no far-transfer effect on abstract visual reasoning in either DD or TD children](mt-no-transfer-abstract-reasoning.md) — related
+- [Stroop-task training in elderly improves trained-task performance but shows no transfer](stroop-training-no-transfer-elderly.md) — related
+- [Task-switching training in older adults reduces mixing and switch costs on similar tasks and can produce near and far transfer to Stroop, working memory, and fluid intelligence](task-switching-training-transfer-elderly.md) — reports the opposite

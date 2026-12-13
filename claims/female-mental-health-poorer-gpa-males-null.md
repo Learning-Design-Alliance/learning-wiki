@@ -66,3 +66,4 @@ Logistic regression analysis of 6,923 students (2,153 male, 4,770 female) at a S
 - [Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis](female-sex-mixed-academic-performance-association.md) — related
 - [Female medical students face almost double the risk of high emotional exhaustion compared to male students](female-medical-students-emotional-exhaustion-risk.md) — related
 - [Individual problem-use symptoms show sex-specific associations: staying on devices longer than intended is not associated with academic performance, while being criticized about device time relates to lower performance in females but not males](problem-use-symptom-sex-specific-associations.md) — related
+- [Gender differences in the mental health–dropout association are under-studied and discrepant](gender-differences-mental-health-dropout-discrepant.md) — related

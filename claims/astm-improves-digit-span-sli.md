@@ -48,3 +48,4 @@ In the randomized 3-group pre-post study (ASTM n = 40, PA n = 24, CG n = 37), th
 - [ASTM improves recall of sentences in preschool children with SLI with a larger effect than the pedagogical activity program, which also improved](astm-improves-recall-of-sentences-sli.md) — related
 - [Visuo-spatial WM measures (Span board forward and back) showed the largest improvements after training, while verbal measures improved less](visuo-spatial-wm-measures-largest-training-gains.md) — related
 - [ASTM produces a large improvement in non-word recall in preschool children with SLI, with ASTM outperforming both control groups at post-test](astm-improves-nonword-recall-sli.md) — related
+- [Music training in children produces larger IQ and spatiotemporal-reasoning gains than control training](music-training-general-cognitive-gains.md) — related

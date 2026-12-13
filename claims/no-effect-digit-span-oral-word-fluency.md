@@ -53,3 +53,5 @@ Null findings from the randomized trial: the Digit-Span working memory task show
 - [Both intervention and control groups improved over time in academic achievement, memory span, and inhibitory function, with no between-group difference](time-effects-achievement-memory-inhibition-both-groups.md) — related
 - [Standing desk use shows no significant group effect on digit span working memory, with only descriptive improvement in the intervention group](standing-desks-digit-span-descriptive-improvement.md) — related
 - [Neither combined healthful/less healthful food groups nor individual food groups predict Digit Span or Stroop cognitive scores in this sample](no-diet-association-cognitive-measures-children.md) — related
+- [A high-SAG breakfast improved word recall at 150 and 210 minutes after breakfast compared with a high-RAG breakfast, but not earlier](high-sag-breakfast-delayed-word-recall.md) — related
+- [A low-GI breakfast improved short-term memory in girls only on the backward digit span task, with a significant treatment × sex interaction](low-gi-breakfast-short-term-memory-girls.md) — related

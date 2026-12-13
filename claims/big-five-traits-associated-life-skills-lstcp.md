@@ -58,3 +58,4 @@ Same multiple logistic regression model of baseline LSTCP trainee data. Printed 
 - [Neuroticism, Conscientiousness, Agreeableness, and Extraversion did not significantly moderate the stress–achievement relationship](other-big-five-traits-no-moderation-stress-achievement.md) — related
 - [About two-thirds of LSTCP trainees had a high level of life skills before training](high-life-skills-prevalence-lstcp-trainees.md) — related
 - [Higher physical, social and environmental quality of life scores are associated with high life skills among trainees](quality-of-life-domains-associated-life-skills-lstcp.md) — related
+- [High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'.](brooders-hedonists-stress-typologies.md) — related

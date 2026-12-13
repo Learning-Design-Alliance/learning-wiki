@@ -133,3 +133,5 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — a narrower finding that bears on this claim
 - [BRCS resilience improved gradually up to 6 months after the simulation programme](sp-simulation-resilience-gradual-improvement-6-months.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
+- [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — related
+- [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — related

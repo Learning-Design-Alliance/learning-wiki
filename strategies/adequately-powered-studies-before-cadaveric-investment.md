@@ -45,6 +45,7 @@ The review's forward-looking recommendation is that the field should conduct ade
 
 - [Strengthen vascular simulation research with modern validity frameworks, longer skill-retention follow-up, cost-effectiveness analysis, and more nontechnical-skills and cadaver models](vascular-simulation-research-recommendations.md)
 - [Prioritize rigorous RCTs with retention tests and transfer measures before expanding distance simulation programs](rigorous-rcts-for-distance-simulation-retention-transfer.md)
+- [In rapid reviews where at least two adequately powered studies are available, underpowered studies may be omitted, but smaller studies should be retained in areas of scientific uncertainty](rapid-review-may-omit-underpowered-studies.md)
 
 ## Examples
 -

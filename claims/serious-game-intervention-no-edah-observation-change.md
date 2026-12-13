@@ -54,3 +54,4 @@ Parent-completed EDAH scale scores (attention deficit, hyperactivity/impulsivity
 - [VRG training improved attentional awareness, self-regulation, and motivation in people with ADHD across eight reviewed studies](vrg-adhd-attention-self-regulation-gains.md) — reports the opposite
 - [VRG training improved memory, perception, and self-control in people with intellectual disabilities across four studies with 167 participants](vrg-id-memory-self-control-gains.md) — related
 - [All reviewed studies examining behavioral regulation reported positive change in children who participated in MBIs](mbi-positive-behavioral-regulation.md) — related
+- [Working memory training produced no changes in parent or teacher symptom ratings at home or school in children with ADHD](wm-training-no-rating-scale-effects-adhd.md) — related

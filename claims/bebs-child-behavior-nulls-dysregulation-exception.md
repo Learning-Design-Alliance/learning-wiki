@@ -87,3 +87,4 @@ Emotion regulation strategies in the barrier frustration task were coded from vi
 - [A social skills training program reduced post-intervention disruptive behaviors for girls but not boys in child care centers](minipally-reduced-disruptive-behaviors-girls-only.md) — related
 - [In the early intervention sample, boys increased more in aggression than girls, but intervention effects did not differ by gender](gender-aggression-increase-no-treatment-difference.md) — related
 - [The intervention had no effect on prosocial behaviors for girls or boys](minipally-no-effect-prosocial.md) — related
+- [Book-sharing training increases infant prosocial helping in the Help Task](book-sharing-training-increases-prosocial-helping.md) — reports the opposite

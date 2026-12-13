@@ -56,3 +56,4 @@ Repeated-measures GLM with post-hoc contrasts on the 38 waiting-list students ac
 - [The Roundies program reduced teacher-rated SDQ total difficulties in children compared to a control group](roundies-sdq-total-difficulties-reduction.md) — related
 - [Repeated-measures analysis yielded p < 0.001 group differences in autonomy, PMI, teacher and school climate, prosocial behaviours, and general climate, with eta-squared effects up to 0.073](tpsr-between-group-prepost-differences.md) — related
 - [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related
+- [Sitting meditation significantly improved social/behavioral problems in 7 of 9 reviewed youth studies, including absenteeism, rule infractions, externalizing and attentional problems](sitting-meditation-youth-social-behavioral-improvements.md) — related

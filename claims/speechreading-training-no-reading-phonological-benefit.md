@@ -62,3 +62,4 @@ Intention-to-treat ANCOVAs across the language and literacy battery in the RCT r
 - [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonological awareness, non-word reading and spelling](bsla-tier2-additional-benefit.md) — related
 - [Decoding training produced a significantly greater improvement in phonological awareness (sound isolation) over time](dec-training-greater-sound-isolation-improvement.md) — related
 - [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related
+- [Dyslexia arises principally from a weakness in phonological skills and can be ameliorated by systematic phonic teaching combined with phonological awareness training](dyslexia-phonological-deficit-phonic-intervention.md) — related

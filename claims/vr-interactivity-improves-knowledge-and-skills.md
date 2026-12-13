@@ -68,3 +68,4 @@ Pooled analysis of 2 trials (part of 3 studies, 190 participants, comparing type
 - [VR produces a large improvement in postintervention cognitive skills compared with traditional learning (SMD=1.12)](vr-large-skill-gains-versus-traditional-learning.md) — related
 - [More interactive and less interactive forms of digital education showed similar effectiveness or no difference in postintervention communication skills (pooled SMD=0.12)](more-vs-less-interactive-de-skills-null-smd-012.md) — related
 - [Compared with no intervention, offline digital education (CD-ROM) may increase nurses' knowledge (SMD 1.88, low certainty evidence)](cdrom-offline-education-increases-nurse-knowledge.md) — related
+- [Offline digital education produces postintervention knowledge scores similar to traditional learning in medical students (pooled SMD 0.11, low-quality evidence)](offline-digital-education-knowledge-equivalent-traditional.md) — related

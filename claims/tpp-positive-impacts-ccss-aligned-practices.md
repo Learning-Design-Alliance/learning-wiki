@@ -54,3 +54,4 @@ Impact evaluation of TPP reporting practice-specific outcomes alongside the over
 - [Two years of teacher participation in the Teacher Potential Project improved students' English language arts achievement by roughly 1.4 months of typical improvement](tpp-two-years-student-ela-achievement-gain.md) — related
 - [Adding writing prompts and essays to state English language arts assessments shifted classroom instruction toward writing](ela-writing-prompts-shift-instruction.md) — related
 - [State tests under NCLB measured little higher-order thinking, with only 2 percent of math items qualifying](nclb-tests-low-higher-order-content.md) — related
+- [Accountable Talk instruction produces significantly higher standardized test results in mathematics and English Language Arts, maintained three years later](accountable-talk-higher-standardized-test-results.md) — related

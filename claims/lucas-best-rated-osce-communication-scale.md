@@ -46,3 +46,4 @@ Review synthesis comparing COSMIN and Terwee ratings across the eight scales: "L
 ## Related Claims
 - [Methodological quality of psychometric evaluation studies of OSCE communication rating scales is mainly poor, with reliability assessment the main exception](cosmin-quality-mainly-poor-reliability-exception.md) — related
 - [Psychometric quality of the eight OSCE communication rating scales is mainly intermediate, and none received a positive or intermediate content validity rating](psychometric-quality-intermediate-content-validity-flaw.md) — related
+- [Quality of the psychometric properties themselves, rated with Terwee et al.'s criteria, was mainly intermediate or positive where information was available, with SEGUE, PBCI and QQPPI achieving the best combined ratings](terwee-ratings-intermediate-positive-segue-pbci-qqppi-best.md) — related

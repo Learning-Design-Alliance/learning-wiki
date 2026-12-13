@@ -57,3 +57,4 @@ Scheffe post-hoc pairwise comparisons on gain scores of the four gender-by-condi
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — related
 - [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — a broader claim this one bears on
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related
+- [Gender moderates quasi-experimental effects, with male-only samples showing larger effects than female-only and mixed samples](gender-moderates-video-game-effects.md) — related

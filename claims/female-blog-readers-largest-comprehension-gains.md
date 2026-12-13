@@ -57,3 +57,4 @@ Descriptive comparison of mean gain scores by group and gender in the same 62-st
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — reports the opposite
 - Scores rose from pre-test to post-test in one group with no comparison group — related
 - Gender did not significantly affect free active vocabulary scores — reports the opposite
+- [Gender moderates quasi-experimental effects, with male-only samples showing larger effects than female-only and mixed samples](gender-moderates-video-game-effects.md) — reports the opposite

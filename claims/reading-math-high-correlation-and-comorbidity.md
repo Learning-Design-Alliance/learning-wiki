@@ -69,3 +69,4 @@ The article's introductory review, citing Wilson et al. (2015), reports dyslexia
 ## Related Claims
 - [Stable latent factors underlying reading and mathematics achievement correlate near unity (φ = .94) in the RI-CLPM](stable-reading-math-latent-factors-correlate-94.md) — related
 - [CLPM estimates on ECLS-K:2011 replicate prior findings of asymmetric cross-lagged prediction and very high autoregressive paths (.74-.81)](clpm-replicates-asymmetric-prediction-high-autoregressive.md) — related
+- [Dyslexia shows high comorbidity with ADHD, developmental coordination disorder and mathematics disorder, with shared genetic risk factors for dyslexia and ADHD](dyslexia-comorbidity-adhd-shared-genetic-risk.md) — related

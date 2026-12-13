@@ -58,3 +58,4 @@ ANCOVA comparing the two dyslexic groups at post-test with pre-test as covariate
 - [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonological awareness, non-word reading and spelling](bsla-tier2-additional-benefit.md) — related
 - [Reading accuracy and fluency did not change significantly during the no-intervention waiting period in control classes](no-intervention-period-no-reading-gains.md) — related
 - [We Love Reading did not significantly affect child literacy in Syrian refugee children](wlr-no-child-literacy-effect-rct.md) — related
+- [Dyslexia arises principally from a weakness in phonological skills and can be ameliorated by systematic phonic teaching combined with phonological awareness training](dyslexia-phonological-deficit-phonic-intervention.md) — related

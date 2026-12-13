@@ -79,3 +79,4 @@ Pearson correlation analysis of individual change scores (post minus pre) within
 - [Blood glucose falls over the morning in fasted groups relative to the combined breakfast-and-exercise group](fasted-groups-blood-glucose-decline.md) — related
 - [No effects of combined breakfast and exercise on working memory (Digit-Span) or oral word fluency](no-effect-digit-span-oral-word-fluency.md) — related
 - [A child-centered combination therapy of executive-function and sensory-integration activities reduces attention deficit in primary-school children with ADHD (η² = .82)](combination-ef-si-therapy-reduces-attention-deficit.md) — related
+- [CBAT improved cognitive outcomes (attention and working memory) in the single study that measured them, but effect sizes were not reported](cbat-cognition-single-study-improvements.md) — related

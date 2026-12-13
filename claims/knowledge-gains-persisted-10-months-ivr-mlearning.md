@@ -54,3 +54,4 @@ Follow-up measurement during a supervision visit 10 months after course completi
 - [Knowledge gains declined significantly from post-training to 3-month follow-up while remaining above baseline](pr-knowledge-decline-at-3-months-above-baseline.md) — related
 - [Participants found the IVR mLearning course acceptable, with 90% reporting they learned the same or more than in a conventional course](participant-acceptance-ivr-mlearning.md) — related
 - [Knowledge gains from the online oncogenetics module persisted and further increased at 6-month retention testing](online-genetics-cpd-sustained-knowledge-retention.md) — related
+- [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — related

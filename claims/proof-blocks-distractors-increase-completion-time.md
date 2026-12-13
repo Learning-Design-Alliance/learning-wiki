@@ -48,3 +48,4 @@ Time-on-activity comparison across the three conditions, tracked automatically b
 - [Students completing the Proof Blocks activity finished their learning activity about four times faster than students writing proofs from scratch, with no loss in learning](proof-blocks-four-times-faster.md) — related
 - [Proof Blocks problems with distractors produced descriptively higher posttest scores than no-distractors or off-topic problems, but the differences were not statistically significant](proof-blocks-distractors-no-significant-gain.md) — related
 - [The relationship between time on task and posttest score differs by condition: essentially uncorrelated for Proof Blocks but moderately correlated for hybrid and written-proof activities](time-on-task-posttest-correlation-by-condition.md) — related
+- [Intervention students spent longer completing the Phase 2 tutorial and quiz than control students](3d-ear-model-group-spent-more-time-on-tutorial.md) — related

@@ -70,3 +70,4 @@ Random-effects meta-analysis of anxiety prevention trials at follow-up windows. 
 - [Externally-delivered depression prevention programs show larger effects than school-staff-delivered programs, with no equivalent personnel effect reported for anxiety](external-delivery-larger-depression-effects.md) — related
 - [School-based anxiety prevention programs produce a small pooled effect on anxiety symptoms immediately post-intervention (g = 0.20)](school-anxiety-prevention-small-post-effect.md) — related
 - [School-based depression prevention programs produce a small pooled effect on depressive symptoms immediately post-intervention (g = 0.23)](school-depression-prevention-small-post-effect.md) — related
+- [Effects are larger at acute posttreatment than at follow-up, but pooled follow-up effects remain medium-to-large (g = 0.73)](acute-versus-followup-treatment-effects-early-disruptive.md) — related

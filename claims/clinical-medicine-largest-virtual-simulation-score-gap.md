@@ -54,3 +54,4 @@ Results section of the multispecialty RCT; Table 1 lists clinical medicine with 
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
 - [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related
+- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related

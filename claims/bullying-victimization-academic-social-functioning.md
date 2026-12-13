@@ -51,3 +51,4 @@ Meta-analysis of academic and social functioning outcomes under a quality-effect
 - [Bullying involvement is associated with lower cognitive-motivational factors, especially engagement, motivation and self-esteem](bullying-involvement-lower-cognitive-motivational-factors.md) — related
 - [Cognitive-motivational factors mediate the association between bullying victimisation and lower academic achievement (pooled OR = 0.74)](cognitive-motivational-factors-mediate-victimisation-achievement.md) — related
 - [Bullying victimization in children and adolescents is associated with increased risk of depression, with a dose-response by bullying frequency](bullying-victimization-depression-dose-response.md) — related
+- [Medical students in the low clinical-competence group showed poorer self-esteem and sociability, greater loneliness and less satisfactory parental relationships than the other groups.](low-competence-students-lower-sociability-self-esteem.md) — related

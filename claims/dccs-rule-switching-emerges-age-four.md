@@ -54,3 +54,4 @@ Narrative review of DCCS studies of preschoolers, citing Zelazo and Doebel and Z
 - [Metacognitive reflection training improves young children's DCCS performance, with behavioral and neural changes](reflection-training-improves-dccs.md) — related
 - [Foster children who received the control intervention scored significantly lower on the post-switch task than never-fostered comparison children](foster-control-children-lower-post-switch-than-comparison.md) — related
 - [Three-year-olds in the same Montessori preschool improved significantly on the DCCS cognitive flexibility task, with a robust effect size](montessori-3yo-dccs-improvement.md) — related
+- [Three-year-olds who perseverate on the DCCS show no significant inferior prefrontal activation, while children who pass show right inferior prefrontal activation](dccs-perseveration-no-prefrontal-activation.md) — a narrower finding that bears on this claim

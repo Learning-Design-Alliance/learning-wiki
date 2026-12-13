@@ -53,3 +53,5 @@ The review describes an acute experimental study (attributed to Benton and Jarvi
 - [Quality of habitual breakfast, in terms of variety of food groups and adequate energy, is positively related to school performance](breakfast-quality-school-performance.md) — related
 - [Breakfast After the Bell shows benefits for attendance and behavior, but mixed evidence on test scores](batb-mixed-academic-evidence.md) — related
 - [Abstaining from junk food is associated with better academic performance](junk-food-avoidance-better-academic-performance.md) — related
+- [A breakfast providing ≥20% of daily energy intake is associated with better performance on some tasks, but findings are task- and sex-specific](breakfast-20-percent-energy-performance-mixed.md) — related
+- [No significant differences in verbal learning, impulsivity, or sustained attention were found between breakfasts of roughly 10 versus 400 kcal in one reviewed study](cromer-null-energy-breakfast-cognition.md) — related

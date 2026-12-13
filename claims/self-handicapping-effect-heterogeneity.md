@@ -45,3 +45,4 @@ Heterogeneity analysis within the same random-effects meta-analysis of 49 effect
 ## Related Claims
 - [Effect sizes linking growth mind-set to achievement are highly heterogeneous and often nonsignificant](mindset-achievement-heterogeneity-high.md) — related
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — a broader claim this one bears on
+- [Variability in the nature connectedness–happiness effect across samples is significant and moderate (I² = 54.89%)](nature-connectedness-happiness-heterogeneity-moderate.md) — related

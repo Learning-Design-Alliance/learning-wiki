@@ -70,6 +70,7 @@ The review recommends that future research strengthen study designs through adeq
 - [Use XR-based HMDs as an additional tool for teaching complex spatial structures, and evaluate rigorously especially in LMICs](hmd-additional-tool-spatial-structures-strategy.md)
 - [Develop and adopt standardized guidelines for implementing and reporting LLM assessments in medical domains](standardized-llm-medical-reporting-guidelines.md)
 - [Strengthen empathy intervention research through multicentre trials, dimension-specific reporting, data triangulation and monitoring](empathy-research-design-recommendations.md)
+- [Strengthen CRM training evaluation through multi-level, multicentre, multispecialty and longitudinal studies with standardised measures](crm-evaluation-robust-multicentre-longitudinal-strategy.md)
 
 ## Examples
 -

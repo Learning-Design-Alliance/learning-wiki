@@ -109,6 +109,7 @@ The SFA® staff development model "emphasizes a relatively brief initial trainin
 - [Provide teachers with three individualized 1-hour in-situ researcher visits plus email contact following initial training to improve implementation of a fluency-based intervention](safmeds-implementation-support-visits-strategy.md)
 - [Two-phase teacher professional development for model-based programs](two-phase-teacher-training-tpsr-cbpa.md)
 - [Support CBLMM-style blended learning with structured schedules, progress tracking, mentorship, faculty training, and offline materials](cblmm-implementation-support-strategy.md)
+- [Pair teacher training workshops with weekly on-site mental health consultant coaching to improve preschool classroom management](teacher-training-plus-mhc-coaching-strategy.md)
 
 ## Examples
 -

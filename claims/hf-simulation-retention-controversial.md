@@ -66,3 +66,4 @@ The review's narrative synthesis of the two trials reporting long-term outcomes.
 - [Retention-test scores do not differ significantly between short, medium, and long follow-up groups](retention-scores-similar-across-follow-up-intervals.md) — related
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related
 - [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related
+- [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — related

@@ -58,3 +58,4 @@ Cross-sectional evaluation conducted in June 2023 in which four LLMs answered mu
 - [ChatGPT 4.0 significantly outperforms ChatGPT 3.5 and Google Bard in accuracy on English NCLEX-RN practice MCQs](chatgpt-4-highest-accuracy-english-nclex-rn-mcqs.md) — related
 - [Large language models achieve a pooled accuracy of 0.51 on United States Medical Licensing Examination questions](llm-usmle-pooled-accuracy-0-51.md) — related
 - [ChatGPT achieves an overall integrated accuracy of 56% in answering medical questions across 17 pooled studies](chatgpt-pooled-medical-accuracy-56-percent.md) — related
+- [ChatGPT-4.0 answers orthopedics-related MCQs with 70.60% accuracy across 1051 questions](chatgpt-4-orthopedics-mcq-70-6-percent-accuracy.md) — related

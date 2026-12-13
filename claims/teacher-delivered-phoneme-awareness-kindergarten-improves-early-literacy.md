@@ -99,3 +99,4 @@ Controlled intervention study in inner-city kindergarten classrooms with 84 trea
 - [Invented spelling instruction significantly improves kindergarteners' invented spelling performance](invented-spelling-intervention-improves-invented-spelling.md) — related
 - [Invented spelling intervention shows no advantage over phonemic awareness instruction on kindergarten foundational reading skills](invented-spelling-intervention-no-foundational-reading-gain.md) — related
 - [Invented spelling intervention increases kindergarten writing motivation on a behavioral challenge task](invented-spelling-intervention-writing-motivation.md) — related
+- [Dyslexia arises principally from a weakness in phonological skills and can be ameliorated by systematic phonic teaching combined with phonological awareness training](dyslexia-phonological-deficit-phonic-intervention.md) — related

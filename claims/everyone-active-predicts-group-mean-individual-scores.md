@@ -50,3 +50,4 @@ Group-level analysis of 15 groups' behavior profiles and mean individual test sc
 - [Breakout rooms succeeded when structured, incentivized, and supported, but failed when group members did not participate](breakout-room-structure-incentive-support.md) — related
 - [Cross-validation shows the best member's performance is the best predictor of team performance](cross-validation-best-score-best-predictor.md) — related
 - [In this inquiry, student pairs work better than groups of three because larger groups risk disengaging members](pairs-better-than-triads-in-stellar-inquiry.md) — related
+- [Cooperative learning benefits are maximized when group goals and individual accountability are embedded in the method](group-goals-individual-accountability-maximize-cooperative-learning.md) — related

@@ -89,3 +89,4 @@ A systematic review identified 4,398 articles, of which 14 controlled trials (73
 - [Aerobic fitness and diet affect hippocampal volume and predict episodic memory differences, with effects possibly magnified in childhood](aerobic-fitness-diet-hippocampus-episodic-memory.md) — related
 - [Hippocampal microstructure continues maturing after early childhood: anterior hippocampus loses mass and posterior hippocampus gains mass from age 4 to 25](hippocampus-anterior-loss-posterior-gain-age-4-25.md) — related
 - [Short-duration anaerobic sprint exercise speeds vocabulary-type associative learning by 20% with increased serum BDNF that correlates with learning success](anaerobic-sprint-bdnf-associative-learning.md) — related
+- [Neuroimaging measures can index individual differences in training success in elderly, as shown by DTI fractional anisotropy change relating to memory improvement](dti-fa-predicts-individual-training-success-elderly.md) — related

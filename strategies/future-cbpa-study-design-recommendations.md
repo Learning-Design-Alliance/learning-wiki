@@ -55,6 +55,7 @@ The review's forward-looking design recommendation is that "Future studies shoul
 - [Future studies of physical activity and adolescent cognition should measure activity objectively and routinely analyze sex as a moderator](future-pa-cognition-studies-objective-measurement-sex-moderation.md)
 - [Plan training periods precisely, support children during training, and add a reward system](plan-support-reward-training-interventions.md)
 - [Design future school PA interventions with durations of three months to one year, web-based reinforcement, active breaks, and focus on female adolescents](future-school-pa-intervention-recommendations.md)
+- [Trials of school-based physical activity should combine objective activity assessment with qualitative fidelity assessment and a pilot phase](objective-assessment-plus-fidelity-assessment-strategy.md)
 
 ## Examples
 -

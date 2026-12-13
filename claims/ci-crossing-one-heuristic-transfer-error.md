@@ -48,3 +48,4 @@ Think-aloud interview analysis of forest plot and summary estimate interpretatio
 - [Caregiver education and home ownership were not associated with parent-rated academic performance in children with CKD](education-home-ownership-null-ckd-academic.md) — related
 - [Bootstrap stability of LoRA gains is not uniform: the ROUGE-1 confidence interval crossed zero at 7B-r4, so that increase is a trend rather than a stable improvement](bootstrap-stability-lora-gains-7b-r4-rouge1.md) — related
 - [Healthcare decision makers unfamiliar with diagnostic test accuracy research find Cochrane DTARs largely inaccessible and misinterpret them](dtar-inaccessible-unfamiliar-readers.md) — a broader claim this one bears on
+- [Confidence interval format reduces students' misinterpretation of statistically non-significant results, but confidence intervals themselves attract a new set of misconceptions](confidence-interval-format-reduces-misinterpretation.md) — related

@@ -60,3 +60,4 @@ Narrative synthesis of the three included studies that investigated possible med
 - [Peer problems at age 9.5 mediate the association between childhood ADHD and depressive symptoms at age 13](earlier-peer-problems-mediate-adhd-depression-earlier-ages.md) — related
 - [Self-esteem and depression may mediate the association between physical activity and academic performance in adolescents](self-esteem-depression-mediate-pa-academic-association.md) — related
 - [Supportive environments and social networks — parental autonomy support, peer relationships, and school belongingness — protect children across the transition](protective-social-factors-transition.md) — related
+- [Socio-economic status, academic achievement and family support mediate the mental health–dropout association](mediating-factors-mental-health-dropout.md) — related

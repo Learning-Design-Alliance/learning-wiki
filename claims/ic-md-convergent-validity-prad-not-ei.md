@@ -70,3 +70,4 @@ In the same N = 70 validation study, Bonferroni-Holm-corrected correlations with
 - [General satisfaction with the consultation correlates positively with ComCare total scores, more strongly for simulated-patient ratings than student self-ratings](satisfaction-correlates-comcare-total-scores.md) — related
 - [MMI scores do not correlate significantly with ability emotional intelligence measured by the STEM emotion-management situational judgement test](hamburg-mmi-no-ability-ei-correlation.md) — related
 - [MMI scores do not correlate significantly with global trait emotional intelligence measured by the TEIQue-SF](hamburg-mmi-no-trait-ei-correlation.md) — related
+- [Patient perception of physician empathy correlates strongly with patient satisfaction in general practice](gp-empathy-patient-satisfaction-correlation.md) — related

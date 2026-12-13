@@ -68,3 +68,4 @@ Narrative synthesis of the same satisfaction comparison; one full-eLearning stud
 - [Online eLearning produces significantly higher knowledge gains than traditional learning in a minority of trials, with most trials showing no significant difference](online-elearning-knowledge-gains-mixed.md) — related
 - [Undergraduate course satisfaction dropped sharply after courses moved fully online during COVID-19, with very satisfied students falling from 51 percent to 19 percent](satisfaction-drop-sudden-online-covid.md) — related
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related
+- [Student satisfaction with offline eLearning is generally equal to or higher than with traditional learning, though two studies favoured traditional learning](offline-elearning-satisfaction-equal-or-higher.md) — related

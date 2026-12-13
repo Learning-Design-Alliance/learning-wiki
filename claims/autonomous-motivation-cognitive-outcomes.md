@@ -47,3 +47,4 @@ The review reports a 24-week patient-interviewing course study: autonomous orien
 ## Related Claims
 - [Autonomous motivation is positively associated with academic performance, engagement, and deep study strategies](autonomous-motivation-behavioural-outcomes.md) — related
 - [Autonomous or intrinsic motivation is positively associated with academic performance, while controlled or extrinsic motivation shows minimal or negative associations](autonomous-motivation-positive-controlled-motivation-not.md) — related
+- [Exercise causality orientations relate to exercise behavior, with autonomy orientation positive and controlling and impersonal orientations negative](causality-orientations-exercise.md) — related

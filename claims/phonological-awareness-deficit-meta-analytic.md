@@ -65,3 +65,4 @@ REML meta-analysis without moderators on 22 nonword repetition observations from
 
 ## Related Claims
 - [Phonological short-term memory (nonword repetition) shows a modest unique contribution to multiplication fact performance, while phonological awareness shows no relation](phonological-memory-modest-multiplication-contribution.md) — related
+- [Phonemic awareness deficits occur in surface as well as phonological dyslexics in several studies, making the surface profile less reliable](phonemic-awareness-deficit-both-profiles-surface-less-reliable.md) — a narrower finding that bears on this claim

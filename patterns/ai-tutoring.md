@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 459 claims (207 for, 195 mixed, 57 against) · 316 studies (131 causal, 60 review, 42 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 69 of 316 report an effect size · 442 claims rest on one study
+> **Evidence** · 460 claims (208 for, 195 mixed, 57 against) · 317 studies (132 causal, 60 review, 42 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 69 of 317 report an effect size · 443 claims rest on one study
 
 ## Description and scope
 
@@ -331,6 +331,7 @@ Claims linked to this pattern that the model above does not use. All were read a
 - [Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study](../claims/chatbot-practice-improves-punctuation-posttest-scores.md) [+W] — attached 2026-12-06 from Vázquez-Cano et al. (2021), which proposed "Use chatbots as anonymous, asynchronous, scalable and personalizable tutors for content requiring continuous practice and feedback"; tests this page's relationship.
 - [Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot](../claims/gai-chatbot-interaction-enhanced-cps-practical-performance.md) [+W] — attached 2026-12-11 from Yu Song et al. (2025), which proposed "Use GAI chatbots prudently, with structured themed interactions and training, to facilitate university students' learning achievement in CPS"; tests this page's relationship.
 - [ChatGPT-integrated reading instruction was associated with larger reading comprehension gains than traditional instruction in B1 EFL classes](../claims/chatgpt-integrated-reading-larger-comprehension-gains.md) [+W] — attached 2026-12-12 from Ironsi CS et al. (2026), which proposed "Three-phase ChatGPT-integrated reading cycle with restricted, purpose-specific AI use"; tests this page's relationship.
+- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](../claims/chatgpt-group-higher-orthopedics-test-score.md) [+W] — attached 2026-12-13 from de Azevedo Cardoso Taiane et al. (2024), which proposed "Use ChatGPT as an auxiliary learning aid for basic medical knowledge teaching, not for clinical diagnosis and treatment"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

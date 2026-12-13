@@ -49,3 +49,4 @@ Subgroup meta-analysis of 2 studies (n = 110 nursing students) pooling clinical 
 - [GenAI does not significantly improve clinical skills of clinical medicine students compared with traditional teaching](genai-no-clinical-skill-gain-clinical-medicine-students.md) — related
 - [Nursing students show significant knowledge improvement with GenAI (SMD = 1.11) unlike clinical medicine students](genai-knowledge-gain-nursing-students.md) — related
 - [GenAI significantly improves academic writing scores for both clinical medicine and nursing students](genai-improves-academic-writing-scores.md) — related
+- [Study results are homogeneous, yet studies finding a deficit show a larger combined effect (d = .66) than studies with null results (d = .27)](homogeneity-and-deficit-subset-effect-sizes.md) — related

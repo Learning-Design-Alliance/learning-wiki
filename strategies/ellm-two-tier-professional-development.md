@@ -57,6 +57,7 @@ ELLM's instructional support system uses two programs, one developing teachers a
 - [Pair new instructional practices with sustained in-class coaching after initial professional development](coaching-support-after-pd-for-fidelity.md)
 - [Provide coaching and performance feedback to teachers after initial training to sustain knowledge and skills](post-training-coaching-and-performance-feedback.md)
 - [Five-day teacher workshop for WRD curriculum framework training](five-day-wrd-teacher-workshop.md)
+- [Pair teacher training workshops with weekly on-site mental health consultant coaching to improve preschool classroom management](teacher-training-plus-mhc-coaching-strategy.md)
 
 ## Examples
 

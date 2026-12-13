@@ -78,3 +78,4 @@ YouTube analytics across two course offerings (534 students). The article report
 - [Only 51% of treated underperforming students completed at least four of the seven self-reflection assignments, with dropout increasing gradually over the intervention period](self-reflection-assignment-dropout-51-percent-compliance.md) — related
 - [Online-only instruction is associated with more self-directed learning behaviors and greater reported time on course activities than flipped instruction](online-only-more-self-directed-learning.md) — related
 - [Attendance declined over the semester in both groups, and the decline was steeper for flipped-classroom treatment students](fc-treatment-steeper-attendance-decline.md) — related
+- [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](anonymous-omp-response-rates-decline-with-overuse.md) — related

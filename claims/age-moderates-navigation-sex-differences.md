@@ -51,3 +51,4 @@ Multilevel moderator analysis with age coded categorically (F(4, 261) = 4.74, p 
 ## Related Claims
 - [Participant age significantly moderates sex differences in visual-spatial working memory, which first appear in the 13-17 years age group](age-moderator-differences-appear-13-17.md) — related
 - [Task goal significantly moderates sex differences in navigation: recall and pointing tasks show larger male advantages than distance, learning, and verbal-instruction tasks](task-goal-moderates-navigation-sex-differences.md) — related
+- [Participant age moderates effects, with youths showing smaller quasi-experimental effects than young adults and adults](age-moderates-video-game-effects.md) — possibly the same claim (merge candidate)

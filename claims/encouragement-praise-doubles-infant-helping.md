@@ -49,3 +49,4 @@ Randomized experiment (Dahl et al., 2017) cited by the review: infants were rand
 - [Parents' praise styles were stable across child ages 14-38 months, with person praise declining and other praise increasing](praise-style-stability-toddlerhood.md) — related
 - [Parents' naturalistic process praise at child ages 14-38 months predicts children's incremental motivational frameworks at age 7-8](process-praise-toddlerhood-predicts-incremental-frameworks.md) — related
 - [Infant helping is transformed from participatory acts without prosocial intent around the first birthday to acts motivated by prosocial intent around the second birthday](helping-transforms-participatory-to-prosocial-motives.md) — related
+- [Book-sharing training increases infant prosocial helping in the Help Task](book-sharing-training-increases-prosocial-helping.md) — a narrower finding that bears on this claim

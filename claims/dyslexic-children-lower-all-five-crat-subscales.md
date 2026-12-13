@@ -50,3 +50,4 @@ Case-control evaluation of the Chinese Reading Ability Test among children diagn
 ## Related Claims
 - [Dyslexia prevalence does not differ significantly across grades 2 to 5 in Shantou primary school children](dyslexia-prevalence-stable-across-grades-2-5.md) — related
 - [Dyslexic readers score lower on post-training artificial script syllable, letter and word reading but not on basic visual symbol recognition](dyslexia-impaired-artificial-script-reading-posttest.md) — related
+- [Dyslexic and reading-level-matched normal readers do not differ in word recognition ability](no-word-recognition-difference-dyslexics-matched-normals.md) — reports the opposite

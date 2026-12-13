@@ -23,7 +23,7 @@ sources:
 # Deliberate Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (16 for, 8 mixed) · 38 studies (14 quant-synthesis, 8 causal, 7 review, 6 theoretical, 2 associational, 1 design), `q1`–`q4` · 11 of 38 report an effect size · 15 claims rest on one study
+> **Evidence** · 25 claims (17 for, 8 mixed) · 39 studies (14 quant-synthesis, 8 causal, 8 review, 6 theoretical, 2 associational, 1 design), `q1`–`q4` · 11 of 39 report an effect size · 16 claims rest on one study
 
 ## Conditional relationship
 
@@ -124,6 +124,7 @@ Re-read against the model on 2026-10-15; these two do not bear on its relationsh
 - [In this case, DP supervision of a therapist delivering Behavioral Activation coincided with improved client outcomes, with BDI falling from 31 at intake to 15 at final assessment](../claims/dp-supervision-case-bdi-improvement.md) [+W] — attached 2026-11-06 from Sacks (2025), which proposed "Choose clearly defined, behaviorally described treatments as the vehicle for DP skill training".
 - [Deliberate practice yields significantly higher OSCE scores than conventional lecture in trauma training for pre-clinical medical students](../claims/deliberate-practice-higher-osce-trauma-training.md) [+W] — attached 2026-11-07 from Kanoksin Suksan et al. (2025), which proposed "Use deliberate practice to complement, not replace, lecture-based instruction"; tests this page's relationship.
 - [Students taught with the deliberate practice assignments were 1.56 times more likely to answer phylogenetic final-exam questions correctly than comparison students, while nonphylogenetic performance was unchanged](../claims/deliberate-practice-phylogenetics-exam-odds.md) [+W] — attached 2026-11-10 from Hobbs F. Collin et al. (2013), which proposed "Recommend a deliberate practice approach to teaching difficult concepts in the life sciences"; tests this page's relationship.
+- [Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization](../claims/rr-moderators-criterion-text-difficulty.md) [+W] — attached 2026-12-13 from Stevens et al. (2017), which proposed "Use repeated reading with a fluent model, performance feedback, easier text, and a performance criterion to build fluency for students with LD"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

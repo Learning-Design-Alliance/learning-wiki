@@ -49,3 +49,4 @@ Narrative synthesis of web-based studies (Tables 3-4). The review states these c
 - [School gardening showed large effects on knowledge, preferences, and consumption of fruits and vegetables in primary school children](gardening-large-effects-fruits-vegetables-primary-school.md) — related
 - [Game-based school nutrition education consistently improves nutrition knowledge, attitudes, and psychosocial determinants, but evidence for sustained dietary behavior change is heterogeneous](game-based-nutrition-education-knowledge-gains-heterogeneous-behavior.md) — related
 - [Cooking, taste-testing, games, role-playing, and gardening had the greatest effects on nutrition outcomes in primary school children](cooking-taste-testing-games-role-playing-gardening-effective-primary-school.md) — related
+- [Interventions in line with suggestions from the children's-views synthesis tended to be more effective](interventions-aligned-with-views-synthesis-more-effective.md) — related

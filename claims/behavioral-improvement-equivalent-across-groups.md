@@ -59,3 +59,4 @@ Linear mixed models of parent and teacher BASC-2 externalizing scores in the ran
 - [Youth in both school-nurse-delivered conditions showed statistically significant improvements over time in anxiety severity, somatic symptoms, maladaptive thoughts, and avoidant behavior](school-nurse-calm-within-group-anxiety-improvement.md) — related
 - [B2S was associated with significant improvements in emotional, behavioral symptoms and in youth and parent self-efficacy, with mixed results across SDQ subscales](b2s-symptom-and-self-efficacy-improvements.md) — related
 - [OUT to IN did not effectively decrease preschoolers' externalizing behaviors](out-to-in-no-externalizing-behavior-reduction.md) — related
+- [Working memory training produced no changes in parent or teacher symptom ratings at home or school in children with ADHD](wm-training-no-rating-scale-effects-adhd.md) — related

@@ -57,3 +57,4 @@ Prospective comparative study in two French university hospitals: 24 first-year 
 - [Novice students' baseline variant identification (33.3%) exceeded residents' reported rates](novice-baseline-exceeds-residents-repeated-contact-needed.md) — related
 - [Mental imagery training developed epidural anesthesia technical skills as effectively as low-fidelity haptic simulators in novices](mental-imagery-as-effective-as-haptic-simulator.md) — related
 - [Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation](stai6-change-no-difference-btsf-em-residents.md) — related
+- [Nontechnical human factors strongly influence surgical performance, yet training remains focused on technical skills only](nontechnical-factors-influence-surgical-performance.md) — related

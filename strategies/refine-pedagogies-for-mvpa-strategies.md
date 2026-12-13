@@ -47,6 +47,7 @@ Based on their null MVPA findings and evidence from prior interventions (PACES, 
 ## Related Strategies
 
 - [Regular Physical Education (PE) Classes](regular-physical-education-pe-classes.md)
+- [For future RCT, reduce non-moving time in PE and increase MVPA, using process evaluation with accelerometry](future-rct-reduce-non-moving-pe-time-strategy.md)
 
 ## Examples
 -

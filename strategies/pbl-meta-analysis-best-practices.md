@@ -50,6 +50,7 @@ This strategy distills the article's recommendations for conducting a PBL meta-a
 - [Authors should provide clear, labeled details about their empirical work to support replication and meta-analysis](clear-labeled-reporting-for-replication.md)
 - [Plot separate caterpillar graphs for individual effect sizes and study effects](separate-caterpillar-plots-individual-and-study-effects.md)
 - [Consult a librarian before the literature search and a statistician before coding effect sizes](consult-librarian-and-statistician-for-meta-analysis.md)
+- [Searching and quality-assessment strategies for qualitative synthesis: purposive sampling, grey literature, and sensitivity analyses](qualitative-synthesis-searching-quality-strategy.md)
 
 ## Examples
 -

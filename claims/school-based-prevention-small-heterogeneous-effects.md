@@ -78,3 +78,4 @@ Meta-analytic synthesis across four outcomes. The article reports the "average e
 - One Life increases interest in higher education among at-risk rural youth — a narrower finding that bears on this claim
 - [The after-school program produced no differences on conduct problems, academic performance, school attendance, or targeted intermediate behaviors and attitudes](asp-no-effects-conduct-academic-attendance.md) — related
 - [Marijuana and alcohol use are associated with lower attendance, homework completion and grades, per the review's report](substance-use-associated-with-lower-achievement.md) — related
+- [Substance use reductions are smaller for alcohol and other substances (e.g., cocaine, heroin) than for marijuana and mixed substance use](substance-type-moderates-pre-post-reduction.md) — related

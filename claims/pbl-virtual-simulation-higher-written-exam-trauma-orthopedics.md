@@ -87,3 +87,4 @@ Assessor-blinded RCT of 50 clinical medical students interning at the First Affi
 - [Online PBL combined with lectures (experimental group 1) and the full combined mode (experimental group 2) both scored higher than lecture-only teaching on the theoretical exam, with no significant difference between the two experimental groups](online-pbl-plus-lbl-theoretical-exam-gains.md) — related
 - [Students in the experimental group achieved higher post-test scores than those in the control group in the 3D modeling course](experimental-group-higher-posttest-than-control.md) — related
 - [Students taught through traditional lecture-based instruction reported significantly higher satisfaction than students taught with AI assistants](traditional-lecture-students-report-higher-satisfaction.md) — related
+- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related

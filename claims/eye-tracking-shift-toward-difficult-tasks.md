@@ -68,3 +68,4 @@ Time-to-first-fixation analysis for the five difficulty levels: level four was s
 - [Secondary school students selecting tasks without guidance base most selections on content and rarely on difficulty or support level](students-select-tasks-mostly-on-content.md) — related
 - [Head and eye movements increase over time and with task difficulty during computer-based learning sessions.](head-eye-movements-increase-time-difficulty.md) — related
 - [People generally minimize effort by selecting easier options and reduce effortful engagement over time](people-minimize-effort-selecting-easier-options.md) — reports the opposite
+- [Starting training at an easier difficulty level produces faster learning that transfers to novel conditions, whereas starting difficult produces slow, specific learning](task-difficulty-progressions-affect-transfer.md) — related

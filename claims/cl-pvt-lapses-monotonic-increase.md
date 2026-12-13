@@ -51,3 +51,4 @@ Randomized parallel-group boarding-school experiment (SR n = 30, control n = 26)
 - [Negative mood was not significantly affected by a week of partial sleep deprivation in adolescents](cl-negative-mood-unaffected.md) — related
 - [Two nights of 9-h recovery sleep were insufficient to return sustained attention and subjective sleepiness to baseline after a week of sleep restriction](cl-two-recovery-nights-insufficient.md) — related
 - [After two nights of recovery sleep, sleep-restricted adolescents remained significantly poorer than the control group on both speed-of-processing tasks](cl-processing-speed-poorer-after-recovery.md) — related
+- [Simple attention/vigilance shows the largest effects of short-term total sleep deprivation, with moderate-to-large effect sizes for both lapses and reaction times](simple-attention-largest-sd-effect.md) — related

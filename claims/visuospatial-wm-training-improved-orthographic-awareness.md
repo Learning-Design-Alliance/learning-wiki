@@ -49,3 +49,4 @@ Double-blind randomized experiment with 22 Chinese children with dyslexia (11 pe
 - [Working memory, orthographic, phonological, and morphological training each show significant medium effects on Chinese children's literacy](medium-effects-wm-ortho-phono-morph-training.md) — a broader claim this one bears on
 - [Phonological n-back working memory training improved fast word naming speed in Chinese children with dyslexia](phonological-wm-training-improved-fast-word-naming.md) — related
 - [Game-based digital interventions significantly improve visuospatial working memory in children and adolescents with ADHD](game-based-interventions-improve-visuospatial-working-memory-adhd.md) — related
+- [Working memory training improved reading in children with ADHD: word decoding quality and text reading speed and accuracy improved, with decoding-quality gains sustained eight months later](wm-training-improves-reading-adhd.md) — related

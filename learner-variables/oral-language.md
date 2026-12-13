@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 234 claims (153 show a difference, 43 mixed, 38 no difference) · 165 studies (79 causal, 32 associational, 26 review, 23 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 51 of 165 report an effect size · 229 claims rest on one study
+> **Evidence** · 236 claims (154 show a difference, 43 mixed, 39 no difference) · 167 studies (79 causal, 32 associational, 27 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 51 of 167 report an effect size · 231 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -314,6 +314,8 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Gross motor skills show concurrent and longitudinal relations with language outcomes across infancy to early childhood, with 75% of reviewed articles reporting significant links even with covariates](../claims/gross-motor-language-relations-review.md) [+M] — measured as an outcome of the instruction studied
 - [Growth in duration of independent sitting from 3 to 5 months predicts receptive vocabulary at 10 and 14 months even controlling for concurrent general motor skills](../claims/sitting-growth-predicts-receptive-vocabulary.md) [+M] — measured as an outcome of the instruction studied
 - [Teacher training in instructional language modification improved students' written expression and listening comprehension, but gains were not maintained](../claims/teacher-language-modification-training-effects.md) [~M] — measured as an outcome of the instruction studied
+- [Fast ForWord shows no reliable effect on single word reading, passage comprehension, receptive language or expressive language compared with untreated control groups](../claims/fast-forword-no-effect-untreated-controls.md) [-M] — measured as an outcome of the instruction studied
+- [Reading comprehension impairment arises from weaknesses in a range of oral language skills including poor vocabulary, weak grammar and poor oral comprehension](../claims/reading-comprehension-impairment-oral-language-weakness.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

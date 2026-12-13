@@ -54,3 +54,4 @@ Gender-separated GPA trends from institutional data (Figure 2). The article repo
 - [Women who dropped STEM majors earned significantly higher STEM GPAs than men who dropped the same majors, with small-to-medium effect sizes.](women-dropping-stem-higher-gpa-than-men-dropping.md) — related
 - [Students who drop a major have lower GPAs than those who earn a degree in it, with gaps of roughly 0.6 grade points in the first STEM cluster and 0.2 in the second, widening over time in non-STEM](droppers-lower-gpa-than-degree-earners-gap-varies-by-cluster.md) — related
 - [Women who drop the first cluster of STEM majors earn significantly lower grades than men who persist, while women who drop the second cluster earn the same grades as men who persist](women-drop-cluster1-grades-midway-men-drop-persist.md) — related
+- [Women are less likely than men to identify as engineers, with first-year women below 50% identification](women-less-likely-identify-as-engineers.md) — related

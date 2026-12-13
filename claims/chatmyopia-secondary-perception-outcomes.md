@@ -48,3 +48,4 @@ Correlational analysis within the trial relating C-MISS-R satisfaction to three 
 - [ChatMyopia improved both the cognitive and affective subscales of patient satisfaction relative to leaflets](chatmyopia-cognitive-affective-subscales.md) — related
 - [ChatMyopia did not significantly reduce decision conflict compared with leaflets](chatmyopia-decision-conflict-null.md) — related
 - [In blinded human evaluation of open-ended patient questions, ChatMyopia scored significantly higher than GPT-4 and comparably to general eye care practitioners, with superior accuracy](chatmyopia-open-ended-qa-evaluation.md) — related
+- [Patient perception of physician empathy correlates strongly with patient satisfaction in general practice](gp-empathy-patient-satisfaction-correlation.md) — related

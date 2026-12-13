@@ -57,3 +57,4 @@ A corpus-level topic-modeling study analyzing 1,048 AIOL publications with BERTo
 - [Predictive analytics can benefit education only if educators heed how their use should differ from industry](predictive-analytics-benefit-heed-schooling-differences.md) — related
 - [BERTopic topic modeling of 24 NMLE sessions identified 25 topics, of which 10 increased in prominence, including non-organ-specific topics such as accountability and community health care](nmle-topic-modeling-ten-increasing-topics.md) — related
 - [The proposed semantic-driven topic model achieves higher topic coherence than LDA, ETM, and BERTopic on Zoom brainstorming transcripts](sbert-umap-hdbscan-model-higher-coherence-than-baselines.md) — related
+- [Generating analytical themes from descriptive themes yielded six analytical themes and ten intervention recommendations](analytical-themes-six-themes-ten-recommendations.md) — related

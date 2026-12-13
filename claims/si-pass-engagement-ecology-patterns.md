@@ -67,3 +67,4 @@ Correlation matrix computed for SI-PASS participants only, relating meeting atte
 - [Attendance at SI-PASS meetings correlates positively with final exam performance within the experimental group](si-pass-attendance-exam-correlation.md) — related
 - [In a quasi-experimental comparison, SI-PASS participants completed far more online exercises than non-volunteering students (d = .72)](si-pass-quasi-experimental-engagement-difference.md) — related
 - [In a randomized controlled trial, SI-PASS participation did not significantly improve final exam performance compared to a waiting-list control group](si-pass-rct-no-performance-effect.md) — related
+- [The control group attended more program days than the exercise group, but attendance did not correlate with change in brain activation](attendance-difference-not-linked-to-activation.md) — related

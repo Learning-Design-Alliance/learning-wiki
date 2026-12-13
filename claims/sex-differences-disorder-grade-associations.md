@@ -58,3 +58,4 @@ Stratified regression models with interaction tests on the register sample. Tabl
 - [The age-at-onset gradient in achievement holds for most disorders and both genders, but for anxiety disorders only in males](anxiety-onset-gradient-males-only.md) — related
 - [The association between mental disorder diagnosis and lower school achievement is more pronounced in female than male students](gender-difference-mental-disorder-gpa-females-stronger.md) — related
 - [Highest-qualification attainment differed by sex: more females achieved University Entrance while more males achieved NCEA level 1 or 2](highest-qualification-sex-differences-ncea.md) — related
+- [Gender differences in the mental health–dropout association are under-studied and discrepant](gender-differences-mental-health-dropout-discrepant.md) — related

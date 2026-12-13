@@ -55,3 +55,4 @@ Group comparison of 41 ADHD and 21 control children, all screened to exclude wor
 - [Children with only fluency difficulties read more correct words per minute than children with both decoding and fluency problems](fluency-only-difficulties-faster-than-combined.md) — related
 - [Children with ADHD exhibit significantly lower visual-motor integration and math and written language achievement than Non-ADHD peers, but intact visual perception and reading](adhd-lower-vmi-intact-visual-perception.md) — related
 - Verbally gifted adolescents with ADHD show poor recall and recognition on online memorization despite strong verbal fluency — related
+- [Working memory training improved reading in children with ADHD: word decoding quality and text reading speed and accuracy improved, with decoding-quality gains sustained eight months later](wm-training-improves-reading-adhd.md) — related

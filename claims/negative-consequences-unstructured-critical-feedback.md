@@ -48,3 +48,4 @@ Authors' interpretation in the Discussion, citing prior literature on unstructur
 - [Patient-generated ratings on physician-rating websites lack key properties of effective feedback: unverified, anonymous, unstructured, and uncensored](patient-ratings-lack-effective-feedback-principles.md) — related
 - [Narrative comments associated with low patient-generated physician ratings align well with the CanMEDS 2015 physician competency framework](patient-reviews-align-canmeds-roles.md) — related
 - [Contradictory feedback comments and supervisor disagreement within multi-supervisory teams negatively affected doctoral candidates](contradictory-feedback-supervisory-teams-harms-candidates.md) — related
+- [Negative feedback may stimulate behavioural change, except where comments are inconsistent with physicians' self-perceptions](negative-feedback-stimulates-change-unless-discrepant.md) — related

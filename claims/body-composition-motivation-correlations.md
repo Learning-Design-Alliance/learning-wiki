@@ -48,3 +48,4 @@ Pearson correlation analysis (Table 3) of motivation dimensions with physical ch
 - [Stepwise regressions: demotivation is explained by fat mass, academic performance and category, and external regulation by academic performance](regression-predictors-demotivation-external-regulation.md) — related
 - [Sport motivation dimensions correlate negatively with academic performance, most strongly external regulation in training and demotivation in competition](negative-motivation-academic-performance-correlations.md) — related
 - [U16 soccer players show significantly lower intrinsic motivation and higher demotivation in the precompetitive context than at baseline training](precompetition-lowers-intrinsic-motivation-u16-soccer.md) — related
+- [Evidence is mixed for health/fitness and body-related motives and for the nature and consequences of introjected regulation](mixed-evidence-motives-introjected.md) — related

@@ -67,3 +67,6 @@ Behavioral results from the combined Flanker-Go/No-Go task in 37 children. The s
 - [Among girls, higher cardiorespiratory fitness is associated with better information processing and inhibitory control of attention on the Flanker task](crf-girls-inhibitory-control-flanker.md) — related
 - [Four-year-olds show no reliable performance differences across feedback conditions in the flanker task](feedback-no-effect-4-year-old-flanker-performance.md) — related
 - [P3 amplitude was not modulated by either fitness or a single bout of aerobic exercise in children](p3-not-modulated-fitness-single-bout-stroth-2009.md) — related
+- [Reaction time interference control changed significantly more in favor of control schools than intervention schools (5.0 ms, p = 0.03), a finding the authors consider possibly spurious](control-favoring-interference-reaction-time-change.md) — related
+- [The incongruent flanker condition was more demanding than the neutral condition, while the NoGo condition was performed at near-ceiling accuracy by all children](flanker-incongruent-harder-nogon-ceiling.md) — related
+- [A 20-week multi-faceted school-based physical activity intervention produced no significant improvement in flanker task accuracy or reaction time on congruent or incongruent trials in adolescents](school-pa-intervention-null-flanker-primary-outcomes.md) — related

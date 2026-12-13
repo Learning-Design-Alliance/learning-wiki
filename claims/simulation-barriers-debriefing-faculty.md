@@ -50,3 +50,4 @@ The review's synthesis of barriers across included studies reports "insufficient
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — related
 - [System-level barriers including inadequate simulation-based training and lack of visual job aids constrain optimal MgSO4 practice](systemic-barriers-mgso4-training-job-aids.md) — related
+- [Evidence is insufficient to support an effect of CRM training on clinical care outcomes or long-term impacts](crm-training-insufficient-evidence-clinical-outcomes.md) — related

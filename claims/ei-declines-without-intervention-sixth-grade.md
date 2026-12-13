@@ -54,3 +54,4 @@ Repeated-measures analysis of the comparison group (n = 46) over four time point
 - [Students' NFC and academic interest declined in mean level over Grades 5–7 while achievement test scores increased](nfc-and-interest-decline-grades-5-7.md) — related
 - [Group 3 students’ empathic ability increased significantly after the two-term intervention and remained higher than their pre-intervention baseline at every subsequent time point](group3-empathy-increase-after-two-term-intervention.md) — related
 - [Academic achievement declined from university entrance grade to end-of-degree average in both groups, but the decline was significantly smaller for EI-program participants](experimental-group-grade-decline-significantly-smaller.md) — related
+- [Medical students' empathy increases in the first year but declines after the third year of medical school](medical-student-empathy-decline-training.md) — related

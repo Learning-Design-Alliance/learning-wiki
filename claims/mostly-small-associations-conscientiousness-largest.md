@@ -75,3 +75,4 @@ The review reports the largest coefficients: conscientiousness–academic adjust
 - [13 of 16 adjusted associations between achievement measures and openness/conscientiousness were statistically significantly positive](thirteen-of-sixteen-adjusted-associations-positive.md) — related
 - [Associations between psychosocial factors and academic performance are heterogeneous, with 13 of 45 studies reporting null or weak findings](heterogeneous-associations-null-findings-medical-students.md) — related
 - [Student ball speed showed only very weak (if any) correlation with personal characteristics such as height (r² = 0.09)](ball-speed-weak-correlation-height-r2-009.md) — a narrower finding that bears on this claim
+- [Conscientiousness is a significant predictor of academic success in medical school across prospective longitudinal studies.](conscientiousness-predicts-medical-school-academic-success.md) — related

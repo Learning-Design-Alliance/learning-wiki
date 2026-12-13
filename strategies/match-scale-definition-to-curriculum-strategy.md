@@ -44,7 +44,8 @@ Before selecting one of the identified rating scales for a medical education set
 - [Psychometric quality of the eight OSCE communication rating scales is mainly intermediate, and none received a positive or intermediate content validity rating](../claims/psychometric-quality-intermediate-content-validity-flaw.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Select a physician-patient communication measure based on the study aim and feasibility of the setting, given the measures' different rating perspectives](select-communication-measure-by-aim-and-feasibility.md)
 
 ## Examples
 -

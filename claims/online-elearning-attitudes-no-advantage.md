@@ -49,3 +49,5 @@ Narrative synthesis of 12 RCTs/cRCTs measuring attitudes via questionnaires; the
 - [Student satisfaction slightly favours online eLearning: 4 of 29 studies showed higher satisfaction online, 20 showed no difference](online-elearning-satisfaction-mixed.md) — related
 - [Online eLearning yields significantly greater skill acquisition than traditional learning in 6 of 15 studies, with mixed direction across trials](online-elearning-skill-acquisition-mixed.md) — related
 - [In anaesthesia education, e-learning shows no consistent benefit over traditional learning across trials](e-learning-no-consistent-benefit-anaesthesia.md) — related
+- [Student attitudes towards offline eLearning are generally no worse than towards traditional learning, with five studies more favourable and six showing no significant difference](offline-elearning-attitudes-no-worse-than-traditional.md) — related
+- [Offline eLearning produces knowledge gains at least equal to traditional learning, with significantly higher gains in 11 of 33 studies and no study favouring traditional learning](offline-elearning-knowledge-gains-equivalent-or-higher.md) — related

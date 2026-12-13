@@ -53,3 +53,5 @@ Linear mixed-effects analysis of seven-day pedometer data collected yearly from 
 - [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related
 - [No differences in daily light physical activity were found between EOtC and comparison groups](eotc-no-lpa-difference.md) — related
 - [Most reviewed interventions significantly increased physical activity, but BMI reductions did not reach significance and sedentary-lifestyle results were mixed](pa-increased-bmi-not-significant.md) — related
+- [Aerobically intense PE sessions produced significantly higher physical activity and MVPA and lower sedentary time than standard PE sessions in young children](intense-pe-higher-mvpa-than-standard-pe-young-children.md) — related
+- [PAAC children were more physically active across the day, on weekends, and in moderate-to-vigorous activity than control children](paac-increases-daily-physical-activity.md) — reports the opposite

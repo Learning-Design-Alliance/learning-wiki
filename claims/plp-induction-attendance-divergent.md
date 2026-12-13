@@ -54,3 +54,4 @@ Secondary outcome from the same cluster RCT, with attendance defined as a percen
 - [Students were divided on whether supported PLPs should be introduced in pre-clinical or clinical years, with a small majority favouring clinical years](plp-introduction-timing-divided.md) — related
 - [Students rated the supported PLP highly: most reported it enhanced their learning experience, used their plan, and recommended it for other rotations](plp-induction-high-student-satisfaction.md) — related
 - [Students most often recommended a one-to-one meeting with a supervisor plus a follow-up meeting as the best support for developing learning plans](students-prefer-one-to-one-plp-meeting-with-follow-up.md) — related
+- [The control group attended more program days than the exercise group, but attendance did not correlate with change in brain activation](attendance-difference-not-linked-to-activation.md) — related

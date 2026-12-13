@@ -50,3 +50,4 @@ Systematic review of 45 school-based PA intervention studies (14,523 participant
 - [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — a narrower finding that bears on this claim
 - [Across 20 studies using contemporary AGT/SDT constructs, PBL showed a near-zero effect (d = 0.022) on students' intrinsic or extrinsic motives for studying](pbl-near-zero-effect-contemporary-motivation-constructs.md) — related
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — related
+- [SDT-based interventions that support needs and autonomous motivation increase exercise behavior, though not all trials show between-group differences](sdt-based-interventions-increase-exercise.md) — related

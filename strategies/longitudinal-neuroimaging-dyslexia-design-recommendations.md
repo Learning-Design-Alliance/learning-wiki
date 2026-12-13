@@ -44,6 +44,7 @@ The review proposes concrete practices to improve longitudinal neuroimaging rese
 - [Prioritize longitudinal designs, detailed screen-time measures, and late-adolescent samples in future neuroimaging research](future-neuroimaging-longitudinal-detailed-measures.md)
 - [Theory-guided methodological practices for developmental neuroimaging: theory-based age groups, parametric task design, and process-analytical inference](theory-guided-developmental-neuroimaging-methods.md)
 - [Use learning-based neurophysiological indicators of speech-print mapping difficulty for early diagnosis and intervention of developmental dyslexia](rhythmic-stimulation-dyslexia-indicator-strategy.md)
+- [Analyze and report both oxygenated and deoxygenated hemoglobin in NIRS studies of young children, and prefer longitudinal or microgenetic designs](nirs-report-both-hemoglobins-longitudinal-design.md)
 
 ## Examples
 -

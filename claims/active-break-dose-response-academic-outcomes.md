@@ -78,3 +78,6 @@ Narrative synthesis of two dose studies: Janssen et al. compared no break, passi
 - [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — related
 - [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](active-break-moderators-intensity-deliverer.md) — related
 - [Only one study found acute inhibition benefits from a cognitively engaged 20-min active break, with effects lasting less than 40 minutes](acute-inhibition-benefit-transient-cognitively-engaged.md) — related
+- [The authors' hypothesis that acute cognitive effects of short exercise bouts accumulate over time was not confirmed](acute-exercise-effects-do-not-accumulate-9-weeks.md) — related
+- [A 9-week daily 10-min classroom exercise break program did not improve 9–12-year-old children's cognitive performance in selective attention, inhibition, or memory retrieval](daily-10-min-exercise-breaks-no-cognitive-improvement.md) — related
+- [Daily 10-min classroom exercise breaks increased children's moderate-to-vigorous physical activity during school hours by 2.9 min per day](exercise-breaks-increase-school-mvpa-2-9-min.md) — related

@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 209 claims (136 show a difference, 46 mixed, 27 no difference) · 99 studies (54 associational, 18 review, 12 causal, 10 quant-synthesis, 5 theoretical), `q1`–`q4` · 35 of 99 report an effect size · 209 claims rest on one study
+> **Evidence** · 211 claims (137 show a difference, 47 mixed, 27 no difference) · 100 studies (54 associational, 19 review, 12 causal, 10 quant-synthesis, 5 theoretical), `q1`–`q4` · 35 of 100 report an effect size · 211 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).
@@ -247,6 +247,8 @@ Personality traits are relatively stable individual differences, most often meas
 - [PSM-DID estimates show that an increase in head teacher praise improves adolescent non-cognitive skills while a decrease represses them](../claims/psmdid-praise-frequency-change-non-cognitive-skills.md) [+M] — measured as an outcome of the instruction studied
 - [Simulated raise of rural head teacher praise frequency to the urban level is estimated to narrow urban–rural gaps in adolescent non-cognitive skills](../claims/raising-rural-praise-to-urban-level-narrows-gaps.md) [+W] — measured as an outcome of the instruction studied
 - [Higher extraversion, agreeableness and conscientiousness, and lower neuroticism, are associated with high life skills among trainees](../claims/big-five-traits-associated-life-skills-lstcp.md) [+W] — learners who differ on it differ in outcomes
+- [Conscientiousness is a significant predictor of academic success in medical school across prospective longitudinal studies.](../claims/conscientiousness-predicts-medical-school-academic-success.md) [+M] — learners who differ on it differ in outcomes
+- [Conscientiousness predicts preclinical academic performance but is linked with worse performance in the clinical years in the Nottingham study.](../claims/conscientiousness-preclinical-not-clinical-years.md) [~M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

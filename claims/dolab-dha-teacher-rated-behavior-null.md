@@ -47,3 +47,4 @@ ITT analysis of teacher-rated Conners' (CTRS-L) behavior change scores: "no sign
 ## Related Claims
 - [In the DOLAB trial, parent-rated ADHD-type behavior problems were significantly reduced by DHA supplementation across the whole sample, while teacher-rated behavior showed no significant treatment effects](dolab-dha-parent-rated-behavior-reduction.md) — a broader claim this one bears on
 - [Teacher-rated behavior showed no significant associations with blood fatty acids, except an inverse relationship with anxiety](dolab-teacher-ratings-no-fatty-acid-association.md) — related
+- [The cognitive and behavioral measures were practical in this age group, with high compliance and each battery completed in under 40 minutes](cognitive-measures-practical-young-children.md) — related

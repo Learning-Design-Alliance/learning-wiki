@@ -52,3 +52,5 @@ Within-group change scores in the cluster-RCT were significant for all four arms
 - [Stroop reaction time decreased in both groups across all three phases, with no difference between standing desk and control classes](stroop-reaction-time-time-effect-no-group-difference.md) — related
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — reports the opposite
 - [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related
+- [The physical activity group showed within-group improvements in flanker speed and accuracy, while the wait-list control group showed no significant accuracy changes](pa-group-within-group-flanker-performance-improvements.md) — related
+- [A 20-week multi-faceted school-based physical activity intervention produced no significant improvement in flanker task accuracy or reaction time on congruent or incongruent trials in adolescents](school-pa-intervention-null-flanker-primary-outcomes.md) — reports the opposite

@@ -54,3 +54,4 @@ SOFIT observation study of 96 Intervention and 97 Control PE lessons over four y
 - [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related
 - [CLIL Physical Education lessons produce higher moderate-to-vigorous physical activity than non-CLIL lessons](clil-pe-higher-mvpa-than-non-clil.md) — related
 - [The individual teacher delivering PE explained a high proportion of variance in children's MVPA during lessons](teacher-explains-mvpa-variance.md) — related
+- [Aerobically intense PE sessions produced significantly higher physical activity and MVPA and lower sedentary time than standard PE sessions in young children](intense-pe-higher-mvpa-than-standard-pe-young-children.md) — related

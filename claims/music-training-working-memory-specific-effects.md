@@ -52,3 +52,4 @@ RCT post-training WISC III comparison (Table 3): digit span backward favoured mu
 - [Visuo-spatial WM measures (Span board forward and back) showed the largest improvements after training, while verbal measures improved less](visuo-spatial-wm-measures-largest-training-gains.md) — related
 - [Music training RCTs show improved verbal working memory (backward digit span), but not visuospatial or forward-span tasks](music-training-verbal-working-memory-backward-span.md) — reports the opposite
 - [The integrated program was associated with improved Digit Span Backward (working memory) performance but not Digit Span Forward performance](breakfast-morning-sport-improves-digit-span-backward-not-forward.md) — related
+- [Music training in children produces larger IQ and spatiotemporal-reasoning gains than control training](music-training-general-cognitive-gains.md) — related

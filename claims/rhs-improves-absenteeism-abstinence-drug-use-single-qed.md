@@ -55,3 +55,4 @@ The review's Results section reports the single eligible quasi‐experimental pr
 - [No school-based intervention model for students already using substances was found: all examined models were preventive or protective in approach](no-corrective-school-substance-model-exists.md) — related
 - [Fewer non-HPS students had consumed hashish or marijuana at least once](non-hps-fewer-hashish-marijuana-once.md) — related
 - [Marijuana and alcohol use are associated with lower attendance, homework completion and grades, per the review's report](substance-use-associated-with-lower-achievement.md) — related
+- [Substance use reductions are smaller for alcohol and other substances (e.g., cocaine, heroin) than for marijuana and mixed substance use](substance-type-moderates-pre-post-reduction.md) — related

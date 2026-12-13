@@ -67,3 +67,4 @@ Exploratory moderator analyses reported in the Limitations section, with results
 - [Learning disability status, gender, reading domain, and age do not significantly moderate the reading anxiety–achievement correlation](reading-anxiety-moderators-null.md) — related
 - [Sportsmanship orientation outcomes do not differ by gender or after-school sport participation in the SE intervention](se-sportsmanship-no-gender-afterschool-effects.md) — related
 - [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related
+- [Participant characteristics (gender, race/ethnicity, age, comorbidity, delinquency, baseline severity) show no significant association with substance use reduction](participant-characteristics-not-associated-with-reduction.md) — related

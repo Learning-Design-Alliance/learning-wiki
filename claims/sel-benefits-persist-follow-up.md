@@ -171,3 +171,4 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [Effects of adolescent SEL programs on self-regulation and interpersonal skills appear greater when evaluation occurs later after the intervention](sel-self-regulation-effects-greater-at-later-evaluation.md) — related
 - [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — possibly the same claim (merge candidate)
 - [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category](sel-intervention-no-positive-identity-gain.md) — reports the opposite
+- [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — a narrower finding that bears on this claim

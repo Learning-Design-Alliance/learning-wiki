@@ -65,3 +65,5 @@ Exploratory Bayesian regularized meta-analysis (BRMA with horseshoe priors, thre
 - [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — related
 - [Accommodation effects are moderated by accommodation type but not by grade level, test domain, or assessment source](accommodation-effects-moderated-by-type-not-grade-domain.md) — related
 - [Assessment instrument format is a major source of variability between study outcomes](assessment-format-moderator-variability.md) — related
+- [Recruitment strategy, country, demographics, study quality, and comparison-group design do not significantly moderate tailored intervention effects](null-moderators-recruitment-demographics-quality.md) — related
+- [Participant characteristics (gender, race/ethnicity, age, comorbidity, delinquency, baseline severity) show no significant association with substance use reduction](participant-characteristics-not-associated-with-reduction.md) — related

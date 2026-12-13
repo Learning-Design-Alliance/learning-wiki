@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 183 claims (139 for, 41 mixed, 3 against) · 123 studies (51 associational, 26 causal, 15 review, 11 qualitative, 10 quant-synthesis, 6 theoretical, 4 design), `q1`–`q4` · 32 of 123 report an effect size · 176 claims rest on one study
+> **Evidence** · 186 claims (141 for, 42 mixed, 3 against) · 124 studies (51 associational, 26 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 32 of 124 report an effect size · 179 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -240,6 +240,9 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Motivation predicted EFL achievement under formative assessment but not under conventional instruction](../claims/motivation-predicts-achievement-only-under-fa.md) [~W] — attached 2026-12-12 from Zhang H et al. (2025), which proposed "SDT-based framework of formative assessment as a motivational process satisfying autonomy, competence and relatedness".
 - [School-based PA interventions grounded in SDT or AGT produced changes in motivation in all 45 reviewed studies, with autonomous-motivation changes in 31.1%](../claims/school-pa-motivational-interventions-change-motivation.md) [+W] — attached 2026-12-13 from Vaquero-Solís et al. (2020), which proposed "Self-Determination Theory as the dominant framework for school-based PA motivational interventions".
 - [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](../claims/bpn-effects-school-pa-interventions.md) [+W] — attached 2026-12-13 from Vaquero-Solís et al. (2020), which proposed "Self-Determination Theory as the dominant framework for school-based PA motivational interventions".
+- [More autonomous forms of motivation show a consistent positive relation with exercise and physical activity behavior in adults](../claims/autonomous-motivation-predicts-exercise.md) [+W] — attached 2026-12-13 from Pedro J Teixeira et al. (2012), which proposed "SDT process model of exercise behavior"; tests this page's relationship.
+- [Competence satisfaction positively predicts exercise participation across a range of adult samples and settings](../claims/competence-satisfaction-predicts-exercise.md) [+W] — attached 2026-12-13 from Pedro J Teixeira et al. (2012), which proposed "SDT process model of exercise behavior"; tests this page's relationship.
+- [Evidence is mixed for health/fitness and body-related motives and for the nature and consequences of introjected regulation](../claims/mixed-evidence-motives-introjected.md) [~W] — attached 2026-12-13 from Pedro J Teixeira et al. (2012), which proposed "SDT process model of exercise behavior"; tests this page's relationship.
 
 ## The evidence by question
 

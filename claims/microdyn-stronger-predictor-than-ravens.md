@@ -52,3 +52,4 @@ Correlational analysis in the validation study comparing the stealth assessment 
 - [Adding MicroDYN rule application significantly improves prediction of overall problem solving, planning, tool usage, and evaluating progress, but not analyzing givens](rule-application-predicts-facets-except-analyzing-givens.md) — related
 - [Raven's and MicroDYN jointly explain 22% of variance in the stealth assessment estimate, with MicroDYN adding 5.7% unique variance beyond Raven's](regression-ravens-microdyn-unique-variance.md) — related
 - [Facet difficulty and intercorrelation patterns: analyzing givens was easiest, evaluating progress hardest, and planning correlated 0.98 with the overall estimate](facet-difficulty-and-intercorrelations.md) — related
+- [Exploratory Talk training improves reasoning skills, including non-verbal reasoning, and raises individual achievement](exploratory-talk-improves-reasoning-achievement.md) — related

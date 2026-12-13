@@ -47,3 +47,4 @@ The guidelines narrate a randomized controlled study of multisource feedback on 
 ## Related Claims
 - [Feedback usefulness from multisource feedback is enhanced by increasing its specificity, and specific, patient-sourced feedback on communication skills is most consistently used](msf-feedback-specificity-enhances-usefulness.md) — related
 - [In a randomized trial, MQI video-based coaching improved teachers' instruction on three MQI domains relative to control](mqi-coaching-randomized-trial-improved-instruction.md) — related
+- [MSF combined with tailored coaching produced measured improvement in professional behaviours in a single RCT of paediatricians](msf-coaching-rct-measured-behaviour-change.md) — related

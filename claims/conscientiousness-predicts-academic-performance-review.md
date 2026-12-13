@@ -63,3 +63,4 @@ Narrative review reporting, citing Spielmann et al. (2022), that "conscientiousn
 - [Cognitive ability is the strongest pretraining predictor of academic and military GPA](cognitive-ability-best-predictor-academic-military-gpa.md) — related
 - [Conscientiousness robustly predicts academic performance beyond cognitive ability](conscientiousness-predicts-academic-performance-beyond-cognitive-ability.md) — related
 - [Academic level significantly moderates personality-academic performance correlations, with correlations declining from primary to secondary and tertiary levels for all dimensions except Conscientiousness](academic-level-moderates-personality-performance.md) — related
+- [Conscientiousness predicts preclinical academic performance but is linked with worse performance in the clinical years in the Nottingham study.](conscientiousness-preclinical-not-clinical-years.md) — a narrower finding that bears on this claim

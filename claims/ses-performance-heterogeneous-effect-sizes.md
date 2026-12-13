@@ -48,3 +48,4 @@ Hedge's Q homogeneity test on the pooled effect size from the meta-analysis of t
 - [Students’ perception of the math teacher-student relationship partially mediates the link between school SES and math achievement](math-tsr-partially-mediates-school-ses-math.md) — related
 - [Creativity partially mediates the relationship between family capital and geography achievement](creativity-partially-mediates-family-capital-geography-achievement.md) — related
 - [Heterogeneity estimates suggested SBI effects varied across cases and studies, with LRRi the most homogeneous measure](sbi-heterogeneity-lrri-homogeneous.md) — related
+- [Socio-economic status, academic achievement and family support mediate the mental health–dropout association](mediating-factors-mental-health-dropout.md) — related

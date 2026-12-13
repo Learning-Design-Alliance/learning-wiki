@@ -9,7 +9,7 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-10-20
+source_checked: 2026-12-13
 sources:
   - id: diamond-adele-2012
     resource: "https://doi.org/10.1177/0963721412453722"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Training on working memory improves untrained working-memory tasks but not inhibition, and probably not reasoning; reasoning training does not improve working memory or processing speed. [→ Diamond Adele 2012](#diamond-adele-2012)
@@ -67,3 +67,5 @@ Narrative review synthesis of computer-based training studies; the review report
 - [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related
 - [Far transfer to untrained tasks and daily functioning defines cognitive stimulation effectiveness beyond near transfer, but far transfer is reported to a lesser degree](far-transfer-reported-to-lesser-degree.md) — related
 - [A computerized cognitive training embedding executive function activities in text comprehension exercises enhanced processes relevant for reading comprehension, verbal updating working memory, and nonverbal reasoning in primary school children](computerized-ef-training-enhanced-comprehension-relevant-processes.md) — reports the opposite
+- [The authors conclude that near-transfer gains from working memory training largely represent a narrow task-specific training effect rather than an increase in working memory as a cognitive function](wm-near-transfer-narrow-task-effect-interpretation.md) — related
+- [Working memory training showed no far transfer to other neuropsychological domains (attention, learning, memory) in children with ADHD](wm-training-no-far-transfer-np-domains-adhd.md) — a narrower finding that bears on this claim

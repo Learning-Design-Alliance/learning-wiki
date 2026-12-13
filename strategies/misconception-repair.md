@@ -71,6 +71,7 @@ Misconceptions are resistant to simple transmission of correct information; lear
 - [Use the elicit-confront-resolve strategy to structure tutorial questions that help students refine documented misconceptions](ecr-strategy-tutorial-question-sequencing.md)
 - [Confront pupils with a physically incorrect statement to create cognitive conflict and trigger verification and reasoning](incorrect-statement-cognitive-conflict-strategy.md)
 - [Use conceptual change texts to target known misconceptions in physics topics](conceptual-change-texts-pressure-strategy.md)
+- [Confront students with their misconceptions as a promising approach for achieving accurate statistical conceptions](confront-students-with-misconceptions.md)
 
 ## Examples
 - **Physics education research curricula** such as *Tutorials in Introductory Physics* (University of Washington) and *RealTime Physics* use pre-tutorial predictions, discrepant experiments, and guided reconciliation to repair force-and-motion misconceptions. [https://www.phys.washington.edu/groups/peg/](https://www.phys.washington.edu/groups/peg/)

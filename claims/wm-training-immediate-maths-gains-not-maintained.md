@@ -70,3 +70,4 @@ Mixed models at 3-month follow-up found the immediate maths gain had dissipated:
 - [Working memory training does not improve children's reading comprehension relative to an adaptive control group at either immediate or 3-month outcome](wm-training-no-reading-comprehension-transfer.md) — related
 - [The REPeaT trial hypothesizes that improvements in working memory will be associated with gains in decision-making, mathematics achievement, social skills, behaviour, and quality of life (far transfer)](wm-gains-hypothesized-transfer-functional-outcomes-tbi.md) — related
 - [Working memory training yields reliable immediate improvements on verbal and visuospatial working memory measures (intermediate transfer)](wm-training-intermediate-transfer-gains.md) — related
+- [Working memory training did not significantly improve mathematics performance in children with ADHD](wm-training-no-math-effect-adhd.md) — reports the opposite

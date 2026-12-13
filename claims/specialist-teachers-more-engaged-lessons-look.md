@@ -53,3 +53,4 @@ SOFIT observations of lesson context and teacher behaviour in the LOOK trial, an
 - [The specialist PE intervention reduced daily sedentary time in boys but not girls in the final two years](specialist-pe-reduced-sedentary-time-boys-look.md) — related
 - [Specialist PE teachers were more effective in improving anaerobic abilities than generalist teachers, while no difference in aerobic abilities was observed](specialist-pe-anaerobic-not-aerobic-advantage.md) — related
 - [Children taught PE by specialist PE teachers show significantly greater improvement in overall physical fitness (PFI) than children taught by generalist teachers](specialist-pe-teachers-greater-pfi-improvement.md) — related
+- [Teacher participation in PAAC lessons was positively associated with students' physical activity levels during lessons](teacher-modeling-associated-with-student-activity.md) — related

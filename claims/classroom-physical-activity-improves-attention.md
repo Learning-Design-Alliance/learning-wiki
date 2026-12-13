@@ -165,3 +165,4 @@ A registered systematic review of single (acute) bouts of classroom movement bre
 - [Task-relevant physical activity integrated into math teaching increased math achievement (review reports Have et al., 2018)](task-relevant-activity-math-achievement-gain.md) — related
 - [Active breaks do not negatively affect students' attention: no negative effect was found in any included study](active-breaks-do-not-compromise-attention.md) — related
 - [By Spring, children in Tools classrooms showed better real-world self-regulation than control children: they got back to work after breaks and could work unsupervised far longer](tools-rct-real-world-self-regulation.md) — related
+- [The authors' hypothesis that acute cognitive effects of short exercise bouts accumulate over time was not confirmed](acute-exercise-effects-do-not-accumulate-9-weeks.md) — related

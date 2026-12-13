@@ -72,3 +72,4 @@ The review's secondary-outcome search found no randomized trial evidence on adve
 - [The effect of offline computer-based digital education on cognitive skill gain compared with text-based learning is uncertain (very low grade evidence)](ocde-vs-text-based-cognitive-skills-uncertain.md) — related
 - [Self-debriefing is cost-effective when willingness-to-pay is ≤Can$200, while instructor debriefing is preferred when WTP >Can$300](self-debriefing-cost-effective-wtp-threshold-200.md) — related
 - [Evidence on costs and adverse effects of offline digital education is nearly absent: only 1 study reported costs and none reported adverse or unintended effects](offline-education-costs-adverse-effects-evidence-gap.md) — related
+- [Cost evidence for offline digital education is sparse: four studies reported setup costs but none compared costs between intervention and control groups](offline-digital-education-cost-evidence-sparse.md) — related

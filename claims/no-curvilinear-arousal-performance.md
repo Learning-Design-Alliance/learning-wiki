@@ -54,3 +54,4 @@ Model-comparison tests adding a quadratic arousal term to each regression model 
 - [The relationship between OET and final-test recall followed a skewed inverted-U, with performance predicted to decrease as OET approaches 1](inverted-u-oet-recall.md) — related
 - [Common and exceptional problems elicit distinct speed-accuracy profiles: curvilinear for common problems versus linear for exceptional problems, converging in older and higher-achieving students](speed-accuracy-profiles-differ-by-problem-type.md) — related
 - [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](overmotivation-worse-anagram-performance.md) — reports the opposite
+- [The original Yerkes-Dodson Law is task-difficulty dependent (linear for simple, curvilinear for complex tasks), and the single inverted-U version is a historical misrepresentation](yerkes-dodson-original-dual-linear-curvilinear.md) — related

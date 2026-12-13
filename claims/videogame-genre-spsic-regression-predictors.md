@@ -53,3 +53,4 @@ Multiple regression on the 523-child sample: videogame genres by scenario relate
 - [Girls' social problem-solving scores exceed boys' overall and in the Turkish sample but not in the British sample](girls-higher-spsic-turkish-not-british.md) — related
 - [Switching from strategy building to puzzle solving overcame the implementation impasse](puzzle-solving-overcame-implementation-impasse.md) — related
 - [Regression analysis shows puzzle application significantly predicts knowledge and motivation scores](regression-puzzle-application-predictors.md) — related
+- [Game genre moderates effects, with action/violent game players showing larger effects than nonspecific and puzzle game players in quasi-experimental studies](game-genre-moderates-effects.md) — related

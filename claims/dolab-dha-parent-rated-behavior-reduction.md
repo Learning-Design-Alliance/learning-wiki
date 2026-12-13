@@ -68,3 +68,5 @@ ITT analysis of the CPRS-L sub-scales: "Significant differences in favor of Acti
 - [In the DOLAB trial, teacher-rated behavior showed no significant differences between DHA and placebo on any Conners' sub-scale or global scale except Perfectionism](dolab-dha-teacher-rated-behavior-null.md) — a narrower finding that bears on this claim
 - [Teacher-rated behavior showed no significant associations with blood fatty acids, except an inverse relationship with anxiety](dolab-teacher-ratings-no-fatty-acid-association.md) — related
 - [Blood Omega-3 LC-PUFA concentrations in a large sample of UK schoolchildren were well below adult cardiovascular health recommendations](dolab-low-blood-omega3-status-uk-children.md) — related
+- [The cognitive and behavioral measures were practical in this age group, with high compliance and each battery completed in under 40 minutes](cognitive-measures-practical-young-children.md) — related
+- [Parent-rated behavior differences favoring the intervention were significant unadjusted but only the Cognitive Problems/Inattention scale remained significant after adjustment](cprs-inattention-favors-intervention-adjusted.md) — related

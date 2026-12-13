@@ -55,3 +55,4 @@ Experiment 2 assigned 88 Dutch secondary students (46 ninth-grade novices, 42 te
 - [Small-group discussion of a problem activates relevant prior knowledge, more than doubling free recall of propositions about the underlying process](problem-analysis-activates-prior-knowledge.md) — related
 - [Novices and experts benefit alike from problem analysis before reading; the treatment-by-expertise interaction is not significant](problem-analysis-benefits-novices-and-experts-alike.md) — possibly the same claim (merge candidate)
 - [Problem analysis through small-group discussion is particularly effective at eliciting explanatory rather than descriptive propositions](problem-analysis-favors-explanatory-propositions.md) — related
+- [Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled](pbl-discussion-no-increase-inaccurate-propositions.md) — related

@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 201 claims (131 show a difference, 35 mixed, 35 no difference) · 137 studies (61 causal, 30 associational, 26 quant-synthesis, 14 review, 4 design, 2 theoretical), `q1`–`q4` · 53 of 137 report an effect size · 192 claims rest on one study
+> **Evidence** · 204 claims (132 show a difference, 37 mixed, 35 no difference) · 139 studies (62 causal, 30 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 53 of 139 report an effect size · 195 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -255,6 +255,9 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [Dosage predicted growth in WIAT-III Word Reading, intervention regular word reading, and SfV in the SfV condition only](../claims/dosage-predicts-growth-word-reading-sfv.md) [~M] — measured as an outcome of the instruction studied
 - [Invented spelling intervention shows no advantage over phonemic awareness instruction on kindergarten foundational reading skills](../claims/invented-spelling-intervention-no-foundational-reading-gain.md) [-W] — measured as an outcome of the instruction studied
 - [rPA-coupled cognitive training did not significantly improve word or pseudoword reading accuracy relative to waitlist; equivalence was not tested](../claims/no-between-group-reading-accuracy-gain-dd.md) [-M] — measured as an outcome of the instruction studied
+- [Older hearing-impaired listeners showed much smaller generalisation gains than younger normally hearing listeners on untrained word recognition](../claims/cbat-generalisation-smaller-older-hearing-impaired.md) [~M] — measured as an outcome of the instruction studied
+- [Training set size moderates on-task word recognition gains: larger trained sets (600 words) yielded smaller improvements (about 20%) than smaller sets (150 words; 40–55%)](../claims/cbat-set-size-moderates-word-gains.md) [~W] — measured as an outcome of the instruction studied
+- [Working memory training improved reading in children with ADHD: word decoding quality and text reading speed and accuracy improved, with decoding-quality gains sustained eight months later](../claims/wm-training-improves-reading-adhd.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

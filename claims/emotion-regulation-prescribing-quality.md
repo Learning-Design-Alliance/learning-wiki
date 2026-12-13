@@ -81,3 +81,4 @@ Narrative synthesis reporting the empathy–prescription null from the review's 
 - [Specific patient verbal and non-verbal behaviour appears to shape GP communication, including reduced empathy and altered structuring](patient-behaviour-shapes-gp-communication.md) — related
 - [Cognitive shortcuts involving race, ethnicity, or gender can contribute to health care disparities, and feedback is a useful strategy to address them](cognitive-shortcuts-bias-disparities-feedback.md) — related
 - [No measurable change in opioid prescribing followed pain management education delivered via the app](no-opioid-prescribing-change.md) — related
+- [Patient perception of physician empathy correlates strongly with patient satisfaction in general practice](gp-empathy-patient-satisfaction-correlation.md) — related

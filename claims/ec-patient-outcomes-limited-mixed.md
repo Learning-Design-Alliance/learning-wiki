@@ -75,3 +75,4 @@ Narrative synthesis reporting the mixed obstetric findings and, separately, that
 - [Early clinical exposure is associated with higher empathy scores regardless of gender and academic year](ece-higher-empathy-scores.md) — related
 - [In a Spanish RCT, widows whose family physician was trained in bereavement care experienced poorer emotional outcomes than widows in the control group](spanish-rct-bereavement-training-poorer-widow-outcomes.md) — a narrower finding that bears on this claim
 - [Greater clinical experience predicts higher competence and lower insecurity but does not moderate training gains](clinical-experience-predicts-competence-insecurity-not-gains.md) — related
+- [Physicians with positive psychosocial attitudes use more empathic emotional statements and their patients offer more psychosocial information](physician-attitudes-empathic-communication-information.md) — related

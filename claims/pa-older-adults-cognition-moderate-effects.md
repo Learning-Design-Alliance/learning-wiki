@@ -50,3 +50,4 @@ A meta-analysis of 39 RCTs in adults over 50 found PA improved cognition with an
 - [CCT improves processing speed with a moderate effect, the largest domain effect, though with large heterogeneity](cct-processing-speed-moderate-effect.md) — related
 - [CCT shows no significant effects on executive functions or attention in healthy older adults](cct-no-effect-executive-attention.md) — related
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
+- [Aerobic exercise in older adults is associated with enhanced cognitive performance across studies, designs, and measures](aerobic-exercise-cognition-older-adults.md) — related

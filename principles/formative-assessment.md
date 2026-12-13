@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 87 claims (59 for, 28 mixed) · 84 studies (34 causal, 14 quant-synthesis, 14 review, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 21 of 84 report an effect size · 72 claims rest on one study
+> **Evidence** · 89 claims (60 for, 29 mixed) · 85 studies (34 causal, 15 review, 14 quant-synthesis, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 21 of 85 report an effect size · 74 claims rest on one study
 
 ## Description
 
@@ -176,6 +176,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Behavioral engagement (time on feedback page) mediates the effect of individual performance feedback on writing performance improvement](../claims/behavioral-engagement-mediates-feedback-effect-writing.md) [+W] — attached 2026-12-11 from Fleckenstein et al. (2024), which proposed "Provide rubric-based individual performance feedback to foster student engagement, especially for low achievers"; tests this page's relationship.
 - [Peer tutors receiving structured formative assessment reported significantly higher teaching self-efficacy than control tutors (η2 = 0.15)](../claims/pal-fa-tutor-teaching-self-efficacy.md) [+W] — attached 2026-12-12 from Zhang D et al. (2025), which proposed "Embed structured formative assessment (Mini-CEX, DOPS, and reflective teaching journals with faculty feedback) within peer-assisted learning to raise teaching quality and learner outcomes".
 - [Peer tutors receiving structured formative assessment reported significantly lower teaching anxiety than control tutors (η2 = 0.14)](../claims/pal-fa-tutor-teaching-anxiety-reduced.md) [+W] — attached 2026-12-12 from Zhang D et al. (2025), which proposed "Embed structured formative assessment (Mini-CEX, DOPS, and reflective teaching journals with faculty feedback) within peer-assisted learning to raise teaching quality and learner outcomes".
+- [Grading one-minute papers is associated with worse subsequent test performance, so non-grading is recommended](../claims/grading-omp-worsens-performance.md) [+W] — attached 2026-12-13 from David R. Stead (2005), which proposed "The one-minute paper should be kept anonymous and ungraded because anonymity encourages open responses and grading reduces learning value"; tests this page's relationship.
+- [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](../claims/anonymous-omp-response-rates-decline-with-overuse.md) [~W] — attached 2026-12-13 from David R. Stead (2005), which proposed "The one-minute paper should be kept anonymous and ungraded because anonymity encourages open responses and grading reduces learning value".
 
 ## Source verification and open tests
 

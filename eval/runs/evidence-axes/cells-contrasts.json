@@ -148066,5 +148066,109 @@
  "mastery-learning\trepeated reading to a high performance criterion (200 WCPM)\trepeated reading to a low performance criterion (123 WCPM)": {
   "label": "higher vs lower mastery criterion",
   "treatment_is_a": true
+ },
+ "active-learning\tcompleted one-minute papers\tdid not complete one-minute papers": {
+  "label": "one-minute papers vs no one-minute papers",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning\tcompetitive learning": {
+  "label": "cooperative learning vs competitive learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning\tcontrol methods": {
+  "label": "cooperative learning vs control methods",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning\tindividualistic learning": {
+  "label": "cooperative learning vs individualistic learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tone-minute paper\tlectures": {
+  "label": "one-minute papers vs lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tregular OMP completion\tno OMP completion": {
+  "label": "one-minute papers vs no one-minute papers",
+  "treatment_is_a": true
+ },
+ "active-learning\tregular OMP completion\tnon-completion of OMPs": {
+  "label": "one-minute papers vs no one-minute papers",
+  "treatment_is_a": true
+ },
+ "active-learning\tregularly completed one-minute papers\tdid not complete one-minute papers": {
+  "label": "one-minute papers vs no one-minute papers",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based mail intervention\tcontrol": {
+  "label": "autonomy-supportive intervention vs control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tSDT-based treatment\tcontrols": {
+  "label": "autonomy-supportive intervention vs control",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tself-chosen encoding strategy\ttaught specific encoding strategy": {
+  "label": "self-chosen strategy vs assigned strategy",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tconventional therapy including direct vocabulary teaching\tnot stated": {
+  "label": "explicit instruction vs unspecified instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsystematic phonic teaching plus phonological awareness training\tunspecified comparison": {
+  "label": "explicit instruction vs unspecified instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsystematic phonics plus phonological-awareness training\tnot stated": {
+  "label": "explicit instruction vs unspecified instruction",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tMSF plus tailored coaching session\tno MSF": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tmultisource feedback\tno feedback or pre-feedback/usual practice": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback disagreed with by physicians\tfeedback consistent with physicians’ views": {
+  "label": "Disagreeing vs agreeing feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback from credible, knowledgeable raters familiar with the physician’s work\tfeedback from raters perceived as lacking relevant knowledge or familiarity": {
+  "label": "Credible/knowledgeable raters vs non-credible/uninformed raters",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback from honest and unbiased raters\tfeedback from less honest or biased raters": {
+  "label": "Honest/unbiased raters vs dishonest/biased raters",
+  "treatment_is_a": true
+ },
+ "feedback-type\tmore negative feedback ratings\tfewer negative feedback ratings": {
+  "label": "More negative vs fewer negative feedback ratings",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnegative and/or self-inconsistent feedback\tpositive and/or self-consistent feedback": {
+  "label": "Negative/inconsistent vs positive/consistent feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tnegative comments\tpositive comments confirming good professional practice": {
+  "label": "Negative vs positive feedback comments",
+  "treatment_is_a": true
+ },
+ "feedback-type\tself-rating higher than others' ratings\tself-rating not higher than others' ratings": {
+  "label": "Self-overrating vs no self-overrating",
+  "treatment_is_a": true
+ },
+ "feedback-type\twritten comments from raters\tnumerical score only": {
+  "label": "Written comments vs numerical scores only",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tdynamic tailoring with iterative assessments and feedback\tstatic tailoring based on one baseline assessment": {
+  "label": "Dynamic iterative assessment and feedback vs static baseline assessment",
+  "treatment_is_a": true
+ },
+ "learner-difference\t2019–2020 to 2021–2022 post-COVID cohorts using online PBL\t2018–2019 pre-pandemic cohort using online PBL": {
+  "label": "post-COVID cohorts vs pre-pandemic cohort",
+  "treatment_is_a": true
  }
 }

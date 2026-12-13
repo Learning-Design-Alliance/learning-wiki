@@ -47,3 +47,4 @@ Outcome mapping across all 60 included articles in the scoping review. The revie
 ## Related Claims
 - [Gamified clinical skill learning produces a large positive effect on knowledge acquisition in undergraduate nursing students](gamified-learning-large-knowledge-gains-nursing.md) — related
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — related
+- [Knowledge gains were the most common outcome assessed in the reviewed literature (90/184, 49%, 95% CI 42-56%)](knowledge-gains-most-common-outcome.md) — a broader claim this one bears on

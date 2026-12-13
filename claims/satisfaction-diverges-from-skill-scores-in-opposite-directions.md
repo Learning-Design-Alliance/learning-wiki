@@ -47,3 +47,4 @@ Across all participants, simulated patients' general "satisfaction with the cons
 ## Related Claims
 - [General satisfaction with the consultation correlates positively with ComCare total scores, more strongly for simulated-patient ratings than student self-ratings](satisfaction-correlates-comcare-total-scores.md) — related
 - [Final-year medical students self-rated their communication and interpersonal skills significantly higher than simulated patients rated them](students-self-ratings-exceed-simulated-patient-ratings-comcare.md) — related
+- [Patient perception of physician empathy correlates strongly with patient satisfaction in general practice](gp-empathy-patient-satisfaction-correlation.md) — related

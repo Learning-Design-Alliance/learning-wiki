@@ -54,3 +54,4 @@ Review synthesis of mediation analyses across 11 studies assessing mediating fac
 - [The moderated-mediation effect of family resilience on the ACEs-curiosity-in-learning relationship is significantly greater for Black than for White children](moderated-mediation-curiosity-greater-black-children.md) — related
 - [Each additional ACE type is associated with 25% lower odds of high school graduation in a nationally representative longitudinal sample](each-additional-ace-25-percent-lower-graduation-odds.md) — a narrower finding that bears on this claim
 - [Sleep duration, mental health, and cognitive performance mediate the screen time–academic performance association](sleep-mental-health-cognition-mediate-screen-academic-association.md) — related
+- [Socio-economic status, academic achievement and family support mediate the mental health–dropout association](mediating-factors-mental-health-dropout.md) — a narrower finding that bears on this claim

@@ -244,3 +244,4 @@ Open questions include how the effect interacts with learner control over pacing
 - [The narration advantage over on-screen text persists when verbal and visual materials are presented sequentially (Experiment 2)](modality-effect-persists-sequential-exp2.md) — a narrower finding that bears on this claim
 - [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](narration-beats-on-screen-text-exp1.md) — a narrower finding that bears on this claim
 - [Presentation order of sequential verbal and visual materials does not affect learning (Experiment 2)](no-order-effect-sequential-exp2.md) — a narrower finding that bears on this claim
+- [Communication channel does not moderate tailored intervention effects: print, computer, and automated phone delivery do not differ significantly](communication-channel-no-difference-tailored-effects.md) — related

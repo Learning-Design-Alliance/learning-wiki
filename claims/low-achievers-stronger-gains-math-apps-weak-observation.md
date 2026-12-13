@@ -56,3 +56,4 @@ Post-hoc subgroup observation from the RCT, not a randomized subgroup comparison
 - [Both study arms showed large learning gains of about 30% above pretest scores from using the LIFE app](large-learning-gain-both-arms-life-app.md) — related
 - [Children in both trial arms improved their arithmetic fluency significantly, with the support arm improving to a greater extent](safmeds-both-arms-fluency-improvement.md) — related
 - [Training with four digital learning app games improved preschoolers' mathematical competence gains compared to a control group](app-training-improves-tema3-gains-preschoolers.md) — related
+- [The intervention showed no significant effect on mathematics skills overall, despite a significant gender-by-school-type interaction](school-pa-intervention-null-mathematics.md) — related

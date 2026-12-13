@@ -66,3 +66,4 @@ A 10-week juggling study using diffusion tensor imaging, attributed to Shi et al
 ## Related Claims
 - [Training reconfigures the P300 topographic distribution, expanding negative frontal-central areas and narrowing positive parieto-occipital areas with increased amplitudes](p300-topographic-reconfiguration-after-training.md) — related
 - [Structured soccer sessions improved attention, working memory, planning, and inhibition in children relative to sedentary controls](soccer-intervention-cognitive-gains-children.md) — related
+- [Neuroimaging measures can index individual differences in training success in elderly, as shown by DTI fractional anisotropy change relating to memory improvement](dti-fa-predicts-individual-training-success-elderly.md) — related

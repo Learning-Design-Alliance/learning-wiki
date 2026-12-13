@@ -48,3 +48,4 @@ Heterogeneity analysis of the meta-analytic sample using Cochran's Q and I2. Var
 - [Effect sizes for the EI–AP association are highly heterogeneous across studies (I2 = 96%, Q = 1,206.16)](ei-ap-association-high-heterogeneity.md) — possibly the same claim (merge candidate)
 - [Pooled EI–AP associations differ substantially across specific EI instruments, from Z = 0.02 (EM) to Z = 0.94 (EQBI)](ei-instrument-variation-ap-association.md) — related
 - [Emotional intelligence is significantly, low-to-moderately associated with academic performance in secondary education (Z = 0.26)](ei-academic-performance-meta-association-z026.md) — related
+- [Variability in the nature connectedness–happiness effect across samples is significant and moderate (I² = 54.89%)](nature-connectedness-happiness-heterogeneity-moderate.md) — related

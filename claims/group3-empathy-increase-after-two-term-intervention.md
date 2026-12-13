@@ -50,3 +50,4 @@ Repeated measures ANOVA of empathy at six time points (T1 January 2015 to T6 Jul
 - [Without intervention, trait EI remains stable in the first year and significantly decreases during the second year (6th grade)](ei-declines-without-intervention-sixth-grade.md) — related
 - [Nursing students who received narrative medicine education combining theory with clinical practice showed higher empathic ability than students receiving regular courses](narrative-medicine-theory-practice-higher-empathy.md) — related
 - [The three intervention groups differed significantly in internship scores but not in graduation thesis achievement or empathic ability on omnibus ANOVA](omnibus-anova-internship-significant-thesis-not.md) — related
+- [Medical students' empathy increases in the first year but declines after the third year of medical school](medical-student-empathy-decline-training.md) — reports the opposite

@@ -53,3 +53,4 @@ The review's synthesis of task/metric consensus across validity studies: absence
 - [Dry-lab training promotes technical skill development more than VR training](dry-lab-training-exceeds-vr-robotic-skills.md) — related
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — related
 - [ANOVA on da Vinci task time at test 2 (exercise 3) revealed a significant difference, with the cognitive training group slower than the simulator and control groups](anova-t2-exercise3-group2-slower.md) — related
+- [A systematic review of VR laparoscopy metrics found construct validation data unequivocal only for time in four simulators and score in one, contradictory for all other metrics](vr-laparoscopy-metrics-unequivocal-time-only.md) — related

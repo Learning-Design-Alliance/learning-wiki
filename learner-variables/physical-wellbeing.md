@@ -13,7 +13,7 @@ generated:
 # Physical Well-Being
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 282 claims (175 show a difference, 62 mixed, 45 no difference) · 158 studies (58 associational, 50 causal, 21 review, 19 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 41 of 158 report an effect size · 277 claims rest on one study
+> **Evidence** · 283 claims (175 show a difference, 62 mixed, 46 no difference) · 159 studies (58 associational, 51 causal, 21 review, 19 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 41 of 159 report an effect size · 278 claims rest on one study
 
 ## Description
 Physical well-being covers a learner's overall physical health: nutrition, regular physical activity and fitness, and good sleep. The LVN's case for it is that the benefits reach beyond the body: learners in good health benefit in cognitive skills, focus and mood, which can support academic performance, and in the early years it frames the same idea as physical fitness, with regular exercise strengthening cognitive skills. Exercise is described as particularly helpful for learners with ADHD. Physical activity tends to fall during adolescence, and for adults, education can itself improve health as health literacy grows and learners become better able to advocate for their needs. Body mass index is the one measure the LVN lists. It overlaps with [sleep](sleep.md), which is one of its components, and with [attention](attention.md) and [executive function](executive-function.md), which are among the outcomes exercise is linked to.
@@ -328,6 +328,7 @@ Physical well-being covers a learner's overall physical health: nutrition, regul
 - [P3 amplitude was not modulated by either fitness or a single bout of aerobic exercise in children](../claims/p3-not-modulated-fitness-single-bout-stroth-2009.md) [-M] — learners who differ on it differ in outcomes
 - [High-intensity exercise concurrently administered impairs convergent thinking in unfit individuals, while rest may similarly impair convergent thinking in regular exercisers](../claims/high-intensity-exercise-impairs-convergent-thinking.md) [~M] — an instructional effect differs with it
 - [In cross-sectional studies, MVPA, VPA, indoor physical activity, and prone position show favourable associations with motor development while LPA and outdoor physical activity are primarily null](../claims/mvpa-vpa-prone-favourable-motor-development-cross-sectional.md) [~M] — learners who differ on it differ in outcomes
+- [Daily 10-min classroom exercise breaks for 9 weeks had no effect on children's aerobic fitness](../claims/exercise-breaks-no-fitness-effect.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Body Mass Index (BMI)**: a measure of body fat calculated from height and weight.

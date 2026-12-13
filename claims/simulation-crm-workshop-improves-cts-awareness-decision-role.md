@@ -55,3 +55,4 @@ Evaluator-rated CTS mean rater scores pre- versus post-workshop for the three in
 - [A single 90-minute NTS seminar improves medical students' situation awareness and team working behaviours in simulated emergencies, but not task management](nts-seminar-improves-situation-awareness-and-teamwork-behaviours.md) — related
 - [Adverse safety events were more likely in teams with lower scores in communication, situational awareness, decision-making and leadership/followership, but not patient-friendliness](cts-domain-scores-error-association.md) — related
 - [Simulations with at least one observed error had lower mean overall CTS teamwork scores than simulations with no observed error (5.76 vs 7.16)](error-simulations-lower-mean-cts.md) — related
+- [CRM training in acute care produces a large effect on behaviours (d=1.25)](crm-training-large-behaviour-effect-acute-care.md) — related

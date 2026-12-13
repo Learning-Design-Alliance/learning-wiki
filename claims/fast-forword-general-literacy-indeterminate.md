@@ -55,3 +55,6 @@ The WWC synthesis covering measures including the Clinical Evaluation of Languag
 - [The extent of evidence for Fast ForWord is small for alphabetics and reading fluency and medium to large for comprehension and general literacy achievement](fast-forword-extent-of-evidence-ratings.md) — related
 - [Auditory training programs such as Fast ForWord do not have reliable effects on reading performance according to meta-analytic reviews](fastforword-auditory-training-no-reliable-reading-effects.md) — a broader claim this one bears on
 - [Fast ForWord computer-assisted intervention produced gains in all conditions with no differential benefit over active control](fast-forword-no-differential-benefit.md) — related
+- [A high-quality randomised field trial excluded from the meta-analysis for insufficient reported data found non-significant Fast ForWord effects consistent with the review's null findings](borman-field-trial-consistent-null.md) — related
+- [Conventional forms of therapy show larger effects on key language and reading outcomes than Fast ForWord, per prior meta-analyses cited by the review](conventional-therapy-larger-effects-than-fast-forword.md) — related
+- [Fast ForWord shows no reliable effect on any outcome measure compared with active control groups receiving alternative treatment](fast-forword-no-effect-active-controls.md) — related

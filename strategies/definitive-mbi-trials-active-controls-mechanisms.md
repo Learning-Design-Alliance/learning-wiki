@@ -57,6 +57,7 @@ The review recommends that future evaluations of MBIs for youth move beyond smal
 - [Future evaluations of the e-learning should reduce participant time-burden and boost retention through incentives, multiple reminders, gatekeeper support, and workplace-embedded designs](reduce-time-burden-boost-retention-health-professional-trials.md)
 - [Use cognitive-task indicators and experimental mindfulness-training trials instead of GPA-based performance measures](cognitive-tasks-and-experimental-mindfulness-trials-strategy.md)
 - [Future MBI-for-teachers research should use theoretical frameworks, randomised controlled trials with active and business-as-usual controls, longer follow-ups, and consensus outcome measures](mbi-teacher-research-design-recommendations.md)
+- [Future youth meditation research should use larger RCTs with diverse samples, measure mediators such as mindfulness, and follow CONSORT reporting guidelines](youth-meditation-research-recommendations.md)
 
 ## Examples
 -
