@@ -82,3 +82,5 @@ Mixed 2 × 2 ANOVA on PPVT-IV standard scores (pretest, posttest) in the randomi
 - [No intervention-control difference in receptive vocabulary (PPVT) gains over the school year](no-group-difference-receptive-vocabulary-ppvt-gains.md) — related
 - [The intervention showed no significant effect on the canonical PPVT form B general vocabulary measure](ppvt-b-null-vocabulary-effect.md) — related
 - [The intervention significantly improved children's receptive vocabulary on a context-sensitive test, with effects persisting six months after the intervention](ppvt-c-vocabulary-gains-persistent-follow-up.md) — related
+- [On a direct child comprehension measure, the training benefit was not quite significant by ANCOVA but a gain-score comparison showed a significant medium-sized benefit](bs-training-direct-comprehension-mixed.md) — related
+- [The intervention improved receptive vocabulary (PPVT-4 adjusted mean difference 5.3, effect size 0.35)](caregiver-emt-improves-receptive-vocabulary-ppvt.md) — reports the opposite

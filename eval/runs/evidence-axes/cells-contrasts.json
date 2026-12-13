@@ -148170,5 +148170,313 @@
  "learner-difference\t2019–2020 to 2021–2022 post-COVID cohorts using online PBL\t2018–2019 pre-pandemic cohort using online PBL": {
   "label": "post-COVID cohorts vs pre-pandemic cohort",
   "treatment_is_a": true
+ },
+ "active-learning\tblended task-oriented flipped classroom\ttraditional lecture-based classroom": {
+  "label": "flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tblended task-oriented flipped classroom\ttraditional lecture-based classroom teaching": {
+  "label": "flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\ttraditional didactic lecture": {
+  "label": "flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with pre-class videos and in-class group discussion\ttraditional didactic lecture": {
+  "label": "flipped classroom vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped-classroom post-test\tflipped-classroom pre-test": {
+  "label": "post-test vs pre-test",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer or near-peer teaching\tunspecified comparison": {
+  "label": "peer or near-peer teaching vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\tinstructor-centered lectures": {
+  "label": "team-based learning vs instructor-centered lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning (TBL)\tinstructor-centered lectures": {
+  "label": "team-based learning vs instructor-centered lectures",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning lectures\tinstructor-centered lectures": {
+  "label": "team-based learning vs instructor-centered lectures",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8 weeks of specific phonics training\t8-week no-training period": {
+  "label": "specific phonics training vs no training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8 weeks of specific sight word training\t8-week no-training period": {
+  "label": "specific sight-word training vs no training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tPeyton 4-step teaching approach\tstandard training": {
+  "label": "Peyton 4-step teaching approach vs standard training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tabridged COVID-19 guidelines\tbaseline before guidelines": {
+  "label": "abridged COVID-19 guidelines vs pre-guideline baseline",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcaregiver instruction in language facilitation strategies\tusual care": {
+  "label": "caregiver instruction in language-facilitation strategies vs usual care",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcaregiver-implemented Enhanced Milieu Teaching\tusual care": {
+  "label": "caregiver-implemented Enhanced Milieu Teaching vs usual care",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tcaregiver-implemented Enhanced Milieu Teaching\tusual-care control": {
+  "label": "caregiver-implemented Enhanced Milieu Teaching vs usual care",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tdirect instruction via monologue video lecture\tpre-intervention quiz": {
+  "label": "direct instruction via monologue video lecture vs pre-intervention quiz",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\teight-week dialogic book-sharing training\tno-intervention control": {
+  "label": "dialogic book-sharing training vs no intervention",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit multiplication instruction\tconstructivist multiplication instruction": {
+  "label": "explicit multiplication instruction vs constructivist multiplication instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit multiplication instruction\tregular classroom instruction": {
+  "label": "explicit multiplication instruction vs regular classroom instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\timagery instructions\tstandard instructions": {
+  "label": "imagery instructions vs standard instructions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tinteractive imagery instructions\tstandard paired-associate instructions": {
+  "label": "interactive imagery instructions vs standard paired-associate instructions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tphonics training rather than sight word training\tsight word training rather than phonics training": {
+  "label": "phonics training vs sight-word training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tretrieval-practice strategy instructions\tneutral instructions": {
+  "label": "retrieval-practice strategy instructions vs neutral instructions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-based instruction\tbaseline without schema instruction": {
+  "label": "schema-based instruction vs no schema instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-based instruction\tgeneral-strategy instruction": {
+  "label": "schema-based instruction vs general-strategy instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-broadening tutoring\tno tutoring": {
+  "label": "schema-broadening tutoring vs no tutoring",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-broadening tutoring with equations\tcontrol": {
+  "label": "schema-broadening tutoring with equations vs control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-broadening with six transfer features\tcontrol": {
+  "label": "six-feature schema-broadening instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tschema-broadening with three transfer features\tcontrol": {
+  "label": "three-feature schema-broadening instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsix-feature schema-broadening instruction\tcontrol instruction": {
+  "label": "six-feature schema-broadening instruction vs control instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsix-feature schema-broadening instruction\tnarrower schema-broadening instruction": {
+  "label": "six-feature schema-broadening instruction vs narrower schema-broadening instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsystematic caregiver instruction in language facilitation strategies\tusual care": {
+  "label": "caregiver instruction in language-facilitation strategies vs usual care",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tsystematic caregiver instruction using teach-model-coach-review\tusual care": {
+  "label": "systematic caregiver instruction using teach-model-coach-review vs usual care",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttraditional-lecture post-test\ttraditional-lecture pre-test": {
+  "label": "traditional-lecture post-test vs traditional-lecture pre-test",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\twhole-class schema-broadening instruction plus small-group tutoring\tsmall-group schema-broadening tutoring without whole-class instruction": {
+  "label": "whole-class schema-broadening instruction plus small-group tutoring vs small-group tutoring alone",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tautomated feedback for instructors outside the U.S.\tno automated feedback for instructors outside the U.S.": {
+  "label": "automated feedback vs no automated feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tautomated feedback for returning instructors\tno automated feedback for returning instructors": {
+  "label": "automated feedback vs no automated feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tchecked automated feedback\tdid not check automated feedback": {
+  "label": "checked automated feedback vs unchecked automated feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tchecked the automated feedback\tdid not check the automated feedback": {
+  "label": "checked automated feedback vs unchecked automated feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\thuman verbal feedback\tstandard BLS without continuous feedback": {
+  "label": "human verbal feedback vs no continuous feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tinstructors checking automated feedback\tcontrol group": {
+  "label": "checked automated feedback vs no checked automated feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tmechanical audio-visual feedback\tstandard BLS without continuous feedback": {
+  "label": "mechanical audio-visual feedback vs no continuous feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treal-time chest-compression feedback\tmanual compressions without real-time feedback": {
+  "label": "real-time chest-compression feedback vs no real-time feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treal-time chest-compression feedback\tno real-time feedback": {
+  "label": "real-time chest-compression feedback vs no real-time feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treal-time chest-compression feedback during BLS training\tno real-time chest-compression feedback during BLS training": {
+  "label": "real-time chest-compression feedback vs no real-time feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treal-time chest-compression quality monitor\tno real-time monitoring": {
+  "label": "real-time chest-compression feedback vs no real-time feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treal-time simulator feedback\tmanual compressions without real-time feedback": {
+  "label": "real-time simulator feedback vs no real-time feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\treal-time simulator feedback during CPR training\tCPR training without real-time feedback": {
+  "label": "real-time simulator feedback vs no real-time feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tstandard BLS training\thuman feedback training": {
+  "label": "human feedback vs standard BLS without continuous feedback",
+  "treatment_is_a": false
+ },
+ "feedback-presence\tstandard BLS training\tmechanical feedback training": {
+  "label": "mechanical feedback vs standard BLS without continuous feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tInstructor-student dyads received feedback on seven shared commonalities\tStudents received commonality feedback about students from another school; instructors received no dyad feedback": {
+  "label": "dyad-specific vs non-dyad-specific feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thuman feedback\tmechanical feedback": {
+  "label": "human vs mechanical feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thuman feedback\tno feedback": {
+  "label": "human feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thuman verbal feedback\tmechanical audio-visual feedback": {
+  "label": "human vs mechanical feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thuman verbal feedback\tmechanical audio-visual feedback device": {
+  "label": "human vs mechanical feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thuman verbal feedback\tstandard BLS without continuous feedback": {
+  "label": "human feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thuman verbal feedback\tstandard BLS without feedback": {
+  "label": "human feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\thuman verbal feedback (hfCPR)\tmechanical audio-visual feedback device (mfCPR)": {
+  "label": "human vs mechanical feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tmechanical audio-visual QCPR feedback\thuman verbal feedback": {
+  "label": "human vs mechanical feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tmechanical audio-visual QCPR feedback\tstandard BLS without feedback": {
+  "label": "mechanical feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tmechanical feedback\tno feedback": {
+  "label": "mechanical feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tmechanical feedback training\thuman feedback training": {
+  "label": "human vs mechanical feedback",
+  "treatment_is_a": false
+ },
+ "gamification\tgamified e-learning module\tabridged COVID-19 prehospital guidelines": {
+  "label": "Gamified e-learning module vs abridged COVID-19 guidelines",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified e-learning module after guidelines\tbaseline before intervention": {
+  "label": "Post-intervention vs pre-intervention baseline",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified e-learning module after guidelines\tguidelines only": {
+  "label": "Gamified e-learning module vs guidelines only",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified e-learning module plus abridged guidelines\tabridged guidelines alone": {
+  "label": "Gamified e-learning module plus abridged guidelines vs abridged guidelines alone",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified e-learning module plus guidelines\tabridged prehospital guidelines": {
+  "label": "Gamified e-learning module plus guidelines vs abridged guidelines alone",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified e-learning module plus guidelines\tguidelines only": {
+  "label": "Gamified e-learning module plus guidelines vs guidelines only",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified flipped classroom\tflipped classroom only": {
+  "label": "Gamified flipped classroom vs routine flipped classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified flipped classroom\troutine flipped classroom": {
+  "label": "Gamified flipped classroom vs routine flipped classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified flipped classroom with Moodle game elements\troutine flipped classroom without gamification": {
+  "label": "Gamified flipped classroom vs routine flipped classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified flipped classroom with quizzes, badges, leaderboards, levels, ranks and points\troutine flipped classroom without gamification": {
+  "label": "Gamified flipped classroom vs routine flipped classroom",
+  "treatment_is_a": true
+ },
+ "gamification\tguidelines plus gamified e-learning module\tabridged COVID-19 guidelines": {
+  "label": "Gamified e-learning module plus guidelines vs abridged guidelines alone",
+  "treatment_is_a": true
+ },
+ "media-design\tinstructor face shown in the video corner\tinstructor face shown only during the introduction": {
+  "label": "persistent instructor image vs introductory-only instructor image",
+  "treatment_is_a": true
+ },
+ "media-design\tinstructor-present video\taudio-only video": {
+  "label": "instructor-present video vs audio-only",
+  "treatment_is_a": true
+ },
+ "media-design\tinstructor-present video\tinstructor-absent video": {
+  "label": "instructor-present video vs instructor-absent video",
+  "treatment_is_a": true
  }
 }

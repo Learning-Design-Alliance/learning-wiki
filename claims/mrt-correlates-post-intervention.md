@@ -54,3 +54,4 @@ Kendall's tau B correlation analysis in the 38-student cohort: MRT scores correl
 - [Visuospatial ability (MRT-A) was not significantly associated with competency improvement in this HoloLens tutorial format](mrt-a-not-associated-competency-gain-hololens.md) — related
 - [Mental rotation ability moderated elective-course gains: Theory-group students with high MRT scores improved significantly more than low-MRT peers, while Magic Mirror improvement was independent of MRT score.](mrt-moderates-anatomy-radiology-gains.md) — related
 - [Students' learning independence correlates positively with science learning outcomes (r = 0.563 school A; r = 0.717 school B)](independence-outcomes-positive-correlation-grade-viii-medan.md) — related
+- [The MRT score by intervention interaction showed only a marginal trend toward significance, and PFT and MR scores showed no significant interaction](mrt-interaction-marginal-trend-regression.md) — related

@@ -58,3 +58,4 @@ Null result from the RCT's word reading measures (standardized test, reading wit
 - [Embodied learning gains do not differ between low and high baseline performers within the movement group](no-low-high-performer-difference-within-move.md) — related
 - [MAST significantly improves language in four-to-five-year-old children (d = 0.2)](mast-improves-language-first-year-school.md) — related
 - [Whole-body and hand motor interventions improved letter-sound knowledge with long-term retention for whole-body movement, but no immediate word-reading gains (review reports Damsgaard et al., 2022)](motor-movement-letter-sound-knowledge-gains.md) — a broader claim this one bears on
+- [The PLAYMORE interventions are founded in embodied learning theory, coupling a specific movement to every letter sound and executing couplings left to right in the reading direction](playmore-movement-sound-coupling.md) — related

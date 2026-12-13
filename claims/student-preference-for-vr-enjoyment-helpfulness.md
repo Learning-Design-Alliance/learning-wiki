@@ -58,3 +58,4 @@ Attitudinal questions administered to the same randomized treatment groups in th
 - [Participant reception of VR-modified video was polarized: 2D viewers reported higher average enjoyment, knowledge gained, and engagement, while exactly half of 3D viewers preferred VR to traditional lecture](polarized-reception-vr-vs-2d-video.md) — related
 - [Immersive VR conditions outperform 2D video on knowledge retention, and Game-VR yields the highest overall preparedness](game-vr-highest-preparedness.md) — related
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
+- [Participants in the stereoscopic 3D AR group enjoyed the learning session more than participants in the other two groups, while perceived knowledge gain did not differ](ar-group-enjoyed-session-more-perceived-gain-equal.md) — related

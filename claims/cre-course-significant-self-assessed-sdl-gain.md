@@ -51,3 +51,4 @@ Paired-samples t-test on the 89 students who completed the five-item SDL self-as
 - [Within the PBL-FC group all self-directed learning dimensions improve from pre- to post-class, while the traditional group shows no significant within-group change](pbl-fc-within-group-sdl-gains.md) — related
 - [PBL-FC teaching produces significantly higher total self-directed learning ability scores than traditional lecture-based teaching in ophthalmology undergraduates](pbl-fc-higher-total-self-directed-learning.md) — related
 - [First-year students' self-perceived development of transversal competences associated with entrepreneurship rose from pre-test to post-test after working with the POL methodology, in one single-group pre-post study with no comparison group](pol-increases-transversal-entrepreneurial-competences.md) — related
+- [PBL produces greater gains in self-directed learning ability than SDL in nursing students](pbl-greater-sdla-gains-than-sdl-nursing.md) — related

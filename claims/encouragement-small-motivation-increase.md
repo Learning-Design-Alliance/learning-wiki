@@ -50,3 +50,4 @@ Secondary analysis of the endline-survey subsample of the crossover field experi
 - [The encouragement effect on exam grades is larger for initially more able students, contradicting the preregistered hypothesis that lower-ability students would gain more](encouragement-grades-higher-ability-heterogeneity.md) — related
 - [Encouragement messages do not reduce students’ test anxiety before exams](encouragement-no-test-anxiety-effect.md) — related
 - [In the baseline-survey subsample, encouragement raised self-efficacy more for anxious students and for students with low baseline self-confidence](encouragement-self-efficacy-anxious-low-confidence.md) — related
+- [The intervention had no main effect on course-specific motivation (self-concept, self-efficacy, intrinsic and utility values)](no-intervention-effect-course-specific-motivation.md) — related

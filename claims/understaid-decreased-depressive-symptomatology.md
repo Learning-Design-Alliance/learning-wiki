@@ -77,3 +77,4 @@ Pilot randomized controlled pre-post trial; paired-sample comparison within the 
 - [Caregiver satisfaction with understAID was low, with 66.7% rating the application unacceptable overall](understaid-low-satisfaction-66-7-unacceptable.md) — possibly the same claim (merge candidate)
 - [understAID use produced no change in caregivers' sense of competence or caregiving satisfaction, plausibly because participants were experienced caregivers](understaid-no-change-competence-satisfaction.md) — related
 - [Technical acceptability of understAID was split overall and lowest among smartphone users](understaid-technical-ratings-device-dependent.md) — related
+- [The intervention did not increase caregiver stress (P = .15, effect size −0.16)](caregiver-emt-no-caregiver-stress-increase.md) — related

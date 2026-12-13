@@ -50,3 +50,4 @@ Pearson correlations computed among posttest variables in the intervention group
 - [Number of video viewings correlates with confidence and satisfaction; device type does not relate to outcomes](viewing-frequency-correlates-confidence-satisfaction.md) — related
 - [Perceived usefulness of the mobile video correlates strongly with motivation, confidence, and satisfaction](perceived-usefulness-correlates-with-affective-outcomes.md) — related
 - [Self-confidence, learner satisfaction, and critical thinking were positively intercorrelated, with the strongest association between learner satisfaction and critical thinking](pap-smear-outcome-correlations.md) — related
+- [After gamified FC intervention, motivation, confidence, knowledge, performance and preparation intensity were positively intercorrelated at T2](gamified-fc-t2-variable-correlations.md) — related

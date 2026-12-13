@@ -49,6 +49,7 @@ For university teachers adopting smartphone-based experimental exercises, the ar
 
 - [Train students and teachers on academic mobile-phone use and introduce it gradually in small doses](train-and-gradual-mobile-learning-introduction.md)
 - [Adopt mobile learning and train faculty to produce mobile-fitted teaching materials](adopt-mobile-learning-train-faculty-strategy.md)
+- [Adopt smartphone-based experimental exercises in existing course structures without altering the classical course structure](adopt-smartphone-exercises-without-altering-course-structure.md)
 
 ## Examples
 -

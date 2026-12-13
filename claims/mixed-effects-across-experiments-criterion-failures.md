@@ -71,3 +71,4 @@ In both experiments, instructed students did not apply the three-recall criterio
 - [In eSpark quests requiring three post-quiz attempts, students reached the 80 percent mastery criterion only 14 percent of the time](espark-post-quiz-mastery-failure-rate.md) — related
 - [Items retrieved successfully more often during learning were more likely to be recalled on a final test, in two experiments and in a medical-student cross-over study](repeated-retrieval-success-predicts-final-recall.md) — related
 - [Retrieval practice instructions improved final recall of translations in Experiment 1](retrieval-instructions-improve-final-recall-exp1.md) — related
+- [During the instructed study sessions 1 and 2, strategy instructions did not produce significant differences in testing or (correct) retrieval behaviour](no-strategy-instruction-effect-study-sessions.md) — related

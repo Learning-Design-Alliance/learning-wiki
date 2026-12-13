@@ -63,3 +63,4 @@ Post-program satisfaction questionnaire (N = 71, five-point scale) covering desi
 - [Participants reported high satisfaction with the e-learning course](high-satisfaction-elearning-course.md) — related
 - [Experimental-group teachers reported high social validity for the brief praise training programme](high-social-validity-brief-praise-training.md) — related
 - [85% of experimental-group students expressed overall satisfaction with the AI-integrated platform's learning experience](85-percent-satisfaction-ai-platform.md) — related
+- [Participants evaluated the Microsim pre-course programme favourably, with 79% willing to recommend it to colleagues](microsim-favourable-user-evaluation.md) — related

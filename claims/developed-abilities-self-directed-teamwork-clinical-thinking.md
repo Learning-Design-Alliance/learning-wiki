@@ -52,3 +52,4 @@ Focus group theme Developing abilities: students said “active cognitive proces
 - [Nursing students raised concerns about group formation, teaching pace, evaluation methods, and off-task risk during self-directed study](concerns-grouping-pace-evaluation-self-discipline.md) — related
 - [More flipped classroom residents self-reported improved communication, problem-solving, information-retrieval and teamwork abilities than lecture-based residents](fc-residents-self-reported-learning-ability-gains.md) — related
 - [Nursing students reported enhanced academic self-efficacy and professional identity after the in-class flipped classroom](enhanced-self-efficacy-and-professional-identity.md) — related
+- [Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability](tfc-student-experience-reported-competency-gains.md) — related

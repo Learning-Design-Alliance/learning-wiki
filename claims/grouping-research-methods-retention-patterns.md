@@ -52,3 +52,4 @@ Between-subjects ANOVA of the concept-grouping test (sorting 24 concepts into si
 - [Knowledge scores decline significantly but slightly between the immediate test and the two-month retention test in both the Virtual Patient and lecture groups](knowledge-decline-over-time-both-formats.md) — related
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
 - [Retention declines with retention-interval length but school-learning forgetting curves decline more slowly and level off rather than falling steeply](school-forgetting-curve-levels-off.md) — a broader claim this one bears on
+- [A 4-8 week interval is sufficient to reliably assess knowledge retention because much of the 3-month decline already appears by 4 weeks](four-to-eight-week-retention-assessment-window.md) — related

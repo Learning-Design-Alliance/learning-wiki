@@ -49,3 +49,4 @@ Cross-over preference question administered after participants tried the other t
 - [Posttraining scores on intracorporeal knot-tying were significantly higher in the TBT group than the SBT group](tbt-higher-intracorporeal-knot-tying-posttest.md) — related
 - [Training on a tablet-based box trainer is noninferior to a standard box trainer for improving total basic laparoscopic skills test scores in novices](tbt-noninferior-total-score-improvement.md) — related
 - [Both TBT and SBT training produce significant within-group improvement in total scores and all 4 FLS tasks](both-trainers-significant-skill-gains.md) — related
+- [Significantly more low fidelity group students would have preferred to be in the other (high fidelity) group](lofi-students-preferred-other-group.md) — reports the opposite

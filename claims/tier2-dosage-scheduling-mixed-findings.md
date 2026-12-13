@@ -86,3 +86,4 @@ The review reports this randomized first-grade scheduling study comparing three 
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — related
 - [Control group students were significantly more likely to receive small-group intervention support than the program group (32% compared with 23%).](control-group-more-small-group-support.md) — related
 - [Tier 2 RtI reading interventions produce statistically significant gains in word reading and related skills](tier2-reading-interventions-effective.md) — related
+- [Combining whole-class schema-broadening instruction with small-group tutoring yields better outcomes than either tier alone](two-tier-schema-instruction-combination.md) — related

@@ -48,6 +48,7 @@ The authors recommend that repeated mandatory video viewing be integrated before
 ## Related Strategies
 
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)
+- [Provide supplemental flexible e-learning before and after hands-on CPR training to prepare participants and reinforce learning](supplemental-elearning-around-hands-on-cpr-training.md)
 
 ## Examples
 -

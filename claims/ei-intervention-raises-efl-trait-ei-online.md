@@ -55,3 +55,4 @@ Mixed between-within ANOVA on TEIQue-ASF pre/post scores of 67 learners (experim
 - [EITP significantly improves both trait EI (EQ-i factors) and skill-based EI (STEU and STEM) after the intervention](eitp-improves-eqi-and-steu-stem.md) — related
 - [Descriptively, experimental-group students' emotional intelligence totals rose over the program while control-group totals fell, with divergent sub-dimension patterns](descriptive-ei-gains-experimental-declines-control.md) — related
 - [Aislados did not significantly improve trait emotional intelligence](aislados-no-trait-ei-improvement.md) — reports the opposite
+- [An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size](ei-programme-improves-eq-i-posttest-trainee-teachers.md) — related

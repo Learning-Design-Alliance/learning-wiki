@@ -62,3 +62,4 @@ Pooled random-effects correlations between ER difficulties and the three burnout
 - [Interventions show no significant effects on exhaustion, cynicism, or reduced efficacy in students](interventions-nonsignificant-burnout-symptoms.md) — related
 - [The pooled prevalence of burnout among university students in low- and middle-income countries is 12.1%](lmic-university-student-burnout-pooled-prevalence-12-1.md) — related
 - [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — related
+- [Pooled effect sizes for all outcome variables ranged between .34 and .68, described as relatively strong](pooled-effect-sizes-034-to-068.md) — related

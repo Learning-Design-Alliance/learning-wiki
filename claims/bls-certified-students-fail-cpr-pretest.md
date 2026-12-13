@@ -53,3 +53,4 @@ Pretest assessment before feedback in each training session showed certified stu
 - [Practical compression-rate performance (57.17%) falls significantly below theoretical knowledge (96.76%) among emergency healthcare providers](cpr-compression-rate-theory-practice-gap.md) — related
 - [Any form of BLS training and current certification are associated with higher competency, while experience and CPR frequency are not](bls-training-certification-competency-association.md) — related
 - [BLS certification coverage is low and often expired, with 50.8% certified and 52.5% of certificates expired](low-expired-bls-certification-rates.md) — related
+- [Nursing students trained with VR CPR achieved significantly higher cardiac compression scores than students trained with face-to-face BLS](vr-cpr-higher-cardiac-compression-score.md) — related

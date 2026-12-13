@@ -62,3 +62,4 @@ Follow-up comparison in the same trial: all three parent-rated outcomes were sig
 - [An 8-week teacher-delivered Alert Program intervention produced no significant change in children's teacher-rated disruptive behavior frequency (SESBI Intensity Scale) in remote Aboriginal community schools](alert-program-no-effect-sesbi-intensity.md) — related
 - [Sensitivity analysis for children attending five or more lessons replicated the main results, except parent-rated ECBI Intensity increased significantly post-intervention](five-plus-lessons-sensitivity-analysis.md) — related
 - [Teacher-rated disruptive behavior problem ratings decreased significantly post-intervention but rose significantly above baseline at follow-up](sesbi-problem-post-decrease-followup-increase.md) — related
+- [FSSP improved father-reported intensity of child behavioral difficulties, with only a trend for observed child problems](fssp-improves-child-behavior-outcomes.md) — related

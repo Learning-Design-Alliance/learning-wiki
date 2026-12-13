@@ -57,3 +57,4 @@ Baseline assessment of 155 medical students, of whom 73 (62.9%) reported additio
 - [Video training and instructor-led training produce no statistically significant difference in PPE donning scores one month after training](video-vs-instructor-donning-no-significant-difference.md) — related
 - [Observed safety threats during simulated COVID-19 intubation clustered in six domains: PPE donning/doffing, intubation preparation, circuit setup, environmental protection, communication, and drug/equipment access](simulation-safety-threat-domains-covid-intubation.md) — related
 - [Most prehospital personnel could not accurately reconstruct PPE donning or doffing sequences despite improved PPE choice](donning-doffing-sequence-reconstruction-failure.md) — related
+- [Donning and doffing sequence accuracy remained very poor after either learning modality, with no participant correctly describing the doffing sequence](donning-doffing-sequences-incorrect-both-groups.md) — related

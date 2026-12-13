@@ -68,3 +68,4 @@ Descriptive inspection of fitted learning curves at the pre-training baseline se
 - [Behavioral learning curves in a procedural working memory task are better fit by an exponential model than a linear model across five training sessions](exponential-model-behavioral-procedural-learning-curves.md) — related
 - [Subcortical but not cortical activation-trajectory parameters classify BDNF genotype above chance in an exploratory decision-tree analysis](subcortical-trajectories-classify-bdnf-genotype.md) — related
 - [Repeated procedural training produces exponential decay of brain activation in a distributed set of regions including fronto-striatal circuits, paralleling exponential improvement in task performance](exponential-brain-activation-decay-fronto-striatal-procedural-learning.md) — related
+- [BDNF met66 carriers show larger exercise-induced cognitive gains than val66 homozygotes in the HIT group](bdnf-met66-carriers-larger-cognitive-gains.md) — related

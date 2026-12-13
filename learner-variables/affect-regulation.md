@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 413 claims (284 show a difference, 80 mixed, 49 no difference) · 274 studies (105 associational, 79 causal, 33 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 65 of 274 report an effect size · 401 claims rest on one study
+> **Evidence** · 415 claims (284 show a difference, 82 mixed, 49 no difference) · 276 studies (105 associational, 81 causal, 33 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 66 of 276 report an effect size · 403 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -471,6 +471,8 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Higher trait anxiety predicted lower postintervention state anxiety in the mixed-effects model](../claims/trait-anxiety-negative-predictor-state-anxiety-lmm.md) [+M] — learners who differ on it differ in outcomes
 - [MBIs for teachers show most promise for the intermediary effect of emotion regulation, with larger and more frequently significant effects than for other outcomes](../claims/mbis-strongest-promise-teacher-emotion-regulation.md) [+M] — measured as an outcome of the instruction studied
 - [MBIs show mixed effects on young children's emotion regulation, with significant pre/post gains but small between-group effects in some studies](../claims/mbi-mixed-effects-emotion-regulation-young-children.md) [~M] — measured as an outcome of the instruction studied
+- [MBPs improve anxiety, affectivity, engagement, burnout, emotion regulation, mindfulness and self-compassion versus relaxation, mostly at follow-up](../claims/mbp-secondary-outcomes-versus-relaxation.md) [~M] — measured as an outcome of the instruction studied
+- [The program had little effect on students' coping strategies, with only humor use increasing in the intervention group](../claims/program-little-effect-coping-strategies-humor-increase.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

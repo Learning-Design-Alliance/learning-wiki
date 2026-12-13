@@ -57,3 +57,4 @@ Table 5 of the RCT reports paired t-test results: intervention overall self-effi
 - [Self-efficacy rose from pre to post in the experimental group but not in the control group, and post-intervention self-efficacy differed between groups](microlearning-raises-nursing-self-efficacy.md) — possibly the same claim (merge candidate)
 - [A 12-session school-based SRL training improved elementary students' overall academic performance at post-test (d = 0.25) and 3-month follow-up (d = 0.33)](rainbow-srl-training-overall-performance-gains.md) — related
 - [General self-efficacy did not improve significantly after the IVR refresher](hmd-vr-no-significant-self-efficacy-change.md) — reports the opposite
+- [Within-group knowledge scores improved significantly from pre- to post-test in both the intervention and control groups, while self-efficacy did not change significantly](within-group-knowledge-gains-both-conditions.md) — reports the opposite

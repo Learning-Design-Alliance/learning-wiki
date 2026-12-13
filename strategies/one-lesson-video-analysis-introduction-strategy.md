@@ -44,7 +44,8 @@ The authors recommend that teachers use tablet-PC video analysis in their own le
 - [No group differences in intrinsic or germane cognitive load between video-analysis and traditional conditions](../claims/no-group-differences-icl-gcl.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Study mobile video analysis with tablets in samples of lower academic levels and in authentic everyday contexts](future-met-video-analysis-less-interested-samples.md)
 
 ## Examples
 -

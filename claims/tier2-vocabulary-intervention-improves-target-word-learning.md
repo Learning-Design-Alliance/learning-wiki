@@ -49,3 +49,4 @@ Multilevel analysis of the efficacy and replication studies comparing at-risk tr
 
 ## Related Claims
 - [Initial receptive vocabulary knowledge predicted response to universal Tier-1 vocabulary instruction for students receiving only classroom instruction](initial-vocabulary-predicts-tier1-response.md) — related
+- [Combining whole-class schema-broadening instruction with small-group tutoring yields better outcomes than either tier alone](two-tier-schema-instruction-combination.md) — related

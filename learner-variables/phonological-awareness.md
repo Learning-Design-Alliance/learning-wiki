@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 149 claims (91 show a difference, 23 mixed, 35 no difference) · 95 studies (40 causal, 32 associational, 10 quant-synthesis, 9 review, 2 design, 2 theoretical), `q1`–`q4` · 31 of 95 report an effect size · 146 claims rest on one study
+> **Evidence** · 150 claims (92 show a difference, 23 mixed, 35 no difference) · 96 studies (41 causal, 32 associational, 10 quant-synthesis, 9 review, 2 design, 2 theoretical), `q1`–`q4` · 31 of 96 report an effect size · 147 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -205,6 +205,7 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Transfer effects of music training on rhyming outcomes grow stronger with increased hours of training, with a modeled minimum of about 40 hours needed for a significant effect](../claims/training-hours-moderate-rhyming-transfer.md) [~M] — measured as an outcome of the instruction studied
 - [Dyslexia arises principally from a weakness in phonological skills and can be ameliorated by systematic phonic teaching combined with phonological awareness training](../claims/dyslexia-phonological-deficit-phonic-intervention.md) [+M] — learners who differ on it differ in outcomes
 - [Phonemic awareness deficits occur in surface as well as phonological dyslexics in several studies, making the surface profile less reliable](../claims/phonemic-awareness-deficit-both-profiles-surface-less-reliable.md) [~M] — learners who differ on it differ in outcomes
+- [After 9 weeks, the intervention produced small-to-moderate effects on letter knowledge, phoneme awareness and taught vocabulary, but no effect on most language and literacy measures](../claims/rali-nine-week-small-effects-foundational-skills.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

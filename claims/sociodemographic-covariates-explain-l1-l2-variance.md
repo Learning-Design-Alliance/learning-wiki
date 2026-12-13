@@ -54,3 +54,4 @@ Multilevel analysis of five PISA cycles used sociodemographic covariates to esti
 - [Combining domain-identical pretests with cross-domain pretests, fluid intelligence, and/or sociodemographic covariates yields only small incremental gains in explained achievement variance](small-incremental-validity-beyond-ip.md) — related
 - [Five measured school sociodemographic characteristics do not explain the EA-PGI-by-school interaction](school-sociodemographics-do-not-explain-pgi-interaction.md) — related
 - [Demographic covariates explain less than 15% of within-school variance in science test scores but much more at the school level](demographics-explain-under-15-percent-within-school.md) — related
+- [Sociodemographic covariates are powerful predictors at classroom and school levels (medians R²L2 = .55, R²L3 = .85) but considerably less effective at the student level (median .04)](sociodemographic-r2-by-level-germany.md) — related

@@ -60,3 +60,5 @@ The review reports, citing Murray et al. (2016), the only formal mediation analy
 - [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related
 - [Improvements in book-sharing carer behaviour, not toy-play behaviour, mediate intervention effects on infant language and attention](book-sharing-interactions-mediate-cognitive-gains.md) — possibly the same claim (merge candidate)
 - [Book-sharing training generalises to a smaller improvement in carer sensitivity during toy play](book-sharing-training-toy-play-sensitivity-generalisation.md) — related
+- [An eight-session, group-delivered, manualized dialogic book-sharing programme delivered by trained local community workers in isiXhosa achieved high attendance in an impoverished community](bs-training-programme-feasibility.md) — related
+- [Systematic caregiver instruction produced large improvements in caregivers' use of all six language facilitation strategies (effect sizes 0.43 to 3.19)](caregiver-instruction-improves-all-facilitation-strategies.md) — related

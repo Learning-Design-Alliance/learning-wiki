@@ -57,3 +57,4 @@ Repeated-measures ANOVA (Group × Time) in the 16-week quasi-experimental study.
 - [Cardiorespiratory fitness improved in the CVE and control groups but significantly decreased in the CE group after the 10-week intervention](cve-improves-cardiorespiratory-fitness-ce-decreases.md) — related
 - [Cardiorespiratory endurance showed no significant pre-post change in either the control or the experimental group](cardiorespiratory-endurance-unchanged-both-groups.md) — reports the opposite
 - [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related
+- [Change in resting heart rate predicts cognitive control gains but not working memory gains in the HIT group, and baseline fitness does not predict gains](heart-rate-change-predicts-cognitive-control-gains-only.md) — related

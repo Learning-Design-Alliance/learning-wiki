@@ -62,3 +62,4 @@ Post-operation Likert questionnaire in the randomized trial: "the participants r
 - [Nurses rated the dynamic scenario-based module significantly higher than the static module on all five engagement and satisfaction domains](dynamic-education-module-higher-nurse-satisfaction.md) — related
 - [Participants rated the course with the e-learning module as 'very useful' significantly more often, while overall satisfaction was similar between groups](e-learning-higher-very-useful-rating-satisfaction-similar.md) — related
 - [VSP trainees report higher training satisfaction than academic-study controls](vsp-higher-training-satisfaction.md) — related
+- [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — related

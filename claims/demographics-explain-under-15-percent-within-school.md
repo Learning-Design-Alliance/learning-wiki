@@ -54,3 +54,4 @@ R2 estimation from conditional two- and three-level hierarchical models with stu
 - [Demographic characteristics are less effective covariates than pretests, explaining up to one half of between-school variance but little additional variance beyond the pretest.](demographic-covariates-little-beyond-pretest.md) — related
 - [Between-school differences and covariate-explained variance vary widely across countries and educational outcomes](design-parameters-vary-widely-across-countries-outcomes.md) — related
 - [Sociodemographic covariates explain outcome variance at both student and school levels in PISA data](sociodemographic-covariates-explain-l1-l2-variance.md) — related
+- [Sociodemographic covariates are powerful predictors at classroom and school levels (medians R²L2 = .55, R²L3 = .85) but considerably less effective at the student level (median .04)](sociodemographic-r2-by-level-germany.md) — related

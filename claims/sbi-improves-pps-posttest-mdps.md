@@ -76,3 +76,4 @@ Two-level HLM analysis of PPS total posttest scores for 806 students with MD-PS 
 - [For students with mathematics difficulties, SBI significantly improves proportional problem solving at immediate and 11-week delayed posttests but not general mathematical problem solving](sbi-md-pps-post-and-delayed.md) — related
 - [Cohort (teacher experience with SBI) was not a significant predictor of proportional problem-solving posttest or delayed posttest scores](sbi-cohort-no-pps-effect.md) — related
 - [Schema-broadening instruction with algebraic equations improved second graders' word-problem skill relative to business-as-usual instruction](sbi-second-grade-word-problem-superior-vsp.md) — a narrower finding that bears on this claim
+- [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related

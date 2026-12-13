@@ -47,3 +47,4 @@ Teacher-year level regressions of value-added scores on aggregated discourse mov
 ## Related Claims
 - [The intervention increased teachers' talk moves but decreased authentic teacher questions, contradicting the dialogic-practice hypothesis for questions](qt-increases-talk-moves-decreases-authentic-teacher-questions.md) — related
 - [All classifier-predicted discourse features correlate significantly with classroom observation scores measuring instruction quality and classroom climate](discourse-features-correlate-observation-scores.md) — related
+- [Feedback-driven uptake gains are driven by increased questioning, not repetition or reduced talk time](uptake-gains-driven-by-questioning-not-repetition.md) — related

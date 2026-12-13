@@ -68,3 +68,4 @@ Synthesis of tutor-side outcomes from the main-findings section of the review; t
 - [Open-project students more often cited teamwork and work organization, but less often cited autonomy, as personal impact](open-project-teamwork-cited-autonomy-underacknowledged.md) — related
 - [Anonymous peer review supports students' perceived autonomy, including empowerment, own decision-making and reflection on their work](anonymous-peer-review-perceived-autonomy.md) — a narrower finding that bears on this claim
 - [PAL is reported to yield benefits beyond academic performance, including student confidence, motivation, and reduced faculty teaching load](pal-benefits-beyond-performance.md) — a broader claim this one bears on
+- [Experimental-group students reported positive experiences with the design experiment on clinical specimens, including motivation and teamwork benefits](design-experiment-clinical-specimens-positive-questionnaire.md) — related

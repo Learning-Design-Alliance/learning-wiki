@@ -48,3 +48,4 @@ Descriptive post-training results reported in Table 3 of the quasi-experimental 
 - [In nursing students, self-rated CPR self-efficacy scores differed significantly from pre-test to post-test within the gamification and role-playing groups](cpr-self-efficacy-improves-gamification-role-playing.md) — related
 - [All four teaching methods were followed by significant pre-to-post gains in learning, satisfaction and self-efficacy](all-methods-pre-post-gains.md) — related
 - [Post hoc pairwise comparisons show role-playing outperformed both group discussion and traditional teaching, and group discussion outperformed traditional teaching on post-intervention self-efficacy](posthoc-role-playing-outperforms-discussion-and-lecture.md) — related
+- [Blended learning CPR education does not produce a statistically significant between-group difference in CPR self-efficacy](blended-cpr-self-efficacy-null-between-group.md) — related

@@ -58,6 +58,7 @@ The article recommends that because text-based LLM support has limited influence
 - [Adopt a hybrid teaching strategy prioritizing face-to-face instruction for practical skills and remote education for theoretical content](hybrid-face-to-face-practical-remote-theory-strategy.md)
 - [Integrate simulation-based training into gynaecology training programs to compensate for declining hands-on experience in vaginal hysterectomy](simulation-integration-gynaecology-training.md)
 - [Integrate gamified AI assistance into the development environment to reduce the learning curve](gamified-ai-assistance-in-dev-environment.md)
+- [Future implementation should add hands-on experiences in remote locations and interactive simulations or virtual laboratories](chatgpt-physics-future-implementation-recommendations.md)
 
 ## Examples
 -

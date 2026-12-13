@@ -67,3 +67,4 @@ Stepped-wedge cluster randomized trial at Mulago National Referral Hospital, Uga
 - [mLearning did not significantly reduce perinatal mortality or stillbirth rates in the one patient-outcome study](mlearning-patient-outcomes-not-significant.md) — related
 - [The education effect was driven by reductions in non-administration for reasons other than patient refusal](education-reduced-non-administration-for-other-reasons.md) — related
 - [Low-dose high-frequency onsite clinical mentorship in EmONC improved referral and breech delivery outcomes in a rural Kenyan hospital](ldhf-clinical-mentorship-improved-emonc-outcomes-kenya.md) — reports the opposite
+- [Adverse event rates do not differ significantly between simulator and control training groups](bct-simulator-no-adverse-event-difference.md) — related

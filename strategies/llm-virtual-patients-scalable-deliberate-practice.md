@@ -53,6 +53,7 @@ The article recommends LLM-driven multimodal simulation as a scalable solution t
 - [Use periodic high-intensity training sessions to compensate for uneven clinical case exposure in paediatric surgery](periodic-high-intensity-training-uneven-case-volumes.md)
 - [Use multiagent virtual patient frameworks as scalable, customizable alternatives to standardized patients in clinical communication training](multiagent-vp-alternative-to-standardized-patients.md)
 - [Deploy DeepSeek in medical education as a virtual mentor, PBL case tool, and adaptive question bank](deepseek-medical-education-integration-strategies.md)
+- [Use LLM-simulated patient practice as a supplementary tool alongside traditional simulation education](llm-simulated-patients-as-supplementary-tool-strategy.md)
 
 ## Examples
 -

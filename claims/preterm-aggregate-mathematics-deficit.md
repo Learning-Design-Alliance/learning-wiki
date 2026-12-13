@@ -60,3 +60,5 @@ Random-effects meta-analysis pooling mean differences on standardized mathematic
 - [Achievement-test scores were lowest in ELGANs, while LPT, PT, and term infants scored similarly](elgans-lowest-scores-other-ga-groups-similar.md) — related
 - [Preterm birth is associated with lower total and core subject GPA in lower secondary education, with the largest disparity in mathematics (0.71 grade points higher for term vs. extremely preterm)](preterm-lower-lse-gpa-mathematics.md) — related
 - [Preterm children score 0.71 SD below full-term peers in arithmetic](preterm-arithmetic-deficit-0-71-sd.md) — related
+- [Very preterm and/or VLBW children score 0.60 SD lower on mathematics, 0.48 SD on reading, and 0.76 SD on spelling tests than term-born peers](vpt-vlbw-academic-achievement-deficits.md) — a narrower finding that bears on this claim
+- [Mathematics, reading, internalizing, teacher-rated externalizing, and attention problems correlate strongly and positively with mean birth weight and mean gestational age (all r values > 0.51)](vpt-vlbw-outcomes-correlate-birth-weight-gestational-age.md) — related

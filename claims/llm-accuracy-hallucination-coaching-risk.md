@@ -87,3 +87,4 @@ The review cites task- and model-specific accuracy investigations (Ding et al.; 
 - Information accuracy has a significant positive effect on trust in AI-generated health information in both experiments — related
 - [ChatGPT showed moderate accuracy in determining appropriate imaging steps in breast cancer screening and evaluation of breast pain, but could provide justification for incorrect decisions](chatgpt-radiology-moderate-accuracy.md) — a narrower finding that bears on this claim
 - [ChatGPT-3.5's explanations were rated effective, detailed, and comprehensible across four studies](chatgpt-explanations-rated-effective.md) — related
+- [The LLM-based simulation produced no significant safety concerns, and GPT-4 Turbo reduced fabrications to a practical level compared with GPT-3.5 Turbo](llm-simulation-safety-fabrications.md) — related

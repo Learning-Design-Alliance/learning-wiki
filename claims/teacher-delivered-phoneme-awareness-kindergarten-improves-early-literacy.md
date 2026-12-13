@@ -100,3 +100,4 @@ Controlled intervention study in inner-city kindergarten classrooms with 84 trea
 - [Invented spelling intervention shows no advantage over phonemic awareness instruction on kindergarten foundational reading skills](invented-spelling-intervention-no-foundational-reading-gain.md) — related
 - [Invented spelling intervention increases kindergarten writing motivation on a behavioral challenge task](invented-spelling-intervention-writing-motivation.md) — related
 - [Dyslexia arises principally from a weakness in phonological skills and can be ameliorated by systematic phonic teaching combined with phonological awareness training](dyslexia-phonological-deficit-phonic-intervention.md) — related
+- [After 9 weeks, the intervention produced small-to-moderate effects on letter knowledge, phoneme awareness and taught vocabulary, but no effect on most language and literacy measures](rali-nine-week-small-effects-foundational-skills.md) — related

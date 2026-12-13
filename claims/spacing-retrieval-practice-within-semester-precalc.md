@@ -57,3 +57,4 @@ Within-subjects ANOVA of final-exam proportion correct in a precalculus course f
 - [Spaced quizzing reduces overall performance on calculus practice quizzes relative to massed quizzing](spacing-reduces-quiz-practice-performance.md) — related
 - [Regular low-stakes tests during the semester support knowledge retention better than single high-stakes final examinations](low-stakes-regular-tests-beat-final-exams-for-retention.md) — related
 - [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related
+- [Increased retrieval practice use did not translate into better final exam performance; no significant condition differences on key concept or transfer scores](no-performance-effect-delayed-test.md) — reports the opposite

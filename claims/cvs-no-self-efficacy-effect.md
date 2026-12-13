@@ -50,3 +50,4 @@ In the RCT, self-efficacy was measured after the intervention with a Portuguese 
 - [Scenario-based ALS simulation training produces a significantly higher increase in combined self-efficacy perception than regular internship alone in final-year medical students](als-simulation-raises-self-efficacy-perception.md) — reports the opposite
 - [In a nonrandomized cohort, nursing interns taught with SFHC scored higher on learning self-efficacy after the intervention than interns taught traditionally](sfhc-improved-nursing-self-efficacy.md) — related
 - [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — related
+- [Partial replacement with simulation training shows no significant effect on first-year nursing students' general self-efficacy](simulation-partial-replacement-no-self-efficacy-effect.md) — related

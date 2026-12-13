@@ -31,7 +31,7 @@ sources:
 # Explicit Instruction: Math Strategies
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (21 for, 5 mixed, 2 against) · 37 studies (22 causal, 5 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 9 of 37 report an effect size · 20 claims rest on one study
+> **Evidence** · 31 claims (24 for, 5 mixed, 2 against) · 38 studies (22 causal, 6 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 10 of 38 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -137,6 +137,9 @@ Learners, tasks and outcomes differ across these claims (seventh-grade algebra, 
 - [Comparing alternative solution strategies yields greater procedural flexibility than sequential study of the same strategies for fifth- and sixth-graders learning computational estimation](../claims/comparison-greater-flexibility-estimation.md) [+M] — attached 2026-11-29 from It pays to compare: An experimental study on computational estimation, which proposed "Support comparison of solution strategies with aligned written records, explicit similarity/difference prompts, efficiency prompts, common labels, and supplementary direct instruction"; tests this page's relationship.
 - [The comparison manipulation changed intervention activity: compare students' explanations referenced multiple strategies and made more explicit comparisons, and comparison frequency predicted flexibility gains](../claims/comparison-manipulation-check-explanations.md) [+M] — attached 2026-11-29 from It pays to compare: An experimental study on computational estimation, which proposed "Support comparison of solution strategies with aligned written records, explicit similarity/difference prompts, efficiency prompts, common labels, and supplementary direct instruction".
 - [Explicit instruction about the occasions for using problem-solving procedures is distinctly advantageous for learning](../claims/eylon-explicit-conditions-advantageous.md) [+W] — attached 2026-12-05 from Jill Larkin et al. (1980), which proposed "Instruction should explicitly teach the conditions under which a procedure applies, not just the procedure's steps"; tests this page's relationship.
+- [Schema-based instruction outperformed general-strategy instruction on word-problem measures](../claims/schema-based-instruction-outperforms-general-strategy.md) [+W] — attached 2026-12-13 from Sarah R Powell (2011), which proposed "Teach word problems explicitly with schemas: one schema at a time, organized solution methods, sorting practice, and sufficient duration"; tests this page's relationship.
+- [Schema-broadening instruction with explicit transfer-feature instruction improves word-problem transfer, with wider feature coverage aiding the most distant transfer](../claims/schema-broadening-transfer-features.md) [+W] — attached 2026-12-13 from Sarah R Powell (2011), which proposed "Teach word problems explicitly with schemas: one schema at a time, organized solution methods, sorting practice, and sufficient duration".
+- [Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD](../claims/schema-broadening-equations-tutoring.md) [+W] — attached 2026-12-13 from Sarah R Powell (2011), which proposed "Teach word problems explicitly with schemas: one schema at a time, organized solution methods, sorting practice, and sufficient duration".
 
 ## Objective and learner-valued goal
 

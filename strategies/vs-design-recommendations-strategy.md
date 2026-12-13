@@ -87,6 +87,7 @@ The review's forward-looking recommendations for VS teaching design: future devi
 - [Use the diverse e-learning activity repertoire (microlearning, gamification, adaptive quizzes, virtual patients) matched to learning needs](elearning-activity-repertoire-medical-education.md)
 - [Design virtual patients with interactivity, repetitive practice in multiple varied scenarios, and both verification and elaborated feedback](virtual-patient-design-features-strategy.md)
 - [Develop and use AI-supported virtual patients that combine communication and examination skills](ai-supported-vp-development-recommendation.md)
+- [Future implementation should add hands-on experiences in remote locations and interactive simulations or virtual laboratories](chatgpt-physics-future-implementation-recommendations.md)
 
 ## Examples
 -

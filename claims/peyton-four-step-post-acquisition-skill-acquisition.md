@@ -53,3 +53,4 @@ Random effects meta-analysis of 14 RCTs (970 participants in Peyton groups, 935 
 - [The effectiveness of Peyton’s teaching approach decreases as the number of students per teacher increases](student-teacher-ratio-moderates-peyton-effect.md) — related
 - [After retention intervals, Peyton-trained learners perform procedures considerably faster, though the estimate is very imprecise](peyton-four-step-retention-time-shorter.md) — related
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related
+- [The Peyton 4-step teaching approach has been shown to increase knowledge and skill retention compared to standard training in procedural-skills acquisition](peyton-4step-increases-knowledge-skill-retention.md) — related

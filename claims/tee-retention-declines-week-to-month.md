@@ -52,3 +52,4 @@ Paired within-group comparison between the 1-week and 1-month tests in the rando
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Small post-test to follow-up declines in knowledge, skills, and overall competence are not statistically significant in either group](post-to-retention-declines-not-significant.md) — related
 - [Video-based training after a lecture significantly improved TEE interpretation performance beyond the lecture alone in the video group](tee-video-training-improves-over-post-test.md) — related
+- [A 4-8 week interval is sufficient to reliably assess knowledge retention because much of the 3-month decline already appears by 4 weeks](four-to-eight-week-retention-assessment-window.md) — related

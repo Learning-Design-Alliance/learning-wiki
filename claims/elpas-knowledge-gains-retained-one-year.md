@@ -59,3 +59,4 @@ Controlled quasi-experimental repeated-measures study with 54 intervention and 3
 - [At retention observations ±1.5 years after PLAYTOD, teacher activating role, activities, movement skills, and intensity were slightly lower than immediately after PLAYTOD but higher than before PLAYTOD in one group with no comparison group](playtod-effects-retained-at-1-5-years.md) — related
 - [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related
 - [Knowledge scores rose significantly in each of the three specialized e-learning courses](per-course-knowledge-gains-webapp-elearning.md) — a narrower finding that bears on this claim
+- [The VOC learning benefit is retained at 12 months, with the original intervention group scoring on average 1.6 more questions correctly than controls](voc-12-month-retention-benefit.md) — a narrower finding that bears on this claim

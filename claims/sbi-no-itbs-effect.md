@@ -49,3 +49,4 @@ Posttest HLM analysis of the ITBS Level 8 Problem Solving and Data Interpretatio
 - [SBI shows no treatment effects on the Process and Applications subtest of the GMADE](sbi-no-effect-gmade-process-applications.md) — related
 - [For students with mathematics difficulties, SBI significantly improves proportional problem solving at immediate and 11-week delayed posttests but not general mathematical problem solving](sbi-md-pps-post-and-delayed.md) — related
 - [Schema-broadening instruction with algebraic equations improved second graders' word-problem skill relative to business-as-usual instruction](sbi-second-grade-word-problem-superior-vsp.md) — related
+- [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related

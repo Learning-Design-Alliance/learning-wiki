@@ -81,3 +81,4 @@ Between-group ANOVA comparison at baseline and immediately after training found 
 - [Simulator access produced no difference in students' self-assessed ACLS knowledge after the Mega Code](simulator-access-no-knowledge-self-assessment-difference.md) — related
 - [Both face-to-face and CD-based virtual training significantly improved EMS personnel's total and skill-specific post-test scores in intubation, LMA, CPR and AED](both-formats-improve-ems-skills-post-test.md) — a narrower finding that bears on this claim
 - [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](no-fidelity-difference-intubation-skills.md) — related
+- [Both high fidelity and low fidelity simulation groups showed significant within-group improvement in written exam and Megacode scores from pre-test to post-test](within-group-improvement-both-fidelity-groups.md) — related

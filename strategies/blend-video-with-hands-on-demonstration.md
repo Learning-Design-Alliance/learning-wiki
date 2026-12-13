@@ -54,6 +54,7 @@ Based on findings that video teaching matched demonstration on knowledge and mos
 - [Adopt hierarchical hybrid teaching in vocational education: prioritize hands-on training with step-by-step instructional videos, and use industry-standard operational videos with virtual simulation for complicated tasks](hierarchical-hybrid-teaching-vocational-skills.md)
 - [Use an animated training video demonstrating the guided-surgery workflow to prepare inexperienced operators before hands-on performance](animated-video-tutorial-novice-surgical-training.md)
 - [Supplement clinical video e-learning with faculty debriefing and videos that expose the underlying knowledge and skills](faculty-debriefing-plus-underlying-knowledge-videos-strategy.md)
+- [Provide supplemental flexible e-learning before and after hands-on CPR training to prepare participants and reinforce learning](supplemental-elearning-around-hands-on-cpr-training.md)
 
 ## Examples
 -

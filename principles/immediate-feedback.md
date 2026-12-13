@@ -26,7 +26,7 @@ sources:
 # Immediate Feedback
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (22 for, 21 mixed, 2 against) · 47 studies (18 causal, 12 review, 8 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 5 of 47 report an effect size · 39 claims rest on one study
+> **Evidence** · 47 claims (24 for, 21 mixed, 2 against) · 48 studies (19 causal, 12 review, 8 quant-synthesis, 5 qualitative, 3 theoretical, 1 design), `q1`–`q4` · 5 of 48 report an effect size · 41 claims rest on one study
 
 ## Conditional relationship
 
@@ -123,6 +123,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [CPR feedback devices during training improve mean compression depth immediately after training (SMD 0.76)](../claims/feedback-devices-improve-mean-compression-depth-acquisition.md) [~M] — attached 2026-12-01 from Lin Yiqun et al. (2025), which proposed "Use CPR feedback devices during resuscitation training for both healthcare professionals and lay persons".
 - [CPR feedback devices during training improve compression depth compliance immediately after training (SMD 0.98)](../claims/feedback-devices-improve-depth-compliance-acquisition.md) [~M] — attached 2026-12-01 from Lin Yiqun et al. (2025), which proposed "Use CPR feedback devices during resuscitation training for both healthcare professionals and lay persons".
 - [In applied classroom studies, immediate feedback on quizzes outperformed delayed feedback by 0.28 standard deviations on criterion examinations](../claims/applied-studies-immediate-feedback-es-028.md) [+W] — attached 2026-12-12 from Kulik et al. (1988), which proposed "Arrange for students to receive feedback on quiz performance as quickly as possible"; tests this page's relationship.
+- [One month after BLS training, students who trained with real-time feedback achieved deeper chest compressions than controls (50 mm vs 39 mm, p = 0.001)](../claims/realtime-feedback-better-compression-depth-one-month.md) [+W] — attached 2026-12-13 from Burak Katipoglu et al. (2021), which proposed "During BLS training, let learners observe real-time chest compression quality parameters to improve retained compression quality"; tests this page's relationship.
+- [One month after training, the real-time feedback group compressed more slowly and closer to guideline rate than controls (116 vs 124 CPM, p = 0.034)](../claims/realtime-feedback-compression-rate-one-month.md) [+W] — attached 2026-12-13 from Burak Katipoglu et al. (2021), which proposed "During BLS training, let learners observe real-time chest compression quality parameters to improve retained compression quality"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

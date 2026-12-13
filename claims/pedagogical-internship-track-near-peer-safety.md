@@ -86,3 +86,4 @@ Interview quote from Respondent 4 in the 'Developing a culture of peer teaching 
 - [Focus group interviews confirm that peer tutoring reduced students' learning and evaluation anxiety](focus-groups-confirm-anxiety-reduction.md) — related
 - [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — related
 - [Peer mentoring for students with disabilities facilitates transition to higher education by reducing stress and supporting academic and social engagement for mentees](mentoring-transition-benefits-mentees-disabilities.md) — related
+- [Peer and near-peer teaching positively influences peer learners, permits a deeper approach to learning, and reduces learner anxiety](near-peer-teaching-deeper-learning-reduced-anxiety.md) — related

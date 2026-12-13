@@ -51,3 +51,4 @@ The review reports, citing Bowers & Sprott and Janosz and colleagues, that "as m
 - [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — related
 - [Monitoring all students and proactively intervening on early warning signs has minimal-level evidence of improving dropout-related outcomes](proactive-monitoring-minimal-evidence.md) — related
 - [Student dropouts, rather than lack of effort, are the dominant weak-link problem in the QEL's team structure](qel-weak-links-dropout-challenge.md) — related
+- [Students who dropped out of the study had higher anxiety, learned helplessness and academic burnout than completers, especially in the intervention group](dropout-higher-clinical-scores.md) — related

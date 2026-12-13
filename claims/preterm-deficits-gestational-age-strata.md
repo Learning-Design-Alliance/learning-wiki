@@ -84,3 +84,5 @@ Subgroup meta-analyses by gestational age. Very preterm children showed signific
 - [Negative effects of prematurity on academic outcomes appear unchanged despite increased survival in the antenatal steroids and surfactant era](preterm-academic-outcomes-unchanged-surfactant-era.md) — a broader claim this one bears on
 - [Preterm children score 0.71 SD below full-term peers in arithmetic](preterm-arithmetic-deficit-0-71-sd.md) — related
 - [Preterm children score 0.44 and 0.52 SD lower on reading and spelling](preterm-reading-spelling-deficits.md) — related
+- [Very preterm and/or VLBW children score 0.60 SD lower on mathematics, 0.48 SD on reading, and 0.76 SD on spelling tests than term-born peers](vpt-vlbw-academic-achievement-deficits.md) — related
+- [Mathematics, reading, internalizing, teacher-rated externalizing, and attention problems correlate strongly and positively with mean birth weight and mean gestational age (all r values > 0.51)](vpt-vlbw-outcomes-correlate-birth-weight-gestational-age.md) — related

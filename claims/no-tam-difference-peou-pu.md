@@ -50,3 +50,4 @@ Mann-Whitney U tests on the TAM components found "No signiﬁcant diﬀerence wa
 - [No significant difference between the hands-on and simulation-only groups in LMS Effort or Self-Efficacy](no-lms-difference-effort-self-efficacy.md) — related
 - [Perceived Usefulness, Perceived Ease of Use, and Behavioral Intention toward ABCD technologies show no significant relationship among college students](pu-peou-bi-no-relationship-abcd-assessments.md) — related
 - [The hands-on group rated Perceived Enjoyment higher than the simulation-only group (small effect)](tam-pe-higher-hands-on.md) — related
+- [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — related

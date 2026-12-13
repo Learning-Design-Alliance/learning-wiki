@@ -53,3 +53,4 @@ Meta-analysis of randomised controlled trials comparing Fast ForWord with untrea
 ## Related Claims
 - [A high-quality randomised field trial excluded from the meta-analysis for insufficient reported data found non-significant Fast ForWord effects consistent with the review's null findings](borman-field-trial-consistent-null.md) — related
 - [Conventional forms of therapy show larger effects on key language and reading outcomes than Fast ForWord, per prior meta-analyses cited by the review](conventional-therapy-larger-effects-than-fast-forword.md) — related
+- [The intervention showed no reliable effect on word-level reading after 9 weeks (d = 0.10) or 18 weeks (d = 0.04)](rali-no-reliable-word-reading-effect.md) — related

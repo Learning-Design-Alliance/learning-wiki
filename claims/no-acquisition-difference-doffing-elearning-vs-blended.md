@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Time required to perform the doffing procedure did not differ significantly between groups. [→ Currat 2022](#currat-2022)
@@ -69,3 +69,4 @@ Post hoc logistic and linear regression models used VARK scores as predictive an
 - [Blended learning improved PPE doffing skill retention and contaminated-zone knowledge retention four to eight weeks after training](blended-peyton-better-doffing-skill-retention.md) — related
 - [Student paramedics who followed blended learning made fewer PPE doffing errors, and faster doffing correlated with more errors](blended-peyton-fewer-doffing-errors.md) — related
 - [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](blended-peyton-higher-correct-doffing-paramedics.md) — related
+- [A gamified e-learning module alone increased adequate PPE choice among prehospital personnel but failed to improve knowledge of correct doffing sequences](elearning-alone-insufficient-ppe-doffing-sequences.md) — related

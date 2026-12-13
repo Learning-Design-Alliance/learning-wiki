@@ -51,3 +51,4 @@ Interaction analyses in the same cluster randomized trial modeled treatment-by-c
 - [No significant differential treatment effects by prior (Grade 4) achievement level or gender; the Grade 4 Level 3 subgroup difference was marginal (p = .053)](rm-cc5-no-differential-effects-prior-achievement-gender.md) — related
 - [Platform treatment effects did not vary across demographic subgroups, suggesting equal benefit regardless of racial background](mastery-platform-effects-uniform-across-demographics.md) — related
 - [89% of interviewed PARLO teachers reported that reassessment opportunities led directly to better student learning of mathematics content.](parlo-reassessment-teacher-theme.md) — related
+- [Treatment effects show limited heterogeneity by student gender, grade and baseline school exam performance](limited-heterogeneity-treatment-effects.md) — possibly the same claim (merge candidate)

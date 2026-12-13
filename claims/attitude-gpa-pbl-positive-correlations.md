@@ -50,3 +50,4 @@ Pearson correlation analysis (N = 91; e-PBL: 60, f2f: 31) of attitude scores, GP
 - [Knowledge, attitude, and practice scores for ANE management are positively intercorrelated, with attitude most strongly linked to practice](kap-domain-correlations-ane.md) — related
 - [CORE clinical reasoning scores do not differ by platform; CORE correlates with GPA but not with PBL scores](core-scores-platform-equivalent-gpa-correlation.md) — related
 - [Prior academic achievement correlates with exam performance and with attitudes toward learning, but not with self-efficacy or perceived difficulty](gpa-correlates-with-exam-and-attitudes-not-efficacy.md) — related
+- [After gamified FC intervention, motivation, confidence, knowledge, performance and preparation intensity were positively intercorrelated at T2](gamified-fc-t2-variable-correlations.md) — related

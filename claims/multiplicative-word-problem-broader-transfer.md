@@ -69,3 +69,4 @@ Cross-transfer contrasts in the Year 3 RCT: the multiplicative component transfe
 - [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](hierarchical-schema-instruction-transfer.md) — related
 - [On additive word problems, a step-down effect occurred: additive WP intervention beat multiplicative WP intervention, which beat control](additive-wp-step-down-effect.md) — a narrower finding that bears on this claim
 - [Multiplicative word-problem intervention was superior to both additive WP intervention and control on the multiplicative WP measure, while additive WP intervention did not differ from control](multiplicative-wp-intervention-specific-advantage.md) — related
+- [Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD](schema-broadening-equations-tutoring.md) — related

@@ -91,3 +91,4 @@ Correlational analysis across the 70 randomized students linking completion of V
 - [Knot integrity and technical proficiency subscores do not differ significantly between the two training methods](knot-integrity-proficiency-no-difference.md) — related
 - [Transparent simulator training yields higher OSATS-rated endourological proficiency than opaque simulator training and than verbal instruction alone](transparent-simulator-higher-osats-than-opaque-and-verbal.md) — related
 - [Wii training affected accuracy and economy of movement most strongly, while total task time did not differ significantly between groups for two tasks](wii-training-accuracy-economy-over-speed.md) — related
+- [No statistically significant difference in global overall competence between simulator and control groups](bct-simulator-no-goa-difference.md) — related

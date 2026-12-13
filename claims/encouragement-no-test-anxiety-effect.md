@@ -55,3 +55,4 @@ Bivariate raw comparison (Fig 5) of primary and secondary outcomes in treated ve
 - [Encouragement messages increase university students’ self-efficacy before exams (Cohen’s d = 0.12), with no difference between first- and second-exam delivery](encouragement-raises-self-efficacy.md) — related
 - [Encouragement messages produce a small increase in students’ exam motivation (Cohen’s d = 0.066)](encouragement-small-motivation-increase.md) — related
 - [In the baseline-survey subsample, encouragement raised self-efficacy more for anxious students and for students with low baseline self-confidence](encouragement-self-efficacy-anxious-low-confidence.md) — related
+- [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](cbt-anxiety-intervention-increases-academic-self-efficacy.md) — related

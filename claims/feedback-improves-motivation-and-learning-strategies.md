@@ -71,3 +71,4 @@ The same pre-post questionnaire comparison showed a "significant increase of cog
 - [Motivational strategy use differed little between blended and didactic learning, and test anxiety, time management and effort regulation showed no group differences](motivational-strategies-little-difference-bl-dt.md) — related
 - [Both face-to-face and video-recorded feedback significantly improved suturing skill after in-class small-group learning](feedback-improves-suturing-skill-after-small-group-learning.md) — related
 - [Experimental-group students scored significantly higher than controls on all three MSLQ subscales (cognitive, metacognitive, resource management)](srl-lms-raises-all-mslq-subscale-scores.md) — related
+- [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](cbt-anxiety-intervention-increases-academic-self-efficacy.md) — related

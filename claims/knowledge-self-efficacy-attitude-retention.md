@@ -100,3 +100,6 @@ In the 32-intern study, knowledge (8.7 ± 1.4 to 8.4 ± 1.3), self-efficacy (36.
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [Intervention students scored 2.4 points higher than controls on overall professional competency at post-test, with the improvement sustained at follow-up](phr-posttest-overall-pc-2-4-point-advantage.md) — related
 - [Self-efficacy at the 8-week follow-up remained higher than pre-test but declined significantly from post-test](cop-ls-se-followup-sustained-decline.md) — related
+- [Within the intervention group, knowledge, all three attitude components, and self-efficacy rose from pre-test to post-test after blended learning CPR education](blended-cpr-within-group-gains.md) — related
+- [A 4-8 week interval is sufficient to reliably assess knowledge retention because much of the 3-month decline already appears by 4 weeks](four-to-eight-week-retention-assessment-window.md) — related
+- [Within-group knowledge scores improved significantly from pre- to post-test in both the intervention and control groups, while self-efficacy did not change significantly](within-group-knowledge-gains-both-conditions.md) — related

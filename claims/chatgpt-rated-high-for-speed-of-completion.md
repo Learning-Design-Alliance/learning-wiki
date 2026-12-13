@@ -69,3 +69,6 @@ Item-level analysis of the concluding survey (Likert scale 1–10) administered 
 - [Students most commonly use genAI in STEM coursework for finding explanations, exploring topics, summarizing readings, and helping with problem sets, mainly to save time](genai-stem-coursework-use-cases-save-time.md) — related
 - [Students who participated in Oxford-style debates rated the didactic tool highly useful and passed the course in the first evaluation round](oxford-debate-usefulness-rating.md) — related
 - [ChatGPT-supported personalized adaptive learning improves learning efficiency compared with traditional teaching in undergraduate political science](chatgpt-pal-learning-efficiency-gain.md) — related
+- [Students rated code received from ChatGPT as highly understandable](chatgpt-code-understandability-high.md) — related
+- [No significant differences in quiz completion time among resource groups in either week, indicating no measurable efficiency advantage for ChatGPT](no-quiz-completion-time-differences.md) — related
+- [Student perceptions showed no significant group differences in comfort with the assigned resource or perceived retention, while ChatGPT users reported high satisfaction but mixed confidence in AI reliability](student-perceptions-survey-mixed-confidence.md) — related

@@ -53,3 +53,4 @@ Baseline check in the same intact-class quasi-experiment: an independent-samples
 - [Experimental-group learners became significantly more willing to communicate after receiving communication strategy training](experimental-group-wtc-gain.md) — related
 - [Students became significantly more willing to convince others that geoscience is important in mining after the intervention](case-studies-increase-willingness-advocate-geoscience-mining.md) — related
 - [Before treatment, the experimental and control groups showed no significant differences in self-efficacy or achievement](pbl-pretest-no-group-differences-jordan.md) — related
+- [Increased expressiveness did not differ significantly between the GPT and control groups](expressiveness-no-group-difference.md) — related

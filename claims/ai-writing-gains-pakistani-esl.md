@@ -52,3 +52,4 @@ Writing pre/post testing in the same two-group experiment: the experimental grou
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — a broader claim this one bears on
 - [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related
 - [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related
+- [AI-equipped writing instruction improves behavioral engagement more than the same instruction without the AI tool at post-intervention](grammarly-ai-improves-behavioral-engagement.md) — related

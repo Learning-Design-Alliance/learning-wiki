@@ -57,3 +57,5 @@ Subscale analysis of the Self-Directed Learning Skills Scale in the experimental
 - [Sandwich teaching significantly improved nursing students' self-learning ability, with learning cooperation significantly higher than the control group post-test](sandwich-teaching-improved-self-learning-ability.md) — related
 - [Higher education students' academic self-efficacy scores rose from pre-test to post-test after a collaborative intervention with a professor, in one single-group pre-post study](collaborative-teacher-intervention-raises-academic-self-efficacy.md) — related
 - [After the collaborative intervention, students reported greater use of learning and study strategies on four LASSI subscales and the total scale](lassi-strategy-gains-after-collaborative-intervention.md) — related
+- [PBL produces greater gains in learning motivation than SDL in an adult nursing curriculum](pbl-greater-learning-motivation-gains-than-sdl-nursing.md) — related
+- [PBL produces greater gains in self-directed learning ability than SDL in nursing students](pbl-greater-sdla-gains-than-sdl-nursing.md) — related

@@ -46,3 +46,4 @@ Resource metrics from 48 human-clinician conversations plus 12 self-chats. Cough
 
 ## Related Claims
 - [Human scoring and feedback for HDR takes about 11 minutes 30 seconds per learner, while GPT-based scoring and feedback is nearly instant](hdr-human-scoring-time-burden.md) — related
+- [The LLM-based simulation produced no significant safety concerns, and GPT-4 Turbo reduced fabrications to a practical level compared with GPT-3.5 Turbo](llm-simulation-safety-fabrications.md) — related

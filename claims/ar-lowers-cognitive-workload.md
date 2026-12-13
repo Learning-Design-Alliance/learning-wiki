@@ -87,3 +87,5 @@ Crossover RCT (n=60 laparoscopic novices) using iSurgeon AR telestration versus 
 - [Mental workload in FlowTrainer (SystemB) significantly decreased with increasing task complexity, while physical workload rose with complexity in the baseline (SystemA) but not in SystemB](flowtrainer-mental-workload-decreases-complexity.md) — related
 - [MetaRoundWorm reduced subjective mental, temporal and frustration workload relative to interactive slides](vr-condition-lower-mental-temporal-frustration-workload.md) — related
 - [Applying a learning theory is associated with validated instruments and statistically significant primary outcomes](learning-theory-associated-with-validated-instruments-and-significant-outcomes.md) — related
+- [AR telestration reduces total laparoscopic training time by about 30% compared with verbal guidance only in novices](ar-telestration-faster-laparoscopic-training.md) — related
+- [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — possibly the same claim (merge candidate)

@@ -51,3 +51,5 @@ Post-intervention regressions from the RCT controlling for autism severity and p
 - [A brief multi-component communication intervention immediately improves initiated joint attention in preverbal preschoolers with autism](multicomponent-intervention-improves-joint-attention-post.md) — related
 - [Preschoolers with autism given a multi-component communication intervention used more social communicative utterances with their caregivers than comparison children 4 months after it ended, a small difference that was not significant immediately after intervention](scu-ccx-maintained-at-follow-up.md) — related
 - [ROOTS effects on mathematics achievement were not detected on first-grade follow-up measures](roots-no-first-grade-follow-up-effect.md) — related
+- [The caregiver-implemented intervention produced no improvement in broad-based expressive language (adjusted mean difference 0.37, P = .88)](caregiver-emt-no-broad-expressive-language-effect.md) — related
+- [FSSP improved children's receptive and expressive language on the PLS-4 relative to waitlist](fssp-improves-preschool-language.md) — reports the opposite

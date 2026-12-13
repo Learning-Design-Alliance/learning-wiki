@@ -64,3 +64,4 @@ Paired-samples t-tests within each group showed significant pre- to post-test ga
 - [The flipped classroom group showed a significant pre-to-post improvement in practical performance scores while the lecture group's improvement was not significant](flipped-classroom-practical-performance-gain.md) — reports the opposite
 - [D2 total hits increased significantly from pre-test to post-test in both the control group (d = 0.21) and the experimental group (d = 0.44)](d2-total-hits-increased-both-groups.md) — related
 - [Both groups improved from pre-test to post-test, but the experimental group's gain was much larger](blended-learning-larger-prepost-gain.md) — related
+- [Both instructional models produced statistically significant within-group score gains from pre-test to post-test](both-models-significant-within-group-gains.md) — related

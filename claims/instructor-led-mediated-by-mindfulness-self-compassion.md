@@ -54,3 +54,4 @@ Simple mediation path-analytic analysis comparing treatment conditions through p
 - [Majorities in both arms preferred traditional teacher-led workshops over the self-directed video format, with the instructor-led arm preferring it more](learners-prefer-traditional-instructor-led-workshop.md) — related
 - [Improved emotion regulation indirectly improved self-acceptance and environmental mastery, with no direct effects on well-being](cl-emowell-mediation-wellbeing-indirect.md) — related
 - [The EmpowerTeach program significantly improved all six psychological well-being factors in the experimental group compared to the control group](empowerteach-improves-psychological-well-being-factors.md) — related
+- [Mindfulness and self-compassion improvements in parallel mediate the long-term effect of MBPs on perceived stress](mindfulness-self-compassion-mediate-mbp-stress-effect.md) — related

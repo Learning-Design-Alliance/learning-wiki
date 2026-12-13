@@ -53,3 +53,5 @@ Quasi-experiment with 80 blended-learning and 90 traditional-lecture students; r
 - [The FC with TBL blended learning group reported higher learning satisfaction than the traditional lecture group](fc-tbl-improved-learning-satisfaction.md) — related
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — possibly the same claim (merge candidate)
 - [Total SDL ability scores increased after a pediatric nursing course taught with Tronclass combined with team-based learning](tronclass-tbl-increased-sdl-ability-pre-post.md) — related
+- [TBL improves nursing knowledge of high-risk pregnancy, especially analysis-focused and problem-solving items rather than short-answer items](tbl-improves-nursing-knowledge-analysis-items.md) — related
+- [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](tbl-no-communication-effect-three-sessions.md) — related

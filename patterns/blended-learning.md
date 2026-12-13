@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 150 claims (103 for, 44 mixed, 3 against) · 105 studies (60 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 27 of 105 report an effect size · 145 claims rest on one study
+> **Evidence** · 153 claims (105 for, 45 mixed, 3 against) · 107 studies (62 causal, 16 quant-synthesis, 11 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 27 of 107 report an effect size · 148 claims rest on one study
 
 ## Description and scope
 
@@ -177,6 +177,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Final MCQ examination scores showed no statistical difference between the blended learning and online flipped classroom cohorts](../claims/mcq-exam-scores-comparable-blended-online-flipped.md) [~W] — attached 2026-12-11 from Doyle AJ et al. (2024), which proposed "Reintegrate in-person and patient engagement activities alongside online elements in post-pandemic health professions education"; tests this page's relationship.
 - [Ward-based CBL with online PBL and CTTM (experimental group 2) outperformed experimental group 1 and the control group in clinical skills, while experimental group 1 showed no significant advantage over the control](../claims/cttm-ward-cbl-clinical-skills-superiority.md) [+W] — attached 2026-12-12 from Yun Shang et al. (2025), which proposed "Combine multiple teaching methods (PBL, CBL, CTTM) with online and offline modes rather than lecture-only teaching in paediatric education"; tests this page's relationship.
 - [Online PBL combined with lectures (experimental group 1) and the full combined mode (experimental group 2) both scored higher than lecture-only teaching on the theoretical exam, with no significant difference between the two experimental groups](../claims/online-pbl-plus-lbl-theoretical-exam-gains.md) [+W] — attached 2026-12-12 from Yun Shang et al. (2025), which proposed "Combine multiple teaching methods (PBL, CBL, CTTM) with online and offline modes rather than lecture-only teaching in paediatric education"; tests this page's relationship.
+- [Low uptake and brief use of e-learning materials limit their measured impact, and can be enhanced by reminders, protected study time and support mechanisms](../claims/elearning-uptake-barriers-and-enhancers.md) [+M] — attached 2026-12-13 from Perkins et al. (2010), which proposed "Use e-learning as part of a blended approach to advanced life support training rather than expecting pre-course e-learning alone to improve outcomes".
+- [Blended learning CPR education produces significantly higher CPR knowledge scores than lecture-only education in nursing students](../claims/blended-cpr-higher-knowledge-than-lecture-only.md) [+W] — attached 2026-12-13 from Hyunjung Moon et al. (2019), which proposed "Use CPR blended learning programs that integrate lectures and videos to educate nursing students in CPR"; tests this page's relationship.
+- [Blended learning CPR education does not produce a statistically significant between-group difference in CPR self-efficacy](../claims/blended-cpr-self-efficacy-null-between-group.md) [~W] — attached 2026-12-13 from Hyunjung Moon et al. (2019), which proposed "Use CPR blended learning programs that integrate lectures and videos to educate nursing students in CPR"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

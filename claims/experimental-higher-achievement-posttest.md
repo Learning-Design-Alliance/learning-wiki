@@ -52,3 +52,4 @@ Comparison of post-test learning achievement scores between the experimental gro
 - [The control group also improved significantly from pre-test to post-test under direct instruction, but less than the experimental group](control-group-smaller-significant-gain-direct-instruction.md) — related
 - Prospective teachers taught Mathematics with a multimedia package scored significantly higher on the post-test than peers taught with Active Learning Methodology — related
 - [Model effectiveness reached 76.30/77.47 on critical thinking and 76.30/76.67 on achievement](model-effectiveness-e1-e2-scores.md) — related
+- [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related

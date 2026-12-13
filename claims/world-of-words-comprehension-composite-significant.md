@@ -48,3 +48,4 @@ Cluster randomized controlled trial (meets WWC standards without reservations) o
 - [World of Words showed no statistically significant effects on the Woodcock-Johnson Picture Vocabulary Subtest or the PPVT-IV](world-of-words-null-standardized-vocabulary-measures.md) — related
 - [World of Words produced a large, statistically significant effect on taught-word sorting performance (effect size 0.94) in a two-site Head Start study](world-of-words-sorting-task-large-effect.md) — related
 - [Comprehension strategy instruction shows a large overall effect, but reliability is undermined by few standardized measures](comprehension-strategy-large-effect-unreliable.md) — related
+- [On a direct child comprehension measure, the training benefit was not quite significant by ANCOVA but a gain-score comparison showed a significant medium-sized benefit](bs-training-direct-comprehension-mixed.md) — related

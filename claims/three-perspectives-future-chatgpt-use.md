@@ -50,3 +50,4 @@ Qualitative analysis of group discussions on attitudes toward ChatGPT’s impact
 - [90% of open-ended survey responses about the ChatGPT activity were neutral in sentiment, with 2% positive and 8% negative](open-ended-responses-mostly-neutral-sentiment.md) — related
 - [Topic modeling of open-ended responses revealed five themes centered on ChatGPT's simplicity, speed, and role as a support tool](lda-five-themes-chatgpt-perceptions.md) — related
 - [Students with positive prior ChatGPT experience showed confirmation bias, maintaining or improving quality ratings despite recognizing deficiencies](confirmation-bias-in-chatgpt-evaluation.md) — related
+- [Most ChatGPT-group students intended to keep using ChatGPT for programming in the future](chatgpt-future-use-intent-positive.md) — related

@@ -50,3 +50,4 @@ Secondary-outcome analysis of the randomized trial using the 22-item AI Self-Eff
 - [PBL interns report higher self-efficacy, instructional satisfaction, and perceived critical-thinking improvement than lecture-taught interns](pbl-self-evaluated-learning-gains-esophageal.md) — related
 - [Reading motivation improved in both groups after the intervention, with a larger (non-significant) gain in the AI-PBL group](arms-both-groups-improved-no-between-group-difference.md) — related
 - [PBL with professional cloud tools produced significantly higher post-test programming scores than traditional instruction](cl-pbl-cloud-posttest-significant.md) — related
+- [AI-equipped writing instruction improves self-efficacy for writing relative to non-equipped instruction at post-intervention](grammarly-ai-improves-writing-self-efficacy.md) — related

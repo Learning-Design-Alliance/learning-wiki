@@ -49,3 +49,4 @@ Likelihood-ratio comparison of exponential decay-curve fits between genotype gro
 - [Behavioral learning curves in a procedural working memory task are better fit by an exponential model than a linear model across five training sessions](exponential-model-behavioral-procedural-learning-curves.md) — related
 - [BDNF Val66Met genotype is associated with behavioral learning curves: Met-allele carriers show higher learning gain and, per the authors, less efficient early learning](bdnf-val66met-behavioral-learning-gain.md) — related
 - [Subcortical but not cortical activation-trajectory parameters classify BDNF genotype above chance in an exploratory decision-tree analysis](subcortical-trajectories-classify-bdnf-genotype.md) — related
+- [BDNF met66 carriers show larger exercise-induced cognitive gains than val66 homozygotes in the HIT group](bdnf-met66-carriers-larger-cognitive-gains.md) — related

@@ -50,3 +50,4 @@ Questionnaire 3 was administered to both groups after the course, with all 90 qu
 - [Learner-reported self-evaluation outcomes favour 3D printing-integrated PBL over lecture-based teaching in 9 of 10 dimensions](3dp-pbl-favours-learner-reported-outcomes-nine-of-ten.md) — related
 - [BOPPPS-CBL students self-report significantly greater learning effects across all five measured dimensions](boppps-cbl-higher-learning-effect-self-ratings.md) — related
 - [Residents taught with CBL plus 3D reconstruction report higher satisfaction than residents taught with traditional lectures across all five survey domains](cbl-3d-reconstruction-higher-satisfaction-liver-ultrasound.md) — related
+- [The experimental group reported higher learning-effectiveness satisfaction than the control group across seven dimensions, each statistically significant](virtual-real-combination-higher-learning-satisfaction.md) — related

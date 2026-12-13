@@ -49,3 +49,4 @@ Secondary outcome in the randomized trial comparing the two study paths; the art
 
 ## Related Claims
 - [Both web-based study paths (guidelines alone and guidelines plus gamified e-learning) significantly increased adequate PPE choice among prehospital personnel](web-based-ppe-study-paths-increase-adequate-ppe-choice.md) — related
+- [Self-reported confidence in using PPE did not change after the course in either group](ppe-confidence-unchanged-after-course.md) — reports the opposite

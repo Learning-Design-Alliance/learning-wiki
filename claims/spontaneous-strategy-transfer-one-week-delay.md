@@ -72,3 +72,5 @@ Experiment 2 final recall in both sessions favored the instructed group, showing
 - [On a delayed assessment 1 to 3 months later, many students transferred their appreciation of variation to another context and could explain the meaning of variation](delayed-assessment-variation-transfer.md) — related
 - Strategy transfer to social studies content was incomplete without teacher reminders. — related
 - [Without prompting, students repeated their experiments several times to average fall times, and later proposed more precise tools and more objects as ways to increase confidence in conclusions.](students-spontaneous-repetition-and-tool-proposals.md) — related
+- [In the transfer session the instructed group more often recalled items twice or three times or more, consistent with the three-times recall instruction](repeated-recall-pattern-transfer-session.md) — related
+- [In a transfer session without instructions, students who earlier received retrieval practice strategy instructions used testing as a study choice significantly more than control students](strategy-instructions-increase-testing-transfer-session.md) — related

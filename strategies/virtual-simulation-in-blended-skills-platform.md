@@ -54,6 +54,7 @@ As a forward-looking design recommendation, the authors propose that future blen
 - [Add an emergency dispatching and drill knowledge module to the virtual simulation platform in version 2.0](add-emergency-dispatch-drill-module-platform-v2.md)
 - [Implement blended learning in clinical biochemistry practical courses by combining online modules with offline case discussions](blended-learning-clinical-biochemistry-recommendation.md)
 - [Promote combined online, offline, intracurricular and extracurricular teaching modes rather than fully replacing offline education](promote-combined-online-offline-teaching-modes.md)
+- [Future implementation should add hands-on experiences in remote locations and interactive simulations or virtual laboratories](chatgpt-physics-future-implementation-recommendations.md)
 
 ## Examples
 -

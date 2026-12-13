@@ -49,3 +49,4 @@ Toy-play interaction analysis in the same RCT: the multivariate model on carer s
 - [Book-sharing training improves carer sensitivity, elaborations and reciprocity during book-sharing with infants](book-sharing-training-improves-carer-interactions.md) — related
 - [Book-sharing training produced large gains in observed caregiver sensitivity and reciprocity during book-sharing and smaller gains extending to free play](bebs-caregiver-sensitivity-reciprocity-gains.md) — a broader claim this one bears on
 - [Improvements in caregiver book-sharing behaviour mediate the intervention's impact on child language (one mediation analysis)](caregiver-book-sharing-competence-mediation.md) — related
+- [An eight-session, group-delivered, manualized dialogic book-sharing programme delivered by trained local community workers in isiXhosa achieved high attendance in an impoverished community](bs-training-programme-feasibility.md) — related

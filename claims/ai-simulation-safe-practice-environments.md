@@ -150,3 +150,5 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [Students named repetitive practice the VP's most important feature but wanted dual conversation with the virtual patient](vp-repetitive-practice-valued-dual-conversation-wanted.md) — related
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — possibly the same claim (merge candidate)
 - [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — a narrower finding that bears on this claim
+- [Peer and near-peer teaching positively influences peer learners, permits a deeper approach to learning, and reduces learner anxiety](near-peer-teaching-deeper-learning-reduced-anxiety.md) — related
+- [Focus group participants described VR as realistic, interactive and immersive, enabling safe practice and learning from mistakes, but noted haptics limitations and distraction for VR novices](qualitative-vr-safe-practice-haptics-limits.md) — related

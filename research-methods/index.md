@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1801 entries** · 0 stable · 1801 in review · 0 drafts
+**1803 entries** · 0 stable · 1803 in review · 0 drafts
 
 ---
 
@@ -934,6 +934,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Longitudinal multi-task, multi-stage EEG learning-monitoring framework](longitudinal-multi-task-multi-stage-eeg-learning-monitoring-framework.md) - The article establishes a framework for continuous neural monitoring across a full semester rather than short isolated tasks.
 * [Looking-while-listening procedure](looking-while-listening-procedure.md) - The looking-while-listening procedure assesses efficiency of online spoken language comprehension in infants and toddlers.
 * [Loss-function decision rule for late pretest use in education RCTs](loss-function-decision-rule-for-late-pretest-use-in-education-rcts.md) - Education RCTs often use pretest-posttest designs because including pretests improves the precision of estimated treatment effects.
+* [Low-covariate-R² power planning for community college randomized trials](low-covariate-r2-power-planning-for-community-college-randomized-trials.md) - This principle holds that power calculations for community college RCTs should assume baseline covariates explain almost none of the outcome variance.
 * [LSTM-based Deep Knowledge Tracing (DLKT)](lstm-based-deep-knowledge-tracing-dlkt.md) - The built deep knowledge tracing model is an RNN using the LSTM unit; the article states it \"adopts the LSTM unit with the hidden dimensionality of 256\", trained with mini-batch size 20 and dropout 0.5.
 * [LT-MKT framework: joint modeling of cognitive load and knowledge transfer for multi-domain knowledge tracing](lt-mkt-framework-joint-modeling-of-cognitive-load-and-knowledge-transfer-for-multi-domain.md) - LT-MKT is a knowledge tracing framework for multi-domain learning scenarios that jointly models two factors the authors argue are overlooked by single-domain methods: cognitive load and knowledge transfer.
 
@@ -984,6 +985,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Micro-ecological approach to cross-level CSCL analysis](micro-ecological-approach-to-cross-level-cscl-analysis.md) - Borge and Mercier propose this approach as an alternative to the four overarching CSCL learning theories (information-processing, constructivism, socio-constructivist/socio-cultural, group cognition), arguing these lenses are \"too narrow to capture the true contextual richness of CSCL in action.\" It
 * [Microscopic network measures as indicators of sentence-level integration during reading](microscopic-network-measures-as-indicators-of-sentence-level-integration-during-reading.md) - The article frames reading networks with sentences as nodes and transitions between sentences as weighted edges, and proposes four microscopic measures of integration.
 * [Miller's pyramid of clinical competence assessment](millers-pyramid-of-clinical-competence-assessment.md) - Miller's pyramid is a four-level framework ordering assessment targets from factual knowledge to real-world performance: \"Knows\" (best assessed with written exams), \"Knows How\" (written or oral exams), \"Shows How\" (performance-based assessments with standardized simulations or oral exams with standa
+* [Minimum detectable true effect framework for individually-randomized blocked RCT designs](minimum-detectable-true-effect-framework-for-individually-randomized-blocked-rct-designs.md) - The article presents a framework in which the minimum detectable true effect (MDTE) for an individually-randomized blocked design with a fixed-effects linear probability model equals 2.8 times the standard error of the impact estimator, which depends on the within-block outcome standard deviation σ|
 * [Minimum reporting standards for gamification studies](minimum-reporting-standards-for-gamification-studies.md) - The review's distinctive proposal is a set of minimum reporting standards to make gamification findings comparable and reusable across teaching environments.
 * [Minute-by-minute whole-classroom observation protocol](minute-by-minute-whole-classroom-observation-protocol.md) - The authors developed a classroom observation approach that uses time sampling to observe all children minute by minute, replacing the prior focal-child approach in which each child was observed only 2-6 minutes.
 * [MIRT parameter estimation](mirt-parameter-estimation.md) - The book's estimation chapter covers procedures for estimating MIRT item and person parameters — \"Chapter 6 describes procedures for estimating the parameters for the models\" — and its contents survey four estimation programs: TESTFACT, NOHARM, ConQuest, and BMIRT, each with its own section, followe

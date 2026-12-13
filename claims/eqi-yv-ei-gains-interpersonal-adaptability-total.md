@@ -61,3 +61,4 @@ Repeated-measures GLM results of a quasi-experimental pre-test/post-test design 
 - [The EITP significantly improves university students' emotional intelligence in all three delivery modalities compared with a control group](eitp-improves-ei-three-modalities.md) — related
 - [The programme was not effective for the intrapersonal and stress management scales](intrapersonal-stress-scales-not-improved.md) — related
 - [EI training improved social skills on the MESSY aggressiveness/antisocial behaviour, social skills/assertiveness, and full scale](messy-social-skills-gains.md) — related
+- [An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size](ei-programme-improves-eq-i-posttest-trainee-teachers.md) — related

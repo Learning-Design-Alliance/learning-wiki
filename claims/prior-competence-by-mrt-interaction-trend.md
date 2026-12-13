@@ -51,3 +51,4 @@ Simple-slope breakdown of the competence-by-MRT interaction in the multilevel mo
 - [In-class attention and complex spatial ability (MRT) predict seventh-grade mathematics achievement above and beyond prior mathematical knowledge](attention-and-mrt-predict-seventh-grade-math-above-prior-achievement.md) — related
 - [Prior mathematical competence by in-class attention interaction: attention benefits were strongest among students with stronger prior knowledge](prior-competence-by-attention-interaction-math-gains.md) — related
 - [No reliable moderation of depth effects by baseline knowledge, though simple slopes suggest an exploratory pattern](no-reliable-moderation-baseline-knowledge.md) — related
+- [The MRT score by intervention interaction showed only a marginal trend toward significance, and PFT and MR scores showed no significant interaction](mrt-interaction-marginal-trend-regression.md) — related

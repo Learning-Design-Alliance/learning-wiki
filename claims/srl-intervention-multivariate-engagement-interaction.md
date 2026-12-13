@@ -76,3 +76,4 @@ Multivariate repeated-measures analysis of behavioral, emotional, cognitive, and
 - [PBL produces significantly higher overall student engagement than CTM across the four engagement dimensions in EFL speaking classes](pbl-significant-overall-engagement-manova.md) — related
 - [emoWELL produced a statistically significant multivariate improvement in emotion regulation and well-being outcomes relative to control](cl-emowell-mancova-significant-multivariate-effect.md) — related
 - [Guided LLM use produced significantly higher academic engagement than no-LLM control, while unguided use did not differ significantly from control](guided-llm-use-engagement-benefit.md) — related
+- [A significant multivariate time × group interaction across all outcome variables confirmed differential change between the three groups](multivariate-time-group-interaction-outcomes.md) — related

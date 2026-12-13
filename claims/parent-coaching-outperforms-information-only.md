@@ -117,3 +117,4 @@ Sanders, M. R., Markie-Dadds, C., Tully, L. A., & Bor, W. (2000). The triple P-p
 - Intervention parents were more likely than control parents to ask their child about revising for upcoming tests — related
 - Learning was observed even when teachers engaged in the training alone without mentoring or feedback — related
 - [Training combining five or six evidence-based adult learning characteristics produces the largest effects on assistive technology use and child benefits](adult-learning-characteristics-assistive-technology-training.md) — related
+- [JASPER parent coaching produces significantly greater increases in parent-child joint engagement than a psychoeducational parent intervention, with a large effect maintained at follow-up](jasper-joint-engagement-large-effect-maintained.md) — a narrower finding that bears on this claim

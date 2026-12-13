@@ -46,3 +46,4 @@ Objective manikin data from the Neonatalie Live manikin transmitted via Bluetoot
 
 ## Related Claims
 - [On post hoc item-level analysis at 6 months, the VR group outperformed the control group on three OSCE B ventilation steps, while video versus control differences were not significant](ehbb-post-hoc-osce-b-item-differences-vr-control.md) — related
+- [The video group performed significantly better than both VR groups in skill demonstration on a manikin OSCE](video-outperforms-vr-osce-skill.md) — related

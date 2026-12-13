@@ -52,3 +52,4 @@ Descriptive statistics from Table 1 of the quasi-experiment: post-test means of 
 - [Scenario based learning produced higher academic achievement than reflective learning in a 12-week Teaching Practice course](sbl-higher-achievement-than-reflective-learning.md) — related
 - [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](5e-cycle-spatial-textbook-higher-gain-score.md) — related
 - [Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test](simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) — related
+- [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related

@@ -69,3 +69,5 @@ Cluster randomized trial of 143 children across 5 state-funded preschool sites i
 - [World of Words produced a large, statistically significant effect on taught-word sorting performance (effect size 0.94) in a two-site Head Start study](world-of-words-sorting-task-large-effect.md) — related
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](no-distal-language-effects-ppvt-celf.md) — related
 - [Effect sizes are lower on standardized and state standardized tests than on researcher-designed assessments, by about 0.27 SD](assessment-type-moderates-effect-sizes.md) — related
+- [On a direct child comprehension measure, the training benefit was not quite significant by ANCOVA but a gain-score comparison showed a significant medium-sized benefit](bs-training-direct-comprehension-mixed.md) — related
+- [The intervention improved receptive vocabulary (PPVT-4 adjusted mean difference 5.3, effect size 0.35)](caregiver-emt-improves-receptive-vocabulary-ppvt.md) — reports the opposite

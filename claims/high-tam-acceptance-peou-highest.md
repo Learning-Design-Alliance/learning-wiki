@@ -49,3 +49,4 @@ Post-intervention TAM survey after the NS or NS-HO lab day. "PEOU showed the hig
 - [No significant difference between groups in perceived ease of use or perceived usefulness](no-tam-difference-peou-pu.md) — related
 - [Students using the hands-on setup rated the LMS Interest component higher than the simulation-only group (small effect)](lms-interest-higher-hands-on.md) — related
 - [The hands-on group rated Perceived Enjoyment higher than the simulation-only group (small effect)](tam-pe-higher-hands-on.md) — related
+- [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — related

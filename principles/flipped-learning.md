@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 259 claims (164 for, 89 mixed, 6 against) · 168 studies (108 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 48 of 168 report an effect size · 247 claims rest on one study
+> **Evidence** · 260 claims (165 for, 89 mixed, 6 against) · 169 studies (109 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 48 of 169 report an effect size · 248 claims rest on one study
 
 ## Conditional relationship
 
@@ -300,6 +300,7 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Musical element skills gains from pre-test to post-test were statistically significant only in the flipped classroom group, not in the traditional classroom group](../claims/cl-fcm-skills-gain-within-group-only.md) [+W] — attached 2026-12-12 from Zhu Q et al. (2025), which proposed "Three-phase weekly flipped cycle: pre-class preparation, in-class collaboration, and post-class reinforcement".
 - [Flipped classroom teaching improves nursing students' self-directed learning](../claims/fc-improves-self-directed-learning.md) [+W] — attached 2026-12-13 from Liu Y-Q et al. (2018), which proposed "The flipped classroom is effective for developing self-directed learning in nursing education"; tests this page's relationship.
 - [Flipped classroom shows a significant positive effect on higher education students' learning outcomes (g = 0.45; 0.37 after trim-and-fill adjustment)](../claims/flipped-classroom-positive-effect-second-order-meta-analysis.md) [+M] — attached 2026-12-13 from Hew et al. (2021), which proposed "Educators should consider adopting the flipped classroom because it increases learning performance compared with conventional non-flipped teaching, while weighing the start-up effort against reusable resources"; tests this page's relationship.
+- [Medical students taught by the flipped classroom model scored higher on clinical-vignette HOCS post-tests than students taught by traditional lecture](../claims/flipped-classroom-higher-hocs-posttest-scores.md) [+W] — attached 2026-12-13 from Paralikar S et al. (2022), which proposed "Flipped classroom session structure: pre-class videos and questions, in-class facilitated group discussion with roles, post-class feedback"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

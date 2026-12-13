@@ -91,3 +91,5 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [Both the segmented and traditional teaching groups showed significantly higher post-training operational assessment scores compared to their pre-training scores](both-groups-operational-scores-improved-post-training.md) — related
 - [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related
 - [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related
+- [GPT-group students showed significantly greater score improvement after training than the control group](gpt-group-greater-osce-score-improvement.md) — related
+- [Students taught with the combined virtual-real model scored higher on the theoretical knowledge test than the traditionally taught control group](virtual-real-combination-higher-theoretical-test-scores.md) — related

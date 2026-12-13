@@ -56,3 +56,4 @@ Controlled comparison of 98 children receiving Tier 2 teaching against 26 childr
 - [Alphabet instruction benefits did not transfer to letter-word identification, phonological awareness, emergent reading, or developmental spelling](alphabet-instruction-no-transfer-emergent-literacy.md) — related
 - [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](lss-training-large-fluency-gains-dyslexia.md) — related
 - [Dyslexia arises principally from a weakness in phonological skills and can be ameliorated by systematic phonic teaching combined with phonological awareness training](dyslexia-phonological-deficit-phonic-intervention.md) — related
+- [Widespread systematic phonics instruction and additional literacy support in classrooms may have weakened the intervention's effects on reading](rali-classroom-phonics-weakened-effects.md) — related

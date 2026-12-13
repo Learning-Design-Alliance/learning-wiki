@@ -54,3 +54,4 @@ Secondary-outcome analysis of the randomized controlled study comparing CVS achi
 - [AI-assisted coaching improves novice surgeons' overall operative performance in laparoscopic cholecystectomy, outperforming self-learning by study end](smartcoach-improves-lcrf-performance.md) — related
 - [The feedback group takes significantly longer total operative time than the control group](feedback-group-longer-operative-time.md) — related
 - [Trainees desired strategies for improvement and coaching rather than mere assessment of performance](trainees-desire-coaching-not-scoring.md) — related
+- [AR telestration guidance increases achievement of the critical view of safety and successful completion within the 90-minute limit despite more difficult livers](isurgeon-cvs-and-successful-completion.md) — related

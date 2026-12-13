@@ -49,3 +49,4 @@ Within-training process analysis comparing Start Index (day 2-3) with Max Index 
 
 ## Related Claims
 - [In a placebo-controlled multiple-EF game training for children with ADHD, visuospatial STM and WM (CBTT forward and backward) improved more in the full-active condition than in the placebo condition](bgb-full-active-visuospatial-stm-wm-gains.md) — related
+- [The WM training condition showed a trend toward greater improvement on near-transfer WM and ADHD-behavior, and the cognitive flexibility condition on near-transfer flexibility](trend-wm-condition-near-transfer-adhd.md) — related

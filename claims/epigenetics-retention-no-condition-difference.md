@@ -48,3 +48,4 @@ The same field test's follow-up analysis: an ANCOVA on the 2-week retention post
 - [High school students taught with the GSLC epigenetics module scored significantly higher on an immediate posttest than students taught alternative epigenetics materials (Cohen's d = 0.40)](gslc-epigenetics-module-posttest-advantage.md) — related
 - [Heuristic worked examples improve fifth graders' modeling-specific strategy knowledge at posttest, but the effect fades by follow-up](worked-examples-improve-grade5-strategy-knowledge-posttest.md) — related
 - [Optimized and control conditions showed no significant difference in post-test or two-week-later retention performance](no-performance-difference-optimized-vs-control-tutor.md) — related
+- [ChatGPT-4.0 provided no statistically significant short-term retention advantage one week later, with all groups retaking the quiz without resources](chatgpt-no-retention-advantage-week2.md) — related

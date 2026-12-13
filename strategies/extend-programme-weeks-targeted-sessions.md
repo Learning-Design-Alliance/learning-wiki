@@ -43,7 +43,8 @@ The authors' forward-looking recommendation for future versions of the training:
 - [The programme was not effective for the intrapersonal and stress management scales](../claims/intrapersonal-stress-scales-not-improved.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use TBL with increased frequency and duration to target communication ability in nursing education](tbl-communication-needs-higher-frequency-strategy.md)
 
 ## Examples
 -

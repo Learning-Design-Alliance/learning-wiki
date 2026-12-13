@@ -71,3 +71,4 @@ Controlled quasi-experiment with 71 first-year nursing students (35 experimental
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
 - [A blended learning ECG programme produces higher ECG interpretation and total knowledge scores than face-to-face lectures in undergraduate nursing education](bl-ecg-higher-interpretation-total-score.md) — related
 - [The FCM group scored significantly higher than the control group on the general science academic achievement test at post-test](fcm-academic-achievement-improvement-psts.md) — related
+- [Blended task-oriented flipped classroom students achieved significantly higher final-exam academic performance than traditional-lecture students in the Fundamentals of Nursing course](tfc-higher-academic-performance-nursing.md) — related

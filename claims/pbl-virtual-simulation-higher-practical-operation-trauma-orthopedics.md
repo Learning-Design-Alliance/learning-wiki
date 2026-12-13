@@ -66,3 +66,4 @@ Same assessor-blinded RCT of 50 clinical medical students. Clinical skills were 
 - [Students taught with the virtual simulation platform reported significantly higher learning motivation than students taught by traditional teaching](virtual-simulation-platform-higher-learning-motivation.md) — related
 - [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
 - [Observation-group students earned higher theoretical and practical exam scores than control-group students](sa-cbs-higher-theoretical-practical-scores.md) — related
+- [GPT-group students showed significantly greater score improvement after training than the control group](gpt-group-greater-osce-score-improvement.md) — related

@@ -87,3 +87,4 @@ Same study and self-report measures as above. Follow-up comparisons in Table 4 s
 - [Students did not significantly change their agreement that universities should embed wellbeing in the curriculum](student-views-embedding-wellbeing-unchanged.md) — related
 - [Participation in the Online Wellbeing Course changed teachers’ pre-to-post outcomes across perceived stress, socio-emotional competence, and self-efficacy relative to control](owc-glm-time-group-interaction-outcomes.md) — related
 - [Qualitative teacher reports corroborate quantitative findings, describing increased emotional awareness, reduced reactivity, and use of mindfulness practices in daily life](qualitative-teacher-reports-emotion-regulation.md) — related
+- [MBPs improve anxiety, affectivity, engagement, burnout, emotion regulation, mindfulness and self-compassion versus relaxation, mostly at follow-up](mbp-secondary-outcomes-versus-relaxation.md) — related

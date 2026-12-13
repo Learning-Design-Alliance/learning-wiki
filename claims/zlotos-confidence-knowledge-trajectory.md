@@ -135,3 +135,4 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — related
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — related
+- [A 4-8 week interval is sufficient to reliably assess knowledge retention because much of the 3-month decline already appears by 4 weeks](four-to-eight-week-retention-assessment-window.md) — related

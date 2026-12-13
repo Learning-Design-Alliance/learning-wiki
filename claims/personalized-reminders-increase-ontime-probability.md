@@ -89,3 +89,4 @@ Descriptive comparison of reminder outcomes in the Results section, before model
 - [Email reminder messages do not significantly change how early students start homework relative to the deadline](email-reminders-no-significant-start-time-effect.md) — related
 - [Most students find reminder emails motivating, with evidence about early starts and instructor recommendations each rated helpful by 63%](students-rate-reminder-content-motivating-likert.md) — related
 - [Several email design conditions significantly alter the distribution of homework start times even when means do not](email-conditions-shift-start-time-distributions.md) — related
+- [Weekly email reminders roughly quadruple instructors’ likelihood of checking automated feedback in an online course](email-reminders-increase-checking-automated-teacher-feedback.md) — related

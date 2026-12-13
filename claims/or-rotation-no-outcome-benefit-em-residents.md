@@ -66,3 +66,4 @@ The trial compared rotation completers, who averaged 53 intubation attempts, wit
 ## Related Claims
 - [During a 1-month anesthesiology airway rotation for nonanesthesiology trainees, first-pass success rose from 85% to 94% and grade 1 laryngoscopic view from 61% to 74% between weeks 1 and 4](airway-rotation-first-pass-success-improvement.md) — reports the opposite
 - [No significant differences in intubation time or success rate were found across physician training levels](no-training-level-difference-time-success.md) — related
+- [Adverse event rates do not differ significantly between simulator and control training groups](bct-simulator-no-adverse-event-difference.md) — related

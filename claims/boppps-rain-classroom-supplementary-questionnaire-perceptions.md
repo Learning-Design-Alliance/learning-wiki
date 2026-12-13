@@ -86,3 +86,5 @@ Investigator-developed supplementary questionnaire of eight items on five-point 
 - [Most hybrid BOPPPS trainees reported improved self-study ability and stimulated interest in learning](boppps-gyn-interest-selfstudy-satisfaction.md) — related
 - [Students identified group collaborative learning as the dominant contributor to flipped classroom's effect on learning effectiveness](fc-perceived-contributors-collaborative-learning.md) — related
 - [Flipped classroom designs in OT education yielded equal learning outcomes and professional reasoning skills, with positive peer interaction](flipped-classroom-ot-equal-outcomes-peer-interaction.md) — related
+- [Students strongly agreed the flipped classroom was enjoyable and enhanced problem-solving, analytical ability, teamwork, and work planning](flipped-students-strongly-agree-enjoyable-skills.md) — related
+- [GPT-group students reported greater self-directed learning, enthusiasm, communication-feedback gains, and interview logical reasoning, and lower interview anxiety, than control students](gpt-group-higher-engagement-lower-anxiety.md) — related

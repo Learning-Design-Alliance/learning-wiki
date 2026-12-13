@@ -64,6 +64,7 @@ The article recommends multiagent virtual patient (VP) frameworks as a "customiz
 - [Deploy DeepSeek in medical education as a virtual mentor, PBL case tool, and adaptive question bank](deepseek-medical-education-integration-strategies.md)
 - [Use ChatGPT-based virtual patient chatbots as a supplementary platform for bedside history-taking practice and international case sharing](chatbot-supplementary-bedside-teaching-strategy.md)
 - [Use branched-narrative virtual patients with video-recorded standardized patients to bring case-based learning to health-science MOOCs at scale](branched-vp-video-strategy-mooc.md)
+- [Use a virtual clinic as an additional resource to address time constraints, limited patient availability and variable clinical exposure in a crowded specialty rotation](virtual-clinic-supplement-clinical-rotation-strategy.md)
 
 ## Examples
 -

@@ -51,6 +51,7 @@ The article proposes haptic technologies as an alternative or complement to audi
 - [Integrate 3D-printed biomimetic phantoms into VR/MR environments to create a 'see–feel–do' training continuum](integrate-3d-printed-phantoms-vr-mr-continuum.md)
 - [Use haptic devices and direct skill interaction in future VR nursing programs](haptic-devices-future-vr-nursing-strategy.md)
 - [Build multimodal haptic, visual and audio VR simulators, prioritising a new high-fidelity hip replacement training simulator to fill the identified market gap](multimodal-high-fidelity-hip-replacement-simulator-strategy.md)
+- [Hybrid training pathways that pair GPT questioning practice with human or avatar-delivered non-verbal cues](hybrid-gpt-nonverbal-cue-training-pathways.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ Wilcoxon signed-rank test comparing Item 10 scores across the three participant 
 ## Related Claims
 - [Student satisfaction with virtual patients is generally positive, with item-level comparisons dominating and some confidence exceptions](vp-satisfaction-generally-positive.md) — related
 - [Participants across all expertise groups report high overall satisfaction with the 3D-printed incision and suture simulator (mean 4.50)](high-overall-satisfaction-3d-printed-suture-simulator.md) — related
+- [Significantly more low fidelity group students would have preferred to be in the other (high fidelity) group](lofi-students-preferred-other-group.md) — related

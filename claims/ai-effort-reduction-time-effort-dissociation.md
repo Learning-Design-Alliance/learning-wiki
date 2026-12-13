@@ -114,3 +114,4 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - LLM support increases pupil size variability, and this effect is attenuated for experts, suggesting reduced expert sensitivity to the added cognitive demands of guidance integration — related
 - [Self-reported time to complete modules and perceived mental effort are similar between the standard and enhanced formats](time-and-mental-effort-similar.md) — related
 - [AI-based individualized learning systems are reported to reduce time to subject fluency by up to 50%](reported-ai-learning-cuts-fluency-time-up-to-50-percent.md) — related
+- [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related

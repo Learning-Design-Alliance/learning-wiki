@@ -53,3 +53,4 @@ The review reports, citing Damsgaard et al. (2022), a randomized study of 149 Da
 - [A 4-week embodied learning intervention with movement-phonemes improves grade 1 children's letter-sound knowledge more than regular classroom teaching](movement-phonemes-improve-letter-sound-knowledge-grade-1.md) — related
 - [Most children taught with movements spontaneously use movements when naming letter-sounds, unlike non-motor-taught children](movement-use-during-letter-sound-test.md) — related
 - [Low baseline word-reading performers in the embodied learning group improve letter-sound knowledge and spelling more than low performers in regular teaching](low-performers-benefit-embodied-letter-sound-spelling.md) — related
+- [The study hypothesizes that both movement interventions will outperform the minimal-movement control, and that whole-body movements will induce the largest effects](playmore-hypotheses-whole-body-largest.md) — related

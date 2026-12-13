@@ -48,6 +48,7 @@ A strategy for future trials of professional e-learning, drawn from the pilot's 
 - [Future MBI trials for youth should use scaled-up definitive designs with active intervention controls and embedded mechanism measures](definitive-mbi-trials-active-controls-mechanisms.md)
 - [Schools should clearly communicate the animation course's aims and promote the potential benefits of participation to increase family sign-up](clear-communication-to-boost-family-sign-up.md)
 - [Strengthen the appeal of medical teaching careers by amplifying motivational factors and addressing demotivational factors such as lack of economic incentives](address-demotivators-boost-medical-educator-pipeline.md)
+- [Use reminders and process evaluation to extend e-learning effectiveness beyond experienced professionals](reminders-and-process-evaluation-strategy.md)
 
 ## Examples
 -

@@ -88,3 +88,5 @@ Assessor-blinded RCT of 50 clinical medical students interning at the First Affi
 - [Students in the experimental group achieved higher post-test scores than those in the control group in the 3D modeling course](experimental-group-higher-posttest-than-control.md) — related
 - [Students taught through traditional lecture-based instruction reported significantly higher satisfaction than students taught with AI assistants](traditional-lecture-students-report-higher-satisfaction.md) — related
 - [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related
+- [Students taught with the combined virtual-real model scored higher on the theoretical knowledge test than the traditionally taught control group](virtual-real-combination-higher-theoretical-test-scores.md) — related
+- [Adding the Virtual Ophthalmology Clinic to an ophthalmology rotation produces a significantly greater pre-to-post knowledge improvement than traditional hospital-based teaching alone](voc-rct-greater-knowledge-gain.md) — a narrower finding that bears on this claim

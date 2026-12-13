@@ -51,3 +51,4 @@ Across the article's pretest covariate models fitted to national survey samples,
 - [Sociodemographic covariates outweigh domain-identical pretests for predicting between-classroom and between-school variance in elementary school](sc-outweigh-ip-elementary-group-levels.md) — reports the opposite
 - [Combining domain-identical pretests with cross-domain pretests, fluid intelligence, and/or sociodemographic covariates yields only small incremental gains in explained achievement variance](small-incremental-validity-beyond-ip.md) — related
 - [Classroom nesting within schools shows no significant school-level effects on end-of-year achievement in this trial](mtp-s-no-school-level-effects.md) — related
+- [Adding placement test scores as baseline covariates yields only a small gain in explained outcome variance, similar to adding survey covariates](cc-placement-tests-small-r2-gain.md) — related

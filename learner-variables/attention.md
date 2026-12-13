@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 285 claims (180 show a difference, 62 mixed, 43 no difference) · 212 studies (85 causal, 45 associational, 37 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 48 of 212 report an effect size · 274 claims rest on one study
+> **Evidence** · 287 claims (181 show a difference, 62 mixed, 44 no difference) · 214 studies (87 causal, 45 associational, 37 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 49 of 214 report an effect size · 276 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -332,6 +332,8 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Action video game experience enhances a range of perceptual, attentional, and visuomotor skills, with causation established by training studies with active control groups](../claims/action-video-game-general-learning.md) [+M] — measured as an outcome of the instruction studied
 - [Early infant movement-attention coupling predicts later attention problems, grounding the action-cognition link in infancy](../claims/infant-movement-attention-coupling-predicts-ef.md) [+M] — learners who differ on it differ in outcomes
 - [No significant differences in verbal learning, impulsivity, or sustained attention were found between breakfasts of roughly 10 versus 400 kcal in one reviewed study](../claims/cromer-null-energy-breakfast-cognition.md) [-M] — measured as an outcome of the instruction studied
+- [CWMT Active shows no benefit over CWMT Placebo on objective measures of attention, activity level, and impulse control](../claims/cwmt-no-benefit-objective-attention-activity.md) [-M] — measured as an outcome of the instruction studied
+- [Dialogic book-sharing training produces substantially greater gains in infant sustained attention than no intervention, with a large effect](../claims/bs-training-sustained-attention-gain.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

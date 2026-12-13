@@ -54,3 +54,4 @@ Pre- and post-simulation TAM surveys with 7 attending physicians (emergency medi
 - [Students rated VR pediatric emergency training as highly useful (median 91.7/100) but ease-of-use was lower (median 77.8/100)](vr-pem-high-usefulness-lower-ease-of-use.md) — related
 - [Expert clinicians evaluate the VR interprofessional team training prototype as feasible and useful for medical training](expert-endorsement-vr-interprofessional-training-feasible.md) — related
 - [The VR group performed better on the critical OSCE A step of positioning the head and clearing the airway](vr-group-better-airway-positioning-step.md) — related
+- [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — related

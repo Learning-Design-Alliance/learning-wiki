@@ -54,6 +54,7 @@ The article recommends institutionalizing cognitive behavioral intervention for 
 - [Integrate resilience-building strategies into teacher training programs, prioritizing psychosocial facets of academic success and pairing them with study-skill instruction when grade improvement is the goal](resilience-building-teacher-training-strategy.md)
 - [Integrate counseling, stress-management, resilience, and emotional-intelligence development supports into teacher preparation programmes](integrate-wellness-ei-supports-teacher-preparation.md)
 - [Integrate coping psychoeducation into academic support workshops and counselling for university teachers](coping-psychoeducation-workshops-faculty.md)
+- [Organise periodic school-based CBT programs and train education bodies to apply CBT for economics students in rural communities](school-based-cbt-programs-rural-economics-students.md)
 
 ## Examples
 -

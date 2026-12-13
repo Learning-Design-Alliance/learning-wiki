@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 87 claims (59 for, 23 mixed, 5 against) · 85 studies (40 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 29 of 85 report an effect size · 73 claims rest on one study
+> **Evidence** · 89 claims (61 for, 23 mixed, 5 against) · 86 studies (41 causal, 18 review, 16 quant-synthesis, 5 associational, 4 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 30 of 86 report an effect size · 75 claims rest on one study
 
 ## Description and scope
 
@@ -155,6 +155,8 @@ Claims this page cited before the 2026-10-05 rewrite, or that bear on it, which 
 - [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](../claims/ac1-trained-skills-improvement.md) [+M] — attached 2026-12-10 from Justicia-Arráez et al. (2021), which proposed "Deliver social-emotional learning universally in preschool as prevention of behavioral problems"; tests this page's relationship.
 - [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](../claims/ac1-externalizing-problems-reduction.md) [+W] — attached 2026-12-10 from Justicia-Arráez et al. (2021), which proposed "Deliver social-emotional learning universally in preschool as prevention of behavioral problems"; tests this page's relationship.
 - [The Calmamente SEL program improved family-reported assertiveness in the overall elementary sample](../claims/calmamente-family-reported-assertiveness-gain.md) [+W] — attached 2026-12-11 from Coelho V et al. (2023), which proposed "Embed SEL into the curriculum and daily classroom practices when strengthening SEL in elementary school settings"; tests this page's relationship.
+- [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](../claims/ei-integration-does-not-harm-academic-performance.md) [+W] — attached 2026-12-13 from Gilar-Corbi et al. (2018), which proposed "Develop emotional intelligence within the regular curriculum rather than as a separate course".
+- [An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size](../claims/ei-programme-improves-eq-i-posttest-trainee-teachers.md) [+W] — attached 2026-12-13 from Gilar-Corbi et al. (2018), which proposed "Develop emotional intelligence within the regular curriculum rather than as a separate course"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

@@ -49,6 +49,7 @@ The intervention is a brief, supervisor-led imagery session delivered immediatel
 ## Related Strategies
 
 - [Deliver a mental imagery session combining relaxation, teacher-guided mentalization of each protocol step, and independent rehearsal within time matched to conventional review](relaxation-guided-mentalization-rehearsal-protocol.md)
+- [Use brief standardized one-on-one mental imagery sessions as a low-technology preoperative preparation for novice procedural trainees](brief-standardized-mental-imagery-preoperative-sessions.md)
 
 ## Examples
 -

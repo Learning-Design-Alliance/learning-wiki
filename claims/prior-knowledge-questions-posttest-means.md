@@ -53,3 +53,4 @@ Descriptive post-test comparison in the quasi-experiment: experimental mean 78.5
 - [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](behavioural-objectives-prior-presentation-improve-mathematics-performance.md) — related
 - Control and experimental groups were equivalent at pre-test but differed significantly at post-test in mathematics achievement — related
 - Treatment-group students scored a mean of 70.12 versus 48.03 for conventionally taught students on the Literature-in-English Achievement Test — related
+- [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related

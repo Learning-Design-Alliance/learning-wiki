@@ -50,3 +50,4 @@ In the randomized cross-over simulation study, complete chest relaxation was "95
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [During CPR training, mean compression depth and chest recoil rose and compression rate fell from pre-test to post-test with real-time feedback devices, in one uncontrolled pre-post study](feedback-devices-improve-chest-compression-quality.md) — related
 - [Feedback device use lowers chest compression rate toward the guideline-recommended range in simulated CPR](truecpr-feedback-lowers-compression-rate.md) — related
+- [One month after training, chest relaxation correctness was higher in the feedback group (86% vs 74%, p = 0.031)](realtime-feedback-chest-relaxation-one-month.md) — related

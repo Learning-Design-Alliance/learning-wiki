@@ -75,3 +75,4 @@ Simple effects analysis within the same trial's repeated-measures ANOVA: at post
 - [VSP training produced significantly greater improvement in medical history-taking ability than traditional teaching](cl-vsp-greater-history-taking-gains.md) — related
 - [VSP training produced significantly greater improvement in total virtual clinical reasoning training system test scores than traditional teaching](cl-vsp-greater-vsp-system-total-score-gains.md) — related
 - [Students trained with virtual patients outperformed a control group that had seen patients in the surgery clinic, with significant differences only in the history-taking area (Vash 2007)](virtual-patients-better-history-taking-area.md) — related
+- [Adding the Virtual Ophthalmology Clinic to an ophthalmology rotation produces a significantly greater pre-to-post knowledge improvement than traditional hospital-based teaching alone](voc-rct-greater-knowledge-gain.md) — related

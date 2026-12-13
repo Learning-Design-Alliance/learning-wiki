@@ -74,3 +74,4 @@ Observational analytics finding reported in the Results text and Figure 3, indic
 - [PR usage spiked immediately before scheduled exams, with activity peaking at 800 problems served per hour on exam day, and no formal course credit was attached to use.](pr-usage-spikes-before-exams.md) — related
 - [Students accessed laboratory videos most just before lab due dates, but showed little spike around homework due dates and rarely revisited old videos before exams](video-access-timing-tied-to-assignments.md) — related
 - [Student chatbot usage in the Modern Physics course was highly event-driven, spiking on exam days and dense modules](chatbot-usage-event-driven-exam-spikes.md) — a narrower finding that bears on this claim
+- [Learning analytics revealed last-minute usage, limited repeated self-assessment, and learning paths that diverged substantially from the given instructions](learning-analytics-heterogeneous-divergent-learning-paths.md) — related

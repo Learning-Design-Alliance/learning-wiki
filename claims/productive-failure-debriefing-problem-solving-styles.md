@@ -49,3 +49,4 @@ Social Problem-Solving Inventory after two-month training (n = 73 per group). Ta
 - [Well-structured PS instruction improved learners' PS perceptions on PSI total, Problem Solving Confidence and Approach-Avoidance Style, but not Personal Control](ps-instruction-improved-psi-perceptions.md) — related
 - [Productive failure plus debriefing training improves one-time PICC puncture success rate; complication reductions are not consistently significant](productive-failure-debriefing-puncture-success-complications.md) — related
 - [Productive failure plus debriefing training raises general self-efficacy from average to high level versus traditional training](productive-failure-debriefing-raises-self-efficacy.md) — related
+- [TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale](tfc-improves-problem-solving-skills.md) — related

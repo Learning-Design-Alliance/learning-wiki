@@ -58,3 +58,4 @@ Multilevel analysis of teacher beliefs questionnaires from 17 teachers across th
 - [Metacognitive strategies did not significantly change prospective teachers’ science teaching self efficacy belief](metacognitive-strategies-no-significant-science-teaching-self-efficacy-gain.md) — related
 - [A scaffolded robotics intervention significantly increased preservice teachers' self-efficacy to teach with robotics (Cohen's d = 1.649)](scaffolded-robotics-significant-self-efficacy-gain.md) — related
 - [Scaffolding improves learners' self-efficacy after learning](scaffolding-improves-self-efficacy.md) — related
+- [The individualized learning design intervention positively affected teacher students' self-efficacy towards inclusive education (d = .356)](individualized-design-improves-self-efficacy-inclusive-education.md) — related

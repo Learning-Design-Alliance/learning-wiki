@@ -69,3 +69,4 @@ Sensitivity re-analysis of GPA without math in the same LMM models; the effect w
 - [Overall policy effects were concentrated among the lowest-ability students: larger credit gains but more failures and lower math GPAs, with ninth-grade test scores unaffected](overall-policy-effects-lowest-ability.md) — related
 - [Long-term outcomes showed few benefits: slight increases in upper-level math credits for low-ability students but slightly lower final GPAs and reduced 4-year college enrollment for others](long-term-outcomes-few-benefits.md) — related
 - [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — related
+- [Control-group students showed increases in substance use and academic burnout over the semester that were absent in the intervention group, suggesting the program protected against deterioration](program-protects-against-substance-use-burnout-increase.md) — related

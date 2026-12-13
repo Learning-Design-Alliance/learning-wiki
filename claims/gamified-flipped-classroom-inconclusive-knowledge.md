@@ -58,3 +58,4 @@ Subgroup analysis of two RCTs (n=99) of gamified flipped classroom/animation app
 - Substantial heterogeneity in intervention design, outcome measures, and feedback structures limited comparability across reviews, and no pooled meta-analysis was feasible — related
 - [Evidence on clinical reasoning teaching strategies is inconclusive, so no specific teaching strategy can currently be recommended](no-clinical-reasoning-strategy-recommendable-inconclusive-evidence.md) — related
 - [Greater question spacing in a gamified spaced-education game (four questions every 4 days) yields higher posttest scores than two questions every 2 days](spaced-education-question-spacing-improves-knowledge.md) — related
+- [Gamified flipped classroom did not significantly improve nursing students' skills performance compared with conventional flipped classroom](gamified-fc-no-skills-performance-gain.md) — related

@@ -72,3 +72,4 @@ In the same subdomain analysis, expression ability and communication skills did 
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](pbl-questionnaire-positive-outcomes-radiology.md) — related
 - [The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills](pbl-process-evaluation-skills-benefits.md) — related
 - [Industry-enriched PBL students showed larger self-reported skill growth than traditional-curriculum peers, particularly in communication (31% vs. 7%) and analytical skills (30% vs. 6%)](ipbl-skill-growth-communication-analytical-vs-traditional.md) — related
+- [Increased expressiveness did not differ significantly between the GPT and control groups](expressiveness-no-group-difference.md) — related

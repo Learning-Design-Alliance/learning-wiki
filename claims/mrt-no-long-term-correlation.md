@@ -46,3 +46,4 @@ Kendall's tau B analysis in the 38-student cohort found MRT scores were not sign
 
 ## Related Claims
 - [Mental Rotations Test scores positively correlated with post-intervention brainstem knowledge scores](mrt-correlates-post-intervention.md) — related
+- [The MRT score by intervention interaction showed only a marginal trend toward significance, and PFT and MR scores showed no significant interaction](mrt-interaction-marginal-trend-regression.md) — related

@@ -13,7 +13,7 @@ generated:
 # Experimentation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (9 for, 8 mixed, 2 against) · 29 studies (11 causal, 9 quant-synthesis, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q4` · 11 of 29 report an effect size · 13 claims rest on one study
+> **Evidence** · 21 claims (10 for, 8 mixed, 3 against) · 30 studies (12 causal, 9 quant-synthesis, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q4` · 12 of 30 report an effect size · 15 claims rest on one study
 
 ## Description
 Experimentation asks learners to pose a question or prediction, systematically vary conditions, observe outcomes, and revise their understanding based on evidence. It functions as both a learning activity and a model of scientific reasoning: the learner generates a hypothesis, gathers data, and confronts discrepancies between expectation and result.
@@ -66,6 +66,8 @@ Experimentation supports learning by making learners active generators and teste
 - Secondary students taught physics with experiments achieved higher final-test scores than students taught by traditional method [+W] — attached 2026-11-02 from Branka Radulović (2015), which proposed "Stokes-method falling-ball experiment for teaching viscosity"; tests this page's relationship.
 - [Students taught with experiments perceived less cognitive load than students taught by traditional method](../claims/experiment-method-lower-perceived-cognitive-load.md) [+W]
 - [At least ten students reported learning about quantum concepts from working with the single-photon experiments](../claims/conceptual-learning-self-reported-single-photon.md) [+W] — attached 2026-11-19 from Borish et al. (2023), which proposed "Single-photon quantum optics experiments used in undergraduate instructional labs".
+- [Smartphone-based experimental exercises produce a mid-size effect on conceptual understanding of rotational motion (Hake g = 0.31)](../claims/smartphone-exercises-mid-size-conceptual-gain.md) [+W] — attached 2026-12-13 from A Kaps et al. (2021), which proposed "The smart physics lab: biweekly smartphone-based experimental exercises integrated into weekly worksheets"; tests this page's relationship.
+- [Students' average performance is lower in smartphone-based experimental exercises (56%–65%) than in pencil-paper exercises (66%–75%)](../claims/experimental-exercise-performance-lower-than-pencil-paper.md) [-W] — attached 2026-12-13 from A Kaps et al. (2021), which proposed "The smart physics lab: biweekly smartphone-based experimental exercises integrated into weekly worksheets"; tests this page's relationship.
 
 ## The evidence by question
 - *Does adding guidance to inquiry improve what learners learn, and does the kind of guidance matter?* [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](../claims/guidance-improves-inquiry-learning-outcomes.md) [+M]

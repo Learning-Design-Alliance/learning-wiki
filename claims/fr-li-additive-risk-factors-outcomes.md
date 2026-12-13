@@ -55,3 +55,4 @@ Dilnot, J., Hamilton, L., Maughan, B. and Snowling, M. (2017). Child and Environ
 - [A cumulative risk index and nonverbal IQ together account for 31% of variance in reading readiness at school entry](cumulative-risk-iq-31-percent-reading-readiness.md) — related
 - [On all measures, children with familial risk for reading difficulties performed worse than children without familial risk](fr-children-worse-reading-all-measures.md) — related
 - [Preschool speech-sound disorder carries a lower risk of later reading difficulty than broader language impairment, with relative risks of 2.5 and 7.4 respectively](ssd-versus-language-impairment-literacy-risk.md) — related
+- [Response to intervention was not determined by the nature of children's risk for dyslexia (family risk, language impairment, or both)](rali-risk-type-did-not-predict-response.md) — related

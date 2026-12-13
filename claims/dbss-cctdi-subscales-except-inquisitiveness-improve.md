@@ -69,3 +69,4 @@ CCTDI-CV subscale comparisons across the two phases for the same NAs; the articl
 - [The teaching mode raises four CTDI-CV dimensions — Open-Mindedness, Analyticity, Systematicity and Critical Thinking Self-Confidence — relative to traditional teaching](four-ctdi-cv-dimensions-higher-case-scenario-mode.md) — related
 - [After the intervention, midwifery students' truth-seeking disposition remained non-positive, and Inquisitiveness and Cognitive maturity did not differ significantly between groups](truth-seeking-remained-non-positive-case-scenario-mode.md) — related
 - [Within the CSP-CBL group, systematic thinking and evidence-based thinking subscale scores improved significantly from pre- to post-intervention](csp-cbl-systematic-evidence-thinking-gains.md) — related
+- [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related

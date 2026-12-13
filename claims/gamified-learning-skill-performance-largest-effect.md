@@ -56,3 +56,4 @@ Random-effects meta-analysis of 10 randomized controlled trials pooling 856 unde
 - [Gamified instruction improved standardized test scores among high school students](gamified-instruction-improved-standardized-test-scores.md) — related
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
 - [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](gvdc-knowledge-gains-both-groups.md) — a narrower finding that bears on this claim
+- [Gamified flipped classroom significantly improved nursing students' fundamental skills knowledge across all timepoints](gamified-fc-improves-skills-knowledge.md) — related

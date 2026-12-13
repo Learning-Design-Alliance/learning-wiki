@@ -50,6 +50,7 @@ A course-embedded implementation strategy in which students complete quests prog
 - [Plan for continuous creation of additional gamified content and reuse it across years or sections, tying it to participation marks rather than full course grades](continuous-gamified-content-creation-reuse.md)
 - [Collaborative Human-AI Revision Design embedding prompt engineering across drafting, feedback, and rewriting phases](collaborative-human-ai-revision-design.md)
 - [Phase gamified activities from simple knowledge-retrieval games to complex platform-integrated tasks](phased-gamified-activity-progression.md)
+- [ASAR single-blind peer-review social platform for research-writing courses](asar-single-blind-peer-review-platform.md)
 
 ## Examples
 -

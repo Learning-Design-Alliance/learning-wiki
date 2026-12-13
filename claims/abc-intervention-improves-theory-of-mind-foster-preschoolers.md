@@ -70,3 +70,4 @@ Follow-up contrasts showed ABC foster children's theory of mind scores did not d
 - [Group differences in receptive language did not hold when controlling for SES, and receptive language was the covariate retained in the main analyses](receptive-language-group-differences-ses-mediated.md) — related
 - [Prenatal risk indices were not significantly associated with cognitive flexibility or theory of mind outcomes in this sample](prenatal-risk-not-associated-with-ef-tom-outcomes.md) — related
 - [The intervention did not significantly improve child pre-theory of mind or classic theory of mind](bebs-theory-of-mind-null.md) — related
+- [Intervention toddlers were less likely to meet the criterion for language delay after intervention (51% vs 71%; χ² = 3.8, P = .05)](caregiver-emt-reduces-language-delay-criterion.md) — related

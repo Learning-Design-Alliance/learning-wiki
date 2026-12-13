@@ -45,6 +45,7 @@ The authors recommend strengthening the training program's intensity and consoli
 
 - [Gradual Increase of Independent Reading Time](gradual_increase_of_independent_reading_time.md)
 - [Use staged, short-interval, high-frequency emergency training with immediate practice while knowledge is fresh to consolidate first aid knowledge and skills](staged-short-interval-emergency-training-strategy.md)
+- [Use TBL with increased frequency and duration to target communication ability in nursing education](tbl-communication-needs-higher-frequency-strategy.md)
 
 ## Examples
 -

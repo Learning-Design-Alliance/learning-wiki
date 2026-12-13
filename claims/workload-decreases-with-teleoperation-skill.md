@@ -86,3 +86,4 @@ Within-subject Pearson correlations between NASA-TLX and performance score acros
 - [Perceived cognitive workload decreases over the training in both feedback groups without between-group differences](workload-decreases-over-training-both-groups.md) — a narrower finding that bears on this claim
 - [VR-trained students reported mixed workload profiles: less temporal demand but more mental demand, physical demand, and effort than controls, none statistically significant](vr-mixed-nasa-tlx-workload-profile.md) — related
 - [The confinement performance improvement occurred both in subjects with additional autonomous tasks and in subjects with unchanged workload](improvement-independent-of-added-tasks.md) — related
+- [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related

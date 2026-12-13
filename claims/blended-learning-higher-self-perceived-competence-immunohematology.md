@@ -53,3 +53,4 @@ Parallel-group randomized controlled study with 196 students. Self-perceived lab
 - [Blended learning achieves higher hospital OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-hospital-ospe-immunohematology.md) — related
 - [ART ANOVA reveals significant group, time, and time × group interaction effects on knowledge scores in practical immunohematology training](art-anova-significant-interaction-knowledge-immunohematology.md) — related
 - [Within-group knowledge gains from pre-test to post-test are statistically significant in both the intervention and control groups](within-group-knowledge-gains-both-groups-immunohematology.md) — related
+- [Blended learning CPR education does not produce a statistically significant between-group difference in CPR self-efficacy](blended-cpr-self-efficacy-null-between-group.md) — related

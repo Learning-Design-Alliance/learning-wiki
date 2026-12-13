@@ -65,6 +65,7 @@ The article recommends integrating AI simulated patients into undergraduate curr
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
 - [Use VS as a supplement to, not a replacement for, hands-on clinical practice, and keep VS learning voluntary](vs-supplement-not-replacement-voluntary.md)
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
+- [Use LLM-simulated patient practice as a supplementary tool alongside traditional simulation education](llm-simulated-patients-as-supplementary-tool-strategy.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ Cost accounting from the Botswana phone-assessment pilot, compared in the articl
 ## Related Claims
 - [In the first wave of Botswana phone assessments, over 75% of students understood and answered all problems and 24% understood all problems but answered only some](phone-assessment-comprehension-rates-botswana.md) — related
 - [In Botswana piloting, a text message followed by a call yielded the highest pick-up rates, while about 70% answered calls alone and few replied to texts alone](text-then-call-highest-pickup-rates.md) — related
+- [The phone-plus-SMS intervention is highly cost-effective, yielding 0.63 to 0.89 standard deviations of learning per US$100](cost-effectiveness-phone-sms-learning-per-100-dollars.md) — related

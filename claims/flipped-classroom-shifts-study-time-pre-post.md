@@ -59,3 +59,4 @@ Time-use comparison from the questionnaire of the two groups of 16 students; Tab
 - [Time spent preparing for the exam did not differ significantly between flipped classroom and lecture-based students](flipped-classroom-no-study-hours-difference.md) — reports the opposite
 - [Reducing the face-to-face lecture proportion from 1/2 to 1/3 of class time did not affect student achievement in flipped physics classes](lecture-proportion-no-achievement-effect.md) — related
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — possibly the same claim (merge candidate)
+- [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related

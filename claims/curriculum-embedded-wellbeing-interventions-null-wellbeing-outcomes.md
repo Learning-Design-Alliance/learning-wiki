@@ -54,3 +54,4 @@ Random effects meta-analysis pooling four non-randomised intervention–control 
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — related
 - [Non-significant changes in deep and surface learning approaches for intervention versus control groups](curriculum-embedded-interventions-null-learning-approach.md) — related
 - [No significant differences were found in the jealousy/loneliness subdomain after the gamification program](gamification-no-effect-jealousy-loneliness.md) — related
+- [MBPs improve anxiety, affectivity, engagement, burnout, emotion regulation, mindfulness and self-compassion versus relaxation, mostly at follow-up](mbp-secondary-outcomes-versus-relaxation.md) — related

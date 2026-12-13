@@ -52,3 +52,4 @@ Secondary outcomes in the stepped-wedge trial: vacuum extraction OR 1.00 (P=.99)
 - [Global adverse event rates did not change significantly across the project periods, and the study could not establish an effect of training on obstetric complication rates](adverse-event-rates-no-significant-change.md) — related
 - [Multidisciplinary obstetric simulation team training with human factors components is associated with reduced maternal mortality and obstetric adverse outcomes](obstetric-simulation-team-training-outcomes-review.md) — related
 - [Well-run multidisciplinary teams reduce adverse cardiovascular outcomes in high-risk pregnancies](multidisciplinary-teams-reduce-adverse-outcomes.md) — related
+- [Adverse event rates do not differ significantly between simulator and control training groups](bct-simulator-no-adverse-event-difference.md) — related
