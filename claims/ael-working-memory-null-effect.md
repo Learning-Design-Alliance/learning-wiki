@@ -54,3 +54,4 @@ In the same linear mixed-model analysis of the cluster randomized trial, the eff
 - [Males show a small but significant overall advantage over females in visual-spatial working memory (mean d = 0.155)](small-male-advantage-visual-spatial-working-memory.md) — related
 - [Physical activity quantity (total or MVPA) was unrelated to executive function and vocabulary outcomes and did not mediate AEL intervention effects](ael-physical-activity-quantity-no-mediation.md) — related
 - [A 12-week coordinative ability training program improves adolescent visuospatial working memory more than general wellness training (Corsi span, large effect)](coordinative-training-improves-corsi-span-adolescents.md) — related
+- [The intervention group showed significantly reduced CANTAB spatial working memory errors and better spatial span than controls after 10 weeks](cantab-working-memory-favors-intense-pe.md) — related

@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 282 claims (178 show a difference, 62 mixed, 42 no difference) · 209 studies (85 causal, 44 associational, 35 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 48 of 209 report an effect size · 271 claims rest on one study
+> **Evidence** · 285 claims (180 show a difference, 62 mixed, 43 no difference) · 212 studies (85 causal, 45 associational, 37 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 48 of 212 report an effect size · 274 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -329,6 +329,9 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Chess instruction significantly improved young children's attention compared with no-instruction controls (Cohen's d = 0.85)](../claims/chess-teaching-improves-attention-young-children.md) [+M] — measured as an outcome of the instruction studied
 - [FMS, attention, and social emotional skills show selective positive partial correlations after the intervention](../claims/fms-attention-social-emotional-correlations.md) [+M] — learners who differ on it differ in outcomes
 - [Planned subgroup analyses found no significant difference in intervention effect by attention-control use or chronic disease status for generalized programs](../claims/subgroups-attention-control-chronic-disease-null.md) [-M] — an instructional effect differs with it
+- [Action video game experience enhances a range of perceptual, attentional, and visuomotor skills, with causation established by training studies with active control groups](../claims/action-video-game-general-learning.md) [+M] — measured as an outcome of the instruction studied
+- [Early infant movement-attention coupling predicts later attention problems, grounding the action-cognition link in infancy](../claims/infant-movement-attention-coupling-predicts-ef.md) [+M] — learners who differ on it differ in outcomes
+- [No significant differences in verbal learning, impulsivity, or sustained attention were found between breakfasts of roughly 10 versus 400 kcal in one reviewed study](../claims/cromer-null-energy-breakfast-cognition.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

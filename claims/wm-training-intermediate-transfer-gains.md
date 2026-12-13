@@ -54,3 +54,4 @@ Meta-analysis of intermediate-transfer outcomes. Table 1 reports verbal working 
 - [Computerized cognitive training produces a small but statistically significant improvement in cognitive performance in healthy older adults](cct-small-significant-overall-effect-healthy-older-adults.md) — related
 - [Working memory training prior to mathematics training showed a small and weak effect on mathematical improvement](jm-first-math-improvement-small-weak.md) — related
 - [Working memory training improves visuospatial working memory performance (near-transfer)](wm-training-visuospatial-near-transfer.md) — related
+- [Letter-memory updating training in older adults yields performance gains maintained up to 18 months with training-related striatal activation](updating-training-long-term-retention-elderly.md) — related

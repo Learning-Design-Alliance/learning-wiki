@@ -48,6 +48,7 @@ Based on small-to-non-significant pooled effects against active comparators and 
 - [Future classroom-based physical activity studies should match outcome measures to intervention period and use objective physical activity measures](future-cbpa-study-design-recommendations.md)
 - [Future CB-PA research and practice should use standardized, ecologically valid outcome measures, objective activity parameters, and longitudinal designs](standardized-ecologically-valid-cbpa-measures-strategy.md)
 - [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
+- [Trials of school-based physical activity should combine objective activity assessment with qualitative fidelity assessment and a pilot phase](objective-assessment-plus-fidelity-assessment-strategy.md)
 
 ## Examples
 -

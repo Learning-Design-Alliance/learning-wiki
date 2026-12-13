@@ -49,3 +49,4 @@ Observational pacing analysis from the same four-week usage-log study: in-lab vi
 - [Intensity of learner control use relates to retention gains but not to transfer performance](interactive-behavior-relates-to-retention-not-transfer.md) — related
 - [Viewing lecture slides during class is positively correlated with exam scores, predicting 6.0% of variance beyond standardized test scores](slide-viewing-positive-exam-correlation.md) — related
 - [Open-inquiry groups took slightly longer on average to complete the experiment than guided-inquiry groups, with both finishing within the three-hour period](open-inquiry-longer-completion-time.md) — related
+- [Intervention students spent longer completing the Phase 2 tutorial and quiz than control students](3d-ear-model-group-spent-more-time-on-tutorial.md) — related

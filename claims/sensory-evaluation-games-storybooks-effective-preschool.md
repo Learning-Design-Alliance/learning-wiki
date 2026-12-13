@@ -58,3 +58,4 @@ Review synthesis of six preschool studies (children 0–5 years). The discussion
 - [Educational games significantly improve socialization skill of 8-12-year-old educable mentally retarded girls](educational-games-improve-socialization-skill.md) — related
 - [Children were highly engaged in and enjoyed the HL activities, with participation increasing in 60% of observed sessions](hl-activities-engagement-enjoyment.md) — related
 - [Caregivers perceived only minimal changes in children's healthy eating and physical activity knowledge, attitudes and behaviour](hl-perceived-impact-minimal.md) — related
+- [Thematic synthesis of eight studies of children's views of healthy eating produced six main issues](children-views-healthy-eating-six-issues.md) — related

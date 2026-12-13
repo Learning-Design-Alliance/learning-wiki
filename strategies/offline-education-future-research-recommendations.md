@@ -49,7 +49,8 @@ The review's concluding recommendations for advancing the offline digital educat
 - [The certainty of evidence for offline digital education is low to very low, driven by high risk of bias, heterogeneity, indirectness, and imprecision](../claims/offline-education-low-certainty-evidence.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Future offline digital education research should evaluate cost-effectiveness, adverse effects, longer-term retention, and interactivity in low- and middle-income countries](offline-digital-education-future-research-agenda.md)
 
 ## Examples
 -

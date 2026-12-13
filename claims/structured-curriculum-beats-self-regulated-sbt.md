@@ -50,3 +50,4 @@ The review describes a randomized trial by Grover and colleagues comparing struc
 - [Spaced trainees completed endoscopic exercises 18.7% faster than massed trainees in Verdaasdonk et al.](verdaasdonk-spaced-18-7-percent-faster-endoscopic.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — related
 - [VR simulation is not effective as a replacement for conventional endoscopy teaching](vr-sbt-not-a-replacement-for-conventional-teaching.md) — related
+- [Transfer studies of laparoscopic and endoscopic simulators show positive results but are limited by small samples, lack of randomization, and unblinded raters](transfer-studies-positive-but-methodologically-limited.md) — related

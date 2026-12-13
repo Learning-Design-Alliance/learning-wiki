@@ -71,3 +71,4 @@ Moderator analysis across six types of computer-based environments in the 29 stu
 - [Presence versus absence of individual scaffolding types did not support the added-value hypothesis, but scaffolding combinations partly did](scaffolding-added-value-partly-supported.md) — related
 - [Scaffolds supporting the whole SRL process are more helpful than scaffolds supporting a single phase](whole-process-srl-scaffolding-more-effective.md) — related
 - [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — related
+- [Treatment response does not differ by child involvement in sessions or by group versus individualized delivery format](child-involvement-and-delivery-format-no-moderation.md) — related

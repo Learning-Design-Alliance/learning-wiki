@@ -45,6 +45,7 @@ The review's search strategy combines four primary search methods (pre-defined d
 - [Follow transparent, replicable meta-analysis practices tailored to PBL: multiple databases, gray literature, full heterogeneity reporting, funnel plots with Egger's test, and RVE for dependent outcomes](pbl-meta-analysis-best-practices.md)
 - [Broaden search terminology and bibliographic databases in future eWIL reviews](ewil-future-review-search-strategy.md)
 - [Mixed-methods systematic review combining random-effects meta-analysis of experimental and quasi-experimental studies with narrative synthesis of qualitative and non-intervention evidence](mixed-methods-lac-reading-review-design.md)
+- [Searching and quality-assessment strategies for qualitative synthesis: purposive sampling, grey literature, and sensitivity analyses](qualitative-synthesis-searching-quality-strategy.md)
 
 ## Examples
 -

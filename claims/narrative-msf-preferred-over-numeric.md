@@ -48,3 +48,4 @@ Postquestionnaire on a 5-point Likert scale completed by 34 trainees and 38 supe
 - [Text-oriented MSF tools with large free-text boxes are perceived as more useful for feedback on communication and professionalism than numerical-scale tools](text-oriented-msf-tools-perceived-more-useful.md) — related
 - [Quality of written MSF feedback comments varies widely, with a substantial portion lacking actionable information and global judgements predominating](msf-written-comments-quality-varies-actionability-limited.md) — related
 - [Narrative MSF shows consequential validity: most trainees discovered performance in need of development, but only about half made a specific plan](narrative-msf-consequential-validity.md) — related
+- [Participants prefer narrative written comments over numerical scores alone in MSF reports](narrative-comments-preferred-over-numerical-scores.md) — possibly the same claim (merge candidate)

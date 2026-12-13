@@ -51,3 +51,4 @@ Design-rationale statement in the introduction, citing PER studies on student re
 - [Students confuse stationary states with superpositions and expect non-stationary states to evolve into stationary states](stationary-state-and-time-evolution-misconceptions.md) — related
 - [Four recurrent learner difficulties in quantum superposition and measurement are documented in prior work and addressable via a two-level Hamiltonian](four-quantum-superposition-measurement-difficulties.md) — a broader claim this one bears on
 - [Annual school percent-passing estimates are expected to vary by one or more standard errors around the school's universe score mean](school-pass-rate-fluctuation-few-tasks.md) — possibly the same claim (merge candidate)
+- [Students confuse sample, sampling, and population distributions, believing a sampling distribution should resemble the population](students-confuse-sample-sampling-population-distributions.md) — related

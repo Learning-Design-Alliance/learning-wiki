@@ -88,3 +88,4 @@ Descriptive login-frequency comparison from the pilot's engagement analytics: "T
 - [The video group showed higher voluntary engagement than the control group, including tutorial attendance (95.1% vs 64.0%), Introduction to Histology video time on task (2 h 40 m vs 1 h 17 m), and e-Learning module time on task (5 h 27 m vs 1 h 21 m)](video-group-higher-voluntary-engagement.md) — related
 - [In an eight-week PSAU pilot, the adaptive gamified group outperformed the control group on post-test scores](adaptive-gamified-posttest-gains-psau.md) — related
 - [Engagement metrics correlated with post-test performance, most strongly quiz attempts in the adaptive group](engagement-correlations-posttest-performance.md) — related
+- [Intervention students spent longer completing the Phase 2 tutorial and quiz than control students](3d-ear-model-group-spent-more-time-on-tutorial.md) — related

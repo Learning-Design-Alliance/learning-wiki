@@ -75,3 +75,4 @@ Narrative synthesis in the Discussion contrasting two included reviews' retentio
 - [Communication practice improvements were statistically significant but small](hds-communication-improvements-significant-but-small.md) — related
 - [Long-term effects of peer-teaching during medical school remain poorly understood due to short follow-up durations](peer-teaching-long-term-effects-unknown.md) — a narrower finding that bears on this claim
 - [Excessively short and long training durations obtain poorer empathy results, and the optimum training time remains undetermined](empathy-training-duration-middle-term.md) — related
+- [Evidence is insufficient to support an effect of CRM training on clinical care outcomes or long-term impacts](crm-training-insufficient-evidence-clinical-outcomes.md) — possibly the same claim (merge candidate)

@@ -50,3 +50,5 @@ The review attributes this to Donnelly and Lambourne (2011), whose daily 15-min 
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](icpab-improve-foreign-language.md) — related
 - [Five weeks of integrated juggling-math lessons did not significantly improve multiplication memorization performance in 10- to 11-year-olds compared with sedentary practice of the same multiplication tables](juggling-math-no-multiplication-effect.md) — related
 - [Task-relevant physical activity integrated into math teaching increased math achievement (review reports Have et al., 2018)](task-relevant-activity-math-achievement-gain.md) — a narrower finding that bears on this claim
+- [A+PAAC physically active academic lessons produced no significant improvement in academic achievement over 3 years compared with control](apaac-no-academic-achievement-effect-3-year-trial.md) — a narrower finding that bears on this claim
+- [The earlier PAAC trial observed significantly greater academic improvement in intervention students, motivating the powered A+PAAC trial](paac-prior-trial-positive-achievement-exploratory.md) — related

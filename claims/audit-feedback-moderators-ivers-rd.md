@@ -50,3 +50,4 @@ Second-hand report: the review narrates Ivers et al's 2012 Cochrane update, whic
 - [Across all 11 included trials, verbal face-to-face feedback versus no feedback yielded a pooled SMD of 1.09 before excluding high-risk-of-bias studies](feedback-vs-no-feedback-all-studies-smd-109.md)
 - [A prior randomized trial of monthly Press-Ganey email feedback for EM attendings did not improve patient-satisfaction scores, in contrast with this study's results](press-ganey-feedback-trial-null-contrast.md) — related
 - Beneficial effects of audit and feedback with peer review from earlier well-controlled trials were not replicated in large-scale field implementation — related
+- [Feedback from patients had a greater impact on behaviour change than feedback from colleagues in two studies](patient-feedback-greater-impact-than-colleagues.md) — related

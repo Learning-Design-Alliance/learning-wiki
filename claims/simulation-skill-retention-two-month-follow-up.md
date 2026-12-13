@@ -86,3 +86,4 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [Interprofessional communication knowledge and performance did not differ between AI-powered and human-controlled VRS groups, and both groups improved from baseline](communication-knowledge-performance-no-group-difference.md) — related
 - [VR-based emergency training with automated feedback yielded significantly better 30-day knowledge retention than an equal-duration video seminar](vr-longterm-retention-advantage-emergency-training.md) — related
 - [Empathy gains after training can decline over time, and most studies lack follow-up](empathy-decline-over-time-weak-follow-up.md) — related
+- [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — related

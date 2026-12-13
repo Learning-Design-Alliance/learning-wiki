@@ -51,3 +51,6 @@ Narrative review reporting a postal questionnaire to trainees and trainers compa
 - [Trainees and supervisors overwhelmingly prefer a purely narrative MSF to a numerical scale-based MSF](narrative-msf-preferred-over-numeric.md) — related
 - [Narrative MSF shows consequential validity: most trainees discovered performance in need of development, but only about half made a specific plan](narrative-msf-consequential-validity.md) — related
 - [Student evaluations of teaching alone do not lead to considerable improvement of teaching quality](set-alone-insufficient-for-teaching-improvement.md) — related
+- [The most commonly reported behaviour change following MSF is improved communication with colleagues or patients](msf-most-common-change-communication.md) — related
+- [Participants prefer narrative written comments over numerical scores alone in MSF reports](narrative-comments-preferred-over-numerical-scores.md) — related
+- [Physicians accept and use MSF only when raters are perceived as credible and familiar with their work](rater-credibility-familiarity-influences-msf-use.md) — related

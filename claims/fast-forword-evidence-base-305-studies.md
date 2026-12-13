@@ -56,3 +56,4 @@ The WWC's summary of its literature search through December 2008, covering about
 - [Both studies of Fast ForWord in the alphabetics domain showed indeterminate effects, with no statistically significant or substantively important effects](fast-forword-alphabetics-indeterminate.md) — related
 - [Only one of seven eligible studies of I CAN Learn® met WWC group design standards, and it met them only with reservations](ican-learn-thin-evidence-base-one-qualifying-study.md) — related
 - [The WWC improvement indices for Fast ForWord average +2 (alphabetics), +17 (reading fluency), +8 (comprehension), and +3 (general literacy achievement) percentile points](fast-forword-improvement-indices-by-domain.md) — related
+- [Only six randomised controlled trials of Fast ForWord met rigorous inclusion criteria out of 130 located records](fast-forword-evidence-base-six-rcts.md) — related

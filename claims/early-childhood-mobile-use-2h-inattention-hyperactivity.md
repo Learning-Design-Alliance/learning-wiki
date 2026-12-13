@@ -49,3 +49,4 @@ The review reports, citing Harlé and Desmurget (2012), that in early childhood 
 - [Total childhood ADHD symptoms predict longer adolescent SSRT, but neither symptom domain shows specificity and early precursors do not predict SSRT](ssrt-predicted-by-total-childhood-adhd-symptoms-only.md) — related
 - [Inhibitory and attentional control deficit at age 5 is the strongest neuropsychological predictor of ADHD symptoms concurrently and one year later](inhibitory-attentional-control-strongest-adhd-predictor.md) — related
 - [Lower temperamental effortful control at 36 months directly predicts reduced N2 amplitude in adolescence, above and beyond ADHD symptoms](early-effortful-control-predicts-adolescent-n2.md) — related
+- [Early infant movement-attention coupling predicts later attention problems, grounding the action-cognition link in infancy](infant-movement-attention-coupling-predicts-ef.md) — related

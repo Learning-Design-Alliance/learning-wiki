@@ -68,3 +68,4 @@ Follow-up analysis of the same mixed-effect model showed the language-by-priming
 - [Late negativity (LAN, 300–500 ms) shows a morphological priming effect with no language interaction, implicating a language-general controlled evaluation of morphological constraints](lan-300-500-language-general-morphological-evaluation.md) — related
 - [L1 Chinese engages enhanced left prefrontal (frontopolar) activation relative to L2 English for both morphological and semantic priming](l1-chinese-enhanced-frontopolar-activation-versus-l2.md) — related
 - [Chinese morphological facilitation on reaction time is greater than English facilitation, while accuracy patterns are comparable across languages](l1-morphological-facilitation-greater-than-l2.md) — related
+- [Masked subliminal primes produce a significant overall priming effect in semantic categorization tasks (mean effect size 0.80)](subliminal-priming-overall-effect-meta-analysis.md) — related

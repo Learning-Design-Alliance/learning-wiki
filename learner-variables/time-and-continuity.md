@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 298 claims (188 show a difference, 73 mixed, 37 no difference) · 250 studies (108 causal, 63 associational, 27 review, 21 quant-synthesis, 15 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 46 of 250 report an effect size · 293 claims rest on one study
+> **Evidence** · 300 claims (188 show a difference, 74 mixed, 38 no difference) · 252 studies (109 causal, 63 associational, 27 review, 22 quant-synthesis, 15 design, 10 qualitative, 6 theoretical), `q1`–`q4` · 46 of 252 report an effect size · 295 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -388,6 +388,8 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [A Safe Delivery mHealth application supports continuous learning about childbirth complications without interrupting health services](../claims/safe-delivery-mhealth-app-continuous-learning-rwanda.md) [+M] — measured as an outcome of the instruction studied
 - [Gamification did not significantly reduce non-attendance; the hypothesis that it lowers non-attendance in final assessments was rejected](../claims/gamification-no-effect-non-attendance.md) [-M] — measured as an outcome of the instruction studied
 - [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](../claims/dosage-duration-null-social-communication-asd.md) [-W] — learners who differ on it differ in outcomes
+- [Sitting meditation significantly improved social/behavioral problems in 7 of 9 reviewed youth studies, including absenteeism, rule infractions, externalizing and attentional problems](../claims/sitting-meditation-youth-social-behavioral-improvements.md) [~M] — measured as an outcome of the instruction studied
+- [The control group attended more program days than the exercise group, but attendance did not correlate with change in brain activation](../claims/attendance-difference-not-linked-to-activation.md) [-W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

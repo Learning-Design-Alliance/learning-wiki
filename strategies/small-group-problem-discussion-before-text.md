@@ -53,6 +53,7 @@ Small groups of learners are given a description of natural phenomena and asked 
 - [Purpose (Pre-Reading)](purpose-pre-reading.md)
 - [Predicting](predicting.md)
 - [Present a problem for small-group explanation discussion before assigning the relevant expository text](pre-text-small-group-explanation-discussion.md)
+- [Discuss a relevant problem in a small group before individual study of the related text](problem-discussion-before-text-study-strategy.md)
 
 ## Examples
 -

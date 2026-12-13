@@ -55,3 +55,4 @@ ERP ANOVAs in 27 children with usable EEG data from the combined Flanker-Go/No-G
 - [Maltreated and nonmaltreated adolescents do not differ in P3 amplitude during the go/no go task](no-group-difference-p3-amplitude-go-no-go.md) — related
 - [Incongruent conditions elicit larger N450 amplitude than congruent conditions regardless of self-reference](n450-conflict-monitoring-congruency-effect.md) — related
 - [P3 amplitude was not modulated by either fitness or a single bout of aerobic exercise in children](p3-not-modulated-fitness-single-bout-stroth-2009.md) — related
+- [The incongruent flanker condition was more demanding than the neutral condition, while the NoGo condition was performed at near-ceiling accuracy by all children](flanker-incongruent-harder-nogon-ceiling.md) — related

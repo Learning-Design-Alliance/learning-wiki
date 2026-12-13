@@ -148,3 +148,4 @@ Publication-bias assessment of the 21-study meta-analysis using a thesis-vs-arti
 - [Publication-bias analyses suggest the chess-player advantage is not an artifact of suppressed small studies](chess-meta-analysis-publication-bias.md) — related
 - [The pooled ToM training effect is robust to publication bias by fail-safe N and trim-and-fill analyses](tom-training-effect-robust-publication-bias.md) — related
 - [Publication bias is unlikely to explain the pooled touchscreen learning effect](touchscreen-meta-analysis-publication-bias-unlikely.md) — related
+- [The pooled treatment effect is robust against publication bias (Fail-Safe N = 2,533; trim-and-fill adjusted CI overlaps observed CI)](publication-bias-robustness-early-disruptive-meta-analysis.md) — related

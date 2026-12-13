@@ -124,3 +124,4 @@ The review narrates a TeamSTEPPS study in surgical and pediatric intensive care 
 - [Clinic teams achieved 66 % of the strategic improvement goals set after training, and no tested predictor of goal achievement was statistically significant](pronto-goal-achievement-and-predictors.md) — a narrower finding that bears on this claim
 - [FC through NPE did not improve patient safety knowledge retention relative to conventional teaching over 2 months](fcnpe-no-retention-advantage.md) — related
 - [Mozart K448's flow-enhancing effect diminished after 30 days of daily familiarization](mozart-flow-effect-habituation-30-days.md) — related
+- [CRM training in acute care produces large effects on participants' knowledge (d=1.05)](crm-training-large-knowledge-effect-acute-care.md) — related

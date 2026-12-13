@@ -49,3 +49,4 @@ Prespecified baseline-adjusted one-way ANCOVA with Bonferroni correction (α=0.0
 - [Embodied learning instruction produced large, baseline-adjusted improvements in nursing students' self-efficacy perceptions toward measurement and evaluation compared to traditional lectures.](el-self-efficacy-large-ancova-effect-nursing.md) — related
 - [Students in the VR group reported more positive learning experiences than controls across all 11 feedback items](vr-acupuncture-positive-learning-experience.md) — related
 - [Overall performance post-test scores did not differ significantly between groups unadjusted (P-value = 0.16), but the covariate-adjusted ANCOVA showed a significant difference in post-test performance](eportfolio-performance-posttest-ns-ancova-significant.md) — related
+- [ANT accuracy favored the intervention unadjusted but the difference was not significant after adjustment](ant-accuracy-favors-intervention-unadjusted-only.md) — related

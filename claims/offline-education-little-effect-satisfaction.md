@@ -53,3 +53,5 @@ Meta-analysis of 4 RCTs comparing offline digital education with traditional tra
 - [DPBL may slightly improve postintervention skills compared with traditional PBL](dpbl-skills-versus-traditional-pbl.md) — related
 - [Undergraduate health professional students report more positive satisfaction with flipped class learning than with traditional class learning (SMD = 0.48), at low certainty](flipped-classroom-student-satisfaction-positive.md) — related
 - [VR modestly improves postintervention knowledge compared with other digital education (SMD=0.43), with high heterogeneity](vr-knowledge-versus-other-digital-education.md) — related
+- [Attitude effects of offline digital education are uncertain due to missing outcome data, though one study reported a large advantage (SMD 2.71)](offline-digital-education-attitudes-uncertain.md) — related
+- [Effects of offline digital education on satisfaction are uncertain, with two studies favoring traditional learning (RR 0.46; SMD –1.33)](offline-digital-education-satisfaction-uncertain.md) — related

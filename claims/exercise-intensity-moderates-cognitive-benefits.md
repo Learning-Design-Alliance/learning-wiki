@@ -96,3 +96,5 @@ Narrative review describing a treadmill-walking study in individuals with Down s
 - [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — related
 - [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](active-break-moderators-intensity-deliverer.md) — related
 - [Chronic and acute participation in physical activity is beneficially related to brain health and cognition](physical-activity-beneficial-brain-health-cognition-children.md) — related
+- [Acute moderate-intensity treadmill walking selectively improves inhibitory control on incongruent flanker trials in preadolescent children](acute-walking-improves-inhibition-incongruent-flanker.md) — related
+- [Cognitively-engaging aerobic exercise produces larger EF benefits than non-engaging aerobic exercise of equivalent intensity](cognitively-engaging-exercise-stronger-ef-effect.md) — related

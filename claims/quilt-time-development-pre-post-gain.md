@@ -49,3 +49,4 @@ Pre-/post-test case study in an advanced quantum mechanics course; the pre-test 
 - [QuILT work produces significant gains in correct quantum-mechanical reasoning that are retained, while classical reasoning shows no change or very small positive gain](quilt-larmor-quantum-reasoning-gains-retained.md) — a broader claim this one bears on
 - [Upper-level students' scores on time-dependence of expectation values improve significantly after working on the Larmor precession QuILT](quilt-larmor-precession-pre-post-improvement.md) — related
 - [Upper-level undergraduates improved dramatically from pre- to post-test after working through the double-slit QuILT, with a normalized gain of 0.94](quilt-dse-undergraduate-normalized-gain-0-94.md) — related
+- [Working through the SGE QuILT substantially improved post-test performance in two quantum mechanics classes, from 53% to 92% and from 37% to 84%](sge-quilt-improves-posttest-scores.md) — related

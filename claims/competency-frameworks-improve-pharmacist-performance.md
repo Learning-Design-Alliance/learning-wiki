@@ -49,3 +49,4 @@ Narrative synthesis in the article's Background, reporting longitudinal studies 
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Evidence on long-term retention and transfer of clinical communication skills to clinical practice remained inconsistent or lacking across included reviews](vp-communication-long-term-retention-transfer-inconsistent.md) — reports the opposite
 - [PoCUS competency declines across all I-AIM domains over 1–12 months, with Acquisition showing the most pronounced decline (median −11.8%)](pocus-acquisition-domain-most-pronounced-retention-decline.md) — reports the opposite
+- [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — reports the opposite

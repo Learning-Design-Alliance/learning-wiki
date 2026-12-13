@@ -3,13 +3,13 @@ type: claim
 title: Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall
 description: Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall
 id: pbl-discussion-no-increase-in-immediate-inferences
+aliases: [pbl-discussion-no-increase-in-inferences]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2001
-source_checked: 2026-10-24
 sources:
   - id: ws-de-grave-2001
     resource: "https://link.springer.com/journal/11251"
@@ -19,17 +19,28 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: de-grave-2001
+    resource: "https://link.springer.com/journal/11251"
+    title: "De Grave, W.S., Schmidt, H.G. & Boshuizen, H.P.A. (2001). Effects of problem-based discussion on studying a subsequent text: A randomized trial among first year medical students. Instructional Science 29: 33–44. https://link.springer.com/journal/11251"
+    author: "De Grave, W.S., Schmidt, H.G. & Boshuizen, H.P.A."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
 ---
 
 # Problem-based discussion prior to studying a text does not increase the number of inferences during immediate free recall
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2001 · checked against its sources 2026-10-24 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Currency** · newest study 2001 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · W.S. de Grave 2001: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
+
 `q3 i?` Inferences during free recall did not differ between the relevant-problem group (mean 9.56) and the control group (mean 11.19) when recall was tested immediately after study. [→ W.S. de Grave 2001](#ws-de-grave-2001)
+
+`q3 i?` ANOVA yielded no significant difference between the relevant-problem group (mean 9.56, SD 6.19) and the control group (mean 11.19, SD 5.45) in the number of inferences during recall. [→ De Grave 2001](#de-grave-2001)
 
 ## Evidence
 
@@ -43,10 +54,22 @@ Null ANOVA on inference counts from the same randomized study; the article repor
 
 > "Analysis of variance, however, yielded no signiﬁcant differences between the two groups with respect to the number of inferences during recallF(1,46) = 0.914,MSe = 34.56, p< 0.34"
 
+### De Grave 2001
+
+De Grave, W.S., Schmidt, H.G. & Boshuizen, H.P.A. (2001). Effects of problem-based discussion on studying a subsequent text: A randomized trial among first year medical students. Instructional Science 29: 33–44. https://link.springer.com/journal/11251
+
+`q3 · i?` · `causal · r2`
+
+Inference counts from the randomized trial's free recall protocols showed no group difference; the control group's descriptive mean was numerically higher (11.19 vs 9.56).
+
+> "Analysis of variance, however, yielded no signiﬁcant differences between the two groups with respect to the number of inferences during recall F(1,46) = 0.914, MSe = 34.56, p < 0.34."
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Problem-based tutorial discussion of a relevant problem before studying an expository text increases the number of accurate propositions recalled from that text](pbl-discussion-prior-to-text-increases-free-recall.md) — related
 - [Participating in a relevant group discussion, whether explaining or listening, raises immediate recall relative to an irrelevant discussion, but this advantage does not persist one month later](relevant-discussion-immediate-recall-advantage-fades.md) — related
 - [The recall benefit of prior problem-based discussion applies to both explanatory and descriptive propositions, with no interaction between treatment and proposition type](pbl-recall-benefit-general-not-explanation-specific.md) — related
@@ -57,3 +80,4 @@ Null ANOVA on inference counts from the same randomized study; the article repor
 - [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](exp2-problem-analysis-total-recall-gain.md) — related
 - [Small-group discussion of a problem activates relevant prior knowledge, more than doubling free recall of propositions about the underlying process](problem-analysis-activates-prior-knowledge.md) — related
 - [The text-learning benefit of prior problem analysis is confined to explanatory propositions; recall of descriptive facts is not improved](recall-benefit-limited-to-explanatory-propositions.md) — related
+- [Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled](pbl-discussion-no-increase-inaccurate-propositions.md) — related

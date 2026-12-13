@@ -45,3 +45,4 @@ Finnish randomized remedial study reported in the review: one year after the 28-
 ## Related Claims
 - [Computer-assisted GraphoGame remediation outperformed regular remedial phonics on word reading fluency in at-risk Finnish first graders](graphogame-outperformed-regular-remedial-phonics-fluency.md) — a broader claim this one bears on
 - [Four remedial reading interventions combined improved phonemic decoding, word reading accuracy and fluency, and reading comprehension for third-grade struggling readers one year after the interventions ended, though not on all measures](four-reading-interventions-improved-third-grade-reading-one-year-later.md) — related
+- [Participation in special remediation programs does not reduce the nonword reading deficit in dyslexic subjects](special-program-participation-no-moderation.md) — related

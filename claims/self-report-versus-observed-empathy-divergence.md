@@ -51,3 +51,4 @@ The review reports on a longitudinal single-institution study by Chen et al. usi
 - [Empathy and communication interventions show short-term gains but evidence on persistence over time is inconsistent](soft-skills-intervention-gains-not-sustained.md) — related
 - [Self-reported empathy modestly predicts OSCE performance when considered on its own](self-reported-empathy-modestly-predicts-osce.md) — related
 - [Both groups' JSPE-HPS scores increased over time, suggesting a general effect of theoretical empathy education](jspe-time-effect-both-groups.md) — related
+- [Medical students' empathy increases in the first year but declines after the third year of medical school](medical-student-empathy-decline-training.md) — related

@@ -48,3 +48,4 @@ Compliance analysis in the RCT of home-delivered training (15 min/day, 6 days/we
 - [Effects of dropout programs on dropout odds are heterogeneous across studies](dropout-program-effects-heterogeneous.md) — related
 - [Training conducted in a doctor's office is associated with shorter infusion and preparation durations compared with training at home](doctor-office-training-associated-with-shorter-infusion-preparation.md) — related
 - [Adaptive computerized math training (XtraMath) produced higher teacher-rated academic growth than active working-memory control immediately after intervention in preterm first graders](xtramath-short-term-taas-growth-preterm.md) — related
+- [Compliance with home-based computer-based auditory training was high where reported, but reported in fewer than half of articles (6/13)](cbat-compliance-high-where-reported.md) — a broader claim this one bears on

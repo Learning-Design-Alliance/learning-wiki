@@ -53,6 +53,7 @@ The authors conclude that alternative methods of sharing research, such as non-p
 - [Sustain research-dissemination efforts over time rather than one-time workshops](sustained-dissemination-over-time.md)
 - [Have CURE students disseminate their findings through conference poster presentations](cure-conference-poster-dissemination.md)
 - [Teach generalizability theory without matrix operators to keep it accessible to students and practitioners](omit-matrix-notation-gt-accessibility.md)
+- [Disseminate and revise reporting standards through open-access posting, journal endorsement, and community feedback](disseminate-reporting-standards-openly.md)
 
 ## Examples
 -

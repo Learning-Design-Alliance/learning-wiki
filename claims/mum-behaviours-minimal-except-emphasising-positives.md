@@ -48,3 +48,4 @@ MUM effect scale responses from the 23 assessors (46%) who reported delivering n
 - [Assessors reporting higher discomfort in clinical performance assessment are significantly more likely to self-report failure to fail](assessor-discomfort-associated-with-failure-to-fail.md) — related
 - [Discomfort varies widely across assessment situations, peaking for warning a poorly performing trainee of possible removal from the program](discomfort-varies-across-assessment-situations-peaking-at-removal-warning.md) — related
 - [No significant associations between assessor demographics and self-reported discomfort or MUM behaviours](no-demographic-associations-with-discomfort-or-mum.md) — related
+- [Negative feedback may stimulate behavioural change, except where comments are inconsistent with physicians' self-perceptions](negative-feedback-stimulates-change-unless-discrepant.md) — related

@@ -52,6 +52,7 @@ The article recommends that "educators and assessment experts can actively utili
 - [Increase the proportion of AI-resistant problem formats in learning-task design to preserve authentic engagement without proctoring](increase-ai-resistant-problem-formats.md)
 - [Use paired typical and atypical assessment questions to diagnose knowledge integration levels](typical-atypical-question-assessment-strategy.md)
 - [Use validated conceptual diagnostics alongside traditional exams to assess upper-division course transformation](use-validated-conceptual-diagnostics-upper-division.md)
+- [Include both computational and non-computational items in statistics assessments to expose students' misconceptions](computational-and-non-computational-assessment-items.md)
 
 ## Examples
 -

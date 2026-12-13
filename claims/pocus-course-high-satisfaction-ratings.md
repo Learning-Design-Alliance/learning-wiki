@@ -61,3 +61,4 @@ Kirkpatrick Level 1 (Reaction) evaluation: 122 course evaluations on a five-poin
 - [Resident satisfaction with TEE training did not differ significantly among the three teaching methods](no-satisfaction-difference-among-tee-teaching-methods.md) — related
 - [High global satisfaction with the mobile application among m-learning students](high-satisfaction-mobile-application.md) — related
 - [Students rate the project component of the sustainable physics course very positively](high-student-ratings-project-component.md) — related
+- [CRM-trained participants respond positively to the training (mean reaction score 4.25 of 5)](crm-training-positive-reactions-acute-care.md) — related

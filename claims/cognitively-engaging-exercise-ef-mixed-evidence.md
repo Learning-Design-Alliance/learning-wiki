@@ -52,3 +52,4 @@ The review's synthesis of acute studies testing the cognitive stimulation hypoth
 - [Acute exercise produces an overall small positive effect on cognition, with executive functions benefiting most and effects lasting up to two hours post-exercise](acute-exercise-small-positive-executive-cognition-effect.md) — related
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — a broader claim this one bears on
 - [Open-skill exercises yield larger executive function benefits than closed-skill exercises for inhibitory control and working memory](open-skill-exercise-larger-ef-benefits.md) — a narrower finding that bears on this claim
+- [Simple repetitive acute aerobic exercise shows null effects on some EF components, with effects varying by age and EF component](simple-exercise-null-ef-effects-moderation.md) — a narrower finding that bears on this claim

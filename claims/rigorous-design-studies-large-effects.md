@@ -44,3 +44,4 @@ Authors' observation in the Discussion about the subset of studies meeting the s
 
 ## Related Claims
 - [Non-random assignment studies show larger synchronous learning effects than random-assignment studies](student-equivalence-moderates-sol-effects.md) — related
+- [Music training in children produces larger IQ and spatiotemporal-reasoning gains than control training](music-training-general-cognitive-gains.md) — related

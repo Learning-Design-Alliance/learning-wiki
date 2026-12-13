@@ -62,3 +62,4 @@ Heterogeneity assessment within the same three-level meta-analysis. All variance
 - [Between-study heterogeneity in LLM dental-question accuracy is very high (I² = 91.5%), with a prediction interval spanning 29.65% to 91.71%](high-heterogeneity-llm-dental-accuracy.md) — related
 - [High heterogeneity (I-squared = 100.0%) across reconfigured teaching strategy effect sizes indicates substantial variation](high-heterogeneity-teaching-strategies.md) — related
 - [Effect estimates for non-cognitive skill interventions are highly heterogeneous, with 95% prediction intervals spanning negative, null and positive effects](noncognitive-effects-heterogeneous-prediction-intervals.md) — related
+- [Effect sizes in the semantic categorization meta-analysis are heterogeneous, with substantial between-study and between-condition variance](heterogeneity-variance-decomposition-priming-meta-analysis.md) — related

@@ -52,3 +52,4 @@ Descriptive log analysis of platform participation over six weeks (Figs. 4 and 5
 - [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](moocs-low-completion-embodied-music-learning.md) — a broader claim this one bears on
 - [A University of Pennsylvania study found only about half of MOOC registrants viewed a lecture and only about four percent finished a course entirely](mooc-completion-four-percent.md) — a broader claim this one bears on
 - [Only 23.1% of registrants attended all four sessions, with a 26.6% dropout rate](low-completion-voluntary-course.md) — a broader claim this one bears on
+- [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](anonymous-omp-response-rates-decline-with-overuse.md) — related

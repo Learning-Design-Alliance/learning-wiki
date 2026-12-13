@@ -56,3 +56,4 @@ Multilevel modeling analysis of C-IRI perspective-taking items in the same quasi
 - [Between-group difference in self-handicapping after problem solving training emerged one month after the intervention (p = 0.014) but not immediately after it (p = 0.761)](self-handicapping-group-difference-delayed-one-month.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [The DoReMiFa program produced immediate and sustained enhancement of primary students' mental health knowledge relative to a control group](doremifa-sustained-mental-health-knowledge-gains.md) — related
+- [Philosophy for Children produces reasoning gains in primary students that persist at two-year follow-up while control scores deteriorate](p4c-reasoning-gains-maintained-follow-up.md) — related

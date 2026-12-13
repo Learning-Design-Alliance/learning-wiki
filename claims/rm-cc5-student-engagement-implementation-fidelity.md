@@ -63,3 +63,4 @@ Exploratory RQ4 descriptive analysis of RM-CC5 system use metrics for 881 of 940
 - [Program group students received 48 minutes of additional reading instruction per week relative to the control group, so impacts should be interpreted as relative to other supplemental service receipt.](service-contrast-48-minutes-additional-instruction.md) — related
 - [Implementation fidelity was insufficient: classrooms accessed a little less than half of the SNUDLE investigations offered](snudle-implementation-fidelity-insufficient.md) — related
 - [Treatment students implemented Core5 at moderate fidelity, completing an average of 2.68 levels over 24.58 weeks, with most starting below grade level](core5-implementation-fidelity-usage.md) — related
+- [After initial implementation support ended, reported changes in program implementation were mixed: 19 studies reported lower levels, 17 an increase, and 3 no change](post-support-implementation-changes-mixed.md) — related

@@ -115,3 +115,4 @@ Nothing here says where retention falls off.
 - [Students retained over 80% of learned E&M content after ~10 months without instruction, losing 9.7±2.4% (17.3±4.2% relative) between CUE midtests](cue-midtest-knowledge-decay-ten-months.md) — related
 - [Addition fluency gains from strategy training are maintained at 5-month follow-up but children do not continue to develop after the intensive training ends](fluency-gains-maintained-not-extended-follow-up.md) — related
 - [Delayed posttests 10 weeks after the interventions showed participants maintained their listening and vocabulary ability](delayed-posttests-retention-10-weeks.md) — related
+- [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — related

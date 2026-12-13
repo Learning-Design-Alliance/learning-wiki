@@ -51,3 +51,4 @@ RI-CLPM variance decomposition of ECLS-K:2011 K-3 reading and math scores (N=9,6
 - [Shared environmental influences on mathematics, word decoding, and reading comprehension are nearly identical across the three domains](shared-environmental-correlations-unity-math-reading.md) — related
 - [At age 12, mathematics is more strongly correlated with reading comprehension than with word decoding at the phenotypic latent-factor level](mathematics-more-correlated-with-reading-comprehension-than-decoding.md) — related
 - [Within-domain correlations exceed between-domain correlations, supporting overlapping components especially for reading](within-domain-correlations-exceed-between-domain.md) — reports the opposite
+- [Dyslexia shows high comorbidity with ADHD, developmental coordination disorder and mathematics disorder, with shared genetic risk factors for dyslexia and ADHD](dyslexia-comorbidity-adhd-shared-genetic-risk.md) — related

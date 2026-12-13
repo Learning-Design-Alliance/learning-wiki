@@ -50,3 +50,4 @@ Impact evaluation of TPP reporting student ELA achievement outcomes after two ye
 - [The Teacher Potential Project produced positive impacts on specific Common Core-aligned instructional practices, including engaging students with texts, supporting text evidence use, and supporting higher order thinking](tpp-positive-impacts-ccss-aligned-practices.md) — related
 - [Students taught by TPP teachers engaged significantly more often in reading, writing, and speaking about texts in the second year of TPP](tpp-students-more-text-engagement-year-two.md) — related
 - [Significantly more TPP teachers encouraged students' higher-order thinking skills than district-supported comparison teachers](tpp-teachers-encouraged-higher-order-thinking.md) — related
+- [Accountable Talk instruction produces significantly higher standardized test results in mathematics and English Language Arts, maintained three years later](accountable-talk-higher-standardized-test-results.md) — related

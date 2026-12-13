@@ -53,3 +53,4 @@ Pearson correlation analysis in the N = 395 validation survey using the IRI empa
 - [NM competence is positively correlated with total empathy score (r=0.229), with no correlation found with the four personality trait dimensions](nm-competence-correlates-empathy-not-personality.md) — related
 - [Empathy is unrelated to medical students' academic performance](empathy-unrelated-academic-performance-medical-students.md) — related
 - [Medical students with high empathy tend to prefer people-oriented specialties, though findings are mixed](high-empathy-people-oriented-specialty-preference-mixed.md) — related
+- [Patient perception of physician empathy correlates strongly with patient satisfaction in general practice](gp-empathy-patient-satisfaction-correlation.md) — related

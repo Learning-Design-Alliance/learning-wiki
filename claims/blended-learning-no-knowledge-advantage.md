@@ -57,3 +57,4 @@ Random-effects meta-analysis of 6 studies (n=345) comparing blended learning (mL
 - [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related
 - [Blended education produces large improvements in knowledge and communication skills versus traditional education, but not in patient outcomes](blended-education-large-knowledge-skill-gains.md) — reports the opposite
 - [Blended learning outcomes are significantly higher than traditional learning outcomes with a medium pooled effect size (d = 0.522)](blended-outcomes-higher-than-traditional-meta.md) — reports the opposite
+- [Blended learning (offline digital education plus traditional learning) improved postintervention knowledge over traditional learning alone in one small trial (SMD 0.81)](blended-offline-traditional-knowledge-advantage.md) — reports the opposite

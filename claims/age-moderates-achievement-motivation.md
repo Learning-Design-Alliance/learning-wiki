@@ -97,3 +97,4 @@ Random-effects meta-regression of the achievement-to-motivation pathway with mea
 ## Related Claims
 
 - [Student age and sample gender composition moderate associations between motivation antecedents and motivation types](age-gender-moderate-motivation-antecedents.md) — related
+- [Child age and gender composition moderate treatment response, with larger effects in older and more male samples; minority composition does not moderate](age-gender-moderate-minority-does-not.md) — reports the opposite

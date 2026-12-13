@@ -61,3 +61,4 @@ Systematic review (PROSPERO CRD42018103629) of 25 RCTs/CRCTs in children 0–12 
 - [Caregivers perceived only minimal changes in children's healthy eating and physical activity knowledge, attitudes and behaviour](hl-perceived-impact-minimal.md) — a narrower finding that bears on this claim
 - [Children were highly engaged in and enjoyed the HL activities, with participation increasing in 60% of observed sessions](hl-activities-engagement-enjoyment.md) — a narrower finding that bears on this claim
 - [Interactive Food and Nutrition Literacy protected against unhealthy eating behaviors and Food Choice Literacy predicted healthy eating behaviors, fully mediating demographic factors](ifnl-fcl-skill-subscale-effects-eating-behavior.md) — related
+- [Thematic synthesis of eight studies of children's views of healthy eating produced six main issues](children-views-healthy-eating-six-issues.md) — related

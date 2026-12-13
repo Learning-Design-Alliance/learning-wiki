@@ -51,3 +51,4 @@ Regression analysis in the same 558-child sample comparing predicted versus obse
 - [Person-oriented classification predicts later GPA significantly better than dimensional or categorical methods](person-oriented-classification-best-predicts-gpa.md) — related
 - [Person-oriented classification predicted days absent significantly better than categorical, with no method differences for days tardy](person-oriented-predicts-absence-better-than-categorical.md) — related
 - [A mean-classification cut-score method outperformed a contrasting-groups-style mean method because it was more robust to outliers](mean-classification-cut-score-method-robust.md) — related
+- [Reading disorders are dimensional rather than categorical, with continuous distributions of reading skills and no clear cut-off between dyslexia and unimpaired reading](reading-disorders-dimensional-spectrum.md) — related

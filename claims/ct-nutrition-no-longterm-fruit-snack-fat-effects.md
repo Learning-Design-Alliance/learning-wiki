@@ -89,3 +89,4 @@ Linear mixed model analysis of saturated fat intake ('fat-points') in the three-
 - [The tailored nutrition interventions produced no long-term group effects on self-control or BMI](ct-nutrition-no-effects-self-control-bmi.md) — related
 - [Self-regulation scores increased more in the control group than in either tailored intervention group at nine months](ct-nutrition-self-regulation-larger-control-increase.md) — related
 - [Efficacy of both versions versus generic nutrition information will be tested in a registered three-group randomized controlled trial with four measurements](three-group-rct-nutrition-tailoring-protocol.md) — related
+- [Computer-tailored interventions show significant effects for each of the four targeted behaviors, with dietary fat reduction largest (g = 0.22) and mammography screening smallest (g = 0.13)](tailored-effects-by-behavior-diet-fat-largest.md) — related

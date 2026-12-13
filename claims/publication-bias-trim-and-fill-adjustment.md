@@ -62,3 +62,4 @@ Publication bias assessment using funnel plot, Egger's regression intercept (t(1
 - No significant publication bias was detected for the knowledge and skill outcomes — related
 - Publication bias tests provide mixed evidence but overall suggest bias is unlikely — related
 - [The pooled ToM training effect is robust to publication bias by fail-safe N and trim-and-fill analyses](tom-training-effect-robust-publication-bias.md) — related
+- [The pooled treatment effect is robust against publication bias (Fail-Safe N = 2,533; trim-and-fill adjusted CI overlaps observed CI)](publication-bias-robustness-early-disruptive-meta-analysis.md) — related

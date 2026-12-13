@@ -54,3 +54,7 @@ One of two alphabetics-domain studies in the WWC synthesis: a randomized control
 - [Fast ForWord Language has potentially positive effects on English language development of elementary school English language learners](fast-forword-language-potentially-positive-english-language-development.md) — related
 - [Auditory training programs such as Fast ForWord do not have reliable effects on reading performance according to meta-analytic reviews](fastforword-auditory-training-no-reliable-reading-effects.md) — a broader claim this one bears on
 - [Fast ForWord computer-assisted intervention produced gains in all conditions with no differential benefit over active control](fast-forword-no-differential-benefit.md) — related
+- [A high-quality randomised field trial excluded from the meta-analysis for insufficient reported data found non-significant Fast ForWord effects consistent with the review's null findings](borman-field-trial-consistent-null.md) — related
+- [Conventional forms of therapy show larger effects on key language and reading outcomes than Fast ForWord, per prior meta-analyses cited by the review](conventional-therapy-larger-effects-than-fast-forword.md) — related
+- [Only six randomised controlled trials of Fast ForWord met rigorous inclusion criteria out of 130 located records](fast-forword-evidence-base-six-rcts.md) — related
+- [Fast ForWord shows no reliable effect on any outcome measure compared with active control groups receiving alternative treatment](fast-forword-no-effect-active-controls.md) — related

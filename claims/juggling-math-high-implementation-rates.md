@@ -48,3 +48,4 @@ Implementation integrity was tracked with classroom posters marked with a sticke
 - [70% of children in the juggling-math group wanted to follow the program more often, compared with 20% in the sedentary control group](juggling-math-desire-repeat-lessons.md) — related
 - [FSN coaches and teachers implemented core program components with excellent adherence, with implementation quality lower during the teacher phase than the coach phase](fsn-high-fidelity-teacher-phase-quality-lower.md) — related
 - [Five weeks of integrated juggling-math lessons did not significantly improve multiplication memorization performance in 10- to 11-year-olds compared with sedentary practice of the same multiplication tables](juggling-math-no-multiplication-effect.md) — related
+- [Daily 10-min classroom exercise breaks are feasible to implement in school practice, with a median implementation of 4.4 breaks per week](classroom-exercise-breaks-feasible-implementation.md) — related

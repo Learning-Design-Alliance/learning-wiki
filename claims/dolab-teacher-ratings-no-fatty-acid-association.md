@@ -50,3 +50,4 @@ Spearman correlations across teacher-rated Conners' subscales and global scales.
 - [In the DOLAB trial, teacher-rated behavior showed no significant differences between DHA and placebo on any Conners' sub-scale or global scale except Perfectionism](dolab-dha-teacher-rated-behavior-null.md) — related
 - [Blood Omega-3 LC-PUFA concentrations differed by sex and age in UK schoolchildren, with males higher than females on DHA and the Omega-3 Index and no difference by free school meal entitlement](dolab-fatty-acid-sex-age-differences.md) — related
 - [Blood Omega-3 LC-PUFA concentrations in a large sample of UK schoolchildren were well below adult cardiovascular health recommendations](dolab-low-blood-omega3-status-uk-children.md) — related
+- [The cognitive and behavioral measures were practical in this age group, with high compliance and each battery completed in under 40 minutes](cognitive-measures-practical-young-children.md) — related

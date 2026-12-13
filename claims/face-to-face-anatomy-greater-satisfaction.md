@@ -68,3 +68,4 @@ Qualitative comparative analysis in §3.5.1 of 26 studies covering 31 medical sc
 - [Technical issues and reduced teacher-student interaction are the factors the review identifies behind lower satisfaction with online anatomy teaching](technical-issues-interaction-drive-online-satisfaction.md) — related
 - [Students report lower satisfaction with and lower evaluation of curriculum effectiveness for online neurosurgery teaching than face-to-face teaching](satisfaction-effectiveness-lower-online-neurosurgery.md) — related
 - [Qualitative evidence on academic performance is split, with equal proportions of medical schools showing higher performance online and face-to-face](qualitative-performance-split-online-f2f.md) — related
+- [Student satisfaction with offline eLearning is generally equal to or higher than with traditional learning, though two studies favoured traditional learning](offline-elearning-satisfaction-equal-or-higher.md) — related

@@ -94,3 +94,4 @@ Univariate ANOVAs across TEDS continuous variables; the article reports sex expl
 - [Male and female students differed significantly in mathematics learning motivation but not in HOTS](kara-gender-motivation-difference.md) — related
 - [No significant cohort or sex differences in self-confidence, anxiety, or satisfaction with the learning experience](tem-training-self-confidence-anxiety-no-significant-difference.md) — related
 - [No significant differences in students' learning or self-efficacy scores by gender, academic year, or age](no-gender-year-age-differences-learning-self-efficacy.md) — reports the opposite
+- [Math interest and recognition positively predict engineering career choice, with a recognition-by-gender interaction stronger for females](math-interest-recognition-predict-engineering-choice.md) — related

@@ -53,3 +53,4 @@ Pearson correlation analysis using T2 data in the quasi-experimental sample supp
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](autonomous-regulation-correlations-outcomes.md) — related
 - [Psychological needs correlate more strongly with more self-determined motivation types, from intrinsic motivation down to near-zero with external regulation](needs-gradient-correlations-motivation-types.md) — related
 - [Experimental sequence studies using the rigorous transfer method support hypothesized prerequisite relations among elements](rigorous-sequence-studies-support-hierarchies.md) — related
+- [More autonomous forms of motivation show a consistent positive relation with exercise and physical activity behavior in adults](autonomous-motivation-predicts-exercise.md) — a broader claim this one bears on

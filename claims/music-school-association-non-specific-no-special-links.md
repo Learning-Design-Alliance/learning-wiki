@@ -53,3 +53,4 @@ Authors' interpretation (Discussion) of their per-subject results, aligned with 
 - [Children practicing music achieve significantly better overall average school marks than controls](music-practice-higher-overall-school-marks.md) — related
 - [Correlations between performance on different intellectual tasks fail to reach 1.00, indicating specialization of intelligence](intellectual-task-correlations-below-unity-specialization.md) — related
 - The trial did not replicate Schellenberg's (2004) finding that music tuition increases attainment over other creative pursuits — related
+- [Music training in children produces larger IQ and spatiotemporal-reasoning gains than control training](music-training-general-cognitive-gains.md) — related

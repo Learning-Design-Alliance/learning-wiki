@@ -76,3 +76,4 @@ Supplementary path analyses replaced the effortful-control factor with its four 
 - [Inhibitory and attentional control deficit at age 5 is the strongest neuropsychological predictor of ADHD symptoms concurrently and one year later](inhibitory-attentional-control-strongest-adhd-predictor.md) — related
 - [In early childhood, mobile device use for more than 2 hours per day is strongly associated with inattention and hyperactivity symptoms](early-childhood-mobile-use-2h-inattention-hyperactivity.md) — related
 - [Literacy group rated higher than the other two groups on teacher-rated effortful control at all time points](cbq-effortful-control-literacy-rated-higher.md) — related
+- [Early infant movement-attention coupling predicts later attention problems, grounding the action-cognition link in infancy](infant-movement-attention-coupling-predicts-ef.md) — related

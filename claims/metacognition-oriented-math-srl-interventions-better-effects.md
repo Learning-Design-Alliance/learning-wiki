@@ -46,3 +46,4 @@ Systematic review of 36 mathematics SRL intervention studies; the authors' compa
 
 ## Related Claims
 - [SRL training programs based on a metacognitive theoretical background show larger effects on academic achievement than programs based on cognitive theories](metacognitive-theory-background-larger-achievement-effects.md) — possibly the same claim (merge candidate)
+- [Cognitive acceleration programs combining cognitive conflict, social construction, and metacognition produce significant gains that transfer to later national examinations](cognitive-acceleration-three-principles-transfer-gains.md) — related

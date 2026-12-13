@@ -13,7 +13,7 @@ generated:
 # Sleep
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 158 claims (101 show a difference, 36 mixed, 21 no difference) · 74 studies (37 associational, 25 causal, 9 review, 3 quant-synthesis), `q2`–`q3` · 21 of 74 report an effect size · 157 claims rest on one study
+> **Evidence** · 164 claims (104 show a difference, 38 mixed, 22 no difference) · 75 studies (37 associational, 25 causal, 9 review, 4 quant-synthesis), `q2`–`q3` · 21 of 75 report an effect size · 163 claims rest on one study
 
 ## Description
 Sleep is the period in which consciousness is suspended and the body and brain rest and recuperate. During sleep the brain consolidates memories, the body heals and recovers energy, and waste products of brain activity may be cleared. Its quantity, regularity and quality matter for nearly every aspect of cognition, as well as for physical and emotional well-being. When learners do not get enough good sleep, mood and cognitive skills suffer and focus is lost more easily. Sleep is measured with self-report and parent-report questionnaires on sleep habits, timing, quality and daytime sleepiness. The LVN treats it as relevant from pre-kindergarten to adulthood, and suggests extra cognitive supports, such as redirecting attention when a learner's mind wanders, for students who are short of sleep. It overlaps with [physical well-being](physical-wellbeing.md), of which adequate sleep is a part, and with [long-term memory](long-term-memory.md) through consolidation.
@@ -195,6 +195,12 @@ Sleep is the period in which consciousness is suspended and the body and brain r
 - [Sleep restriction impaired verbal working memory with similar effect sizes at 1-back and 3-back, with no additional decline under higher executive load](../claims/cl-nback-decline-load-independent.md) [+M] — learners who differ on it differ in outcomes
 - [Two nights of 9-h recovery sleep were insufficient to return sustained attention and subjective sleepiness to baseline after a week of sleep restriction](../claims/cl-two-recovery-nights-insufficient.md) [+M] — learners who differ on it differ in outcomes
 - [Screentime is associated with poor sleep outcomes in children and young people, including delay in sleep onset, reduced total sleep time and daytime tiredness](../claims/screentime-associated-with-poor-sleep-outcomes-in-cyp.md) [+M] — measured as an outcome of the instruction studied
+- [Average sleep-deprivation effect sizes fall along a complexity continuum, with more complex tasks affected relatively less](../claims/sd-complexity-continuum.md) [+M] — learners who differ on it differ in outcomes
+- [Effect sizes differ significantly across cognitive domains for both speed and accuracy, but speed and accuracy measures do not differ within any domain](../claims/sd-domain-differences-no-speed-accuracy-bias.md) [+M] — learners who differ on it differ in outcomes
+- [Only time awake (homeostatic sleep pressure) significantly moderates sleep-deprivation effect sizes, and only for accuracy measures](../claims/time-awake-moderates-accuracy-only.md) [~M] — learners who differ on it differ in outcomes
+- [Short-term total sleep deprivation (24–48 hr) significantly reduces performance in all six cognitive domains except processing-speed accuracy and reasoning accuracy](../claims/sd-impairs-all-cognitive-domains-except-two-accuracy-outcomes.md) [~M] — learners who differ on it differ in outcomes
+- [Simple attention/vigilance shows the largest effects of short-term total sleep deprivation, with moderate-to-large effect sizes for both lapses and reaction times](../claims/simple-attention-largest-sd-effect.md) [+M] — learners who differ on it differ in outcomes
+- [Sleep deprivation shows no effect on accuracy in reasoning and crystallized intelligence tests](../claims/sd-no-effect-reasoning-accuracy.md) [-M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Sleep Timing Questionnaire** (Monk et al., 2003): self-report of sleep-wake patterns on weekdays and weekends.

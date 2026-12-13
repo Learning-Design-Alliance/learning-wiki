@@ -55,3 +55,4 @@ Authors' interpretation (Discussion) of the pooled 3-cohort delta analysis, cont
 - [Students in the first decile of Conscientiousness Index scores have significantly lower Educational Performance Measure decile scores than the remaining students](ci-first-decile-lower-epm.md) — related
 - [Conscientiousness Index scores in years 1–2 of medical school significantly correlate with later UK Foundation Programme Situational Judgement Test scores](ci-predicts-foundation-programme-sjt.md) — related
 - [Conscientiousness shows the strongest links to SRL and robustly predicts academic performance even after accounting for cognitive ability](conscientiousness-predicts-achievement-srl-link.md) — related
+- [Conscientiousness predicts preclinical academic performance but is linked with worse performance in the clinical years in the Nottingham study.](conscientiousness-preclinical-not-clinical-years.md) — related

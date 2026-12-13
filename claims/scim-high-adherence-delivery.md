@@ -50,3 +50,4 @@ Self-reported weekly delivery via an online platform in the cluster RCT: "83 and
 - [A nine-month school-based physical activity intervention improved numeracy performance in 14-year-old adolescents compared with controls, with very small to small effect sizes](scim-pa-intervention-improved-numeracy-adolescents.md) — related
 - [Studies showing positive academic performance effects used longer weekly intervention times than studies with null or negative effects](longer-weekly-intervention-time-in-positive-effect-studies.md) — a broader claim this one bears on
 - [Pilot-study students received an average of 6–7 sixty-minute PAL per week, a dose the authors judge to have potential to reduce sedentary time if sufficient activity is introduced](pal-dose-six-to-seven-lessons-week.md) — related
+- [A+PAAC lessons were delivered at an average of 55 min/week, below the 100 min/week target, with delivery declining across years](apaac-delivery-dose-below-target.md) — related

@@ -50,3 +50,4 @@ Between-domain moderation test in the three-level meta-analysis of n-back traini
 - [N-back training produces very small transfer effects to fluid intelligence and cognitive control tasks](nback-training-very-small-far-transfer-gf-control.md) — related
 - [Transfer from computer-based working-memory and reasoning training in children is narrow: gains stay within the trained domain](narrow-transfer-computerized-ef-training.md) — a broader claim this one bears on
 - [Moderator analyses show no effects of age, training dose, training type (single vs. dual), or transfer task content on n-back training transfer](no-moderator-effects-nback-training.md) — related
+- [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related

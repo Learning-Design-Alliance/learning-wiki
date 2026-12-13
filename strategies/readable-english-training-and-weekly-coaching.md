@@ -65,6 +65,7 @@ The page specifies a professional development model for implementing Readable En
 - [Pair short group trainings with monthly onsite coaching visits to change instructional practice](short-training-monthly-coaching-strategy.md)
 - [Low-dose provider training with website resources and on-demand consultation to support school-based HOPS implementation](hops-provider-training-support-strategy.md)
 - [Two-day didactic training plus webinars and monthly consultation delivered by program developers to support CAI implementation](teachtown-training-consultation-strategy.md)
+- [Pair teacher training workshops with weekly on-site mental health consultant coaching to improve preschool classroom management](teacher-training-plus-mhc-coaching-strategy.md)
 
 ## Examples
 -

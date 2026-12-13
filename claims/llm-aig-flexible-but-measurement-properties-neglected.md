@@ -68,3 +68,4 @@ Keyword search across the 60 studies using a Python information extractor, visua
 - [LLM usage in AIG follows distinct stage patterns: BERT dominates pre-generation, GPT item generation, and T5 is used flexibly across all three stages](llm-usage-patterns-across-aig-stages.md) — related
 - [All 12 cases had excellent discriminatory ability (item analysis: 0.31–0.84)](foi-test-all-12-cases-excellent-discrimination.md) — related
 - [English prompts generally yield better LLM accuracy than language-matched prompts, but top models perform comparably with language-matched prompts](english-prompt-advantage-top-models-comparable.md) — related
+- [Existing imagery assessment tools have validity concerns: subjective and objective tests are unrelated and most subjective tests are not sport-specific](imagery-assessment-tools-validity-concerns.md) — related

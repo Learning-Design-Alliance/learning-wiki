@@ -57,3 +57,4 @@ Intervention meta-analysis of 91 effect sizes from 28 studies with active contro
 - [Action-video-game training improves only the cognitive abilities targeted by the specific game played, supporting common-elements theory](video-game-training-domain-specific-gains.md) — related
 - [Action video game play robustly enhances top-down attention and spatial cognition, with encouraging signs for perception](avgp-robust-domains-attention-spatial.md) — related
 - [Increasing attentional demands via eye-movement control during action video game training does not enhance efficacy over regular mouse-based training](eye-tracking-avg-training-no-greater-efficacy.md) — a narrower finding that bears on this claim
+- [Action video game experience enhances a range of perceptual, attentional, and visuomotor skills, with causation established by training studies with active control groups](action-video-game-general-learning.md) — possibly the same claim (merge candidate)

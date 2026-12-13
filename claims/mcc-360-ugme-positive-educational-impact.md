@@ -47,3 +47,4 @@ Post-evaluation survey of the pilot at one Canadian school: eleven students part
 ## Related Claims
 - [Students found the MCC 360 UGME acceptable, unanimously endorsing the facilitated session and valuing report information unavailable elsewhere](mcc-360-ugme-acceptability.md) — related
 - [Completing the self-assessment was not burdensome, but recruiting raters — especially asking supervisors — was onerous and the most stressful part of MSF](msf-rater-recruitment-burdensome.md) — related
+- [Facilitated feedback enhances acceptance of MSF and goal setting, and non-facilitated studies identified a need for facilitation](facilitated-feedback-enhances-msf-acceptance.md) — related

@@ -57,3 +57,4 @@ Review synthesis of a 12-week working memory training study (Buschkuehl et al.) 
 - [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — a broader claim this one bears on
 - [N-back working memory training produces a medium-sized transfer effect to untrained n-back tasks in healthy adults](nback-training-medium-task-specific-transfer.md) — related
 - [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related
+- [Letter-memory updating training in older adults yields performance gains maintained up to 18 months with training-related striatal activation](updating-training-long-term-retention-elderly.md) — related

@@ -73,3 +73,8 @@ The review's synthesis of brain-game studies, including Gates et al.'s review of
 - [An 8-week maths app intervention produces no significant group differences in short-term memory or manual processing speed gains](no-gains-stm-processing-speed.md) — related
 - [Open physical games did not improve the other three dimensions of attention quality relative to closed games](open-games-no-effect-other-attention-dimensions.md) — related
 - [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related
+- [Commercial-style cognitive training regimens for older adults improve trained abilities with gains maintained for months to years, but substantial transfer to everyday life remains elusive](brain-training-gains-limited-transfer.md) — related
+- [Training novel activities such as piano instruction in elderly produces transfer to attention and planning tasks and structural brain changes](novel-activity-training-transfer-elderly.md) — related
+- [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related
+- [Letting older adults choose their own encoding strategy produces transfer to unrelated tasks, whereas a taught specific strategy does not](strategy-self-generation-transfer-elderly.md) — related
+- [Stroop-task training in elderly improves trained-task performance but shows no transfer](stroop-training-no-transfer-elderly.md) — a narrower finding that bears on this claim

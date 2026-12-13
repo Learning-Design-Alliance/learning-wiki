@@ -56,3 +56,4 @@ Same transcript analysis: the simpler closed tasks produced mostly superficial e
 - [Technology type, collaboration level, and intervention duration show no significant differences in concept-mapping effects](concept-map-effects-null-technology-collaboration-duration.md) — related
 - [Students and teachers in the concept map groups reported increased motivation to use the strategy, especially in the fill in the map group](cm-groups-increased-motivation-observation.md) — related
 - [The problem-sorting exercise replacing strategy maps produced more enthusiastic, higher-level discussions and matched think-aloud videos as students' favorite exercise](problem-sorting-engagement.md) — related
+- [Exploratory Talk training improves reasoning skills, including non-verbal reasoning, and raises individual achievement](exploratory-talk-improves-reasoning-achievement.md) — related

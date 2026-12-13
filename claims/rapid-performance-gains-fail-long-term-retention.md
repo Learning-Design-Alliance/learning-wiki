@@ -79,3 +79,4 @@ The authors' summary statement of the experimental literature on conditions of i
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — a narrower finding that bears on this claim
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a narrower finding that bears on this claim
 - [Interleaved practice produces better long-term retention than repetitive practice via offline gains at 6 h and 24 h](ip-better-retention-than-rp.md) — a narrower finding that bears on this claim
+- [High variability in training exemplars and context slows initial learning but yields more accurate retention and greater transfer to new stimuli](training-variability-slows-acquisition-improves-retention.md) — a narrower finding that bears on this claim

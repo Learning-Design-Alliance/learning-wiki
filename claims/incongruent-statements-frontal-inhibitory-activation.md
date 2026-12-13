@@ -72,3 +72,4 @@ Post-hoc t-contrasts (p uncorrected < 0.005) in the same 25-participant whole-br
 - [Problem difficulty, but not accuracy or self-reported strategy, positively modulates dorsal attention and occipital activity during physics problem solving](difficulty-not-accuracy-modulates-brain-activity.md) — related
 - [Expertise-related activation differences appear in secondary frontal regions only for specific decision conditions](superior-frontal-activation-expertise-incorrect-decisions.md) — related
 - [Object identity memory recruits bilateral inferior frontal gyrus, left cerebellar lobule VI and left ventral visual cortex](object-identity-bilateral-ifg-cerebellum.md) — related
+- [In the flanker incongruent vs. congruent contrast, the exercise group showed increased activation relative to controls, but interactions did not survive adjustment for pretest activation](exercise-increases-flanker-incongruent-congruent-activation-mixed.md) — related

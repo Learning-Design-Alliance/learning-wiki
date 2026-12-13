@@ -55,3 +55,4 @@ The committee assigned a grade of Not Assignable for dose-response due to "heter
 - [Only one study found acute inhibition benefits from a cognitively engaged 20-min active break, with effects lasting less than 40 minutes](acute-inhibition-benefit-transient-cognitively-engaged.md) — related
 - [No significant differences in emotional manifestation scores were found between intervention and control groups.](null-emotion-scores-combined-play-mindfulness.md) — related
 - [In acute interventions, shorter exercise bouts are associated with greater improvements in attention and cognitive flexibility](acute-shorter-bouts-more-effective.md) — reports the opposite
+- [The authors' hypothesis that acute cognitive effects of short exercise bouts accumulate over time was not confirmed](acute-exercise-effects-do-not-accumulate-9-weeks.md) — a narrower finding that bears on this claim

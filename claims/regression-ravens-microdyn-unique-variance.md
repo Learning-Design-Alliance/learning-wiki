@@ -52,3 +52,4 @@ Multiple regression analysis from the validation study with Raven's entered firs
 - [Students with higher general cognitive ability are more efficient in equation rearrangement](cognitive-ability-correlates-equation-efficiency.md) — related
 - [Stealth assessment facets show good internal consistency (Cronbach's alpha = 0.76) while MicroDYN reliabilities were low in this middle-school sample](internal-consistency-stealth-versus-microdyn.md) — related
 - [Mathematics learning strategy and perceived task difficulty jointly explain 22% of variance in students' mathematics achievement in an SEM path model](sem-strategy-task-difficulty-22-percent-math-achievement.md) — related
+- [Exploratory Talk training improves reasoning skills, including non-verbal reasoning, and raises individual achievement](exploratory-talk-improves-reasoning-achievement.md) — related

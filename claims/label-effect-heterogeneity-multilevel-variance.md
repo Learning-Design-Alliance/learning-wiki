@@ -50,3 +50,4 @@ Heterogeneity analysis within the same multilevel meta-analysis of 284 effects. 
 - Effect sizes vary widely between studies and especially between comparisons within studies — related
 - [Persistence varies both within and between students, warranting multilevel modeling, and level-1 predictors explained 18% of variance](multilevel-structure-of-gameplay-persistence.md) — related
 - [Effect sizes for gender differences in L2 achievement are highly heterogeneous across studies (I² = 89.82%)](high-heterogeneity-l2-gender-effect-sizes.md) — related
+- [Effect sizes in the semantic categorization meta-analysis are heterogeneous, with substantial between-study and between-condition variance](heterogeneity-variance-decomposition-priming-meta-analysis.md) — related

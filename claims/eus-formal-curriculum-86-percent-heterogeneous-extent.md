@@ -68,3 +68,4 @@ Same descriptive survey of PGY-5 residents; residents self-rated their EUS train
 - [73% of surveyed residents used educational resources outside residency training to supplement their EUS knowledge](eus-supplementary-outside-resources-73-percent.md) — related
 - [Both EM residents and PGY trainees reported significantly lower procedural stress with ultrasound guidance](lower-stress-with-us-guidance-both-groups.md) — related
 - [No significant difference between the EUS applications residents received training in and the applications they performed in their own clinical practice](eus-trained-applications-match-performed-applications.md) — related
+- [Only three of the reviewed studies were specific to Emergency Medicine, suggesting further research in that specialty is warranted](only-three-em-specific-studies.md) — related

@@ -54,3 +54,4 @@ The review reports, citing Ginsburg and Bronstein (1993), a US study of 93 fifth
 - [Autonomy-supportive parental involvement in Grade 7 (educational trips, education discussion, school contact) positively predicts Grade 8 academic performance](autonomy-supportive-involvement-predicts-performance.md) — related
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — related
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — related
+- [Exercise causality orientations relate to exercise behavior, with autonomy orientation positive and controlling and impersonal orientations negative](causality-orientations-exercise.md) — a narrower finding that bears on this claim

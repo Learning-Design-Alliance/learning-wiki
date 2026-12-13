@@ -77,3 +77,4 @@ Theoretical argument in the commentary: the same physiological indicators would 
 - [Only self-reported, not physiological, indices of math-related state anxiety correlate with both math anxiety and math performance](self-report-not-physiological-state-anxiety-predicts.md) — related
 - [Psychophysiological signals such as pupillometry and skin conductance reveal cognitive overload that self-report misses](psychophysiological-signals-reveal-hidden-overload.md) — reports the opposite
 - [TMR effects depend on outcome measure: significant for recall and behavioral performance, not for recognition, SCR, or subjective ratings](tmr-outcome-measure-moderator.md) — related
+- [Existing imagery assessment tools have validity concerns: subjective and objective tests are unrelated and most subjective tests are not sport-specific](imagery-assessment-tools-validity-concerns.md) — related

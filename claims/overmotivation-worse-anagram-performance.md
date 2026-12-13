@@ -51,3 +51,4 @@ Ford et al (1985) gave subjects 20 anagrams with ten cents per solution and divi
 - [Effortful regulation is maximized at moderate levels of emotional and physiological reactivity and declines at very low or very high levels](inverted-u-arousal-executive-function.md) — a broader claim this one bears on
 - [Free choice of activities increases performance, task interest, and persistence across ages and settings](montessori-free-choice-benefits-learning.md) — related
 - [No evidence for a curvilinear relationship between arousal and test performance](no-curvilinear-arousal-performance.md) — reports the opposite
+- [The original Yerkes-Dodson Law is task-difficulty dependent (linear for simple, curvilinear for complex tasks), and the single inverted-U version is a historical misrepresentation](yerkes-dodson-original-dual-linear-curvilinear.md) — related

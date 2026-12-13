@@ -68,3 +68,4 @@ Poststudy System Usability Scale ratings from the RCT's poststudy survey; three-
 - [Adding in-game rewards did not alter diary response content for 5 of 6 questions, with expected exceptions for outside-duration and game-duration items](in-game-rewards-no-response-content-shift.md) — related
 - [Game-Motivated ePRO compliance significantly exceeded Paper PRO, with a marginal advantage over ePRO; ePRO did not significantly exceed Paper PRO](game-motivated-versus-paper-and-epro-pairwise-compliance.md) — related
 - [The game sessions showed high attendance, engagement, and enjoyment, with no differences among conditions](board-game-high-engagement-enjoyment-attendance.md) — related
+- [The cognitive and behavioral measures were practical in this age group, with high compliance and each battery completed in under 40 minutes](cognitive-measures-practical-young-children.md) — related

@@ -80,3 +80,4 @@ Experiment 2 three-way ANOVA (treatment and expertise between subjects, proposit
 - [Case examples yielded the largest percentage of remembered propositions, but the authors interpret that remembering more of an example did not translate into better problem solving](case-example-recall-not-translated-to-problem-solving.md) — related
 - [Labeled illustrations shifted unknowledgeable college students' recall toward explanative information in Experiment 1](labeled-illustrations-explanative-recall-exp1.md) — related
 - [Answering a strategy question after an example led students to remember a larger percentage of the example's propositions](strategy-questions-increase-example-recall.md) — related
+- [Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled](pbl-discussion-no-increase-inaccurate-propositions.md) — related

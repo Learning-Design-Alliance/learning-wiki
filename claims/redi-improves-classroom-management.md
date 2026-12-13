@@ -53,3 +53,4 @@ TSRS random-effects ordered probit analyses from the REDI randomized controlled 
 - [REDI had no significant direct effect on high school GPA or on-time graduation, though significant mediated pathways suggest possible indirect influence.](redi-no-direct-gpa-graduation-effect.md) — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
 - [Six significant mediation paths linked REDI to improved high school GPA and six to on-time graduation, mostly cascading through reduced behavior problems and grade school social adjustment.](redi-academic-outcomes-indirect-paths.md) — related
+- [In the absence of intervention, classroom quality in control Head Start classrooms substantially deteriorated over the school year](control-classroom-quality-deteriorated-over-year.md) — related

@@ -50,3 +50,5 @@ Meta-analysis covering 2000–2015 of cross-sectional studies comparing habitual
 - [No significant moderators of the action video game effect were found in either meta-analysis](no-significant-moderators-avg-meta-analysis.md) — related
 - [Chess players show superior overall cognitive ability to non-players, and chess skill correlates with fluid intelligence, processing speed, memory, and comprehension knowledge](chess-skill-correlates-cognitive-ability.md) — related
 - [Action video-game players show greater integration rate (sensitivity) than non-players in a visual motion direction discrimination task](vgp-greater-integration-rate-motion-ddm.md) — a narrower finding that bears on this claim
+- [Action video game experience enhances a range of perceptual, attentional, and visuomotor skills, with causation established by training studies with active control groups](action-video-game-general-learning.md) — related
+- [Quasi-experimental studies show a moderate-to-large positive association between habitual video-game play and information-processing skills (d = 0.61)](quasi-experimental-gamer-comparisons-positive-d061.md) — related

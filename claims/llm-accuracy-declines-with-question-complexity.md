@@ -63,3 +63,5 @@ Difficulty–accuracy analysis (Fig. 5) of the 30-iteration accuracy data across
 - [Most models had higher accuracy on simple questions (medical knowledge, lower-order, positive) than on complex ones, with Llama showing the reverse pattern](simple-vs-complex-question-accuracy-pattern.md) — reports the opposite
 - LLM logical-reasoning accuracy on SLR-BENCH declines sharply as curriculum complexity increases, with no model succeeding on the hard tier — a narrower finding that bears on this claim
 - [ChatGPT-3.5's exam performance was directly proportional to question difficulty, though one study found no difficulty effect](chatgpt-performance-proportional-question-difficulty.md) — possibly the same claim (merge candidate)
+- [ChatGPT-4.0 accuracy is lowest on case analysis MCQs (58.5%) and only 33% on multi-answer case analysis questions](chatgpt-case-analysis-mcq-accuracy-lowest.md) — a narrower finding that bears on this claim
+- [ChatGPT group's advantage on the orthopedics test holds for A1, A2, and A3/4 questions but not for case analysis questions](chatgpt-gains-by-question-type-mixed.md) — related

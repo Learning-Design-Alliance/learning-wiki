@@ -54,3 +54,4 @@ Cross-sectional moderator analysis using AHT-F tests across cognitive domain, de
 - [Habitual action video game players show a positive average cognitive advantage of about half a standard deviation (g = 0.55) in cross-sectional studies](avgp-cross-sectional-g-055.md) — related
 - [Action video game play robustly enhances top-down attention and spatial cognition, with encouraging signs for perception](avgp-robust-domains-attention-spatial.md) — reports the opposite
 - [Individual training methods (role play, feedback, lecture, and others) did not significantly moderate empathy training effect sizes](empathy-training-methods-no-moderation.md) — related
+- [Action video game experience enhances a range of perceptual, attentional, and visuomotor skills, with causation established by training studies with active control groups](action-video-game-general-learning.md) — related

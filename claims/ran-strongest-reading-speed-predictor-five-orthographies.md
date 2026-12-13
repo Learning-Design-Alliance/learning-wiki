@@ -76,3 +76,4 @@ Simple correlations based on grade-specific scores, tabulated separately for eac
 - [Cognitive predictors explained more spelling variance in English (34.7%) than in the other orthographies (8.9 to 16.2%), and English was the only orthography where RAN made a significant and highest contribution to spelling](spelling-predictors-english-outlier-beyond-grade-2.md) — related
 - [Wagner and Torgesen's (1987) tripartite phonological processing model transfers to German and its transparent orthography](phonological-processing-model-transfers-german.md) — related
 - [Endophenotypes explain roughly 3–17% of variance in decoding and comprehension, with PA best for decoding and RAN best for comprehension](endophenotypes-variance-reading-skills-correlations.md) — related
+- [Reading speed must be considered to correctly classify dyslexics into subtypes, at least in transparent orthographies](reading-speed-needed-subtype-classification-transparent-orthographies.md) — related

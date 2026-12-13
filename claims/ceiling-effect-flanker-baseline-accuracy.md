@@ -51,3 +51,4 @@ Authors' interpretation in the discussion of the cluster-RCT, noting baseline ac
 - [A 12-week school-based PA and MMNS intervention showed no significant group × time effects on Flanker-task reaction time or accuracy in South African primary schoolchildren](pa-mmns-intervention-no-cognitive-gains-south-africa.md) — related
 - [Cognitive performance improved significantly within all four intervention groups over the 12-week intervention](cognitive-improvement-all-groups-flanker.md) — related
 - [Sex, hemoglobin level, age, and baseline scores were significant predictors of cognitive and academic outcomes](kazifya-sex-hb-baseline-predictors.md) — related
+- [A 20-week multi-faceted school-based physical activity intervention produced no significant improvement in flanker task accuracy or reaction time on congruent or incongruent trials in adolescents](school-pa-intervention-null-flanker-primary-outcomes.md) — related

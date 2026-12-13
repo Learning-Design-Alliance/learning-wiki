@@ -54,6 +54,7 @@ Confront small groups with a description of natural phenomena and ask them to pr
 
 - [Use small-group discussion of a phenomenon-describing problem before text study to bridge prior knowledge and new information](small-group-problem-discussion-before-text.md)
 - [Use didactic challenge questions that demand explanation rather than regurgitation of theory or equations](didactic-challenge-explanation-questions.md)
+- [Discuss a relevant problem in a small group before individual study of the related text](problem-discussion-before-text-study-strategy.md)
 
 ## Examples
 -

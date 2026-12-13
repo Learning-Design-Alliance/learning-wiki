@@ -52,3 +52,4 @@ Authors' interpretation of the meta-analytic pattern across 16 RCTs: near transf
 - [Inhibitory and attentional control deficit at age 5 is the strongest neuropsychological predictor of ADHD symptoms concurrently and one year later](inhibitory-attentional-control-strongest-adhd-predictor.md) — related
 - [Children with ADHD-C show impaired visuospatial STM and CE relative to typically developing controls, whereas children with ADHD-I show impaired CE but intact STM](adhd-subtype-stm-ce-dissociation.md) — related
 - [WM training shows relevant impact on behavioral WM performance and disease-related symptom reduction in clinical populations, per the thesis meta-analysis](wm-training-improves-performance-and-symptoms-brain-injury-meta-analysis.md) — related
+- [Working memory training showed no far transfer to other neuropsychological domains (attention, learning, memory) in children with ADHD](wm-training-no-far-transfer-np-domains-adhd.md) — related

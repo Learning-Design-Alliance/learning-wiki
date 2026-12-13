@@ -51,3 +51,4 @@ A series of Group × Session ANOVAs on a cognitive test battery spanning percept
 - [After mnemonic training, children show increased left anterior frontal theta power for even- versus odd-position digits during encoding](theta-odd-even-pattern-post-mnemonic-training.md) — related
 - [Working memory training in older adults improved trained tasks and transferred to non-trained working memory measures](working-memory-training-transfers-untrained-tasks.md) — related
 - [Memory gains from method-of-loci training persist at four-month follow-up](mnemonic-training-gains-persist-4-months.md) — related
+- [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related

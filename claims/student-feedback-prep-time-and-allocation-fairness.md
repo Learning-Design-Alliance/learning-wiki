@@ -60,3 +60,4 @@ Questionnaire feedback (Table 6) compared groups with χ2/Fisher's exact and Man
 - [Self-reported exam preparation time did not differ between groups and did not positively correlate with examination scores](prep-time-null-correlation.md) — reports the opposite
 - [AVT learners were more motivated to prepare and found the experience more enjoyable than learners who did a practice exam](avt-motivating-and-enjoyable.md) — related
 - [Adding detailed feedback to the app does not alter study behaviour](detailed-feedback-no-study-behaviour-change.md) — related
+- [Intervention students spent longer completing the Phase 2 tutorial and quiz than control students](3d-ear-model-group-spent-more-time-on-tutorial.md) — related

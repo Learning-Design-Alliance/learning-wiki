@@ -56,3 +56,4 @@ Cluster-RCT by Viggiano et al. including more than 3000 students aged 9-19 years
 - [No between-group behavioral changes occurred, while physical activity decreased and dietary behavior improved over time in both groups](kop-no-behavioral-group-changes.md) — reports the opposite
 - [A 6-week nutrition board game intervention significantly increased grade-7 students' total nutrition knowledge scores](board-game-increased-nutrition-knowledge.md) — related
 - [Game-based play is the most common modality of play-based learning, used in about 30% of reviewed studies](game-based-most-common-pbl-modality.md) — related
+- [Computer-tailored interventions show significant effects for each of the four targeted behaviors, with dietary fat reduction largest (g = 0.22) and mammography screening smallest (g = 0.13)](tailored-effects-by-behavior-diet-fat-largest.md) — related

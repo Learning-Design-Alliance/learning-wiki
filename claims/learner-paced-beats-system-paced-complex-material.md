@@ -161,3 +161,4 @@ This meta-analysis updated earlier work (Niemiec, Sikorski, & Walberg) on giving
 - [Students reported that video was a more effective learning tool because they could remember what they saw and could stop, start and rewind it](video-stop-rewind-perceived-effectiveness.md) — related
 - [Learner-paced part-part presentation yielded better transfer than whole-whole presentation in Experiment 2](exp2-part-part-transfer-advantage.md) — a narrower finding that bears on this claim
 - [Learner-paced part-before-whole presentation yielded better transfer than whole-before-part presentation in Experiment 1](exp1-part-whole-transfer-advantage.md) — a narrower finding that bears on this claim
+- [In one trial, mouse-triggered animated demonstrations ('click') produced better auscultation skill than passive pace-control ('watch') and tool-dragging ('drag') modes](click-mode-beats-watch-and-drag-for-abdominal-examination-skills.md) — related

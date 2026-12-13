@@ -68,3 +68,4 @@ Subgroup analysis within children with periventricular/intraventricular hemorrha
 - [All IVH severity groups showed similar trajectories of academic improvement with age, with fixed between-group differences and no catch-up](similar-academic-trajectories-fixed-gap.md) — related
 - [Boys born preterm show more inattention symptoms, reading flaws and operational-memory IQ alterations than girls](preterm-boys-inattention-reading-working-memory.md) — related
 - [Impairment on WM, STM, and/or motivation is associated with more inattention symptoms, medication use, and lower IQ scores](impairment-associated-inattention-medication-lower-iq.md) — related
+- [Early infant movement-attention coupling predicts later attention problems, grounding the action-cognition link in infancy](infant-movement-attention-coupling-predicts-ef.md) — related

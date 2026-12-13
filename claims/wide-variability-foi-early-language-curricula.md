@@ -115,3 +115,4 @@ Summary of adherence, dosage, and satisfaction data across the three Developing 
 - [The Me and the Us of Emotions program was feasible in the school context, with high adherence, attendance, and participant responsiveness](me-us-program-feasible-high-adherence-attendance.md) — related
 - [Teachers implemented SEE Learning with high completion and fidelity and minimal preparation time](see-learning-high-implementation-fidelity-feasibility.md) — related
 - [Fidelity observations found movement assessment and individual feedback in fewer than half of lessons, while class engagement increased over the intervention](mogba-fidelity-observation-adherence.md) — a narrower finding that bears on this claim
+- [After initial implementation support ended, reported changes in program implementation were mixed: 19 studies reported lower levels, 17 an increase, and 3 no change](post-support-implementation-changes-mixed.md) — related

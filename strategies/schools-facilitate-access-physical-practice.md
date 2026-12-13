@@ -48,6 +48,7 @@ The article's concluding recommendation is that institutions responsible for you
 - [Design joint school–family work programs that make parents aware of their support for adolescent physical activity](joint-school-family-parental-support-programs.md)
 - [Increase school-based and extracurricular sports activity participation to improve children's health-related quality of life](increase-sbep-extracurricular-sports-hrql.md)
 - [Introduce active and emerging programs in physical education to generate a motivational state and healthier lifestyles](introduce-active-emerging-pe-programs.md)
+- [Promote active travel to school within whole-of-school approaches to physical activity](promote-ats-whole-of-school-strategy.md)
 
 ## Examples
 -

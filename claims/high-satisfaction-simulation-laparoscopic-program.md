@@ -61,3 +61,4 @@ Descriptive Kirkpatrick level-1 (reaction) results from the end-of-program quest
 - [Students rated the dermatology e-learning course highly, with 90.9% rating it very good to excellent](elearning-dermatology-high-satisfaction-90-9.md) — related
 - [Students in the two editions achieved around 90% approval, an average grade of 15.5 out of 20, and gave the course the maximum student rating](quantum-chapter-approval-grades-ratings.md) — related
 - [Physicians reported satisfaction and self-anticipated practice change after the gamified case series](physicians-self-report-practice-change-and-satisfaction.md) — related
+- [CRM-trained participants respond positively to the training (mean reaction score 4.25 of 5)](crm-training-positive-reactions-acute-care.md) — related

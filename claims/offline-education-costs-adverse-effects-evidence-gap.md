@@ -48,3 +48,4 @@ Review of secondary outcomes across 27 RCTs: only Bayne and Bindler reported cos
 - [One study found OCDE cost-effective versus face-to-face learning when intervention cost is Can $200 or less, and no trial evaluated adverse effects](ocde-cost-effectiveness-can200-no-adverse-effect-trials.md) — related
 - [Digital and virtual classroom suturing training can cost less than face-to-face training, with printed savings of 58.9% and 44.2%](digital-suturing-training-cost-savings.md) — related
 - [Findings on satisfaction and attitude outcomes of DPBL are mixed, and no studies reported cost or adverse effects](dpbl-satisfaction-attitudes-mixed.md) — related
+- [Cost evidence for offline digital education is sparse: four studies reported setup costs but none compared costs between intervention and control groups](offline-digital-education-cost-evidence-sparse.md) — reports the opposite

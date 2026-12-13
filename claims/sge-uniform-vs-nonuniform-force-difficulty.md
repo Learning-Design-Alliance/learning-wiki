@@ -46,8 +46,7 @@ Interview evidence: one student drew a molecular-orbital diagram and another dre
 
 
 ## Related Claims
-- [Many advanced students incorrectly predict no beam splitting in an SGE whose field gradient is orthogonal to the spin state, connecting physical-space field direction with Hilbert-space state vectors](sge-orthogonal-gradient-no-splitting-difficulty.md) — related
+- [Many advanced students incorrectly predict no beam splitting in an SGE whose field gradient is orthogonal to the spin state, connecting physical-space field direction with Hilbert-space state vectors](qm-stern-gerlach-orthogonality-hilbert-space-difficulty.md) — related
 - [Upper-level students conflate an expectation value with its rate of change in Larmor precession, showing context-dependent reasoning](qm-inconsistent-reasoning-expectation-value-larmor.md) — related
-- [In a Stern-Gerlach question, the most common student difficulty was assuming no beam splitting occurs because the magnetic field gradient direction and the spin state are 'orthogonal'](qm-stern-gerlach-orthogonality-hilbert-space-difficulty.md) — related
 - [Only 23% of students correctly predicted beam splitting for a Stern-Gerlach gradient perpendicular to the spin state, most wrongly claiming orthogonality prevents splitting](stern-gerlach-x-gradient-orthogonality-difficulty.md) — related
 - [Students perform poorly on predicting the screen pattern when a |↑⟩z state passes through an SGA with an x-direction field gradient (23% of graduates, 39% of undergraduates after instruction)](sge-x-gradient-question-difficulty.md) — related

@@ -54,3 +54,4 @@ Impact evaluation of the Teacher Potential Project conducted by Mathematica (201
 - [Students taught by TPP teachers engaged significantly more often in reading, writing, and speaking about texts in the second year of TPP](tpp-students-more-text-engagement-year-two.md) — related
 - Curriculum and instructional resources show more modest and mixed relationships with standards-aligned instructional practices — related
 - [District-provided instructional resources supported strong practices only when instruction-ready and tied to professional learning; other resources showed a null or negative relationship](instruction-ready-resources-tied-to-professional-learning.md) — related
+- [Accountable Talk instruction produces significantly higher standardized test results in mathematics and English Language Arts, maintained three years later](accountable-talk-higher-standardized-test-results.md) — related

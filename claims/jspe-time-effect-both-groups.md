@@ -58,3 +58,4 @@ Repeated-measures ANOVA main effect of time on JSPE-HPS total, Perspective Takin
 - [Empathy is unrelated to medical students' academic performance](empathy-unrelated-academic-performance-medical-students.md) — related
 - [An 8-hour introductory MI training significantly and substantially increases therapeutic empathy among undergraduate students](8-hour-mi-training-increases-therapeutic-empathy.md) — related
 - [All students improved over time in hypothesis-test alignment, indication specification, and extra-clinical sign identification regardless of group](time-effect-improvement-both-groups.md) — related
+- [Medical students' empathy increases in the first year but declines after the third year of medical school](medical-student-empathy-decline-training.md) — reports the opposite

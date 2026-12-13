@@ -75,3 +75,4 @@ Duval and Tweedie's Trim and Fill method applied to the funnel plot; the article
 - [Theory-of-mind training procedures improve children's ToM skills more than control procedures, with a pooled between-group effect size of Hedges' g = 0.75](tom-training-pooled-between-group-effect-g-075.md) — related
 - [Within training groups, pre-to-post gains in ToM skills show a pooled within-group effect size of Hedges' g = 0.93](tom-training-within-group-effect-g-093.md) — related
 - [Publication bias is unlikely to explain the pooled touchscreen learning effect](touchscreen-meta-analysis-publication-bias-unlikely.md) — related
+- [The pooled treatment effect is robust against publication bias (Fail-Safe N = 2,533; trim-and-fill adjusted CI overlaps observed CI)](publication-bias-robustness-early-disruptive-meta-analysis.md) — related

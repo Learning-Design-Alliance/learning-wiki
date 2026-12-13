@@ -51,3 +51,4 @@ Age moderator subgroup analysis (Children <12, Youth >12<18, Adults >18) across 
 ## Related Claims
 - [Executive dysfunction in ASD is not fractionated: effect sizes are similar across the six EF subdomains](asd-ef-impairment-not-fractionated.md) — related
 - [Year of publication significantly moderates EF impairment in ASD, with the overall effect gradually reducing since ASD's introduction](year-of-publication-reduces-ef-effect.md) — related
+- [Participant age moderates effects, with youths showing smaller quasi-experimental effects than young adults and adults](age-moderates-video-game-effects.md) — related

@@ -79,3 +79,4 @@ Leavers and stayers were compared on baseline primary and additional measures: '
 ## Related Claims
 - [Both interventions were implemented with high fidelity, good program coverage, high attendance, and low attrition](tier2-interventions-high-fidelity-implementation.md) — reports the opposite
 - [Schools assigned to Reading for Knowledge disproportionately exited the study before the second year, ending that curriculum's second-cohort implementation](reading-for-knowledge-school-attrition-second-year.md) — related
+- [Child attrition and late entry were largely unrelated to treatment condition, with late-entering girls disproportionately entering control classrooms](csrp-attrition-late-entry-patterns.md) — related

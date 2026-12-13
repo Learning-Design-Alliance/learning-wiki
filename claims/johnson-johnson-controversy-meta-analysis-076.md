@@ -52,3 +52,4 @@ Background literature reported within this article, attributed exactly as the so
 - [Cooperative concept mapping produces better meaningful learning than individualistic concept mapping](cooperative-concept-mapping-better-than-individual.md) — related
 - [Cooperative learning shows benefits for gifted and high-ability students, though long-term evidence is lacking](cooperative-learning-gifted-students.md) — related
 - [Cooperative learning improves outcomes over competition and individualistic effort only when five basic elements are implemented](cooperative-learning-five-elements-qist.md) — related
+- [Cooperative learning produces higher achievement and productivity than competitive or individualistic learning across subjects and age groups](cooperative-beats-competitive-individualistic-achievement.md) — a broader claim this one bears on

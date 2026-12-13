@@ -72,3 +72,4 @@ Authors' interpretation in the discussion of the biology-domain activation patte
 - [Physicists with a Ph.D. are slightly more accurate judging physics statements than biology statements (d = 0.5)](physicists-more-accurate-physics-than-biology-statements.md) — related
 - [Expertise-related activation differences appear in secondary frontal regions only for specific decision conditions](superior-frontal-activation-expertise-incorrect-decisions.md) — related
 - [Novice students today hold naive beliefs about movement similar to those of pre-modern scientists, including Aristotelian impetus-like intuitions](novice-students-hold-historic-naive-movement-beliefs.md) — related
+- [In the flanker incongruent vs. congruent contrast, the exercise group showed increased activation relative to controls, but interactions did not survive adjustment for pretest activation](exercise-increases-flanker-incongruent-congruent-activation-mixed.md) — related

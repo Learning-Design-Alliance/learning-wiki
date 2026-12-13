@@ -13,7 +13,7 @@ generated:
 # Academic and Critical Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 108 claims (76 show a difference, 23 mixed, 9 no difference) · 82 studies (31 causal, 17 associational, 9 quant-synthesis, 9 review, 7 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 15 of 82 report an effect size · 105 claims rest on one study
+> **Evidence** · 109 claims (76 show a difference, 23 mixed, 10 no difference) · 83 studies (31 causal, 17 associational, 10 quant-synthesis, 9 review, 7 qualitative, 5 design, 4 theoretical), `q1`–`q4` · 15 of 83 report an effect size · 106 claims rest on one study
 
 ## Description
 This page brings together two related factors from the Learner Variability Navigator; its third, Core Academic Literacies (general fluency across the core subjects), is on [prior knowledge](prior-knowledge.md). Disciplinary literacy is the ability to read, write, speak and present in the ways each discipline uses (proofs, lab reports, historical arguments) and, for adults, in real-world domains such as health and finance. Critical literacy is the ability to identify a text's purpose, motives and possible biases, which supports comprehension and critical thinking and prepares learners for civic participation.
@@ -158,6 +158,7 @@ They are assessed through performance tasks rather than a single test: argumenta
 - [AI-GBP produced a strong multivariate effect on the three AI literacy subconstructs, with the largest gain in critical appraisal and only modest gain in technical understanding](../claims/aigbp-subconstruct-mancova-critical-appraisal-largest.md) [+M] — measured as an outcome of the instruction studied
 - [All three information and information literacy mini-competency scores rose from pre-test to post-test after the MOOC, in one group with no comparison group](../claims/all-three-information-literacy-mini-competencies-improved.md) [+M] — measured as an outcome of the instruction studied
 - [Music training shows no significant effect on academic skills (literacy and mathematics)](../claims/music-training-no-academic-skill-effect.md) [-M] — measured as an outcome of the instruction studied
+- [Fast ForWord shows no reliable effect on single word reading, passage comprehension, receptive language or expressive language compared with untreated control groups](../claims/fast-forword-no-effect-untreated-controls.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Functional Health Literacy in Adults (TOFHLA)** (Parker et al., 1995): This test measures the reading comprehension and numeracy skill components of health literacy in adults using real-life health situations.

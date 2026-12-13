@@ -82,3 +82,4 @@ Table IIa comparison for the second cluster of STEM majors (biology, economics, 
 - [Attrition rates by gender appear comparable in most STEM disciplines including physics, but interviews hint women may decide against physics after first-year courses](comparable-gender-attrition-with-interview-hint.md) — related
 - [Gender differences in post-drop destinations: women dropping chemistry more often earn non-STEM degrees while men more often earn engineering or computer science degrees](gendered-post-drop-destinations.md) — related
 - [Women often receive larger physics grade penalties than men, especially in introductory courses](women-larger-physics-grade-penalty.md) — related
+- [Women are less likely than men to identify as engineers, with first-year women below 50% identification](women-less-likely-identify-as-engineers.md) — related

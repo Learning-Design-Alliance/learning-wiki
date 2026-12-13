@@ -60,3 +60,4 @@ Observational analysis of 14,637 paired turns from 203 students using a GPT-4o-m
 - [A slight majority of students prompt genAI to directly generate solutions rather than to scaffold their own problem-solving](students-prompt-genai-direct-solutions.md) — related
 - [LLMs support HCXAI in education through natural-language explanations, interactive dialogues, and explained content generation](llms-provide-natural-language-explanations-dialogues-content.md) — related
 - [Pedagogical prompting increases mathematical problem-solving content and reduces excessive praise in tutor responses](pedagogical-prompting-shifts-tutor-behavior.md) — related
+- [Elaborated help predicts achievement in collaborative groups, while unrequested explanations are usually negatively related to achievement](elaborated-help-achievement-collaborative-groups.md) — related

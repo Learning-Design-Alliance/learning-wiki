@@ -76,3 +76,4 @@ Heterogeneity assessment in the CHE meta-analysis of 60 effect sizes nested in n
 - [All meta-analytic models exhibit null or low true heterogeneity, explained by control type, transfer distance, and statistical artifacts](wm-training-null-true-heterogeneity.md) — reports the opposite
 - [Implicit–criterion correlations are highly heterogeneous, ranging from small negative to medium-sized positive values](icc-high-heterogeneity-prediction-interval.md) — a narrower finding that bears on this claim
 - [Effect estimates for non-cognitive skill interventions are highly heterogeneous, with 95% prediction intervals spanning negative, null and positive effects](noncognitive-effects-heterogeneous-prediction-intervals.md) — a narrower finding that bears on this claim
+- [True experiments with assigned video-game training show a small-to-medium positive effect on information-processing skills (d = 0.48)](true-experiments-training-positive-d048.md) — related

@@ -72,6 +72,7 @@ The strategy combines two evidence-backed mechanisms: observing a modeled perfor
 - [Use short screencasts plus flipped-classroom homework to deliver computational tool instruction without lecture time](screencasts-flipped-homework-computation-strategy.md)
 - [Implement flipped learning via pre-class audiovisual content, in-class practical activities, and post-class digital reinforcement](flipped-learning-three-phase-implementation-strategy.md)
 - [Deliver DST-based video lectures through a flipped classroom sequence of pre-test, self-paced video viewing, and post-test](dst-flipped-pretest-video-posttest-strategy.md)
+- [Use observation-based interventions with expert, familiar models to support sport learning, anticipation, and rehabilitation](observation-based-intervention-sport-strategy.md)
 
 ## Examples
 - Engineering courses using screencasts to demonstrate CAD software techniques, then dedicating lab sessions to instructor-supervised modeling tasks.

@@ -47,3 +47,4 @@ Analysis of 31 sections classified as five Mostly Lecture, 17 Emergence of Group
 ## Related Claims
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](bi-rct-cbl-higher-posttest-scores-satisfaction.md) — related
 - [Time spent on student group work is the strongest positive predictor of learning gains across 31 undergraduate biology sections](student-group-work-time-predicts-learning-gains-biology.md) — related
+- [Professional researchers hold misconceptions about confidence intervals, overestimating replication capture rates and misreading interval overlap](researchers-hold-ci-misconceptions.md) — related

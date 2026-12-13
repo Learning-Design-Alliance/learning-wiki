@@ -65,3 +65,4 @@ Analysis of covariance on children with both baseline and endline scores (1829 i
 - [An 18-month programme of supplementary remedial teaching and learning materials significantly raised composite language and mathematics test scores (0.75 SD) in rural Indian primary schools](stripes-supplementary-teaching-composite-gain.md) — related
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related
 - [No significant gender differences appeared in students' initial perceptions of history teaching effectiveness and transfer](no-gender-differences-initial-perception.md) — related
+- [The intervention improved cardiorespiratory fitness in girls (21.5 m, p = 0.01) and BMI in boys (-0.22 kg/m2, p = 0.01), with significant gender-by-school-type interactions](sex-specific-fitness-bmi-intervention-effects.md) — related

@@ -48,6 +48,7 @@ The authors recommend that future Web-based computer-tailored interventions ensu
 
 - [Providing tailored objective feedback on local supermarket availability and price of healthy foods](tailored-local-supermarket-environmental-feedback.md)
 - [Deliver self-regulation interventions multimodally across home, school and community settings to maximize children's exposure](multimodal-delivery-self-regulation-programs.md)
+- [Use dynamic tailoring with iterative assessment and feedback, and maintain participant contact after intervention completion, when designing computer-tailored interventions](dynamic-tailoring-iterative-assessment-strategy.md)
 
 ## Examples
 -

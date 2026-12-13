@@ -59,3 +59,4 @@ Semi-randomized controlled trial with cross-over design: 54 QT students vs 39 wa
 - [A five-week P4C intervention lowered anxiety symptoms in elementary students compared to a wait-list control group](p4c-decreased-anxiety-elementary-cluster-trial.md) — related
 - [Preschool PATHS was associated with an unexpected increase in teacher-rated hyperactivity/impulsivity relative to control](paths-preschool-hyperactivity-increase.md) — related
 - [The Roundies program reduced teacher-rated SDQ total difficulties in children compared to a control group](roundies-sdq-total-difficulties-reduction.md) — related
+- [Sitting meditation significantly improved social/behavioral problems in 7 of 9 reviewed youth studies, including absenteeism, rule infractions, externalizing and attentional problems](sitting-meditation-youth-social-behavioral-improvements.md) — a broader claim this one bears on

@@ -56,3 +56,5 @@ Protocol statement of the trial's secondary aim and mediation analysis plan (Bar
 - [In the prior PAAC trial, a secondary analysis showed significant improvements in reading, math and spelling for students in physically active lessons but not control students](paac-secondary-analysis-academic-gains.md) — related
 - [Physically active lessons show no effect on health outcomes (BMI and cardiovascular fitness)](active-lessons-no-effect-health-outcomes.md) — related
 - [Aerobic physical activity has a generally positive effect on children's cognition, academic achievement, and psychosocial function](apa-positive-association-children-cognition-psychosocial.md) — related
+- [A+PAAC physically active academic lessons produced no significant improvement in academic achievement over 3 years compared with control](apaac-no-academic-achievement-effect-3-year-trial.md) — related
+- [A+PAAC produced no significant between-group changes in BMI percentile, waist circumference, or cardiovascular fitness over 3 years](apaac-no-secondary-outcome-effects.md) — a narrower finding that bears on this claim

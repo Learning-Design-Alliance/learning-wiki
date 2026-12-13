@@ -66,3 +66,4 @@ Same structured observation dataset across the two fidelity visits. "Class engag
 ## Related Claims
 - [Program activities were delivered as intended 80% of the time, but key messages were omitted in 40% of observed sessions](hl-fidelity-key-messages-suboptimal.md) — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
+- [In studies using independent observation or fidelity assessment, fewer than half of observed providers sustained practices at high skill, intensity, or fidelity](fewer-than-half-providers-high-fidelity-sustainment.md) — a broader claim this one bears on

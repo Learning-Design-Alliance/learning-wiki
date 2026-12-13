@@ -69,3 +69,7 @@ Meta-analysis of laboratory outcomes across the 16 RCTs (8 trials verbal WM, 5 v
 - [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related
 - [In patients with acquired brain injury, WOME training replicates near transfer to untrained WM tasks and related daily-life benefits](wome-brain-injury-patients-near-transfer-daily-life.md) — a narrower finding that bears on this claim
 - [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related
+- [CBAT improved cognitive outcomes (attention and working memory) in the single study that measured them, but effect sizes were not reported](cbat-cognition-single-study-improvements.md) — related
+- [Stroop-task training in elderly improves trained-task performance but shows no transfer](stroop-training-no-transfer-elderly.md) — related
+- [The authors conclude that near-transfer gains from working memory training largely represent a narrow task-specific training effect rather than an increase in working memory as a cognitive function](wm-near-transfer-narrow-task-effect-interpretation.md) — related
+- [Working memory training showed no far transfer to other neuropsychological domains (attention, learning, memory) in children with ADHD](wm-training-no-far-transfer-np-domains-adhd.md) — related

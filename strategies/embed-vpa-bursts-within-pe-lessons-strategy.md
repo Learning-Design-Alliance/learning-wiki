@@ -48,6 +48,7 @@ The article's design recommendation is to add vigorous physical activity inside 
 - [Add physical activity to the school day via PA breaks, extra PA sessions, more intense PE lessons, or PA integrated into academic lessons](add-pa-to-school-day-math.md)
 - [Integrate structured physical activity programs into the daily school curriculum to sustain MVPA](structured-daily-school-physical-activity-programs.md)
 - [Incorporate vigorous intensity activity when possible and schedule muscle- and bone-strengthening activities on at least 3 days of the week](vigorous-and-muscle-bone-strengthening-youth-strategy.md)
+- [For future RCT, reduce non-moving time in PE and increase MVPA, using process evaluation with accelerometry](future-rct-reduce-non-moving-pe-time-strategy.md)
 
 ## Examples
 -

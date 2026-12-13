@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 223 claims (133 show a difference, 47 mixed, 43 no difference) · 139 studies (48 causal, 45 associational, 21 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 41 of 139 report an effect size · 218 claims rest on one study
+> **Evidence** · 225 claims (134 show a difference, 48 mixed, 43 no difference) · 141 studies (49 causal, 45 associational, 22 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 41 of 141 report an effect size · 220 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -261,6 +261,8 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Large positive eﬀects of exergames were observed for inhibitory control without heterogeneity between studies](../claims/exergames-improve-inhibitory-control-subgroup.md) [+M] — measured as an outcome of the instruction studied
 - [Task-switching/ﬂexibility improved with exergames (g = 0.388, 95% CI = 0.002–0.694, p = 0.049, I2 = 51.1%)](../claims/exergames-improve-task-switching-flexibility-subgroup.md) [~M] — measured as an outcome of the instruction studied
 - [Effects on preschool executive function were mixed across measures](../claims/ymp-executive-function-mixed-results.md) [~M] — measured as an outcome of the instruction studied
+- [Exercise effects were selective to executive function, with no effects on Attention, Simultaneous, or Successive processes](../claims/exercise-effects-selective-to-executive-function.md) [+M] — measured as an outcome of the instruction studied
+- [Task-switching training in older adults reduces mixing and switch costs on similar tasks and can produce near and far transfer to Stroop, working memory, and fluid intelligence](../claims/task-switching-training-transfer-elderly.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

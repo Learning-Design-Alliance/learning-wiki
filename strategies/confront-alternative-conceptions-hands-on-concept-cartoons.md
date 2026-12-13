@@ -44,6 +44,7 @@ As effective ways to promote conceptual change, the article recommends "student-
 ## Related Strategies
 
 - [Emphasize concepts, hands-on experiments and emotion-raising stories in science teaching to ease conceptual change](concept-oriented-teaching-hands-on-experiments-suspense-stories.md)
+- [Confront students with their misconceptions as a promising approach for achieving accurate statistical conceptions](confront-students-with-misconceptions.md)
 
 ## Examples
 -

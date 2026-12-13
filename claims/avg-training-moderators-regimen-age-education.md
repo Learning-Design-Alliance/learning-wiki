@@ -47,3 +47,4 @@ Meta-regression analyses across the included studies (Table 3); education had sl
 - [Intervention effect sizes on mathematics are negatively associated with participants' age and intervention duration, while intervention type does not explain heterogeneity](pa-math-effect-modifiers-age-duration.md) — related
 - [Number of rubric sessions interacts negatively with mean age: intervention length matters less for older students](sessions-mean-age-interaction-rubrics.md) — related
 - [Intervention effects on academic achievement are not associated with children's age or intervention length](pa-effect-not-associated-age-length.md) — related
+- [Child age and gender composition moderate treatment response, with larger effects in older and more male samples; minority composition does not moderate](age-gender-moderate-minority-does-not.md) — reports the opposite

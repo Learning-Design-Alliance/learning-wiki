@@ -47,3 +47,4 @@ Student perceived-acceptability results from the post-evaluation survey (seven r
 ## Related Claims
 - [Clerkship students reported the MCC 360 UGME had a positive, moderate-to-major educational impact on their learning, with facilitated sessions seen as critical](mcc-360-ugme-positive-educational-impact.md) — related
 - [Completing the self-assessment was not burdensome, but recruiting raters — especially asking supervisors — was onerous and the most stressful part of MSF](msf-rater-recruitment-burdensome.md) — related
+- [Facilitated feedback enhances acceptance of MSF and goal setting, and non-facilitated studies identified a need for facilitation](facilitated-feedback-enhances-msf-acceptance.md) — related

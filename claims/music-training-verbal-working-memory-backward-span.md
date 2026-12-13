@@ -70,3 +70,4 @@ The review states that the Guo et al. (2018) and Nie et al. (2022) RCTs showed b
 - [The integrated program was associated with improved Digit Span Backward (working memory) performance but not Digit Span Forward performance](breakfast-morning-sport-improves-digit-span-backward-not-forward.md) — related
 - [Music training improves working memory (inverse digit span) while painting improves visuo-spatial reasoning, with no group differences in verbal comprehension or self-esteem](music-training-working-memory-specific-effects.md) — reports the opposite
 - [8 weeks of street-dance training significantly promotes working memory in preschool children on the backward digit span task](street-dance-training-promotes-working-memory.md) — related
+- [A low-GI breakfast improved short-term memory in girls only on the backward digit span task, with a significant treatment × sex interaction](low-gi-breakfast-short-term-memory-girls.md) — related

@@ -49,3 +49,4 @@ Bivariate correlation analysis in the longitudinal sample showed the infant-era 
 - [Early precursors predict adolescent N2 directly, not indirectly through childhood inattention symptoms](direct-not-indirect-paths-early-precursors-n2.md) — related
 - [Total childhood ADHD symptoms predict longer adolescent SSRT, but neither symptom domain shows specificity and early precursors do not predict SSRT](ssrt-predicted-by-total-childhood-adhd-symptoms-only.md) — related
 - [Lower temperamental effortful control at 36 months directly predicts reduced N2 amplitude in adolescence, above and beyond ADHD symptoms](early-effortful-control-predicts-adolescent-n2.md) — related
+- [Early infant movement-attention coupling predicts later attention problems, grounding the action-cognition link in infancy](infant-movement-attention-coupling-predicts-ef.md) — related

@@ -45,6 +45,7 @@ Drawing on the process evaluation finding that all teachers could implement the 
 - [Implement CPS flexibly, adapting to teachers' curricular demands and teaching styles](cps-flexible-teacher-adaptation-strategy.md)
 - [Design guidelines for future comics-based reading interventions: four-way analysis, class-specific materials, single trained teacher, longer programme](comics-future-research-guidelines.md)
 - [Future dissemination of START should secure management buy-in, ensure practitioners and supervisors are available, and consider alternative delivery modes](start-future-dissemination-requirements-strategy.md)
+- [Improve classroom-based physical activity interventions via remote teacher training, activity-monitor feedback, shared delivery, and higher-intensity lessons](apaac-future-design-recommendations.md)
 
 ## Examples
 -

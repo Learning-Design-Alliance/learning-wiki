@@ -53,3 +53,4 @@ The review reports, citing Dunston et al., that VR training platforms with equip
 - [VR-trained radiography students made significantly fewer incorrect X-ray equipment movements than physical-simulation-trained students](vr-simulation-fewer-incorrect-movements.md) — related
 - [Training and evaluation results on a Japanese otoscopy teaching model are comparable with results attained using real patients](otoscopy-model-comparable-real-patients.md) — related
 - [VR-integrated training outperformed full VR training for difficult welding positions in a reviewed comparison](vr-integrated-beats-full-vr-difficult-positions.md) — related
+- [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related

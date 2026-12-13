@@ -53,3 +53,4 @@ Pre/post battery of six action-control tasks in the randomized experiment found 
 - [No far-transfer effects of task-switching training on interference control, response inhibition, working memory, or intelligence](no-far-transfer-executive-functions.md) — related
 - [ONTRAC training improves response inhibition and Stroop interference relative to control, while sustained attention and short-term memory show nonsignificant improvement trends](ontrac-cognitive-gains-inhibition-stroop.md) — related
 - [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — related
+- [Dual-task training benefits elderly at a rate comparable to young adults, with near transfer and one-month retention](dual-task-training-elderly-plasticity.md) — reports the opposite

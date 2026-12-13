@@ -54,3 +54,5 @@ Random-effects meta-analysis of two RCTs (N=357) comparing DPBL with traditional
 - [VR slightly improves postintervention knowledge of health professionals compared with traditional learning (SMD=0.44)](vr-improves-knowledge-versus-traditional-learning.md) — related
 - [VR produces a large improvement in postintervention cognitive skills compared with traditional learning (SMD=1.12)](vr-large-skill-gains-versus-traditional-learning.md) — related
 - [Compared with traditional training, offline digital education may have little effect or no difference on satisfaction scores in nurses and mental health therapists (SMD –0.07, low certainty evidence)](offline-education-little-effect-satisfaction.md) — related
+- [Offline digital education produces postintervention knowledge scores similar to traditional learning in medical students (pooled SMD 0.11, low-quality evidence)](offline-digital-education-knowledge-equivalent-traditional.md) — related
+- [Offline digital education may improve medical students' postintervention skills more than traditional learning (pooled SMD 1.05, low-quality evidence)](offline-digital-education-skills-improvement.md) — related

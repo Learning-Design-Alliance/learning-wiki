@@ -53,3 +53,4 @@ Meta-analysis of 3 RCTs of CD-ROM education in nurses versus no intervention, po
 - [VR modestly improves postintervention knowledge compared with other digital education (SMD=0.43), with high heterogeneity](vr-knowledge-versus-other-digital-education.md) — related
 - [More interactive VR interventions improve knowledge and skills more than less interactive VR](vr-interactivity-improves-knowledge-and-skills.md) — related
 - [VR improves postintervention skills compared with other digital education, favoring the VR group (SMD=0.5)](vr-skills-versus-other-digital-education.md) — related
+- [Offline digital education may improve medical students' postintervention skills more than traditional learning (pooled SMD 1.05, low-quality evidence)](offline-digital-education-skills-improvement.md) — related

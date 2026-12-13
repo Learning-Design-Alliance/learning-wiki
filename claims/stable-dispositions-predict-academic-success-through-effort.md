@@ -71,3 +71,4 @@ The review reports this synthesis of educational research on Stable Dispositions
 - [The dispositional indicators with the largest score differences between positive- and negative-disposition groups were connections, attitude, self-concept, and effort/persistence](disposition-indicator-differences-connections-attitude-self-concept-effort.md) — related
 - [Self-efficacy does not reliably predict engagement in effortful tasks](self-efficacy-does-not-predict-effortful-engagement.md) — related
 - [Weight analysis identifies academic self-efficacy, conscientiousness, cognitive ability, SES, gender, and performance-avoidance as leading determinants of high school achievement](weight-analysis-leading-determinants.md) — related
+- [Conscientiousness is a significant predictor of academic success in medical school across prospective longitudinal studies.](conscientiousness-predicts-medical-school-academic-success.md) — a narrower finding that bears on this claim

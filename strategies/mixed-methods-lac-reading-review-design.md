@@ -41,6 +41,7 @@ The review's core method: a mixed-methods systematic review that pools quantitat
 - [Computational search methods plus grey literature retrieval to identify early grade reading evidence and minimize publication bias](computational-search-and-grey-literature-strategy.md)
 - [Follow guidelines distinguishing joint display development for analysis (process) versus reporting (product) purposes](guidelines-analysis-versus-reporting-joint-displays.md)
 - [Use qualitative interview data from teachers and students to account for quantitative results and derive productive AR implementation strategies](qualitative-interviews-guide-ar-implementation.md)
+- [Searching and quality-assessment strategies for qualitative synthesis: purposive sampling, grey literature, and sensitivity analyses](qualitative-synthesis-searching-quality-strategy.md)
 
 ## Examples
 -

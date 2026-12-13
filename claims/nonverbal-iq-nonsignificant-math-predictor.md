@@ -59,3 +59,4 @@ Model refinement regressions (M2–M5, N = 98) adding IQ variables to the five s
 - [Verbal STM/WM and several executive and sensorimotor measures show no robust relation with math in children with normal reading skill](no-relation-verbal-memory-executive-math.md) — related
 - [Visuo-spatial working memory and inhibition jointly predict mathematics performance in 9–10-year-old children](visuospatial-wm-inhibition-predict-maths.md) — related
 - [General reasoning ability predicted students' baseline algebraic reasoning level](general-reasoning-predicts-baseline-algebraic-reasoning.md) — related
+- [Exploratory Talk training improves reasoning skills, including non-verbal reasoning, and raises individual achievement](exploratory-talk-improves-reasoning-achievement.md) — related

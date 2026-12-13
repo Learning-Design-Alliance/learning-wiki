@@ -200,3 +200,4 @@ The standard remedy in the cooperative learning literature is **individual accou
 - [In 25 of 28 studies, children in cooperative learning with group rewards fared significantly better than individuals](tudge-slavin-group-rewards-25-of-28.md) — related
 - [Collaborative gains from active methodologies rely on structured roles, clear goals, shared rubrics, and teacher guidance](collaborative-gains-rely-on-structure-and-teacher-guidance.md) — related
 - [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — related
+- [Cooperative learning benefits are maximized when group goals and individual accountability are embedded in the method](group-goals-individual-accountability-maximize-cooperative-learning.md) — related

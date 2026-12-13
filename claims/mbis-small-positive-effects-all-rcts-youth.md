@@ -106,3 +106,6 @@ Random effects meta-analysis of 33 RCTs including 3,666 children and adolescents
 - [MBIs had positive effects on cognitive self-regulation in almost all reviewed studies of young children](mbi-positive-cognitive-regulation.md) — a narrower finding that bears on this claim
 - [MBIs increase teachers' trait mindfulness and self-compassion, with consistent medium–large effects on the observing and non-reactivity facets](mbis-increase-teacher-mindfulness-self-compassion.md) — related
 - [Whole school interventions yield small but statistically significant post-intervention improvements in social and emotional adjustment, behavioural adjustment, and internalising symptoms](whole-school-small-significant-sel-effects.md) — related
+- [Participant age moderates effects, with youths showing smaller quasi-experimental effects than young adults and adults](age-moderates-video-game-effects.md) — related
+- [Meditation effects on youth depression were inconsistent: 1 of 3 studies showed significant reductions while 2 null studies had low baseline depression scores](sitting-meditation-youth-depression-mixed.md) — a narrower finding that bears on this claim
+- [Youth meditation effect sizes are slightly smaller than those reported in adult samples, with both typically yielding small-to-medium effects](youth-meditation-effects-smaller-than-adults.md) — related

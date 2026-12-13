@@ -55,3 +55,4 @@ Cluster-randomized trial of the Chicago School Readiness Project with Head Start
 - [End-of-preschool evaluations of CSRP reported reduced behavioral problems (ds = 0.53–0.89) and boosted EF, reading, language, and math skills (ds = 0.20–0.63)](csrp-end-of-preschool-initial-impacts.md) — related
 - [Educator attitudes at baseline significantly predicted children's end-of-year self-regulation and change in self-regulation in control-group (routine practice) classrooms](educator-attitudes-predict-child-self-regulation-control.md) — related
 - [Professional development improved the observed classroom writing environment and overall classroom quality in Head Start classrooms](pd-improved-head-start-writing-environment-ellco.md) — related
+- [CSRP intervention significantly improved Head Start classrooms' positive emotional climate, with an effect size of d = 0.89](csrp-improved-positive-climate-head-start.md) — a narrower finding that bears on this claim

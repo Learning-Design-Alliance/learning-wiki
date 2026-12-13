@@ -56,3 +56,4 @@ Analysis of written student feedback collected at a Finnish university during th
 - [The final LDA model for the combined corpus achieved a coherence score of 0.577, selected from 15 averaged models using the elbow method and qualitative inspection.](lda-model-coherence-0-577-selection.md) — related
 - LDA reproduced human-coded themes in a validation test on roughly 9000 Huffington Post headlines — related
 - [LDA quantified ACGME milestone content and sentiment in attending free-text evaluations of residents (Zhang et al.), but cluster assignments were not validated against attending impression](lda-quantifies-acgme-milestones-sentiment-evaluations.md) — related
+- [Generating analytical themes from descriptive themes yielded six analytical themes and ten intervention recommendations](analytical-themes-six-themes-ten-recommendations.md) — related

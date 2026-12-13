@@ -31,7 +31,7 @@ sources:
 # Phonics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 37 claims (22 for, 9 mixed, 6 against) · 51 studies (14 causal, 14 quant-synthesis, 11 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 15 of 51 report an effect size · 25 claims rest on one study
+> **Evidence** · 38 claims (23 for, 9 mixed, 6 against) · 52 studies (14 causal, 14 quant-synthesis, 12 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 15 of 52 report an effect size · 26 claims rest on one study
 
 ## Conditional relationship
 
@@ -144,6 +144,7 @@ Now in the model: [Automatization of the phonological component through pronunci
 - [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](../claims/lss-training-large-fluency-gains-dyslexia.md) [+W] — attached 2026-12-02 from Fraga González G et al. (2015), which proposed "Teach letter-speech sound correspondences explicitly before providing massive practice to automatize the mappings".
 - [Phonological-based instruction shows moderate median effects on non-word reading in primary-school EFL students, with all six comparisons significant](../claims/nonword-reading-moderate-effects-efl.md) [+W] — attached 2026-12-02 from Huo S et al. (2017), which proposed "Include phonological-based instruction in the primary EFL English curriculum to build decoding skills, while recognizing unproven transfer to real word recognition and comprehension"; tests this page's relationship.
 - [A supplementary iPad phonics program with picture-embedded cues produced greater growth in word reading and decoding than an active control in bilingual kindergarteners](../claims/see-word-reading-rct-literacy-gains.md) [+W] — attached 2026-12-10 from Beth A. O'Brien et al. (2022), which proposed "Three-level phonics lesson structure: letter-sound, word building, and storybook levels with fading picture cues"; tests this page's relationship.
+- [Dyslexia arises principally from a weakness in phonological skills and can be ameliorated by systematic phonic teaching combined with phonological awareness training](../claims/dyslexia-phonological-deficit-phonic-intervention.md) [+W] — attached 2026-12-13 from Snowling Margaret J (2012), which proposed "Match reading intervention to the disorder: phonics plus phonological awareness for dyslexia, oral language work for reading comprehension impairment"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

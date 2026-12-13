@@ -56,3 +56,4 @@ Pooled domain-level meta-analyses across the 20 included studies; the article al
 - [Working-memory-only training shows no positive evidence of efficacy in healthy older adults](wm-only-training-ineffective-older-adults.md) — related
 - [Classic cognitive training tasks improved reaction time, processing speed, working memory, executive function, memory, visual spatial ability, and attention in older adults](classic-cognitive-training-improves-multiple-domains.md) — related
 - [AVG training produces a moderate overall cognitive benefit in healthy adults (d = 0.58)](avg-training-moderate-overall-cognition-healthy-adults.md) — related
+- [Information-processing domain moderates video-game effects, with auditory and visual processing showing larger effects than other domains](domain-moderates-video-game-effects.md) — related

@@ -89,3 +89,4 @@ Results for the five image-based questions (3 electrocardiograms, 2 CT scans), K
 - [Answer consistency among the four flagship OC-LLMs was only moderate (Fleiss' κ = 0.334), indicating differing strengths and weaknesses across models](flagship-models-moderate-answer-consistency-kappa-0334.md) — related
 - [Most models had higher accuracy on simple questions (medical knowledge, lower-order, positive) than on complex ones, with Llama showing the reverse pattern](simple-vs-complex-question-accuracy-pattern.md) — related
 - [Concept-improvement revisions raised VP dialogue accuracy to 81.1% (typed) and 85.2% (spoken)](vp-dialogue-accuracy-increase-after-revision.md) — related
+- [ChatGPT group's advantage on the orthopedics test holds for A1, A2, and A3/4 questions but not for case analysis questions](chatgpt-gains-by-question-type-mixed.md) — related

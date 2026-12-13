@@ -53,3 +53,4 @@ Review of measurement properties found "Thirty-seven unique measures reported so
 - Scoping review identified 88 unique measures of health professionals’ health literacy competencies across 128 included studies — a broader claim this one bears on
 - [MUSCAT scores correlate moderately with the Interprofessional Collaboration Competency Scale (r = 0.565 total)](muscat-convergent-validity-icc-cmc.md) — related
 - [Validity evidence for patient-outcome measures is rarely reported](validity-evidence-rarely-reported-patient-outcomes.md) — related
+- [Measurement error, criterion validity and responsiveness were almost never assessed in studies of physician-patient communication measures](measurement-error-criterion-validity-responsiveness-untested.md) — related

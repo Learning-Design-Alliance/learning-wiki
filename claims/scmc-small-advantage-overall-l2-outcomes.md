@@ -62,3 +62,4 @@ Meta-analysis (k = 14) of comparative SCMC–FTF studies. The review reports "a 
 - [Feedback channel is a non-significant moderator of feedback effects](feedback-channel-non-significant-moderator.md) — related
 - [CMC integration yields an overall small-to-medium positive effect (d = .554) on L2 learning outcomes compared with face-to-face communication](cmc-small-to-medium-positive-effect-l2.md) — related
 - [A majority of CMC studies (79%) produced effect sizes favoring CMC, while 21% favored face-to-face or non-computer-mediated communication](cmc-79-percent-positive-21-negative.md) — related
+- [Communication channel does not moderate tailored intervention effects: print, computer, and automated phone delivery do not differ significantly](communication-channel-no-difference-tailored-effects.md) — related

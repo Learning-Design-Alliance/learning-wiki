@@ -50,3 +50,4 @@ Group comparison in Results §3.3 of the SHoT2022 survey using HSCL-25, SSS-8, T
 - [Foster care alumni students more often carry informal care responsibilities and have parents with lower educational attainment than their peers](foster-alumni-care-responsibilities-parental-education.md) — related
 - [Foster care alumni students carry a substantially higher economic burden than their student peers, with more work income, more financial worries and less parental financial support](foster-alumni-economic-burden.md) — related
 - [Foster care alumni students report receiving or needing special academic assistance about twice as often as their general student peers](foster-alumni-unmet-special-assistance.md) — related
+- [Medical students in the low clinical-competence group showed poorer self-esteem and sociability, greater loneliness and less satisfactory parental relationships than the other groups.](low-competence-students-lower-sociability-self-esteem.md) — related

@@ -73,3 +73,4 @@ The review attributes this to Cooper, Tindall-Ford, Chandler, and Sweller (2001)
 - [Instructional procedures effective for novices become less effective, and may reverse, as expertise increases (expertise reversal effect)](expertise-reversal-element-status-change.md) — a broader claim this one bears on
 - [Novices in the isolated-interacting elements condition rated mental load lower across both phases (Experiment 1)](exp1-reduced-mental-load-novices.md) — related
 - [Learning elements first in isolation and then as interacting elements can facilitate learning of very high element interactivity material](isolated-interacting-elements-effect.md) — related
+- [Expertise changes the neural profile of motor imagery, with skilled performers showing reduced cM1 involvement and more abstract representations](expertise-shifts-imagery-neural-profile.md) — related

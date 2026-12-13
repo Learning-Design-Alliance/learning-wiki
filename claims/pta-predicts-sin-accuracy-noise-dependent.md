@@ -48,3 +48,4 @@ Post hoc GLMM adding a PTA-by-noise-level interaction to the SIN comprehension m
 - [Noise level moderates training-related SIN comprehension gains, with attenuated improvements under high- and low-noise conditions relative to no-noise trials](noise-moderates-sin-training-gains.md) — related
 - [Higher pure-tone average (greater hearing loss) is associated with higher self-perceived listening effort and lower self-perceived hearing qualities in daily life](pta-predicts-subjective-hearing.md) — related
 - [Demographic and audiologic factors (age, duration of hearing loss, age at onset, residual hearing) were not significantly correlated with speech recognition in CI users](demographic-factors-not-correlated-ci-speech-recognition.md) — related
+- [Published evidence for CBAT efficacy in adults with hearing loss is of very-low to moderate quality and is not robust enough to guide intervention](cbat-evidence-quality-not-robust.md) — related

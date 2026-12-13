@@ -47,3 +47,4 @@ Meta-analysis of long-term intervention studies in which participants were train
 ## Related Claims
 - [Habitual action video game players show a positive average cognitive advantage of about half a standard deviation (g = 0.55) in cross-sectional studies](avgp-cross-sectional-g-055.md) — related
 - [Not all video games equally impact cognition: action video games differ from other commercial genres in their cognitive effects](not-all-games-equally-impact-cognition.md) — possibly the same claim (merge candidate)
+- [Action video game experience enhances a range of perceptual, attentional, and visuomotor skills, with causation established by training studies with active control groups](action-video-game-general-learning.md) — related
