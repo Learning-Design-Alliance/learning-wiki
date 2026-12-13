@@ -68,3 +68,4 @@ PLS-SEM structural model with the three psychological needs, measured after the 
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
 - [The SRL narrative intervention did not produce group differences in perceived autonomy or perceived relatedness](srl-intervention-no-autonomy-relatedness-gains.md) — related
 - [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
+- [Satisfaction of the need for competence does not incrementally predict work engagement beyond autonomy and relatedness](competence-no-incremental-engagement.md) — related

@@ -51,3 +51,4 @@ Moderated meta-regression (Metafor package in R) testing continent as moderator 
 - [Geographical region significantly moderates AI literacy intervention effects, with Europe and East Asia outperforming North America](geographic-region-moderates-ai-literacy-effects.md) — related
 - [Mixed reality interventions significantly enhance grade-level STEM and STEAM learning, with an overall effect size of 1.06](mr-overall-effect-size-1-06-grade-level-stem-steam.md) — related
 - [MR effectiveness is notably moderated only in STEM subjects, while STEAM subjects did not show a moderating effect](stem-moderates-mr-effectiveness-steam-does-not.md) — related
+- [The self-confidence effect was significantly higher in Europe (d = .68) than in the countries of the other continents](self-confidence-effect-significantly-higher-in-europe-than-other-continents.md) — related

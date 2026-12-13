@@ -74,3 +74,4 @@ Meta-regression of meta-analytic correlations on the proportion of males in each
 - [Participant age negatively moderates the achievement-to-motivation effect (smaller effects in older samples) but does not moderate the motivation-to-achievement effect](age-moderates-achievement-motivation.md) — related
 - [Cultural individualism moderates need-support effects in opposite directions for autonomy and relatedness support](individualism-moderates-autonomy-relatedness-support.md) — related
 - [IQ, motivational starting position and intervention type significantly predict intrinsic motivation, while gender and age do not](iq-starting-motivation-intervention-type-predict-motivation.md) — related
+- [The meta-analysis does not show a moderating effect of gender on the studied motivational, emotional, and social factors](gender-does-not-moderate-academic-achievement-factors.md) — related

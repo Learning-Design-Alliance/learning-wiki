@@ -51,3 +51,4 @@ Synthesis of two experimental fluency studies holding reading time constant; Mat
 - [Peer-assisted instruction and small-group instruction by adults have statistically significant, robust short-term effects (ES about 0.35–0.45) for K-6 struggling students](peer-assisted-and-small-group-instruction-most-effective.md) — related
 - [Interventions produced large, significant effects on prosody in the three studies that measured it](fluency-interventions-prosody-large-effects.md) — related
 - [Listening-while-reading interventions showed mixed effects on oral reading fluency, and neither study measured comprehension](listening-while-reading-mixed-orf-effects.md) — related
+- [Large effect on maze task slope for students receiving fluency strategy cue](large-effect-maze-task-slope-fluency-strategy-cue.md) — a narrower finding that bears on this claim

@@ -53,3 +53,4 @@ Between-group independent-samples t-tests on the Sport Motivation Scale in the q
 - [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
 - [After 20 lessons, high school students taught table tennis through the Sport Education Model performed significantly better than traditionally taught peers on all four skill indicators](sem-table-tennis-posttest-skill-advantage.md) — related
 - [Within the Sport Education Model group, skills, sport motivation, and social adaptation all improved significantly from pretest to posttest](sem-within-group-gains-all-outcomes.md) — related
+- [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — related

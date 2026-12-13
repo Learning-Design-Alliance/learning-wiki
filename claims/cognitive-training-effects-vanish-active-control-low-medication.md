@@ -49,3 +49,4 @@ Sensitivity analyses of the 16-RCT meta-analysis (8 trials with active controls;
 - [Cognitive training shows significant effects on ADHD symptoms only when rated by raters most proximal to the treatment setting, with effects substantially reduced for probably blinded raters](cognitive-training-adhd-proximal-vs-blinded-raters.md) — related
 - [Working memory training on its own has no effect on ADHD symptoms, even by most proximal raters](wm-training-alone-no-adhd-symptom-effect.md) — related
 - [Training targeting multiple neuropsychological domains shows a large effect on ADHD symptoms rated by most proximal assessors, uncorroborated by blinded measures](multi-process-training-large-proximal-effect.md) — related
+- [Behavioral interventions show a significant most-proximal effect on ADHD symptoms (SMD 0.35) but no probably blinded effect (SMD 0.02)](behavioral-interventions-adhd-symptoms-proximal-not-blinded.md) — related

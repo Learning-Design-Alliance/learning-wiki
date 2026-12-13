@@ -54,3 +54,4 @@ Repeated measures ANOVA of P3 peak amplitude in 212 adolescents: the group main 
 - [Maltreated adolescents show a reversed N2 pattern during go/no go: more pronounced N2 on go trials than no go trials, unlike nonmaltreated adolescents](reversed-n2-pattern-maltreated-adolescents.md) — related
 - [Maltreated and nonmaltreated adolescents show similar reaction times on go trials of the go/no go task](no-reaction-time-difference-go-trials-groups.md) — related
 - [ERP amplitude shows larger negativity for incongruent and No-Go trials at frontal midline sites](erp-amplitude-incongruent-nogo-frontal-negativity.md) — related
+- [P3 amplitude was not modulated by either fitness or a single bout of aerobic exercise in children](p3-not-modulated-fitness-single-bout-stroth-2009.md) — related

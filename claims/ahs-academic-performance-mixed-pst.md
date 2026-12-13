@@ -66,3 +66,4 @@ Narrative synthesis of the countervailing finding: Schulz and Voermanek's log-da
 ## Related Claims
 - [AHS is frequently associated with self-regulation and self-efficacy, but these associations are not consistent across studies](ahs-self-regulation-self-efficacy-inconsistent.md) — a broader claim this one bears on
 - [Help abuse is negatively associated with learning in both the Philippines and United States datasets](help-abuse-negative-philippines-us.md) — related
+- [Personalized adaptive learning improved academic performance in 41 of 69 included studies (59%), while 28 studies (41%) reported no impact on academic performance](adaptive-learning-improved-academic-performance-41-of-69-studies.md) — related

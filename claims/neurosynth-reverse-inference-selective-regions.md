@@ -85,3 +85,4 @@ Automated meta-analysis of pain studies showed maximal activation regions in ins
 ## Related Claims
 - [A meta-analysis of 47 neuroimaging studies identified a domain-general network for confidence ratings, with domain-specific regions for decision-making and memory tasks](metacognition-domain-general-neural-network.md) — related
 - [Physics problem solving engages a fronto-temporo-parietal network including PFC, PPC, RSC, and V5/MT+ relative to control questions](physics-problem-solving-fronto-temporo-parietal-activation.md) — related
+- [Combination tasks recruited a bilateral and predominantly left network involving lateral PFC including its rostrolateral part.](combination-tasks-recruit-rostrolateral-pfc.md) — related

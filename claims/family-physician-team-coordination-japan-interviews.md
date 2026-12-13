@@ -52,3 +52,4 @@ Narrative review attributing this to a qualitative interview study (cited as Mit
 - [Ten themes of competencies characteristic of urban general practitioners were extracted from interviews with 10 Japanese general practitioners](ten-urban-gp-competency-themes.md) — related
 - [Urban general practitioners face fragmented care in which patient information is dispersed and responsibility for care is unclear](urban-fragmented-care-context.md) — related
 - [Nurse practitioner involvement in heart failure clinics using telemedicine is reported to reduce hospitalization rates and improve access to care](np-telemedicine-heart-failure-reduced-hospitalizations.md) — related
+- [IPE helped primary health care practitioners resolve complex issues with clients and utilize other resources](ipe-helped-practitioners-resolve-complex-issues-utilize-resources.md) — related

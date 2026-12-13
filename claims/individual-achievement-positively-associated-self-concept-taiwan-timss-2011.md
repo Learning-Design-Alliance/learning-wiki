@@ -51,3 +51,4 @@ Secondary analysis of TIMSS 2011 Taiwan data using hierarchical linear modeling;
 - [The negative school-mean-achievement effect on self-concept is stronger for eighth grade than for fourth grade students in Taiwan](bflpe-stronger-eighth-than-fourth-grade-taiwan.md) — related
 - [The negative school-mean-achievement effect on self-concept is stronger for mathematics than for science in Taiwan](bflpe-stronger-mathematics-than-science-taiwan.md) — related
 - [School mean achievement is negatively correlated with student self-concept of learning mathematics and science in Taiwan (BFLPE)](school-mean-achievement-negative-self-concept-bflpe-taiwan.md) — related
+- [No significant difference in the self-confidence effect between school levels (fourth grade d = .57; eighth grade d = .61); equivalence was not tested](no-significant-school-level-difference-self-confidence-effect-timss.md) — related

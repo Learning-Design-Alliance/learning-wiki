@@ -56,3 +56,7 @@ Subgroup analysis in Table 2 of between-group studies of behavioral parent train
 - [By parent report, 62% of intervention children versus 21% of controls responded or improved on ADHD symptom criteria](pfs-responder-analysis-parent-report-clinical-response.md) — related
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — related
 - A 12-week teacher training programme significantly reduced ADHD symptoms in students compared to a control group — related
+- [Behavioral interventions decrease conduct problems in children with ADHD, with blinded evidence of effect (SMD 0.31)](behavioral-interventions-decrease-conduct-problems-adhd-blinded.md) — related
+- [Behavioral interventions decrease negative parenting in ADHD, with a probably blinded effect (SMD 0.43) that became nonsignificant in no-/low-medication trials](behavioral-interventions-decrease-negative-parenting-adhd.md) — related
+- [Behavioral interventions for children with ADHD improve positive parenting, with effects persisting under probably blinded assessment (SMD 0.63)](behavioral-interventions-improve-positive-parenting-adhd-blinded.md) — related
+- [Behavioral interventions improve social skills (SMD 0.47) and academic achievement (SMD 0.28) by most proximal measures, often via specialized packages, pending blinded confirmation](behavioral-interventions-social-skills-academic-proximal.md) — related

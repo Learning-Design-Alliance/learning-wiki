@@ -51,3 +51,4 @@ Moderator analysis across elementary, middle, higher and undergraduate levels re
 - [The effect of cooperative learning on mathematics achievement differs significantly by implemented technique, with multiple intelligence-assisted and STAD techniques largest](cooperative-technique-moderator-significant-stad-mi.md) — related
 - [Effectiveness of educational materials does not differ significantly across educational levels (primary, secondary, university)](material-effect-no-difference-education-level.md) — related
 - [The effect of games on mathematics achievement differs significantly by educational level, with maximum effect at higher school and minimum at middle school](game-math-effect-varies-by-educational-level.md) — related
+- [The effect of the flipped learning approach on academic achievement does not differ significantly according to educational level](flipped-learning-effect-not-significant-by-educational-level.md) — related

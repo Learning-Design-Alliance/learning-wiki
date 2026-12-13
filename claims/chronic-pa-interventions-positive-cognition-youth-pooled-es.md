@@ -54,3 +54,4 @@ Random-effects meta-analysis of 28 effect sizes from 21 chronic PA intervention 
 - [Intervention effects on academic achievement are not associated with children's age or intervention length](pa-effect-not-associated-age-length.md) — related
 - [Physical activity interventions significantly improve mathematics-related skills in children (pooled ES 0.21)](pa-interventions-improve-mathematics-skills.md) — related
 - [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — related
+- [Chronic physical activity conferred a small, statistically significant improvement in working memory performance in healthy participants](chronic-pa-small-significant-wmp-meta-analysis.md) — a narrower finding that bears on this claim

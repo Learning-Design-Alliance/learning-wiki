@@ -70,3 +70,4 @@ In the same regression analysis, adjusted learning-disability odds were "elevate
 - [Children born at 32-34 6/7 weeks gestation have significantly lower test scores than term children in reading, mathematics, and science at multiple grades kindergarten through fifth grade](moderately-preterm-lower-academic-scores-multiple-grades.md) — related
 - [Children born 32-36 6/7 weeks gestation have significantly higher rates and adjusted odds of individualized education plans than term children](preterm-higher-iep-odds.md) — related
 - [Children from unstructured families show higher rates of reading failure and clinically diagnosed school difficulties](unstructured-family-reading-failure-school-difficulties.md) — related
+- [Individuals with math disability are just over two times more likely to have a reading disability than individuals without math disability](math-disability-just-over-two-times-greater-odds-of-reading-disability.md) — related

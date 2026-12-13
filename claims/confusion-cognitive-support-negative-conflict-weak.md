@@ -47,3 +47,4 @@ Random-effects RVE estimates from the initial review; Table 2 reports the confus
 ## Related Claims
 - [TBLE characteristics relate to emotions as CVT predicts: cognitive support and perceived quality with higher enjoyment and lower anxiety, aesthetic design with more curiosity, and peer/instructor esteem with less anxiety](tble-characteristics-enjoyment-anxiety-curiosity-relations.md) — related
 - [Mean weighted emotion-correlate effects in TBLEs range from small to large and are most pronounced for control-value appraisals, prior knowledge, and perceived TBLE quality, with post-2014 studies showing similar patterns](tble-emotion-effects-magnitude-synthesis.md) — a broader claim this one bears on
+- [Only cognitive conflict and demonstrations were significantly related to student achievement among instruction characteristics](cognitive-conflict-demonstrations-significant-moderators.md) — related

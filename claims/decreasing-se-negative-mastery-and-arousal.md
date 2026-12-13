@@ -53,3 +53,4 @@ Latent growth models of the four sources of self-efficacy were compared across t
 - Psychological variables show a wide range of effects on academic achievement, with self-efficacy showing a huge positive effect (ES = 1.173) and negative low-arousal emotions showing a medium negative effect (ES = -.799) — related
 - [Changes in mastery experiences and social persuasions were positively associated with changes in math self-efficacy in the SE group but not in the skill group](mastery-persuasion-changes-track-se-changes-se-group.md) — related
 - [Source experiences increased during the intervention, and social-persuasion experiences strengthened in the SE group while decreasing in the skill group](source-experiences-increased-social-persuasions-diverged.md) — related
+- [The most often targeted sources of self-efficacy were mastery, vicarious, and social persuasion experiences in combination](most-often-targeted-sources-self-efficacy-combination.md) — related

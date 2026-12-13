@@ -46,3 +46,4 @@ Qualitative thematic analysis of open-ended questions Q12 (what students liked a
 
 ## Related Claims
 - [Open-ended responses and classroom observations showed students valued real-time feedback and competition, with previously passive students becoming involved](missionmotion-student-perceptions-observations.md) — a broader claim this one bears on
+- [Personalized learning experiences lead to increased student engagement, motivation, and deeper understanding of the material](personalized-learning-experiences-lead-to-increased-engagement-motivation-and-understanding.md) — related

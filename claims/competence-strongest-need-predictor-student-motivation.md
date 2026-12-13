@@ -98,3 +98,5 @@ Relative weight analysis of need satisfaction predicting intrinsic motivation fr
 - [Competence- and relatedness-supportive behaviors explain incremental variance in basic need satisfaction beyond autonomy support](competence-relatedness-support-incremental-over-autonomy.md) — related
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
 - [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
+- [Each of the three basic psychological needs demonstrates incremental predictive validity for psychological growth, internalization, and well-being](basic-needs-incremental-predictive-validity-sdt-work.md) — related
+- [Satisfaction of the need for competence does not incrementally predict work engagement beyond autonomy and relatedness](competence-no-incremental-engagement.md) — related

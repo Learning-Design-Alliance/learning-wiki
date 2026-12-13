@@ -49,3 +49,4 @@ Random-effects meta-analysis of 14 engagement effect sizes (11 from China, 3 fro
 - [Blended learning leads to significantly higher student performance than non-blended learning overall (d = 0.50), with significant effects in China and Vietnam but not the USA](blended-learning-improves-performance-except-usa.md) — related
 - [Blended learning produces significantly more positive student attitudes than non-blended learning overall (d = 0.59) and in all six countries meta-analyzed](blended-learning-more-positive-attitudes.md) — related
 - [Blended instruction most strongly improves learning motivation (SMD = 0.936), with effects across six performance dimensions not significantly different](blended-instruction-dimension-effects-motivation-strongest.md) — related
+- [Study's country of origin significantly moderated the time limits effect, with a higher mean effect size for non-USA than USA studies](time-limits-country-moderator.md) — related

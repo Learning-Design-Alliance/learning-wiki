@@ -65,3 +65,4 @@ Publication-bias checks of the same 24-study corpus using funnel plots and trim-
 
 ## Related Claims
 - [Reduced efficacy shows the largest negative correlation with academic achievement (rc+ = −.39)](reduced-efficacy-largest-negative-achievement.md) — related
+- [Interventions show a significant positive overall effect on teacher self-efficacy](interventions-significant-positive-overall-effect-teacher-self-efficacy.md) — related

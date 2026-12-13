@@ -50,3 +50,4 @@ Random-effects meta-analysis of 16 RCTs including 759 children with ADHD, compar
 - [Training targeting multiple neuropsychological domains shows a large effect on ADHD symptoms rated by most proximal assessors, uncorroborated by blinded measures](multi-process-training-large-proximal-effect.md) — related
 - [Working memory training on its own has no effect on ADHD symptoms, even by most proximal raters](wm-training-alone-no-adhd-symptom-effect.md) — related
 - [Cognitive training shows no significant effects on standardized measures of reading or arithmetic in children with ADHD](cognitive-training-no-academic-gains.md) — related
+- [Behavioral interventions decrease conduct problems in children with ADHD, with blinded evidence of effect (SMD 0.31)](behavioral-interventions-decrease-conduct-problems-adhd-blinded.md) — related

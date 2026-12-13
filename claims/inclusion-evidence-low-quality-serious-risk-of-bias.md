@@ -72,3 +72,4 @@ Risk of bias assessment using ROBINS-I across the 15 studies in the synthesis; t
 - All twelve included studies carried at least moderate risk of bias, with none rated low on at least six criteria — related
 - Methodological quality of included studies is generally low, with only one RCT rated high quality — related
 - Risk of bias was a concern across the review's randomised studies, largely because investigators acted as unblinded performance raters — related
+- [The meta-analysis synthesized results from 79 empirical studies comparing instruction using serious games with more conventional instruction on science learning achievement](science-learning-serious-games-meta-synthesis.md) — related

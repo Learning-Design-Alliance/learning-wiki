@@ -51,3 +51,4 @@ In the same cluster-randomized pre-post study (SEM-based MooN vs TM-DI active co
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
 - [The SEM-based intervention produced no significant improvements over direct instruction in cognitive reappraisal or normative adjustment](sem-no-gains-cognitive-reappraisal-normative-adjustment.md) — related
 - [The SEM-based intervention produced no significant differences in the kind, stalker, and leader peer-nomination indicators of social acceptance](sem-no-gains-kind-stalker-leader-acceptance.md) — related
+- [Five studies analyzing SEM versus DI reported a weighted effect size of d = 0.591](sem-vs-di-pooled-effect-size.md) — related

@@ -47,3 +47,4 @@ Before-after measurement with all staff nurses completing the 36-item Job Satisf
 ## Related Claims
 - [Nurses' work effectiveness increased significantly after the PAR interventions in the surgical department.](par-increased-nurse-work-effectiveness.md) — related
 - [Patient satisfaction with nursing care increased significantly after the PAR interventions, though different patients completed the before and after questionnaires.](par-increased-patient-satisfaction.md) — related
+- [IPE increases job satisfaction among emergency department nurses and physicians](ipe-increases-job-satisfaction-emergency-department-nurses-physicians.md) — related

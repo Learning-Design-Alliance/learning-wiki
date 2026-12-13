@@ -69,3 +69,4 @@ Meta-regression of country covariates (Table 4): Indonesia coefficient 0.69 (p =
 - [RME is more effective in Indonesia, Malaysia, Turkey, and Thailand than in Greece and the United States](rme-effect-varies-by-country.md) — related
 - [Type of intelligence moderates the intelligence–performance relationship, explaining 35% of variance, with general and implicit intelligence significant](intelligence-type-moderator-35-percent.md) — related
 - [Between-school differences and covariate-explained variance vary widely across countries and educational outcomes](design-parameters-vary-widely-across-countries-outcomes.md) — related
+- [Geographical area moderates the studied factors, explaining 76% of social factors, 52% of motivational factors, and 17% of emotional factors](geographical-area-moderates-social-factors-76-percent-variance.md) — related

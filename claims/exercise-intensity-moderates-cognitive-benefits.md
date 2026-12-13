@@ -95,3 +95,4 @@ Narrative review describing a treadmill-walking study in individuals with Down s
 - [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](executive-function-most-consistent-pa-domain.md) — related
 - [Evidence is insufficient to determine optimal PA dose parameters (volume, duration, frequency, intensity) for cognitive improvements](insufficient-evidence-optimal-pa-dose.md) — related
 - [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](active-break-moderators-intensity-deliverer.md) — related
+- [Chronic and acute participation in physical activity is beneficially related to brain health and cognition](physical-activity-beneficial-brain-health-cognition-children.md) — related

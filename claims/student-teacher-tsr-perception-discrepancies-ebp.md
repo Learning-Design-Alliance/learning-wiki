@@ -65,3 +65,4 @@ Synthesis of two studies (Van Loan and Garwood, 2018; Vervoort et al., 2015) com
 - [Relationship-enhancing interventions appear to be effective for students with EBPs](relationship-enhancing-interventions-effective-ebp.md) — related
 - [Teachers rate their dyadic TSRs with students with EBPs as significantly poorer than with TD students, with larger effect sizes than in student ratings](teachers-rate-ebp-tsr-poorer-larger-effects.md) — related
 - [Teacher Treatment improves teachers' perceived teacher-student relationships but shows minimal effect on students' perceived relationships](teacher-treatment-improves-teacher-perceived-tsr-not-student.md) — related
+- [Negative indicators of affective teacher-student relationships are positively correlated with students' externalizing behavior problems](negative-affective-tsrs-positive-correlation-ebps.md) — related

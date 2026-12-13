@@ -57,3 +57,4 @@ Independent-samples T tests on the three creative-thinking subskills in the same
 - [Blended learning improves the flexibility skill of verbal creative thinking](blended-learning-improves-flexibility-skill.md) — related
 - [A 13-week creativity course produced significant pre-post CEDA gains in fluidity, flexibility and usefulness but not originality among engineering students](ind8108-ceda-significant-gains-fluidity-flexibility-usefulness-not-originality.md) — related
 - [Experimental-group students scored higher on creative thinking skill posttest than control-group students (mean 67.84 vs 58.8)](treffinger-rme-higher-creative-thinking-posttest.md) — related
+- [Explicit instructions raise originality scores, with no significant effects on fluency or flexibility](explicit-instructions-originality-only.md) — related

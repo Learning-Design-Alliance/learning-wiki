@@ -68,3 +68,4 @@ USA subgroup of the same performance meta-analysis (8 effect sizes), random-effe
 - [Blended learning yields significantly higher learning achievement than non-blended learning overall (d = 0.30) and in each of eight countries meta-analyzed](blended-learning-higher-achievement-all-countries.md) — related
 - [Blended learning does not significantly improve student engagement in China, the USA, or overall](blended-learning-no-engagement-benefit-china-usa.md) — related
 - [Blended learning produces significantly more positive student attitudes than non-blended learning overall (d = 0.59) and in all six countries meta-analyzed](blended-learning-more-positive-attitudes.md) — related
+- [Study's country of origin significantly moderated the time limits effect, with a higher mean effect size for non-USA than USA studies](time-limits-country-moderator.md) — related

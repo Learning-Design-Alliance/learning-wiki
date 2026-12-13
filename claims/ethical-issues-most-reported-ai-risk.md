@@ -112,3 +112,4 @@ Content analysis of risks/limitations across the 18 included studies, coded into
 - [Students identified education, transparency, standards, verification, copyright, source credibility, and data privacy as key ethical concerns, and saw AI as a tool rather than a total alternative](students-ethical-concerns-ai-publishing.md) — related
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [Privacy concerns, algorithmic biases, and the digital divide challenge the integration of AI in education](privacy-concerns-algorithmic-biases-and-the-digital-divide-challenge-ai-in-education.md) — related

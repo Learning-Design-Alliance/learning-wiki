@@ -49,3 +49,4 @@ Location × subject-area interaction in the moderated meta-regression: the artic
 - [Mixed reality interventions significantly enhance grade-level STEM and STEAM learning, with an overall effect size of 1.06](mr-overall-effect-size-1-06-grade-level-stem-steam.md) — related
 - [MR effectiveness is notably moderated only in STEM subjects, while STEAM subjects did not show a moderating effect](stem-moderates-mr-effectiveness-steam-does-not.md) — related
 - [Discipline significantly moderates the effects of educational robotics on STEM learning, with larger effects in technology and cross-disciplinary contexts than in science and mathematics](discipline-moderates-robotics-stem-effects.md) — related
+- [The self-confidence effect was significantly higher in Europe (d = .68) than in the countries of the other continents](self-confidence-effect-significantly-higher-in-europe-than-other-continents.md) — related

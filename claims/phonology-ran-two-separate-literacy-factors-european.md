@@ -56,3 +56,4 @@ Principal component analysis (Varimax rotation) of the four predictor measures i
 - [Wagner and Torgesen's (1987) tripartite phonological processing model transfers to German and its transparent orthography](phonological-processing-model-transfers-german.md) — related
 - Factor analysis identifies three components of ICT consideration: help/importance, tools for an end, and negative valuation — related
 - [Factor analysis of GLBCC implementation identified four factors from ten retained variables](glbcc-four-implementation-factors.md) — related
+- [Growth within the intervention period correlated with phonological awareness (r = .31), RAN (r = .34), word reading (r = .35), oral language (r = .19), and spelling/orthography (r = .38)](blc-correlations-with-growth-within-intervention.md) — related

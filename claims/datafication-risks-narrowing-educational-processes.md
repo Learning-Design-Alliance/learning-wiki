@@ -58,3 +58,4 @@ Authors' interpretive statement in the framing section on challenges of digitali
 - [Significant barriers to AI implementation include algorithmic bias, lack of transparency, data privacy concerns, unregulated use, and system limitations](ai-implementation-barriers-medical-education.md) — related
 - [Integrated curricula make physical activity teaching difficult to quantify, though some integrated schools can provide detailed breakdowns](integrated-curricula-pa-teaching-hard-to-quantify.md) — a narrower finding that bears on this claim
 - [The article identifies data protection as the foremost unresolved challenge of a worldwide achievement blockchain](data-protection-foremost-unresolved-challenge.md) — a narrower finding that bears on this claim
+- [Privacy concerns, algorithmic biases, and the digital divide challenge the integration of AI in education](privacy-concerns-algorithmic-biases-and-the-digital-divide-challenge-ai-in-education.md) — related

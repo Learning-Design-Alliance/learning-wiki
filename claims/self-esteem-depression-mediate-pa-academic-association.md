@@ -68,3 +68,4 @@ Review report of one included study: physical activity was "directly and positiv
 - [The depression–attainment association may be partly mediated by peer victimization, school connectedness, social competence, and social support](social-school-factors-mediate-depression-attainment.md) — related
 - [Self-esteem significantly mediates the association between psychological distress and grade repetition among Black adolescents](self-esteem-mediates-distress-grade-repetition.md) — related
 - [Aerobic physical activity has a generally positive effect on children's cognition, academic achievement, and psychosocial function](apa-positive-association-children-cognition-psychosocial.md) — related
+- [Physical activity in young people is likely to have positive psychosocial outcomes, with effects strongest for self-esteem and possibly enhanced cognitive functioning](physical-activity-positive-psychosocial-outcomes-strongest-self-esteem.md) — related

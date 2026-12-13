@@ -55,3 +55,4 @@ The re-analysis in STATA reported "I2 value of 100.0%", indicating "a large amou
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — related
 - [Individual FCI learning gains were highly heterogeneous across students, for both intervention-related and non-intervention items](heterogeneous-individual-fci-gains-comics-intervention.md) — related
 - True effects in the choice-making re-analysis are highly heterogeneous across cases — related
+- [Substantial heterogeneity between studies in the effects of interventions on teacher self-efficacy](substantial-heterogeneity-teacher-self-efficacy-interventions.md) — related

@@ -47,3 +47,4 @@ Quasi-experimental COMPARISON study of 379 children across 12 matched Head Start
 ## Related Claims
 - [Motor competence shows a significant but weak cross-sectional correlation with total physical activity (r = 0.24) and moderate-to-vigorous physical activity (r = 0.23) in preschool children](mc-pa-weak-cross-sectional-correlation-preschoolers.md) — related
 - [Neither sex nor age group moderates the motor competence–physical activity relationships in preschoolers, and adjustment for SES and BMI does not change the effects](no-sex-age-moderation-mc-pa-preschool.md) — related
+- [Curriculum-based physical education improves overall motor competence in children and adolescents](curriculum-based-pe-improves-overall-motor-competence.md) — related

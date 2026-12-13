@@ -64,3 +64,5 @@ Subgroup analysis of four RCTs (n=135) of standalone serious games within the kn
 - [Effects of serious gaming on skills compared with traditional learning are inconsistent across studies](serious-gaming-skills-inconsistent-traditional.md) — related
 - [Greater question spacing in a gamified spaced-education game (four questions every 4 days) yields higher posttest scores than two questions every 2 days](spaced-education-question-spacing-improves-knowledge.md) — related
 - [Research quality on gamification in health professions education is low, with few well-controlled studies](gamification-research-quality-low-mersqi.md) — related
+- [Five moderator variables produced significant effects on the relationship between playing serious games and learning outcomes, and three showed consistent variations that could lead to significance](moderators-serious-games-science-learning.md) — related
+- [The meta-analysis synthesized results from 79 empirical studies comparing instruction using serious games with more conventional instruction on science learning achievement](science-learning-serious-games-meta-synthesis.md) — related

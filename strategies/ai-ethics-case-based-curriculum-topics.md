@@ -52,6 +52,7 @@ Perspectives synthesized by the review recommend ethics education on topics summ
 - [Deploy agentic AI in education with transparency about agentic decisions, human oversight and institutional responsibility](responsible-deployment-transparency-human-oversight-agentic-ai.md)
 - [Six APA-informed ethical considerations for integrating AI into systemic practice](apa-informed-ethical-considerations-ai-integration.md)
 - [Deploy AI as an auxiliary tool supplemented by structured measures including transparent auditing of algorithmic bias and data-processing privacy protocols](ai-auxiliary-tool-structured-safeguards-strategy.md)
+- [Develop ethical guidelines addressing data privacy, algorithmic biases, and responsible AI use in education](develop-ethical-guidelines-for-responsible-ai-use-in-education.md)
 
 ## Examples
 -

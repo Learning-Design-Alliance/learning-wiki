@@ -94,3 +94,4 @@ Same prospective cohort, baseline sleepiness predicting follow-up school perform
 - [No significant association was found between sleep quality and academic achievement (GPA)](no-association-sleep-quality-gpa.md) — related
 - [Snoring and daytime sleepiness subscales show no significant association with academic performance or brain volumes](snoring-sleepiness-subscale-null-academic-brain.md) — reports the opposite
 - [Later school start times were associated with lower daytime sleepiness in students](later-start-lower-daytime-sleepiness.md) — related
+- [Screentime is associated with poor sleep outcomes in children and young people, including delay in sleep onset, reduced total sleep time and daytime tiredness](screentime-associated-with-poor-sleep-outcomes-in-cyp.md) — related

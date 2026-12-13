@@ -55,3 +55,4 @@ Narrative review of BFLPE evidence including the multinational PISA 2000 study o
 - [Prior longitudinal and cross-cultural studies support the BFLPE's temporal development and generalizability](bflpe-longitudinal-cross-cultural-prior-evidence.md) — a narrower finding that bears on this claim
 - [School-average achievement negatively affects academic self-concept (the BFLPE) in all 26 countries studied](bflpe-negative-school-average-achievement-26-countries.md) — a narrower finding that bears on this claim
 - [Comparison target, sample size, and publication year do not significantly moderate the BFLPE](bflpe-null-moderators-target-samplesize-year.md) — a narrower finding that bears on this claim
+- [The self-confidence effect was significantly higher in horizontal-individualistic cultures (d=.64) than in vertical-collectivist cultures (d=,56)](self-confidence-effect-higher-horizontal-individualistic-than-vertical-collectivist-cultures.md) — related

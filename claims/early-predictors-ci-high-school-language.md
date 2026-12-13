@@ -52,3 +52,4 @@ Hierarchical multiple linear regression (Table 4) predicting CI-HS language PC s
 - [Phonological processing skills account for 38.3% of variance in adolescent literacy after controlling for child, family, and implant characteristics](phonological-processing-predicts-ci-literacy-variance.md) — related
 - [Years of primary schooling and months of language lessons explain 70% of variance in adults' total literacy scores; age and years of residence do not predict](schooling-and-lessons-predict-adult-literacy-score.md) — related
 - [Shorter duration of deafness, higher performance IQ, and lack of sign enhancement predict higher literacy in adolescents with cochlear implants](duration-of-deafness-piq-sign-enhancement-predict-literacy.md) — related
+- [Baseline learner characteristics accounted for 2.6% to 6% of the variance in gain across multiple studies](blc-variance-in-gain-accounted.md) — related

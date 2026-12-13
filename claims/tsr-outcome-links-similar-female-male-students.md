@@ -51,3 +51,4 @@ Moderator analysis of student gender in the second-order meta-analyses; the auth
 - [Gender, degree type, and personality show differential associations with course outcome dimensions](demographic-differences-course-dimensions.md) — reports the opposite
 - [Exam question format (percentage of constructed-response questions) does not differentially affect male and female students of equal prior academic ability in introductory biology](exam-format-no-gender-differential-intro-biology.md) — related
 - [Female physics students reported feeling marginalized due to differential gender dynamics in instructor and TA interactions](differential-gender-dynamics-marginalization.md) — reports the opposite
+- [Gender moderates the link between positive affective teacher-student relationships and students' externalizing behavior problems](gender-moderates-positive-tsr-ebp-link.md) — reports the opposite

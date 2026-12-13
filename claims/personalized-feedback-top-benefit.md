@@ -51,3 +51,4 @@ Synthesis of pedagogical benefits across the 58 included studies (Section 5.3.1,
 - [Instant access to information and 24/7 availability are the most recognised benefits of LLMs for learning](instant-access-24-7-top-llm-benefits.md) — related
 - [Programming support is the most common instructional objective for AI agents in programming education, reported in 94.83% of reviewed studies](programming-support-dominant-ai-objective.md) — related
 - [Individual teaching and video tutorials are valued for personalised pacing in older adults' digital learning](individual-teaching-video-tutorials-personalised-pacing.md) — related
+- [Personalized adaptive learning increased student engagement in 25 of 69 studies (36%), while 44 studies (64%) did not report engagement as an outcome](adaptive-learning-increased-engagement-25-of-69-studies.md) — related

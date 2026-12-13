@@ -76,3 +76,4 @@ Tukey post hoc comparisons on the same quasi-experimental data showed the lectur
 - [Skill-specific CCT gains differ by method: Jigsaw raised explanation and flexibility, Group Investigation raised evaluation, synthesis and creativity, while lecture lowered creativity](skill-specific-cct-gains-jigsaw-group-investigation.md) — a narrower finding that bears on this claim
 - [In the Engineering course, CL and lecture-based control groups showed the slightest differences in mean scores, with no significant differences in any of the three outcomes](cl-engineering-no-significant-differences-ethiopia.md) — reports the opposite
 - [The experimental group improved significantly from pre- to post-test while the control group did not](cm-cct-within-group-gain-control-null.md) — related
+- [Studies comparing cooperative learning (CL) with direct instruction (DI) obtained a weighted effect size of d = 0.949](cl-vs-di-pooled-effect-size.md) — related

@@ -68,3 +68,4 @@ Independent t-test on progress scores for the support component, whose within-gr
 - [Video-based fidelity checks indicated both teachers implemented TGfU and TGfU-SE with all fit means above 0.80](tgfu-se-model-fidelity-checks.md) — related
 - [TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation](tgfu-se-responsibility-mixed-components.md) — related
 - [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
+- [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — a broader claim this one bears on

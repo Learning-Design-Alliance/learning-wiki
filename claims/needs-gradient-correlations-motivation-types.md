@@ -65,3 +65,4 @@ Random-effects meta-analytic correlations (corrected for reliability, robust var
 - [Autonomy was very highly correlated with the proportion of correct physics descriptions, r = .61](autonomy-correct-physics-descriptions-correlation.md) — related
 - [Cultural individualism moderates need-support effects in opposite directions for autonomy and relatedness support](individualism-moderates-autonomy-relatedness-support.md) — a narrower finding that bears on this claim
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
+- [Need satisfaction accounts for essentially negligible variance in external and introjected motivation](needs-negligible-external-introjected-motivation.md) — related

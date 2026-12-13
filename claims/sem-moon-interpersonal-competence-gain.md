@@ -51,3 +51,4 @@ Quasi-experimental pre-post study with an active control: 170 preadolescents (M 
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
 - [The SEM-based intervention produced no significant improvements over direct instruction in cognitive reappraisal or normative adjustment](sem-no-gains-cognitive-reappraisal-normative-adjustment.md) — related
 - [Post-test self-demand perfectionist efforts differed significantly between SEM-based MooN and TM-DI groups (d = 0.39), though the authors state Hypothesis 3 was not confirmed](sem-moon-self-demand-perfectionist-efforts-difference.md) — related
+- [Five studies analyzing SEM versus DI reported a weighted effect size of d = 0.591](sem-vs-di-pooled-effect-size.md) — a broader claim this one bears on

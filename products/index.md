@@ -2,7 +2,7 @@
 
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
-**6662 entries** · 0 stable · 6662 in review · 0 drafts
+**6665 entries** · 0 stable · 6665 in review · 0 drafts
 
 ---
 
@@ -673,6 +673,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Breakout analytics engine computing real-time aggregate group interaction statistics](breakout-analytics-engine-computing-real-time-aggregate-group-interaction-statistics.md) - A server-side analytics engine developed by Dana Calacci et al.
 * [Breakout modular visualization platform](breakout-modular-visualization-platform.md) - A JavaScript and D3.js platform developed by Dana Calacci and colleagues for researchers to build modular, real-time visualizations from analytics-engine data and display them alongside online group video communication.
 * [Breastfeeding: Essential Support Skills DVD (Mandarin version)](breastfeeding-essential-support-skills-dvd-mandarin-version.md) - A short UK-developed breastfeeding-support training DVD with Mandarin voice-over, covering positioning and attachment, satisfying feeds, hand expression, and baby-led feeding for maternity-service healthcare professionals.
+* [Breathe Easy EDA (BEEDA) MATLAB toolbox](breathe-easy-eda-beeda-matlab-toolbox.md) - A MATLAB toolbox developed by Posada-Quintero and Chon for visualizing, decomposing, and detecting respiration-aware skin-conductance responses in electrodermal-activity data.
 * [BRICKxAR/T](brickxart.md) - BRICKxAR/T is an AR-enabled iPad application developed by the authors for learning spatial transformations and matrix algebra through interactive LEGO-based and virtual model manipulation.
 * [Bridges Educator Site](bridges-educator-site.md) - The Bridges Educator Site is a web-based platform operated by The Math Learning Center that provides digital Bridges curriculum materials, interactive displays, and optional digital manipulatives for teachers and students.
 * [Bridges in Mathematics](bridges-in-mathematics.md) - Bridges in Mathematics is a comprehensive preK–5 mathematics curriculum developed by The Math Learning Center that combines direct instruction, investigation, exploration, discourse, visual models, and hands-on activities.
@@ -2530,6 +2531,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [HUFOES (HUman Factors in intraoperative Ophthalmic Emergencies Scoring System)](hufoes-human-factors-in-intraoperative-ophthalmic-emergencies-scoring-system.md) - A scoring system developed by Wood Thomas Charles et al.
 * [HUMAn (Human is an Uncomplicated Model of Anatomy)](human-human-is-an-uncomplicated-model-of-anatomy.md) - A simplified real-time mathematical physiology model developed by Laurent et al.
 * [Human anatomy web-based learning system (Nanjing Medical University)](human-anatomy-web-based-learning-system-nanjing-medical-university.md) - A Nanjing Medical University web-based anatomy learning system providing specimen descriptions, anatomy concepts, knowledge extensions, 3D multiplanar views, self-tests, and examinations for medical students.
+* [Human Motor Area Template (HMAT)](human-motor-area-template-hmat.md) - A stereotaxic ROI template constructed by Mayka et al.
 * [Human Patient Simulator (HPS™) full-body mannequin system](human-patient-simulator-hpstm-full-body-mannequin-system.md) - A computerized full-body mannequin system with physiological and pharmacological response software, monitoring equipment, gases, and operator-mediated voice interaction for healthcare simulation training.
 * [Human-verified annotated dataset, annotation rubric, and code released for fine-tuning LLM-generated response detectors](human-verified-annotated-dataset-annotation-rubric-and-code-released-for-fine-tuning-llm-g.md) - A released dataset of 1,635 short open responses labeled by human researchers as LLM-generated, human-authored, or uncertain, accompanied by an annotation rubric and code for fine-tuning and evaluating response detectors.
 * [Hunter disease eClinic](hunter-disease-eclinic.md) - A free Adobe Flash-based interactive virtual-clinic training program developed by the Lysosomal Storage Research Group for learning the diagnosis and management of Hunter disease (MPS II).
@@ -5355,6 +5357,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Spanish-translated MIA:STEP self-assessment questionnaire](spanish-translated-miastep-self-assessment-questionnaire.md) - A Spanish-language self-report questionnaire adapted from SAMHSA's Motivational Interviewing Assessment: Supervisory Tools for Enhancing Proficiency (MIA:STEP) to measure prison professionals' perceived adherence to and competency in motivational interviewing.
 * [SPARC](sparc.md) - SPARC is a gamified K-12 STEM learning platform developed by Chengzhang Zhu and colleagues that combines narrative gameplay, problem-solving activities, team features, and an LLM-based AI peer agent.
 * [SPARK](spark.md) - SPARK is a family–school–community early-literacy partnership programme that combines in-school tutoring, afterschool enrichment, and family engagement for early-grade students.
+* [SparsEDA](sparseda.md) - SparsEDA is a publicly available sparse deconvolution algorithm for tonic/phasic electrodermal-activity decomposition, developed by Posada-Quintero and Chon for EDA researchers, signal-processing engineers, and wearable-device developers.
 * [Spatial Spy](spatial-spy.md) - Spatial Spy is a browser-based gamified virtual-environment battery developed by Malanchini et al.
 * [Spatial-based population geography textbook](spatial-based-population-geography-textbook.md) - A university population-geography textbook developed by Suwito et al.
 * [Speak & Improve](speak-improve.md) - Speak & Improve is a free browser-based application developed by the University of Cambridge with Cambridge University Press & Assessment and ELiT that provides communicative English-speaking practice and automated CEFR-like proficiency and confidence feedback.

@@ -51,3 +51,4 @@ A recurrent theme in the interview analysis: participants described cross-depart
 - [Clinical instructors perceive SBE as developing multidisciplinary teamwork and communication skills currently missing in Malawian nursing and midwifery education](sbe-multidisciplinary-teamwork-skills.md) — related
 - [Interprofessional CPR training with MAES is perceived by nursing and medical students to enhance teamwork and nontechnical skill development](maes-ipe-enhances-teamwork-perceptions.md) — related
 - [Recruiting surgeons was the main political challenge in establishing multidisciplinary team training](surgeon-recruitment-political-barrier.md) — related
+- [IPE increases job satisfaction among emergency department nurses and physicians](ipe-increases-job-satisfaction-emergency-department-nurses-physicians.md) — related

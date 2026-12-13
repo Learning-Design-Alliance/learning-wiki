@@ -64,3 +64,4 @@ Exploratory Bayesian regularized meta-analysis (BRMA with horseshoe priors, thre
 - [Research quality, publication year, sample size, and experiment duration do not predict peer learning effect sizes](continuous-variables-do-not-predict-peer-learning-effect.md) — related
 - [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — related
 - [Accommodation effects are moderated by accommodation type but not by grade level, test domain, or assessment source](accommodation-effects-moderated-by-type-not-grade-domain.md) — related
+- [Assessment instrument format is a major source of variability between study outcomes](assessment-format-moderator-variability.md) — related

@@ -65,3 +65,4 @@ Same correlation analysis among skill-group children, which found no relation: '
 - [Source experiences increased during the intervention, and social-persuasion experiences strengthened in the SE group while decreasing in the skill group](source-experiences-increased-social-persuasions-diverged.md) — related
 - [Increasing math self-efficacy co-occurs with increasing verbal persuasion, vicarious experiences, and mastery experiences and decreasing negative arousal](increasing-se-social-sources-support.md) — a broader claim this one bears on
 - [Declining math self-efficacy is characterized by decreasing mastery experiences and increasing negative emotional and physiological arousal](decreasing-se-negative-mastery-and-arousal.md) — related
+- [The most often targeted sources of self-efficacy were mastery, vicarious, and social persuasion experiences in combination](most-often-targeted-sources-self-efficacy-combination.md) — related

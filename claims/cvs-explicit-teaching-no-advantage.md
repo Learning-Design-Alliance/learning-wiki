@@ -51,3 +51,4 @@ The review quotes the Schwichow et al. (2016) meta-analysis of CVS instruction, 
 - [Explicit strategy instruction, unlike implicit strategy instruction, is associated with a gain in student performance](explicit-strategy-instruction-associated-with-performance-gain.md) — reports the opposite
 - [The thesis reports, citing Klahr and Nigam (2004), that discovered and explicitly taught science knowledge did not differ in quality](klahr-nigam-discovery-knowledge-quality-no-difference-cited.md) — related
 - [General principle (GP) instruction produced no statistically significant advantage over control-of-variables (CV) instruction on middle schoolers' multivariate-relation posttests](gps-vs-cvs-instruction-null-effect.md) — a narrower finding that bears on this claim
+- [Ross's 1988 meta-analysis found a mean effect size of d = 0.73 for CVS interventions](ross-1988-meta-analysis-d-073.md) — related

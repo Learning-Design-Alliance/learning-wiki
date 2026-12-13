@@ -49,4 +49,5 @@ Risk-of-bias assessment of the 12 included RCTs (Fig. 2) using Cochrane guidelin
 - [The evidence base for GAI-based teaching in medical education is of low quality with substantial heterogeneity and reporting gaps](gai-teaching-evidence-low-quality-heterogeneous.md) — related
 - [Evidence for AI-powered PBL/CBL is limited: small study count, some concerns risk of bias, and no long-term effectiveness data](ai-pbl-cbl-evidence-limitations.md) — related
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) — related
+- [Allocation concealment was a non-significant moderator of physical-activity effects on working memory performance](allocation-concealment-non-significant-moderator-wmp.md) — related
 

@@ -80,3 +80,5 @@ Meta-analysis reported in the self-determination theory section "confirmed that 
 - [No intervention effect on perceived autonomy or relatedness; both groups increased perceived autonomy over time](no-intervention-effect-autonomy-relatedness.md) — related
 - [Under formative assessment, autonomy was the strongest motivational predictor of EFL achievement (β = 0.19)](autonomy-strongest-achievement-predictor-under-fa.md) — related
 - [Motivation predicted EFL achievement under formative assessment but not under conventional instruction](motivation-predicts-achievement-only-under-fa.md) — related
+- [Each of the three basic psychological needs demonstrates incremental predictive validity for psychological growth, internalization, and well-being](basic-needs-incremental-predictive-validity-sdt-work.md) — related
+- [Satisfaction of the need for competence does not incrementally predict work engagement beyond autonomy and relatedness](competence-no-incremental-engagement.md) — related

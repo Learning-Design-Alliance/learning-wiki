@@ -50,3 +50,5 @@ The review reports contradictory findings: "One study reported that using ChatGP
 ## Related Claims
 - [LLM-supported socio-scientific inquiry lowered cognitive load but produced lower-quality reasoning and argumentation than conventional search](llm-inquiry-lower-load-lower-reasoning.md) — related
 - [LLM use as an educational resource showed mixed effects on student learning outcomes compared with conventional methods](llm-educational-resource-mixed-learning-effects.md) — possibly the same claim (merge candidate)
+- [ChatGPT serves as a writing assistant in academic and scientific writing, highlighted by more than 70% of reviewed statements](chatgpt-writing-assistant-highlighted-by-70-percent-of-statements.md) — related
+- [ChatGPT-produced writing differs significantly from human content, with limited responses](chatgpt-writing-limited-compared-to-human-content.md) — related

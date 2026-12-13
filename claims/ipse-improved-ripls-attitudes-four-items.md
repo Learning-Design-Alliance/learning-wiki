@@ -48,3 +48,4 @@ Randomized controlled trial: 55 nursing students assigned to IPSE (n = 28) or tr
 ## Related Claims
 - [Nursing students in the IPSE group scored significantly higher on an operating room nursing knowledge questionnaire than students in the traditional course group](ipse-higher-or-nursing-knowledge-scores.md) — related
 - [Qualitative analysis of open-ended responses identified four themes in nursing students' perceptions of the IPSE experience: communication, role awareness, a better way of learning, and future IPSE](ipse-open-ended-four-themes.md) — related
+- [Students' attitudes toward interprofessional teamwork improved from pre- to post-intervention after an interprofessional problem-based learning module](ipe-problem-based-module-improved-student-attitudes-toward-teamwork.md) — related

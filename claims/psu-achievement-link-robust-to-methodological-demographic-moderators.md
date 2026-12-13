@@ -71,3 +71,4 @@ Univariate meta-regressions (Table 2) tested sex, region, PSU assessment, achiev
 - [Gender does not moderate the link between implicit theories of intelligence and academic achievement](gender-does-not-moderate-iti-achievement.md) — related
 - [Educational level and world region moderated some of the relations between goal structures and achievement goals](educational-level-world-region-moderators.md) — related
 - [Country-level moderators (PISA, HDI, Education Index) do not significantly moderate the self-efficacy and SES effects on achievement](no-country-moderators-selfefficacy-ses.md) — related
+- [Assessment instrument format is a major source of variability between study outcomes](assessment-format-moderator-variability.md) — related

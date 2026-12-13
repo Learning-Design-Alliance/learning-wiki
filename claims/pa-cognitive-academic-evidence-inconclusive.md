@@ -53,3 +53,4 @@ The review's overall conclusion, based on consistency of findings across the 11 
 - [Effects of school-based physical activity on academic performance are not uniform and appear higher for mathematics skills](pa-academic-effects-nonuniform-math-favored.md) — related
 - [Physical activity interventions show beneficial effects on academic outcomes in pediatric populations](physical-activity-interventions-benefit-academic-outcomes.md) — reports the opposite
 - [Physical activity interventions show statistically significant beneficial effects on 10 of 21 (48%) analysed cognitive performance constructs and 15 of 25 (60%) academic performance analyses in high-quality studies](pa-intervention-mixed-benefits-cognitive-academic.md) — reports the opposite
+- [Chronic and acute participation in physical activity is beneficially related to brain health and cognition](physical-activity-beneficial-brain-health-cognition-children.md) — related

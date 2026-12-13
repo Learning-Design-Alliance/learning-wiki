@@ -74,3 +74,4 @@ Multilevel modeling of posttest RTs on the hearts and flowers incongruent condit
 - [The RLPL games did not improve executive function skills in preprimary classrooms in Kenya relative to a wait-list control condition](rlpl-no-ef-gains-kenya-preprimary.md) — related
 - [The group-play MVPA intervention produced faster decreases in reaction time on EF tasks than usual activity](group-play-mvpa-improves-ef-reaction-time.md) — related
 - [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related
+- [A single bout of aerobic exercise improved response accuracy and increased P3 amplitude relative to seated rest in preadolescent children](acute-exercise-p3-accuracy-flanker-hillman-2009b.md) — related

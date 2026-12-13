@@ -147506,5 +147506,37 @@
  "active-learning\tteam-based learning (TBL)\ttraditional instructor-led learning": {
   "label": "Team-based learning vs traditional teaching",
   "treatment_is_a": true
+ },
+ "active-learning\tflipped learning approach\ttraditional learning approach": {
+  "label": "flipped learning vs traditional learning",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tTARGET strategy\ttraditional direct instruction": {
+  "label": "autonomy-supportive/motivational-climate instruction vs traditional direct instruction",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tpersonalized adaptive learning\tnot stated": {
+  "label": "personalized adaptive learning vs unspecified alternative",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tsupportive-climate contexts in traditional sport-content lessons\ttraditional direct-instruction or skill-based approach": {
+  "label": "supportive instructional climate vs traditional direct/skill-based instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit explanations of the control-of-variables strategy\tlearning with lower levels of support": {
+  "label": "explicit instruction vs less explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit instructions\tstandard instructions": {
+  "label": "explicit instruction vs less explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit instructions, timed\tstandard instructions, timed": {
+  "label": "explicit instruction vs less explicit instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicit instructions, untimed\tstandard instructions, untimed": {
+  "label": "explicit instruction vs less explicit instruction",
+  "treatment_is_a": true
  }
 }

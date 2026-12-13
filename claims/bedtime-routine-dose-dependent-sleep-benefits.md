@@ -54,3 +54,4 @@ Cross-sectional analysis of the Mindell et al. cross-cultural dataset reported i
 - [91.1% of students reported longer sleep onset latency during the pandemic, characterizing a discontinuous sleep cycle](delayed-sleep-onset-91-percent-pandemic.md) — related
 - [Children of lower socioeconomic status tend to have longer screen time, later bedtimes, more daytime sleepiness, and lower cram school attendance](lower-ses-children-unhealthy-lifestyle-patterns.md) — related
 - [Intervention adherence, sleep quality improvement, and stress reduction were identified as factors associated with outcomes](adherence-sleep-stress-associated-with-outcomes.md) — related
+- [Screentime is associated with poor sleep outcomes in children and young people, including delay in sleep onset, reduced total sleep time and daytime tiredness](screentime-associated-with-poor-sleep-outcomes-in-cyp.md) — related

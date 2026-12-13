@@ -98,3 +98,4 @@ Station-level results show significant advantages for the AI-assisted group on m
 - [Flipped classroom instruction backed by digital storytelling lectures significantly improved K-12 physics post-test achievement compared with pre-test performance](dst-flipped-classroom-improved-physics-achievement.md) — related
 - [Online video-assisted teaching produced higher OSCE scores than traditional class for learning fractional curettage in fourth-year medical students](osce-higher-online-video-fractional-curettage.md) — related
 - [Self-perceived thoracic examination competence improved across all components after the flipped classroom and simulation internship](thoracic-examination-self-perceived-gains-fc-simulation.md) — related
+- [First-year students taught physical examination skills by second-year students showed statistically superior performance on a complete history and physical](first-year-students-statistically-superior-wasson.md) — related

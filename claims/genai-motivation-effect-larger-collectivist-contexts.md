@@ -56,3 +56,4 @@ Exploratory subgroup analysis of cultural context (collectivist k = 49; individu
 - [GenAI function, intervention duration, publication year, and gender were not significant moderators of GenAI's motivational effect](genai-motivation-null-moderators-function-duration-year-gender.md) — related
 - [The adverse effects of an external locus of causality on anxiety are less pronounced in collectivistic than individualistic samples](external-locus-less-adverse-collectivistic.md) — related
 - [Cultural background influences emotional experiences in language learning, with collectivist-background students tending to experience heightened anxiety](cultural-background-heightened-language-anxiety.md) — related
+- [The self-confidence effect was significantly higher in horizontal-individualistic cultures (d=.64) than in vertical-collectivist cultures (d=,56)](self-confidence-effect-higher-horizontal-individualistic-than-vertical-collectivist-cultures.md) — related

@@ -50,3 +50,4 @@ The review's evidence table reports, for a randomized controlled trial integrati
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — a broader claim this one bears on
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related
+- [Fourth-grade children performed better on the Woodcock-Johnson Test following aerobic exercise compared to a control group](aerobic-walking-concentration-caterino-polak-1999.md) — related

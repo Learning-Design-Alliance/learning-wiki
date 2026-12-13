@@ -53,3 +53,4 @@ Quantitative assessment using the Test of Gross Motor Development-3 (with balanc
 - [PLAYTOD increases the number of fundamental movement skills performed by boys and girls on preschool playgrounds](playtod-increases-fundamental-movement-skills.md) — related
 - [The I-MovE motor intervention significantly increased gross motor (locomotor) skills in children aged 13–43 months, with similar gains for indoor and outdoor delivery](i-move-motor-gains-level2.md) — related
 - [Video feedback supported students' motor skill progress, and exergame use produced notable improvements in locomotor skills in physical education](video-feedback-exergames-motor-skills.md) — related
+- [The effect of physical education on motor competence is similar for TGMD-based and other motor competence assessments](tgmd-vs-other-assessment-motor-competence-effect.md) — related

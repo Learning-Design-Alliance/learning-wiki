@@ -56,3 +56,5 @@ ITT analysis of the cluster RCT using the Strength and Difficulties Questionnair
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
 - [No change in self-esteem for intervention versus control groups](curriculum-embedded-interventions-no-self-esteem-change.md) — related
 - [Body and family self-esteem showed no time, group or time × group interaction effects after the active lessons programme](body-family-self-esteem-unchanged.md) — related
+- [Physical activity can lead to improvements in self-esteem in young people, at least in the short term](physical-activity-improves-self-esteem-short-term-paucity-research.md) — reports the opposite
+- [Physical activity in young people is likely to have positive psychosocial outcomes, with effects strongest for self-esteem and possibly enhanced cognitive functioning](physical-activity-positive-psychosocial-outcomes-strongest-self-esteem.md) — reports the opposite

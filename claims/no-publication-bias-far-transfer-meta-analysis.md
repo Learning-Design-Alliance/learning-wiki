@@ -12,7 +12,7 @@ newest_evidence: 2017
 sources:
   - id: sala-2017
     resource: "https://doi.org/10.1037/dev0000265"
-    title: "Sala, G., & Gobet, F. (2017). Working memory training in typically developing children: A meta-analysis of the available evidence. Developmental Psychology, 53, 671-685."
+    title: "Sala, G., & Gobet, F. (2017). Working memory training in typically developing children: A meta-analysis of the available evidence. *Developmental Psychology, 53*, 671-685. [doi:10.1037/dev0000265](https://doi.org/10.1037/dev0000265)"
     author: "Sala, G., & Gobet, F."
     q: 3
     i: 0

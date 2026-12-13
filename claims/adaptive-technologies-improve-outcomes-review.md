@@ -47,3 +47,4 @@ Narrative review section on adaptive learning technologies' impact. The review r
 
 ## Related Claims
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — a broader claim this one bears on
+- [In one included study, adaptive learning had an impact on low-achieving students, who showed significant improvement](adaptive-learning-significant-improvement-low-achieving-students.md) — related

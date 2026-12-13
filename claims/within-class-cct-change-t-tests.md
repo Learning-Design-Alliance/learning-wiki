@@ -70,3 +70,4 @@ Paired samples t-tests in the same quasi-experimental study showed "a significan
 - [Existing teaching methods produced no significant change and a descriptive decline in control group critical thinking scores](existing-methods-no-significant-cct-x-change.md) — related
 - [In the Engineering course, CL and lecture-based control groups showed the slightest differences in mean scores, with no significant differences in any of the three outcomes](cl-engineering-no-significant-differences-ethiopia.md) — related
 - [The experimental group improved significantly from pre- to post-test while the control group did not](cm-cct-within-group-gain-control-null.md) — related
+- [Studies comparing cooperative learning (CL) with direct instruction (DI) obtained a weighted effect size of d = 0.949](cl-vs-di-pooled-effect-size.md) — related
