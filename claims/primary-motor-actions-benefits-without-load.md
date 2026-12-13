@@ -49,3 +49,4 @@ The review summarizes several studies applying the biologically primary/secondar
 - [Five-year-olds recall more words in a Brown-Peterson task when they finger-track a transparent goal cue during the retention interval](finger-tracking-transparent-goal-cue-improves-5yo-recall.md) — related
 - [Students used visualizations to verify their own reasoning rather than as primary explanation tools, valuing control over their cognitive effort (agency)](agency-control-over-cognitive-effort.md) — related
 - [Learning biologically primary words is perceived as less difficult and less effortful than learning biologically secondary words](primary-words-less-difficulty-effort.md) — related
+- [Low bodily engagement interventions such as finger tracing and observing movements can aid learning](low-bodily-engagement-interventions-aid-learning.md) — a broader claim this one bears on

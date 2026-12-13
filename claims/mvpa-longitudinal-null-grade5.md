@@ -55,3 +55,4 @@ Residualized change score analyses predicting Grade 5 Fall (T3) grades from Grad
 - [Minutes of moderate-to-vigorous physical activity show a negative but trivial prospective association with adolescent English and Math grades](mvpa-trivial-negative-association-grades.md) — related
 - [Meeting national physical activity guidelines is prospectively associated with slightly lower, trivially so, English and Math grades](pa-guidelines-trivial-negative-grades.md) — related
 - [Physical activity is positively associated with academic performance in adolescents, with eleven studies positive, four null, and one negative](pa-academic-performance-adolescents-majority-positive.md) — reports the opposite
+- [Large-scale longitudinal and non-randomized studies show at most that physical education time does not harm academic progress](pe-time-does-not-harm-academic-progress.md) — related

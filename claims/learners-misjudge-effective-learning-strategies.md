@@ -181,3 +181,4 @@ A key boundary condition is that the misjudgment is strongest for judgments made
 - [Interpreting current performance as a valid measure of learning leads learners and teachers to misjudge learning and prefer poorer conditions of learning](current-performance-misjudged-as-learning.md) — a broader claim this one bears on
 - [Learners often fail to recognize that interleaving helped them even after benefiting from it](learners-fail-to-recognize-interleaving-benefit.md) — a narrower finding that bears on this claim
 - [Students were neutral about whether the flipped classroom increased their autonomy and did not feel they explored suitable self-learning strategies](flipped-classroom-autonomy-ratings-neutral-saudi-efl.md) — related
+- [Most undergraduates improvise their study methods, schedule study by urgency rather than planning, and stop studying material once they feel they know it](undergraduate-study-habits-survey.md) — related

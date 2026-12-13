@@ -53,3 +53,4 @@ Experimental study in which eight groups of about 640 high school subjects viewe
 - Practice between or during film demonstrations did not aid perceptual-motor learning — related
 - [Supplementary examples in an instructional film significantly improve learning, with diminishing returns as example number increases](supplementary-examples-diminishing-returns.md) — related
 - Repeating an instructional film increases learning only up to a point — related
+- [The testing effect is driven by the covert act of retrieval rather than the outward production of a response](covert-retrieval-produces-testing-effect.md) — related

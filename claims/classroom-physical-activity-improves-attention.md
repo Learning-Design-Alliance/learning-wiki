@@ -166,3 +166,5 @@ A registered systematic review of single (acute) bouts of classroom movement bre
 - [Active breaks do not negatively affect students' attention: no negative effect was found in any included study](active-breaks-do-not-compromise-attention.md) — related
 - [By Spring, children in Tools classrooms showed better real-world self-regulation than control children: they got back to work after breaks and could work unsupervised far longer](tools-rct-real-world-self-regulation.md) — related
 - [The authors' hypothesis that acute cognitive effects of short exercise bouts accumulate over time was not confirmed](acute-exercise-effects-do-not-accumulate-9-weeks.md) — related
+- [In-class physical activity programs integrated with academic instruction improve children's academic performance and in-class behavior](in-class-pa-academic-integration-improves-performance.md) — a narrower finding that bears on this claim
+- [Physical fitness and physical activity are positively associated with children's cognitive functioning, with an Evidence Category rating of B](pa-fitness-positive-association-child-cognition-category-b.md) — related

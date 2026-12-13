@@ -59,3 +59,4 @@ Experiment 1 accuracy and response-time analysis. Correct congruent responses av
 - [Both text incongruency and knowledge inaccuracy produce increased reading times on target sentences](incongruency-accuracy-reading-time-effects.md) — related
 - [The correlation between ANS-task performance and mathematical performance appears significant only when incongruent trials requiring inhibition are considered](ans-math-link-incongruent-trials-inhibition.md) — related
 - [Fourth graders show a natural number bias in reaction times but not significantly in accuracy when comparing fractions](natural-number-bias-reaction-time-fraction-comparison.md) — related
+- [Inhibitory control is disproportionately difficult for young children: children are slower and less accurate on incongruent than congruent blocks, an effect absent in adults](inhibition-disproportionately-hard-for-children.md) — reports the opposite

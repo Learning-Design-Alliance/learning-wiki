@@ -54,6 +54,7 @@ The article recommends that LLMs such as Claude 3.5 Sonnet and ChatGPT 4o be tre
 - [Use LLMs cautiously as supplementary learning tools in dental education, with output verification and professional supervision](cautious-llm-supplementary-tools-dental-education.md)
 - [Frame LLM use in biomedical education around low‐stakes formative tasks with expert‐guided verification and rationale requests](llm-low-stakes-formative-use-expert-verification-strategy.md)
 - [Use ChatGPT-4o as a supplementary educational tool rather than an autonomous clinical decision-support system in non-English contexts](chatgpt-4o-as-supplementary-tool-non-english.md)
+- [Use generative AI explanations as a supplementary source of novel insights for medical learners, especially when they answer incorrectly](ai-generated-explanations-for-medical-learners.md)
 
 ## Examples
 -

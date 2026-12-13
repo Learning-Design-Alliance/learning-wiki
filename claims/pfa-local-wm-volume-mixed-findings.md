@@ -65,3 +65,4 @@ The review reports the single longitudinal local WM volume study: a 6-month aero
 
 ## Related Claims
 - [Higher fit preadolescent children show decreased cortical thickness in superior frontal, superior temporal, and lateral occipital cortex relative to lower fit children](higher-fit-children-decreased-cortical-thickness-frontal-temporal-occipital.md) — related
+- [Cross-sectional studies show children with higher fitness display significantly better cognitive performance than lower-fit children, though directionality cannot be determined](fitness-cross-sectional-cognition-association.md) — related

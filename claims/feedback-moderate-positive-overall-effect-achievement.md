@@ -51,3 +51,4 @@ Random-effects meta-analysis of 26 data sets from eight studies comparing feedba
 - [Low-SRL students receiving GenAI feedback scored higher than tutor-feedback peers on LMS log measures of goal setting](genai-feedback-improves-low-srl-goal-setting.md) — related
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
 - [GenAI-supported writing instruction yields a statistically significant positive pooled effect on L2/EFL writing performance (g = 0.80) with very high heterogeneity](genai-writing-instruction-pooled-effect-g-080.md) — related
+- [Feedback produces significant learning and achievement benefits across content areas and education levels (review-reported)](feedback-significant-benefits-black-wiliam.md) — related

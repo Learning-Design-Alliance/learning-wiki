@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-13
 recheck_by: 2029
 sources:
   - id: savage-2026
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` On the 0-to-2 holistic quality scale the LLM reached 71% exact agreement with human consensus with a mean absolute error of 0.29, and Krippendorff's alpha of 0.39 indicated weak absolute agreement. [→ Savage 2026](#savage-2026)

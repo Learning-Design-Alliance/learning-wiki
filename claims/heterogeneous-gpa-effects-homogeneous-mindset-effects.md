@@ -54,3 +54,4 @@ Pre-registered heterogeneity analysis in the national experiment. Mindset effect
 - [Growth-mindset intervention gains varied by school context, being greatest where peer norms favored seeking challenge and in lower-achieving schools](mindset-gains-vary-school-context.md) — related
 - [Prior academic achievement is the most important predictor of growth mindset intervention effectiveness on GPA.](prior-achievement-predicts-mindset-intervention-effectiveness.md) — related
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
+- [Growth-mindset intervention gains in 9th-grade GPA were greatest in schools where peers sought out academic challenges](growth-mindset-gains-greatest-in-challenge-seeking-schools.md) — related

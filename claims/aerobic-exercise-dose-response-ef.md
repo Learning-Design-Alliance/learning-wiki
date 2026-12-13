@@ -86,3 +86,5 @@ The review reports Davis et al.'s randomized assignment of sedentary overweight 
 - [Chronic aerobic training improves performance on EF tasks and marginally improves mathematics achievement in overweight children](chronic-aerobic-training-improves-ef-overweight-children.md) — related
 - [Cognitively-engaging aerobic exercise produces larger EF benefits than non-engaging aerobic exercise of equivalent intensity](cognitively-engaging-exercise-stronger-ef-effect.md) — a broader claim this one bears on
 - [Exercise showed a dose-response benefit on mathematics achievement but only partial support for an exercise-vs-control benefit, and no benefit to reading](exercise-dose-response-math-achievement-partial.md) — related
+- [Aerobic exercise or resistance training without a cognitive component produces little or no EF benefit](mindless-aerobic-exercise-little-ef-benefit.md) — related
+- [Randomized controlled trials of chronic PA programs show significant improvements in executive function, with dose-response relationships for attendance and PA amount](rct-chronic-pa-executive-function-dose-response.md) — related

@@ -62,3 +62,4 @@ Classroom-embedded experiment by B. L. Smith et al. (2010) described in the mono
 - [Both trained and control groups significantly increased example elaborations focused on the main lesson topic](bielaczyc-1995-topic-focused-example-elaborations-increase.md) — related
 - [Benefits of reflection questions and elaborated examples depended on students' initial chemistry knowledge and math ability](prior-knowledge-math-moderate-example-reflection-benefits.md) — related
 - [Prompting eighth-graders to self-explain a biology text produced larger learning gains than reading the same text twice.](prompted-self-explanation-outperforms-rereading-biology.md) — related
+- [Students in both conditions answered true-false verification items about the target concepts at near-ceiling levels regardless of whether they analyzed cases](verification-task-near-ceiling-both-conditions.md) — related

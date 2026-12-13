@@ -62,3 +62,4 @@ Control-variable results from the final three-level model, with male as the refe
 - [Girls' mathematics self-concept was significantly lower than boys' and the gap persisted throughout the intervention](girls-math-self-concept-lower-persisted.md) — related
 - [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
 - [Early-transition students show higher academic self-concept at both measurement points but a more substantial decline than regular-transition students](early-transition-higher-level-larger-decline.md) — related
+- [Females show more mathematics anxiety than males despite similar performance, and mathematics anxiety independently predicts girls' performance after controlling for test anxiety](gender-differences-math-anxiety-girls-performance.md) — related

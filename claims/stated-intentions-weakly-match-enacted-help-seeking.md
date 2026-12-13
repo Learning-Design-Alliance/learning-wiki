@@ -55,3 +55,4 @@ Comparison of students' pre-chat multi-select intent selections with their subse
 - [Metacognitive knowledge and intentions to use effective strategies do not reliably translate into actual strategy use (intention-behavior gap)](intention-behavior-gap-strategy-use.md) — a narrower finding that bears on this claim
 - [Adolescent digital self-regulation is enacted through a typology of four strategy types differing in executive effort versus external scaffolding](adolescent-digital-self-regulation-strategy-typology.md) — related
 - [Factor 2 student teachers enacted balanced, intentional and ethical engagement with Cipherbot through self-directed strategies](f2-balanced-intentional-ethical-engagement.md) — related
+- [The hypothesized intention-by-perceived-control interaction received little empirical support](tpb-intention-control-interaction-unsupported.md) — related

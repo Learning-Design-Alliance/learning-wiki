@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 232 claims (162 show a difference, 48 mixed, 22 no difference) · 164 studies (41 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 8 theoretical), `q1`–`q4` · 19 of 164 report an effect size · 226 claims rest on one study
+> **Evidence** · 233 claims (163 show a difference, 48 mixed, 22 no difference) · 165 studies (41 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 19 of 165 report an effect size · 227 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -273,6 +273,7 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [Metaverse-based instruction raised connectedness, feeling of learning, and overall classroom community feeling relative to traditional instruction](../claims/mblt-community-feeling-connectedness-learning.md) [+M] — measured as an outcome of the instruction studied
 - [Sixteen weeks of traditional children's games participation improved students' school belonging and sportspersonship behaviors, while control students showed no belonging change and a sportspersonship decline](../claims/tcg-16-week-within-group-belonging-sportspersonship-gains.md) [+M] — measured as an outcome of the instruction studied
 - [Formative assessment significantly raised relatedness at Time 3, the only motivation domain with a significant group difference](../claims/fa-relatedness-only-significant-motivation-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Social-belonging intervention gains in first-year full-time completion were greatest for groups whose college context afforded more opportunities to belong](../claims/belonging-gains-greatest-where-context-affords-belonging.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

@@ -52,3 +52,4 @@ Paired-samples t-tests on a 25-item pre/post achievement test in a one-semester 
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — a broader claim this one bears on
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — a broader claim this one bears on
 - [The experimental group's post-test mean (6.41) exceeded its pre-test mean (2.28), while the control group moved only from 2.22 to 3.47](dst-flipped-posttest-mean-gain-descriptive.md) — related
+- [The PBL–CBL group's quiz-score improvement from pre- to post-class was significantly larger than the traditional group's in a thyroid nodule course](pbl-cbl-larger-quiz-improvement-than-lecture.md) — a narrower finding that bears on this claim

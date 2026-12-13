@@ -137,6 +137,7 @@ The usable design rule comes from Hattie and Timperley: effective feedback answe
 - [Use Mastery Learning](mastery-learning.md) — formative feedback is the mechanism by which mastery thresholds are reached
 - [Ten recommendations for teachers on effectively using formative assessment in the classroom](ten-recommendations-formative-assessment-teachers.md)
 - [Prioritize teacher-provided, content-specific feedback in K-12 settings, and build students' capacity to give peer feedback](prioritize-teacher-content-specific-feedback-k12.md)
+- [Design assessment so students can act on feedback and close the performance gap](closing-the-gap-resubmission-strategies.md)
 
 ## Examples
 

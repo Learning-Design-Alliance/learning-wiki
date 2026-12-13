@@ -53,3 +53,4 @@ Class sizes from the four-class LCA of the 180 struggling comprehenders: low flu
 - [96% of middle-school students with low reading comprehension demonstrate deficits in reading fluency, vocabulary, or both](96-percent-struggling-comprehenders-fluency-vocabulary-deficit.md) — related
 - [Co-occurring fluency and vocabulary deficits form the largest skill profile among struggling adolescent comprehenders (57%)](co-occurring-fluency-vocabulary-deficits-largest-subgroup.md) — related
 - [Latent class analysis using three comprehension measures identified 180 of 233 students as below-average or well-below-average comprehenders](lca-identified-180-low-comprehenders-from-233.md) — related
+- [Specific comprehension difficulty is uncommon among middle school struggling readers: only 12% had isolated comprehension weaknesses and 37.5% of weak comprehenders had no decoding or fluency difficulty](specific-comprehension-difficulty-uncommon-middle-school.md) — related

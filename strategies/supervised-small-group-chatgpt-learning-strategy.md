@@ -49,6 +49,7 @@ The review proposes incorporating ChatGPT into medical education under supervisi
 ## Related Strategies
 
 - [Integrate generative AI into PBL under educator supervision, teaching students to formulate clinical questions and critically evaluate AI responses](supervised-critical-ai-integration-pbl-strategy.md)
+- [Use ChatGPT as a dialogic adjunct or surrogate for small-group education in medical studying](chatgpt-small-group-education-adjunct-strategy.md)
 
 ## Examples
 -

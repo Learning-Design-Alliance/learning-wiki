@@ -49,3 +49,4 @@ Moderator analyses reported in Table 3 of the meta-analysis tested population (a
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — related
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related
 - [Children with lower pre-test executive function and social cognition skills improve more, while attendance, teacher involvement, age and school year do not predict gains](lower-pretest-skills-greater-gains-moderators-null.md) — related
+- [Whether EF gains are seen depends on the amount of time spent practicing, though not for N-back training](practice-duration-dose-frequency-ef-gains.md) — related

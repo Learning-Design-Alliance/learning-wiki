@@ -90,3 +90,5 @@ Narrative review reporting failed computerized inhibitory-control training in 4-
 - [LEAPS produced small significant improvements in children's working memory (Cohen's d = 0.1) and inhibitory control (Cohen's d = 0.2)](leaps-executive-function-small-effects.md) — a narrower finding that bears on this claim
 - [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related
 - [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related
+- [EFs need to be continually challenged, not just used, for improvements to appear; adaptive difficulty is required](ef-continual-challenge-adaptive-difficulty.md) — related
+- [Wide transfer of EF training to untrained cognitive skills has not been demonstrated for either cognitive training or physical activity training](ef-training-transfer-is-narrow.md) — related

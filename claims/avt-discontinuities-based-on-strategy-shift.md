@@ -48,3 +48,4 @@ Reanalysis of Haider and Frensch (1999a, Experiment 1): 45 participants received
 ## Related Claims
 - [Individual learning curves in the alphabet verification task showed significant deviations from power-function linearity, with latencies changing nonlinearly and probably discontinuously during practice in six single-case studies without a comparison group](avt-individual-curves-deviate-from-linearity.md) — related
 - [Strategy-shift discontinuities reflect an intentional decision to adopt a new, consciously available, item-general strategy](strategy-shift-intentional-item-general.md) — related
+- [Success on recognition-style verification items did not predict success on the transfer-oriented prediction task](verification-does-not-predict-prediction-success.md) — related

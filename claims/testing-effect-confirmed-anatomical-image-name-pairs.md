@@ -77,3 +77,4 @@ Experiment 2, a mixed two-factor design with 124 university students (individual
 - [Retrieval practice (testing) often appears no better than restudying in the short term but produces better long-term retention, even without feedback](testing-effect-learning-performance-dissociation.md) — related
 - [Using tests as learning events—retrieval practice rather than restudying—produces better long-term recall, yields metacognitive diagnostic benefits, and potentiates later study even when retrieval fails](testing-as-learning-event-enhances-retention.md) — a broader claim this one bears on
 - [Retrieval practice during learning produces substantially better long-term retention than repeated studying](retrieval-practice-beats-repeated-study-long-term-retention.md) — possibly the same claim (merge candidate)
+- [Tested items are better retained on a final free recall test than studied items](tested-items-better-retained-than-studied.md) — related

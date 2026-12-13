@@ -93,3 +93,5 @@ The review reports, citing multiple studies, that using XR without considering i
 - [IVR shows tentative advantages over practical hands-on exercises for conveying procedural knowledge, with medium to high effects](ivr-advantage-practical-exercise-procedural.md) — related
 - [The authors argue immersive 360° VR may offer equivalent or superior learning effectiveness to game-style VR for cost and fine-motor reasons](immersive-360-vr-may-surpass-game-style-vr.md) — a narrower finding that bears on this claim
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — related
+- [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — related
+- [Teaching a fellow student improves retention, transfer, and self-efficacy in IVR but not desktop VR](media-method-interaction-teaching-ivr.md) — a narrower finding that bears on this claim

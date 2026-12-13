@@ -61,3 +61,5 @@ Hierarchical regression analyses in the cross-sectional study of 187 Belgian, Ch
 - [Pretest fraction knowledge was correlated with pretest recall accuracy, extending the number-magnitude-memory relation from whole numbers to fractions](fraction-knowledge-recall-correlation.md) — related
 - [Circle models lead students to focus on the number of segments rather than their equality, so square models and number lines are more accurate fraction depictions](circle-models-fraction-equality-errors.md) — related
 - [The correlation is higher for fraction estimation than for whole-number estimation](fraction-estimation-correlates-more-strongly-than-whole-number.md) — related
+- [Absolute number line error was the best single number line measure of first graders' linear number line knowledge](absolute-number-line-error-best-measure.md) — related
+- [Number line estimation accuracy in first grade predicts later mathematics achievement growth, with benefits emerging in later grades](number-line-accuracy-predicts-later-math.md) — related

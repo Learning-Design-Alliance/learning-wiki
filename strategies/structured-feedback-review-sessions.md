@@ -47,6 +47,7 @@ Because computer-based assessment is often chosen for efficiency in large cohort
 ## Related Strategies
 
 - [Leveraging Instructor Office Hours](leveraging_instructor_office_hours.md)
+- [Use classroom communication systems and structured peer dialogue to make feedback dialogic in large classes](clicker-feedback-dialogue-large-classes.md)
 
 ## Examples
 -

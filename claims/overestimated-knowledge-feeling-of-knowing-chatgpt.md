@@ -69,3 +69,4 @@ External check on the learning outcome: a machine learning and connectionist mod
 - [Instant replies from ChatGPT 3.5 contributed to a flow experience and sustained motivation during learning](instant-replies-flow-learning-chatgpt.md) — related
 - [Designing a lesson plan on capacitance led student K to recognize the limits of her own understanding, a shift the article attributes to the task and situation rather than to content alone](lesson-plan-task-revealed-k-capacitance-gaps.md) — related
 - [In the light and shadow tutorial Jan sought a formal, \"physics-oriented\" explanation, and her homework revealed she lacked the everyday understanding she claimed in discussion](jan-physics-oriented-formalism-light-shadow.md) — related
+- [Most undergraduates improvise their study methods, schedule study by urgency rather than planning, and stop studying material once they feel they know it](undergraduate-study-habits-survey.md) — related

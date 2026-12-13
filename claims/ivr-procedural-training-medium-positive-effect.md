@@ -55,3 +55,4 @@ Meta-analysis of media-comparison studies (16 experimental results from 11 studi
 - [IVR shows tentative advantages over practical hands-on exercises for conveying procedural knowledge, with medium to high effects](ivr-advantage-practical-exercise-procedural.md) — related
 - [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — reports the opposite
 - [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — related
+- [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — related

@@ -71,3 +71,4 @@ Null main effect on accuracy in the same cluster RCT; the article adds that the 
 - [Tools of the Mind produced greater gains on a behavioral executive function measure than YMCA Playing to Learn, significant only for children initially high in parent-rated hyperactivity/inattention](tools-ef-gains-moderated-by-hyperactivity.md) — related
 - [The group-play MVPA intervention produced faster decreases in reaction time on EF tasks than usual activity](group-play-mvpa-improves-ef-reaction-time.md) — related
 - [Reaction time interference control changed significantly more in favor of control schools than intervention schools (5.0 ms, p = 0.03), a finding the authors consider possibly spurious](control-favoring-interference-reaction-time-change.md) — reports the opposite
+- [Those with the poorest EFs consistently gain the most from any program that improves EFs](poorest-efs-gain-most-from-ef-programs.md) — related

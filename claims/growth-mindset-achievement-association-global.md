@@ -61,3 +61,4 @@ The article reports, citing an international study, that growth mindset beliefs 
 - [Students with stronger growth mindsets show better overall academic performance at university](growth-mindset-better-overall-performance.md) — a narrower finding that bears on this claim
 - [Postsurvey growth-mindset beliefs are only weakly correlated with final course grades (ρ = 0.2)](mindset-beliefs-weakly-correlated-final-grades-astronomy.md) — reports the opposite
 - [Socioeconomic disadvantage may moderate the association between growth mindset and SRL, with smaller correlations in more disadvantaged subgroups](socioeconomic-disadvantage-may-moderate-mindset-srl.md) — reports the opposite
+- [Growth mindset is positively correlated with academic achievement in large generalizable samples, with stronger associations among struggling students](mindset-achievement-correlation-large-samples.md) — possibly the same claim (merge candidate)

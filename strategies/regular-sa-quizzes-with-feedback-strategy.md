@@ -17,7 +17,7 @@ sources:
 # Administer regular short-answer quizzes with corrective feedback instead of re-presenting target facts or multiple-choice quizzes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (7 for, 1 against) · 4 studies (2 causal, 1 quant-synthesis, 1 review), `q2`–`q4` · 2 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 against) · 5 studies (3 causal, 1 quant-synthesis, 1 review), `q2`–`q4` · 2 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 The article's pedagogical recommendation, drawn from its abstract and discussion: "regular SA quizzes with feedback may be more effective in enhancing student learning than repeated presentation of target facts or taking an MC quiz". Implementation means providing the correct answer after each quiz response, which the article says is necessary to obtain the benefit of an SA test, especially when test performance is not high. The article urges educators to treat testing as a tool to enhance learning rather than solely as assessment.

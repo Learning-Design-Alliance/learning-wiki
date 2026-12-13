@@ -52,3 +52,4 @@ Fisher exact test on the Pass (D, C) grade band for 522 traditional and 635 flip
 - [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
 - [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — reports the opposite
 - [Kahoot! grades showed positive predictive values of 60.3% for passing, 96.0% for notable and 26.5% for outstanding final grades](kahoot-positive-predictive-values-final-grade-bands.md) — related
+- [Continuously reviewing learning objectives is associated with significantly higher grades in flipped classrooms](reviewing-learning-objectives-higher-grades.md) — related

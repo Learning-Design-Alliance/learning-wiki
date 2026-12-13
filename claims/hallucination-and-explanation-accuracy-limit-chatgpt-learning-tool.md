@@ -76,3 +76,4 @@ The review reports, citing prior studies, that ChatGPT inaccurately reports publ
 - [Students broadly endorse LLMs as educational aids (74% positive) while 61% raise integrity concerns, 59% cite hallucination risk, and 82% report no institutional guidance](student-llm-perceptions-no-guidance-majority.md) — related
 - [The sampled practice material contains potentially inaccurate or misleading radiation therapy information, for which the authors propose specific corrections](inaccurate-rt-content-nbme-practice-questions.md) — a narrower finding that bears on this claim
 - [The LLM-based simulation produced no significant safety concerns, and GPT-4 Turbo reduced fabrications to a practical level compared with GPT-3.5 Turbo](llm-simulation-safety-fabrications.md) — related
+- [Density of insight in ChatGPT explanations was significantly higher for accurately answered than inaccurately answered MC-J items](chatgpt-density-of-insight-accuracy-linked.md) — related

@@ -73,3 +73,4 @@ The authors note that these correlations run against the expectation that numeri
 - [Number line estimation correlates more strongly with mathematical competence than magnitude comparison, but only for six- to nine-year-olds when age is held constant](number-line-beats-magnitude-comparison-age-specific.md) — related
 - [The estimation-competence correlation increases with age, mainly because fractions are used more often in older children](number-line-competence-correlation-increases-with-age.md) — related
 - [Number line estimation correlates substantially with broader mathematical competence (r = .443 averaged over 263 effect sizes)](number-line-estimation-correlates-with-math-competence-r443.md) — possibly the same claim (merge candidate)
+- [Numerical magnitude comparison is reliably but weakly associated with mathematical competence (overall r = .278)](magnitude-comparison-competence-overall-r-278.md) — related

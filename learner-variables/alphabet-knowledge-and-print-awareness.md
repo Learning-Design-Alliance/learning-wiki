@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 98 claims (54 show a difference, 19 mixed, 25 no difference) · 59 studies (38 causal, 9 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 31 of 59 report an effect size · 95 claims rest on one study
+> **Evidence** · 99 claims (54 show a difference, 20 mixed, 25 no difference) · 60 studies (39 causal, 9 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 31 of 60 report an effect size · 96 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -139,6 +139,7 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](../claims/attendance-predicts-letter-sound-phoneme-blending.md) [+W] — measured as an outcome of the instruction studied
 - [After 9 weeks, the intervention produced small-to-moderate effects on letter knowledge, phoneme awareness and taught vocabulary, but no effect on most language and literacy measures](../claims/rali-nine-week-small-effects-foundational-skills.md) [~M] — measured as an outcome of the instruction studied
 - [Neither programme produced statistically significant gains in early literacy (letter-sound knowledge and word reading)](../claims/neli-no-early-literacy-gains.md) [-W] — measured as an outcome of the instruction studied
+- [REDI significantly improved children's vocabulary, phonological awareness (blending and elision), and print knowledge showed a non-significant trend, but no effects emerged on grammatical understanding or sentence imitation](../claims/redi-language-emergent-literacy-gains.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.

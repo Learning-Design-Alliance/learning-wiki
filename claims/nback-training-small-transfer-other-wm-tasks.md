@@ -52,3 +52,4 @@ The same three-level meta-analysis of randomized controlled n-back training tria
 - [Transfer from computer-based working-memory and reasoning training in children is narrow: gains stay within the trained domain](narrow-transfer-computerized-ef-training.md) — a broader claim this one bears on
 - [Working memory training produces a robust near-transfer effect on other memory tasks regardless of control-group type](wm-training-near-transfer-memory-tasks.md) — a broader claim this one bears on
 - [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related
+- [Training on an adaptive dual n-back working-memory task produces larger gains in fluid intelligence than retesting alone in healthy young adults](wm-training-transfers-to-fluid-intelligence.md) — related

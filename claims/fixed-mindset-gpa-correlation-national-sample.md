@@ -53,3 +53,4 @@ Correlational analysis of a nationally representative sample of more than 14,000
 - [Math mindsets and academic grit correlate substantially with primary math achievement](mindset-grit-math-achievement-correlations.md) — related
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related
 - [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](mindset-indirect-effect-grades.md) — related
+- [Growth mindset is positively correlated with academic achievement in large generalizable samples, with stronger associations among struggling students](mindset-achievement-correlation-large-samples.md) — related

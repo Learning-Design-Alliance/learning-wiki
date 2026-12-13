@@ -71,3 +71,4 @@ Results section, Problem 1 part (c), where students chose the correct answer but
 - [Recognition failure persists under forced-choice recognition with confidence ratings, ruling out response bias as the sole explanation](forced-choice-recognition-failure-exp3.md) — related
 - [MTF questions reveal predominantly mixed conceptions (66%) while FR answers reveal predominantly partial conceptions (58%)](mtf-mixed-vs-fr-partial-conceptions.md) — related
 - [Incorrect response rates do not correlate significantly between MTF and FR formats](mtf-fr-incorrect-response-rates-uncorrelated.md) — related
+- [ChatGPT showed high answer-explanation concordance, with concordance significantly greater among accurate than inaccurate responses](chatgpt-high-answer-explanation-concordance.md) — related

@@ -13,7 +13,7 @@ generated:
 # Long-Term Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 355 claims (203 show a difference, 88 mixed, 64 no difference) · 232 studies (129 causal, 48 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 69 of 232 report an effect size · 344 claims rest on one study
+> **Evidence** · 356 claims (204 show a difference, 88 mixed, 64 no difference) · 233 studies (130 causal, 48 review, 20 quant-synthesis, 16 theoretical, 11 associational, 5 design, 3 qualitative), `q1`–`q4` · 69 of 233 report an effect size · 345 claims rest on one study
 
 ## Description
 Long-term memory holds information, such as words, facts, events, concepts and procedures, so that it can be retrieved and used later, over spans from hours to decades, and in principle indefinitely. Skills and knowledge get there through repeated practice and use, and stay accessible while they continue to be used. It matters for learning because what is stored there is the base for everything that follows: the [prior knowledge](prior-knowledge.md) and vocabulary that support reading and writing, and the arithmetic facts and procedures that free a learner to work on new mathematics problems. It develops through childhood and adolescence as the brain systems supporting it mature, and older learners lean more on memory-based strategies, for example in mathematics. It is measured with standardised memory batteries that ask learners to recall stories, lists or figures after a delay. It is distinct from [working memory](working-memory.md), which holds information briefly while it is being used; rehearsal and use move material from one to the other.
@@ -405,6 +405,7 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [The number of categories used in sorting determines the number of words recalled, adding about five words per category, and the relation persists over a two-week delay](../claims/number-of-categories-determines-word-recall.md) [+M] — measured as an outcome of the instruction studied
 - [Hybrid-PBL is associated with improved long-term retention of knowledge in a five-year follow-up of the same biology cohort](../claims/h-pbl-long-term-retention-carrio.md) [+M] — measured as an outcome of the instruction studied
 - [The review reports, citing Marshall et al. (2006), that slow-oscillatory otDCS during non-REM sleep improved declarative memory consolidation more than sham](../claims/slow-oscillatory-otdcs-sleep-improves-memory-consolidation.md) [+W] — measured as an outcome of the instruction studied
+- [Optimal interstudy interval increases with retention interval, with final-test memory optimized when ISI is about 10%-20% of the retention interval](../claims/optimal-isi-10-20-percent-of-ri.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

@@ -69,3 +69,4 @@ General linear model on log-transformed RAPID scores predicting posttest from pr
 - [Neither treatment nor typical-practice students with severe reading difficulties demonstrated significant standard-score growth over the 13-week study](no-significant-growth-severe-adolescent-readers-either-condition.md) — related
 - [Struggling adult readers make significant reading gains across all instructional groups, but with small effect sizes](adult-literacy-significant-gains-small-effect-sizes.md) — related
 - [Students at the larger study site made greater gains on WJ III Passage Comprehension than students at the smaller site](site-main-effect-passage-comprehension.md) — related
+- [Typical readers outperformed struggling readers on all reading measures in the battery](typical-outperform-struggling-all-measures.md) — related

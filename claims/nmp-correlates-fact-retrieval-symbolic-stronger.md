@@ -64,3 +64,5 @@ Pearson (partial, motor-RT-controlled) correlations in 86 third graders; the sym
 - [Understanding numerical order explains unique variance in children's arithmetic and becomes the best predictor of arithmetic performance by the end of primary school](numerical-order-predicts-arithmetic-development.md)
 - [The hypothesized mediation of the IPS-arithmetic association by symbolic number processing was not tested because no IPS-mathematics association was found](ips-mediation-by-symbolic-number-not-conducted.md) — related
 - [Symbolic number ability correlated with arithmetic ability in grade 4 children, replicating the well-known association and validating both measures](symbolic-number-arithmetic-correlation-replicated.md) — related
+- [The choice of mathematical competence measure strongly moderates the association, highest for TEMA early abilities (r = .413) and mental arithmetic (r = .378)](competence-measure-moderates-association.md) — related
+- [The comparison-competence correlation is significantly higher for symbolic (r = .302) than non-symbolic (r = .241) magnitude comparison](symbolic-stronger-than-nonsymbolic-comparison-competence.md) — related

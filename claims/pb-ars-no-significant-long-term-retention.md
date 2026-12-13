@@ -55,3 +55,4 @@ Analysis of summative exam performance assessed long-term retention; five random
 - [Knowledge retention over 10 weeks did not differ significantly between didactic and asynchronous instruction](similar-retention-didactic-asynchronous.md) — related
 - [Long-term knowledge gain did not differ between groups, and neither group showed significant knowledge loss after the study period](no-kt2-difference-no-knowledge-loss-copd-zambia.md) — related
 - [No statistically significant differences between the four teaching methods at the five-to-seven-week long-term memory test](no-long-term-memory-differences-four-methods.md) — related
+- [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — related

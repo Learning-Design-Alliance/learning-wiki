@@ -57,3 +57,4 @@ Cross-sectional survey of 2653 Chinese students analysed with binary logistic re
 - [Saudi university students who comply with WHO physical activity guidelines are over twice as likely to achieve a high GPA (≥3.75) than those who do not](pa-guideline-compliance-high-gpa-saudi-students.md) — a narrower finding that bears on this claim
 - [Biological sex is associated with meeting PA guidelines (more males than females), but not with sleep duration, PWB, or academic performance](sex-differences-pa-not-sleep-pwb-gpa.md) — related
 - [Undergraduates with A and B GPAs were significantly more likely than D/F students to meet physical activity guidelines and participate in college athletics](gpa-physical-activity-prevalence-undergraduates.md) — related
+- [Evidence on PA effects on children's learning is limited, with only one cross-sectional study meeting inclusion criteria](pa-learning-evidence-limited-one-study.md) — related

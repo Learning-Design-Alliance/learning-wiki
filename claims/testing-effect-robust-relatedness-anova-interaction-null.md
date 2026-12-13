@@ -80,3 +80,5 @@ Same mixed-factors ANOVA on final test proportion correct. The article reports "
 - [Cue-integration learning strongly improves recall of a 50-item word list, including cued delayed recall (Experiment 3)](cue-integration-improves-word-list-recall-exp3.md) — related
 - [Without feedback, restudy conditions outperformed repeated testing when all trials were analyzed, with no testing advantage at a 24-hour delay](no-testing-advantage-24h-all-trials.md) — reports the opposite
 - [Conditionalized on initial retrieval success, testing beats restudy at 24 hours, but a second test adds no reliable benefit](testing-effect-conditional-on-retrieval-success.md) — related
+- [An intervening cued recall test with feedback produces higher final-test accuracy than an equal-duration restudy trial, regardless of the nature of the final test](cued-recall-test-beats-restudy-across-final-test-types.md) — a broader claim this one bears on
+- [Testing with feedback enhances overall cued recall more than restudying across obscure facts and Swahili–English word pairs over intervals up to 42 days](testing-with-feedback-enhances-recall-over-restudy.md) — related

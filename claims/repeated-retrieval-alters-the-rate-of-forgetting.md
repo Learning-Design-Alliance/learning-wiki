@@ -93,3 +93,4 @@ The chapter reports, citing Carpenter et al. (2008), three experiments with fina
 - [Savings after 1 day seems higher than expected, suggesting a jump upwards at the 24-hour point](savings-jump-after-24-hours.md) — related
 - [In the Roediger and Karpicke (2006) testing-effect data, the study condition follows a power function while the test condition follows a linear function](testing-effect-function-form-difference.md) — related
 - [Forgetting rate of a learning event depends on activation at practice time, capturing the spacing effect](decay-depends-on-activation-spacing-effect.md) — related
+- [Testing reduces the rate of forgetting more than restudying according to power-function fits in two of three experiments, but ANOVA interactions were significant only in Experiment 2](testing-reduces-forgetting-rate-mixed-methods.md) — a narrower finding that bears on this claim

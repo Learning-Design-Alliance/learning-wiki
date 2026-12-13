@@ -55,3 +55,4 @@ Random-effects meta-analysis of 28 effect sizes from 21 chronic PA intervention 
 - [Physical activity interventions significantly improve mathematics-related skills in children (pooled ES 0.21)](pa-interventions-improve-mathematics-skills.md) — related
 - [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — related
 - [Chronic physical activity conferred a small, statistically significant improvement in working memory performance in healthy participants](chronic-pa-small-significant-wmp-meta-analysis.md) — a narrower finding that bears on this claim
+- [A meta-analysis of 44 studies found physical activity significantly related to improved cognition in children (overall ES=0.32), with effects varying by task type](chronic-exercise-related-to-children-cognition-meta-analysis.md) — related

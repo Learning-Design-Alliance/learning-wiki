@@ -48,3 +48,4 @@ Nonparametric ANOVA (Kruskal-Wallis, p < .002) across the five flipped classroom
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [The focus-on-students effect was not robust: significant in the ANOVA but not in non-parametric tests](focus-on-students-effect-not-robust.md) — related
 - [No significant difference in distinction grades by teaching methodology](no-methodology-difference-distinction-grades.md) — related
+- [Continuously reviewing learning objectives is associated with significantly higher grades in flipped classrooms](reviewing-learning-objectives-higher-grades.md) — related

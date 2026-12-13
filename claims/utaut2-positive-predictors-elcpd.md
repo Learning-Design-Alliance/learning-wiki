@@ -62,3 +62,4 @@ Structural equation model on the same 976-participant survey; the printed paths 
 - [In Model 3 with all possible relationships, a new direct effect of facilitating conditions on behavioral intention emerges (β= .111)](fc-to-bi-new-effect-model3.md) — related
 - Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
 - [Hedonic motivation was the strongest predictor of both habit and behavioral intention in computer science students' GenAI adoption](hedonic-motivation-dominates-genai-adoption.md) — related
+- [The performance expectancy construct within each individual model was the strongest predictor of intention and remained significant at all points of measurement in both voluntary and mandatory settings](performance-expectancy-strongest-predictor-all-time-points.md) — related

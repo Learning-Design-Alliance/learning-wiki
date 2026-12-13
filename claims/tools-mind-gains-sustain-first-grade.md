@@ -64,3 +64,4 @@ Three-level growth model across fall kindergarten, spring kindergarten, and fall
 - [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](tools-mind-kindergarten-academic-gains.md) — related
 - [By May, kindergarten children in Tools of the Mind classrooms made significantly greater reading progress than children in control classrooms, with three times as many reading at Grade 1 level or higher](tools-rct-greater-reading-progress.md) — reports the opposite
 - [First grade schooling does not uniquely accelerate reading growth relative to kindergarten schooling](first-grade-schooling-no-reading-growth-effect.md) — related
+- [Those with the poorest EFs consistently gain the most from any program that improves EFs](poorest-efs-gain-most-from-ef-programs.md) — reports the opposite

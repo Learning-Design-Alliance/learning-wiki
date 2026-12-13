@@ -50,3 +50,4 @@ Random-effects regression models in the REDI randomized controlled trial tested 
 - [The REDI intervention shows a non-significant trend favoring higher CLASS Instructional Support.](redi-instructional-support-trend.md) — related
 - [The REDI intervention improves positive emotional climate in Head Start classrooms.](redi-improves-positive-emotional-climate.md) — related
 - [REDI had no significant direct effect on high school GPA or on-time graduation, though significant mediated pathways suggest possible indirect influence.](redi-no-direct-gpa-graduation-effect.md) — related
+- [The Head Start REDI enrichment produced significant intervention effects on 7 of 11 directly targeted child skills, with effect sizes from .15 to .39](redi-significant-effects-seven-of-eleven-targeted-skills.md) — related

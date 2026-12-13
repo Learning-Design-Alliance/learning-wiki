@@ -49,3 +49,4 @@ The review narrates Koenka (2022), a cluster-randomized experimental study of 16
 
 ## Related Claims
 - [The grade effect on performance-avoidance goals persists when grading is accompanied by a formative comment, and comment-only feedback yields lower performance-avoidance than graded conditions](grade-with-comment-still-raises-performance-avoidance.md) — related
+- [Feedback comments alone raised subsequent interest in learning more than marks or marks plus comments (Butler, attributed)](comments-alone-increase-interest-butler.md) — related

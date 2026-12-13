@@ -63,3 +63,4 @@ The review's synthesis of twin and adoption research states "50 –80% of IQ var
 - [Choice of specific A-level subjects is more heritable (50–80%) and less influenced by shared environment (0–23%) than the choice to continue at A-level](subject-choice-more-heritable-than-continuation.md) — related
 - [In the US, genetic variance in intelligence rises with SES, from heritability of 26% at 2 SD below mean SES to 61% at 2 SD above](us-heritability-increases-with-ses.md) — a narrower finding that bears on this claim
 - [Procrastination shows sufficient cross-temporal and situational stability to be considered a personality trait](procrastination-trait-stability-test-retest.md) — related
+- [Individual differences in EFs reflect substantial genetic contributions: task heritabilities of .25–.55 rise to over .75 at the latent-variable level](ef-latent-heritability-over-75.md) — related

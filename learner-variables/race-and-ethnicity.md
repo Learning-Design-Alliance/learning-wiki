@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 308 claims (233 show a difference, 52 mixed, 23 no difference) · 236 studies (123 associational, 46 causal, 35 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 236 report an effect size · 306 claims rest on one study
+> **Evidence** · 310 claims (235 show a difference, 52 mixed, 23 no difference) · 237 studies (124 associational, 46 causal, 35 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 237 report an effect size · 308 claims rest on one study
 
 ## How to read this page
 
@@ -359,6 +359,8 @@ Race and ethnicity are social categories, recorded in most education research fr
 - [Teaching practices validating students' cultural backgrounds moderated the racial gap in Math, eliminating it in high-implementation classrooms but not in other subjects](../claims/cultural-background-practices-moderate-math-racial-gap.md) [~M] — an instructional effect differs by group
 - [Principals of color appear especially likely to have positive impacts on students and teachers of color](../claims/principals-of-color-positive-impacts.md) [+M] — an instructional effect differs by group
 - [A de-tracked accelerated mathematics reform increased the probability of students earning diplomas, with the largest gains for FSM-ineligible African-American/Latino students](../claims/detracking-reform-diploma-attainment-increase.md) [+M] — an instructional effect differs by group
+- [Faculty mindset beliefs predicted the racial achievement gap above and beyond faculty gender, race/ethnicity, age, teaching experience, and tenure status](../claims/mindset-predicts-gap-beyond-faculty-characteristics.md) [+M] — an instructional effect differs by group
+- [The racial achievement gap in STEM courses was nearly twice as large in courses taught by fixed-mindset faculty as in courses taught by growth-mindset faculty](../claims/fixed-mindset-faculty-twice-achievement-gap.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *For whom: does it narrow gaps for underrepresented and low-income students?* [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]

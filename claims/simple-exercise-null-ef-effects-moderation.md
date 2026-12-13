@@ -70,3 +70,5 @@ Study comparing 20 minutes of stationary bicycling at moderate intensity to watc
 - [Aerobic exercise improves executive functioning, most notably inhibitory control, in typically developing children, though evidence is tentative and one week-long study found no main effect](aerobic-exercise-improves-executive-function-children.md) — a broader claim this one bears on
 - [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](cognitively-engaging-exercise-ef-mixed-evidence.md) — a broader claim this one bears on
 - [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — related
+- [Acute moderate-intensity aerobic exercise improves children's inhibitory control and selectively improves reading achievement](acute-quantitative-exercise-improves-inhibitory-control-reading.md) — related
+- [Aerobic exercise or resistance training without a cognitive component produces little or no EF benefit](mindless-aerobic-exercise-little-ef-benefit.md) — a broader claim this one bears on

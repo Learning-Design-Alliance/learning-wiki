@@ -57,3 +57,4 @@ Cross-sectional correlational study of 162 second and third graders using hierar
 - [Self-image and learning mathematics anxiety, but not other metacognition dimensions or evaluation anxiety, predict mathematics achievement after controlling for IQ](self-image-lma-predict-math-achievement.md) — related
 - [Math anxiety predicts mathematics achievement in linear regression (R2=.357)](math-anxiety-predicts-achievement-regression.md) — related
 - [Math anxiety negatively correlates with math performance, controlling for general anxiety and word task performance](math-anxiety-underperformance-partial-correlation-daker-2023.md) — related
+- [The affective dimension of mathematics anxiety is more strongly negatively correlated with mathematics achievement than the cognitive dimension in school students](affective-dimension-more-negative-achievement-correlation.md) — related

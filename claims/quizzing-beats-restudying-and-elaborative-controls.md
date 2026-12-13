@@ -73,3 +73,4 @@ Meta-analytic moderator analysis of control-condition strategy across classroom 
 - [Practice tests are probably more effective than restudying for both retention of information and transfer of knowledge or skills.](practice-tests-probably-more-effective-than-restudying.md) — related
 - [Retrieval practice produced greater meaningful learning than elaborative concept mapping, including on inference and concept-map final tests (review-reported)](retrieval-practice-beats-concept-mapping.md) — related
 - [Retrieval practice's advantage over alternative learning strategies in classrooms is unresolved, with studies using stronger controls less conclusive](retrieval-practice-vs-alternative-strategies-unresolved.md) — related
+- [Testing effects with educational materials reflect processes beyond reexposure, since testing often beats additional study of the same target material](testing-effect-exceeds-restudy.md) — a narrower finding that bears on this claim

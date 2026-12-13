@@ -121,3 +121,5 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Perceived stress correlates negatively with self-regulation in study behavior among first-year psychology students](stress-negative-correlation-self-regulation.md) — related
 - [Mastery orientation negatively predicted support device use in the Obesity study, while self-regulation did not influence tool use](obesity-study-mastery-orientation-negative-tool-use.md) — related
 - [Hypertext-based acquisition of scientific content is associated with higher student motivation and academic performance and increased use of cognitive and metacognitive strategies](hypertext-science-learning-motivation-strategies.md) — related
+- [Negative activating emotions (anger, anxiety, shame) show variable linkages with learning but negative links with effort and performance](negative-activating-emotions-variable-learning-effects.md) — related
+- [Positive activating emotions (enjoyment, hope, pride) relate positively to motivation, flexible strategies, self-regulation, and GPA](positive-activating-emotions-linked-to-learning-and-gpa.md) — related

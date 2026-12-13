@@ -77,3 +77,4 @@ In the high-powered Experiment 2 (382 undergraduates), for participants who prac
 - [Overt student behavior is an unreliable proxy for covert cognitive engagement and instructional effectiveness](overt-behavior-unreliable-proxy-engagement.md) — related
 - [High representational fidelity of neural context reinstatement during covert retrieval predicted better verbal recall at both short and one-week delays](fmi-reinstatement-fidelity-predicts-recall.md) — related
 - [No significant difference in learning between overt (observable) and covert (mental) practice during film participation](overt-covert-practice-no-difference.md) — reports the opposite
+- [Retrieval practice benefits generalize across test direction and slow the rate of forgetting](retrieval-practice-generalizes-slows-forgetting.md) — reports the opposite

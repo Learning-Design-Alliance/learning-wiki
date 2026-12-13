@@ -62,6 +62,7 @@ Written feedback is one of the most powerful — and most variable — influence
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — the oral counterpart; written and conferenced feedback are often alternated in writing instruction
 - [3-2-1 Reflection](3-2-1_reflection.md) — a lightweight structure for learners to process and respond to feedback received
 - [Add a self-reflection section to weekly reports to counter corrective-feedback-only marking](self-reflection-weekly-reports-capstone.md)
+- [Design assessment so students can act on feedback and close the performance gap](closing-the-gap-resubmission-strategies.md)
 
 ## Examples
 - **Writing instruction with revision cycles** — Draft–comment–revise sequences in which the teacher's margin comments drive a mandatory second draft; the revision, not the comment, produces the gain.

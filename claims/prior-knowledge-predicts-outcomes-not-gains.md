@@ -50,3 +50,4 @@ The commentary reports a meta-analysis by Simonsmeier et al. distinguishing lear
 ## Related Claims
 - [Previous domain knowledge accounts for most of the variance in later achievement, considerably reducing the predictive impact of IQ and WM](domain-knowledge-dominates-later-achievement.md) — related
 - [Combining domain-identical pretests with cross-domain pretests, fluid intelligence, and/or sociodemographic covariates yields only small incremental gains in explained achievement variance](small-incremental-validity-beyond-ip.md) — related
+- [Success on recognition-style verification items did not predict success on the transfer-oriented prediction task](verification-does-not-predict-prediction-success.md) — related

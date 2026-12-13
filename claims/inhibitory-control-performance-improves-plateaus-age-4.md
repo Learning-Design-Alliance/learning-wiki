@@ -52,3 +52,4 @@ Meta-analytic POM-by-age curves (Figs. 1-3) across 198 studies show mean-level i
 - [Task-based inhibitory control (Stop Signal Task) improves curvilinearly from ages 11 to 15, with growth slowing around middle adolescence](sst-inhibitory-control-curvilinear-growth-adolescence.md) — related
 - Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier — related
 - [Inhibitory control tasks showed ceiling effects that increased from pretest to posttest in this sample](ic-task-ceiling-effects-kenya-pretest-posttest.md) — related
+- [Shifting reaches adult-like levels around age 15, with shift costs significantly greater for 7- and 11-year-olds than for 15-year-olds](shifting-adult-levels-age-15.md) — related

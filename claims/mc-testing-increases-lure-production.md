@@ -84,3 +84,4 @@ In the SAT II experiment, lure production on the final cued recall test rose fro
 - [Multiple-choice retrieval practice produced a negative suggestion effect (increased lure production on the final test) in Experiment 3, where restudy replaced direct feedback, but not in Experiments 1 and 2, which provided direct feedback](negative-suggestion-effect-feedback-dependent.md) — related
 - [Percentage repetition of correct responses was below 100% in a group measured before and after](repetition-percentages-below-100-contradict-one-trial.md) — related
 - [Wrong responses on intervening multiple-choice tests propagated to the final test, and corrective feedback diminished this negative effect of MC lures](mc-lures-propagate-false-answers-feedback-diminishes.md) — related
+- [Correct-answer feedback after errors greatly improves later recall, but feedback after correct responses makes essentially no difference](feedback-essential-only-after-errors.md) — related

@@ -77,3 +77,4 @@ Medical Emotion Scale self-reports before, during, and after training, analyzed 
 - [Groups receiving social comparison feedback showed more prominent negative emotions and joking, while the control group showed stronger positive-emotion connections to content discussion](scf-shifts-emotion-profile-toward-negative-emotion.md) — related
 - [Negative affect toward received feedback did not differ significantly between the AI-assisted and self-generated feedback groups](no-significant-affect-difference-ai-peer-feedback.md) — related
 - [The posited learning mechanisms (knowledge gap awareness, state curiosity, germane cognitive load, affect) did not differ between groups](learning-mechanisms-no-group-differences.md) — related
+- [Relief shows atypical correlational links: negative with relaxation and positive with anxiety (Study 1)](relief-atypical-correlations-study1.md) — related

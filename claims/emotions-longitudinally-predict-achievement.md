@@ -63,3 +63,6 @@ Longitudinal studies using AEQ trait or state scales with university students, w
 - [Students' negative emotional responses to elearning are interpretable as negative achievement emotions associated with maladaptive, rote learning strategies](negative-achievement-emotions-elearning-rote-strategies.md) — related
 - [Emotion-performance correlations are stronger when emotions are measured with the AEQ-M](aeq-m-measure-moderates-emotion-performance-correlations.md) — related
 - [Relations of activity emotions with performance are stronger in secondary school and weakest in tertiary settings](education-level-moderates-emotion-performance-relations.md) — related
+- [Hopelessness and boredom show uniformly negative linkages with motivation, strategies, self-regulation, and performance](negative-deactivating-emotions-uniformly-negative-linkages.md) — a narrower finding that bears on this claim
+- [Positive activating emotions (enjoyment, hope, pride) relate positively to motivation, flexible strategies, self-regulation, and GPA](positive-activating-emotions-linked-to-learning-and-gpa.md) — related
+- [Relief shows atypical correlational links: negative with relaxation and positive with anxiety (Study 1)](relief-atypical-correlations-study1.md) — related

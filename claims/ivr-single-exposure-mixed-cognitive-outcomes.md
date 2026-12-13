@@ -78,3 +78,4 @@ The article attributes to Christopoulos et al. (2022) a retention advantage for 
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — related
 - [No relative advantage or disadvantage of IVR can be determined compared to other electronic media](ivr-no-advantage-electronic-media.md) — related
 - [IVR showed a greater effect than passive control on theoretical knowledge in one of only two studies assessing that domain](ivr-theoretical-knowledge-two-studies.md) — related
+- [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — related

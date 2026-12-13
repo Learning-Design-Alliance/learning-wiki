@@ -134,6 +134,7 @@ Retrieval practice produces substantially more durable retention than restudying
 - [Divide lectures into 10-15-minute segments ending with low-stakes LLM-generated MCQ retrieval practice and immediate feedback](segmented-lecture-llm-retrieval-practice-immediate-feedback.md)
 - [Implement a range of frequent formative assessments that each count for a small portion of the grade](range-of-frequent-formative-assessments-low-anxiety.md)
 - [Embed effective strategies in classroom routines: low-stakes review quizzes, cumulative exams, study planners, and mixed math problem sets](classroom-routines-embed-effective-strategies.md)
+- [Use tests with feedback in lieu of restudying the same material, including flashcard practice in both directions](tests-with-feedback-instead-of-restudy.md)
 
 ## Examples
 - **Team-Based Learning** ([tbl.teamslearn.org](http://www.tbl.teamslearn.org)) — individual Readiness Assurance Tests taken before team discussion, with immediate appeal and feedback

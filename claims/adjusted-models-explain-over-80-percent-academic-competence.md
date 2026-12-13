@@ -48,3 +48,4 @@ Multiple regression analysis (Enter method, five models run separately by sex) i
 - [Leisure-time physical activity alone statistically significantly but modestly predicts overall academic competence in primary school children (about 3% of variance in girls, 4% in boys)](leisure-pa-modest-predictor-academic-competence.md) — possibly the same claim (merge candidate)
 - [Intensity of daily PA strongly predicts boys' reading competence in adjusted models](pa-intensity-predicts-boys-reading-competence.md) — related
 - [Level of anxiety was not associated with academic achievement in fully adjusted regression models at either time point](anxiety-not-predicting-achievement-latvia.md) — related
+- [Including the moderating variables suggested in the literature increased the predictive validity of most of the eight models beyond their original specifications](moderator-extensions-increase-predictive-validity.md) — related

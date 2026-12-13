@@ -72,3 +72,4 @@ Same population-of-schools estimation. The impact "amounted to 22% of a standard
 - [The growth mindset intervention increased tenth-grade advanced mathematics course enrolment overall, with larger gains in the highest-achieving schools](growth-mindset-increases-advanced-math-enrolment.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
+- [The NSLM online growth mindset intervention improved grades for lower-achieving 9th graders and increased advanced math course-taking](nslm-intervention-lower-achievers-grades.md) — related

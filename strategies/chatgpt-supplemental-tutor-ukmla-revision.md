@@ -49,6 +49,7 @@ The authors recommend students use ChatGPT to quiz themselves on practice items 
 
 - [Mastery Learning](mastery-learning.md)
 - [Use LLMs as supplements for theoretical learning while preserving hands-on training for practical skills](llm-supplement-theoretical-learning-ot.md)
+- [Use generative AI explanations as a supplementary source of novel insights for medical learners, especially when they answer incorrectly](ai-generated-explanations-for-medical-learners.md)
 
 ## Examples
 -

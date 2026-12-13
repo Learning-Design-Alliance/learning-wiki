@@ -52,3 +52,4 @@ A series of Group × Session ANOVAs on a cognitive test battery spanning percept
 - [Working memory training in older adults improved trained tasks and transferred to non-trained working memory measures](working-memory-training-transfers-untrained-tasks.md) — related
 - [Memory gains from method-of-loci training persist at four-month follow-up](mnemonic-training-gains-persist-4-months.md) — related
 - [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related
+- [Working-memory training transfers to the digit-span task but not to the reading-span task](transfer-to-digit-span-not-reading-span.md) — related

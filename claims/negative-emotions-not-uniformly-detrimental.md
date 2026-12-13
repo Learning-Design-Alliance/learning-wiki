@@ -57,3 +57,4 @@ Theoretical argument in the commentary's integration-versus-differentiation sect
 - [Having choice over exercise objects raises the emotional valence of children's learning experience in the ITS](choice-raises-emotional-valence-learning-experience.md) — a narrower finding that bears on this claim
 - [Avoidance goals show almost uniformly negative findings in Western cultures](avoidance-goals-uniformly-negative.md) — reports the opposite
 - [The approach/avoidance valence dimension shows no effects on information giving or information utilization](no-valence-dimension-effects-information-exchange.md) — related
+- [All three taxonomy dimensions contribute significantly to explaining variation in achievement emotion scores (Study 1)](facet-analysis-three-dimensions-significant-study1.md) — related

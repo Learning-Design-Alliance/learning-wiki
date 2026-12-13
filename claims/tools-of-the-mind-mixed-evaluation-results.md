@@ -68,3 +68,4 @@ The review reports that a randomized evaluation of the prekindergarten version "
 - [Tools of the Mind improves kindergarten mathematics in the full sample, with vocabulary and fluid-reasoning gains specific to high-poverty schools](tools-mind-kindergarten-academic-gains.md) — related
 - [Tools of the Mind alters stress response physiology in high-poverty schools: higher cortisol and lower salivary alpha amylase during assessment](tools-mind-stress-physiology-high-poverty.md) — related
 - [Previous research on the Tools preschool curriculum shows limited, mixed evidence, with positive effects tending to occur in low SES samples](prior-tools-preschool-research-mixed-evidence.md) — related
+- [Those with the poorest EFs consistently gain the most from any program that improves EFs](poorest-efs-gain-most-from-ef-programs.md) — related

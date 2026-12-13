@@ -131,3 +131,5 @@ Multilevel meta-analysis of 223 studies from research conducted 1992–2018 (pub
 - [The math anxiety-performance link is stronger when performance tests assess problem solving than calculation, and with custom than standardized tests](math-performance-measurement-moderates-anxiety-link.md) — a narrower finding that bears on this claim
 - [Math anxiety correlates negatively with math performance across studies published 2000-2018](meta-analytic-negative-math-anxiety-performance-link.md) — possibly the same claim (merge candidate)
 - [No effect of publication year on the math anxiety-performance link across 2000-2018](publication-year-no-moderation-math-anxiety-performance.md) — related
+- [Mathematics anxiety correlates negatively with mathematics performance, plausibly through avoidance and working-memory overload](math-anxiety-negative-performance-working-memory.md) — possibly the same claim (merge candidate)
+- [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](math-anxiety-related-to-test-anxiety-not-reducible.md) — related

@@ -69,3 +69,4 @@ Experiment 6 regression modeling on averaged data from 30 participants, with vis
 - [Visual working memory capacity can exceed five items when memory items are sufficiently simple](wm-capacity-exceeds-five-for-simple-items.md) — reports the opposite
 - [Neural (CDA) amplitude shows a complexity × set size interaction while behavioral K shows a robust complexity effect](cda-complexity-setsize-interaction-eeg.md) — related
 - [Cognitive load in concurrent storage-processing tasks has a negative linear effect on memory span](cognitive-load-negative-linear-span-effect.md) — related
+- [Working memory develops linearly from preschool through adolescence, with the age of mastery depending on task complexity rather than content domain](wm-linear-trajectory-complexity-dependent.md) — related

@@ -63,3 +63,4 @@ Descriptive statistics and bivariate correlations pooled across 10 plausible val
 - [Students who took the MOOC reported significantly higher growth mindset, perceptions of mathematics as creative, and lower fear of math than control students](mooc-improved-math-mindset-beliefs.md) — related
 - [Weak observed relationships between ANS measures and math achievement (r's ≈ 0.15) often vanish altogether when domain-general factors are controlled for](ans-math-weak-correlations-vanish-domain-general.md) — related
 - [Students who took the mathematical-mindset MOOC achieved significantly higher scores on SBAC mathematics assessments than control students](mooc-treatment-higher-sbac-math-scores.md) — related
+- [Growth mindset is positively correlated with academic achievement in large generalizable samples, with stronger associations among struggling students](mindset-achievement-correlation-large-samples.md) — related

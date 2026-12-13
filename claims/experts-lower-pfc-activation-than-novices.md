@@ -74,3 +74,4 @@ The review attributes this single longitudinal-component finding to reference [5
 - [Novices show greater prefrontal cortex activation than experts during standard surgical motor task performance](novices-greater-pfc-activation-standard-tasks.md) — possibly the same claim (merge candidate)
 - [PFC activation differences between novices and experts persist even when task performance is equivalent](pfc-differences-persist-despite-equal-performance.md) — possibly the same claim (merge candidate)
 - [Under high temporal demand, experts show increased PFC activation whereas novices show PFC depression](pfc-response-reversal-under-temporal-demand.md) — related
+- [With development, EF task performance shows increased localization and efficiency of neural activity, with children showing greater activation volume than adults](ef-neural-localization-efficiency.md) — related

@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 188 claims (121 show a difference, 32 mixed, 35 no difference) · 113 studies (62 causal, 18 associational, 15 review, 13 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 37 of 113 report an effect size · 183 claims rest on one study
+> **Evidence** · 189 claims (121 show a difference, 32 mixed, 36 no difference) · 114 studies (63 causal, 18 associational, 15 review, 13 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 37 of 114 report an effect size · 184 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -240,6 +240,7 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Repeated reading outperformed continuous reading and no-treatment comparison on standardized fluency and comprehension measures in the O'Connor et al. group study](../claims/rr-outperforms-continuous-reading-oconnor.md) [+M] — measured as an outcome of the instruction studied
 - [Working memory training improved reading in children with ADHD: word decoding quality and text reading speed and accuracy improved, with decoding-quality gains sustained eight months later](../claims/wm-training-improves-reading-adhd.md) [+M] — measured as an outcome of the instruction studied
 - [No treatment effects on oral reading fluency: DIBELS WCPM showed no group differences across all four conditions](../claims/dibels-wcpm-no-group-differences.md) [-W] — measured as an outcome of the instruction studied
+- [Multidimensional programs did not outperform controls on timed nonword reading efficiency (TOWRE NWRE) at 70 hours or one-year follow-up](../claims/multicomponent-no-advantage-timed-nonword-efficiency.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

@@ -54,3 +54,4 @@ Narrative review of prior studies, attributed as the article attributes them: Bl
 - [Facilitating condition has no direct effect on actual use of MALL, departing from prior literature.](facilitating-condition-no-direct-effect-use.md) — related
 - [Psychological readiness of the feedback receiver is perceived as a prerequisite for translating feedback into improvement](receiver-psychological-readiness-prerequisite.md) — related
 - [Self-reported hygiene attitudes and behaviors often diverge from actually observed hygiene behavior](self-reported-versus-observed-hygiene-divergence.md) — a narrower finding that bears on this claim
+- [The hypothesized intention-by-perceived-control interaction received little empirical support](tpb-intention-control-interaction-unsupported.md) — related

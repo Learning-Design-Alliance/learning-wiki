@@ -109,3 +109,6 @@ Cross-over trial in which 552 children aged 8–12 were randomized by school int
 - [Ten weeks of aerobically intense PE produced no significant between-group differences on any Cognitive Assessment System scale in 5-6 year olds](no-cas-differences-intense-pe-young-children.md) — related
 - [Simple repetitive acute aerobic exercise shows null effects on some EF components, with effects varying by age and EF component](simple-exercise-null-ef-effects-moderation.md) — a narrower finding that bears on this claim
 - [A 6-week high-intensity training regimen improves working memory in children more than an active control](hit-improves-working-memory-children.md) — a narrower finding that bears on this claim
+- [Exercise training shows little effect on children's global IQ, with early positive IQ results confounded by attention controls](exercise-little-effect-children-global-iq.md) — related
+- [Aerobic exercise or resistance training without a cognitive component produces little or no EF benefit](mindless-aerobic-exercise-little-ef-benefit.md) — reports the opposite
+- [Randomized controlled trials of chronic PA programs show significant improvements in executive function, with dose-response relationships for attendance and PA amount](rct-chronic-pa-executive-function-dose-response.md) — a narrower finding that bears on this claim

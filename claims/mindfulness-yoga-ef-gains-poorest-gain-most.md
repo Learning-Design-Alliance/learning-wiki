@@ -83,3 +83,4 @@ The review reports girls aged 10 and 13 randomly assigned to yoga or physical tr
 - [Age moderated intervention effects: younger children (7–9 years) gained more cognitive flexibility while older children (10–12 years) gained more working memory](age-moderation-ef-pa-effects.md) — related
 - [Most reviewed yoga and mindfulness interventions improved at least one social-emotional outcome in preschool-aged children](ymp-improve-at-least-one-sel-outcome-preschool.md) — related
 - [Children with lower baseline social-emotional functioning showed the largest gains from YMP](ymp-lower-baseline-children-benefit-most.md) — related
+- [Exercise that requires EF skills (thought, planning, WM, inhibitory control) produces EF benefits that mindless exercise does not](exercise-plus-cognitive-challenges-improves-efs.md) — related

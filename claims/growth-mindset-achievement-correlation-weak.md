@@ -109,3 +109,4 @@ Random-effects meta-analysis of 273 effect sizes from 162 independent samples (N
 - [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](mindset-indirect-effect-grades.md) — related
 - [The growth mindset intervention did not significantly increase non-low achievers' GPA across schools](no-gpa-effect-non-low-achievers.md) — related
 - [Growth mindset is positively associated with SRL strategies overall (pooled r = 0.40), with substantial heterogeneity across studies](growth-mindset-positively-associated-with-srl-overall.md) — related
+- [Growth mindset is positively correlated with academic achievement in large generalizable samples, with stronger associations among struggling students](mindset-achievement-correlation-large-samples.md) — related

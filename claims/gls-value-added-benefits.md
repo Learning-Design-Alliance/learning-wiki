@@ -49,3 +49,5 @@ The review attributes this to two value-added studies it describes: De Lorenzis 
 - [Students learning with iVR reported higher motivation but the control group felt they retained and understood concepts better](ivr-higher-motivation-control-better-retention-feeling.md) — related
 - [Undergraduate physiotherapy students who used iVR alongside traditional teaching scored higher on overall manual therapy performance one week later](ivr-complement-improves-manual-therapy-performance-score.md) — related
 - [IVR shows tentative advantages over practical hands-on exercises for conveying procedural knowledge, with medium to high effects](ivr-advantage-practical-exercise-procedural.md) — related
+- [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — related
+- [Enactment after a lesson improves procedural knowledge and transfer in IVR but not video](media-method-interaction-enactment-ivr.md) — a narrower finding that bears on this claim

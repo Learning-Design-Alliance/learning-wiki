@@ -79,3 +79,4 @@ Meta-analysis of 4 studies (248 students) on case analysis scores. The pooled es
 - [IWCL+CBL and LBL+CBL produce no significant overall difference in specialty physical examination proficiency in an otolaryngology clerkship](iwcl-cbl-no-difference-physical-exam-proficiency.md) — related
 - [Case review-based learning improves orthodontic examination scores compared with lecture-based learning](cbl-improves-orthodontic-exam-scores.md) — related
 - [Four technical skills—section-loss prevention, control false-negative prevention, adequate proteinase digestion, and avoiding non-specific staining—best discriminate PBL from LBL practical performance](roc-key-differentiating-ebers-ish-skills.md) — related
+- [Across 82 studies and 201 outcomes, meta-analytic findings favor problem-based learning with a small pooled effect (d = 0.13)](pbl-meta-analysis-small-positive-effect-82-studies.md) — related

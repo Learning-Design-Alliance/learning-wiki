@@ -53,3 +53,4 @@ Repeated measures ANOVA on 494 Push ball participants aged 3–17 and adults, ep
 - [Younger children's reliance on feedback control reflects a reliance rather than a preference: when adaptation is the only option (Launch ball), they do not adapt more and simply miss the target more](launch-ball-reliance-not-preference.md) — related
 - [No sex-related differences in adaptation (initial angle) or final angle were found in this visuomotor learning task across childhood](no-sex-differences-visuomotor-adaptation.md) — related
 - [After-effects of adaptation persist through washout in the youngest children, whereas older children and adults return toward baseline by the end of washout](aftereffects-persist-youngest-children-washout.md) — related
+- [Shifting reaches adult-like levels around age 15, with shift costs significantly greater for 7- and 11-year-olds than for 15-year-olds](shifting-adult-levels-age-15.md) — related

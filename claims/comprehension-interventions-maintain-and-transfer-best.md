@@ -52,3 +52,4 @@ Intervention-type and transfer analysis across outcome measures (Table 3) in the
 - [Normal readers profit least from reading intervention and lose their advantage over control groups by follow-up](normal-readers-profit-least-from-reading-intervention.md) — related
 - [Phonemic awareness interventions show a distinct follow-up advantage over phonics interventions (dw = 0.29 vs. dw = 0.07), contrary to the phonological linkage hypothesis](phonemic-awareness-beats-phonics-at-followup.md) — related
 - [Reading intervention effect sizes fade substantially over time, with a meta-analysis finding a 40 percent reduction within one year post-intervention](reading-intervention-effects-decline-posttest-to-followup.md) — related
+- [Treatment-versus-control effect sizes at posttest were .77 for phonemic decoding, .53 for word identification, and .40 for passage comprehension, declining by follow-up](effect-sizes-treatment-control.md) — related

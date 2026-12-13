@@ -47,3 +47,4 @@ Subgroup analysis by teacher sameness (Table 3): the same-teacher subgroup (4 st
 ## Related Claims
 - [Pooled PBL-vs-LBL effects show strong heterogeneity (I2 = 89.7%) attributed to different teachers, similar or same examination papers, and student groups over 100](heterogeneity-sources-pbl-cell-biology-meta-analysis.md) — related
 - [PBL's examination-score advantage holds across student majors, publication years, and class sizes, but heterogeneity remains high in all subgroups](pbl-exam-subgroup-analyses-heterogeneity.md) — related
+- [PBL meta-analytic results show a lack of homogeneity (Q = 954.27), indicating moderating factors need examination](pbl-outcomes-heterogeneity-q-954.md) — related

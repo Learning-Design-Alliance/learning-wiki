@@ -58,3 +58,4 @@ The review reports, citing two longitudinal studies, that externalizing problems
 - [Extracurricular physical activity participation is positively associated with academic performance (52% of associations) and linked to decreased high school dropout rates](extracurricular-physical-activity-positive-academic-associations.md) — related
 - [Mood and anxiety disorders are significant but weaker predictors of school dropout than externalizing disorders and substance use](internalizing-disorders-weaker-predictors-of-dropout.md) — related
 - [School dropout is a predictor of later internalizing problems, especially depression and suicidal ideation](school-dropout-predicts-internalizing-disorders.md) — related
+- [Adolescent snares (smoking, school dropout, teen parenthood) partially mediate but do not fully explain the link between childhood self-control and adult outcomes](adolescent-snares-partial-mediation.md) — related

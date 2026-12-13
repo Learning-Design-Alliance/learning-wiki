@@ -99,3 +99,6 @@ Narrative review describing a treadmill-walking study in individuals with Down s
 - [Acute moderate-intensity treadmill walking selectively improves inhibitory control on incongruent flanker trials in preadolescent children](acute-walking-improves-inhibition-incongruent-flanker.md) — related
 - [Cognitively-engaging aerobic exercise produces larger EF benefits than non-engaging aerobic exercise of equivalent intensity](cognitively-engaging-exercise-stronger-ef-effect.md) — related
 - [A 6-week high-intensity training regimen improves cognitive control in children more than an active control matched for enjoyment and motivation](hit-improves-cognitive-control-children.md) — related
+- [Acute single bouts of physical activity show beneficial but task-specific and mixed effects on children's cognitive performance](acute-pa-mixed-task-specific-cognition-effects.md) — related
+- [Acute moderate-intensity aerobic exercise improves children's inhibitory control and selectively improves reading achievement](acute-quantitative-exercise-improves-inhibitory-control-reading.md) — related
+- [Vigorous aerobic exercise interventions report cognitive gains while moderate school PE programs consistently fail to show them](vigorous-aerobic-dose-yields-cognitive-gains.md) — related

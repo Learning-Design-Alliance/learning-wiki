@@ -90,3 +90,6 @@ Narrative synthesis of 9 USMLE benchmark evaluation studies within the review's 
 - [Across 12 studies, ChatGPT-3.5 performed well in 4 medical exams, average in 4, and badly in 4](chatgpt-35-mixed-performance-twelve-medical-exams.md) — related
 - [GPT-4 outperformed ChatGPT-3.5 on medical exams, while ChatGPT-3.5 outperformed earlier GPT models](gpt-4-outperformed-chatgpt-35-medical-exams.md) — possibly the same claim (merge candidate)
 - [Large language models achieve a pooled accuracy of 0.51 on United States Medical Licensing Examination questions](llm-usmle-pooled-accuracy-0-51.md) — a broader claim this one bears on
+- [ChatGPT achieved accuracy at or near the USMLE passing threshold across Steps 1, 2CK, and 3 in open-ended and multiple-choice prompt formats without specialized training](chatgpt-near-passing-usmle-accuracy.md) — related
+- [The authors report ChatGPT outperformed PubMedGPT, a biomedical-domain-trained LLM, on USMLE-style questions (50.3% accuracy)](chatgpt-outperformed-pubmedgpt-authors-report.md) — related
+- [ChatGPT achieves 44-64% accuracy across four USMLE-aligned question sets, exceeding the 60% passing benchmark on NBME-Free-Step1](chatgpt-usmle-accuracy-four-datasets.md) — related

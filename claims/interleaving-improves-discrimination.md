@@ -173,3 +173,5 @@ narrow claim may be better supported than a general "interleaving improves learn
 - [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
 - [Participants judged massing more effective than spacing even when their performance favored interleaving](massing-judged-more-effective-despite-performance.md) — related
 - [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — related
+- [Spacing benefits do not extend to perceptual categorization tasks](no-spacing-effect-perceptual-categorization.md) — related
+- [Learners misapprehend the benefits of spacing: most perform better with spaced presentation but believe massed presentation helped more](spacing-benefits-misapprehended.md) — related

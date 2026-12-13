@@ -76,3 +76,4 @@ Coefficients of determination from the structural model (UB R² p = 0.01; PR R²
 - [Performance expectancy significantly predicts both behavioral intention and actual use of MALL.](performance-expectancy-predicts-intention-and-use.md) — related
 - [Physical activity intentions are positively associated with habitual physical activity, which in turn predicts life satisfaction](intentions-activity-life-satisfaction-chain.md) — related
 - Academic performance is only very weakly related to turnover intentions (corrected r = −.07) and unrelated to actual turnover — related
+- [The hypothesized intention-by-perceived-control interaction received little empirical support](tpb-intention-control-interaction-unsupported.md) — related

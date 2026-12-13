@@ -85,3 +85,4 @@ Table 4 entry for Ruiter et al. (2019), a non-randomized trial in which grade-8 
 - [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related
 - [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related
 - [A 20-week multi-faceted school-based physical activity intervention produced no significant improvement in flanker task accuracy or reaction time on congruent or incongruent trials in adolescents](school-pa-intervention-null-flanker-primary-outcomes.md) — related
+- [In-class physical activity programs integrated with academic instruction improve children's academic performance and in-class behavior](in-class-pa-academic-integration-improves-performance.md) — related

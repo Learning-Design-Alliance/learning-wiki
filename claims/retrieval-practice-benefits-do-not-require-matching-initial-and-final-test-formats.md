@@ -111,3 +111,5 @@ The chapter reports Rohrer et al. (2010), where "this retrieval practice activit
 - [In Experiment 2, retrieval practice nearly doubled performance on a route-based transfer final test (47% vs. 25%)](testing-effect-transfer-final-test-experiment-2.md) — a narrower finding that bears on this claim
 - [The chapter's review identifies learning conditions that promote transfer: sufficient original learning, presentation in multiple contexts, and an emphasis on metacognition](learning-conditions-that-promote-transfer.md) — related
 - [Increased retrieval practice use did not translate into better final exam performance; no significant condition differences on key concept or transfer scores](no-performance-effect-delayed-test.md) — related
+- [The testing benefit extends to items present on the intervening test but not required to be retrieved (the cues), and to final tests in the opposite direction](testing-benefit-spills-over-to-nonretrieved-items.md) — a narrower finding that bears on this claim
+- [The testing effect is larger for cued-recall final tests than for free-recall final tests](testing-effect-larger-cued-than-free-recall.md) — related

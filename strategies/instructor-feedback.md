@@ -58,8 +58,10 @@ Feedback is one of the most powerful influences on learning, but also one of the
 5. Fade over time: shift from directive correction toward prompts for self-assessment as competence grows.
 
 ## Related Strategies
+
 - [Action-Oriented Feedback](action-oriented-feedback.md) — the specific framing of feedback as a next action rather than a judgment
 - [5-Minute Writing Conferences](5-minute_writing_conferences.md) — brief dialogic feedback during the writing process
+- [Design assessment so students can act on feedback and close the performance gap](closing-the-gap-resubmission-strategies.md)
 
 ## Examples
 - **Writing instruction with revision cycles:** instructors comment on drafts against a rubric, students revise before grading — the structure used in portfolio-based composition programs such as [Calibrated Peer Review](https://cpr.molsci.ucla.edu/).

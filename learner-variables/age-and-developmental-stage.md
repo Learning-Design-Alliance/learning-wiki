@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 305 claims (201 show a difference, 64 mixed, 40 no difference) · 254 studies (102 associational, 55 causal, 38 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 35 of 254 report an effect size · 302 claims rest on one study
+> **Evidence** · 308 claims (203 show a difference, 65 mixed, 40 no difference) · 256 studies (104 associational, 55 causal, 38 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 36 of 256 report an effect size · 305 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -350,6 +350,9 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 - [Older students show significantly larger learning effects from CVS instruction in cross-sectional studies](../claims/age-moderator-cvs-learning-effects.md) [+W] — an instructional effect differs with it
 - [Between-school achievement differences (ρL3) are markedly smaller in German elementary school (median .11) than in secondary school (median .35)](../claims/german-rho-l3-elementary-vs-secondary.md) [+M] — learners who differ on it differ in outcomes
 - [Boys and younger students received more neutral and controlling communications and more praise from PE teachers](../claims/boys-younger-students-received-more-controlling-and-praising-communications.md) [+W] — an instructional effect differs with it
+- [Complex EF performance on the three CAS Planning tasks improves until at least age 15, with significant age differences on all three tasks](../claims/complex-ef-improves-until-age-15.md) [+M] — learners who differ on it differ in outcomes
+- [Planned Codes is more weakly related to reading and math achievement than the other EF tasks after age 7, with significant differences at ages 8–9 and 10–11](../claims/planned-codes-weaker-achievement-correlations.md) [~M] — learners who differ on it differ in outcomes
+- [The central executive's benefit for mathematics emerges with grade level, reaching a 1.75 point advantage by fifth grade](../claims/central-executive-math-benefit-grows-with-grade.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does being older at school entry, or older than one's classmates, give a lasting achievement advantage?* [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+M]

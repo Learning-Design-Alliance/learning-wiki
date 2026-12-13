@@ -52,6 +52,7 @@ The article recommends that educators and instructional designers create IVR env
 - [Adapt GPP scaffolding intensity to individual student proficiency](adaptive-gpp-scaffolding-strategy.md)
 - [Integrate VR simulation design with prebriefing, intuitive interfaces, adaptive difficulty, scenario variability, ergonomic hardware, and structured debriefing](vr-design-balance-usability-load-debriefing-strategy.md)
 - [Foster autonomy and curiosity-driven learning by embedding metacognitive processes and self-regulation elements into education](embed-metacognitive-srl-support-post-pandemic.md)
+- [Design IVR lessons to leverage presence and agency while managing cognitive load and supporting self-regulation](camil-instructional-design-strategy.md)
 
 ## Examples
 -

@@ -72,3 +72,4 @@ Within-group comparison in the Results section using cohort-based z-scores of SA
 - [The pattern of SCD weaknesses is consistent across identification criteria, but criteria identify widely differing proportions of children](scd-pattern-robust-across-identification-criteria.md) — related
 - [The vocabulary weakness of children with SCD is best characterized as a developmental delay rather than a developmental deficit](scd-vocabulary-weakness-developmental-delay-not-deficit.md) — related
 - [Children with unexpected poor comprehension show a profound vocabulary deficit despite average-to-above-average word reading](upc-profound-vocabulary-deficit-adequate-decoding.md) — related
+- [Specific comprehension difficulty is uncommon among middle school struggling readers: only 12% had isolated comprehension weaknesses and 37.5% of weak comprehenders had no decoding or fluency difficulty](specific-comprehension-difficulty-uncommon-middle-school.md) — related

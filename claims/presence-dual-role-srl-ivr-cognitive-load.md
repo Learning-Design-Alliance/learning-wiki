@@ -48,3 +48,4 @@ PLS-SEM structural model for the SRL group; the f² value of presence predicting
 - [Students' control and active learning positively predicted germane cognitive load in both SRL and NSRL IVR conditions](control-active-learning-predicts-germane-load-ivr.md) — related
 - [Extraneous cognitive load in IVR negatively predicted learning outcomes: environmental load reduced SRL gains in both groups, and instructional load reduced knowledge in the NSRL group](extraneous-load-negatively-predicts-ivr-outcomes.md) — related
 - [Self-reported extraneous cognitive load correlates negatively with germane load and with expected probability of success in an algebra task](extraneous-cognitive-load-correlates-negatively-with-germane-load-and-probability-of-success.md) — related
+- [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — reports the opposite

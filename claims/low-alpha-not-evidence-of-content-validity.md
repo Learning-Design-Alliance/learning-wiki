@@ -55,3 +55,4 @@ Theoretical argument using an analogy of head circumference and body height as s
 - [The basic science process skills test used showed a Cronbach's Alpha of 0.876 across 10 items](basic-science-process-skills-test-reliability-0876.md) — a narrower finding that bears on this claim
 - [The 40-item tests showed poor to moderate reliability, with the pre-course test highly random (alpha −0.022)](anatomical-test-reliability-poor-moderate.md) — related
 - [The local cohesion inferences scale was unreliable in the computer-based dynamic assessment despite being reliable in paper-based preliminary testing](local-cohesion-inferences-scale-unreliable-computer-based.md) — related
+- [Cronbach's alpha is a lower-bound estimate of reliability under violations of tau-equivalence](alpha-lower-bound-tau-equivalence.md) — related

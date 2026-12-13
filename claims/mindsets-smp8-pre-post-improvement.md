@@ -54,3 +54,4 @@ Pre–post CLMM on the Repeated Reasoning dataset with a challenge random interc
 - [Students showed a large, statistically significant rise in Ability to Reason (SMP 2) scores from pre-test to post-test in one uncontrolled pre-post study of the Mindsets program (d ≈ 1.20)](mindsets-smp2-pre-post-improvement.md) — related
 - [Repeated Reasoning (SMP 8) benchmark levels improved linearly across all three time points (d ≈ 0.77) with no significant quadratic trend](mindsets-smp8-linear-trend.md) — related
 - [Ability to Reason (SMP 2) benchmark levels improved linearly across all three time points (d ≈ 0.78) with no significant quadratic trend](mindsets-smp2-linear-trend.md) — related
+- [Realistic effect-size benchmarks for educational interventions on real-world outcomes are far below .57 SD, making mindset effects noteworthy by comparison](educational-intervention-effect-size-benchmarks.md) — related

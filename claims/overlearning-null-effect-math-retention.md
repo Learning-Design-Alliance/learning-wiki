@@ -51,3 +51,4 @@ Experiment 2 randomly assigned 100 undergraduates to Hi Massers (9 problems) or 
 - [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](spacing-effect-non-rote-math-four-week-retention.md) — related
 - [Popular US mathematics textbooks devote 75%–92% of each assignment's problems to the immediately preceding lesson, fostering overlearning and massed practice](textbooks-foster-overlearning-and-massed-practice.md) — related
 - [Overlearning of associative structures reduced contextual recollection, with remember responses declining over 302 days](overlearning-declines-remember-responses-decontextualization.md) — related
+- [Overlearning yields short-term gains that fade: extra practice benefits disappear at longer retention intervals](overlearning-gains-fade-long-term.md) — reports the opposite

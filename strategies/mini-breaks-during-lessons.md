@@ -50,6 +50,7 @@ The brief recommends "incorporating short breaks like drawing, listening to musi
 - [Deliver classroom-based physical activity with an academic focus to potentially support both academic performance and overall physical activity levels](classroom-based-pa-academic-focus-strategy.md)
 - [Embed bodyweight resistance exercises such as squats into classroom active learning breaks](bodyweight-resistance-exercises-classroom-active-breaks.md)
 - [Use mind mapping, group discussion, music and brain games, and celebration across BBL stages to support conceptual understanding](bbl-stage-activities-strategy.md)
+- [Incorporate physical activity within schools via activity breaks or active lessons without fearing academic cost](school-pa-incorporation-strategy.md)
 
 ## Examples
 -

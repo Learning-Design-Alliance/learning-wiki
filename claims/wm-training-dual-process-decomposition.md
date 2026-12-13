@@ -54,3 +54,4 @@ Confirmatory factor analysis of performance data from 1300 children on the train
 - [Working memory capacity increases with age independently of knowledge, encoding speed, and articulation](developmental-capacity-gain-primary.md) — related
 - [Brain games produce statistically significant cognitive performance gains in older adults, but gains are modest and do not detect improvements over control tasks or produce far transfer](brain-gains-modest-no-far-transfer.md) — related
 - [Inter-individual differences, in particular initial WM capacity, influence successful application of the WM training intervention](initial-wm-capacity-mediates-training-response.md) — related
+- [All four training groups improved monotonically and comparably on the trained dual n-back task, with training gains well fit by a linear function](nback-training-functions-linear.md) — related

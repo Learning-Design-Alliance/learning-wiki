@@ -54,3 +54,4 @@ Quasi-experimental comparison of 15-question immediate tests, Mann-Whitney test;
 - [Flipped classroom did not alter overall student performance on midterm tests or exam grades](fc-no-overall-performance-change.md) — related
 - [After introducing flipped classroom seminars, students showed higher activity, engagement and attendance and evaluated the seminars as very good learning activities](flipped-seminars-higher-engagement-dental.md) — related
 - [Short-term learning was significantly worse in the flipped classroom group on two of the five topics, contrary to the initial prediction](flipped-classroom-worse-short-term-learning-topics-3-4.md) — reports the opposite
+- [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — a broader claim this one bears on

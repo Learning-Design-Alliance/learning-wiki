@@ -55,3 +55,4 @@ Cross-sectional analysis of the overall sixth-grade sample (n = 1,091; 545 boys)
 - [Girls with low mathematics achievement are at higher risk of developing mathematics anxiety and poor mathematics attitudes than low-achieving boys](low-achieving-girls-higher-anxiety-risk.md) — a broader claim this one bears on
 - [Girls obtain higher grades and experience less negative affect in response to their grades than boys](girls-higher-grades-less-negative-affect.md) — related
 - [Female students obtain higher academic achievement in most models, but sex shows no significant differences in mathematics](sex-female-advantage-not-mathematics.md) — related
+- [Gender differences in AEQ emotions are small and setting-specific, replicating higher female anxiety](aeq-gender-differences-small-setting-specific.md) — a broader claim this one bears on

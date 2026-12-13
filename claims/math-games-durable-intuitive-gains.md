@@ -53,3 +53,4 @@ Randomized field experiment across 214 Indian preschools with 1540 children aver
 - [Playing mathematical board games at school significantly improved 3rd-grade students' ability to solve additive-change (transformation) problems](board-games-improve-additive-change-problem-solving.md) — related
 - [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — related
 - [Training with four digital learning app games improved preschoolers' mathematical competence gains compared to a control group](app-training-improves-tema3-gains-preschoolers.md) — related
+- [Whether exercise-induced cognitive gains endure after training termination is unknown, with quantitative effects predicted to fade and qualitative strategy-based gains predicted to persist](endurance-of-exercise-cognitive-gains-unknown.md) — related

@@ -60,3 +60,4 @@ Exploratory SEM pathway in 330 children; the article describes this as an explor
 - [Math anxiety correlates weakly with working memory (r = −.18), and WM's mediating role between anxiety and math achievement is negligible](wm-weak-link-negligible-mediation.md) — related
 - [Mathematics anxiety for learning is indirectly related to seventh-grade mathematics achievement through reduced in-class attention](math-anxiety-indirect-effect-through-attention.md) — related
 - [Processing speed is a single mediator of the relation between inattention symptom severity and mathematics and spelling performance, but not reading performance](ps-single-mediator-math-spelling-not-reading.md) — related
+- [Mathematics anxiety correlates negatively with mathematics performance, plausibly through avoidance and working-memory overload](math-anxiety-negative-performance-working-memory.md) — related

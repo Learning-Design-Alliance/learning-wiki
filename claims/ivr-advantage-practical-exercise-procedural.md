@@ -52,3 +52,4 @@ Review synthesis of studies comparing IVR with hands-on practice (Table 4). The 
 - [Value-added studies combining IVR with generative learning strategies (learning-by-teaching, enactment) found particular benefits, suggesting theoretically driven design elements maximize the medium's affordances](gls-value-added-benefits.md) — related
 - [iVR training has been reported as 34 times more cost-effective than a traditional course format](ivr-34x-more-cost-effective-than-traditional-course.md) — related
 - [Immersive and non-immersive VR video formats showed no significant difference in learning success for clinical procedures, though immersive VR was rated more positively](immersive-vs-non-immersive-vr-no-learning-difference.md) — related
+- [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — related

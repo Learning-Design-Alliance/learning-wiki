@@ -54,3 +54,4 @@ Comparison within the eight-group film experiment between groups that spoke thei
 - [Overt student behavior is an unreliable proxy for covert cognitive engagement and instructional effectiveness](overt-behavior-unreliable-proxy-engagement.md) — related
 - Practice between or during film demonstrations did not aid perceptual-motor learning — related
 - [Announcing an upcoming test did not significantly change learning from the participation film](test-announcement-no-learning-effect.md) — related
+- [The testing effect is driven by the covert act of retrieval rather than the outward production of a response](covert-retrieval-produces-testing-effect.md) — related

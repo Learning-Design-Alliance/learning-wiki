@@ -69,6 +69,7 @@ The review concludes that several types of school-based PA can be recommended to
 - [Develop children's exercise habits across the teaching process to secure the enduring effect of diverse exercise](develop-exercise-habits-enduring-effect.md)
 - [Design future school PA interventions with durations of three months to one year, web-based reinforcement, active breaks, and focus on female adolescents](future-school-pa-intervention-recommendations.md)
 - [Improve classroom-based physical activity interventions via remote teacher training, activity-monitor feedback, shared delivery, and higher-intensity lessons](apaac-future-design-recommendations.md)
+- [Incorporate physical activity within schools via activity breaks or active lessons without fearing academic cost](school-pa-incorporation-strategy.md)
 
 ## Examples
 -

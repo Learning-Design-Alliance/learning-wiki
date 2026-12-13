@@ -43,6 +43,7 @@ A concrete training activity in which educators learn to write behavioral object
 ## Related Strategies
 
 - [Teachers should check question levels with software after writing papers and be trained in preparing higher-order questions](check-question-levels-and-train-higher-order.md)
+- [Have students write, rank, and peer-evaluate questions at specified Bloom's levels to build study skills and metacognition](student-question-writing-and-ranking-strategy.md)
 
 ## Examples
 -

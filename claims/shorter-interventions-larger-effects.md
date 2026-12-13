@@ -50,3 +50,4 @@ Pairwise moderator comparisons in the combined random-effects meta-analysis trea
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — reports the opposite
 - [Monitoring tool effects were larger in shorter interventions, contrary to the duration hypothesis](monitoring-effects-larger-shorter-interventions.md) — related
 - [Game duration moderates the effect of game-based learning on motivation, with longer game sessions showing a larger effect than shorter sessions](longer-game-sessions-larger-motivation-effect.md) — reports the opposite
+- [Spacing of study sessions and video modality mediate learning attitude effects in flipped classrooms](spacing-and-video-modality-mediate-learning-attitude.md) — related

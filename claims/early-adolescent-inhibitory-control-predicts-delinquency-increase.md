@@ -75,3 +75,4 @@ Parallel prediction models using the parent-reported EATQ-R intercept (no growth
 - [The paper reports that delayed entry into adulthood has increased role ambiguity and individualized identity development in emerging adulthood](emerging-adulthood-delay-increases-role-ambiguity.md) — related
 - [Total childhood ADHD symptoms predict longer adolescent SSRT, but neither symptom domain shows specificity and early precursors do not predict SSRT](ssrt-predicted-by-total-childhood-adhd-symptoms-only.md) — related
 - [Lower temperamental effortful control at 36 months directly predicts reduced N2 amplitude in adolescence, above and beyond ADHD symptoms](early-effortful-control-predicts-adolescent-n2.md) — related
+- [Childhood inhibitory control predicts health, wealth, and law-abiding outcomes in adulthood, controlling for IQ, gender, social class, and home life](childhood-inhibitory-control-predicts-adult-outcomes.md) — related

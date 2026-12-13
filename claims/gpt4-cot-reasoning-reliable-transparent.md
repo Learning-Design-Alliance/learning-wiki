@@ -74,3 +74,4 @@ The chain-of-thought section states reliability was model-dependent: "Only the r
 - [Tailored prompt engineering consistently outperforms base models and chain-of-thought prompting across four LLMs for educational emotion and behavior analysis](prompt-engineering-outperforms-baselines-llm-emotion-analysis.md) — related
 - [Storing intermediate outputs in table format increases the reliability of passing information between prompts in a chain](data-table-intermediate-storage-prompt-chain-reliability.md) — related
 - [The article accounts for LLMs' apparent determinism on physics problems via constraint density, not a reasoning mode](constraint-density-explains-llm-stability.md) — related
+- [Every ChatGPT response provides logical justification for its answer selection, and internal question information appears in 96.8% of responses](chatgpt-responses-logical-justification-internal-info.md) — related

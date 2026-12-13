@@ -54,3 +54,4 @@ Anonymous post-class survey of all 269 participants, reported in Results §3.3, 
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [No significant difference was found between the teaching methods in improving interns' understanding of cerebrovascular diseases](3d-printing-pbl-no-difference-understanding.md) — reports the opposite
+- [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related

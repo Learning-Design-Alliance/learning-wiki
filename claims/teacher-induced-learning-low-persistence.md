@@ -51,3 +51,4 @@ Analysis of student-teacher linked administrative data for North Carolina examin
 - [PPTE responses become more likely to include solution-relevant terms after lecture coverage and exam studying, and the change persists](ppte-sensitive-to-course-coverage.md) — reports the opposite
 - [The rescaling artifact cannot by itself explain the majority of fadeout of early interventions or of teacher effects](rescaling-artifact-cannot-explain-majority-of-fadeout.md) — related
 - [About a third of the morning math effect persists over the next three years before fading, while the English GPA effect shows no persistence](morning-effect-persistence-three-years.md) — related
+- [Whether exercise-induced cognitive gains endure after training termination is unknown, with quantitative effects predicted to fade and qualitative strategy-based gains predicted to persist](endurance-of-exercise-cognitive-gains-unknown.md) — related

@@ -53,3 +53,4 @@ Quasi-experiment assigning 117 third-year clinical medicine students to FC (n = 
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related
 - [Students perceived FC+CBL as more beneficial than LBC for motivation, comprehension, critical thinking, patient management and teamwork](fc-cbl-perceived-benefits-questionnaire.md) — related
 - [The post-quiz advantage of the combined flipped classroom + PBL group is confined to clinical case analysis, with no significant difference in basic theoretical knowledge](flipped-pbl-advantage-clinical-case-analysis-only.md) — related
+- [The PBL–CBL group's quiz-score improvement from pre- to post-class was significantly larger than the traditional group's in a thyroid nodule course](pbl-cbl-larger-quiz-improvement-than-lecture.md) — related

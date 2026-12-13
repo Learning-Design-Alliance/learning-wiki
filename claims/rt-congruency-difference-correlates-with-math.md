@@ -67,3 +67,4 @@ Experiment 1 correlational analysis treating the RT difference between trial typ
 - [Spatial separation of digits congruent with the rules of arithmetic facilitates calculation performance](spatial-digit-grouping-facilitates-arithmetic.md) — related
 - [Children show a larger Stroop-like congruency effect than adults in non-symbolic magnitude comparison, which cognitive-control accounts attribute to poorer inhibition](children-larger-congruency-effect-poorer-inhibition.md) — related
 - [Fourth graders show a natural number bias in reaction times but not significantly in accuracy when comparing fractions](natural-number-bias-reaction-time-fraction-comparison.md) — related
+- [Inhibitory control is disproportionately difficult for young children: children are slower and less accurate on incongruent than congruent blocks, an effect absent in adults](inhibition-disproportionately-hard-for-children.md) — related

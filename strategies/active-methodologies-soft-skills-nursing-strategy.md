@@ -49,6 +49,7 @@ The article documents faculty-reported strategies for soft skills development: a
 - [Use interactive, student-centered reinforcement techniques such as puzzles in theoretical nursing courses](puzzle-reinforcement-theoretical-courses-strategy.md)
 - [Allocate 10–15% of curriculum hours to structured soft skills training with mandatory modules and OSCE/portfolio assessment](soft-skills-curriculum-hours-allocation-strategy.md)
 - [Higher education institutions should promote faculty continuous training in active methodologies](strategy-hei-faculty-training-active-methodologies.md)
+- [Stimulate flipped classroom effectiveness by structuring the learning process and targeting teacher training](structure-learning-process-and-teacher-training-strategy.md)
 
 ## Examples
 -

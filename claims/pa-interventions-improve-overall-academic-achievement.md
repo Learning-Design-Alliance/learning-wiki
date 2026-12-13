@@ -62,3 +62,4 @@ Random-effect meta-analysis pooling all 31 included studies simultaneously (pool
 - [School-based physical activity interventions show a small positive pooled effect on children's mathematics performance (d = 0.23) across 11 randomised trials](school-pa-small-positive-effect-math-meta-analysis.md) — a narrower finding that bears on this claim
 - [Physical activity interventions show beneficial effects on academic outcomes in pediatric populations](physical-activity-interventions-benefit-academic-outcomes.md) — possibly the same claim (merge candidate)
 - [Whole school interventions were not shown to significantly impact academic achievement at post-intervention](whole-school-no-academic-achievement-effect.md) — reports the opposite
+- [Physical activity and physical education have a neutral effect on children's academic achievement, with Evidence Category rating C](pa-pe-neutral-academic-achievement-category-c.md) — reports the opposite

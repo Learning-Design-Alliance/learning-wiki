@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 210 claims (135 show a difference, 38 mixed, 37 no difference) · 141 studies (64 causal, 30 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 54 of 141 report an effect size · 201 claims rest on one study
+> **Evidence** · 214 claims (138 show a difference, 39 mixed, 37 no difference) · 144 studies (65 causal, 32 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 55 of 144 report an effect size · 205 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -264,6 +264,10 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [Order of phonics and sight word training had no significant effect on reading outcomes in poor readers aged 7–12 with some phonics-related skills](../claims/training-order-no-effect-poor-readers.md) [-M] — measured as an outcome of the instruction studied
 - [Sixteen weeks of combined sight word and phonics training produces a moderate significant valid treatment effect on nonword reading accuracy regardless of training order](../claims/combined-training-nonword-accuracy-moderate-effect.md) [+M] — measured as an outcome of the instruction studied
 - [The short-term gains on trained foundational skills were fragile and dissipated once the Control group also received intervention](../claims/rali-gains-fragile-short-lived.md) [~M] — measured as an outcome of the instruction studied
+- [Both intervention groups' standard scores in word reading accuracy rose from approximately the 16th to the 73rd percentile, and phonemic decoding from the 5th to the 77th percentile, during first grade](../claims/dramatic-word-level-growth-intervention.md) [+M] — measured as an outcome of the instruction studied
+- [Simple addition fact retrieval predicted early word reading scores, the only mathematical cognition predictor of reading](../claims/addition-retrieval-predicts-word-reading.md) [+M] — measured as an outcome of the instruction studied
+- [The relation of decoding to fluency is stronger, and decoding to comprehension weaker, in struggling than in typical middle school readers](../claims/decoding-correlations-differ-by-reader-group.md) [~M] — learners who differ on it differ in outcomes
+- [Treatment-versus-control effect sizes at posttest were .77 for phonemic decoding, .53 for word identification, and .40 for passage comprehension, declining by follow-up](../claims/effect-sizes-treatment-control.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

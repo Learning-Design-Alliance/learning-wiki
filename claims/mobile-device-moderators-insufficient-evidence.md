@@ -75,3 +75,4 @@ The review's own moderator analysis plan (age, gender, screen size, dosage, SAMR
 - [Little reliable moderation by learner characteristics, with one exploratory gender interaction favoring women and non-binary students under constructive instruction](moderation-gender-interaction-exploratory.md) — related
 - [No statistically significant effect modifiers of the depression–attainment association were identified; gender and ethnicity findings were inconclusive](no-significant-effect-modifiers-depression-attainment.md) — related
 - [Insufficient data exist to identify which components of digital education interventions drive the greatest learning gains](insufficient-data-digital-education-active-components.md) — related
+- [Whether exercise-induced cognitive gains endure after training termination is unknown, with quantitative effects predicted to fade and qualitative strategy-based gains predicted to persist](endurance-of-exercise-cognitive-gains-unknown.md) — related

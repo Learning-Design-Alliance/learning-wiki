@@ -52,3 +52,4 @@ Supplemental direct comparison of the two maternal education groups on attended 
 - [Selective attention improves neural encoding of attended speech envelopes in children aged 7–12](attention-improves-speech-envelope-encoding-children.md) — related
 - [Developmental differences in selective attention are related to neural systems for deploying attention and managing response conflict, while deployed selective attention acts through similar neural mechanisms across ages](developmental-selective-attention-deployment-mechanisms.md) — related
 - [Training-driven improvements in distractor suppression, but not attended-signal accuracy, correlate with ADHD symptom improvement](distractor-suppression-correlates-adhd-improvement.md) — related
+- [Suppression and enhancement are dissociable mechanisms: older adults show normal enhancement of attended stimuli but little or no suppression of ignored stimuli](suppression-enhancement-dissociable-mechanisms.md) — related

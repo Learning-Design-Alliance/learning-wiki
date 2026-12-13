@@ -52,3 +52,4 @@ Controlled experiment with 68 UCLA undergraduates learning Swahili–English pai
 - [Items retrieved successfully more often during learning were more likely to be recalled on a final test, in two experiments and in a medical-student cross-over study](repeated-retrieval-success-predicts-final-recall.md) — related
 - [Participants' feedback-skipping decisions diverge from the optimal computer algorithm: they skip after some incorrect responses and fail to skip after many correct responses](skipping-decisions-diverge-from-computer.md) — related
 - [Self-regulated dropping of already-known items during restudy conferred no significant learning advantage and was sometimes mildly detrimental](dropping-known-items-no-learning-advantage.md) — related
+- [Study pace accelerates with repeated list passes, allowing more total passes than a fixed initial rate would permit](self-paced-study-rate-accelerates.md) — related

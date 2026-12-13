@@ -68,3 +68,4 @@ Table 4 data from Gilson et al's USMLE Step 1 difficulty analysis, where accurac
 - [LLM accuracy declines steadily as question complexity increases, from roughly 80% on recall questions to 28.6–33.3% on case-analysis questions, mirroring the human trend](llm-accuracy-declines-with-question-complexity.md) — possibly the same claim (merge candidate)
 - [ChatGPT-4's incorrect MRCP Part 1 answers showed no significant difference between factual recall and complex reasoning question types](mrcp-error-types-factual-recall-vs-reasoning-null.md) — related
 - [ChatGPT-3.5 underperformed its human counterparts on several exams but performed comparably on others](chatgpt-underperformed-human-counterpart-some-exams.md) — related
+- [ChatGPT accuracy decreases significantly as AMBOSS question difficulty increases on Step 1 without the Attending Tip](chatgpt-accuracy-declines-with-question-difficulty.md) — a narrower finding that bears on this claim

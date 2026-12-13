@@ -49,3 +49,4 @@ End-of-year CLASS observation in the REDI randomized controlled trial; the artic
 - [The REDI intervention improves classroom management, especially proactive-preventive strategies.](redi-improves-classroom-management.md) — related
 - [The REDI intervention improves positive emotional climate in Head Start classrooms.](redi-improves-positive-emotional-climate.md) — related
 - [The REDI intervention increases Head Start teachers' child-directed talk, decontextualized utterances, and richness-sensitivity of language.](redi-increases-teacher-talk-quality.md) — related
+- [The Head Start REDI enrichment produced significant intervention effects on 7 of 11 directly targeted child skills, with effect sizes from .15 to .39](redi-significant-effects-seven-of-eleven-targeted-skills.md) — related

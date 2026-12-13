@@ -88,3 +88,4 @@ The review describes a 40-minute soccer practice study using Go/No-Go and 2-back
 - [A 9-month afterschool physical activity program improved cardiorespiratory fitness and the cognitive control of working memory, with ERP evidence of more effective cognitive control](kamijo-afterschool-fitness-working-memory.md) — related
 - [Sport-specific disciplines relate to distinct executive functions: tennis and football with inhibitory control and working memory, with a larger tennis association in males](sport-disciplines-executive-functions-tennis-football.md) — related
 - [Soccer training-related cognitive gains were accompanied by neural adaptations in P300 amplitude and white matter integrity](soccer-training-neural-adaptations-cognition.md) — related
+- [Acute complex coordinative exercise and team games improve children's attention and memory encoding beyond moderate-intensity exercise](acute-qualitative-exercise-attention-memory-benefits.md) — related

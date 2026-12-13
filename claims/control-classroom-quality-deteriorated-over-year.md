@@ -50,3 +50,4 @@ Descriptive comparison of covariate-adjusted means (Table 3, Figures 1–3) from
 - [CSRP intervention significantly reduced negative classroom climate (teacher harshness or sarcasm), d = 0.64](csrp-reduced-negative-climate-head-start.md) — related
 - [The REDI intervention improves classroom management, especially proactive-preventive strategies.](redi-improves-classroom-management.md) — related
 - [CSRP intervention improved teacher sensitivity (d = 0.53), significant only once covariates were included](csrp-improved-teacher-sensitivity.md) — related
+- [The Head Start REDI enrichment produced significant intervention effects on 7 of 11 directly targeted child skills, with effect sizes from .15 to .39](redi-significant-effects-seven-of-eleven-targeted-skills.md) — related

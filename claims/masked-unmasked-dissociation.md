@@ -51,3 +51,4 @@ Communality analysis (vocabulary, then masked, then unmasked entered) across the
 - [Masked word recognition uniquely predicts silent reading fluency via the Find the Picture task](masked-word-recognition-predicts-silent-fluency.md) — a narrower finding that bears on this claim
 - [Automaticity is detectable in the orthography-to-phonology pathway using nonword trials](automaticity-op-pathway-nonwords.md) — related
 - [Backward masking produces a large, reliable accuracy decrement across all three reading tasks](masking-accuracy-decrement-all-tasks.md) — related
+- [Success on recognition-style verification items did not predict success on the transfer-oriented prediction task](verification-does-not-predict-prediction-success.md) — related

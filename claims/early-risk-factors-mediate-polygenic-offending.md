@@ -47,3 +47,4 @@ Analysis of childhood measures in both cohorts: correlations with lower scores i
 ## Related Claims
 - [Education-specific non-cognitive skills mediate polygenic score associations with academic achievement, with effects increasing across compulsory education](noncognitive-skills-mediate-pgs-achievement-developmentally-increasing.md) — related
 - [A polygenic score for educational attainment positively predicts reading and speaking skills in early childhood, later scholastic achievement, and adult economic security](pgs-predicts-skills-across-life-course.md) — related
+- [Childhood self-control predicts adult physical health problems in the Dunedin cohort even after controlling for social class origins and IQ](childhood-self-control-predicts-adult-health.md) — related

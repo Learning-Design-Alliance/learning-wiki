@@ -49,3 +49,4 @@ The review reports a single trial of three methods of manipulating content for l
 - [Animations appear to pacify learners: static-picture groups navigated far more actively than the animation group](animations-pacify-learners-navigation-imbalance.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [Multimedia learning materials supported self-paced review of difficult concepts, with auscultation skills highlighted as especially challenging](multimedia-materials-self-paced-review.md) — related
+- [Minor interactivity in a medical simulation outperformed learner-controlled simulation elements](minor-interactivity-beat-learner-control-medical-simulation.md) — related

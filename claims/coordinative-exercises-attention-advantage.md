@@ -86,3 +86,4 @@ A study by Budde et al. (2008), reported in this review, in which adolescent chi
 - [Enriched PE showed no differential effect on working memory updating or attention outcomes relative to traditional PE](no-differential-effect-working-memory-attention.md) — related
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related
 - [Acute moderate-intensity exercise shows weak-to-modest support for benefiting creativity, primarily divergent thinking](acute-moderate-intensity-exercise-benefits-divergent-thinking.md) — related
+- [Acute complex coordinative exercise and team games improve children's attention and memory encoding beyond moderate-intensity exercise](acute-qualitative-exercise-attention-memory-benefits.md) — possibly the same claim (merge candidate)

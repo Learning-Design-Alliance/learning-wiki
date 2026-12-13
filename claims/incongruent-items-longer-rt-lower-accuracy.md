@@ -65,3 +65,4 @@ Review of behavioral data collected in all 54 experiments using tasks with congr
 - [Congruent observation reduces error (overall d = -1.71) while incongruent observation increases error (overall d = 1.19)](congruent-versus-incongruent-observation-directional-effects.md) — related
 - [The correlation between ANS-task performance and mathematical performance appears significant only when incongruent trials requiring inhibition are considered](ans-math-link-incongruent-trials-inhibition.md) — related
 - [Spatial separation of digits congruent with the rules of arithmetic facilitates calculation performance](spatial-digit-grouping-facilitates-arithmetic.md) — a narrower finding that bears on this claim
+- [Inhibitory control is disproportionately difficult for young children: children are slower and less accurate on incongruent than congruent blocks, an effect absent in adults](inhibition-disproportionately-hard-for-children.md) — reports the opposite

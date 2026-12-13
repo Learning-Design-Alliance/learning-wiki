@@ -55,3 +55,4 @@ Three-level meta-analysis of 203 training-versus-control effect sizes from 33 ra
 - [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related
 - [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related
 - [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related
+- [Training on an adaptive dual n-back working-memory task produces larger gains in fluid intelligence than retesting alone in healthy young adults](wm-training-transfers-to-fluid-intelligence.md) — related

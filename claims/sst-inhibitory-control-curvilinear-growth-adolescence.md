@@ -55,3 +55,4 @@ Latent growth curve modeling of three annual Stop Signal Task assessments in a c
 - [Performance on inhibitory control measures improves with age, with some tasks reaching performance plateaus beginning around 4 years of age](inhibitory-control-performance-improves-plateaus-age-4.md) — related
 - [Reactive inhibition speed and accuracy improve with age between 8 and 11 years, while proactive response slowing does not increase with age](reactive-inhibition-improves-age-8-11.md) — related
 - Average and superior children develop at different levels and grow increasingly dissimilar with age, with superior children showing adolescent mental acceleration about one year earlier — related
+- [Shifting reaches adult-like levels around age 15, with shift costs significantly greater for 7- and 11-year-olds than for 15-year-olds](shifting-adult-levels-age-15.md) — related

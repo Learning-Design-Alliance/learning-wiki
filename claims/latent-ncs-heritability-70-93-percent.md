@@ -50,3 +50,4 @@ Univariate twin analyses of latent NCS factors in the TEDS cohort at ages 7–16
 - [GPAΔ is strikingly highly heritable (85%), exceeding the heritability of achievement itself (67%)](gpad-heritability-85-percent-exceeds-achievement.md) — related
 - [Heritability estimates are population-specific parameters, and the heritability of cognitive skills rises gradually through childhood and adolescence](heritability-population-specific-rises-through-childhood.md) — a broader claim this one bears on
 - [Twin and adoption studies suggest that 50–80% of IQ variation is due to genetic differences, with the range reflecting population heritability](iq-variation-50-80-percent-genetic.md) — a broader claim this one bears on
+- [Individual differences in EFs reflect substantial genetic contributions: task heritabilities of .25–.55 rise to over .75 at the latent-variable level](ef-latent-heritability-over-75.md) — related

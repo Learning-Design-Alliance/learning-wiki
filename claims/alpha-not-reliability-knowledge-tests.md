@@ -57,3 +57,6 @@ Theoretical argument in this commentary: for heterogeneous knowledge tests like 
 - [Available AI-dependence and attachment instruments follow three non-interchangeable measurement logics and do not converge on one stable construct](ai-dependence-scales-three-non-interchangeable-logics.md) — related
 - Reliability evidence in prescribing assessment studies generally employs Classical Test Theory — related
 - [Reliability is context-dependent rather than a static attribute of a measurement tool](reliability-context-dependent-not-static.md) — related
+- [Alpha is affected by test length, so a high alpha does not always mean high internal consistency](alpha-affected-by-test-length.md) — related
+- [Cronbach's alpha is a lower-bound estimate of reliability under violations of tau-equivalence](alpha-lower-bound-tau-equivalence.md) — related
+- [A very high value of alpha may be undesirable when developing a test, as it can indicate inefficient redundancy of items](very-high-alpha-may-indicate-redundancy.md) — related

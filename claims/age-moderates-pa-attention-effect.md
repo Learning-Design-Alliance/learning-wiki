@@ -68,3 +68,4 @@ Review's discussion of Caterino & Polak (1999), a school experiment with 177 chi
 - [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — related
 - [Fourth-grade children performed better on the Woodcock-Johnson Test following aerobic exercise compared to a control group](aerobic-walking-concentration-caterino-polak-1999.md) — related
 - [Participant age significantly moderated the effect of physical activity on working memory, with a positive and small effect size only for studies with average participant ages of 65 years or older](age-moderator-wmp-65-plus-small-effect.md) — related
+- [Acute single bouts of physical activity show beneficial but task-specific and mixed effects on children's cognitive performance](acute-pa-mixed-task-specific-cognition-effects.md) — related

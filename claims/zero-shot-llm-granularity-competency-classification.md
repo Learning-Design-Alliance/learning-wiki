@@ -83,3 +83,4 @@ Same zero-shot benchmark at binary granularity: the article prints accuracies of
 - [LLMs outperform a PoS-based baseline and a random baseline on word-level CEFR prediction of L2 learner writing, with the largest gains on ambiguous words](llms-beat-pos-baseline-word-level-cefr.md) — related
 - [CLIP-RN50x64 is the best zero-shot model on STEM, outperforming GPT-3.5-Turbo by 5.9 percentage points, but math improves only marginally](clip-best-zero-shot-math-hardest.md) — related
 - Zero-shot LLMs struggle to identify lazy thinking classes, and target-segment-only input generally outperforms review-plus-target input — related
+- [ChatGPT outperforms InstructGPT by 8.15% on average and both prior LLMs on all four datasets, while GPT-3 performs near random chance](chatgpt-outperforms-instructgpt-gpt3.md) — related

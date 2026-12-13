@@ -76,3 +76,4 @@ This NWEA research brief, announced June 2020, asks "Does entering school older 
 - [Following the 2021-22 kindergarten cohort through third grade tested whether redshirted students showed academic advantages](redshirted-cohort-third-grade-outcomes.md) — related
 - [The positive relationship between kindergarten entrance age and achievement primarily reflects skill accumulation prior to kindergarten rather than heightened in-school learning ability](entrance-age-advantage-reflects-prior-skill-accumulation.md) — related
 - [The entrance-age achievement association appears in the first months of kindergarten and declines sharply in subsequent years](entrance-age-gap-declines-after-kindergarten-entry.md) — related
+- [Older kindergarten entry age confers a mathematics advantage that is explained by better kindergarten number competence](kindergarten-entry-age-effect-mediated-by-number-competence.md) — related

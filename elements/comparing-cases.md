@@ -25,7 +25,7 @@ sources:
 # Comparing Cases
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 5 studies (4 causal, 1 quant-synthesis), `q3`–`q4` · 3 of 5 report an effect size
+> **Evidence** · 2 claims (2 for) · 6 studies (5 causal, 1 quant-synthesis), `q3`–`q4` · 3 of 6 report an effect size · 1 claim rests on one study
 
 ## Description
 Comparing cases is the element in which learners inspect two or more examples, solutions, texts, or scenarios side by side in order to notice meaningful similarities, differences, and governing principles. It is useful when the goal is abstraction, discrimination, or transfer beyond a single instance.
@@ -53,6 +53,7 @@ Comparing cases is the element in which learners inspect two or more examples, s
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
+- [Analyzing contrasting cases before a lecture leads students to predict outcomes using the concepts exemplified in the cases they analyzed, in a crossover interaction](../claims/contrasting-cases-before-lecture-crossover-predictions.md) [+M] — attached 2026-12-13 from Daniel L. Schwartz et al. (1998), which proposed "Contrasting-case instructional materials: simplified experimental designs and person-by-person data with a graphing task"; tests this page's relationship.
 
 ## Related Elements
 - [Non-Examples](non-examples.md)

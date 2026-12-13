@@ -51,3 +51,4 @@ This is the article's own interpretive claim about the body–mind relationship,
 - [A practice brief reviewing self-regulation interventions reports substantial benefits of mindfulness programs for cognitive and emotional regulation, stress and mental health in adolescents and young adults](mindfulness-programs-benefit-adolescent-regulation.md) — related
 - [Providers perceive interrelated mind-body benefits of yoga in arthritis spanning physical, mental, and social well-being](yoga-mindbody-benefits-perceived-arthritis.md) — related
 - [Students engaged with and reported benefits from the daily classroom meditation practice](student-journal-acceptability-mindfulness-module.md) — related
+- [Off-line cognition is body based: sensorimotor mechanisms evolved for perception and action are run decoupled to support thinking](offline-cognition-body-based-sensorimotor-simulation.md) — related

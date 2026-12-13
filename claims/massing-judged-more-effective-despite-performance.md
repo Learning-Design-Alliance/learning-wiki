@@ -68,3 +68,4 @@ Categorization performance in the same low-discriminability condition showed "19
 - [Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving](metacognitive-illusion-blocking-interleaving.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — a broader claim this one bears on
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
+- [Learners misapprehend the benefits of spacing: most perform better with spaced presentation but believe massed presentation helped more](spacing-benefits-misapprehended.md) — related

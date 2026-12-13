@@ -52,3 +52,4 @@ Authors' interpretation of the Meta-analysis 1 correlation distributions (readin
 - [Cognitive and reading skills share large amounts of genetic variance within domains](cognitive-reading-domains-share-genetic-variance.md) — related
 - [Genetic influences drive the phenotypic correlations between cognitive skills and reading components](genetic-influences-drive-cognitive-reading-correlations.md) — related
 - [Word decoding is significantly more heritable (.84) than mathematics (.60) and reading comprehension (.64) at age 12](word-decoding-more-heritable-than-math-and-comprehension.md) — related
+- [EF–achievement correlations are moderate to moderately large at all ages and follow a remarkably similar developmental pattern for math and reading, supporting a domain-general EF contribution](domain-general-ef-achievement-correlation-pattern.md) — related

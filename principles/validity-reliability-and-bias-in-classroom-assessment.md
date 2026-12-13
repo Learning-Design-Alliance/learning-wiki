@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 559 claims (311 for, 219 mixed, 29 against) · 420 studies (132 associational, 103 design, 75 causal, 53 review, 35 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 41 of 420 report an effect size · 547 claims rest on one study
+> **Evidence** · 561 claims (313 for, 219 mixed, 29 against) · 422 studies (132 associational, 103 design, 75 causal, 53 review, 37 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 41 of 422 report an effect size · 549 claims rest on one study
 
 ## Conditional relationship
 
@@ -403,6 +403,8 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Shifting from Eurocentric to Inuit-centric assessments enhanced success and engagement outcomes for educationally disadvantaged Inuit students](../claims/inuit-centric-assessment-enhanced-success-engagement.md) [+W] — attached 2026-12-12 from Townend G et al. (2025), which proposed "Use culturally responsive assessments that minimize linguistic and cultural biases and reflect the languages, values, and knowledge of non-dominant cultures".
 - [Curriculum-Based Language Assessment showed linguistic and content bias that did not accurately reflect the mathematical abilities of EAL/D students](../claims/cbla-linguistic-content-bias-eald-mathematics.md) [+W] — attached 2026-12-12 from Townend G et al. (2025), which proposed "Use culturally responsive assessments that minimize linguistic and cultural biases and reflect the languages, values, and knowledge of non-dominant cultures"; tests this page's relationship.
 - [Curriculum success rates vary by outcome rater perspective, with third-party raters (88%) detecting improvement more often than trainee self-assessment (45%)](../claims/empathy-training-success-varies-by-rater-perspective.md) [+W] — attached 2026-12-13 from Patel S et al. (2019), which proposed "Test empathy and compassion curricula with validated measures of actual patient perception rather than standardized patients or third-party raters".
+- [Alpha is affected by test length, so a high alpha does not always mean high internal consistency](../claims/alpha-affected-by-test-length.md) [+W] — attached 2026-12-13 from Mohsen Tavakol (2011), which proposed "Interpret alpha against the 0.70–0.95 range, treating values above 0.90 as possible redundancy".
+- [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha for multi-scale instruments can exceed the alphas of their component scales](../claims/alpha-not-unidimensionality-evidence.md) [+W] — attached 2026-12-13 from Taber (2018), which proposed "Authors reporting Cronbach's alpha should explain what the statistic represents, interpret values rather than cite arbitrary thresholds, and report alpha per single-construct scale rather than only for overall multi-scale instruments".
 
 ## Objective and learner-valued goal
 

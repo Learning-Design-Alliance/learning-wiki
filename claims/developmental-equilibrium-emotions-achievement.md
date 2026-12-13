@@ -51,3 +51,4 @@ Comparing freely estimated versus constrained reciprocal effects models for the 
 - [Enjoyment and math grades are linked by positive reciprocal effects over time](enjoyment-grades-positive-reciprocal-effects.md) — related
 - [Learning outcomes and skill transfer/retention show a bidirectional but developmentally asymmetrical longitudinal relationship, with prior learning exerting the stronger forward influence](lo-str-bidirectional-asymmetrical-coupling.md) — related
 - [The reciprocal relations model fits better than unidirectional alternatives, supporting reciprocal causation between emotions and achievement](reciprocal-model-superior-fit.md) — related
+- [Reciprocal emotion-achievement effects are invariant across the three German school tracks and across one-year intervals (developmental equilibrium)](emotion-achievement-effects-invariant-across-tracks-and-time.md) — related

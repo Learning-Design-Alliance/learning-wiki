@@ -70,3 +70,4 @@ In Experiment 2 (100 fourth graders) the same interaction was not significant ("
 - [In Experiment 3, individual learners showed greater forgetting over 24 hours than paired learners](condition-by-delay-interaction-experiment-3.md) — related
 - [Across all questions, final performance showed a main effect of learning condition and a large main effect of question type, with only a trend toward an interaction](omnibus-anova-condition-question-type-latimier.md) — related
 - [The retrieval (TTST) advantage appeared at both short (5 min) and long (24 h) retention delays, with no reliable evidence that it differed between them](ttst-advantage-not-different-at-5min-24h.md) — related
+- [The testing effect is larger for cued-recall final tests than for free-recall final tests](testing-effect-larger-cued-than-free-recall.md) — related

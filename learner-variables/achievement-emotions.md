@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 322 claims (221 show a difference, 69 mixed, 32 no difference) · 207 studies (74 associational, 68 causal, 19 review, 17 qualitative, 15 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 50 of 207 report an effect size · 318 claims rest on one study
+> **Evidence** · 329 claims (226 show a difference, 71 mixed, 32 no difference) · 210 studies (77 associational, 68 causal, 19 review, 17 qualitative, 15 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 50 of 210 report an effect size · 325 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -367,6 +367,13 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [At-risk writers reported lower writing enjoyment; enjoyment stayed stable for them but declined significantly for developing writers](../claims/enjoyment-lower-at-risk-declining-developing.md) [~M] — measured as an outcome of the instruction studied
 - [Emotional factors show a small positive relationship with academic achievement in children aged 6–12 years (r = 0.172)](../claims/emotional-factors-small-positive-academic-achievement-r0172.md) [+W] — learners who differ on it differ in outcomes
 - [Reviewed interventions produced positive effects on fun with boredom reduction in 10/45 studies and on perceived usefulness in several others](../claims/fun-boredom-usefulness-effects.md) [+M] — measured as an outcome of the instruction studied
+- [Achievement emotions relate to personality, control and value appraisals, and context perceptions as antecedents, and to strategy use, cognitive performance, and health problems as outcomes](../claims/nomological-network-achievement-emotions-antecedents-outcomes.md) [+W] — learners who differ on it differ in outcomes
+- [Adolescents' negative math emotions (anger, anxiety, shame, boredom, hopelessness) negatively predict subsequent math grades](../claims/negative-math-emotions-predict-subsequent-grades.md) [+W] — learners who differ on it differ in outcomes
+- [Emotion-achievement effects are weaker for standardized test scores than for end-of-the-year grades](../claims/emotion-effects-weaker-for-test-scores-than-grades.md) [~W] — learners who differ on it differ in outcomes
+- [Math achievement reciprocally predicts subsequent emotions: grades positively predict positive emotions and negatively predict negative emotions](../claims/achievement-predicts-subsequent-emotions.md) [+W] — learners who differ on it differ in outcomes
+- [Negative activating emotions (anger, anxiety, shame) show variable linkages with learning but negative links with effort and performance](../claims/negative-activating-emotions-variable-learning-effects.md) [~W] — learners who differ on it differ in outcomes
+- [Positive activating emotions (enjoyment, hope, pride) relate positively to motivation, flexible strategies, self-regulation, and GPA](../claims/positive-activating-emotions-linked-to-learning-and-gpa.md) [+W] — learners who differ on it differ in outcomes
+- [Reciprocal emotion-achievement effects are invariant across the three German school tracks and across one-year intervals (developmental equilibrium)](../claims/emotion-achievement-effects-invariant-across-tracks-and-time.md) [+W] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

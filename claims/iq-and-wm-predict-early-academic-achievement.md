@@ -103,3 +103,4 @@ Hierarchical regression analyses of the LOGIC longitudinal sample (assessments a
 - [General reasoning ability predicted students' baseline algebraic reasoning level](general-reasoning-predicts-baseline-algebraic-reasoning.md) — a narrower finding that bears on this claim
 - [Intelligence predicts verbal and visual working memory at pre- and post-test, but not metacognitive knowledge, in potentially gifted children](intelligence-predicts-wm-not-metacognition-gifted.md) — related
 - [Better baseline skills predicted greater improvement, while intelligence did not determine treatment response](baseline-skills-predict-ef-intervention-response.md) — related
+- [Early fluency in combining numerical sets, decomposition, and efficient counting for complex addition each predict consistent grade-to-grade mathematics advantages above domain general abilities](early-quantitative-competencies-predict-math-growth.md) — related

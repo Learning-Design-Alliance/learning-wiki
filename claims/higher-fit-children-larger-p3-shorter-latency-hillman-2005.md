@@ -49,3 +49,4 @@ A cross-sectional ERP oddball study by Hillman et al. (2005), reported in this r
 - [The magnitude of ERP prediction markers correlates with the behavioral reaction-time benefit of predictability](erp-prediction-markers-correlate-rt-benefit.md) — related
 - [Behavioral performance on the toddler Oddball task is uncorrelated with target P3 amplitudes and latencies](oddball-behavioral-performance-uncorrelated-p3-toddlers.md) — reports the opposite
 - [Longer target P3 latencies are associated with poorer sustained attention in toddlers](longer-p3-latency-poorer-toddler-sustained-attention.md) — related
+- [Physically fit children show faster cognitive processing and greater attention allocation on EEG measures than less fit children](fit-children-faster-processing-greater-attention-eeg.md) — possibly the same claim (merge candidate)

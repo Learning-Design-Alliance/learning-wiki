@@ -62,3 +62,4 @@ In the same quasi-experimental study, post-class basic knowledge scores showed "
 - [Reviewed studies measuring grades or scores concluded online CBL is either equivalent to or superior to traditional face-to-face delivery](cl-001-online-cbl-outcomes-equivalent-or-superior.md) — related
 - [Knowledge acquisition ability did not differ significantly between the PBL-CBL and LBL groups](no-difference-knowledge-acquisition-ability-icd.md) — related
 - [No significant difference between DPC and traditional groups in basic knowledge mastery ratings](dpc-basic-knowledge-mastery-no-difference.md) — related
+- [In the PBL–CBL group, clinical case analysis scores improved more than basic knowledge scores](pbl-cbl-case-analysis-gains-exceed-basic-knowledge.md) — related

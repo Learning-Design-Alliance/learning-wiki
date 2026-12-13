@@ -54,3 +54,4 @@ Results of the longitudinal retention testing at 1, 2, 3, and 5 years for the si
 - [The model captures Bahrick's crossover interaction between spacing and 30-day retention in Spanish–English vocabulary data](model-captures-bahrick-crossover.md) — related
 - [Conditions that make performance improve rapidly often fail to support long-term retention and transfer, while conditions that slow apparent learning often optimize it](rapid-performance-gains-fail-long-term-retention.md) — a broader claim this one bears on
 - [Spacing practice slowed acquisition: accuracy was higher for items presented at a short ITI than at a long ITI during the acquisition phase of Experiment 1](spacing-slowed-acquisition-short-iti-advantage.md) — related
+- [Overlearning yields short-term gains that fade: extra practice benefits disappear at longer retention intervals](overlearning-gains-fade-long-term.md) — related

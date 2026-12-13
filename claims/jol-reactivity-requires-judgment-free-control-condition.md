@@ -58,3 +58,4 @@ Authors' methodological conclusion drawn from the N = 161 experiment: making JOL
 - [Making judgments of learning produced overall negative reactivity: participants making JOLs recalled fewer word pairs than participants not making JOLs](jol-negative-reactivity-overall.md) — a narrower finding that bears on this claim
 - [Reactivity differs by rating scope: item-focused confidence ratings impaired rule learning while task-focused judgments of learning did not](rating-scope-confidence-versus-jol-reactivity.md) — related
 - [Both JOLs and JOFs reactively enhance cued recall of word pairs, with minimal difference between their reactivity effects](jol-jof-reactivity-word-pairs-cued-recall.md) — related
+- [Incidental weight cues affected metacognitive judgments but not recall performance](incidental-weight-cues-judgments-not-recall.md) — related

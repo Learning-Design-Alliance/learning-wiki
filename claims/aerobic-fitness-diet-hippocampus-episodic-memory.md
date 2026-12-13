@@ -56,3 +56,4 @@ Review article (Hassevoort, Khan, Hillman, & Cohen) on lifestyle factors, hippoc
 - [The authors propose aerobic fitness as a possible predictor of developmental cortical thinning and a pathway to enhanced cognition and scholastic performance](aerobic-fitness-possible-predictor-cortical-maturation-pathway.md) — related
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related
 - [The authors attribute the yoga effects to physical-activity-related brain changes, while noting research on mechanisms in children is very limited](yoga-mechanism-brain-changes-hypothesis.md) — related
+- [Physical activity and fitness relate to brain structure and function in regions supporting executive function and memory, with selective rather than global effects](pa-fitness-brain-structure-function-selective.md) — related

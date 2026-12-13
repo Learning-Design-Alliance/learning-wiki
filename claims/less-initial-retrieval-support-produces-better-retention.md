@@ -138,3 +138,6 @@ The chapter reports Carpenter (2009), in which weak associates were assumed to o
 - [Bolding keywords directs attention and modestly benefits retention in extended study, but testing provides a larger benefit](bolding-directs-attention-modest-benefit.md) — a narrower finding that bears on this claim
 - [Prior studies tentatively suggested the testing effect diminishes as required transfer increases, but this rested on comparisons of means rather than effect sizes](prior-studies-transfer-diminishes-testing-effect-tentative.md) — related
 - [Keyword-retrieval groups reached initial retrieval success rates near or above 50 %, while the non-keyword testing group stayed around 25 %, in the two-time condition](keyword-mnemonic-raises-initial-retrieval-success-rate.md) — related
+- [Items retrieved with fewer retrieval cues on intervening tests are better retained on a final test (Experiment 2)](fewer-cues-better-retention-exp2.md) — a narrower finding that bears on this claim
+- [Tested items are better retained on a final free recall test than studied items](tested-items-better-retained-than-studied.md) — related
+- [The testing effect is larger for cued-recall final tests than for free-recall final tests](testing-effect-larger-cued-than-free-recall.md) — related

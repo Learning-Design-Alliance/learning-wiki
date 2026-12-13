@@ -63,3 +63,4 @@ Retrospective cohort comparison of exam results: 97 FC students (2021–2022) ve
 - [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related
 - [FC physiology teaching yields higher scores in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
 - [Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching](micro-video-flipped-classroom-higher-pharmacology-test-scores.md) — related
+- [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — a broader claim this one bears on

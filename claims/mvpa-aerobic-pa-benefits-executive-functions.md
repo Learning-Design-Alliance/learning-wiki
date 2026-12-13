@@ -72,3 +72,4 @@ Exploratory three-level meta-regression on executive function outcomes reported 
 - [Physical-activity intensity significantly moderated working-memory outcomes, with a significant small effect only among low-intensity studies](pa-intensity-moderator-low-intensity-significant.md) — related
 - [Chronic aerobic training studies (at least 6 weeks, two-plus sessions weekly) show some utility for adult and childhood creativity, but with weak designs](chronic-aerobic-training-creativity-weak-designs.md) — related
 - [Cognitively-engaging aerobic exercise produces larger EF benefits than non-engaging aerobic exercise of equivalent intensity](cognitively-engaging-exercise-stronger-ef-effect.md) — related
+- [Vigorous aerobic exercise interventions report cognitive gains while moderate school PE programs consistently fail to show them](vigorous-aerobic-dose-yields-cognitive-gains.md) — related

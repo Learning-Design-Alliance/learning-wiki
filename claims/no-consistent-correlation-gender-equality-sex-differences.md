@@ -57,3 +57,4 @@ Correlational analysis (Table 3) of sex differences in mathematics and reading a
 - [Country-level gender inequality is significantly negatively correlated with academic achievement across three PISA cycles, regardless of gender and subject](gii-negative-correlation-country-level.md) — related
 - [Countries whose languages are gendered show larger average gender gaps in mathematics achievement than genderless or gender-neutral language countries](gendered-languages-pisa-maths-gap-correlation.md) — related
 - [The importance of achievement predictors varies with national development in four distinct patterns, with subjective factors most variable](four-patterns-global-variation-achievement-factors.md) — related
+- [Mathematics anxiety increases with age during childhood, and country-level anxiety is not consistently related to national mathematics achievement](math-anxiety-increases-with-age-country-patterns.md) — related

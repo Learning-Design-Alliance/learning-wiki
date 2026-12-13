@@ -73,3 +73,4 @@ Experiment 1 inference verification task (25 true/false inferences): the same 2x
 - [In Study 2 with a longer text and five SD amounts, greater seductive detail amount again worsened recall (b = −0.33, p = .005)](sd-amount-negative-recall-study2.md) — related
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — related
 - [In the lab study, adding irrelevant information impaired performance only among low-working-memory participants in the distal condition](irrelevant-info-impairs-low-kmax-distal.md) — a narrower finding that bears on this claim
+- [Inclusion of seductive details mediates the effect of prior knowledge on flipped classroom effectiveness](seductive-details-mediate-prior-knowledge-effect.md) — related

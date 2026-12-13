@@ -54,3 +54,4 @@ Results of the four MRAs in the 107-child longitudinal sample: for WJ Calculatio
 - [The set of executive-function and intelligence predictors of academic achievement differs across Grades 2, 4, and 6, with EF contributions appearing cumulative as students get older](ef-predictors-of-achievement-differ-across-grades.md) — related
 - [Executive functioning was not a significant unique predictor of first-grade reading in children with low number sense](ef-not-predictor-first-grade-reading.md) — related
 - [Teacher-rated behavioral inattention was not uniquely predictive of any grade 1 math outcome despite significant zero-order correlations](behavioral-inattention-not-unique-predictor.md) — related
+- [Complex EF correlates more strongly with applied problem-solving than with calculation, revealing intra-domain variability within math](ef-stronger-with-applied-problems-than-calculation.md) — related

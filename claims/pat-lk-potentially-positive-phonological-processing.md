@@ -80,3 +80,4 @@ Quasi-experimental study of 129 four-year-old low-income children in 10 Head Sta
 - REDI improves preschool language and literacy outcomes with a mean end-of-preschool effect size of +0.23 — related
 - [Sound box training favored over sound sort training on phonological processing (Maslanka & Joseph 2002), with substantively important but non-significant differences averaging +11 percentile points](sound-box-favored-over-sound-sort-maslanka-joseph.md) — related
 - [None of the three school-based interventions significantly improved preschoolers' phonological awareness](no-intervention-improved-phonological-awareness.md) — reports the opposite
+- [REDI significantly improved children's vocabulary, phonological awareness (blending and elision), and print knowledge showed a non-significant trend, but no effects emerged on grammatical understanding or sentence imitation](redi-language-emergent-literacy-gains.md) — related

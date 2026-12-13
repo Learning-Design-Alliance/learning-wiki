@@ -67,3 +67,4 @@ Same qualitative analysis; the article prints: "About half of the survey respond
 ## Related Claims
 - [Students who define intelligence as knowledge tend to agree with growth items and disagree with fixed items on the mindset scale, while abilities-definers span the range](intelligence-definition-shapes-mindset-scale-responses.md) — related
 - [Undergraduate students define intelligence in two distinct ways: as knowledge or as abilities](undergraduates-define-intelligence-knowledge-or-abilities.md) — related
+- [About one-third of a large undergraduate sample held beliefs in fixed intelligence (attributed)](one-third-undergraduates-fixed-intelligence.md) — related

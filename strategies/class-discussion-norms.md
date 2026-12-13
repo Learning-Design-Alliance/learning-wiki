@@ -108,6 +108,7 @@ Discussion produces learning only when students actually reason with one another
 - [Time educator intervention to the anger tipping point rather than suppressing anger from the outset](intervene-at-anger-tipping-point.md)
 - [Make disciplinary norms of thinking explicit for effective reflection](make-disciplinary-norms-of-thinking-explicit.md)
 - [Develop a framework for skilled reasoning-based classroom discussion with discussion goals, discussable questions, norms, and talk tools](reasoning-based-discussion-framework-strategy.md)
+- [Use classroom communication systems and structured peer dialogue to make feedback dialogic in large classes](clicker-feedback-dialogue-large-classes.md)
 
 ## Examples
 - **Accountable Talk sourcebook** (Institute for Learning, University of Pittsburgh) — provides norm sets, talk moves, and planning tools used across district-wide implementations: [https://ifl.pitt.edu](https://ifl.pitt.edu)

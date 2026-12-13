@@ -68,3 +68,4 @@ Post-rescue logistic regression on the same 316-item dataset showing the difficu
 - [The relationship between question difficulty and response latency is absent for Gemini Flash and weakly positive for GPT-5 Instant](difficulty-latency-correlation-model-specific.md) — related
 - [Gemini 2.5 Flash and GPT-5 Instant achieve identical 91.5% baseline accuracy on the German M2 examination but share only 16 of their 27 errors](t1-identical-accuracy-divergent-errors-m2.md) — related
 - [The 2-tiered rescue protocol corrects roughly one-third to one-half of T1 errors, raising final accuracy to 94.3% (Gemini) and 95.6% (GPT-5) with no significant system difference](two-tier-rescue-raises-final-accuracy.md) — related
+- [ChatGPT accuracy decreases significantly as AMBOSS question difficulty increases on Step 1 without the Attending Tip](chatgpt-accuracy-declines-with-question-difficulty.md) — a narrower finding that bears on this claim

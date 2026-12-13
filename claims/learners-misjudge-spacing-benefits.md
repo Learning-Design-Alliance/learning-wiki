@@ -145,3 +145,5 @@ Participants used a web-based programme to learn GRE-type vocabulary word pairs,
 - [Participants judged massing more effective than spacing even when their performance favored interleaving](massing-judged-more-effective-despite-performance.md) — a narrower finding that bears on this claim
 - [No discernible test-score benefit has been found from working long blocks of similar practice problems in immediate succession](no-discernible-benefit-long-blocks-similar-problems.md) — related
 - [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — related
+- [Learners misapprehend the benefits of spacing: most perform better with spaced presentation but believe massed presentation helped more](spacing-benefits-misapprehended.md) — a narrower finding that bears on this claim
+- [Given the opportunity to schedule their own studying, participants space their study significantly more than chance would predict](spontaneous-spacing-of-study.md) — related

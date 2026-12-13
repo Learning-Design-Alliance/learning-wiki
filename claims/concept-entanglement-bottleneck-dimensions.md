@@ -87,3 +87,4 @@ Same experiment, model M3 with one unaligned latent dimension: across random tri
 - [Concept whitening (CW) does not prevent information leakage: any concept is predictable from any latent dimension with over 95% accuracy despite satisfied purity criteria](concept-whitening-does-not-prevent-leakage.md) — related
 - [Joint training with an incomplete concept set (M2) yields downstream AUC 0.999 versus 0.875 for a standard network using ground-truth hard labels](incomplete-concept-set-joint-training-auc.md) — related
 - [Leakage through random concepts grows with concept count, and soft representations always outperform hard ones on the downstream task](random-concepts-leakage-grows-with-count.md) — related
+- [Humans predictably fall apart under time pressure on novel tasks, and many daily activities involve no inherent time pressure](time-pressure-novel-tasks-humans-fall-apart.md) — related
