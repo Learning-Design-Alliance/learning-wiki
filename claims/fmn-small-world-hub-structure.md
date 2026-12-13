@@ -53,3 +53,4 @@ Network analysis of the students' and researchers' forma mentis networks against
 - [Students' mindsets around logic reasoning showed positive associations, as in experts, but contrasted with negative mathematical jargon](logic-reasoning-positive-mindset-both-groups.md) — related
 - [KPNs of NCEE physics examinations are scale-free, strongly assortative, and mostly small-world networks](kpn-topological-properties.md) — related
 - [The physics-term network has power-law exponent γ = 4.08, resembling a random network without prominent hub nodes](physics-term-network-gamma-4-08-random-like.md) — related
+- [In a word-morph navigation game, participants learned to use hubs and high-closeness-centrality words as landmarks to improve performance](word-morph-game-network-landmarks.md) — related

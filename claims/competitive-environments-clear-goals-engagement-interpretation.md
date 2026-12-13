@@ -56,3 +56,4 @@ Authors' interpretation (e) from the article's Conclusions. The article offers n
 - [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — reports the opposite
 - [Group competition raised student interest and the authors attribute motivation gains to interest-based instruction](group-competition-raises-interest-motivation.md) — related
 - [Collaborative gains from active methodologies rely on structured roles, clear goals, shared rubrics, and teacher guidance](collaborative-gains-rely-on-structure-and-teacher-guidance.md) — related
+- [Four accounts propose the engagement–effectiveness relationship: mechanisms of action, unmeasured third variables, optimal dose, and effective features](engagement-effectiveness-four-accounts.md) — a broader claim this one bears on

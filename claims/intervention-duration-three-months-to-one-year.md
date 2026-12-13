@@ -54,3 +54,4 @@ The review's duration analysis across 45 interventions found "the interventions 
 - [AI intervention effects vary by duration: under three weeks largest (g = 6.538), over six weeks strong (g = 1.535), three to six weeks smallest (g = 0.605)](ai-intervention-duration-moderator.md) — reports the opposite
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — reports the opposite
 - [Longer VR interventions (at least 1 day) show larger score effects than interventions under 1 day](vr-anatomy-duration-moderates-effects.md) — related
+- [Shorter FMS interventions (under 6 months) show significantly higher effect sizes on overall FMS than longer interventions (6 months or more)](shorter-fms-interventions-larger-effects.md) — related

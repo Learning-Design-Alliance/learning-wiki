@@ -51,6 +51,7 @@ Based on its assessment of the evidence base, the review concludes that future r
 - [Design future cluster-randomized education trials with at least 24 schools (12 intervention, 12 control) and 24 children per school, plus placebo interventions and developmental-antecedent covariates](future-cluster-rct-design-recommendations-music-reading.md)
 - [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
 - [Future cultural safety training initiatives should include patient-related outcomes and use designs less prone to contamination, such as cluster RCTs](patient-related-outcomes-cluster-rcts-future-cultural-safety.md)
+- [Design future exercise interventions for schizophrenia with adequate weekly dosage, professional supervision, and complete outcome data](future-exercise-intervention-design-recommendations.md)
 
 ## Examples
 -

@@ -57,3 +57,4 @@ Incremental-validity analysis using a meta-analytically constructed correlation 
 - [Emotion regulation variables predict academic outcomes (GPA and academic honors) beyond Big Five personality traits and gender in high school students](era-predicts-academic-outcomes-beyond-big-five.md) — related
 - [Conscientiousness shows the strongest links to SRL and robustly predicts academic performance even after accounting for cognitive ability](conscientiousness-predicts-achievement-srl-link.md) — related
 - [Motivational constructs predict school achievement with importance at least comparable to intelligence, per the review's report of Steinmayr and Spinath](motivation-predicts-achievement-comparable-to-intelligence.md) — related
+- [Trait EI shows incremental validity over other predictors for task-induced stress outcomes](trait-ei-incremental-validity-task-stress.md) — related

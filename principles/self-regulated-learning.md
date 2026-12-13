@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 207 claims (93 for, 103 mixed, 11 against) · 145 studies (60 causal, 26 review, 23 associational, 17 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 37 of 145 report an effect size · 194 claims rest on one study
+> **Evidence** · 208 claims (94 for, 103 mixed, 11 against) · 146 studies (60 causal, 26 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 38 of 146 report an effect size · 195 claims rest on one study
 
 ## Conditional relationship
 
@@ -170,6 +170,7 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [Two years of SRL instruction increased classical Chinese reading strategy use more than teacher-centered instruction, with no additional benefit from out-of-class eLearning](../claims/srl-instruction-strategy-use-classical-chinese.md) [+W] — attached 2026-12-11 from Kit-Ling Lau et al. (2025), which proposed "Embed SRL instruction in subject-specific intervention designs rather than delivering generic SRL training"; tests this page's relationship.
 - [Metacognitive instruction improved eighth graders' near-transfer problem solving across both intervention rounds](../claims/metacognitive-instruction-near-transfer-packet-problems.md) [+M] — attached 2026-12-12 from Zepeda et al. (2015), which proposed "Teach planning, monitoring, and evaluation together with conditional knowledge of how they interrelate"; tests this page's relationship.
 - [SRL interventions were more effective for primary school students' mathematics performance (d = 0.96) than secondary school students (d = 0.23), per the meta-analysis the review reports](../claims/primary-more-effective-than-secondary-math-srl.md) [~W] — attached 2026-12-13 from Wang Y et al. (2020), which proposed "Design mathematics SRL interventions for older learners that are more intense and incorporate cognitive, motivational, and metacognitive elements"; tests this page's relationship.
+- [Self-efficacy, self-evaluation, and task strategies show the largest effect sizes among SRL strategies for Chinese students, while goal orientation and attribution show small ones](../claims/srl-key-strategies-self-efficacy-task-strategies-self-evaluation.md) [+M] — attached 2026-12-13 from Li J et al. (2018), which proposed "Prioritize improving self-efficacy, teaching task strategies, and guiding self-evaluation when fostering SRL in Chinese elementary and secondary classrooms".
 
 ## Objective and learner-valued goal
 

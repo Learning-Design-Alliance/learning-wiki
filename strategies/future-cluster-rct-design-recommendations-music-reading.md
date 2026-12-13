@@ -47,6 +47,7 @@ The authors' conclusion sets design parameters for future trials of music educat
 - [Use robust causal research designs (What Works Clearinghouse guidelines) for future emotion and digital learning studies](wwc-guidelines-emotion-digital-learning-research.md)
 - [Future active-classroom research should use adequately powered, well-randomized trials measuring a wide range of student outcomes](active-classroom-research-design-recommendations.md)
 - [Future music-training literacy studies should control IQ, SES, control-intervention content, training type and duration, and use random assignment](music-literacy-study-design-recommendations.md)
+- [Future music-training transfer studies should use random allocation plus an active control group and measure both cognitive and academic outcomes](rigorous-transfer-study-design-recommendation.md)
 
 ## Examples
 -

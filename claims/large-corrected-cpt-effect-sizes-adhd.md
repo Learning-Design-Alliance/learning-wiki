@@ -53,3 +53,4 @@ Random-effects meta-analysis of 47 between-groups CPT studies of children aged 6
 - [Increasing extrinsic motivation via reward and competition interacts with group membership in reducing attention-task differences between children with ADHD and TD children](motivation-group-interaction-attention-adhd.md) — related
 - [The motivation manipulation improved attention performance in children with ADHD but did not change TD children's performance](motivation-improves-adhd-not-td-performance.md) — related
 - [Effect sizes for performance over time (POT) in CPT studies of ADHD are only small to moderate](small-pot-effect-sizes-adhd.md) — related
+- [Gamification can invalidate a cognitive assessment: Retirement Party failed to detect the commission-error deficit in ADHD adults that the Continuous Performance Task-II detected](gamification-can-invalidate-assessment-retirement-party.md) — related

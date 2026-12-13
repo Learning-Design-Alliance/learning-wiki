@@ -100,3 +100,4 @@ For learning designers, the practical implication is risk management, not exploi
 - [Beyond prior achievement, predictor groups (IQ, grades, motivation and emotion, cognitive strategies, classroom/home environments, demographics) show smaller yet consistent contributions to predicting math achievement over time](predictor-groups-smaller-consistent-contributions-math.md) — related
 - [Teachers' trial-by-trial predictions about learners' performance track the actual performance of an independent sample of learners](teacher-predictions-track-independent-learner-performance.md) — related
 - [Rosenthal and Jacobson's classroom experiment found manipulated teacher expectations raised late-bloomer students' IQ scores](pygmalion-classroom-experiment-iq-gains.md) — related
+- [Positive teacher expectations, support and motivation have progressive effects on students, particularly lower-income students](teacher-expectations-support-lower-income-students.md) — related

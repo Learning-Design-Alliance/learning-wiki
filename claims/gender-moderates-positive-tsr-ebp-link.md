@@ -49,3 +49,4 @@ Meta-regression of the TSR-EBP link onto the proportion of male students; the ar
 - [There seems to be no need to differentiate between female and male students in TSR research and interventions](tsr-outcome-links-similar-female-male-students.md) — reports the opposite
 - [Negative indicators of affective teacher-student relationships are positively correlated with students' externalizing behavior problems](negative-affective-tsrs-positive-correlation-ebps.md) — related
 - [Positive indicators of affective teacher-student relationships are negatively correlated with students' externalizing behavior problems](positive-affective-tsrs-negative-correlation-ebps.md) — related
+- [The SRL–achievement association gradually declined from 1998 to 2016, while the moderating effect of the proportion of female was not found](srl-publication-year-decline-gender-null.md) — related

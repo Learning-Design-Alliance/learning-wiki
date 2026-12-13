@@ -56,3 +56,4 @@ Subgroup meta-analysis by teaching method for problem-solving abilities, reporte
 - [Cluster analysis identifies PBL + WeChat, TBL and CBL + WeChat as most promising for theoretical and practical performance with low dissatisfaction](cluster-analysis-pbl-wechat-tbl-cbl-wechat-most-promising.md) — related
 - [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — related
 - [CBL benefits are larger for nursing interns than for on-campus nursing students](cbl-larger-effect-nursing-interns.md) — related
+- [Discipline subgroups show PBL more appropriate in other health disciplines and acceptable in medicine compared to nursing and dentistry](pbl-discipline-subgroup-pattern.md) — related

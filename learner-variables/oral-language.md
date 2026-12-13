@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 233 claims (153 show a difference, 42 mixed, 38 no difference) · 164 studies (79 causal, 32 associational, 25 review, 23 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 50 of 164 report an effect size · 228 claims rest on one study
+> **Evidence** · 234 claims (153 show a difference, 43 mixed, 38 no difference) · 165 studies (79 causal, 32 associational, 26 review, 23 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 51 of 165 report an effect size · 229 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -313,6 +313,7 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Fine motor skills relate to language outcomes, but fewer studies test fine motor skills, so conclusions about relative importance cannot be drawn](../claims/fine-motor-language-evidence-limited.md) [+M] — measured as an outcome of the instruction studied
 - [Gross motor skills show concurrent and longitudinal relations with language outcomes across infancy to early childhood, with 75% of reviewed articles reporting significant links even with covariates](../claims/gross-motor-language-relations-review.md) [+M] — measured as an outcome of the instruction studied
 - [Growth in duration of independent sitting from 3 to 5 months predicts receptive vocabulary at 10 and 14 months even controlling for concurrent general motor skills](../claims/sitting-growth-predicts-receptive-vocabulary.md) [+M] — measured as an outcome of the instruction studied
+- [Teacher training in instructional language modification improved students' written expression and listening comprehension, but gains were not maintained](../claims/teacher-language-modification-training-effects.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

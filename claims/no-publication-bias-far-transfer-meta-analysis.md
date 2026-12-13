@@ -48,3 +48,4 @@ Moderator analyses of the far-transfer model. Duration of training was marginall
 - [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — related
 - [Placebo effects on far transfer occur in working memory training (about 0.15–0.20 SMD) but not in video-game training](placebo-effects-wm-training.md) — related
 - [Far-transfer effect sizes from music and working memory training are minimal or null when compared with active control groups, being inversely related to experimental design quality](far-transfer-effects-inversely-related-to-design-quality.md) — related
+- [Participants' age is not a significant moderator of music training transfer effects](age-not-significant-moderator-music-transfer.md) — related

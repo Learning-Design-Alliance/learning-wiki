@@ -51,3 +51,4 @@ Behavioral and ERP comparisons of Shape-Only vs Color-Shape conditions in the 18
 - [Adolescents with ADHD show poorer accuracy than non-ADHD peers on all conditions of a visual short-term memory task, with the largest drop on trials requiring WM updating](adhd-poorer-accuracy-wm-change-trials.md) — related
 - [Retrieval P3 discriminates Same from Different trials only in non-ADHD adolescents, indicating a failure of post-selection prioritization in ADHD](retrieval-p3-change-discrimination-only-non-adhd.md) — reports the opposite
 - [Encoding P3 amplitude is reduced in ADHD adolescents during visual WM encoding, in both early and late time windows](reduced-encoding-p3-adhd.md) — reports the opposite
+- [Attention, working memory, fluency, preparatory processing, and concept formation deficits do not discriminate ASD, ADHD, and ASD + ADHD groups](non-distinctive-ef-domains-asd-adhd.md) — related

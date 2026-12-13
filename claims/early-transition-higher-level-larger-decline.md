@@ -52,3 +52,4 @@ Latent change model (Model 13) on ELEMENT data; secondary students had a higher 
 - [Early transition to high-ability secondary schools elicits simultaneous contrast and assimilation effects, with the assimilation effect stronger than the contrast effect immediately after transition](early-transition-assimilation-stronger-at-t1.md) — related
 - [Girls exhibited a stronger decrease in mathematics ASC than boys over the school year, while school type did not predict ASC development](girls-stronger-asc-decrease-school-type-null.md) — related
 - [Students with and without an early transition do not differ in the normative stability of academic self-concept](no-normative-stability-difference.md) — related
+- [Academic self-concept and self-esteem tend to decline across the transition, though findings are inconsistent](self-concept-self-esteem-decline-transition.md) — a broader claim this one bears on

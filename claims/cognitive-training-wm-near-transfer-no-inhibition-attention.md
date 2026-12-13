@@ -67,3 +67,5 @@ Meta-analysis of laboratory outcomes across the 16 RCTs (8 trials verbal WM, 5 v
 - [Working memory training improves verbal working memory performance (near-transfer)](wm-training-verbal-wm-near-transfer.md) — possibly the same claim (merge candidate)
 - [Working memory training improves visuospatial working memory performance (near-transfer)](wm-training-visuospatial-near-transfer.md) — related
 - [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related
+- [In patients with acquired brain injury, WOME training replicates near transfer to untrained WM tasks and related daily-life benefits](wome-brain-injury-patients-near-transfer-daily-life.md) — a narrower finding that bears on this claim
+- [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related

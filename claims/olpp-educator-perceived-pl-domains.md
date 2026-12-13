@@ -85,3 +85,4 @@ In the knowledge and understanding domain, thematic analysis found "educators ob
 ## Related Claims
 - [Educators observed that loose parts play expanded preschoolers' movement repertoires beyond the skills captured by the TGMD-3](olpp-expanded-movement-repertoire.md) — a narrower finding that bears on this claim
 - [No intervention effect on preschoolers' fundamental movement skills assessed with the TGMD-3, with all skills increasing over time in both groups](olpp-no-fms-effect.md) — related
+- [Physical literacy and fundamental movement skills are not synonyms](fms-not-synonymous-with-physical-literacy.md) — related

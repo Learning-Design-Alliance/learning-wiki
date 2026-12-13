@@ -147846,5 +147846,225 @@
  "media-design\thigh-definition video teaching module\tbefore exposure to the module": {
   "label": "high-definition video teaching module vs before exposure to the module",
   "treatment_is_a": true
+ },
+ "active-learning\tCooperative Learning\tnot stated": {
+  "label": "cooperative learning vs non-cooperative instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL alone\tLBL": {
+  "label": "problem-based learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPBL plus LBL\tLBL": {
+  "label": "problem-based learning plus lecture-based learning vs lecture-based learning",
+  "treatment_is_a": true
+ },
+ "active-learning\tPeer Assisted Learning Strategies with repeated reading, error correction, summarizing, and prediction\tno-treatment comparison": {
+  "label": "peer-assisted learning vs no treatment",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning\tcomparison condition (not described)": {
+  "label": "cooperative learning vs non-cooperative instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning\tcomparison instruction": {
+  "label": "cooperative learning vs non-cooperative instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning method\tcomparison condition not described": {
+  "label": "cooperative learning vs non-cooperative instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning method\tcomparison condition, not specified": {
+  "label": "cooperative learning vs non-cooperative instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning method\tcomparison teaching conditions": {
+  "label": "cooperative learning vs non-cooperative instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tcooperative learning method\tunspecified comparison instruction": {
+  "label": "cooperative learning vs non-cooperative instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tdebate participation\tnon-debaters": {
+  "label": "debate participation vs no debate participation",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tDBCIs with control features allowing user choice\tDBCIs without or with fewer control features": {
+  "label": "greater vs lower autonomy support",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tbottom-up collaborative ownership with flexibility to adapt the innovation\ttop-down implementation approach": {
+  "label": "bottom-up collaborative ownership vs top-down implementation",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tgreater autonomy support before transition\tlower autonomy support before transition": {
+  "label": "greater vs lower autonomy support",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tempathy and compassion training with didactics and roleplaying\tmatched controls without the curriculum": {
+  "label": "Explicit curriculum-based instruction and practice vs no curriculum",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treading comprehension strategy instruction\tRead Naturally reading practice": {
+  "label": "Reading comprehension strategy instruction vs reading practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treading comprehension strategy instruction plus attribution retraining\tRead Naturally reading practice": {
+  "label": "Reading comprehension strategy instruction plus attribution retraining vs reading practice",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treading comprehension strategy instruction plus attribution retraining\treading comprehension strategy instruction": {
+  "label": "Attribution retraining plus strategy instruction vs strategy instruction alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttraining nurses before implementation\tinadequate training": {
+  "label": "Adequate pre-implementation training vs inadequate training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\ttraining plus continued support\tinadequate or initial-only training": {
+  "label": "Training plus continued support vs inadequate or initial-only training",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tdialogue-based CALL with corrective feedback\tdialogue-based CALL without corrective feedback": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\texplicit corrective feedback\timplicit corrective feedback": {
+  "label": "explicit corrective feedback vs implicit corrective feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tDOPS\tnot stated": {
+  "label": "DOPS vs routine assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tDOPS\troutine assessment": {
+  "label": "DOPS vs routine assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tDOPS\troutine assessment method": {
+  "label": "DOPS vs routine assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tDOPS\troutine assessment method or routine assessment program": {
+  "label": "DOPS vs routine assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tDOPS\troutine assessment without DOPS": {
+  "label": "DOPS vs routine assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tMini-CEX\tno intervention": {
+  "label": "Mini-CEX vs no intervention",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tMini-CEX\tno or voluntary Mini-CEX / existing assessment program": {
+  "label": "Mini-CEX vs no or voluntary Mini-CEX / existing assessment program",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tMini-CEX\tnot stated": {
+  "label": "Mini-CEX vs no intervention",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tformative DOPS\troutine assessment": {
+  "label": "DOPS vs routine assessment",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tmandatory formative Mini-CEX\tno or voluntary Mini-CEX or existing assessment program": {
+  "label": "Mini-CEX vs no or voluntary Mini-CEX / existing assessment program",
+  "treatment_is_a": true
+ },
+ "gamification\tRetirement Party gamified test\tContinuous Performance Test-II": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tSpace Code gamified cognitive task\tconventional measures of working memory, visuospatial ability, and processing speed": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tSpace Code gamified cognitive task\tconventional processing-speed measure": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tdialogue-based CALL with gamification\tdialogue-based CALL without gamification": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tfully gamified condition\tminimal motivational features": {
+  "label": "fully gamified vs minimally gamified",
+  "treatment_is_a": true
+ },
+ "gamification\tgamelike task-switching training\tnongamelike task-switching training": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamelike tasks\tnongamified versions": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamelike versions of decision-making tasks\tnongame counterparts": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamelike working-memory training\tnongamelike working-memory training": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamification elements such as leaderboards showing users' rank\tnot stated": {
+  "label": "leaderboard/rank display vs no leaderboard/rank display",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified Whack-a-Mole task\tconventional inhibition measure": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified Whack-a-Mole task\tconventional updating measure": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified cognitive assessment tasks\tnongamelike cognitive-task counterparts": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified cognitive tests\tnongamified cognitive tests": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified cognitive training\tnongamified cognitive training": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified cognitive training\tnongamified cognitive training or control": {
+  "label": "gamified/gamelike vs nongamified/nongamelike",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified conditions\tother gamified conditions": {
+  "label": "one gamified condition vs another gamified condition",
+  "treatment_is_a": true
+ },
+ "gamification\tminimal motivational features\tfully gamified condition": {
+  "label": "fully gamified vs minimally gamified",
+  "treatment_is_a": false
+ },
+ "gamification\tpersistent score display\tno persistent score display": {
+  "label": "persistent score display vs no persistent score display",
+  "treatment_is_a": true
+ },
+ "gamification\tpoints\tno points": {
+  "label": "points vs no points",
+  "treatment_is_a": true
+ },
+ "gamification\tsound effects\tno sound effects": {
+  "label": "sound effects vs no sound effects",
+  "treatment_is_a": true
+ },
+ "mastery-learning\trepeated reading of the same passage to a performance criterion with vocabulary instruction\trepeated reading of a new passage each session without a performance criterion": {
+  "label": "mastery learning vs non-mastery learning",
+  "treatment_is_a": true
+ },
+ "mastery-learning\trepeated reading to a high performance criterion (200 WCPM)\trepeated reading to a low performance criterion (123 WCPM)": {
+  "label": "higher vs lower mastery criterion",
+  "treatment_is_a": true
  }
 }

@@ -59,3 +59,4 @@ Random effects meta-analysis of 29 journal articles from Web of Science (2004–
 - [Evidence-based learning, blended learning and computer-based learning combined with STEM showed large significant effects on learning achievement](seitla-evidence-blended-computer-large-effects.md) — related
 - [AR applications have a medium positive pooled effect (ES = 0.517) on students' academic achievement compared with traditional learning methods](ar-medium-positive-effect-academic-achievement.md) — related
 - [Reconfigured teaching strategy subtopics yield a pooled effect size of ES = 0.497, a medium effect on student achievement](reconfigured-teaching-strategies-pooled-medium-effect.md) — related
+- [Self-regulated learning shows a small-to-medium pooled association with academic achievement among Chinese elementary and secondary students, with substantial heterogeneity across samples](srl-pooled-effect-chinese-students.md) — related

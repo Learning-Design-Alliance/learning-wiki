@@ -65,3 +65,4 @@ CFA (Proc TCALIS, maximum likelihood) on goal scores from MAP Reading and Mathem
 - The five well-being measures form a robust unidimensional structure replicating across both studies — related
 - [Exploratory factor analysis supports the unidimensionality of the simulation-based assessment rubric, with all 14 items loading 0.60–0.81 on a single procedural competence factor](efa-unidimensional-simulation-rubric-procedural-competence.md) — related
 - [A five-dimensional item response model fit the genetics assessment data significantly better than a unidimensional model, supporting the constructs' distinctness](five-dimensional-irt-fit-genetics-constructs.md) — reports the opposite
+- [A one-factor 'fraud' model fitted via SAM and MASEM on WVS correlation matrices fits reasonably well (RMSEA = 0.0230, SRMR = 0.0472)](sam-cfa-fraud-one-factor-fit.md) — related

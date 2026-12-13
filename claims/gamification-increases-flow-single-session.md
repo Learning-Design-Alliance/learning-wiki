@@ -52,3 +52,4 @@ Real-life randomized between-groups experiment; flow measured with the PPL-FSQ a
 - [Gamification increased the specific positive emotions interest and inspiration but not positive affect overall](gamification-increases-interest-inspiration.md) — related
 - [The laboratory pilot experiment showed no significant differences between the gamified and nongamified conditions, likely a power issue](pilot-experiment-no-gamification-differences.md) — related
 - [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](multiple-sessions-benefit-single-session-null.md) — related
+- [Gamification boosts participant motivation and engagement, and gamelike training tasks can increase training trial completion and accuracy in children with ADHD](gamification-increases-motivation-and-engagement.md) — related

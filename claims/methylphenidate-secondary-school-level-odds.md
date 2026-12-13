@@ -48,3 +48,4 @@ Ordinal logistic generalized linear models on self-reported secondary education 
 - [Children with ADHD taking methylphenidate scored higher on the educational achievement test than children with ADHD not taking medication, and nearly matched children without ADHD](methylphenidate-group-higher-achievement-test.md) — related
 - [Socioeconomic status does not differ between families of children with ADHD using methylphenidate and those not taking medication](ses-similar-medicated-unmedicated-adhd-groups.md) — related
 - [ADHD is the diagnosed mental disorder most strongly associated with ineligibility for upper secondary education among both male and female students in Sweden](adhd-strongest-ineligibility-association-sweden.md) — related
+- [Methylphenidate significantly improves math accuracy in children with ADHD, but the gain is small (3.0%)](mph-small-math-accuracy-improvement.md) — related

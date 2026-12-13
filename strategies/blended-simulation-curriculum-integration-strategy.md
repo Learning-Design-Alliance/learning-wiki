@@ -62,6 +62,7 @@ The review recommends embedding simulation into the fabric of surgical education
 - [Include simulation training with practice-and-feedback cycles in surgical fellowship curricula for uncommon procedures](simulation-practice-feedback-cycles-surgical-curriculum.md)
 - [Use an integrated laparoscopic surgical training program combining different training modalities](integrated-laparoscopic-training-program-strategy.md)
 - [Position INVEST as an integrated component of a staged laparoscopic curriculum, not a stand-alone curriculum](invest-within-staged-laparoscopic-curriculum.md)
+- [Use simulation-based assessment as one component of a multimodal assessment approach rather than as a stand-alone tool](multimodal-simulation-assessment-strategy.md)
 
 ## Examples
 -

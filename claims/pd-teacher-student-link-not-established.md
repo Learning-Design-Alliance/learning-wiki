@@ -1,0 +1,50 @@
+---
+type: claim
+title: The metasynthesis could not determine whether changes in teacher learning were associated with improvements in student outcomes, a stated limitation
+description: The metasynthesis could not determine whether changes in teacher learning were associated with improvements in student outcomes, a stated limitation
+id: pd-teacher-student-link-not-established
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-13
+evidence_strength: weak
+newest_evidence: 2015
+sources:
+  - id: carl-j-dunst-2015
+    resource: "https://doi.org/10.5897/ERR2015.2306"
+    title: "Carl J. Dunst, Mary Beth Bruder and Deborah W. Hamby. (2015). Metasynthesis of in-service professional development research: Features associated with positive educator and student outcomes. Educational Research and Reviews. https://doi.org/10.5897/ERR2015.2306"
+    author: Carl J. Dunst, Mary Beth Bruder and Deborah W. Hamby
+    q: 1
+    i: "?"
+    kind: quant-synthesis
+    rigour: 2
+---
+
+# The metasynthesis could not determine whether changes in teacher learning were associated with improvements in student outcomes, a stated limitation
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · quant-synthesis `r2` · `q1`
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q1 i?` Neither the primary studies nor the research syntheses explicitly related teacher outcomes to student outcomes, so the theory-of-change link remained untested. [→ Carl J. Dunst 2015](#carl-j-dunst-2015)
+
+## Evidence
+
+### Carl J. Dunst 2015
+
+Carl J. Dunst, Mary Beth Bruder and Deborah W. Hamby. (2015). Metasynthesis of in-service professional development research: Features associated with positive educator and student outcomes. Educational Research and Reviews. https://doi.org/10.5897/ERR2015.2306
+
+`q1 · i?` · `quant-synthesis · r2`
+
+Authors' stated limitation in the Discussion: there were no attempts to explicitly ascertain relationships between changes in teacher knowledge, practices, or attitudes and changes in student outcomes, which the authors call a shortcoming of many syntheses and of the metasynthesis itself. They call for next-generation studies establishing direct and indirect links.
+
+> "The metasynthesis, however, was not able to determine whether changes in teacher learning were associated with improvements in student outcomes as purported by a number of research synthesists."
+
+## Discussion
+
+
+## Related Claims
+- [Extended follow-up supports reinforcing in-service learning were associated with positive teacher and student outcomes, with replication in 13 of 15 research syntheses](pd-extended-follow-up-supports-positive-outcomes.md) — related
+- [In-service professional development including trainer introduction/demonstration, active authentic learning, reflection, and coaching or feedback is associated with positive teacher and student outcomes, with literal replication in all 15 research syntheses](pd-core-features-replication-all-15-syntheses.md) — related
+- [In-service training of sufficient duration and intensity (roughly 15 to 80+ hours) was associated with positive outcomes, with replication in 12 of 15 research syntheses](pd-duration-intensity-15-to-80-hours.md) — related

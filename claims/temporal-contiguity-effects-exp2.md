@@ -87,3 +87,4 @@ Experiment 2 significant modality by temporal contiguity interaction on matching
 - [Presentation order of sequential verbal and visual materials does not affect learning (Experiment 2)](no-order-effect-sequential-exp2.md) — related
 - [Contiguity principles: near placement and simultaneous presentation of corresponding words and pictures improve transfer](contiguity-principles-mayer-2008.md) — reports the opposite
 - [Temporal contiguity of simultaneous visual, spoken, and signed events may be unfavorable for DHH students](dhh-temporal-contiguity-unfavorable.md) — reports the opposite
+- [Effects are larger when practice and test modalities match; cross-modality transfer is limited](modality-matching-larger-effects.md) — related

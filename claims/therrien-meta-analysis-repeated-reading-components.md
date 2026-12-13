@@ -73,3 +73,4 @@ The article reports, citing Therrien (2004), that adult implementation beat peer
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — related
 - [Fluency interventions show mixed results, with adult-paired reading conditions yielding moderate to large effects and peer-paired conditions very low effects](fluency-interventions-mixed-results-adult-pairing.md) — related
 - [Continuous reading produced fluency and comprehension gains comparable to repeated reading, with no significant difference between the two conditions](continuous-reading-comparable-to-repeated-reading.md) — related
+- [Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization](rr-moderators-criterion-text-difficulty.md) — related

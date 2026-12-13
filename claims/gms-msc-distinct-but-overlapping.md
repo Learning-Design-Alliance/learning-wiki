@@ -46,3 +46,4 @@ In the study's path models (N = 115), GMS and MSC were strongly correlated, and 
 
 ## Related Claims
 - [Mathematics self-concept shows more limited and selective associations with engagement than generalized mathematics self-efficacy, including a negative association with agentic engagement](msc-limited-selective-engagement-associations.md) — related
+- [Impulsivity, risk-taking, and response disinhibition are distinct although overlapping breakdowns of self-regulation](impulsivity-risk-taking-disinhibition-distinct.md) — related

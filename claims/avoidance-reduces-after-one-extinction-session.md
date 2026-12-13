@@ -49,3 +49,4 @@ Extinction-phase analysis in the two experiments where the platform was present 
 - [A history of avoidance partially counters reinstatement of fear: Yoked controls showed more lever-press suppression than Avoiders at reinstatement test in Experiment 2, but not in Experiment 3](avoidance-history-partially-counters-reinstatement.md) — related
 - [Persistent or resistant avoidance after extinction is rare in this 2-day platform-mediated avoidance procedure, unlike the roughly 25% previously reported](persistent-avoidance-rare-two-day-pma.md) — related
 - [Two days of platform-mediated avoidance training are sufficient for male rats to acquire signaled avoidance of a tone-signaled foot shock](two-days-sufficient-pma-avoidance-acquisition.md) — related
+- [Avoidance responses persist after Pavlovian fear extinction, contradicting fear-reduction accounts](avoidance-persists-after-fear-extinction.md) — reports the opposite

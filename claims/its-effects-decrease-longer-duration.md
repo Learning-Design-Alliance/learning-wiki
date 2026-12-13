@@ -60,3 +60,4 @@ Subgroup meta-regression across intervention duration levels (K=12, 12, 38, 15 e
 - [AI intervention effects vary by duration: under three weeks largest (g = 6.538), over six weeks strong (g = 1.535), three to six weeks smallest (g = 0.605)](ai-intervention-duration-moderator.md) — related
 - [Interventions lasting three months to one year showed the greatest effects, while most interventions under three months showed no significant effects](intervention-duration-three-months-to-one-year.md) — reports the opposite
 - [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related
+- [Shorter FMS interventions (under 6 months) show significantly higher effect sizes on overall FMS than longer interventions (6 months or more)](shorter-fms-interventions-larger-effects.md) — related

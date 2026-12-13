@@ -53,3 +53,4 @@ Experiment 1 ANOVA on problem-solving transfer: the narration group outperformed
 - [Concurrent animation with narration improved problem-solving transfer over all other formats in the brake lesson replication](mayer-anderson-1992-concurrent-problem-solving-brakes.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related
 - [In one middle-school quasi-experiment, adding written text to spoken narration makes no significant difference to achievement with either abstract or concrete animation](redundancy-effect-not-significant-middle-school.md) — related
+- [Effects are larger when practice and test modalities match; cross-modality transfer is limited](modality-matching-larger-effects.md) — related

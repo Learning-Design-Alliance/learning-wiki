@@ -14,7 +14,7 @@ generated:
 # Autism Spectrum Disorder
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 36 claims (19 show a difference, 13 mixed, 4 no difference) · 19 studies (5 associational, 4 quant-synthesis, 4 review, 3 causal, 2 theoretical, 1 qualitative), `q1`–`q3` · 5 of 19 report an effect size · 35 claims rest on one study
+> **Evidence** · 44 claims (25 show a difference, 14 mixed, 5 no difference) · 21 studies (5 quant-synthesis, 5 review, 5 associational, 3 causal, 2 theoretical, 1 qualitative), `q1`–`q3` · 6 of 21 report an effect size · 43 claims rest on one study
 
 ## How to read this page
 
@@ -63,6 +63,14 @@ In the research autism appears as a population a design targets (communication s
 - [Parents of children at risk of ASD reported significantly greater reductions in autism symptoms and improved empathy after First Step, with non-significant medium effects on communication and cooperation](../claims/first-step-parent-reported-outcomes-asd-risk.md) [~M] — instruction changes it
 - [During the motor intervention, time spent in solitary playground engagement decreases significantly in the experimental group](../claims/motor-intervention-decreases-solitary-engagement.md) [+M] — instruction changes it
 - [Post-training balance, coordination and flexibility were significantly better in the ASD group than in the DS group](../claims/asd-outperformed-ds-post-training.md) [+M] — learners who differ on it differ in outcomes
+- [Age moderates EF impairment in ASD only for Working Memory, where the Youth (12–18) subgroup shows no significant difference from controls](../claims/age-moderates-working-memory-only-in-asd.md) [~M] — learners who differ on it differ in outcomes
+- [Attention, working memory, fluency, preparatory processing, and concept formation deficits do not discriminate ASD, ADHD, and ASD + ADHD groups](../claims/non-distinctive-ef-domains-asd-adhd.md) [-W] — learners who differ on it differ in outcomes
+- [Cognitive flexibility deficits are more characteristic of ASD than ADHD in most reviewed studies](../claims/flexibility-deficit-more-asd-than-adhd.md) [+W] — learners who differ on it differ in outcomes
+- [Executive dysfunction in ASD is not fractionated: effect sizes are similar across the six EF subdomains](../claims/asd-ef-impairment-not-fractionated.md) [+M] — learners who differ on it differ in outcomes
+- [Individuals with ASD show a moderate overall executive function deficit relative to neurotypical controls (Hedges' g = 0.48)](../claims/asd-moderate-overall-executive-dysfunction.md) [+M] — learners who differ on it differ in outcomes
+- [Planning deficits are more characteristic of ASD and ASD + ADHD than ADHD and TD children](../claims/planning-deficit-asd-asd-adhd.md) [+W] — learners who differ on it differ in outcomes
+- [Response inhibition deficits are more impaired in ADHD and ASD + ADHD groups than in ASD and TD groups](../claims/inhibition-deficit-adhd-asd-adhd.md) [+W] — learners who differ on it differ in outcomes
+- [The ASD + ADHD group shares flexibility and planning deficits with ASD and response inhibition deficits with ADHD](../claims/asd-adhd-additive-comorbidity-ef.md) [+W] — learners who differ on it differ in outcomes
 
 ### Differences found between autistic and non-autistic people
 - [Adults with ASD without intellectual disability show a large deficit in composite processing speed versus IQ-matched controls on standardized measures](../claims/asd-adults-processing-speed-composite-deficit.md) [+M] — learners who differ on it differ in outcomes

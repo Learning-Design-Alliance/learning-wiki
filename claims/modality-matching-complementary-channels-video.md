@@ -68,3 +68,4 @@ The essay reports, citing Mayer and Moreno (2003), Guo et al. (2014), and Thomso
 - [Visual puzzle-based representation can convey the Hong-Ou-Mandel effect without mathematical formalism](hom-effect-visual-explanation.md) — a narrower finding that bears on this claim
 - [Exploratory subgroup analyses suggest modality-matched Visual and Kinesthetic learners showed marginal, uncorrected performance improvements](modality-matched-subgroup-marginal-improvements.md) — related
 - [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — related
+- [Effects are larger when practice and test modalities match; cross-modality transfer is limited](modality-matching-larger-effects.md) — related

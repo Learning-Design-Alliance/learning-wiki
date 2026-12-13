@@ -72,3 +72,4 @@ The review's synthesis of brain-game studies, including Gates et al.'s review of
 - [Action video game training improved reading in dyslexic children while non-action training did not, with generalization limited](action-video-game-training-improved-reading-dyslexia.md) — a narrower finding that bears on this claim
 - [An 8-week maths app intervention produces no significant group differences in short-term memory or manual processing speed gains](no-gains-stm-processing-speed.md) — related
 - [Open physical games did not improve the other three dimensions of attention quality relative to closed games](open-games-no-effect-other-attention-dimensions.md) — related
+- [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related

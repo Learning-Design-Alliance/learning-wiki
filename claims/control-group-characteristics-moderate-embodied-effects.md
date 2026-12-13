@@ -53,3 +53,5 @@ Exploratory between-subject meta-regression of control group characteristics. Ef
 - [Control-group type (active vs. passive) slightly but significantly moderates n-back training transfer, with passive-control estimates higher](control-group-type-moderates-nback-transfer.md) — related
 - [Active embodied learning has a greater effect than passive embodied learning](embodied-learning-active-vs-passive.md) — related
 - [Enactment effects are larger in within-subject designs (g = 1.27) than between-subjects designs (g = 0.79)](enactment-larger-within-subject-designs.md) — related
+- [Active-control studies show significantly larger AVG training effects than passive-control studies (d = 0.81 vs 0.33), an effect confounded with age](active-vs-passive-control-avg-effects.md) — related
+- [Study design moderates read-aloud effects: between-subject studies show larger effects (d̄ = .61) than within-subject studies (d̄ = .15, non-significant)](study-design-moderator-between-within-subject.md) — related

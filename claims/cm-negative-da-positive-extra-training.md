@@ -49,3 +49,4 @@ Path analysis within a two-wave prospective SEM study of 243 Chinese collegiate 
 - [Motive for success mediates the associations of personal standard and doubts about action with extra training](ms-mediation-extra-training.md) — related
 - [Only personal standard, among perfectionistic strivings facets, is significantly positively associated with extra training](personal-standard-positive-extra-training.md) — related
 - [Personal standard, organization, doubts about action, and motive for success are positively associated with GPA, with motive for success mediating the personal-standard and doubts-about-action effects](perfectionism-gpa-mediation.md) — related
+- [Perfectionistic concerns in athletes display a maladaptive profile of motivation and emotion/wellbeing correlates and are unrelated to performance](pc-maladaptive-profile-athletes.md) — related

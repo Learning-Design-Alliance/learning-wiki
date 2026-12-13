@@ -52,3 +52,4 @@ Event-related fMRI multivoxel pattern stability analysis in a subgroup of 20 chi
 - [Meaningful engagement with AI as a co-regulatory partner is more likely from middle childhood onwards](ai-co-regulation-middle-childhood-onwards.md) — a broader claim this one bears on
 - [Hippocampal engagement during arithmetic problem solving increases longitudinally in children while prefrontal-parietal engagement decreases](hippocampal-engagement-increases-prefrontal-parietal-decreases.md) — related
 - [Longitudinal gains in children's retrieval fluency are predicted by increased hippocampal-neocortical functional connectivity, not by hippocampal activation levels](hippocampal-connectivity-predicts-retrieval-gains.md) — related
+- [In children, arithmetic fact retrieval problems elicit increased activity in the left hippocampus rather than the angular gyrus](children-fact-retrieval-hippocampus-activity.md) — related

@@ -52,3 +52,4 @@ The review grades this as strong evidence, based on six SRs and meta-analyses su
 - [Type of PA may moderate acute effects: coordinative exercises outperformed a normal PE lesson of the same intensity](coordinative-exercises-attention-advantage.md) — related
 - [Age may moderate acute PA effects on attention: effects appeared for 9–10 year olds but not 7–8 year olds](age-moderates-pa-attention-effect.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
+- [Acute moderate-intensity exercise shows weak-to-modest support for benefiting creativity, primarily divergent thinking](acute-moderate-intensity-exercise-benefits-divergent-thinking.md) — related

@@ -49,3 +49,4 @@ Three-level meta-analysis of 132 effect sizes from 46 named samples (N = 20,505)
 - [Self-assessed proficiency correlates more strongly with language attitudes than externally scored proficiency](self-assessment-stronger-attitude-proficiency-link.md) — a narrower finding that bears on this claim
 - [Attitude–proficiency correlations are stronger for foreign languages than for local languages](foreign-language-status-stronger-attitude-association.md) — a narrower finding that bears on this claim
 - [Local participants learning a foreign language show the strongest attitude–proficiency association; immigrant participants learning a local language the weakest](language-participant-context-moderates-association.md) — a narrower finding that bears on this claim
+- [Dialogue-based CALL practice has a significant medium effect on L2 proficiency development (d = 0.59)](dialogue-based-call-medium-overall-effect.md) — related

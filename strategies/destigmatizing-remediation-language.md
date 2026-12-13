@@ -42,6 +42,7 @@ The paper recommends moving institutional culture away from terminology implying
 
 - [Speak the Future, Design the Future (Changing the Discourse)](speak-the-future-design-the-future-changing-the-discourse.md)
 - [Normalize help-seeking through recorded testimonials, leadership messaging, and framing support as academic consultation](normalize-help-seeking-testimonials-consultation.md)
+- [Medical schools should destigmatize mental illness, promote help-seeking, and offer structured anxiety-reduction programs](medical-school-destigmatize-help-seeking-anxiety-programs.md)
 
 ## Examples
 -

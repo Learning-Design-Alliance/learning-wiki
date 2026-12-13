@@ -59,8 +59,10 @@ Writing models function as worked examples for a domain where the "procedure" is
 5. Return to the models during revision as reference points for self- and peer-evaluation.
 
 ## Related Strategies
+
 - Use of contrasting good and weak texts pairs naturally with erroneous-example analysis [Erroneous examples build conceptual knowledge.](../claims/erroneous-examples-build-conceptual-knowledge.md) [+M]
 - Model analysis followed by independent drafting mirrors example–problem sequencing [Example-problem sequences reduce cognitive load.](../claims/worked-example-problem-sequences.md) [+M]
+- [Provide genre-specific process-oriented feedback on source use, comparing students' logged processes to exemplary higher-scoring processes](process-oriented-source-use-feedback.md)
 
 ## Examples
 - **[The Writing Revolution](https://www.thewritingrevolution.org)** — Hochman & Wexler's method builds sentence-level and genre writing through explicit models and guided practice, with exemplars preceding independent composition.

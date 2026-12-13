@@ -51,3 +51,4 @@ Multi-group invariance testing (Models 6–10) on ELEMENT data; Model 10 constra
 - [Early-transition students show higher academic self-concept at both measurement points but a more substantial decline than regular-transition students](early-transition-higher-level-larger-decline.md) — related
 - [By the end of grade 5 the assimilation effect of early transition is weaker than the contrast effect, though still significant](assimilation-weaker-than-contrast-at-t2.md) — related
 - [Early transition to high-ability secondary schools elicits simultaneous contrast and assimilation effects, with the assimilation effect stronger than the contrast effect immediately after transition](early-transition-assimilation-stronger-at-t1.md) — related
+- [Academic self-concept and self-esteem tend to decline across the transition, though findings are inconsistent](self-concept-self-esteem-decline-transition.md) — related

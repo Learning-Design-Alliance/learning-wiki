@@ -53,3 +53,5 @@ Meta-regression with gender as covariate found no moderation for either dimensio
 - [The instrument used to measure perfectionism moderates its relationship with academic achievement, particularly for perfectionistic concerns](instrument-moderates-perfectionism-achievement.md) — related
 - [Perfectionistic strivings show a significant small-to-medium positive relationship with academic achievement (r+ = .24)](perfectionistic-strivings-positive-achievement.md) — related
 - [Gender effect is not statistically significant in Social Studies achievement in this study](gender-effect-not-significant-social-studies.md) — related
+- [Most perfectionism–criterion relationships show statistically significant heterogeneity across studies](heterogeneity-perfectionism-effect-sizes.md) — related
+- [Gender, age, and sport type show preliminary, infrequent evidence of moderating perfectionism–outcome relationships in sport](moderators-gender-age-sport-type-perfectionism.md) — related

@@ -49,3 +49,5 @@ One-way ANOVAs on total points (max 72) and final grade in the same between-subj
 - [Methylphenidate does not improve performance on factual multiple-choice, inference multiple-choice, or open-ended inference exam questions when taken either before studying or before the exam](mph-no-improvement-exam-question-types.md) — possibly the same claim (merge candidate)
 - [Baseline working memory (digit span) does not moderate the effect of methylphenidate on exam performance](digit-span-does-not-moderate-mph-exam-effect.md) — related
 - [30-day Saccharomyces boulardii supplementation does not significantly improve final academic examination performance in medical students under examination stress](saccharomyces-boulardii-no-exam-performance-effect.md) — related
+- [Methylphenidate increases the number of reading items attempted (medium effect, d = .47) but not reading accuracy](mph-reading-speed-not-accuracy.md) — related
+- [Evidence for methylphenidate effects on spelling accuracy is inconclusive](mph-spelling-evidence-inconclusive.md) — related

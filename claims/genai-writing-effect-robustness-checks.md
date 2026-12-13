@@ -58,3 +58,4 @@ Prediction-interval diagnostic reported alongside the primary synthesis. The art
 - [Individual gains in skills and knowledge were highly heterogeneous, ranging from 13% to 48%](individual-gain-heterogeneity-13-48-percent.md) — a narrower finding that bears on this claim
 - [Effects of writing interventions are highly heterogeneous across Turkish thesis studies (I² = 88.2% for all outcomes)](substantial-heterogeneity-writing-intervention-effects.md) — related
 - [Effects of AWE feedback are significantly heterogeneous, so automated feedback is not a single-consistent intervention](awe-feedback-heterogeneous-effects.md) — related
+- [Effect estimates for non-cognitive skill interventions are highly heterogeneous, with 95% prediction intervals spanning negative, null and positive effects](noncognitive-effects-heterogeneous-prediction-intervals.md) — related

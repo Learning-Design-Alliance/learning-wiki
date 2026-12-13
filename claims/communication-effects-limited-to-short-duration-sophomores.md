@@ -70,3 +70,4 @@ Grade-level subgroup analysis for communication skills (Table 6): only second-ye
 - [Short-duration (<24 weeks) interventions positively impact reading comprehension (SMD = 0.24)](short-duration-interventions-improve-reading-comprehension.md) — related
 - [Problem-solving benefits of modern methods hold across durations, designs, sample sizes, and sophomore/senior grades, but not third-year students](problem-solving-benefits-robust-across-moderators.md) — related
 - [GAI-based teaching improves knowledge scores when learning duration exceeds one week](gai-knowledge-gains-extended-duration.md) — related
+- [PBL implementation shows the best performance in sophomore students, with a nonsignificant effect in juniors](pbl-sophomore-grade-best-performance.md) — related

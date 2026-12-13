@@ -73,3 +73,4 @@ SLRT-II-L2 spelling of 48 monosyllabic and polysyllabic words; dyslexic learners
 - [The Test Dyslexic group made significant gains on irregular pseudoword reading accuracy in the SLRT-I, reaching the performance level of the non-dyslexic groups, unlike the Control Dyslexic group](slrt-irregular-pseudoword-accuracy-gains.md) — related
 - [Reading deficiencies in higher-education students with dyslexia are most pronounced in speed measures, with smaller but substantial accuracy effects](dyslexia-he-reading-speed-deficit.md) — related
 - [Reading speed of poor readers improved from pretest to posttest after the flashcard training](reading-speed-improved-pre-to-posttest-flashcard-training.md) — related
+- [One month of daily QMT improved speeded reading in dyslexic and control adults and increased cerebellar alpha power in dyslexics](qmt-reading-cerebellar-alpha-dyslexics.md) — related

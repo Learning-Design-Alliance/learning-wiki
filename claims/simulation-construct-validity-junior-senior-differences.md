@@ -83,3 +83,4 @@ Sub-group analysis of Gelinas-Phaneuf et al.'s VR tumour-resection simulator: "a
 - [Educator-guided D-Box simulator training enabled novices to perform acceptable wedge resection, though the educator's score advantage was not significant](educator-guided-dbox-training-novice-wedge-resection.md) — related
 - [Self-reported prior robotic simulation experience did not correlate with pretest performance or time to mastery](prior-simulation-experience-no-correlation.md) — related
 - [Preexisting knowledge positively impacts simulator performance (construct validity), though the supporting study had a low group size](ips-construct-validity-preexisting-knowledge.md) — related
+- [Reviewed arthroscopy simulator validation studies report a positive correlation between experience level and simulator performance, supporting construct validity for skill assessment](arthroscopy-simulators-construct-validity-experience-correlation.md) — reports the opposite

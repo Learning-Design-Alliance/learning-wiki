@@ -76,3 +76,4 @@ Subanalysis for residents rested on a single study with n=19; pooled "SMD=0.64 (
 - [The synchronised EYE-ECG2 video produced a moderate but nonsignificant tendency toward better ECG interpretation performance than training as usual](eye-ecg2-video-nonsignificant-tendency.md) — a narrower finding that bears on this claim
 - [Junior students retain more ECG interpretation skill gain than senior students when measured against baseline](junior-students-greater-pre-to-retention-gain.md) — related
 - [Blended learning designs show no significant pooled effect on students' perceptions of learning, though most individual studies favour interventions](blended-learning-student-perceptions-mixed.md) — related
+- [CAI and F2F instruction show no statistically significant difference in knowledge outcomes for learning physical examination (MD = 5.39 favoring CAI, 95% CI: −2.05 to 12.84)](cai-f2f-no-significant-knowledge-difference-pe.md) — related

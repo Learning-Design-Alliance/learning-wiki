@@ -71,3 +71,5 @@ A longitudinal study of 353 medical students (von Harscher et al., USA) used the
 - [Higher self-reported empathy is a positive factor for medical students' mental health](high-empathy-positive-factor-medical-student-mental-health.md) — reports the opposite
 - [Professional self-concept impacts nursing students' mental health, academic performance and professional values](self-concept-effects-mental-health-academic-values.md) — related
 - [Nurses’ empathic ability declined after about one year of work, which the authors attribute to empathy burnout](empathy-decline-one-year-work-burnout.md) — related
+- [Burnout and anxiety show a significant positive association (r = 0.460) that does not indicate overlap between the two variables](burnout-anxiety-association-r0460.md) — related
+- [Burnout and depression show a significant positive association (r = 0.520) that is not strong enough to indicate they are the same construct](burnout-depression-association-r0520.md) — related

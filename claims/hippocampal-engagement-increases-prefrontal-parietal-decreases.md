@@ -61,3 +61,6 @@ Longitudinal block-design fMRI in 28 children; ROI analysis of anatomically defi
 - [Left IPS connectivity with prefrontal cortex (dlPFC, vlPFC, insula) decreases over childhood in longitudinal task-related fMRI](ips-pfc-connectivity-decreases-longitudinally.md) — related
 - [The height of connected components decreases with age, while their number and length are unrelated to age or pedagogy](cc-height-decreases-with-age-pedagogy-null.md) — related
 - [Experts show significantly lower prefrontal cortex activation than novices during technical skill performance, but novices may retain persistent PFC engagement even after reaching expert-level observed performance](experts-lower-pfc-activation-than-novices.md) — related
+- [Brain activity during arithmetic shows age-related increases in left parietal regions and decreases in prefrontal and hippocampal regions](age-related-parietal-increase-pfc-decrease.md) — reports the opposite
+- [In children, arithmetic fact retrieval problems elicit increased activity in the left hippocampus rather than the angular gyrus](children-fact-retrieval-hippocampus-activity.md) — related
+- [Hippocampal-prefrontal connectivity predicts arithmetic fact retrieval gains and tutoring-related improvement in children](hippocampal-pfc-connectivity-predicts-gains.md) — related

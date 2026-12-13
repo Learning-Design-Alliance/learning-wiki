@@ -62,3 +62,4 @@ Indirect-effect estimates (Table 4) from the path analysis of 261 nursing studen
 - [SWB is associated with better academic performance only indirectly, through health behaviors and depression, consistent with full mediation](swb-indirect-gpa-full-mediation.md) — related
 - [A serial (visual-then-verbal) mediation model fits the strategy-outcome data better than a parallel model](serial-mediation-model-better-fit-strategies.md) — related
 - [Motivation did not mediate the effect of audio-learning on exam grades](motivation-does-not-mediate-exam-grade-effect.md) — related
+- [Autonomous motivation is associated with better affective outcomes, while amotivation is associated with worse ones](autonomous-motivation-affective-outcomes.md) — related

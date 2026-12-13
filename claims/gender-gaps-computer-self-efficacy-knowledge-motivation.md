@@ -59,3 +59,4 @@ Descriptive comparisons among the sampled students showed men reported "a signi�
 - [Men outperformed in the VR condition, with gender and video game experience highly correlated, leaving the responsible variable unclear](gender-video-game-interaction-vr-advantage.md) — related
 - [Men and women both showed significant CAT gains with no difference in gains between the two groups](no-gender-difference-cat-gains.md) — related
 - [Pre-post gains show a significant gender difference favoring men in the VR treatment only, not in the video or image treatments](vr-gender-gap-men-larger-gains.md) — related
+- [Women show a more self-determined motivation profile than men in health professions education](women-more-self-determined-motivation-profile.md) — reports the opposite

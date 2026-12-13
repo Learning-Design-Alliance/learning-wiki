@@ -58,3 +58,4 @@ Review reports Cappelletti and Price (2014) fMRI study: DD adults showed "strong
 - [Adults with dyscalculia show hyper-connectivity between primary visual cortex and inferior occipital cortex and fusiform gyrus](dyscalculia-visual-hyperconnectivity.md) — related
 - [Adults with dyscalculia show less distinct non-symbolic number representations than matched controls in anterior parietal, frontal and temporal cortex](dyscalculia-impaired-nonsymbolic-representations-adults.md) — related
 - [Children with dyscalculia show consistent impairments in symbolic number processing, suggesting symbolic measures as diagnostic markers](dyscalculia-symbolic-processing-diagnostic-markers.md) — related
+- [Children with dyscalculia show mixed findings of both hyper-activation and hypo-activation in the arithmetic network during calculation](dyscalculia-mixed-activation-findings.md) — related

@@ -53,3 +53,4 @@ The review reports, citing Vlassi and Karaliota (2012), a comparative study of g
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — a narrower finding that bears on this claim
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — a narrower finding that bears on this claim
 - Students taught with the Target-Task Problem-Solving Model significantly outperformed lecture-method students on the Performance Test on Current Electricity — related
+- [Pre-service teachers showed higher self-efficacy with a traditional approach than with first-time use of Cooperative Learning, per Cohen and Zach (2012)](cl-pe-preservice-self-efficacy-lower.md) — related

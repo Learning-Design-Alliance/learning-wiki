@@ -62,3 +62,4 @@ The review's narrative synthesis reports, citing Sayed (2022), that Egyptian pha
 - [Newspapers most frequently report health deterioration, led by dependence/addiction, from teenage smartphone use](newspapers-health-drawbacks-smartphone-teens.md) — related
 - [Burnout generates adverse psychological, health, behavioral and organizational consequences](burnout-adverse-consequences-review.md) — related
 - [Cell phone addiction risk, anxiety, suicidal ideation, physical activity and peer substance use were associated with life skills in univariate analysis](univariate-correlates-life-skills-lstcp.md) — related
+- [Burnout and depression show a significant positive association (r = 0.520) that is not strong enough to indicate they are the same construct](burnout-depression-association-r0520.md) — related

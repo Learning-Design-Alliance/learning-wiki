@@ -54,3 +54,4 @@ Sensitivity analyses of the meta-analysis: no influential outliers met the state
 - [Removing 5 heterogeneous studies leaves the PBL advantage intact (SMD 0.79) with reduced heterogeneity, and the Liu et al study most affects stability](sensitivity-analysis-pbl-pooled-smd-stable.md) — related
 - [The pooled burnout–dropout intentions effect appears robust to outliers and minimally influenced by publication bias](meta-analysis-robustness-burnout-dropout.md) — related
 - [Learning effects model estimates were robust to missing experience data and to overly influential observations from sparse peripheral experience regions](rolarr-learning-model-robustness-checks.md) — related
+- [The overall effect is robust to one-study-removed and outlier analyses](chess-meta-analysis-robustness-sensitivity.md) — possibly the same claim (merge candidate)

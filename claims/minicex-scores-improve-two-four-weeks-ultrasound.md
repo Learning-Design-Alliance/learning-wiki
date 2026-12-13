@@ -55,3 +55,4 @@ Repeated Mini-CEX assessment of the 21 experimental-group residents at admission
 - [Admission competencies map onto graduation competencies, distinguishing traits expected at entry from those deepened during education](admission-graduation-competency-progression-mapping.md) — related
 - [DOPS scores of community general-practice residents rose significantly from admission to 2 and 4 weeks of training in one uncontrolled pre-post study](dops-scores-improve-community-resident-training.md) — related
 - [Mini-CEX scores of community general-practice residents rose significantly from admission to 2 and 4 weeks of formative-assessment training in one uncontrolled pre-post study](mini-cex-scores-improve-community-resident-training.md) — related
+- [Effects of Mini-CEX and DOPS on learners' reactions (Kirkpatrick level 1) are heterogeneous](minicex-dops-learner-reactions-heterogeneous.md) — related

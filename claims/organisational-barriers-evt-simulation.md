@@ -48,3 +48,4 @@ Focus group data: anaesthesia professionals were most often reported missing fro
 - [EVT simulation training did not capture clinical challenges such as multidisciplinary task interactions, haemodynamic and respiratory instability, and spatial constraints](evt-simulation-did-not-capture-clinical-challenges.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — a broader claim this one bears on
 - [Participants reported high satisfaction with simulation sessions but criticized time allocation and group size](simulation-session-satisfaction-time-group-size.md) — related
+- [Allocating dedicated roles such as implementation teams and key implementers supported implementation in seven studies](role-allocation-implementation-strategy.md) — related

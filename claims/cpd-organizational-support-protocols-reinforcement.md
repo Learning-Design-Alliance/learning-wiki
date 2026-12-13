@@ -54,3 +54,4 @@ Synthesis across the 17 included studies in this scoping review. The review repo
 - Many teaching assistants did not feel confident delivering the intervention after the initial five days of training without ongoing support, and the language comprehension component was hardest to deliver. — a narrower finding that bears on this claim
 - [Online learning with certificates and hands-on SDL skills training mutually reinforce each other in CPD.](online-learning-sdl-mutual-reinforcement.md) — related
 - [Effective CPD programs are tailored to participating teachers' specific needs and grounded in deep understanding of their contexts](cpd-programs-tailored-teacher-needs.md) — related
+- [Extended follow-up supports reinforcing in-service learning were associated with positive teacher and student outcomes, with replication in 13 of 15 research syntheses](pd-extended-follow-up-supports-positive-outcomes.md) — related

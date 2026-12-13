@@ -50,3 +50,4 @@ Sensitivity analyses of the 16-RCT meta-analysis (8 trials with active controls;
 - [Working memory training on its own has no effect on ADHD symptoms, even by most proximal raters](wm-training-alone-no-adhd-symptom-effect.md) — related
 - [Training targeting multiple neuropsychological domains shows a large effect on ADHD symptoms rated by most proximal assessors, uncorroborated by blinded measures](multi-process-training-large-proximal-effect.md) — related
 - [Behavioral interventions show a significant most-proximal effect on ADHD symptoms (SMD 0.35) but no probably blinded effect (SMD 0.02)](behavioral-interventions-adhd-symptoms-proximal-not-blinded.md) — related
+- [WM training shows relevant impact on behavioral WM performance and disease-related symptom reduction in clinical populations, per the thesis meta-analysis](wm-training-improves-performance-and-symptoms-brain-injury-meta-analysis.md) — related

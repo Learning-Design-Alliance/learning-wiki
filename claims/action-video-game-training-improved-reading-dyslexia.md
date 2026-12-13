@@ -55,3 +55,4 @@ Randomized comparison of action versus non-action video game training (two group
 - [Five hours of action video game training improves text reading accuracy in children with dyslexia compared with a treatment-as-usual comparison group](avg-training-improves-reading-accuracy-dyslexia.md) — related
 - [Five hours of action video game training improves reading rate and reading comprehension in dyslexic children relative to a treatment-as-usual comparison group](avg-training-improves-reading-rate-comprehension-dyslexia.md) — related
 - [Action video game training does not significantly change flicker fusion thresholds at low or high contrast in dyslexic children](avg-training-no-flicker-fusion-threshold-change.md) — related
+- [One month of daily QMT improved speeded reading in dyslexic and control adults and increased cerebellar alpha power in dyslexics](qmt-reading-cerebellar-alpha-dyslexics.md) — related

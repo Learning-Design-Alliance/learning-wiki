@@ -65,3 +65,4 @@ Begg's funnel plots and Egger's regressions conducted for each meta-analysis. Th
 - No significant publication bias was detected for the knowledge and skill outcomes — related
 - [No evidence for publication bias in the expertise reversal literature (Egger's tests non-significant)](no-publication-bias-expertise-reversal.md) — reports the opposite
 - [The evidence base for MBIs for teachers is limited by small samples, insufficient statistical power, absence of active controls, and possible selection and publication bias](mbi-teacher-evidence-base-limitations.md) — related
+- [Mean age and proportion of female students do not significantly moderate anxiety prevalence across studies, and no publication bias is detected](anxiety-prevalence-moderators-meta-regression-null.md) — related

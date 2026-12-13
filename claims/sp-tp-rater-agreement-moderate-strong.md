@@ -60,3 +60,4 @@ Leave-one-out interrater agreement analysis comparing SP scores with a reference
 - [Standardized patients' global evaluation correlates moderately with expert global ratings of the same consultations (Spearman's rho = 0.40)](comon-check-moderate-sp-expert-correlation.md) — related
 - [Medical students perform more poorly in standardized patient domestic violence stations than in other patient-encounter stations in the same examination](dv-station-scores-lower-than-other-sp-stations.md) — related
 - [Simulated patient and examiner empathy ratings show substantial inter-rater reliability and internal consistency](empathy-ratings-sp-examiner-reliability.md) — related
+- [Curriculum success rates vary by outcome rater perspective, with third-party raters (88%) detecting improvement more often than trainee self-assessment (45%)](empathy-training-success-varies-by-rater-perspective.md) — related

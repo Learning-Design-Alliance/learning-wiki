@@ -59,9 +59,11 @@ Models work the way worked examples do in problem solving: they eliminate unguid
 6. Provide feedback specifically on how well the imitation captures the model's craft features ([Provide Feedback](../elements/provide-feedback.md)), then fade the model as competence grows.
 
 ## Related Strategies
+
 - [Sentence Combining](sentence-combining.md) — a complementary skill-focused writing strategy from the same evidence base
 - [Use Worked Examples](worked-examples-first.md) — the problem-solving analogue: study a complete solution before producing one
 - [Process Writing](process-writing.md) — models supply the product knowledge that process instruction assumes
+- [Provide genre-specific process-oriented feedback on source use, comparing students' logged processes to exemplary higher-scoring processes](process-oriented-source-use-feedback.md)
 
 ## Examples
 - **Writing workshop mentor texts** (e.g., Lucy Calkins' Units of Study, [Heinemann](https://www.heinemann.com)) — published excerpts are studied for craft moves, then imitated in students' own pieces.

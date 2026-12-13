@@ -51,3 +51,4 @@ Logistic regression analysis of the Pacific Islands Families birth cohort (649 y
 - [Higher achievement points at each NCEA level in food-secure households reached statistical significance only in females, not males](ncea-points-food-security-females-only.md) — related
 - [Food insecurity in the study year preceding birth was highly prevalent in the Pacific cohort and did not differ by offspring sex](pif-household-food-insecurity-prevalence.md) — related
 - [Highest-qualification attainment differed by sex: more females achieved University Entrance while more males achieved NCEA level 1 or 2](highest-qualification-sex-differences-ncea.md) — related
+- [Adolescent and household food insecurity is positively associated with school absenteeism and lower educational attainment](food-insecurity-absenteeism-attainment.md) — related

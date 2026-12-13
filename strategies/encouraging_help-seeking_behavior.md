@@ -76,6 +76,7 @@ Help-seeking is a core component of [Self-Regulated Learning](../theories/self-r
 - [Train students and tutors in question-asking skills to support self-regulated learning during tutoring](train-question-asking-skills-tutoring.md)
 - [Manage activity structure and provide alternative help resources when the teacher is unavailable](activity-structure-and-alternative-help-resources-strategy.md)
 - [Teachers should explicitly explain how and when to seek help from peers and monitor expedient help exchanges](teach-explicit-peer-help-seeking-norms.md)
+- [Medical schools should destigmatize mental illness, promote help-seeking, and offer structured anxiety-reduction programs](medical-school-destigmatize-help-seeking-anxiety-programs.md)
 
 ## Examples
 - **Carnegie Learning's MATHia (Cognitive Tutor)** — implements an on-demand hint system with sequenced hints and a Help-Seeking tutor that coaches students on *when and how* to request help, based on Aleven and Koedinger's research (https://www.carnegielearning.com).

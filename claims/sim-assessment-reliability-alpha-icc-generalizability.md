@@ -69,3 +69,4 @@ Generalizability theory variance-component analysis of the same assessment score
 - [More OSCE stations are needed to reach a target reliability with the extended scale than with the generic scale](decision-study-stations-to-target-reliability.md) — related
 - [Inter-station generalizability was unchanged at 0.3 across modalities, while the index of dependability varied across administrations (0.65 to 0.83)](generalizability-indices-across-modality-studies.md) — related
 - [OSCEs with 2 raters show higher mean alpha across stations than OSCEs with 1 rater](osce-second-rater-improves-reliability.md) — related
+- [High-fidelity human patient simulator assessments showed good reliability and validity but generalizability coefficients below 0.8, making them suitable for low-stakes rather than high-stakes examinations](high-fidelity-simulator-low-stakes-g-coefficients.md) — related

@@ -68,3 +68,4 @@ Same simulation, trend SD conditions: "the trend HETOP model had the lowest RMSE
 - [In simulation, the HOMOP model shows mis-specification: CI coverage never higher than 25% and small positive SD bias that grows with true SD trends](homop-misspecification-low-coverage-positive-bias.md) — related
 - [In simulation, efficiency ratios of separate versus pooled HETOP models approach p (the number of pooled grades), and trend model efficiency gains are greatest in middle grades](pooled-hetop-efficiency-ratio-approaches-number-of-grades.md) — related
 - [In simulation, pooled and linear trend HETOP models reduce standard deviation estimate bias relative to separate HETOP models at group sample sizes of 10 and 25](pooled-hetop-reduces-sd-bias-small-samples.md) — related
+- [Low CI coverage for the log OR under small samples stems from bias persisting while CIs shorten as the number of studies increases](log-or-coverage-bias-shortened-cis.md) — related

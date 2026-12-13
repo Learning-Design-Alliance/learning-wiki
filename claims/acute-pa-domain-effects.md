@@ -73,3 +73,4 @@ Executive-function subdomain meta-analyses in the acute studies: inhibition sign
 - [In acute interventions, shorter exercise bouts are associated with greater improvements in attention and cognitive flexibility](acute-shorter-bouts-more-effective.md) — related
 - [Acute physical activity interventions produce a moderate overall improvement in cognitive outcomes in adolescents and young adults (Hedges's g = 0.31)](acute-pa-moderate-cognitive-effect.md) — a broader claim this one bears on
 - [Chronic physical activity interventions improve processing speed, attention, cognitive flexibility, working memory and language skills, with the largest effect on working memory (g = 0.59)](chronic-pa-domain-effects.md) — related
+- [Exercise significantly improves working memory, social cognition, and attention/vigilance, but not processing speed, verbal memory, visual memory, or reasoning](exercise-cognitive-domain-differential-effects.md) — related

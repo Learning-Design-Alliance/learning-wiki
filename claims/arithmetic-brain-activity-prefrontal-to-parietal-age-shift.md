@@ -66,3 +66,4 @@ The review attributes this to the only study it knows of that investigated devel
 
 ## Related Claims
 - [Hippocampal engagement during arithmetic problem solving increases longitudinally in children while prefrontal-parietal engagement decreases](hippocampal-engagement-increases-prefrontal-parietal-decreases.md) — related
+- [Brain activity during arithmetic shows age-related increases in left parietal regions and decreases in prefrontal and hippocampal regions](age-related-parietal-increase-pfc-decrease.md) — possibly the same claim (merge candidate)

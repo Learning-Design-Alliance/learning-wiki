@@ -53,3 +53,4 @@ Theoretical argument in the integration section. The article argues that without
 - [Organizational-level support targeted four areas: coordination and leadership, professional norms, monitoring of instruction and learning, and resources](organizational-support-four-target-areas.md) — related
 - Jingle-jangle fallacies plague motivation constructs, requiring explicit justification of construct distinctions — related
 - [The CONIC model proposes conscientiousness and interest can partly compensate for one another in explaining academic effort and achievement](conic-compensation-conscientiousness-interest.md) — a narrower finding that bears on this claim
+- [Bottom-up processes are not only targets of self-regulation but can themselves be regulatory in at least four ways](bottom-up-processes-regulatory-roles.md) — related

@@ -53,3 +53,4 @@ Mixed-effects meta-analysis of 13 peer-reviewed music training studies (n = 901)
 - [Neither the phonological nor the combined training produced significant gains in broad phonological awareness from t3 to t4](no-training-effect-broad-awareness-t3-t4.md) — related
 - [Children with weak initial phonological awareness benefited from the phonological training on broad awareness, but the musical training had no effect](weak-initial-skills-benefit-phonological-training-broad.md) — related
 - [A musical training in the penultimate preschool year had no effect on phonological awareness (narrow)](musical-training-no-effect-narrow-phonological-awareness.md) — related
+- [Music training shows no significant effect on academic skills (literacy and mathematics)](music-training-no-academic-skill-effect.md) — related

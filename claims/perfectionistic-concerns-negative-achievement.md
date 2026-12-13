@@ -48,3 +48,4 @@ Random-effects meta-analysis of the same 37 studies found perfectionistic concer
 - [The instrument used to measure perfectionism moderates its relationship with academic achievement, particularly for perfectionistic concerns](instrument-moderates-perfectionism-achievement.md) — related
 - [Perfectionistic concerns are consistently related to maladaptive outcomes in academically gifted students while perfectionistic strivings show mixed outcomes](pc-debilitating-ps-mixed-gifted-students.md) — related
 - [Perfectionistic strivings show a significant small-to-medium positive relationship with academic achievement (r+ = .24)](perfectionistic-strivings-positive-achievement.md) — related
+- [Perfectionistic concerns in athletes display a maladaptive profile of motivation and emotion/wellbeing correlates and are unrelated to performance](pc-maladaptive-profile-athletes.md) — related

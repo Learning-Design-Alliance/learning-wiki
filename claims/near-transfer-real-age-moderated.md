@@ -50,3 +50,4 @@ The second-order meta-analysis (Sala, Aksayli, Tatlidil, Tatsumi, et al., 2019) 
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — related
 - [Participant and training characteristics show virtually no moderator effects on far transfer](no-moderators-of-far-transfer.md) — related
 - [Process-based EF and WM training yields significant near-transfer effects and smaller, mostly significant far-transfer effects in older adults](near-far-transfer-process-based-training-older-adults.md) — related
+- [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related

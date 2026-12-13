@@ -47,3 +47,4 @@ Meta-regression across chronic-intervention studies. Percentage of boys was sign
 ## Related Claims
 - [Exercise session time of 30 minutes or less yields a larger working memory effect than longer sessions in chronic exercise interventions](shorter-session-time-larger-working-memory-effect.md) — related
 - [Meta-regression identifies exercise type, age, and study quality as significant moderators of chronic exercise effects on executive function](meta-regression-moderators-chronic-exercise-ef.md) — related
+- [Greater amounts of exercise per week are associated with larger improvements in global cognition, closely approaching significance (β = .005, P = .065)](exercise-dose-meta-regression-cognition.md) — related

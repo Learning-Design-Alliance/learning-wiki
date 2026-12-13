@@ -48,3 +48,4 @@ Descriptive comparison by gender in Results §3.1 (Table 2), e.g., Hope for Gain
 - [Men show significantly lower autonomous regulation than women among adult learners](gender-difference-autonomous-regulation-adults.md) — related
 - [No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates](no-gender-differences-psychosocial-variables-gpa.md) — related
 - [No significant gender differences in post-test intrapersonal competences after the mentoring program](ufv-mentoring-no-gender-differences.md) — related
+- [Women show a more self-determined motivation profile than men in health professions education](women-more-self-determined-motivation-profile.md) — reports the opposite

@@ -58,3 +58,4 @@ The report's key findings state that TFA corps members hired in the first two ye
 - The authors propose creating America's Teacher Corps through federal legislation to recognize highly effective K-12 public school teachers — related
 - [No statistically significant TFA impacts were found for upper elementary grades (3 through 5) in reading or math or for other examined subgroups](tfa-no-significant-impacts-upper-elementary-other-subgroups.md) — related
 - Family Rewards reduced current poverty and hardship and increased receipt of preventive healthcare but did not improve school outcomes overall for elementary, middle, or high school students — related
+- [The Talent Development Middle School Model's mathematics programme raised achievement in high poverty middle schools with an effect size of 0.24](talent-development-maths-programme-effect-size-0-24.md) — related

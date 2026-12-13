@@ -57,3 +57,4 @@ Self-report questionnaire (Module 1, six items, 5-point Likert scale) administer
 - [Residents' self-rated laparoscopic skill improved significantly after the training program (Likert 1.3 to 2.7, p=0.000)](resident-self-rated-laparoscopic-skill-improved-after-training.md) — related
 - [Post-course, more than 80% of students reported high levels of both met expectations and interest in the course](high-post-course-expectations-met-and-interest.md) — related
 - [Participants strongly agreed that the cases enhanced thinking and learning and highly expected the course to change their professional behavior](tbl-cpd-high-acceptance-cases-enhanced-learning.md) — related
+- [Large majorities of orthopaedic program directors and residents agree that surgical skills simulation should become a required part of orthopaedic training](surgeons-support-required-simulation-training.md) — related

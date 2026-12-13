@@ -51,3 +51,4 @@ The review attributes this finding to Finger and Silverman (1966), reporting tha
 - [Ninth grade marked a turning point where transitory motivation trajectories reversed direction, and these inconsistent trajectories were associated with lower AP enrollment and science performance](ninth-grade-turning-point-transitory-motivation.md) — related
 - [Prevalence of decreased intrinsic academic motivation is approximately twice as high in junior high as in elementary students](motivation-decline-prevalence-doubles-junior-high.md) — related
 - [Junior high math teachers were more controlling and less supportive than elementary teachers, and classrooms with the strongest such changes showed the largest declines in math motivation](junior-high-teachers-more-controlling-motivation-declines.md) — related
+- [The transition to secondary education is associated with a decline in academic achievement and grade point averages](secondary-transition-gpa-decline.md) — related

@@ -84,3 +84,4 @@ Subgroup analysis by intervention duration for overall academic achievement. The
 - [Courses shorter than one semester show larger synchronous learning effects than semester-long or longer courses](course-duration-moderates-sol-effects.md) — related
 - [Intervention duration of at least 24 academic hours had negligible impact on reported positive outcomes, except a low-medium association with social-domain outcomes](intervention-duration-negligible-impact-except-social.md) — reports the opposite
 - [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related
+- [Shorter FMS interventions (under 6 months) show significantly higher effect sizes on overall FMS than longer interventions (6 months or more)](shorter-fms-interventions-larger-effects.md) — related

@@ -56,3 +56,4 @@ Prospective observational analysis: multivariate logistic models on RELACHS foll
 - [Students perceive peer interaction—companionship, support as a social buffer, and cooperation toward shared goals—as a key element of fun in learning](peer-interaction-fun-element.md) — related
 - [High levels of support from friends protect bullied adolescents from poor academic achievement, but moderate or low friend support does not](high-friend-support-buffers-achievement-effect.md) — related
 - [Protective factors attenuate the effects of risk as risk rises, producing gap-closing effects represented analytically as Risk × Protective Factor interactions](protective-factors-gap-closing-interactions.md) — related
+- [Bullying victimization in children and adolescents is associated with increased risk of depression, with a dose-response by bullying frequency](bullying-victimization-depression-dose-response.md) — related

@@ -52,3 +52,4 @@ Random-effects pairwise meta-analysis of 109 independent samples from 111 includ
 - [In-person group formats were more effective than online or independent formats for empathy training](in-person-group-format-empathy-training.md) — related
 - [Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](narrative-medicine-improves-empathy.md) — related
 - Studies using pure control groups showed larger effect sizes than studies using education-as-usual controls — related
+- [Empathy and compassion training curricula for physicians and physicians-in-training improved empathy or compassion on at least one outcome measure in 75% of included studies](empathy-compassion-training-curricula-effective-75-percent.md) — related

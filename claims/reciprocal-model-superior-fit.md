@@ -58,3 +58,4 @@ Competitive SEM model comparison in the four-wave longitudinal data showed the r
 - [The bidirectional cross-lagged model fits better than unidirectional and autoregressive-only models, supporting reciprocal effects only for girls](bidirectional-model-best-fit.md) — related
 - [Reciprocal collaborative ties bring higher performance returns in elementary education, while unidirectional ties are negatively related to grades](reciprocal-ties-higher-performance-elementary.md) — related
 - [Reciprocal emotion–achievement effects show developmental equilibrium, remaining stable across one-year intervals in elementary school](developmental-equilibrium-emotions-achievement.md) — related
+- [Proposed associations of physical literacy are rarely empirically tested or directionally specified](physical-literacy-associations-untested-undirected.md) — related

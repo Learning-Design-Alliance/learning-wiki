@@ -50,3 +50,5 @@ MSALT analysis of a sample of 1,300 students examining effects of perceived teac
 ## Related Claims
 - [Many early adolescents experience a grade decline at the junior high transition that reflects changed grading practices rather than reduced learning](junior-high-grade-decline-grading-practices.md) — related
 - [In the MSALT study, adolescents who moved from high-efficacy to low-efficacy math teachers ended seventh grade with lower math expectations and self-perceptions, with low achievers most affected](teacher-efficacy-shift-student-math-beliefs.md) — related
+- [Maths anxiety increases at the time of the school transition, especially in females and high-achievers](maths-anxiety-increase-transition.md) — related
+- [Supportive environments and social networks — parental autonomy support, peer relationships, and school belongingness — protect children across the transition](protective-social-factors-transition.md) — related

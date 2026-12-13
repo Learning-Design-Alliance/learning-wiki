@@ -62,3 +62,4 @@ Discussion of the follow-up least-squares mean comparisons from the trial: "the 
 ## Related Claims
 - [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related
 - [During its first seven years, the Kauffman School had substantial positive impacts on student achievement growth in mathematics, English language arts, and science beyond growth in other Kansas City public schools](kauffman-school-seven-year-achievement-impacts.md) — related
+- [SRL strategies show a larger association with science performance (mathematics and physics) than with language performance (Chinese and English) among Chinese students](srl-larger-effect-science-than-language.md) — related

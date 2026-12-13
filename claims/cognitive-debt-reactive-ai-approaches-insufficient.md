@@ -59,3 +59,4 @@ Conceptual argument in the introduction, attributing the cognitive debt construc
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — possibly the same claim (merge candidate)
 - [Documented GenAI-related challenges to active learning include cognitive debt, metacognitive laziness, unreflected acceptance, and overreliance on GenAI access](genai-risks-cognitive-debt-deskilling-overreliance.md) — related
 - [The convenience and low opportunity cost of LLMs poses a risk of over-reliance, deskilling, and reduced judgment competence when learners outsource tasks that are essential learning opportunities.](llm-over-reliance-deskilling-risk.md) — possibly the same claim (merge candidate)
+- [Form-focused and goal-oriented systems show significant effects on their own; narrative and reactive systems remain unclear](form-focused-goal-oriented-systems-significant.md) — related

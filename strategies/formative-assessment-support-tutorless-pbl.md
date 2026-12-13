@@ -55,6 +55,7 @@ The article recommends that tutorless PBL be accompanied by frequent formative e
 - [Formative Evaluation](formative-evaluation.md)
 - [Progress Monitoring](progress_monitoring.md)
 - [Monitor a per-class credit score daily and keep it consistently high to support exam performance](daily-class-credit-score-monitoring.md)
+- [Adaptive switching between less-guided (PBL) and more-guided (lecture-based) formats based on regular assessment of student progress](h-pbl-adaptive-guidance-switching.md)
 
 ## Examples
 -

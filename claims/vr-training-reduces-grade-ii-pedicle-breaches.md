@@ -53,3 +53,4 @@ Pooled random-effects analysis of six RCTs found significantly lower Grade II (m
 - [In thyroid surgery training, simulation and virtual-reality training improved technical performance and task completion time, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
 - [No control-group trainee experiences pedicle breach while breaches occur in a quarter of control trainees during exercise](imr-ss-no-pedicle-breaches.md) — related
 - [Virtual guidance reduces cortical perforations during simulator practice](virtual-guidance-reduces-perforations.md) — related
+- [Training on the CAOS computer-navigated simulator led to statistically significant improvement in time taken, fixation accuracy, and number of fluoroscopic exposures](caos-simulator-training-significant-improvement.md) — related

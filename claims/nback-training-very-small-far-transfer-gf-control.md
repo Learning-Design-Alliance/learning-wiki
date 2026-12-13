@@ -56,3 +56,4 @@ Pooled estimates from the multi-level meta-analysis of 33 randomized controlled 
 - [Active classrooms show no clear effect on executive function or fluid intelligence](active-classrooms-no-executive-function-effect.md) — related
 - [Task-switching training improves untrained switching and other executive functions in school-aged children, though transfer findings are heterogeneous](task-switching-training-transfer-ef.md) — related
 - [Process-based training generalizes to fluid intelligence with a non-negligible gain of about 0.35 SD](fluid-intelligence-gain-process-based-training.md) — reports the opposite
+- [Music training shows slightly greater effects on intelligence (d = 0.35) and memory (d = 0.34) than on other outcome measures](music-training-intelligence-memory-effects.md) — related

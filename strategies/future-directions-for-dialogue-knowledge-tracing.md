@@ -42,6 +42,7 @@ The article closes with avenues for future work on dialogueKT. First, "we can jo
 - [Llmkt Llm Based Knowledge Tracing](../elements/llmkt-llm-based-knowledge-tracing.md)
 - [Personalization](../principles/personalization.md)
 - [Future student-simulation work should extend beyond turn-level math dialogue and address history-selection and faithfulness gaps](extend-student-simulation-beyond-turn-level-math.md)
+- [Two research avenues: relative effectiveness comparisons and dialogue systems as SLA hypothesis testbeds](dialogue-based-call-future-research-avenues.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ The review reports, citing Bettinger and Slonim (2007), an experiment in which c
 - [Early ability to delay gratification predicts later academic and social outcomes, but the association is weaker and more context-dependent than originally reported.](early-delay-of-gratification-predicts-later-outcomes.md)
 - [Smartphone attachment is associated with impatience and impulsive behavior in young children, per cited literature](smartphone-attachment-impatience-impulsivity.md) — related
 - [Task aversiveness by itself predicts task avoidance rather than task delay, requiring temporal discounting to account for procrastination](task-aversiveness-predicts-avoidance-not-delay.md) — related
+- [Children with ADHD show both steeper discounting of future rewards and a riskier style on gambling tasks compared to typically developing children](adhd-steeper-discounting-riskier-gambling.md) — related

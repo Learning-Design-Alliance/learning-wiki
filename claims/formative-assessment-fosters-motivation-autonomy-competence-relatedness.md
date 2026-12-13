@@ -68,3 +68,4 @@ The primer reports this as a theoretical account attributed to Leenknecht et al.
 - [A systematic review of 15 HCI papers applying SDT to behaviour change technologies identified 50 SDT-grounded design suggestions](sdt-bct-review-50-design-suggestions.md) — related
 - [Open distance learning aligned with appropriate pedagogy is theorized to create transformational learning experiences for students living with disabilities](odl-inclusive-pedagogy-disabilities-transformational.md) — related
 - [Motivation predicted EFL achievement under formative assessment but not under conventional instruction](motivation-predicts-achievement-only-under-fa.md) — a narrower finding that bears on this claim
+- [Four accounts propose the engagement–effectiveness relationship: mechanisms of action, unmeasured third variables, optimal dose, and effective features](engagement-effectiveness-four-accounts.md) — related

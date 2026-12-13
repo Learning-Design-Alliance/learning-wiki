@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 235 claims (177 show a difference, 42 mixed, 16 no difference) · 131 studies (65 causal, 26 associational, 16 review, 10 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 34 of 131 report an effect size · 231 claims rest on one study
+> **Evidence** · 239 claims (181 show a difference, 42 mixed, 16 no difference) · 133 studies (65 causal, 26 associational, 18 review, 10 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 34 of 133 report an effect size · 235 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -274,6 +274,10 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Critical thinking mediates the relationship between MAS and creative thinking, with a significant indirect effect and a non-significant direct effect](../claims/mas-critical-thinking-mediation-creativity.md) [~M] — measured as an outcome of the instruction studied
 - [Traditional PE control group declined in cognitive creativity and motor originality while both Eduball groups remained stable](../claims/control-group-decline-tct-dp-tcam-originality.md) [+M] — measured as an outcome of the instruction studied
 - [Explicit instructions raise originality scores, with no significant effects on fluency or flexibility](../claims/explicit-instructions-originality-only.md) [~M] — measured as an outcome of the instruction studied
+- [Acute moderate-intensity exercise shows weak-to-modest support for benefiting creativity, primarily divergent thinking](../claims/acute-moderate-intensity-exercise-benefits-divergent-thinking.md) [+W] — measured as an outcome of the instruction studied
+- [Chronic aerobic training studies (at least 6 weeks, two-plus sessions weekly) show some utility for adult and childhood creativity, but with weak designs](../claims/chronic-aerobic-training-creativity-weak-designs.md) [+W] — measured as an outcome of the instruction studied
+- [QMT increased creativity, with change in creativity negatively correlated with change in proNGF in adults and children](../claims/qmt-creativity-prongf-negative-correlation.md) [+W] — measured as an outcome of the instruction studied
+- [Walking increases divergent thinking performance on the AUT but decreases convergent RAT performance (Oppezzo & Schwartz, 2014, as reviewed)](../claims/walking-increases-aut-decreases-rat.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

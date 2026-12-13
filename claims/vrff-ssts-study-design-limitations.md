@@ -47,3 +47,4 @@ The authors' stated limitations of the multi-centered cross-sectional pre-post s
 ## Related Claims
 - [Pedicle screw placement accuracy rose from before to after VRFF-SSTS training across all seniority groups in one single-group pre-post study (p < 0.001), with no significant differences between seniority levels post-training](vrff-ssts-improves-screw-accuracy-all-seniority-groups.md) — related
 - [Blinded consultant-rated technical skill does not differ between haptic VR-trained and traditionally trained students on a SawBone hemiarthroplasty](haptic-vr-technical-skill-rating-null.md) — related
+- [Training on the CAOS computer-navigated simulator led to statistically significant improvement in time taken, fixation accuracy, and number of fluoroscopic exposures](caos-simulator-training-significant-improvement.md) — related

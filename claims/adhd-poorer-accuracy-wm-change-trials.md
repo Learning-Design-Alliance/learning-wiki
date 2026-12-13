@@ -72,3 +72,4 @@ Same ANOVA on accuracy: the Group x Trial Type interaction was significant, F(1,
 - [Adolescents with ADHD respond more slowly than non-ADHD peers across all conditions, and color-shape binding slows responses in both groups](adhd-slower-rt-wm-binding-task.md) — related
 - [Visual WM binding of color and shape is intact in ADHD: no group differences behaviorally or electrophysiologically, with Bayesian support for null Group x Condition interactions](wm-binding-intact-in-adhd.md) — related
 - [Encoding P3 amplitude is reduced in ADHD adolescents during visual WM encoding, in both early and late time windows](reduced-encoding-p3-adhd.md) — related
+- [Attention, working memory, fluency, preparatory processing, and concept formation deficits do not discriminate ASD, ADHD, and ASD + ADHD groups](non-distinctive-ef-domains-asd-adhd.md) — related

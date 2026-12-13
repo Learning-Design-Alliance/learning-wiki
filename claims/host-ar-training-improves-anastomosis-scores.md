@@ -51,3 +51,4 @@ The review reports a multi-institutional randomized controlled trial by Chowriap
 - [Surgeons trained on a 3D-printed biliary-enteric anastomosis model achieve higher GOALS performance scores on an animal-model transfer test than surgeons trained by video observation or general suture practice](3d-printed-model-training-higher-goals-score.md) — related
 - [AR-US trainees required less instructor assistance during CVC placement steps than S-US trainees](ar-us-less-instructor-assistance.md) — related
 - [Randomized controlled trials show automated real-time and AI-based feedback improves surgical skill acquisition, particularly for under-performers](automated-feedback-rct-improves-surgical-skills.md) — related
+- [In one RCT of skills transfer, the simulator-trained experimental group outperformed controls on overall GEARS score (p = 0.012) for urethrovesical anastomosis on an inanimate model](rct-skills-transfer-gears-anastomosis.md) — related

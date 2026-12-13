@@ -71,3 +71,4 @@ WWC table note on Saenz et al. (2005), an RCT across four student types in ELL c
 - [The evidence base for PALS in the Adolescent Literacy review rests on a single randomized trial of 120 students across 12 schools, rated as meeting standards with reservations](pals-evidence-base-single-rct-reservations.md) — related
 - [PALS shows no discernible effects on mathematics for students with learning disabilities](pals-no-discernible-math-effects-ld.md) — related
 - [In the meeting-standards study, PALS classrooms used more one-on-one and peer-mediated instruction and less teacher-led instruction than comparison classrooms](pals-classrooms-more-peer-mediated-less-teacher-led.md) — related
+- [A multicomponent peer-mediated intervention (PALS: repeated reading with error correction, summarizing, and predicting) produced a large effect on comprehension questions for students with LD](pals-multicomponent-comprehension-gains.md) — reports the opposite

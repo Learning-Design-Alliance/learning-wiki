@@ -50,6 +50,7 @@ The article's concluding recommendation is that educators design "creative and c
 - [Combine wakeful TMR with other contextual or cognitive facilitation strategies such as motor imagery to accelerate motor learning](combine-tmr-with-cognitive-facilitation-strategies.md)
 - [Use twice-weekly coordinative exercise in school physical education as a candidate intervention to support adolescent cognitive skills relevant to academic achievement](twice-weekly-coordinative-exercise-school-strategy.md)
 - [Tailor physical activity interventions to children's age, gender, and baseline fitness and motor-competence levels](tailor-pa-interventions-age-gender-fitness.md)
+- [Design future exercise interventions for schizophrenia with adequate weekly dosage, professional supervision, and complete outcome data](future-exercise-intervention-design-recommendations.md)
 
 ## Examples
 -

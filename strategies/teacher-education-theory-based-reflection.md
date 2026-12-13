@@ -49,6 +49,7 @@ The article recommends that teacher education move beyond a theory–practice di
 
 - [Move beyond explorative expert-novice comparisons to hypothesis-driven designs investigating application of evidence-based pedagogical principles](hypothesis-driven-designs-beyond-expert-novice.md)
 - [Professional development programs should prioritize strengthening teachers' reflective and goal-setting skills](pd-prioritize-teacher-reflection-and-goal-setting.md)
+- [Train teachers in SRL theory and models, both pre-service and in-service](teacher-training-srl-theory-and-models.md)
 
 ## Examples
 -

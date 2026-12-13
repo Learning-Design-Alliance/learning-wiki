@@ -89,3 +89,4 @@ Cross-study comparison of published studies (Agarwal et al.; Bertilsson et al.; 
 - [The review reports, citing Ray (2023), that ChatGPT can provide rapid responses and feedback on student work, aiding error correction](chatgpt-instant-feedback-error-correction.md) — related
 - [Mechanisms proposed for mutualistic coupling include semantic bootstrapping lowering working-memory demands and environmental multipliers via selection into richer opportunities](proposed-mechanisms-mutualistic-coupling.md) — related
 - [Children with lower pretest working memory benefited more from non-speeded practice relative to control on third-grade number sets](lower-working-memory-nonspeeded-benefit-grade-3.md) — related
+- [Inter-individual differences, in particular initial WM capacity, influence successful application of the WM training intervention](initial-wm-capacity-mediates-training-response.md) — related

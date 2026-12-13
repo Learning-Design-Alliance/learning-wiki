@@ -50,3 +50,4 @@ Meta-regressions on continuous moderators: female percentage significantly moder
 - [Grade level significantly moderates the ER difficulties–burnout association, with larger effects at pre-university than university level](grade-level-moderates-er-difficulties-burnout.md) — related
 - [Samples with a majority of female students showed significantly smaller science effects than evenly distributed samples](majority-female-samples-smaller-5e-science-effects.md) — related
 - [Meta-regression identifies percentage of female participants, sample size, and interdisciplinary participation as moderators of effect size](meta-regression-moderators-dementia-attitudes.md) — related
+- [Mean age and proportion of female students do not significantly moderate anxiety prevalence across studies, and no publication bias is detected](anxiety-prevalence-moderators-meta-regression-null.md) — related

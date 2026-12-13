@@ -48,3 +48,4 @@ Context analysis of assessment tool use across the 28 included studies, tabulate
 - [Objective metrics are used more frequently in simulated environments, while GRS and checklists are used with actual patients](context-preference-objective-simulated-subjective-patients.md) — related
 - [Objective assessment tools were used in 49% of robotic training studies, subjective forms in 23%, and 28% used both](objective-assessment-more-common-than-subjective.md) — related
 - [Completion time is the most common objective metric in arthroscopic skills training assessment, reported in 21 of 28 reviewed studies](completion-time-most-common-arthroscopic-objective-metric.md) — related
+- [Simulation-based assessment is more robust when used in combination with other assessment tools and with more than one simulation scenario](simulation-assessment-more-robust-combined-multiple-scenarios.md) — related

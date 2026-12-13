@@ -18,7 +18,7 @@ sources:
 # Five basic elements make cooperative learning work: positive interdependence, face-to-face interaction, individual accountability, interpersonal and small group skills, and group processing
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 11 claims (11 for) · 10 studies (7 causal, 2 quant-synthesis, 1 design), `q1`–`q4` · 4 of 10 report an effect size · 10 claims rest on one study
+> **Evidence** · 12 claims (12 for) · 11 studies (7 causal, 2 quant-synthesis, 1 review, 1 design), `q1`–`q4` · 4 of 11 report an effect size · 11 claims rest on one study
 
 ## Description
 The report presents five essential basic elements that must be "precisely structured into every learning group" for cooperative learning to work. Positive interdependence means students feel they "sink or swim" together, created through mutual goals, joint rewards, shared materials, and assigned roles. Face-to-face interaction holds that beneficial outcomes come from interaction patterns and verbal exchanges such as oral summarizing and elaborating. Individual accountability requires frequently stressing and assessing individual learning. Interpersonal and small group skills must be taught by teachers, and group processing gives students time and procedures to analyze how well their groups are functioning. These elements were woven throughout the staff development sessions and listed in each manual activity.
@@ -50,6 +50,7 @@ The report presents five essential basic elements that must be "precisely struct
 - [Within intervention classrooms, students were more collaboratively engaged during the interdependent phase 2 than phase 1](../claims/phase2-interdependence-raises-engagement.md) [+W] — attached 2026-11-09 from Premo Joshua et al. (2018), which proposed "Interdependency theory as an account of classroom collaborative dynamics"; tests this page's relationship.
 - [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](../claims/lesson-observation-confirmed-five-cl-principles.md) [+W] — attached 2026-12-02 from Rabgay (2018), which proposed "Cooperative learning's five essential principles distinguish it from mere group work".
 - [In the Management course, students in CL intervention groups reported significantly higher personal and social development outcomes than lecture-based control students (d = 0.52)](../claims/cl-higher-personal-social-development-management-ethiopia.md) [+M] — attached 2026-12-11 from Tadesse et al. (2024), which proposed "Social interdependence and social constructivism as theoretical foundations of cooperative learning".
+- [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](../claims/cl-pe-team-participation-elements.md) [+W] — attached 2026-12-13 from Can Cooperative Learning achieve the four learning outcomes of physical education?: A Review of Literature (2014), which proposed "Cooperative Learning as a pedagogical model for physical education built on five fundamental elements"; tests this page's relationship.
 
 ## Related Theories
 

@@ -71,3 +71,5 @@ Descriptive analysis of 2016-17 cohort members with both NWEA scores and grades 
 - [Ninth-grade GPA predicts beginning-of-tenth-grade PLAN scores even after controlling for eighth-grade test scores, suggesting grades reflect new learning](ninth-grade-gpa-predicts-plan-scores.md) — related
 - [Academic Support students, who attended regularly but earned below a 3.0 GPA, made up nearly 40 percent of students and saw academic struggles persist beyond the middle grades](condensed-eot-academic-support-persistent-struggles.md) — related
 - [Ninth-grade GPAs varied substantially by gender, race/ethnicity, neighborhood SES, incoming test scores, course level, and school](ninth-grade-gpa-demographic-variation.md) — related
+- [Maths anxiety increases at the time of the school transition, especially in females and high-achievers](maths-anxiety-increase-transition.md) — related
+- [The transition to secondary education is associated with a decline in academic achievement and grade point averages](secondary-transition-gpa-decline.md) — related

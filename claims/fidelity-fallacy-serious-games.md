@@ -125,3 +125,4 @@ The chapter reports, citing prior systematic reviews, that the assumption that m
 - [The serious game significantly outperformed the documentary in enhancing learning motivation](serious-game-higher-motivation-than-documentary.md) — related
 - [The meta-analysis synthesized results from 79 empirical studies comparing instruction using serious games with more conventional instruction on science learning achievement](science-learning-serious-games-meta-synthesis.md) — related
 - [Post-instruction science learning achievement was weakly to moderately higher for students taught with serious games than with more conventional instruction](serious-games-science-learning-achievement.md) — related
+- [Effects of gamification on task performance are mixed: minimal motivational features produced the greatest training effect in WMTrainer, and sound effects impaired visual search performance](mixed-effects-gamification-task-performance.md) — related

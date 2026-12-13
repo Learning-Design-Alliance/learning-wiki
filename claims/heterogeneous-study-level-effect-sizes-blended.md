@@ -46,3 +46,4 @@ Effect-size calculation section reporting Cohen's d for each included study, sta
 
 ## Related Claims
 - [Publication bias is present in the blended-versus-traditional outcomes literature, with positive results over-published](publication-bias-blended-outcomes.md) — related
+- [Effect sizes across the 45 studies range from 0.0151 to 0.9745, with 24 large, 14 medium and 7 small](cooperative-learning-math-nigeria-effect-size-distribution.md) — related

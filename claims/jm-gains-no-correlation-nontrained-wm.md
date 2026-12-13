@@ -45,3 +45,4 @@ Pearson correlations between within-program progression in JM, taken from the pr
 ## Related Claims
 - [Jungle Memory training showed short-term support for verbal working memory gains but not visual working memory gains](jm-short-term-verbal-wm-gains-only.md) — related
 - [Mathematics training showed a training effect on mathematical abilities whereas Jungle Memory showed no direct effect in the first period](math-garden-effect-not-jm-first-period.md) — related
+- [Number of training sessions is an important modulator of WM training efficacy, while specific training content seems less relevant](training-dose-modulates-wm-training-efficacy.md) — related

@@ -48,6 +48,7 @@ The expert panel's recommendations target the design of future studies on PA and
 - [Use robust causal research designs (What Works Clearinghouse guidelines) for future emotion and digital learning studies](wwc-guidelines-emotion-digital-learning-research.md)
 - [Future classroom-based physical activity studies should match outcome measures to intervention period and use objective physical activity measures](future-cbpa-study-design-recommendations.md)
 - [Future CB-PA research and practice should use standardized, ecologically valid outcome measures, objective activity parameters, and longitudinal designs](standardized-ecologically-valid-cbpa-measures-strategy.md)
+- [Design future exercise interventions for schizophrenia with adequate weekly dosage, professional supervision, and complete outcome data](future-exercise-intervention-design-recommendations.md)
 
 ## Examples
 -

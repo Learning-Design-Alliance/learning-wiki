@@ -57,6 +57,7 @@ Based on findings that NIVR matched conventional training on knowledge and drill
 - [Design future Serious Game versus traditional teaching trials as randomised studies with pre-tests and learning-time data](randomised-pretest-design-for-serious-game-trials.md)
 - [Run larger randomized controlled trials and involve multiple stakeholders before setting LLM education policy](larger-rcts-multistakeholder-llm-adoption.md)
 - [Scale the combined OMP/FC model to other medical specialties and run multicenter trials to test broader applicability](omp-fc-scale-to-other-specialties.md)
+- [Conduct a large, well-designed, preferably multicenter RCT of virtual simulation for competent and safe clinical robotic-assisted surgery](multicenter-rct-robotic-simulator-efficacy.md)
 
 ## Examples
 -

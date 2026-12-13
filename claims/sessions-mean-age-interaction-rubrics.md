@@ -59,3 +59,5 @@ Posteriori secondary meta-regression on standardized mean differences for academ
 - [Age differed significantly between the teaching groups but was unrelated to learning and retention outcomes](age-group-difference-unrelated-to-outcomes.md) — related
 - [The author reports that a community-generated rubric seemed to produce larger performance changes than an externally imposed rubric with similar specifications](community-generated-rubric-larger-changes.md) — related
 - [Cross-temporal achievement-g trajectories are differentiated by school grade: younger students show decreasing positive-manifold strength while older students show no decreases or even increases](grade-differentiated-achievement-g-trajectories.md) — related
+- [Training regimen variables (session number, session length, total duration), age, and education negatively moderate AVG training effects; gender ratio does not](avg-training-moderators-regimen-age-education.md) — related
+- [Number of training sessions is an important modulator of WM training efficacy, while specific training content seems less relevant](training-dose-modulates-wm-training-efficacy.md) — related

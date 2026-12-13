@@ -97,3 +97,4 @@ In the same duration moderator analysis, the 1–7 day group showed a small, non
 - [For HOTS, only duration of instruction is a significant moderator, with longer duration more effective; approach and orientation show no significant differences](stem-hots-only-duration-moderator-significant.md) — related
 - [Duration of gameful experience significantly moderates gamification effects, with interventions lasting more than one semester showing the largest effect](gamification-duration-moderator.md) — reports the opposite
 - [Interventions lasting three months to one year showed the greatest effects, while most interventions under three months showed no significant effects](intervention-duration-three-months-to-one-year.md) — reports the opposite
+- [Shorter FMS interventions (under 6 months) show significantly higher effect sizes on overall FMS than longer interventions (6 months or more)](shorter-fms-interventions-larger-effects.md) — related

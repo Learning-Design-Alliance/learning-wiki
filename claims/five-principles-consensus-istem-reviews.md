@@ -62,3 +62,4 @@ The review reports that Portillo-Blanco et al. (2024), analyzing theoretical art
 ## Related Claims
 - [Integration and real-world problems are the core iSTEM principles, while design and inquiry are optional or complementary depending on the problem](integration-real-world-problems-core-istem-principles.md) — related
 - [Science and engineering are the two main pillars for iSTEM problem formulation, with mathematics primarily serving as a tool](science-engineering-lead-problem-formulation-math-tool.md) — related
+- [Instructional practices in integrated STEM cluster into nine categories, of which five are most commonly present](integrated-stem-nine-instructional-practice-categories.md) — related

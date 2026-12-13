@@ -57,3 +57,4 @@ Cross-study comparison within the scoping review. The review reports that "susta
 - [The implicit-measure-change literature consists mostly of brief, single-session manipulations producing short-term changes](brief-single-session-manipulations-dominant.md) — related
 - [Gamification's short-term performance advantages over control groups do not necessarily translate into sustained improvements in final learning outcomes](short-term-gains-not-sustained-outcomes-gamification.md) — related
 - [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — possibly the same claim (merge candidate)
+- [Extended follow-up supports reinforcing in-service learning were associated with positive teacher and student outcomes, with replication in 13 of 15 research syntheses](pd-extended-follow-up-supports-positive-outcomes.md) — related

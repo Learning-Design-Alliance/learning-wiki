@@ -52,3 +52,5 @@ Synthesis of two experimental fluency studies holding reading time constant; Mat
 - [Interventions produced large, significant effects on prosody in the three studies that measured it](fluency-interventions-prosody-large-effects.md) — related
 - [Listening-while-reading interventions showed mixed effects on oral reading fluency, and neither study measured comprehension](listening-while-reading-mixed-orf-effects.md) — related
 - [Large effect on maze task slope for students receiving fluency strategy cue](large-effect-maze-task-slope-fluency-strategy-cue.md) — a narrower finding that bears on this claim
+- [Assisted reading with audiobooks produced greater oral reading fluency gains than sustained silent reading](assisted-audiobook-reading-fluency-gains.md) — related
+- [Repeated reading outperformed continuous reading and no-treatment comparison on standardized fluency and comprehension measures in the O'Connor et al. group study](rr-outperforms-continuous-reading-oconnor.md) — related

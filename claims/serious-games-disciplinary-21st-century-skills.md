@@ -55,3 +55,4 @@ The chapter asserts, citing the Connolly et al. (2012) systematic literature rev
 - [Authentic assessment designs most commonly target knowledge construction and 21st-century skills, with digital literacy rarely addressed](aa-cognitive-challenges-knowledge-and-21st-century-skills.md) — related
 - [Interdisciplinary studio collaboration deepened students' disciplinary skills while exposing them to cross-disciplinary skills](interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills.md) — related
 - [Outreach participants report frequent use of and preparation in 21st-century career skills including communication, creativity, and networking](outreach-career-skills-use-preparation.md) — related
+- [Knowledge construction was the major learning goal of serious games used in science education (43 of 53 studies)](knowledge-construction-major-sg-learning-goal.md) — related

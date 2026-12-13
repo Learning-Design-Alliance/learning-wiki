@@ -50,3 +50,5 @@ ANCOVA across six age groups with IQ as covariate on CGT risk adjustment. The ar
 - [CGT delay aversion shows a bell-shaped age pattern but no statistically significant age difference in adolescence](cgt-delay-aversion-no-age-effect.md) — related
 - [Effortful regulation is maximized at moderate levels of emotional and physiological reactivity and declines at very low or very high levels](inverted-u-arousal-executive-function.md) — related
 - [Executive-function brain circuitry takes more than twenty years to fully mature, leaving school-age youth with underdeveloped long-run decision systems](executive-function-maturation-over-twenty-years.md) — related
+- [Hot and cool executive functioning are ends of a continuum, though the distinction faces psychometric validation difficulties](hot-cool-ef-continuum.md) — related
+- [Impulsivity declines linearly from childhood to adulthood while risk-taking follows a curvilinear pattern peaking in adolescence](impulsivity-linear-risk-taking-curvilinear-development.md) — a broader claim this one bears on

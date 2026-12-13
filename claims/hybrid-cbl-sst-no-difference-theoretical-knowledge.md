@@ -62,3 +62,4 @@ Written exam administered one week after the six-week Endodontics module in the 
 - [Medical students in a hybrid curriculum perceive no significant difference between PBL and traditional lectures in the amount of basic knowledge recalled](pbl-lectures-no-difference-recalled-basic-knowledge.md) — related
 - [Worksheet and narrated-video LBL formats produce equivalent learning gains, contrary to the prediction that worksheets would be more effective](worksheet-video-lbl-equally-effective.md) — related
 - [Students in the experimental hybrid-learning group demonstrated significantly better academic performance across all four subjects than control-group students](experimental-hybrid-group-higher-grades-four-subjects.md) — related
+- [Students in hybrid-PBL obtain better theoretical knowledge results than students in traditional teaching in higher biomedical education, though not in all studies](h-pbl-beats-tt-theoretical-knowledge.md) — related

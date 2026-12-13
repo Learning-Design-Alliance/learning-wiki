@@ -46,3 +46,4 @@ Subgroup analysis in Table 3 of the meta-analysis by student level. Junior stude
 
 ## Related Claims
 - [Problem-solving benefits of modern methods hold across durations, designs, sample sizes, and sophomore/senior grades, but not third-year students](problem-solving-benefits-robust-across-moderators.md) — related
+- [PBL implementation shows the best performance in sophomore students, with a nonsignificant effect in juniors](pbl-sophomore-grade-best-performance.md) — related

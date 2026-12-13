@@ -50,6 +50,7 @@ The article recommends that SEL interventions target and measure skills in a man
 - [Use highly individualized instruction tailored to each specific student with ASD, aligned with their level of mathematical thinking](individualized-instruction-for-asd-math.md)
 - [Sequence ASD intervention design so that behavioral and emotional pattern understanding precedes skill development](sequential-behavioral-understanding-before-skill-development-asd.md)
 - [Sequence number books and activities along known learning trajectories after children learn the cardinal principle](sequence-number-books-along-learning-trajectories.md)
+- [Design specialized, individualized AVG training matched to participant age and specific training goals](individualized-avg-training-design-strategy.md)
 
 ## Examples
 -

@@ -79,3 +79,4 @@ Paired bootstrap t-tests in the same follow-up subsample showed significant PD i
 - [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — related
 - [Addition fluency gains from strategy training are maintained at 5-month follow-up but children do not continue to develop after the intensive training ends](fluency-gains-maintained-not-extended-follow-up.md) — related
 - [Cognitive achievement gains were maintained at one-month follow-up, with no significant difference between post-test and follow-up scores](qr-cooperative-learning-retention-one-month.md) — related
+- [Active-control studies show significantly larger AVG training effects than passive-control studies (d = 0.81 vs 0.33), an effect confounded with age](active-vs-passive-control-avg-effects.md) — related

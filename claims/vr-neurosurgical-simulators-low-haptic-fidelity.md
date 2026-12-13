@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-13
 recheck_by: 2025
 sources:
   - id: chawla-shreya-2022
@@ -33,7 +34,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`–`q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
+> **Currency** · newest study 2022 · checked against its sources 2026-12-13 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` Participants of all six VR studies reported low haptic fidelity despite favourable visual realism ratings. [→ Chawla Shreya 2022](#chawla-shreya-2022)
@@ -93,3 +94,4 @@ Sub-group analysis of Alaraj et al.'s ITACS immersive VR aneurysm-clipping simul
 - [A VR hip arthroscopy simulator achieves acceptable realism ratings in all assessed domains except soft-tissue tactile feedback](vr-hip-arthroscopy-simulator-face-validity-realism.md) — a narrower finding that bears on this claim
 - [Experts identify lack of haptic feedback, limited pneumatic otoscopy, and few rare pathologies as the simulator's primary drawbacks](ototrain-qualitative-drawbacks.md) — related
 - [VR-based neurosurgical simulation has not yet reached progressive scholarly acceptance, though refining studies are surging](vr-simulation-not-yet-progressive-scholarly-acceptance.md) — related
+- [Virtual robotic-surgery simulators rate well for realism and usefulness as training tools, but varied training methodologies limit construct-validity assessment](simulator-face-content-validity-good-construct-limited.md) — related

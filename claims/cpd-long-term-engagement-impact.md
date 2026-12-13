@@ -46,3 +46,4 @@ Narrative review synthesis citing Heppt et al. (2022) and Bernard and Dudek-Ró�
 - [Sustained interventions with regular reinforcement show more substantial improvements than short-term CPD programs](sustained-cpd-reinforcement-superior-outcomes.md) — possibly the same claim (merge candidate)
 - [Short-term, non-longitudinal training programmes pose challenges for estimating long-term skill retention](short-term-training-challenges-long-term-skill-retention.md) — related
 - [CPD effectiveness may be fundamentally misunderstood when conceptualized as primarily an educational intervention rather than an organizational change intervention](cpd-as-organizational-change-intervention.md) — related
+- [Extended follow-up supports reinforcing in-service learning were associated with positive teacher and student outcomes, with replication in 13 of 15 research syntheses](pd-extended-follow-up-supports-positive-outcomes.md) — related

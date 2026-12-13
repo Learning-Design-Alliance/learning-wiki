@@ -48,3 +48,4 @@ Correlational analysis of posttest relationships split by condition in the rando
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — related
 - [Individual responses to eight weeks of math training are predicted by pre-training hippocampus and basal ganglia anatomy and connectivity, not parietal areas](pre-training-brain-indices-predict-math-training-response.md) — related
 - [Symbol mastery accounts for the association between non-symbolic arithmetic and school mathematics achievement in hierarchical regression](symbol-mastery-mediates-nonsymbolic-math-link.md) — related
+- [Eight weeks of one-on-one math tutoring normalizes brain activity in children with dyscalculia so it no longer differs from age-matched controls](tutoring-normalizes-brain-activity-dyscalculia.md) — related

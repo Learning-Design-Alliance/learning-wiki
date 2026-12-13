@@ -62,3 +62,4 @@ Heterogeneity assessment across the pooled short-term effect sizes in the review
 - [Class-level residual variance remains high after adjustment, indicating substantial unobserved class-level factors](residual-class-variance-high-after-adjustment.md) — related
 - [Effect sizes show substantial unexplained heterogeneity in both synergy and augmentation](human-ai-synergy-effect-heterogeneity-high.md) — related
 - [Substantial heterogeneity between studies in the effects of interventions on teacher self-efficacy](substantial-heterogeneity-teacher-self-efficacy-interventions.md) — related
+- [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related

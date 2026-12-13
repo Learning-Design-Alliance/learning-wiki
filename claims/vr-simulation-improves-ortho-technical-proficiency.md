@@ -9,7 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-10-31
+source_checked: 2026-12-13
 sources:
   - id: banskota-bibek-2025
     resource: "https://doi.org/10.1186/s12909-025-08162-y"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-10-31 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Orthopaedic trainees using VR simulators generally outperformed controls on key proficiency measures, with better arthroscopy skills and shorter operative times. [→ Banskota Bibek 2025](#banskota-bibek-2025)
@@ -72,3 +72,4 @@ Thematic synthesis of the review's VR simulation theme, drawing on a systematic 
 - [Cognitive training enhances surgeons' knowledge of a procedure, operational flow, preparedness, and technical performance, including when used before performing a procedure](cognitive-training-enhances-surgical-performance.md) — a narrower finding that bears on this claim
 - [AR-assisted training reduced average acetabular component orientation error in THA to 1° ± 1° versus 6° ± 4° for traditionally trained trainees](ar-tha-acetabular-orientation-error.md) — a narrower finding that bears on this claim
 - [HMD VR training for postgraduate year 1 orthopaedic residents showed mixed benefits for THA, with only technical performance improving significantly (review reports, citing Hooper et al.)](vr-tha-resident-mixed-benefits-hooper-rct.md) — a narrower finding that bears on this claim
+- [The BoneDoc dynamic hip screw simulator improved key understanding of the surgical procedure among 31 fifth-year trainees](bonedoc-simulator-improved-understanding-31-trainees.md) — a narrower finding that bears on this claim

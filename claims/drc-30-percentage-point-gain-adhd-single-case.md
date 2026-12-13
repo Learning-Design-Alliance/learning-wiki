@@ -51,3 +51,4 @@ A three-level HLM meta-analysis of single-case graphed data (1570 data points, 4
 - [Home-school communication was not significantly related to DRC outcomes for students with ADHD, contrary to a prior meta-analysis](drc-home-school-communication-null-moderation.md) — related
 - [Neither age nor gender significantly moderated DRC treatment effects, though subgroup samples were small](drc-age-gender-no-moderation.md) — related
 - [Non-overlap-based effect sizes averaging 0.59 to 0.94 support the DRC as a moderate- to highly-effective stand-alone intervention for students with ADHD](drc-nonoverlap-effect-sizes-059-to-094.md) — a broader claim this one bears on
+- [Aggregated across designs, the evidence supports the efficacy of psychosocial treatments for ADHD, with 82% of between-group effect sizes from k of five or greater positive and significant](adhd-psychosocial-treatments-efficacious-aggregate.md) — related

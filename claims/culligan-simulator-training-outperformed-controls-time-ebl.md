@@ -55,3 +55,4 @@ Non-randomized controlled trial (Table 3) with 18 credentialed gynaecological su
 - [Simulation-trained and usual-training residents show similar intraoperative parameters (OR time, estimated blood loss, complications)](simulation-intraoperative-parameters-similar.md) — reports the opposite
 - [The review reports VR simulation steepens the learning curve, but studies disagree on whether experienced surgeons or novices improve faster](vr-learning-curve-experience-level-disagreement.md) — related
 - [The training program produced no difference in operative time, blood loss, or complications in residents' first operative laparoscopy](no-difference-operative-time-blood-loss-complications-first-laparoscopy.md) — related
+- [No consensus exists on the most effective tasks and metrics for the da Vinci Skills Simulator and dV-Trainer; RoSS consensus rests on only two studies with four exercises](no-consensus-tasks-metrics-dvss-dvtrainer.md) — related

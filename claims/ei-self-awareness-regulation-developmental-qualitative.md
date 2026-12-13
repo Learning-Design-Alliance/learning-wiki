@@ -56,3 +56,5 @@ Qualitative descriptive study of 24 purposively sampled undergraduate health sci
 - [Over nine in ten fresh health sciences undergraduates score above-average emotional intelligence, with the lowest dimension being regulation of emotion](fresh-health-sciences-undergraduates-high-ei-prevalence.md) — related
 - [Mentoring positions are dynamic and context-specific rather than stable innate traits, and mentors may draw on multiple positions](mentoring-positions-dynamic-context-specific.md) — related
 - [Theorists report perseverance and endurance matter more for success in theoretical physics than innate brilliance](perseverance-over-brilliance-theory-careers.md) — related
+- [The review's synthesis concludes high EI individuals regulate emotions successfully but flexibly, leaving room for emotions to emerge](high-ei-flexible-emotion-regulation.md) — related
+- [High trait EI individuals forecast emotions more accurately, select situations effectively, and tend to confront rather than avoid adversity when confrontation brings long-term benefits](trait-ei-situation-selection-confront-avoid.md) — related

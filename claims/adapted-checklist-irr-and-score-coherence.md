@@ -69,3 +69,4 @@ Reliability analysis within the same RCT: two trained raters scored each session
 - [The 12-item BLS observation checklist showed high interrater reliability (ICC = 0.83)](bls-checklist-icc-083.md) — a narrower finding that bears on this claim
 - [Studies cited in the review found differences between on-site and remote examiner scores only when using the more subjective global rating scale](remote-versus-onsite-examiner-differences-global-rating-scale.md) — related
 - [Two blinded independent assessors showed satisfactory agreement when scoring suturing performances](suturing-assessment-interrater-agreement.md) — related
+- [Checklists showed superior interrater reliability to global rating scales in a high-fidelity pediatric simulation assessment](checklists-superior-interrater-reliability-global-ratings.md) — related

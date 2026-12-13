@@ -67,3 +67,4 @@ Mixed-effects regression on all posttest problems, with problem ID as random eff
 - [The DRL policy produced a significantly different scaffolding distribution than Control and BKT, favoring Guided examples (60%) and avoiding Buggy examples (4%)](drl-policy-favors-guided-examples-distribution.md) — related
 - [Guided examples improved posttest rule application accuracy over Control while Buggy accuracy did not differ significantly after correction](guided-rule-accuracy-gain-buggy-null.md) — related
 - [Training with Buggy or Guided examples did not significantly change posttest solution length](no-solution-length-difference-logic-tutor.md) — related
+- [System-guided interactions show a potentially stronger effect than task-oriented interactions, both significant](system-guided-interactions-stronger-effect.md) — related

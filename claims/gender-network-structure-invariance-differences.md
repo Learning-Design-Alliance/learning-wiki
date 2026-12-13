@@ -72,3 +72,4 @@ Local invariance tests with Holm-Bonferroni correction found three differing edg
 - [Gender-specific prediction patterns: working memory span negatively predicts listening more strongly in males, while its positive bridging influence on English performance is stronger in females](gender-specific-ef-english-prediction-patterns.md) — related
 - [Intrinsically motivated students form reflective-iterative metacognitive co-occurrence networks, but overall ENA centroid positions do not differ significantly between motivational groups](ena-networks-motivational-groups.md) — related
 - [The effects of thoughtless GenAI use on motivation, self-efficacy, and self-directed learning differ significantly by gender](gender-moderates-tuga-effects.md) — related
+- [QMT improved spatial performance and reflectivity, with gender-dependent changes in functional connectivity](qmt-spatial-reflectivity-gender-coherence.md) — related

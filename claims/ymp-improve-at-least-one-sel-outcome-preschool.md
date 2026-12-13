@@ -50,3 +50,4 @@ Systematic review of 16 trials (10 RCTs, 5 QEDs, 1 pre-post) in early childhood 
 - [Mindfulness and yoga interventions improved self-regulation in 4 of 8 interventions (50%), mostly applied within the adolescent age group.](mindfulness-yoga-interventions-improved-sr-4-of-8.md) — related
 - [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related
+- [The CLASS–child outcomes evidence base comprises 35 studies (39 samples) of 15,167 preschool children, all conducted in the USA, mostly with at-risk children](class-evidence-base-35-studies-15167-children-usa.md) — related

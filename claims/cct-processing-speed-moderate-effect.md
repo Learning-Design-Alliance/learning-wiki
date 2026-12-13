@@ -54,3 +54,4 @@ Domain-specific random-effects meta-analysis of 33 studies reporting processing 
 - [Working-memory-only training shows no positive evidence of efficacy in healthy older adults](wm-only-training-ineffective-older-adults.md) — related
 - [Video games improved reaction time, processing speed, executive function, and global cognition in older adults, with largest effects on reaction time and processing speed](video-games-improve-cognition-older-adults.md) — related
 - [In older adults (>50 years), long-term moderate-to-vigorous PA improves cognition with small-to-moderate effects, moderated by sex and cognitive domain](pa-older-adults-cognition-moderate-effects.md) — related
+- [AVG training yields moderate-to-small benefits in specific cognitive domains: visuospatial (d = 0.54), processing speed/attention (d = 0.50), executive function (d = 0.49), memory (d = 0.33)](avg-training-domain-specific-effects.md) — related

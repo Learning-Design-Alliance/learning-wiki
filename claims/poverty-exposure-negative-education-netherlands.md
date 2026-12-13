@@ -50,3 +50,5 @@ Regression results from the same cohort models (Table 2) show negative poverty e
 - [Children with at least one higher educated parent are not affected by neighbourhood poverty, while children of lower and middle educated parents are negatively impacted](parental-education-buffers-neighbourhood-poverty.md) — related
 - [All parental-education groups benefit from neighbourhood affluence, but children of higher educated parents gain less](affluence-benefits-all-parental-education-groups.md) — related
 - [Neighbourhood characteristics show only weak mediation of polygenic score effects on academic achievement](neighbourhood-weak-mediation-pgs-achievement.md) — related
+- [Neighbourhood poverty is negatively associated with individual educational achievement in meta-regression of 88 studies](neighbourhood-poverty-negative-educational-achievement-meta.md) — related
+- [A poor neighbourhood educational climate is negatively associated with educational achievement, with much stronger negative effects in US than European studies](poor-educational-climate-negative-achievement-us-stronger.md) — related

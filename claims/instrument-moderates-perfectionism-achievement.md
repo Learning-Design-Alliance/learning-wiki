@@ -49,3 +49,5 @@ Subgroup analyses comparing 95% confidence intervals across perfectionism instru
 - [Gender and academic level do not moderate the perfectionism–academic achievement relationships](gender-academic-level-not-moderators.md) — related
 - [Perfectionistic strivings show a significant small-to-medium positive relationship with academic achievement (r+ = .24)](perfectionistic-strivings-positive-achievement.md) — related
 - [Perfectionistic concerns show a significant small negative relationship with academic achievement (r+ = −.08)](perfectionistic-concerns-negative-achievement.md) — related
+- [Most perfectionism–criterion relationships show statistically significant heterogeneity across studies](heterogeneity-perfectionism-effect-sizes.md) — related
+- [Gender, age, and sport type show preliminary, infrequent evidence of moderating perfectionism–outcome relationships in sport](moderators-gender-age-sport-type-perfectionism.md) — related

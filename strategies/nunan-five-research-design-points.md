@@ -42,6 +42,7 @@ Nunan proposes five key points for future classroom-oriented SLA research: more 
 
 - [Future AI-WTC research should use longitudinal designs, triangulated WTC measures, diverse samples, comparative tool research, pedagogically guided AI integration, and theory-driven models](ai-wtc-future-research-directions.md)
 - [Use an active foreign-language control condition when testing auditory-cognitive training efficacy](active-foreign-language-control-auditory-training.md)
+- [Two research avenues: relative effectiveness comparisons and dialogue systems as SLA hypothesis testbeds](dialogue-based-call-future-research-avenues.md)
 
 ## Related Principles
 - 

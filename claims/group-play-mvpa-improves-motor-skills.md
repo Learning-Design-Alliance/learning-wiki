@@ -52,3 +52,4 @@ Repeated measures ANOVAs on six motor skill tests in the pilot cluster RCT; the 
 - [Standing long jump improved significantly more in the multiple activities group than in every other group after intervention](ma-standing-long-jump-exceeds-all-groups.md) — related
 - [Twelve-year-olds in the play-based after-school program improved standing long jump performance relative to regular physical education (group×time interaction, F(1,46) = 5.30, p = 0.03)](play-based-program-improved-standing-long-jump.md) — related
 - [Open physical games improve children's social emotional skills more than closed physical games, except others' management](open-games-improve-social-emotional-skills.md) — related
+- [Structured/organized physical activity interventions improve total motor development and jumping but not running, hopping, catching, or kicking in one clustered RCT](structured-pa-motor-gains-limited-to-total-score-and-jumping.md) — related

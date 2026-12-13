@@ -47,3 +47,4 @@ Subgroup meta-analysis by intervention duration across the 13 studies. The longe
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — reports the opposite
 - [ITS effect sizes decrease as intervention duration increases](its-effects-decrease-longer-duration.md) — reports the opposite
 - [Interventions lasting three months to one year showed the greatest effects, while most interventions under three months showed no significant effects](intervention-duration-three-months-to-one-year.md) — reports the opposite
+- [Shorter FMS interventions (under 6 months) show significantly higher effect sizes on overall FMS than longer interventions (6 months or more)](shorter-fms-interventions-larger-effects.md) — reports the opposite

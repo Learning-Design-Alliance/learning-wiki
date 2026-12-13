@@ -51,3 +51,4 @@ Covariate analysis in the regression models for research question 1 (N = 70). Th
 - [Learning strategies relate to test anxiety: persistence positively, environmental structuring negatively, time management not significantly, and women report higher test anxiety](learning-strategies-test-anxiety-effects.md) — related
 - [Soft-discipline academics give reasons for self-learning containing fewer external motivators than hard-discipline academics](soft-discipline-fewer-external-motivators.md) — related
 - [Academics with a higher student focus (ATI-R CCSF) advise more deep learning strategies in out-of-class email advice](student-focus-deep-learning-strategy-advice.md) — related
+- [Women show a more self-determined motivation profile than men in health professions education](women-more-self-determined-motivation-profile.md) — related

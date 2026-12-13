@@ -71,3 +71,4 @@ Meta-regression in acute studies: dose was significantly inversely related to at
 - [Exercise session time of 30 minutes or less yields a larger working memory effect than longer sessions in chronic exercise interventions](shorter-session-time-larger-working-memory-effect.md) — related
 - [Age, setting, design, number of conditions, activity type, duration, intensity and test timing showed no significant moderation of acute physical activity effects on academic outcomes](no-significant-moderators-other-than-behavior-change-techniques.md) — reports the opposite
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](acute-physical-activity-children-attention-weak-evidence.md) — related
+- [Greater amounts of exercise per week are associated with larger improvements in global cognition, closely approaching significance (β = .005, P = .065)](exercise-dose-meta-regression-cognition.md) — related

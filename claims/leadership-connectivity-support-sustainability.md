@@ -78,3 +78,4 @@ The article asserts this in its discussion of the Organization loop, citing Howa
 - [Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement](qualitative-improvements-leadership-competencies.md) — a narrower finding that bears on this claim
 - [Low staff turnover and a supportive, open school culture support sustainability of educational innovations](staff-turnover-school-culture-sustainability.md) — related
 - [Individual stakeholder attitudes and trust among staff influence sustainability of educational innovations](teacher-attitudes-trust-sustainability.md) — related
+- [A bottom-up approach giving community nurses ownership and flexibility to adapt the innovation facilitated implementation](bottom-up-ownership-flexibility-facilitator.md) — a narrower finding that bears on this claim

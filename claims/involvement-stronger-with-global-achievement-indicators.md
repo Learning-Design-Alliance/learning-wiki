@@ -60,3 +60,4 @@ A moderator analysis of achievement-measure type in the meta-analysis found the 
 - [Students' GPA shows a high positive correlation with their SLPAT physics achievement scores](gpa-slpat-positive-correlation.md) — a narrower finding that bears on this claim
 - [Mental unwellness correlates weakly and negatively with all three Grade 8 subjects; parental involvement variables correlate weakly to moderately and positively](unwellness-involvement-correlations-ceps.md) — related
 - [Parental involvement shows a positive, significant meta-analytic effect on high school achievement](parental-involvement-positive-achievement.md) — related
+- [Parental academic involvement is associated with stronger maths achievement of children in disadvantaged localities](parental-academic-involvement-disadvantaged-maths.md) — related

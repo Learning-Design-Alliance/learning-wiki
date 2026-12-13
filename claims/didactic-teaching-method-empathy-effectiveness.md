@@ -51,3 +51,4 @@ Univariate mixed-effects meta-regression within the random-effects pairwise meta
 - [Intervention effects on empathy were larger on objective measures than on self-report measures](objective-measures-larger-empathy-effects.md) — related
 - [In-person group formats were more effective than online or independent formats for empathy training](in-person-group-format-empathy-training.md) — related
 - Studies using pure control groups showed larger effect sizes than studies using education-as-usual controls — related
+- [Empathy and compassion training curricula for physicians and physicians-in-training improved empathy or compassion on at least one outcome measure in 75% of included studies](empathy-compassion-training-curricula-effective-75-percent.md) — related

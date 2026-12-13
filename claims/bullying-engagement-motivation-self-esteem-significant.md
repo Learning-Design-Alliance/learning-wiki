@@ -73,3 +73,4 @@ Meta-analyses for self-concept (k = 3, OR = 0.74, p = 0.072) and self-efficacy (
 - [Children involved in bullying behaviour are significantly more likely to have low academic achievement](bullying-involvement-lower-academic-achievement.md) — related
 - [Victims show significantly lower motivation and achievement, while results for bullies-only and bully/victims were not significant](bullying-subgroup-victims-significant-bullies-not.md) — a narrower finding that bears on this claim
 - [Sensitivity analyses (white ethnicity, overt vs relational bullying, excluding SEN records) were broadly similar, with no mediation evidence for either bullying component](sensitivity-analyses-broadly-similar-bullying-components.md) — related
+- [Bullying victimization is associated with poor academic achievement and loneliness, but not consistently with self-esteem, social problems or criminal behaviour](bullying-victimization-academic-social-functioning.md) — related

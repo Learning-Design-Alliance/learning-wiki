@@ -54,3 +54,7 @@ Narrative review of clinical literature. Cognitive inflexibility in ASD "is asso
 - [Cognitive flexibility uniquely predicts literacy achievement in Grades 4 and 6, above and beyond fluid intelligence, attention, inhibitory control, working memory, and planning](cognitive-flexibility-unique-predictor-literacy-grades-4-6.md)
 - [Meta-analyses identify a distributed frontoparietal network for flexible switching including vlPFC, dlPFC, ACC, right AI, parietal and subcortical regions](frontoparietal-network-flexible-switching.md)
 - [Neural variability and flexibility may underlie cognitive flexibility, with an optimal level required across the lifespan](neural-flexibility-supports-cognitive-flexibility.md)
+- [The ASD + ADHD group shares flexibility and planning deficits with ASD and response inhibition deficits with ADHD](asd-adhd-additive-comorbidity-ef.md) — a narrower finding that bears on this claim
+- [Executive dysfunction in ASD is not fractionated: effect sizes are similar across the six EF subdomains](asd-ef-impairment-not-fractionated.md) — reports the opposite
+- [Cognitive flexibility deficits are more characteristic of ASD than ADHD in most reviewed studies](flexibility-deficit-more-asd-than-adhd.md) — a narrower finding that bears on this claim
+- [Response inhibition deficits are more impaired in ADHD and ASD + ADHD groups than in ASD and TD groups](inhibition-deficit-adhd-asd-adhd.md) — related

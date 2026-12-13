@@ -51,3 +51,4 @@ Subgroup multilevel regression comparing facilities that implemented quality ass
 - [Supervision combined with feedback is significantly associated with better clinical quality](supervision-with-feedback-associated-with-quality.md) — related
 - [Supervision combined with training shows the strongest association with clinical quality among the modalities tested](supervision-with-training-associated-with-quality.md) — related
 - [A perceived supportive work environment is positively associated with higher-quality care](supportive-environment-associated-with-quality.md) — related
+- [Exercise interventions supervised by physical activity professionals improved global cognition (g = 0.47) whereas those supervised by other staff did not (g = 0.2), though the subgroup difference was not significant](exercise-supervision-professional-moderator.md) — related

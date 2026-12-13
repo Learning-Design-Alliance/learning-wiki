@@ -51,3 +51,4 @@ In the same random-effects meta-analysis, the largest effect emerged for the mat
 - [Goal Structures Align Personal Achievement Goals](goal-structures-align-personal-achievement-goals.md)
 - [Mastery goals correlate positively (r = .17) and performance-avoidance goals negatively (r = −.17) with mathematics achievement, while performance-approach goals barely do](mastery-goals-correlate-positively-and-avoidance-goals-negatively-with-math-achievement.md) — related
 - [Meta-analytic evidence cited by the article shows cooperative goal structures outperform competitive ones in most offline task scenarios](sit-meta-analysis-cooperation-outperforms-competition-offline.md) — related
+- [Classroom goal structure shifts from mastery to performance goals across the transition, which is detrimental to school engagement](mastery-to-performance-goal-shift-transition.md) — related

@@ -47,3 +47,4 @@ Sensitivity analysis sequentially excluding each study to evaluate robustness of
 ## Related Claims
 - [Pooled gamification effects remain stable when high-risk-of-bias studies are excluded and in leave-one-out and fixed-effect sensitivity analyses](gamification-sensitivity-analyses-stable-pooled-effects.md) — related
 - [After excluding the Dhok et al. (2023) outlier, students score significantly lower on VSAQs than MCQs](vsaq-scores-lower-than-mcq-outlier-removed.md) — related
+- [Sensitivity analysis excluding Rickard et al. (2012) leaves the overall effect modest (d = 0.20) but makes the mathematics effect significantly positive](sensitivity-analysis-rickard-exclusion-mathematics.md) — related

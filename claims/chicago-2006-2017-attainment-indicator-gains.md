@@ -80,3 +80,4 @@ The introduction's descriptive trend summary for CPS over "the past decade or so
 - [The 2017 CPS Bachelor's Degree Attainment Index is estimated at 19 percent, up from 11 percent in 2006, with the Direct Bachelor's DAI at 17 percent](cps-bachelors-dai-2017-19-percent.md) — related
 - [Freshman OnTrack improvements were largest in the lowest-performing schools, with bottom-quartile schools gaining 33 percentage points](ontrack-gains-largest-in-lowest-performing-schools.md) — related
 - [Chicago's district-wide Freshman On-Track rate improved from 61 percent in 2006 to 85 percent in 2015](cps-on-track-rate-61-to-85-percent-2006-2015.md) — related
+- [A de-tracked accelerated mathematics reform increased the probability of students earning diplomas, with the largest gains for FSM-ineligible African-American/Latino students](detracking-reform-diploma-attainment-increase.md) — related

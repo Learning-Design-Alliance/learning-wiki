@@ -54,3 +54,5 @@ Review narrative of two assisted-reading studies using audiobooks; Esteves and W
 - [Repeated reading interventions with multiple features improve oral reading fluency of elementary students with reading difficulties, with widely varying effect sizes](repeated-reading-improves-orf-reading-difficulties.md) — related
 - [8 studies showed repeated readings group significantly different than control; 21 comparisons did not](8-studies-repeated-readings-significant-21-did-not.md) — related
 - [Fluency outcomes consistently improved following interventions with listening passage previewing](fluency-outcomes-improved-listening-passage-previewing.md) — related
+- [Assisted reading with audiobooks produced greater oral reading fluency gains than sustained silent reading](assisted-audiobook-reading-fluency-gains.md) — related
+- [Most candidate moderators of read-aloud effects were non-significant under the random effects model](tts-moderators-non-significant-random-effects.md) — related

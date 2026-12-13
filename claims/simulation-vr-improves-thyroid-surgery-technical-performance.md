@@ -67,3 +67,4 @@ Systematic review of educational interventions in thyroid surgery (2011–2025),
 - The helicene screw-sense task shows little overall rate enhancement in VR, but median VR completion time is 30-40% less than on a touchscreen — related
 - [Three of four procedural-skill studies showed I-VR superior to less immersive methods for task performance](ivr-procedural-skill-advantage.md) — related
 - [OCHRA detects reduced technical errors after training interventions such as video teaching modules and self-administered checklists](ochra-detects-training-intervention-error-reduction.md) — related
+- [Residents trained with virtual reality perform surgery substantially faster and are less likely to cause injury than residents with conventional training, as shown in a randomized blinded study of the MIST-VR laparoscopic simulator](vr-trained-residents-faster-fewer-injuries-mist-vr.md) — related

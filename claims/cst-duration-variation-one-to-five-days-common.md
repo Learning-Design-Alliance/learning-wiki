@@ -54,3 +54,4 @@ Frequency analysis of training timelines across described interventions. The rev
 - [Where ID training exists in European psychiatry programs, its format and duration vary widely, from hours of lectures to a 3-year subspecialty](id-training-format-duration-variation-europe.md) — related
 - [Intensive week-long courses cause learning to drop off significantly by the last two days](week-long-courses-learning-dropoff.md) — related
 - [An educate-the-educators curriculum led 15 of 18 CS faculty (83%) to embed GenderMag-based inclusive design content into their courses, spanning all four years of the degree program](educate-the-educators-faculty-adoption-inclusive-design.md) — related
+- [In-service training of sufficient duration and intensity (roughly 15 to 80+ hours) was associated with positive outcomes, with replication in 12 of 15 research syntheses](pd-duration-intensity-15-to-80-hours.md) — related

@@ -52,3 +52,4 @@ Preregistered between-subjects rodent experiments comparing Avoiders (platform a
 - [In Experiment 1 only, Avoiders showed steeper extinction of lever-press suppression than Yoked controls, with group differences leveling off by day 3](steeper-suppression-extinction-avoiders-exp1-only.md) — related
 - [Persistent or resistant avoidance after extinction is rare in this 2-day platform-mediated avoidance procedure, unlike the roughly 25% previously reported](persistent-avoidance-rare-two-day-pma.md) — related
 - [Two days of platform-mediated avoidance training are sufficient for male rats to acquire signaled avoidance of a tone-signaled foot shock](two-days-sufficient-pma-avoidance-acquisition.md) — related
+- [Avoidance responses persist after Pavlovian fear extinction, contradicting fear-reduction accounts](avoidance-persists-after-fear-extinction.md) — related

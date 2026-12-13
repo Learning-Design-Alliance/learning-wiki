@@ -47,3 +47,4 @@ Pre/post within-subject comparison of 20 residents on a validated VirtaMed knee 
 ## Related Claims
 - [Residents' overall ASSET performance score rose significantly from pre- to post simulator training in a single-group pre-post comparison](asset-score-improves-after-competency-based-simulator-training.md) — related
 - [After training, residents reach near-expert knee arthroscopy performance but remain significantly below experts in shoulder tasks](post-training-residents-near-expert-knee-not-shoulder.md) — related
+- [Seventy-five percent of arthroscopy simulator validation studies showed improvement in task performance after simulator training](seventy-five-percent-validation-studies-improvement-after-training.md) — a broader claim this one bears on

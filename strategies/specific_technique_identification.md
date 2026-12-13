@@ -63,6 +63,7 @@ The strategy works by constraining the search space: novices lack the schemas to
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — recalling known examples of a technique primes learners to spot new ones
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — the teacher verbalizes *why* a feature matters, not just where it is
 - [Embed units of assistance and enrichment into the fabric of textual material so they are unobtrusive yet available for reader use](embedded-aids-to-readers.md)
+- [Teach novices where to look in clinical circumstances and use Eye Movement Modelling Examples rather than instructing faster looking](teach-where-to-look-emme.md)
 
 ## Examples
 - A teacher reads a poem aloud, stops at a specific metaphor ("line 7 — 'the sky was a bruised plum'"), and explains how the image sets mood; students then hunt for two further images in pairs and share findings.

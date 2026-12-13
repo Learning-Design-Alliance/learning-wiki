@@ -47,6 +47,7 @@ The article recommends that schools tackle the emotional and behavioural consequ
 - [Schools should intervene actively against bullying rather than relying on adolescents' social support networks](active-school-intervention-against-bullying.md)
 - [Two-step bullying intervention: first reduce victimisation and rebuild motivational factors, then raise achievement and engagement](two-step-bullying-motivation-intervention.md)
 - [Treat peer defending as a partial support for victims rather than a stand-alone fix for bullying](defending-as-partial-support-not-stand-alone-fix.md)
+- [Implement school-wide bullying interventions involving the entire school community](school-wide-bullying-intervention-strategy.md)
 
 ## Examples
 -

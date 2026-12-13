@@ -51,3 +51,4 @@ Random-effects meta-regression analyses across the included studies testing chil
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related
 - [School-based physical activity interventions show a small positive pooled effect on children's mathematics performance (d = 0.23) across 11 randomised trials](school-pa-small-positive-effect-math-meta-analysis.md) — related
 - [Creativity rating of physical activity interventions does not associate with effect sizes on academic achievement, mathematics or language](pa-creativity-no-association-academic-achievement.md) — related
+- [Training regimen variables (session number, session length, total duration), age, and education negatively moderate AVG training effects; gender ratio does not](avg-training-moderators-regimen-age-education.md) — related

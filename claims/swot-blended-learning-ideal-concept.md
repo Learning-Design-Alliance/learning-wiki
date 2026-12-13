@@ -54,3 +54,4 @@ A preliminary SWOT analysis of e-Learning implementation cases, used as a checkl
 - [Teachers reported that rubric-aligned AI feedback saved time on repetitive comments, enabling focus on higher-order instruction](teachers-report-time-savings-higher-order-instruction.md) — reports the opposite
 - [Denver Public Schools' cross-functional AI-edtech review cut its edtech portfolio from over 1,000 tools to fewer than 350 while saving millions of dollars](denver-cross-functional-review-shrunk-edtech-portfolio.md) — related
 - [When all of a teacher's students had access to Equatio, teachers leveraged it in more robust workflows such as assessments, digital submissions, and timely feedback](universal-student-access-enables-robust-equatio-use.md) — related
+- [Evidence that an innovation saves clinical time, is cost-effective and easy to use encourages community nurses to continue implementation](time-saving-ease-of-use-facilitator.md) — related

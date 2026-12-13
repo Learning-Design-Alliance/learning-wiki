@@ -49,6 +49,7 @@ The article recommends that eLearning provisions be tailored to individual stude
 - [Provide both digital 3D and physical learning modalities to accommodate diverse student preferences](provide-both-digital-and-physical-modalities.md)
 - [Provide opportunities for both collaborative and individual learning to accommodate differing learning preferences](provide-collaborative-and-individual-learning-opportunities.md)
 - [Optimization strategies for hybrid teaching: varied online instruction styles, curriculum reorganization, an online teaching library, and emerging technologies](hybrid-teaching-optimization-strategies-physiology.md)
+- [Design specialized, individualized AVG training matched to participant age and specific training goals](individualized-avg-training-design-strategy.md)
 
 ## Examples
 -

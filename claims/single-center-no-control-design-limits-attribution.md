@@ -47,3 +47,4 @@ Authors' stated limitations section of this cross-sectional single-center survey
 ## Related Claims
 - [Final-year clinical medicine interns report high acceptance of the Mini-CEX-based four-stage virtual simulation teaching model, with all experience-item means exceeding 7.1 on a 10-point scale](high-student-acceptance-minicex-four-stage-virtual-simulation.md) — related
 - [The FC/TPS pilot demonstrated high feasibility and learner acceptability but not proven efficacy](fc-tps-pilot-feasibility-not-efficacy.md) — a broader claim this one bears on
+- [Participant responsiveness is associated with the educational impact of Mini-CEX, but the association may stem from overlapping definitions](participant-responsiveness-associated-minicex-impact-definition-overlap.md) — related
