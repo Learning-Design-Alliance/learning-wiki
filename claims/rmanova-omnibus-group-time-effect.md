@@ -59,3 +59,4 @@ Omnibus repeated-measures MANOVA over Lower-Level Cognition, Higher-Level Cognit
 - [The Think Bright mediated-learning group significantly outperformed the active control group on all six language and cognitive outcome measures after a 6-month intervention](think-bright-outperformed-control-all-outcomes.md) — related
 - [The omnibus MANOVA showed a statistically significant overall difference between the Instagram and control groups across all four posttests](instagram-feed-manova-omnibus-group-difference.md) — related
 - [emoWELL produced a statistically significant multivariate improvement in emotion regulation and well-being outcomes relative to control](cl-emowell-mancova-significant-multivariate-effect.md) — related
+- [A significant multivariate time × group interaction across all outcome variables confirmed differential change between the three groups](multivariate-time-group-interaction-outcomes.md) — related

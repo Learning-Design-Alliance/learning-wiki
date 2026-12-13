@@ -39,6 +39,7 @@ A reporting and sharing recommendation from the review's discussion of reproduci
 
 - [Adopt open science practices—data and code sharing, pre-registration, and Registered Reports—to improve reproducibility and replicability](open-science-preregistration-reproducibility.md)
 - [Education journal editors adopt staged TOP-aligned transparency policies, enforced with the TOP Statement](editor-staged-top-policy-adoption-strategy.md)
+- [Reduce systematic bias in published findings through pre-registration of analysis plans and registration and reporting of all study results](preregistration-and-full-results-reporting-strategy.md)
 
 ## Examples
 -

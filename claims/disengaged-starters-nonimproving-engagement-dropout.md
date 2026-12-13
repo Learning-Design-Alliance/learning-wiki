@@ -51,3 +51,4 @@ MHMM analysis of the Disengaged starters cluster (n = 35, 33.02%), whose State 1
 - [Students show signs of dropout risk early in high school, and schools that reach out in the ninth-grade year can keep them on track to graduate](ninth-grade-early-outreach-keeps-students-on-track.md) — related
 - [Disengagement was consistently and significantly associated with low achievement in all courses of the program](disengagement-associated-low-achievement-all-courses.md) — related
 - [Reflective goal-setting reduced first-year drop-out: 33% in the treatment group versus 39% in the control group](reflective-goal-setting-reduces-first-year-drop-out.md) — related
+- [Students who dropped out of the study had higher anxiety, learned helplessness and academic burnout than completers, especially in the intervention group](dropout-higher-clinical-scores.md) — related

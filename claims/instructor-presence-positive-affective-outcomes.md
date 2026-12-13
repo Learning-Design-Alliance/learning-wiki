@@ -51,3 +51,4 @@ Systematic review synthesis of affective outcome studies. The review reports tha
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Viewing 360° scenarios through a head-mounted display generated high presence that elicited emotional awareness and engagement perceived as supporting learning](vr-hmd-presence-elicits-emotional-awareness-learning.md) — related
 - [Students perceive instructor-only videos as more useful and more enjoyable than instructor–tutee videos, with small effect sizes](instructor-only-videos-more-useful-enjoyable.md) — related
+- [Participants who saw the instructor reported strongly positive affective responses, with 87% rating instructor presence as helpful, useful, or engaging](instructor-presence-positive-affective-response.md) — a narrower finding that bears on this claim

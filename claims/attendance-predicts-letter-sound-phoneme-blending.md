@@ -77,3 +77,4 @@ Hierarchical regression predicting post-test phoneme blending with the same cont
 - [Speechreading training shows no consistent benefit for phonological awareness, letter-sound knowledge, or word reading](speechreading-training-no-reading-phonological-benefit.md) — related
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - [Adding GraphoLearn-Rime to classroom phonics instruction produced no significant additional gains on oral- and paper-based literacy measures relative to the math-game control, including on trained items](grapholearn-no-transfer-oral-paper-measures.md) — related
+- [Widespread systematic phonics instruction and additional literacy support in classrooms may have weakened the intervention's effects on reading](rali-classroom-phonics-weakened-effects.md) — related

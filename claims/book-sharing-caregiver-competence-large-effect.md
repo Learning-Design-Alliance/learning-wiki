@@ -55,3 +55,4 @@ Robust variance estimation meta-analysis of six studies providing 15 effect size
 - [Group-based delivery is associated with more improvement in child language than individually delivered interventions](book-sharing-group-delivery-better-than-individual.md) — related
 - [Book-sharing training produced large gains in observed caregiver sensitivity and reciprocity during book-sharing and smaller gains extending to free play](bebs-caregiver-sensitivity-reciprocity-gains.md) — a narrower finding that bears on this claim
 - [Book-sharing training produced a substantial increase in caregivers' observed complex cognitive talk at post-intervention](bebs-complex-cognitive-talk-gains.md) — related
+- [Systematic caregiver instruction produced large improvements in caregivers' use of all six language facilitation strategies (effect sizes 0.43 to 3.19)](caregiver-instruction-improves-all-facilitation-strategies.md) — related

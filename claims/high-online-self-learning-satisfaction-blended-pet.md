@@ -70,3 +70,4 @@ Descriptive analysis of the 10-item survey (Cronbach's alpha = .914, KMO = .846)
 - [In class surveys, 93% of students agreed the iOLab-based lab was useful to their learning and 90% indicated the iOLab was easy to use.](iolab-lab-student-survey-usefulness-ease.md) — related
 - [Students valued combining digital and conventional resources, with 19 of 21 strongly agreeing the combination enriched their learning experience](digital-conventional-resource-combination-valued.md) — related
 - [Participants rated the educational materials favorably, with about a third reporting the information was confusing](participant-feedback-material-ratings.md) — related
+- [Instructors’ checking of automated feedback is suggestively linked to higher student assignment completion and course satisfaction](automated-feedback-student-completion-satisfaction.md) — related

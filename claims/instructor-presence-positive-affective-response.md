@@ -1,0 +1,50 @@
+---
+type: claim
+title: "Participants who saw the instructor reported strongly positive affective responses, with 87% rating instructor presence as helpful, useful, or engaging"
+description: "Participants who saw the instructor reported strongly positive affective responses, with 87% rating instructor presence as helpful, useful, or engaging"
+id: instructor-presence-positive-affective-response
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-13
+evidence_strength: moderate
+newest_evidence: 2021
+sources:
+  - id: ng-2021
+    resource: "https://doi.org/10.1109/ACCESS.2021.3058735"
+    title: "Yen Ying Ng and Adam Przybyłek. (2021). Instructor Presence in Video Lectures: Preliminary Findings From an Online Experiment. IEEE Access. https://doi.org/10.1109/ACCESS.2021.3058735"
+    author: Yen Ying Ng and Adam Przybyłek
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# Participants who saw the instructor reported strongly positive affective responses, with 87% rating instructor presence as helpful, useful, or engaging
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Among participants who watched the instructor-present video, 87% chose positive adjectives (helpful, useful, or engaging) for seeing the instructor, while 13% chose negative ones. [→ Ng 2021](#ng-2021)
+
+## Evidence
+
+### Ng 2021
+
+Yen Ying Ng and Adam Przybyłek. (2021). Instructor Presence in Video Lectures: Preliminary Findings From an Online Experiment. IEEE Access. https://doi.org/10.1109/ACCESS.2021.3058735
+
+`q2 · i?` · `causal · r2`
+
+Descriptive analysis of the adjective-selection question (adopted from Wang et al.) completed by instructor-present participants; after exclusions n = 31. The article reports participants were "strongly in favor of seeing the instructor" with 87% positive responses and 13% negative. No inferential test is reported for this item.
+
+> "In general, participants were strongly in favor of seeing the instructor in the video (Fig. 4), with 87% of them rating instructor presence as helpful, useful, or engaging."
+
+## Discussion
+
+
+## Related Claims
+- [Showing the instructor's face in a foreign-language vocabulary video produced no statistically significant difference in vocabulary retention](instructor-presence-no-retention-effect-vocabulary-video.md) — related
+- [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](instructor-presence-positive-affective-outcomes.md) — a broader claim this one bears on
+- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related

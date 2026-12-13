@@ -69,3 +69,4 @@ Within-group pre-post questionnaire comparison of self-assessed CPR competence f
 - [Students' self-evaluation of competence rose after the CPR course in both teaching techniques, to a level the authors judge too high relative to measured performance](post-course-self-evaluation-inflated-both-techniques.md) — related
 - [Simulator-access students reported significantly lower subjective confidence after the Mega Code than controls despite outperforming them](simulator-access-lower-confidence-despite-performance.md) — related
 - [VR BLS training produced a significantly greater subjective learning gain than classic training in 6 out of 11 comparative self-assessment items](vr-bls-higher-csa-learning-gain.md) — related
+- [Class immersion (Flow Short Scale) did not differ significantly between the VR CPR and BLS groups, with the control group scoring higher](vr-cpr-flow-immersion-no-difference.md) — related

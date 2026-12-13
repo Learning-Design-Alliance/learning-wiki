@@ -51,3 +51,4 @@ A worked illustrative example in the brief, assuming $100,000 salaries and benef
 - [Per-student special education costs fall with enrollment up to an ideal size, then rise as diseconomies of scale set in](special-education-economies-of-scale-ideal-enrollment.md) — related
 - [Even under the best prediction approach, students and teachers in 22 percent of incoming grade levels within SDP schools might have to be reassigned because of unexpected student mobility and maximum class size rules](sdp-enrollment-prediction-leaves-mobility-unaccounted.md) — related
 - [In classroom simulations, student-centric teaching gains from representational alignment fall off rapidly with class size and then plateau](class-size-moderates-alignment-benefit.md) — related
+- [The similarity intervention's effect was moderated by class size, becoming less effective as enrollment increased](class-size-moderates-similarity-intervention-effect.md) — related

@@ -98,6 +98,7 @@ The review's design recommendation is that educators should not seek to replace 
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
 - [Blend collaborative, technological, and self-regulated learning strategies in middle-school math instruction](blend-collaboration-technology-self-regulation-math.md)
 - [Adopt the flipped classroom approach to teach studio-based Visual Art subjects and supplement it with virtual simulations](adopt-fc-studio-visual-art-strategy.md)
+- [Adopt hybrid educational models that integrate AI tools alongside traditional instruction to support both immediate performance and sustained retention](hybrid-ai-traditional-instruction-models.md)
 
 ## Examples
 -

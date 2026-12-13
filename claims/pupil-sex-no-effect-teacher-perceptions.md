@@ -46,3 +46,4 @@ In the N = 605 online experiment, the sex manipulation (names Jonas/Julia and pr
 - [Depicting a biogenetic (vs. psychosocial) cause of a pupil's disability reduces student and trainee teachers' positive attitudes toward the arrangement of inclusive education](biogenetic-cause-reduces-arrangement-attitudes.md) — related
 - [Male and female subjects responded differently, confounding interpretation](sex-differences-confound-attitude-change.md) — related
 - [Female students increased their attitudes toward physical education classes more than male students.](female-students-greater-attitude-increase.md) — related
+- [The individualized learning design intervention positively affected teacher students' attitudes towards inclusive education (d = .373)](individualized-design-improves-attitudes-inclusive-education.md) — related

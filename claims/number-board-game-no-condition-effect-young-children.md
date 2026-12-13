@@ -60,3 +60,4 @@ Pre-registered ANCOVA on post-test scores with pre-test and condition as predict
 - [The intervention had no impact on the control condition of mirror trials for non-alphabetic symbols](training-no-effect-non-alphabetic-symbol-mirror-trials.md) — related
 - [LSK training showed a significant interaction with time for letter-sound knowledge at p < .05, but the overall model was not significant](lsk-training-lsk-improvement-qualified.md) — related
 - [Optimized and control conditions showed no significant difference in post-test or two-week-later retention performance](no-performance-difference-optimized-vs-control-tutor.md) — related
+- [Neither self-concept nor personal assessment of the tutor differed between the treatment and control groups](met-video-analysis-no-self-concept-tutor-difference.md) — related

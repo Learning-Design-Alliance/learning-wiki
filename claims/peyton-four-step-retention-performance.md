@@ -50,3 +50,4 @@ Meta-analysis of five studies reporting retention testing (169 participants in P
 - [After retention intervals, Peyton-trained learners perform procedures considerably faster, though the estimate is very imprecise](peyton-four-step-retention-time-shorter.md) — related
 - [The effectiveness of Peyton’s teaching approach decreases as the number of students per teacher increases](student-teacher-ratio-moderates-peyton-effect.md) — related
 - [Peyton’s teaching approach is less clearly effective when peer students or student tutors deliver the teaching](peyton-peer-teacher-effectiveness-unclear.md) — related
+- [The Peyton 4-step teaching approach has been shown to increase knowledge and skill retention compared to standard training in procedural-skills acquisition](peyton-4step-increases-knowledge-skill-retention.md) — related

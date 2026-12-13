@@ -71,3 +71,4 @@ Post-training comparison across the seven dimensions of the Critical Thinking Ab
 - [Critical thinking gains concentrated in seeking truth, open-mindedness, confidence, curiosity, and cognitive maturity, with no significant gains in analytical skills or systematic capabilities](wfc-boppps-critical-thinking-dimensions-mixed.md) — related
 - [Nobel Prize-based teaching yielded significantly higher truth-seeking, analyticity and maturity in judgment subscale scores than controls](nobel-prize-cbl-raises-truth-seeking-analyticity-maturity.md) — related
 - [The critical thinking course improved the Metacognition, Flexibility, Systematicity, and Perseverance and Patience CTDS subscales between groups, but not Open-mindedness](ct-course-ctds-subscale-gains-between-groups.md) — related
+- [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related

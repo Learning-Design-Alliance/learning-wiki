@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 173 claims (110 for, 61 mixed, 2 against) · 151 studies (47 causal, 32 review, 29 associational, 13 quant-synthesis, 13 theoretical, 10 qualitative, 7 design), `q1`–`q4` · 29 of 151 report an effect size · 158 claims rest on one study
+> **Evidence** · 174 claims (111 for, 61 mixed, 2 against) · 152 studies (48 causal, 32 review, 29 associational, 13 quant-synthesis, 13 theoretical, 10 qualitative, 7 design), `q1`–`q4` · 30 of 152 report an effect size · 159 claims rest on one study
 
 ## Conditional relationship
 
@@ -254,6 +254,7 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Academic self-efficacy has a moderate positive pooled association with academic engagement (d = 0.54)](../claims/se-academic-engagement-moderate-pooled-effect.md) [+M] — attached 2026-12-11 from Fatimah et al. (2024), which proposed "Incorporate self-efficacy building activities into the curriculum where the SE-AE effect is weak"; tests this page's relationship.
 - [Teacher and peer support negatively predict work avoidance, while parent support is not a significant predictor](../claims/teacher-peer-support-buffer-work-avoidance.md) [+W] — attached 2026-12-12 from King et al. (2014), which proposed "Target entity theories and strengthen teacher and peer support to buffer work avoidance goal pursuit".
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](../claims/superfluous-extrinsic-incentives-undermine-later-interest.md) [+W] — attached 2026-12-12 from Mark R. Lepper (1988), which proposed "Design principles for promoting intrinsic motivation through control, challenge, curiosity, and contextualization"; tests this page's relationship.
+- [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](../claims/cbt-anxiety-intervention-increases-academic-self-efficacy.md) [+W] — attached 2026-12-13 from Edgar Bresó et al. (2011), which proposed "University counseling programs should offer workshops and cognitive-behavioral interventions that reduce negative psychological states to promote self-efficacy, engagement, and performance"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

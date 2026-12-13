@@ -156,3 +156,4 @@ This National Reading Panel meta-analysis pooled 52 peer-reviewed studies (96 tr
 - [Attendance at classroom phonics lessons uniquely predicted gains in letter-sound knowledge and phoneme blending](attendance-predicts-letter-sound-phoneme-blending.md) — related
 - [After the intervention, Ecuadorian learners showed somewhat larger phonemic decoding gains than Costa Rican learners](game-learning-phonetic-country-difference.md) — related
 - [No RCT evidence exists for tutor-led one-to-one word recognition or decoding instruction, or for oral language comprehension intervention, at secondary level](secondary-reading-evidence-gaps-decoding-oral-language.md) — related
+- [After 9 weeks, the intervention produced small-to-moderate effects on letter knowledge, phoneme awareness and taught vocabulary, but no effect on most language and literacy measures](rali-nine-week-small-effects-foundational-skills.md) — a narrower finding that bears on this claim

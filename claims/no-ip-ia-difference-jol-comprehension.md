@@ -50,3 +50,4 @@ Same RP-RCT experiment (n = 72): for the judgement-of-learning and comprehension
 ## Related Claims
 - [Retention of concepts was higher among honest students randomized to instructor-absent video lectures](instructor-absent-videos-higher-retention.md) — related
 - [Instructor-present video lectures improved self-reported attention among honest students relative to instructor-absent lectures](instructor-present-videos-improved-attention.md) — related
+- [Showing the instructor's face in a foreign-language vocabulary video produced no statistically significant difference in vocabulary retention](instructor-presence-no-retention-effect-vocabulary-video.md) — related

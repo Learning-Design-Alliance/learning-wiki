@@ -54,6 +54,7 @@ The article recommends that "combined 3D and 2D training, especially with real c
 
 - [Introduce anatomy learning involving 3D mental rotation of anatomical structures and combined 2D pictures with 3D models to support low-spatial-ability dental students](3d-mental-rotation-anatomy-module-strategy.md)
 - [Use digitized 3D anatomical models and VR/AR as supplements or alternatives to cadaver-based anatomy teaching](vr-ar-digitized-anatomical-models-supplement-alternative-cadavers.md)
+- [Use stereoscopic 3D AR anatomical models in small-group teaching to stimulate active learning and peer-to-peer interaction, potentially combined with a 2D atlas](stereoscopic-ar-small-group-anatomy-teaching-strategy.md)
 
 ## Examples
 -

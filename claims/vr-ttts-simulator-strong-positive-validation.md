@@ -50,3 +50,4 @@ Prospective validation study using a standardized five-point Likert questionnair
 - [Simulator ratings differed significantly by experience level, with experts highest on environmental realism and fellows highest on training effectiveness](vr-simulator-ratings-differ-by-experience-level.md) — related
 - [Most participants agreed the simulator can teach basic instrument handling and clip application skills and should be integrated into training and workflows](medusa-basic-skills-and-integration-endorsement.md) — related
 - [Domain correlations suggest coherent construct validity, with realism–skill-replication r = 0.85 and effectiveness–engagement r = 0.79](vr-simulator-domain-correlations-construct-validity.md) — related
+- [Most participants found the learning path useful and were satisfied, with no significant differences between groups](high-usefulness-satisfaction-no-group-difference.md) — related

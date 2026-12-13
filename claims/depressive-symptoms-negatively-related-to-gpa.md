@@ -61,3 +61,4 @@ Cross-sectional moderated-moderation regression in a sample of 520 undergraduate
 - [Among university students, lower depression and loneliness scores and higher social satisfaction scores are associated with higher academic achievement](emotional-functioning-correlates-academic-achievement.md) — a broader claim this one bears on
 - [Depression shows a significant negative direct association with academic performance (GPA)](depression-negative-direct-association-gpa.md) — possibly the same claim (merge candidate)
 - [High burnout risk does not differ significantly between medical students with lower (≤8) and higher (>8) GPA](no-gpa-burnout-risk-difference-medical-students.md) — related
+- [The program showed no significant effect on depressive symptoms or overall academic burnout](program-no-effect-depression-burnout.md) — related

@@ -55,3 +55,4 @@ Medical interview assessment from the randomized controlled trial after 4 weeks 
 - [VSP training produced significantly greater improvement in treatment-plan abilities, including medication management and nonpharmacological treatment, than traditional teaching](cl-vsp-treatment-planning-gains.md) — related
 - [Students trained with VSP-TCM report greater gains in TCM thinking, history collection, communication, and autonomous learning than traditionally trained students](vsp-tcm-student-feedback-gains.md) — related
 - [SDTM improved history-taking performance versus traditional training (d = 0.59)](sdtm-improved-history-taking-scores.md) — related
+- [Adding the Virtual Ophthalmology Clinic to an ophthalmology rotation produces a significantly greater pre-to-post knowledge improvement than traditional hospital-based teaching alone](voc-rct-greater-knowledge-gain.md) — related

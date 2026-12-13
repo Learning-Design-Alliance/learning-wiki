@@ -49,3 +49,4 @@ Quasi-experimental, non-randomized, non-equivalent pre-test/post-test control gr
 - Senior secondary students taught with CRAIS achieved significantly higher mathematics posttest scores than students taught with modified conventional teaching strategy — related
 - [Post-test means favoured the prior knowledge questions group over the control group](prior-knowledge-questions-posttest-means.md) — related
 - [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
+- [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related

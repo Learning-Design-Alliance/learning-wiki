@@ -53,3 +53,4 @@ Mixed-design ANOVA on PPVT receptive vocabulary standard scores; only a time eff
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](no-distal-language-effects-ppvt-celf.md) — related
 - [Bilingual children's English and Spanish receptive vocabulary and oral comprehension both increased across two years of Head Start, with group advantages in the language of prior exposure](receptive-language-growth-head-start-both-languages.md) — related
 - [Head Start's vocabulary impacts are concentrated among children who would otherwise receive home-based care, with no average advantage over other center-based alternatives](counterfactual-care-type-moderates-head-start-impacts.md) — related
+- [The intervention improved receptive vocabulary (PPVT-4 adjusted mean difference 5.3, effect size 0.35)](caregiver-emt-improves-receptive-vocabulary-ppvt.md) — reports the opposite

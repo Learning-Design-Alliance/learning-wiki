@@ -139,3 +139,4 @@ Planned gain contrasts on the seven SRL questionnaire subscales. "Group TD showe
 - [A 21-h SRL teacher training program did not significantly change university teachers' knowledge about self-regulated learning](srl-teacher-training-no-knowledge-gain.md) — related
 - [An SRL-enhanced LMS raised college students' overall self-reported SRL compared with a conventional LMS in a blended mathematics course](srl-lms-raises-self-reported-srl.md) — related
 - [First-year students taught by intervention-group tutors showed significantly greater increases in academic motivation and academic self-efficacy than control students](pal-fa-student-motivation-self-efficacy.md) — related
+- [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](cbt-anxiety-intervention-increases-academic-self-efficacy.md) — related

@@ -57,3 +57,4 @@ Quasi-experimental comparison of 90 fifth-year female medical students (simulati
 - [UK medical graduates are reasonably well prepared for history taking and performing full physical examinations](uk-graduates-prepared-history-taking-examinations.md) — related
 - [MASK-ED™ simulation showed no significant effect on practical or written examination performance compared with role-play with peers](masked-ed-no-effect-practical-written-exams.md) — related
 - [Five MASK-ED™ simulation tutorials produced no significant improvement in physiotherapy students' clinical performance (APP) during work-integrated learning compared with role-play with peers](masked-ed-no-effect-app-clinical-performance.md) — related
+- [GPT-simulated patient training produced significantly higher post-training structured clinical examination scores than traditional role-playing in fifth-year medical students](gpt-simulation-higher-post-training-osce-history-taking.md) — related

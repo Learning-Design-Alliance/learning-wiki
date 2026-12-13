@@ -63,3 +63,5 @@ Experiment 1 time-allocation analysis: instructed group M = 21.89 minutes versus
 - [Use of the tool correlates positively but inconsistently with gains in metacognitive awareness](tool-use-correlates-with-metacognitive-gains.md) — related
 - [Students suggested improvements to place-based teaching including visiting more places, applying it in other courses, and increasing allocated time](student-suggestions-place-based-improvement.md) — related
 - [High- and low-achieving students differ in initial-attempt success but make similar use of later tries, suggesting self-regulation plays a minor role](high-low-achievers-similar-later-try-use.md) — related
+- [During the instructed study sessions 1 and 2, strategy instructions did not produce significant differences in testing or (correct) retrieval behaviour](no-strategy-instruction-effect-study-sessions.md) — related
+- [In a transfer session without instructions, students who earlier received retrieval practice strategy instructions used testing as a study choice significantly more than control students](strategy-instructions-increase-testing-transfer-session.md) — related

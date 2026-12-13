@@ -52,6 +52,7 @@ The article recommends evaluating a sample of delivered group sessions by audio-
 
 - [Use video-based 'indirect' rating as a resource-sparing alternative to on-site expert rating of procedural skills](indirect-video-rating-procedural-skills-strategy.md)
 - [Provide pre-assessment training to raters before video-based quality assessment](pre-assessment-rater-training-strategy.md)
+- [Use clinical vignettes and consultation recordings as alternative methods to measure guideline adherence](vignettes-and-recordings-adherence-measurement.md)
 
 ## Examples
 -

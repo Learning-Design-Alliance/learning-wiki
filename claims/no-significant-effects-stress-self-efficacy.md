@@ -51,3 +51,4 @@ Repeated-measures ANCOVA (with non-parametric confirmatory analyses) on the PASA
 - [The ME4YOU training program does not significantly change teachers' emotional self-efficacy toward their own emotions](me4you-no-change-emotional-self-efficacy-own-emotions.md) — related
 - [Participation in the ME4YOU training program increases teachers' self-efficacy as emotional socializers toward students' emotions](me4you-emotional-socializer-self-efficacy-increase.md) — related
 - [Participation in the ME4YOU training program increases teachers' professional self-efficacy compared with a control group](me4you-professional-self-efficacy-increase.md) — related
+- [The individualized learning design intervention positively affected teacher students' self-efficacy towards inclusive education (d = .356)](individualized-design-improves-self-efficacy-inclusive-education.md) — related

@@ -40,6 +40,7 @@ The authors propose a research strategy: have the same instructor implement the 
 ## Related Strategies
 
 - [Combine e-learning with face-to-face sessions or increase e-learning frequency and duration to achieve lasting attitude change](combine-elearning-face-to-face-attitude-change.md)
+- [Use TBL with increased frequency and duration to target communication ability in nursing education](tbl-communication-needs-higher-frequency-strategy.md)
 
 ## Examples
 -

@@ -62,3 +62,6 @@ The review reports, citing Pavo et al. (2016), that in a two-rescuer scenario wi
 - [Previous observational studies report associations between pit-crew implementation and improved outcomes, but they bundled pit-crew training with other interventions](pit-crew-observational-studies-bundled-interventions.md) — related
 - [No included RCT evaluated patient survival, real-resuscitation performance, or cost-effectiveness of feedback-device training](no-evidence-patient-outcomes-cost-effectiveness-feedback-training.md) — related
 - [Post-training BLS test scores rose significantly from the second to the third test in both standard and large groups in within-group pre-post comparisons](bls-scores-increase-over-repeated-group-feedback.md) — related
+- [Human verbal feedback and a mechanical audio-visual feedback device yield comparable CPR quality (ECR) in two-rescuer BLS](human-feedback-equivalent-to-mechanical-feedback-device-ecr.md) — possibly the same claim (merge candidate)
+- [Mechanical feedback device outperforms standard BLS without feedback on effective compression ratio](mechanical-feedback-device-higher-ecr-than-standard-bls.md) — a narrower finding that bears on this claim
+- [Participants prefer human feedback for real-life BLS and rate the mechanical device as more difficult to use](participants-prefer-human-feedback-real-life-bls.md) — related

@@ -52,3 +52,4 @@ In the RCT's spring-kindergarten assessment, the letter knowledge contrast was n
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — reports the opposite
 - [Letter sound only instruction may interfere with letter name learning relative to incidental exposure](ls-only-possible-letter-name-interference.md) — related
 - [No individual alphabetics outcome reached statistical significance in the WWC analysis](voyager-alphabetics-null-significance.md) — a broader claim this one bears on
+- [After 9 weeks, the intervention produced small-to-moderate effects on letter knowledge, phoneme awareness and taught vocabulary, but no effect on most language and literacy measures](rali-nine-week-small-effects-foundational-skills.md) — reports the opposite

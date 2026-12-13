@@ -51,3 +51,4 @@ In the semester-long randomized teaching experiment, a Mann-Whitney U-test on mo
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [Students taught with a progressive blended case-based model scored significantly higher on the post-test than lecture-taught students in an integrated urology module](blended-cbl-higher-posttest-urology.md) — related
 - [Undergraduate medical students receiving integrated PBL combined with LBC scored significantly higher than LBC-only students in most clinical examinations (all P < .01)](integrated-pbl-lbc-higher-clinical-exam-scores.md) — related
+- [PBL students score higher on a final respiratory-system knowledge test than SDL students](pbl-higher-final-knowledge-test-than-sdl.md) — related

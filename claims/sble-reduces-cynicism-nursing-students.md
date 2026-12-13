@@ -49,3 +49,4 @@ Paired t-test on MBI-SS cynicism in the intervention group (n = 133) of the expe
 - [Repeated-measures ANOVA confirms a significant group-by-time effect of SBLE on all three burnout dimensions](anova-confirms-sble-burnout-effect.md) — a broader claim this one bears on
 - [Within the traditional classroom instruction group, burnout dimensions did not change significantly from pre-test to post-test](control-group-no-burnout-changes.md) — related
 - [SBLE significantly reduces emotional exhaustion among nursing students compared with traditional instruction](sble-reduces-emotional-exhaustion-nursing-students.md) — related
+- [Burnout (exhaustion and cynicism) decreased in both the intervened group and the stressed control group, but not the healthy control group](burnout-decreased-in-intervened-and-stressed-controls.md) — related

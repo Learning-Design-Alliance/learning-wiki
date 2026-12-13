@@ -53,3 +53,4 @@ Randomised controlled trial of 45 volunteer Phase 3 medical students matched for
 - [Mean clinical decision-making scores increased pre to post in both groups, with the intervention group scoring higher at posttest (52.24 vs 48.09).](atls-simulation-prepost-score-gains-intervention-vs-control.md) — related
 - [Grade-ten students taught with problem-based learning achieved higher mathematics critical thinking scores than students taught with conventional learning](pbl-higher-critical-thinking-than-conventional.md) — related
 - Animation-with-narration CAI produced significantly higher solid geometry achievement than lecture method among senior secondary students — related
+- [First-year medical students using ChatGPT-4.0 or external online resources scored significantly higher on an initial resource-supported quiz than students using institutional resources](chatgpt-external-resources-higher-initial-quiz-than-institutional.md) — related

@@ -47,6 +47,7 @@ The article recommends using the counseling talk simulations "as a didactical to
 ## Related Strategies
 
 - [Systematically integrate high-fidelity simulation into maternal-newborn courses with faculty development and gender-inclusive support](systematic-hfs-integration-maternal-newborn-courses.md)
+- [Deliver group parenting training through the coping–modeling–problem-solving subgroup approach with videotaped vignettes](cope-model-problem-solve-subgroups.md)
 
 ## Examples
 -

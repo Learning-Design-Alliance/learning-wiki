@@ -55,3 +55,4 @@ End-of-course questionnaire survey in the same trial; all 109 questionnaires wer
 - [BOPPPS-CBL training yields significantly higher total and ECG-interpretation (application) scores than LBL one week after training](boppps-cbl-higher-total-application-scores-post-training.md) — related
 - [Course satisfaction was significantly higher in the DDBOO group than in the LBL group](ddboo-higher-course-satisfaction.md) — related
 - [Trainees in the blended BOPPPS–SPOC group reported high contentment with the teaching strategy](high-satisfaction-blended-boppps-spoc-training.md) — related
+- [GPT-group students reported greater self-directed learning, enthusiasm, communication-feedback gains, and interview logical reasoning, and lower interview anxiety, than control students](gpt-group-higher-engagement-lower-anxiety.md) — related

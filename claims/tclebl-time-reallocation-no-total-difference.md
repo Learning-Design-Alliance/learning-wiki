@@ -72,3 +72,4 @@ Same time-log analysis: summed extracurricular time was statistically indistingu
 - [Students in the combined flipped classroom + PBL group spent significantly more preparation time than lecture-based students (172 ± 33 min vs 108 ± 15 min)](flipped-pbl-increases-preparation-time-burden.md) — related
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — related
 - [Flipped classroom students invested more study time before class while LBL students invested more after class](fc-shifts-study-time-before-class.md) — related
+- [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related

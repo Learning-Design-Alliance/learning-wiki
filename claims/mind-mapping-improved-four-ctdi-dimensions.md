@@ -63,3 +63,4 @@ Paired t-tests on the seven CTDI-CV dimensions in the same 64-student pre/post s
 - [Within the CSP-CBL group, systematic thinking and evidence-based thinking subscale scores improved significantly from pre- to post-intervention](csp-cbl-systematic-evidence-thinking-gains.md) — related
 - [A \"typical case discussion and scenario simulation\" teaching mode raises total critical thinking disposition scores of midwifery students relative to traditional teaching](ctdi-cv-total-higher-typical-case-scenario-mode.md) — related
 - [The critical thinking course improved the Metacognition, Flexibility, Systematicity, and Perseverance and Patience CTDS subscales between groups, but not Open-mindedness](ct-course-ctds-subscale-gains-between-groups.md) — related
+- [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related

@@ -95,6 +95,7 @@ Simulation works because it allows deliberate practice with immediate feedback â
 - [Half-day repetition training sessions with new scenarios and raised performance expectations](half-day-repetition-training-sessions-strategy.md)
 - [Provide postscenario feedback that lets learners review errors, rationales, and expert responses](postscenario-feedback-review-errors-rationales.md)
 - [Use simulation of clinical research processes with simple technology, role rotation and debriefing to teach research design where clinical placements are limited](simulate-clinical-research-process-role-rotation.md)
+- [Use brief standardized one-on-one mental imagery sessions as a low-technology preoperative preparation for novice procedural trainees](brief-standardized-mental-imagery-preoperative-sessions.md)
 
 ## Examples
 - **[Center for Medical Simulation, Harvard](https://harvardmedsim.org)** â€” pioneer of the "debriefing with good judgment" method now widely adopted in simulation faculties.

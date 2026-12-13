@@ -50,3 +50,4 @@ Randomized comparison of CBT versus waitlist control among higher-secondary adol
 - [CBT significantly reduced self-handicapping behaviour among adolescents relative to waitlist control](cbt-reduces-self-handicapping-adolescents-rct.md) — related
 - [CBT significantly reduced test anxiety — emotional, worry and overall — among adolescents relative to waitlist control](cbt-reduces-test-anxiety-adolescents-rct.md) — related
 - [CBT improved students' school functioning — academic performance after follow-up and attendance — while pre-treatment measures showed no group differences](cbt-improves-school-functioning-attendance-grades.md) — related
+- [CBT significantly reduced academic stress among rural community secondary school economics students compared with a waitlisted control group, with a large time-treatment interaction effect](cbt-reduces-academic-stress-rural-economics-students.md) — related

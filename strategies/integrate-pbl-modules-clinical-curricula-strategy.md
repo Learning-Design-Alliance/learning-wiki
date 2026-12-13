@@ -58,6 +58,7 @@ In the discussion the authors recommend that clinical nursing education programs
 - [Scaffold method choice by student progression: CBL early, transitioning to PBL and TBL](scaffold-cbl-early-transition-pbl-tbl.md)
 - [Cultivate positive perceptions of pharmacology through case-based, patient-centered teaching and active learning](case-based-pharmacology-perception-strategy.md)
 - [Incorporate S-PBL with varied clinical scenarios into nursing practicum curricula](incorporate-s-pbl-nursing-practicum-strategy.md)
+- [Apply SDL education that includes the PBL method with a clearer learning process to maximize learning in adult nursing education](sdl-including-pbl-clearer-process-strategy.md)
 
 ## Examples
 -

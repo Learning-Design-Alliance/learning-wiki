@@ -56,3 +56,4 @@ MI Group	1.21 (0.45–2.88)	0.153"
 - [Prior reviews of mental imagery in surgical education report mixed findings, with study quality and heterogeneity limiting conclusions](surgical-mental-imagery-reviews-mixed-heterogeneous.md) — a broader claim this one bears on
 - [The no-training control group showed no statistically significant change in task-specific checklist OSATS score from pre-test to post-test over 24 h](control-group-no-significant-osats-change.md) — related
 - [INVEST shows no significant skill-acquisition benefit for respect for tissue, instrument handling, and knowledge of instruments](invest-no-gain-three-osats-items.md) — related
+- [Mental imagery's first-cystoscopy advantage is concentrated in cognitive subscales (knowledge of procedure, knowledge of instruments, flow of operation), not motor subscales](mental-imagery-advantage-cognitive-gsop-subscales.md) — related

@@ -52,3 +52,4 @@ Five 5-point Likert perception questions administered after the exam to the part
 - [Over 98% of students in the video feedback group were satisfied with the smartphone-based video feedback teaching method](high-student-satisfaction-smartphone-video-feedback.md) — related
 - [Students in the FC physiology course report positive perceptions of its effect on learning, motivation and thinking skills](fc-student-positive-perceptions.md) — related
 - [Parent questionnaire survey of 60 preschoolers showed basically qualified reliability and validity](parent-questionnaire-reliability-validity-qualified.md) — related
+- [Most participants found the learning path useful and were satisfied, with no significant differences between groups](high-usefulness-satisfaction-no-group-difference.md) — related

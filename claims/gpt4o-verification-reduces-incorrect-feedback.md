@@ -50,3 +50,4 @@ Human evaluation by two expert evaluators (inter-rater agreement Cohen's κ = 0.
 - [GPT-4 grading feedback sounds plausible but frequently contains incorrect or misleading statements](gpt4-feedback-plausible-but-misleading.md) — related
 - [Bootstrapped self-consistency at temperature 1.0 flags potentially incorrect GPT-4 answers: about half of inconsistent responses were incorrect versus about 5% of consistent ones](bootstrapping-self-consistency-flags-incorrect-answers.md) — related
 - [GPT-4-Turbo as an LLM Judge reliably selects better scaffolds and mitigates hallucination errors, while weaker LLM Judges do not](gpt4-turbo-judge-mitigates-hallucinations-weaker-judges-do-not.md) — a broader claim this one bears on
+- [The LLM-based simulation produced no significant safety concerns, and GPT-4 Turbo reduced fabrications to a practical level compared with GPT-3.5 Turbo](llm-simulation-safety-fabrications.md) — related

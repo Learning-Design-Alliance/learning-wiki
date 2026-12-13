@@ -51,3 +51,5 @@ Parallel-group randomized triple-blind superiority trial in first-year student p
 - [No between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](no-acquisition-difference-doffing-elearning-vs-blended.md) — related
 - [Video training produced significantly lower accuracy than VR and face-to-face training on four doffing steps](video-group-inferior-doffing-accuracy.md) — related
 - [VR training was noninferior to face-to-face training on PPE donning and doffing practical skills test scores](vr-noninferior-face-to-face-ppe-skills.md) — related
+- [Donning and doffing sequence accuracy remained very poor after either learning modality, with no participant correctly describing the doffing sequence](donning-doffing-sequences-incorrect-both-groups.md) — reports the opposite
+- [A gamified e-learning module alone increased adequate PPE choice among prehospital personnel but failed to improve knowledge of correct doffing sequences](elearning-alone-insufficient-ppe-doffing-sequences.md) — related

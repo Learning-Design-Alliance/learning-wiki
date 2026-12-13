@@ -74,3 +74,4 @@ Verbal WM correlations were largely null: no significant correlation for the sub
 - [Visuo-spatial working memory and inhibition jointly predict mathematics performance in 9–10-year-old children](visuospatial-wm-inhibition-predict-maths.md) — related
 - [Verbal WM correlates with intelligence but visuospatial WM does not in kindergarten children](verbal-wm-intelligence-visuospatial-null.md) — related
 - [Inhibition accuracy is marginally correlated with verbal WM but not visuospatial WM in kindergarten children](inhibition-accuracy-verbal-wm-not-visuospatial.md) — related
+- [CWMT Active produces significantly greater improvements than CWMT Placebo in verbal and nonverbal working memory storage in children with ADHD](cwmt-improves-simple-wm-storage-adhd.md) — related

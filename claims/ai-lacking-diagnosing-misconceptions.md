@@ -53,3 +53,4 @@ Technical findings across the cohort, reported in Table 5 under diagnosing stude
 - [On descriptive analytical tasks ChatGPT produced logically structured work but lacked deep contextualization, domain-specific insights, and visual elements](chatgpt-descriptive-tasks-generic-outputs.md) — related
 - [Contextual factors — absent misconception-diagnosis training and exam-driven curriculum density — shape teachers' assessment practice](contextual-factors-training-curriculum-shape-practice.md) — related
 - [The authors conclude that general problem-solving capability does not imply an understanding of human cognitive struggles](capability-does-not-imply-understanding-struggles.md) — related
+- [ChatGPT can generate complete, materials-specified experiment designs targeted at named physics misconceptions, as illustrated in five worked examples](chatgpt-generates-targeted-experiment-designs.md) — related

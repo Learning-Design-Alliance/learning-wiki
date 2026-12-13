@@ -55,3 +55,4 @@ Historical control trial of 65 fifth-year dental undergraduates (SP group n=36, 
 - [Role-play scores did not correlate with next-day patient-encounter scores when the complaint was the same](same-complaint-no-correlation-roleplay-encounter.md) — related
 - [Patient acceptance of trainee-doctor history taking and examination reportedly increased under the new model, without statistical analysis](boppps-gyn-patient-acceptance-increase.md) — related
 - [First-year students taught physical examination skills by second-year students showed statistically superior performance on a complete history and physical](first-year-students-statistically-superior-wasson.md) — related
+- [GPT-simulated patient training produced significantly higher post-training structured clinical examination scores than traditional role-playing in fifth-year medical students](gpt-simulation-higher-post-training-osce-history-taking.md) — related

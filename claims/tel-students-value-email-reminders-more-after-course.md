@@ -50,3 +50,4 @@ Within-group comparison on the attitude questionnaire (Question 29, 1–6 scale)
 - [Students' ratings of the importance of simulation training and human factors training rose significantly from pre-test to post-test after the module, in one uncontrolled pre-post study](simulation-module-improved-simulation-human-factors-ratings.md) — related
 - [Most students find reminder emails motivating, with evidence about early starts and instructor recommendations each rated helpful by 63%](students-rate-reminder-content-motivating-likert.md) — related
 - [Procrastination in the program's first 2021 installment negatively affected group work assignments, motivating the reminder experiment](first-installment-procrastination-hurt-group-work.md) — related
+- [Weekly email reminders roughly quadruple instructors’ likelihood of checking automated feedback in an online course](email-reminders-increase-checking-automated-teacher-feedback.md) — related

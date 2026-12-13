@@ -50,3 +50,4 @@ Figure 1 and Table 2 descriptive results for the three-group study. Experimental
 ## Related Claims
 - [Control group children's expressive language disorders are significantly more intense than the experimental group's when time is taken into account](cbpt-control-more-intense-than-experimental.md) — related
 - [CBPT significantly reduces expressive language disorder severity in bilingual preschool children relative to control and pseudo-control groups](cbpt-improves-expressive-language-bilingual-children.md) — a broader claim this one bears on
+- [Increased expressiveness did not differ significantly between the GPT and control groups](expressiveness-no-group-difference.md) — reports the opposite

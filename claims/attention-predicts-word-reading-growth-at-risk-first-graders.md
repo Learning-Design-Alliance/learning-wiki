@@ -59,3 +59,4 @@ Multivariate path analysis (Mplus, FIML, bootstrapped 95% CIs with 5,000 draws) 
 - [Parent ratings of home reading behavior moderate response to intervention on decodable word fluency](parent-home-reading-rating-moderates-word-fluency-response.md) — related
 - [A short-term supplemental reading intervention significantly improves growth in decodable word fluency for at-risk first graders](short-term-intervention-decodable-word-fluency-growth.md) — related
 - [Tutor ratings of student attention show marginal relations to responsiveness on comprehension measures (exploratory)](tutor-rated-attention-marginal-responsiveness-predictor.md) — related
+- [Response to intervention was not determined by the nature of children's risk for dyslexia (family risk, language impairment, or both)](rali-risk-type-did-not-predict-response.md) — related

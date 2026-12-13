@@ -50,6 +50,7 @@ The article's forward-looking recommendation: because book sharing is "effective
 ## Related Strategies
 
 - [Cost-effective, home-based parent-delivered early stimulation for infants](cost-effective-home-based-parent-infant-stimulation.md)
+- [Deliver dialogic book-sharing training in a group format with few sessions, integrated into other delivery platforms and delivered by local community workers, to enable scale-up in LMICs](bs-group-community-worker-delivery-strategy.md)
 
 ## Examples
 -

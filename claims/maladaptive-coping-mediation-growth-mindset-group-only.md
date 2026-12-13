@@ -72,3 +72,4 @@ In the growth-mindset intervention subsample, bootstrap mediation showed "a sign
 - [Growth mindset related to less maladaptive and humor coping and more acceptance coping, but not to active coping](growth-mindset-coping-style-correlations.md) — related
 - [Maladaptive coping completely mediated the relation between growth mindset and school-related resilience in the total sample](maladaptive-coping-mediation-mindset-resilience.md) — related
 - [Adolescents who more strongly endorsed a growth mindset demonstrated higher school-related resilience during the COVID-19 pandemic](growth-mindset-school-resilience-covid.md) — related
+- [The program had little effect on students' coping strategies, with only humor use increasing in the intervention group](program-little-effect-coping-strategies-humor-increase.md) — related

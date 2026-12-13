@@ -53,3 +53,4 @@ SEM results in the N = 1527 sample: engagement related to life satisfaction (β 
 - [Grit does not buffer the effect of academic demands: no significant demands × grit interactions on exhaustion or engagement](no-demands-grit-interaction-effects.md) — related
 - [Negative life events are related to lower academic engagement via social support and depressive symptoms](nle-related-to-lower-academic-engagement-via-ss-and-ds.md) — related
 - [Depressive symptomatology is significantly inversely correlated with students' overall evaluation of the distance education experience](depression-negatively-correlated-de-evaluation.md) — related
+- [The program showed no significant effect on depressive symptoms or overall academic burnout](program-no-effect-depression-burnout.md) — related

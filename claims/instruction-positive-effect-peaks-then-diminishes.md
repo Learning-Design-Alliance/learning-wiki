@@ -63,3 +63,4 @@ Between-student response curve for Mechanics (Fig. 3), averaged across fall and 
 - [Connection-making gains from scaffolding do not persist at delayed post-test, while metacognition gains persist only in the control group](connection-gains-not-persistent-metacognition-mixed.md) — related
 - [In collision prediction tasks, a quarter to a third of groups predicted the correct equal-and-opposite forces, often those using a system schema](collision-predictions-schema-users-physics-answer.md) — related
 - [Students taught with modeling, discourse management, and system schema scored significantly better on the FCI Newton's Third Law questions than students taught with Workshop Physics](system-schema-fci-third-law-posttest-gain.md) — related
+- [Instructional changes from automated feedback emerge with delay, peaking in week 3 of the five-week course](feedback-effects-emerge-by-week-three.md) — related

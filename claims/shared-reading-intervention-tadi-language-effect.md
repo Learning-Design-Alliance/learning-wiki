@@ -50,3 +50,4 @@ ANCOVA on TADI language subtest scores with Group as intergroup variable and Tim
 - [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](book-sharing-receptive-language-small-effect.md) — a broader claim this one bears on
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related
 - [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related
+- [Dialogic book-sharing training produces significantly greater gains in infant expressive vocabulary (words understood and vocalized) than no intervention](bs-training-cdi-expressive-gain.md) — related

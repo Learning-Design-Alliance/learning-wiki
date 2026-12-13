@@ -51,3 +51,5 @@ Within-group paired t-tests before and after the class (Table 3). The PBL-FC gro
 - [PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores](pbl-improves-analysis-openness-justice-temperament.md) — related
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — related
 - [First-year medical students' self-assessed SDL competency total scores increased significantly from midpoint to endpoint of a PBL-based CRE course (d = 0.44)](cre-course-significant-self-assessed-sdl-gain.md) — related
+- [PBL produces greater gains in self-directed learning ability than SDL in nursing students](pbl-greater-sdla-gains-than-sdl-nursing.md) — related
+- [TFC students showed significantly greater improvement in self-directed learning ability than lecture-based students on the SDLI](tfc-improves-self-directed-learning-ability.md) — related

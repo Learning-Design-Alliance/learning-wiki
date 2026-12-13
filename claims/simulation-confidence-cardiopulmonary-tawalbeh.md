@@ -59,3 +59,4 @@ Randomized clinical trial with 84 nursing students (42 per group) reported in th
 - [Simulation-based teaching yields significantly greater gains in clinical interpretation skills than traditional practical instruction](simulation-greater-clinical-interpretation-gains.md) — related
 - [High-fidelity simulation improves skill acquisition and retention compared with traditional training methods](high-fidelity-sim-improves-skill-acquisition.md) — related
 - [Graduate intensive care nursing students' self-confidence and self-efficacy scores rose from pre-test to post-test after repeated high-fidelity simulation modules, in a single-group pre-post study](repeated-hfs-self-confidence-self-efficacy-gains.md) — related
+- [Partial replacement of nursing-home clinical hours with simulation training yields larger knowledge gains than traditional clinical practice for first-year nursing students](simulation-partial-replacement-knowledge-gains-nursing-homes.md) — related

@@ -89,3 +89,4 @@ Study of 67 neuropsychology students comparing a mobile AR application for brain
 - [Nursing students overwhelmingly preferred interactive over noninteractive simulation](cl-students-prefer-interactive-simulation.md) — related
 - [VR produced superior learning outcomes than 2D desktop applications for English prepositions of place, but with higher time investment and error rates](vr-superior-to-2d-desktop-prepositions-with-usability-costs.md) — related
 - [Video-based interventions outperformed conventional teaching methods in 7 of 9 comparison studies](video-beats-conventional-surgical-teaching.md) — related
+- [Overall anatomical knowledge posttest scores did not differ significantly between the stereoscopic 3D AR, monoscopic 3D desktop, and 2D anatomical atlas conditions](ar-stereoscopic-overall-posttest-similar-to-controls.md) — related

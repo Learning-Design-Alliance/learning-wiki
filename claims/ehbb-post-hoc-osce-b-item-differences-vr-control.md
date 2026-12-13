@@ -50,3 +50,4 @@ Post hoc analysis of OSCE B item performance at the 6-month follow-up in the RCT
 - [Manikin-recorded ventilation metrics were similar between groups, with head-tilt ventilations numerically higher in the VR group but not significantly](manikin-ventilation-metrics-similar.md) — related
 - [The VR group performed better on the critical OSCE A step of positioning the head and clearing the airway](vr-group-better-airway-positioning-step.md) — related
 - [Mean OSCE performance scores did not differ significantly between the simulation video and control groups after the intervention](osce-simulation-video-no-performance-difference.md) — related
+- [The video group performed significantly better than both VR groups in skill demonstration on a manikin OSCE](video-outperforms-vr-osce-skill.md) — related

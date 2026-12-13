@@ -98,3 +98,4 @@ Narrative review describing a treadmill-walking study in individuals with Down s
 - [Chronic and acute participation in physical activity is beneficially related to brain health and cognition](physical-activity-beneficial-brain-health-cognition-children.md) — related
 - [Acute moderate-intensity treadmill walking selectively improves inhibitory control on incongruent flanker trials in preadolescent children](acute-walking-improves-inhibition-incongruent-flanker.md) — related
 - [Cognitively-engaging aerobic exercise produces larger EF benefits than non-engaging aerobic exercise of equivalent intensity](cognitively-engaging-exercise-stronger-ef-effect.md) — related
+- [A 6-week high-intensity training regimen improves cognitive control in children more than an active control matched for enjoyment and motivation](hit-improves-cognitive-control-children.md) — related

@@ -53,3 +53,4 @@ Hierarchical regression in the cross-sectional survey (N = 1,208) with four bloc
 - [Trait-based DT dispositions add no incremental explanatory value for teaching behaviours once skills are controlled](trait-based-dt-dispositions-no-incremental-value.md) — related
 - [Narrow conscientiousness traits add incremental prediction of dental performance beyond global conscientiousness](narrow-traits-incremental-validity-dental-performance.md) — related
 - [Skills tests add limited value for specific course prediction: math shows incremental validity for statistics courses (ΔR¯c2 = .12) while English adds none for theoretical courses](skills-tests-specific-course-prediction-statistics-theoretical.md) — related
+- [Adding placement test scores as baseline covariates yields only a small gain in explained outcome variance, similar to adding survey covariates](cc-placement-tests-small-r2-gain.md) — a narrower finding that bears on this claim

@@ -59,3 +59,4 @@ Descriptive perception-of-AI-performance results from questionnaire 2 (Table 5).
 - [The rigid DC/TMD conversation structure limits the video's dialogue naturalness](dctmd-rigid-dialogue-limitation.md) — related
 - [Students, teachers and standardised patients rated the OSS-worn encounter as realistic, with no significant difference between groups](oss-realistic-encounter-all-groups.md) — related
 - [Authenticity of the training scenario, framed by a patient case, is important for the learning process](authenticity-patient-case-simulator-learning.md) — related
+- [GPT-group students rated disease diversity, ease of use, and likelihood of recommending the training higher than controls, with no difference in perceived naturalness of interaction](gpt-group-satisfaction-diversity-ease-recommendation.md) — related

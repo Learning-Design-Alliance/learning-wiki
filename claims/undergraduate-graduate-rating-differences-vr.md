@@ -66,3 +66,4 @@ Same between-group t-test analysis: no significant undergraduate-graduate differ
 ## Related Claims
 - [Students rated the case-based VR simulation highly acceptable: 95% affirmed it simulated real-patient scenarios, and all 40 reported making real-life doctor decisions and finding it interesting and useful](vr-pelvic-trauma-student-acceptability-ratings.md) — related
 - [The authors conclude the LLM-based simulator may be an accessible, cost-effective tool for clinical reasoning training, pending validation with objective outcomes](llm-simulator-accessible-cost-effective-pending-validation.md) — related
+- [Post-case questionnaires showed stable perceived realism and emotional interaction of the AI-simulated patients, with case difficulty rated \"appropriate\" most commonly](ai-patient-realism-difficulty-ratings.md) — related

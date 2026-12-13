@@ -67,3 +67,6 @@ The review reports no significant operative-time difference for complex procedur
 - [AR training is consistently associated with reduced procedural errors across all studies measuring that outcome](ar-reduces-procedural-errors.md) — related
 - [AR telestration lowers cognitive workload during surgical training as measured by validated instruments](ar-lowers-cognitive-workload.md) — related
 - [Mixed reality surgical mentoring shows no benefit over audio guidance for combat casualty care procedures](mixed-reality-combat-casualty-null.md) — related
+- [AR telestration reduces error rates and raises scored points across laparoscopic training tasks compared with verbal guidance only](ar-telestration-reduces-training-errors.md) — related
+- [AR telestration guidance increases achievement of the critical view of safety and successful completion within the 90-minute limit despite more difficult livers](isurgeon-cvs-and-successful-completion.md) — related
+- [AR telestration guidance does not change total operating time in repeated novice laparoscopic cholecystectomies](isurgeon-no-operating-time-difference.md) — related

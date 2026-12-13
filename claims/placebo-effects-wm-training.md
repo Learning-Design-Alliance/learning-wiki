@@ -74,3 +74,4 @@ The authors' video-game meta-analysis found no placebo effects, indicating the p
 - [The placebo group showed no statistically significant pre-to-post change in temporal ordering or writing measures](placebo-training-no-significant-change.md) — a narrower finding that bears on this claim
 - [Cognitive training did not produce measurable working memory gains beyond the control condition for either digit span or picture span](cognitive-training-no-working-memory-gains-gifted.md) — related
 - [No evidence of publication bias in the far-transfer meta-analysis; duration of training is marginally inversely related to effect sizes](no-publication-bias-far-transfer-meta-analysis.md) — related
+- [Enjoyment and motivation did not differ between HIT and control groups, supporting the cognitive gains being unlikely to be a placebo effect](hit-control-groups-matched-enjoyment-motivation.md) — related

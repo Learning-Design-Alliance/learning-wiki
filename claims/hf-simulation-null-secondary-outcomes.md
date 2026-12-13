@@ -92,3 +92,4 @@ Retention analysis of four RCTs measuring knowledge three months after training.
 - [VR education shows no significant difference from other education methods in learners' confidence (pooled SMD=0.00)](vr-confidence-no-difference.md) — related
 - [VR education shows no overall difference in participants' satisfaction compared with controls, with high heterogeneity and one study favouring VR](vr-satisfaction-no-difference-heterogeneous.md) — related
 - [Simulation-based team training did not add benefits over classroom-based team training in one randomized controlled trial](simulation-team-training-no-added-benefit.md) — related
+- [Learning self-efficacy and confidence in nursing skills improved significantly in both groups with no significant between-group differences](vr-cpr-self-efficacy-confidence-gains-equal.md) — a narrower finding that bears on this claim

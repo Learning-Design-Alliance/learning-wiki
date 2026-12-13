@@ -63,3 +63,4 @@ Prospective controlled study of 3D vs 2D stereoscopic neuroanatomy video (175 ba
 - [Interactive photorealistic 3D visualization produces a significantly greater pre-to-post learning effect than flyover video across THA tasks](iv-greater-learning-effect-than-flyover-video.md) — related
 - [Both VR and lecture groups improved clinical reasoning capacity pre-to-post, with no significant difference between groups](vr-covid19-clinical-reasoning-gains-no-group-difference.md) — related
 - [Students in the experimental group achieved higher post-test scores than those in the control group in the 3D modeling course](experimental-group-higher-posttest-than-control.md) — related
+- [Overall anatomical knowledge posttest scores did not differ significantly between the stereoscopic 3D AR, monoscopic 3D desktop, and 2D anatomical atlas conditions](ar-stereoscopic-overall-posttest-similar-to-controls.md) — related

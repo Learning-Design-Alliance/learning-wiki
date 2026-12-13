@@ -67,3 +67,4 @@ Anonymous postencounter online questionnaire completed by 63 of 92 students (68.
 - [Students reported very high satisfaction with the standardised patient interactions, valuing realism, SP feedback and debrief sessions](sp-workshop-high-satisfaction.md) — related
 - [Nursing students rated the virtual patient simulation positively on system quality, information quality, satisfaction, and net benefit](e-rapids-positive-learner-ratings.md) — related
 - [Students rated the multiple-choice tests significantly more rewarding than the simulations, while judging the platform overall rewarding](multiple-choice-rated-over-simulations.md) — related
+- [Post-case questionnaires showed stable perceived realism and emotional interaction of the AI-simulated patients, with case difficulty rated \"appropriate\" most commonly](ai-patient-realism-difficulty-ratings.md) — reports the opposite

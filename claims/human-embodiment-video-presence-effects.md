@@ -124,3 +124,4 @@ Narrative review attributing to Li, Kizilcec, Bailenson, and Ju (2016) an examin
 - [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — related
 - [The majority of students prefer instructor-only videos over instructor–tutee videos](students-prefer-instructor-only-videos.md) — related
 - [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](video-feedback-outperforms-written-academic-achievement.md) — related
+- [Participants who saw the instructor reported strongly positive affective responses, with 87% rating instructor presence as helpful, useful, or engaging](instructor-presence-positive-affective-response.md) — related

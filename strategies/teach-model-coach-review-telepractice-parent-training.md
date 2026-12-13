@@ -56,6 +56,7 @@ The SLP trains parents through a six-step weekly cycle: describing the activity 
 - [Parent Workshops](parent-workshops.md)
 - [Family Engagement Supporting Children With Disabilities](family_engagement-supporting_children_with_disabilities.md)
 - [Four-step individual parent coaching appointment: linguistic feedback, own-recording audio clips, daily-routine language activities, and next-milestone strategies](four-step-parent-coaching-appointment.md)
+- [Deliver group parenting training through the coping–modeling–problem-solving subgroup approach with videotaped vignettes](cope-model-problem-solve-subgroups.md)
 
 ## Examples
 -

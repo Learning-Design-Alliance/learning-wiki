@@ -74,3 +74,4 @@ Same 237 participants completed the self-efficacy questionnaire after 1 year; th
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Within the intervention group, PFA knowledge scores increase significantly from baseline to post-training (r = 0.56) and remain significantly above baseline at 2 months](pfa-within-group-knowledge-gains.md) — related
 - [Simulation-based training improves immediate knowledge-test scores of primary care professionals in critical patient care](simulation-training-improves-pc-knowledge-critical-care.md) — related
+- [Partial replacement with simulation training shows no significant effect on first-year nursing students' general self-efficacy](simulation-partial-replacement-no-self-efficacy-effect.md) — related

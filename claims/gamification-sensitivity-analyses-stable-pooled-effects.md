@@ -58,3 +58,4 @@ Sensitivity analyses accompanying the review's meta-analyses: exclusion of the t
 - [Exercise-level indicators are robust to the session-gap threshold: exercise ordering is essentially unchanged across 10, 15, 20, and 30 minute caps with a fixed 15-minute closure tail.](session-gap-threshold-sensitivity-robust-ordering.md) — a narrower finding that bears on this claim
 - [Including FASD diagnosis as a covariate did not change the pattern of intervention results](fasd-covariate-sensitivity-consistent.md) — related
 - [Controlling for peer ability levels leaves the treatment effect estimates and teacher rank results unchanged](peer-ability-controls-no-change-teacher-rank-results.md) — a narrower finding that bears on this claim
+- [Sensitivity analyses consistently favoured the e-learning group, reaching significance only when excluding participants who took more than 12 hours](sensitivity-analyses-favour-elearning.md) — a narrower finding that bears on this claim

@@ -46,3 +46,4 @@ Descriptive attendance data recorded by teachers in the study lesson manual acro
 - [An 8-week teacher-delivered Alert Program intervention produced no significant change in children's teacher-rated disruptive behavior frequency (SESBI Intensity Scale) in remote Aboriginal community schools](alert-program-no-effect-sesbi-intensity.md) — related
 - [Sensitivity analysis for children attending five or more lessons replicated the main results, except parent-rated ECBI Intensity increased significantly post-intervention](five-plus-lessons-sensitivity-analysis.md) — related
 - [Most participants assigned to the app downloaded it, but fewer engaged, averaging about 11 days and 128 minutes of practice over four weeks](hmp-app-engagement-adherence-pattern.md) — related
+- [Program usage was limited (mean 3.2 module visits) and was not significantly associated with practice nurses' guideline adherence](limited-usage-not-associated-with-adherence.md) — related

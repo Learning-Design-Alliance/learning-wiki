@@ -53,3 +53,6 @@ Meta-analytic covariate-combination results from the German samples quantify inc
 - [Prior domain knowledge predicts learning outcomes but not, on average, learning gains](prior-knowledge-predicts-outcomes-not-gains.md) — related
 - [Pretest scores used as covariates typically explain over three quarters of between-school variance and over one half of within-school variance in all and low-SES schools, but somewhat less in low-achievement schools.](pretest-covariates-explain-school-variance.md) — related
 - [Sociodemographic covariates explain outcome variance at both student and school levels in PISA data](sociodemographic-covariates-explain-l1-l2-variance.md) — related
+- [Adding placement test scores as baseline covariates yields only a small gain in explained outcome variance, similar to adding survey covariates](cc-placement-tests-small-r2-gain.md) — a narrower finding that bears on this claim
+- [Pretests and sociodemographics explain incremental variance over and above each other, with the largest gains in elementary school at classroom and school levels](incremental-variance-pretest-plus-sociodemographics.md) — related
+- [Pretest scores explain substantial variance in achievement at all levels, with larger proportions at classroom and school levels in secondary than elementary school](pretest-explained-variance-german-grades.md) — related

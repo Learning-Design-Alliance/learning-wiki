@@ -51,3 +51,4 @@ The WWC review of the Frasco (2008) RCT reports a positive vocabulary finding on
 ## Related Claims
 - [Read Well® shows no discernible effects on reading achievement for elementary school English language learners](read-well-no-discernible-effects-reading-achievement-ell.md) — related
 - [The evidence base for Read Well® with English language learners is small, resting on one randomized controlled trial of 34 students in one school](read-well-ell-evidence-base-small-one-rct.md) — related
+- [The intervention improved receptive vocabulary (PPVT-4 adjusted mean difference 5.3, effect size 0.35)](caregiver-emt-improves-receptive-vocabulary-ppvt.md) — related

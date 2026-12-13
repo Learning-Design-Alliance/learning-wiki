@@ -48,3 +48,4 @@ Meta-analysis of two studies (Orde, Celenza & Pinder 2010; Rossettini 2017) comp
 - [Learners taught with Peyton’s approach need considerably less time to perform procedures at post-acquisition testing](peyton-four-step-less-performance-time.md) — related
 - [Peyton’s teaching approach shows a moderate-to-large pooled effect on procedural skill performance at retention testing with wide uncertainty](peyton-four-step-retention-performance.md) — related
 - [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — related
+- [The Peyton 4-step teaching approach has been shown to increase knowledge and skill retention compared to standard training in procedural-skills acquisition](peyton-4step-increases-knowledge-skill-retention.md) — related

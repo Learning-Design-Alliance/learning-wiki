@@ -53,3 +53,4 @@ Time-on-task measurement in the randomized trial: CG preparation included watchi
 - [Time spent preparing for the exam did not differ significantly between flipped classroom and lecture-based students](flipped-classroom-no-study-hours-difference.md) — related
 - [Self-reported exam preparation time did not differ between groups and did not positively correlate with examination scores](prep-time-null-correlation.md) — reports the opposite
 - [Adding spaced education to face-to-face lectures leads students to spend significantly more time on the learning content](spaced-education-increases-time-on-learning-content.md) — related
+- [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related

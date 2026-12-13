@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 124 claims (93 for, 26 mixed, 5 against) · 80 studies (55 causal, 8 quant-synthesis, 8 review, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 22 of 80 report an effect size · 123 claims rest on one study
+> **Evidence** · 126 claims (95 for, 26 mixed, 5 against) · 81 studies (56 causal, 8 quant-synthesis, 8 review, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 23 of 81 report an effect size · 125 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -153,6 +153,8 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Nurses in the Kahoot! gamification group showed significantly better post-intervention medication performance than the lecture control group (p < 0.001)](../claims/kahoot-gamified-cme-higher-medication-performance.md) [+W] — attached 2026-12-12 from Ghafouri R et al. (2025), which proposed "Kahoot!-based gamified continuing medical education program for nurses"; tests this page's relationship.
 - [Nurses in the Kahoot! gamification group reported significantly higher education satisfaction than the lecture control group (p < 0.001)](../claims/kahoot-gamified-cme-higher-education-satisfaction.md) [+W] — attached 2026-12-12 from Ghafouri R et al. (2025), which proposed "Kahoot!-based gamified continuing medical education program for nurses"; tests this page's relationship.
 - [Points, competition, leaderboards/rankings and badges are the most commonly used game elements in educational gamified learning strategies](../claims/gamification-most-used-elements-points-competition-leaderboards-badges.md) [+W] — attached 2026-12-13 from Ratinho et al. (2023), which proposed "Gamified learning platforms and applications used in educational settings (Kahoot!, Gradecraft, EchoLu, Codeacademy)".
+- [Gamified flipped classroom significantly improved nursing students' fundamental skills knowledge across all timepoints](../claims/gamified-fc-improves-skills-knowledge.md) [+M] — attached 2026-12-13 from Elzeky MEH et al. (2022), which proposed "Gamified Moodle environment with tiered quizzes, badges, leaderboards, ranks, levels and points for flipped nursing laboratory courses".
+- [Gamified flipped classroom produced significantly higher post-test learning motivation than conventional flipped classroom in nursing students](../claims/gamified-fc-higher-motivation-nursing.md) [+M] — attached 2026-12-13 from Elzeky MEH et al. (2022), which proposed "Gamified Moodle environment with tiered quizzes, badges, leaderboards, ranks, levels and points for flipped nursing laboratory courses"; tests this page's relationship.
 
 ## Examples
 

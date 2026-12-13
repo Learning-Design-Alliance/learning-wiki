@@ -50,3 +50,5 @@ Cross-topic comparison within the same quasi-experimental field study: the two s
 - [The writing domain influenced the level of increased conceptual understanding](writing-domain-influences-conceptual-gains.md) — related
 - [Students improved significantly from pre- to post-test in both topics, with a medium effect in experimental design and a small effect in graphing](pre-post-gains-inquiry-competencies.md) — related
 - [Smartphone-based experimental exercises and paper–pencil tests do not significantly differ in their influence on students' curiosity and motivation to study physics](smartphone-exercises-motivation-null.md) — related
+- [Students' average performance is lower in smartphone-based experimental exercises (56%–65%) than in pencil-paper exercises (66%–75%)](experimental-exercise-performance-lower-than-pencil-paper.md) — related
+- [Smartphone-based experimental exercises produce a mid-size effect on conceptual understanding of rotational motion (Hake g = 0.31)](smartphone-exercises-mid-size-conceptual-gain.md) — reports the opposite

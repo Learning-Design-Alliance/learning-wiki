@@ -52,3 +52,4 @@ Paired-samples t-tests (n = 84) in a one-group pre-test-post-test quasi-experime
 - [Students' motivation and restedness declined significantly over the course of the online training session](motivation-restedness-decline-over-session.md) — related
 - [Educational interventions including reflective learning, peer counselling and attribution training can improve nursing students' professional self-concept](self-concept-interventions-effective.md) — related
 - [Pre-course motivation to learn predicts post-course SEPCQ scores, supporting self-regulated learning theory](motivation-predicts-sepcq-gains.md) — related
+- [The intervention had no main effect on course-specific motivation (self-concept, self-efficacy, intrinsic and utility values)](no-intervention-effect-course-specific-motivation.md) — related

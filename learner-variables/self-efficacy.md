@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 424 claims (324 show a difference, 59 mixed, 41 no difference) · 333 studies (116 causal, 104 associational, 37 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 69 of 333 report an effect size · 419 claims rest on one study
+> **Evidence** · 427 claims (325 show a difference, 59 mixed, 43 no difference) · 336 studies (119 causal, 104 associational, 37 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 69 of 336 report an effect size · 422 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -473,6 +473,9 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Self-efficacy enhances pleasure while anxiety diminishes self-efficacy in AI-driven learning](../claims/self-efficacy-pleasure-anxiety-pathways.md) [+M] — learners who differ on it differ in outcomes
 - [Self-efficacy moderates the pleasure benefit of AI-driven personalized learning](../claims/ai-self-efficacy-moderates-pleasure-gain.md) [~M] — an instructional effect differs with it
 - [Self-confidence had a significant effect on mathematics achievement in all countries, with the effect large in 11 countries, moderate in 36 and low in 29](../claims/self-confidence-significant-effect-all-countries-large-moderate-low-distribution.md) [+M] — learners who differ on it differ in outcomes
+- [Both interventions raise parental engagement, self-efficacy and perceptions of child learning, with parents updating beliefs about their child's level](../claims/parental-engagement-self-efficacy-mechanisms.md) [+M] — measured as an outcome of the instruction studied
+- [PBL and SDL do not differ significantly in self-efficacy, learning confidence, or academic performance gains](../claims/pbl-sdl-no-difference-self-efficacy-confidence-performance.md) [-W] — measured as an outcome of the instruction studied
+- [Self-reported confidence in using PPE did not change after the course in either group](../claims/ppe-confidence-unchanged-after-course.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

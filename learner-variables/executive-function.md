@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 225 claims (134 show a difference, 48 mixed, 43 no difference) · 141 studies (49 causal, 45 associational, 22 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 41 of 141 report an effect size · 220 claims rest on one study
+> **Evidence** · 227 claims (134 show a difference, 50 mixed, 43 no difference) · 142 studies (50 causal, 45 associational, 22 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 41 of 142 report an effect size · 222 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -263,6 +263,8 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Effects on preschool executive function were mixed across measures](../claims/ymp-executive-function-mixed-results.md) [~M] — measured as an outcome of the instruction studied
 - [Exercise effects were selective to executive function, with no effects on Attention, Simultaneous, or Successive processes](../claims/exercise-effects-selective-to-executive-function.md) [+M] — measured as an outcome of the instruction studied
 - [Task-switching training in older adults reduces mixing and switch costs on similar tasks and can produce near and far transfer to Stroop, working memory, and fluid intelligence](../claims/task-switching-training-transfer-elderly.md) [~M] — measured as an outcome of the instruction studied
+- [Children with ASD in all training conditions who completed the training improved in WM, cognitive flexibility, attention, and parent-rated outcomes, but not in inhibition](../claims/within-condition-gains-all-ef-training-conditions.md) [~M] — measured as an outcome of the instruction studied
+- [The WM training condition showed a trend toward greater improvement on near-transfer WM and ADHD-behavior, and the cognitive flexibility condition on near-transfer flexibility](../claims/trend-wm-condition-near-transfer-adhd.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

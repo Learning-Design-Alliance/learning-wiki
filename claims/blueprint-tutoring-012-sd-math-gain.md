@@ -50,3 +50,4 @@ Quasi-experimental comparison using district-administered Renaissance Star Math 
 - [Student math confidence and sense of belonging in tutoring increased modestly during the school year, with site-level variation](blueprint-confidence-belonging-modest-increase.md) — related
 - City Connects participation is associated with a 0.15 SD advantage in grade 8 mathematics achievement — related
 - [Tutoring programs conducted during school tend to have larger impacts than after-school programs](during-school-tutoring-larger-impacts.md) — related
+- [Targeted instruction matched to the child's learning level improves place value and fractions relative to control, though targeted and non-targeted instruction do not differ significantly](targeted-instruction-place-value-fractions-gains.md) — related

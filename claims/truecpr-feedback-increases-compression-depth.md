@@ -57,3 +57,4 @@ Randomized cross-over simulation study of 65 trainee doctors performing 2-min un
 - [No statistically significant difference between simulation and standard training groups in compression rate or chest recoil](no-difference-compression-rate-recoil.md) — related
 - [In an intention-to-treat analysis, lowering the bed and pre-positioning a step stool did not significantly increase mean chest compression depth compared to control](bed-lowering-step-stool-intervention-null-compression-depth.md) — related
 - [CPR feedback devices during training improve compression rate compliance immediately after training (SMD 0.45)](feedback-devices-improve-rate-compliance-acquisition.md) — related
+- [One month after BLS training, students who trained with real-time feedback achieved deeper chest compressions than controls (50 mm vs 39 mm, p = 0.001)](realtime-feedback-better-compression-depth-one-month.md) — related

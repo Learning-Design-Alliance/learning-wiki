@@ -52,3 +52,4 @@ An online questionnaire study of 30 third-year pre-service English language teac
 - [Treatment-group pre-service teachers held positive attitudes toward peer instruction, with questionnaire item means ranging from 3.4000 to 4.5500](positive-attitudes-toward-peer-instruction-treatment-group.md) — related
 - [Iranian EFL learners in the flipped group held mostly positive attitudes toward flipped instruction](positive-efl-attitudes-toward-flipped-instruction.md) — related
 - [Female English majors in both flipped courses reported positive attitudes and satisfaction toward the flipped learning model](positive-student-attitudes-toward-flipped-learning.md) — a narrower finding that bears on this claim
+- [Students in both flipped classroom groups gave statistically similar positive perceptions, with small effect sizes (r <0.3)](flipped-perception-similar-small-effects.md) — related

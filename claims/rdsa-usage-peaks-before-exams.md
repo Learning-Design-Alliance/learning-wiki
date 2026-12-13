@@ -53,3 +53,4 @@ Log analysis of system usage for the 2023/24 cohort: 132 of 136 students (97%) u
 - [Health professional students' use of an online learning repository peaks at times of increased academic need such as examinations](repository-usage-peaks-exam-periods.md) — related
 - [Students accessed laboratory videos most just before lab due dates, but showed little spike around homework due dates and rarely revisited old videos before exams](video-access-timing-tied-to-assignments.md) — related
 - [Student chatbot usage in the Modern Physics course was highly event-driven, spiking on exam days and dense modules](chatbot-usage-event-driven-exam-spikes.md) — related
+- [Learning analytics revealed last-minute usage, limited repeated self-assessment, and learning paths that diverged substantially from the given instructions](learning-analytics-heterogeneous-divergent-learning-paths.md) — related

@@ -129,3 +129,4 @@ Open questions for future enrichment: whether parent-delivered and professional-
 - [Protocol hypothesizes TeachTown will improve cognitive ability, language, school readiness, and social skills of students with autism](teachtown-student-outcome-hypotheses.md) — related
 - [Intervention programs designed to promote parents' involvement show weaker and sometimes negative effects in internally valid studies](involvement-interventions-weak-effects.md) — reports the opposite
 - [Treatment effect sizes do not differ significantly by who implements the intervention (clinician, parent, or school staff)](implementer-type-no-significant-difference-social-communication.md) — related
+- [The PEI psychoeducational intervention reduces child-related parenting stress more than JASPER, with a small effect](pei-reduces-child-domain-parenting-stress.md) — a narrower finding that bears on this claim

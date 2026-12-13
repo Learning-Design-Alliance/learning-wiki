@@ -55,3 +55,4 @@ The article benchmarks its own effect sizes against a second-hand study it cites
 - [Most countries adopted remote education combining digital platforms with television, radio, take-home packages, home visits, text messaging and phone calls, citing Dreesen et al. (2020)](remote-education-frugal-technology-mix-127-countries.md) — related
 - [Remote learning in Brazil was associated with increased dropout risk and reduced standardised test scores relative to in-person learning](brazil-remote-learning-dropout-and-test-score-decline.md) — related
 - [Professional support features positively influence engagement, but coaching contact can increase dropout in some situations](professional-support-features-engagement-mixed.md) — related
+- [A combined weekly SMS plus live phone-call intervention improves primary-school children's numeracy by 0.121 standard deviations during school closures](phone-sms-remote-instruction-numeracy-gains-botswana.md) — related

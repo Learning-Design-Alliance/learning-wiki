@@ -18,7 +18,7 @@ sources:
 # Self-Testing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (12 for, 2 mixed, 1 against) · 18 studies (8 review, 6 causal, 4 quant-synthesis), `q2`–`q4` · 9 of 18 report an effect size · 11 claims rest on one study
+> **Evidence** · 16 claims (13 for, 2 mixed, 1 against) · 19 studies (8 review, 7 causal, 4 quant-synthesis), `q2`–`q4` · 10 of 19 report an effect size · 12 claims rest on one study
 
 ## Description
 Self-testing is the element in which learners quiz themselves or otherwise attempt to retrieve knowledge without immediate external prompting. It is useful when the goal is to strengthen retention and help learners gauge what they actually know.
@@ -55,6 +55,7 @@ Self-testing is the element in which learners quiz themselves or otherwise attem
 - [Closed-book generative tasks can outperform open-book ones when learners can later reinspect the material](../claims/closed-book-advantage-with-reinspection.md) [+W]
 - [Learning-outcome effects of open- versus closed-book generative tasks are mixed](../claims/open-closed-book-outcome-effects-mixed.md) [~W]
 - [Students preferred short SMS exercises answerable immediately without reference materials](../claims/sms-short-immediate-exercises-preferred.md) [+W]
+- [In a transfer session without instructions, students who earlier received retrieval practice strategy instructions used testing as a study choice significantly more than control students](../claims/strategy-instructions-increase-testing-transfer-session.md) [+M] — attached 2026-12-13 from Broeren et al. (2021), which proposed "Online learning environment (OLE) for self-regulated retrieval practice with key concepts".
 
 ## The evidence by question
 

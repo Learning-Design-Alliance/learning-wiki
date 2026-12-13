@@ -55,3 +55,4 @@ Post-class feedback questionnaire (Ramsden's CEQ and Biggs's research process qu
 - [Higher engagement with case-based learning is significantly associated with greater satisfaction, better understanding, and enhanced perceived skills](cbl-engagement-associated-with-satisfaction-and-perceived-benefits.md) — related
 - [Teachers rated the FC-TCLEBL class more favorably than the LBC class on student understanding, enjoyment, and expectations](fc-tclebl-teacher-feedback-favorable.md) — related
 - [Faculty perceived the OFC approach supported improvements in student problem solving skills, analytic skills and ability to tackle unfamiliar problems](faculty-perceived-ofc-skill-improvements.md) — related
+- [Students strongly agreed the flipped classroom was enjoyable and enhanced problem-solving, analytical ability, teamwork, and work planning](flipped-students-strongly-agree-enjoyable-skills.md) — related

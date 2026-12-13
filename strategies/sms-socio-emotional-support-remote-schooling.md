@@ -57,6 +57,7 @@ The article recommends that, beyond curricular remediation, public school system
 - [Pair print texts with app-based digital activities and text-message nudges to parents to support at-home reading](pairing-print-and-digital-content-strategy.md)
 - [Use SMS as a low-requirement support tool in learning processes](sms-as-support-tool-strategy.md)
 - [Review the number and content of sessions so activities target specific constructs, and involve families and other community stakeholders](focused-sessions-family-involvement-strategy.md)
+- [Deliver weekly SMS numeracy problems supplemented by live 15–20 minute phone-call walkthroughs to parents during school disruption](weekly-sms-plus-live-phone-call-walkthrough-strategy.md)
 
 ## Examples
 -

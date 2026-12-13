@@ -41,6 +41,7 @@ The article derives a practical recommendation from its subset A findings: when 
 
 - [Require adequately powered studies of skill retention and transfer before recommending major investment in cadaveric simulation](adequately-powered-studies-before-cadaveric-investment.md)
 - [Improve the e-learning package's explanations and feedback, then re-test in an adequately powered trial of 90 participants](improve-lacaep-then-powered-trial-strategy.md)
+- [Funders should commission higher-powered trials and supplement effect sizes and p values with retrospective design analyses when commissioning](funders-retrospective-design-analysis-strategy.md)
 
 ## Examples
 -

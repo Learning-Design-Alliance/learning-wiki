@@ -63,3 +63,4 @@ Qualitative analysis of the third session, a Socratic-type dialogue about forces
 - [A NotebookLM-based tutor configured with a Training Manual and teacher-curated sources can facilitate Socratic dialogue for conceptual physics problems](notebooklm-socratic-tutor-facilitates-dialogue.md) — related
 - [A role-engineered Gemini Gem engages students in Socratic dialogue where a standard, non-customized Gemini model provides the complete solution directly](role-engineered-gem-socratic-vs-standard-gemini.md) — related
 - [Students using the Socratic AI Tutor perceived significantly greater support for critical and reflective thinking than students using an uninstructed chatbot](socratic-tutor-perceived-critical-reflective-thinking.md) — related
+- [ChatGPT can generate complete, materials-specified experiment designs targeted at named physics misconceptions, as illustrated in five worked examples](chatgpt-generates-targeted-experiment-designs.md) — related

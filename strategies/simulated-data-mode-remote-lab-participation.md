@@ -46,6 +46,7 @@ When physical lab access is impossible, add a simulation mode to the lab's analy
 - [Future iterations should add maximum-likelihood reconstruction and detector characterization](maximum-likelihood-and-detector-characterization-improvements.md)
 - [Provide remote students with sample data, video lecture, and virtual walkthrough when in-person access is impossible](remote-lab-sample-data-substitute-strategy.md)
 - [Sequence learning from literature, through simulation, to authentication via real remote experiments](simulate-then-authenticate-with-remote-experiment.md)
+- [Future implementation should add hands-on experiences in remote locations and interactive simulations or virtual laboratories](chatgpt-physics-future-implementation-recommendations.md)
 
 ## Examples
 -

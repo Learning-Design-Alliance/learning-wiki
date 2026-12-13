@@ -54,3 +54,4 @@ TLX post-hoc analysis in the 16-participant within-subject study (six clip pairs
 - [AI assistance reduces subjective mental effort across all tasks even when it does not reduce completion time, dissociating time and effort](ai-effort-reduction-time-effort-dissociation.md) — related
 - [D-Illustrate is rated best among the four design ideas for supporting multimedia learning cognitive demands](d-illustrate-best-lcd-ratings.md) — related
 - [DHH learners perceive motion-driven designs as more helpful for focusing on essential information and fostering text-image connection than for reducing irrelevant information](lcd-main-effect-essential-connection-over-irrelevant.md) — related
+- [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related

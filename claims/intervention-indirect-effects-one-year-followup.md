@@ -51,3 +51,4 @@ SEM estimation of indirect effects through post-test in the randomised trial; al
 - [The grade-3 intervention produced significant immediate post-test effects on spelling, reading comprehension, reading speed and word decoding](immediate-posttest-effects-grade3.md) — related
 - [Indirect effects of preschool invented writing on phoneme awareness, spelling and word reading at follow-up in grade 1](invented-writing-grade1-indirect-effects.md) — related
 - [The intervention did not improve reading comprehension relative to control at post-test or follow-up](teacher-led-srl-reading-intervention-no-reading-comprehension-gain.md) — related
+- [The intervention showed no reliable effect on word-level reading after 9 weeks (d = 0.10) or 18 weeks (d = 0.04)](rali-no-reliable-word-reading-effect.md) — related

@@ -50,3 +50,4 @@ Prospective cohort assessment at 8 years using a 79-item comprehensive mathemati
 - VP/VLBW adults accumulate significantly lower overall wealth at 26 years than term-born comparison adults — related
 - [The odds of school difficulties at age 18 increase stepwise as preschool IQ decreases in children born extremely preterm or with extremely low birthweight](iq-stepwise-school-difficulties-ept.md) — related
 - [Mediation of VP/VLBW birth's effect on adult wealth via childhood math and IQ is not confirmed](vpvlbw-wealth-mediation-not-confirmed.md) — related
+- [Combined effect sizes for internalizing behavior problems are small (<0.28) and for externalizing behavior problems negligible (<0.09) and not significant in very preterm and/or VLBW children](vpt-vlbw-internalizing-small-externalizing-negligible.md) — related

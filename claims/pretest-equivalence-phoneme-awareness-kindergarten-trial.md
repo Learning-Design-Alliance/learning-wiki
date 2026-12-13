@@ -58,3 +58,4 @@ Baseline comparison of the 84 treatment and 75 control children in inner-city sc
 - [The intervention did not improve letter knowledge relative to the treated control](living-letters-letter-knowledge-null.md) — related
 - [The three classrooms entered the trial with no statistically significant differences in letter-sound knowledge](pretest-letter-sound-equivalence-three-groups.md) — related
 - [The CBAET and waitlist control groups showed no significant baseline differences in test construction skills or in demographic composition](cbaet-groups-baseline-equivalence.md) — related
+- [After 9 weeks, the intervention produced small-to-moderate effects on letter knowledge, phoneme awareness and taught vocabulary, but no effect on most language and literacy measures](rali-nine-week-small-effects-foundational-skills.md) — related

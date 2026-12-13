@@ -57,3 +57,4 @@ Prospective quasi-randomized cluster study of 54 fourth-year medical students (3
 - [Medical students using the e-learning module scored significantly higher on the reproductive health knowledge questionnaire than students receiving traditional lectures only](e-learning-group-higher-knowledge-scores.md) — related
 - [The intervention group accessed fewer learning modules than the control group while achieving a similar level of knowledge improvement](dnat-fewer-modules-similar-knowledge-gain.md) — related
 - [Nursing students who watched a refresher video performed better on a technique assessment than students who received written information](video-refresher-beats-written-refresher-nursing-technique.md) — related
+- [Adding the Virtual Ophthalmology Clinic to an ophthalmology rotation produces a significantly greater pre-to-post knowledge improvement than traditional hospital-based teaching alone](voc-rct-greater-knowledge-gain.md) — related

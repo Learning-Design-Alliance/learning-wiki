@@ -54,3 +54,4 @@ Multivariate repeated-measures MANOVA (condition x gender x age group x time) on
 - [No significant multivariate time or group×time interaction effects on student outcomes over the intervention](no-significant-student-multivariate-time-effects.md) — reports the opposite
 - [The intervention produces a significant multivariate group x time interaction effect on classroom engagement overall](srl-intervention-multivariate-engagement-interaction.md) — related
 - [A short mediation phase within dynamic assessment produced a significant Treatment X Time interaction on the STI-R self-regulation, planning and efficiency measures](sti-r-treatment-time-interaction.md) — related
+- [A significant multivariate time × group interaction across all outcome variables confirmed differential change between the three groups](multivariate-time-group-interaction-outcomes.md) — related

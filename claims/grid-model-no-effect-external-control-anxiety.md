@@ -57,3 +57,4 @@ ANOVA results for these three MSLQ sub-dimensions (Table 6: external goal orient
 - [Grid Model curriculum raises self-efficacy post-test scores of public-school students relative to controls](grid-model-raises-self-efficacy-public-schools.md) — related
 - [Cooperative learning raised expectancy-component motivation (control of learning beliefs, self-efficacy for learning and performance) more than lecture-based teaching](cooperative-learning-expectancy-components-motivation.md) — related
 - [The training did not significantly affect students' learning orientation (use of errors for learning)](pd-training-no-effect-learning-orientation.md) — related
+- [In the intervention condition, the number of grids students utilized related to course performance but not to motivation or professional development outcomes](grids-utilized-related-to-performance-not-motivation.md) — related

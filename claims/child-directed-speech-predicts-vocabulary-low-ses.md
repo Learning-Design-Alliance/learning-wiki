@@ -62,3 +62,4 @@ Correlational analysis of 29 low-SES Spanish-learning infants using all-day LENA
 - [Infants' preference for and learning benefit from child-directed speech change over development, with CDS advantages diminishing by the third year](cds-benefits-vary-developmental-window.md) — related
 - [Social contingency in parent–child interaction supports early language learning, and infants actively elicit higher-quality input through a social feedback loop](social-feedback-loop-contingency-language.md) — related
 - [Intervention effects on parentese, turn-taking, and child vocalizations are not related to family socioeconomic status](parent-coaching-effects-independent-of-ses.md) — related
+- [Dialogic book-sharing training produces significantly greater gains in infant expressive vocabulary (words understood and vocalized) than no intervention](bs-training-cdi-expressive-gain.md) — related

@@ -78,3 +78,6 @@ Same review synthesis: problem-solving was reported in three studies; Lee et al.
 - [Evidence is not sufficiently strong to warrant that TBL is more effective than other teaching methods in undergraduate nursing education](tbl-not-proven-superior-other-methods-nursing.md) — related
 - [Reviewed studies yield divergent results on TBL effects for problem solving and critical thinking skills](tbl-problem-solving-critical-thinking-divergent.md) — a broader claim this one bears on
 - [Team-based learning facilitates critical reasoning and team working, empowering nurses to provide safe care with confidence](tbl-facilitates-critical-reasoning-and-team-working.md) — related
+- [TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures](tbl-improves-problem-solving-high-risk-pregnancy.md) — related
+- [TBL improves nursing students' self-directed learning ability in high-risk pregnancy nursing compared with lectures](tbl-improves-self-directed-learning-nursing.md) — related
+- [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](tbl-no-communication-effect-three-sessions.md) — reports the opposite

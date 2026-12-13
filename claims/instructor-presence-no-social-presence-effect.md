@@ -53,3 +53,4 @@ Experiment 2 (219 participants, three-item social presence scale adapted from So
 - [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — related
 - [Findings on social presence and parasocial interaction from instructor presence are inconclusive](instructor-presence-social-outcomes-inconclusive.md) — possibly the same claim (merge candidate)
 - [Prior meta-analyses found social presence related to satisfaction (r = .56) and perceived learning (r = .51), and teaching presence related to perceived learning (r = .602) and satisfaction (r = .59)](prior-meta-analyses-social-teaching-presence-outcomes.md) — related
+- [Instructor presence in the video neither increased nor decreased self-reported cognitive load or social presence](instructor-presence-no-cognitive-load-or-social-presence-effect.md) — related

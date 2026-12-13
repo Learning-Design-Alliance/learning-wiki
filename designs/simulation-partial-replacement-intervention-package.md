@@ -1,0 +1,56 @@
+---
+type: design
+id: simulation-partial-replacement-intervention-package
+title: "Clinical practice with simulation as partial replacement: a 24-hour simulation package embedded in a seven-week nursing-home placement"
+description: "The intervention replaced 24 h (10.7%) of the 224-hour, seven-week nursing-home practice period with three simulation days in weeks 2, 4 and 6."
+status: review
+generated:
+  by: "process:settle-candidates"
+  at: 2026-12-13
+sources:
+  - id: olaussen-c-2022
+    resource: "https://doi.org/10.1186/s12912-022-00824-2"
+    title: "Olaussen C, Steindal SA, Jelsness-Jørgensen LP, Aase I, Stenseth HV, Tvedt CR. (2022). Integrating simulation training during clinical practice in nursing homes: an experimental study of nursing students' knowledge acquisition, self-efficacy and learning needs. BMC Nursing 21:47. https://doi.org/10.1186/s12912-022-00824-2"
+    author: Olaussen C, Steindal SA, Jelsness-Jørgensen LP, Aase I, Stenseth HV, Tvedt CR
+---
+
+# Clinical practice with simulation as partial replacement: a 24-hour simulation package embedded in a seven-week nursing-home placement
+
+> **Design** · [All designs](index.md)
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
+
+## Description
+The intervention replaced 24 h (10.7%) of the 224-hour, seven-week nursing-home practice period with three simulation days in weeks 2, 4 and 6. Each day comprised individual preparation (1 h), a three-step simulation of "initial briefing, the active simulation, and debriefing" (3 h with a 2:1 simulation ratio = 6 h), and individual reflection notes (1 h). Scenarios replicated nursing-home situations using high-technology full-body mannequins, and debriefing followed the PEARLS framework in four phases. Students attended in six groups of eight to ten.
+
+## Design Implications
+
+### Context
+#### Requirements
+- Design guided by the INACSL Standards of Best Practice and the NLN/Jeffries simulation theory
+- Scenarios designed to resemble situations students were likely to encounter in nursing home practice
+- Experienced facilitators conducted briefing, simulation and debriefing
+#### Constraints
+- The 10.7% replacement level was set by available resources, not optimized
+- The university placed intervention students in nursing homes different from those of the control group
+
+### Target Learners
+- first-year bachelor nursing students beginning clinical practice
+
+### Learning Goals
+- clinical observations and vital-sign assessment
+- clinical decision-making and prioritization
+- medication administration
+- collaboration with physicians
+
+### Claims
+- [Simulation Partial Replacement Knowledge Gains Nursing Homes](../claims/simulation-partial-replacement-knowledge-gains-nursing-homes.md) [+M]
+- [Simulation Environment Meets Learning Needs Better](../claims/simulation-environment-meets-learning-needs-better.md) [+M]
+
+## Related Designs
+- 
+
+## Examples
+-
+
+## Key Sources
+- Olaussen C, Steindal SA, Jelsness-Jørgensen LP, Aase I, Stenseth HV, Tvedt CR. (2022). Integrating simulation training during clinical practice in nursing homes: an experimental study of nursing students' knowledge acquisition, self-efficacy and learning needs. BMC Nursing 21:47. https://doi.org/10.1186/s12912-022-00824-2

@@ -60,3 +60,4 @@ The digest reports a 1996 study of third-year teaching students in which researc
 - [Near-peer teaching is reported to foster a comfortable learning environment and reinforce concepts for student-teachers](near-peer-teaching-comfortable-environment.md) — related
 - [Teaching peers develops peer teachers' professional attitudes and a student-centred approach to teaching](peer-teaching-develops-professional-teacher-attitudes.md) — related
 - [Students experienced deeper learning through teaching peers, reflecting on their own understanding and bridging theory and practice](deeper-learning-by-teaching-theme.md) — related
+- [Peer and near-peer teaching positively influences peer learners, permits a deeper approach to learning, and reduces learner anxiety](near-peer-teaching-deeper-learning-reduced-anxiety.md) — related

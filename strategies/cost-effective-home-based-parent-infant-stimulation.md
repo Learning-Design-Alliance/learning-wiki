@@ -52,6 +52,7 @@ The article recommends that a cost-effective intervention programme could enable
 - [Weekly home visits by trained community health workers teaching parenting skills as an early childhood stimulation strategy for disadvantaged children in developing countries](weekly-community-health-worker-home-visit-stimulation.md)
 - [Increase intervention intensity and add a parenting component to preschool social skills programs](minipally-intensity-parent-component-strategy.md)
 - [Implement book-sharing training programmes widely in LMICs, delivered by local community workers](book-sharing-programmes-lmic-implementation-strategy.md)
+- [Deliver dialogic book-sharing training in a group format with few sessions, integrated into other delivery platforms and delivered by local community workers, to enable scale-up in LMICs](bs-group-community-worker-delivery-strategy.md)
 
 ## Examples
 -

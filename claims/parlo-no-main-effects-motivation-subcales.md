@@ -69,3 +69,4 @@ Interaction tests of treatment with gender, race, course, and baseline motivatio
 - [Between 10% and 21% of students experienced significant declines in expectancy, intrinsic value, and utility value during the first half of the semester](proportion-significant-motivational-decline.md) — related
 - [E-EMR showed no significant main effects on ninth graders' student–teacher relationships, belonging, motivation, engagement, or behavior over four months](e-emr-no-significant-main-effects-high-school.md) — related
 - [Students' expectancy, intrinsic value, and utility value decline significantly while perceived psychological and effort costs increase during the first half of gateway math courses](first-half-semester-motivational-decline-gateway-math.md) — related
+- [The intervention had no main effect on course-specific motivation (self-concept, self-efficacy, intrinsic and utility values)](no-intervention-effect-course-specific-motivation.md) — related

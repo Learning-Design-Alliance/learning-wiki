@@ -56,3 +56,4 @@ Post-course between-group comparison on the independent learning ability scale i
 - [Formative evaluation improved self-directed learning ability overall and in four SRSSDL dimensions, with no significant difference in interpersonal skills](formative-evaluation-ed-intern-self-directed-learning.md) — related
 - [Passive-type students in the blended-teaching group improved significantly in only one SDL factor, information processing](passive-type-eg-improved-information-processing-only.md) — related
 - [Experimental students reported significantly greater achievement of learning objectives and ability improvements on six evaluation metrics, with no significant difference in communication and collaboration skills](wfc-boppps-survey-six-metrics-significant.md) — reports the opposite
+- [PBL produces greater gains in self-directed learning ability than SDL in nursing students](pbl-greater-sdla-gains-than-sdl-nursing.md) — related

@@ -49,3 +49,4 @@ Meta-analysis pooling gastroscopy procedure-time outcomes from "2 studies, 43 pa
 - [Virtual endoscopy simulator training shows no statistically significant difference in total procedure time for colonoscopy (SMD 0.00, 95% CI −0.99–0.99, P=1.00)](no-colonoscopy-procedure-time-difference.md) — related
 - Time to complete the procedure showed the lowest p value between groups but remained non-significant — related
 - [Most participants favor simulator implementation in endoscopy training, but few have institutional access](endonix-implementation-attitudes-and-access.md) — related
+- [Simulator-group trainees show a small but statistically significant longer total procedure time](bct-simulator-longer-total-procedure-time.md) — reports the opposite

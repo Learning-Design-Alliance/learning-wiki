@@ -18,7 +18,7 @@ sources:
 # Adaptive Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 45 claims (29 for, 13 mixed, 3 against) · 44 studies (16 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 6 of 44 report an effect size · 44 claims rest on one study
+> **Evidence** · 46 claims (30 for, 13 mixed, 3 against) · 45 studies (17 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 45 claims rest on one study
 
 ## Description
 Adaptive learning tailors content, pacing, support, or task sequence in response to evidence about a learner's current performance, needs, or prior knowledge.
@@ -98,6 +98,7 @@ Adaptive learning tailors content, pacing, support, or task sequence in response
 - [Overall knowledge scores of operating room nurses rose significantly after needs-based leveled web-application e-learning](../claims/webapp-elearning-knowledge-gain-or-nurses.md) [+W] — attached 2026-12-11 from R. Khorammakan et al. (2024), which proposed "Web application for leveled, personalized continuous training of operating room nurses".
 - [GAI-driven personalized teaching paths raise basic animation knowledge test scores relative to traditional uniform teaching](../claims/gai-paths-basic-knowledge-test-gain.md) [+M] — attached 2026-12-11 from Xu Yao et al. (2025), which proposed "GAI-powered interactive learning platform for animation teaching"; tests this page's relationship.
 - [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](../claims/ai-grammar-tool-posttest-accuracy-ld.md) [+W] — attached 2026-12-12 from Katsarou et al. (2025), which proposed "AI-based Greek grammar assessment tool with NLP, adaptive learning algorithms, and Bayesian Knowledge Tracing".
+- [Among practice nurses with more than average smoking cessation counseling experience, access to a computer-tailored e-learning program resulted in significantly higher overall guideline adherence than no access](../claims/ct-elearning-improves-adherence-experienced-pns.md) [+W] — attached 2026-12-13 from de Ruijter D et al. (2018), which proposed "Computer-tailored e-learning program for practice nurses' smoking cessation guideline adherence".
 
 ## The evidence by question
 - *Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* [Intelligent tutoring systems improve achievement over non-individualised instruction](../claims/adaptive-learning-improves-outcomes.md) [+S]

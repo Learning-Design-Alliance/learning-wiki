@@ -51,3 +51,4 @@ Multinomial logistic regression on the same practitioner survey (N = 197). For t
 - [Fathers attend parenting interventions at low rates, with only 17.2% of practitioners reporting fathers often attended](low-father-attendance-rates-parenting-interventions.md) — related
 - [High father attendance (often vs. rarely) is predicted by greater experience, high practitioner competence, and high organizational support](high-father-attendance-predictors-experience-competence-support.md) — related
 - [Participation in training in father engagement predicts high practitioner competence in engaging fathers (OR = 2.25)](training-predicts-practitioner-father-engagement-competence.md) — related
+- [Fathers showed high engagement in FSSP, attending 79% of sessions on average](fssp-high-father-attendance.md) — related

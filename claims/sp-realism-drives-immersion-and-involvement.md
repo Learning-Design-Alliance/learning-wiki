@@ -83,3 +83,4 @@ Same qualitative study, Theme 1. Participants reported that the standardized pat
 - [Informants valued realistic scenarios and repetitive practice as learning features that changed clinical PPH behaviour](realism-repetition-valued-pph-simulation.md) — related
 - [Participants perceive mannequins as poor at mimicking reality, with a minority reporting the training built basic technique or confidence](mannequin-low-fidelity-participant-feedback-lma.md) — related
 - [Simulated participants contribute to healthcare education as valued collaborators whose work spans scenario development, role portrayal, patient-centered feedback, and learner assessment ratings](sps-as-educational-change-agents.md) — related
+- [Focus group participants described VR as realistic, interactive and immersive, enabling safe practice and learning from mistakes, but noted haptics limitations and distraction for VR novices](qualitative-vr-safe-practice-haptics-limits.md) — related

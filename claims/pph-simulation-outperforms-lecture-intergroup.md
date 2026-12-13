@@ -101,3 +101,4 @@ Control-group result in the same RCT: nurses receiving lecture plus routine inst
 - [A brief mentored simulation session added to didactic teaching improves coronary angiographic interpretation test scores more than didactic teaching alone](simulation-plus-didactic-improves-angiographic-interpretation.md) — related
 - [No significant difference in theoretical knowledge between mobile app and control groups](no-theoretical-knowledge-difference-mobile-app.md) — related
 - [A metaverse-based early onset schizophrenia nursing simulation program increased nursing students' knowledge more than an online lecture alone](metaverse-simulation-increases-schizophrenia-knowledge.md) — related
+- [Partial replacement of nursing-home clinical hours with simulation training yields larger knowledge gains than traditional clinical practice for first-year nursing students](simulation-partial-replacement-knowledge-gains-nursing-homes.md) — related

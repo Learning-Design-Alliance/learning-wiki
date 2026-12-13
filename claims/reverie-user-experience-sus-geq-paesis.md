@@ -94,3 +94,4 @@ The author-designed PAESIS, treated as a temporary unvalidated questionnaire, sh
 - [Game acceptance was high among intervention children, who reported feeling good, strong, and relaxed during play](kop-game-acceptance-children.md) — related
 - [Affective flow dimensions of challenge and immersion did not reach significance in the trivia-format game-based learning study](affective-flow-dimensions-not-significant-trivia-gbl.md) — related
 - [System Usability Scale scores were similar for group practice in VR and with physical equipment](sus-similar-vr-tp-group-practice.md) — related
+- [Class immersion (Flow Short Scale) did not differ significantly between the VR CPR and BLS groups, with the control group scoring higher](vr-cpr-flow-immersion-no-difference.md) — related

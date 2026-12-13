@@ -60,3 +60,4 @@ Three-month follow-up analysis of limited available T3 data (n = 27, 7% of basel
 - [A board-game gamification intervention produced significantly greater one-month AMR knowledge retention than a conventional lecture covering the same information.](board-game-better-amr-retention-than-lecture.md) — related
 - [Knowledge scores relapsed significantly from immediately after the intervention to one-month follow-up in both groups, with a significantly greater reduction in the lecture group.](knowledge-relapse-t2-to-t3-greater-in-lecture-group.md) — related
 - [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
+- [Knowledge was significantly retained three weeks after intervention, with no significant difference in retention between the three groups](vr-video-equal-knowledge-retention-ets.md) — related

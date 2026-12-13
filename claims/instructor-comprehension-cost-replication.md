@@ -49,3 +49,4 @@ The combined analysis pooled z-score standardized comprehension and MW data from
 - [Adding visuals of the instructor to online video lectures impairs comprehension relative to audio-only and audio+text formats](instructor-visuals-impair-lecture-comprehension.md) — related
 - [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](audio-visual-outperforms-audio-only-at-speed.md) — reports the opposite
 - [Learners prefer and believe they learn best from lectures with visuals of the instructor, despite objective comprehension costs](instructor-presence-effect-liking-learning-dissociation.md) — a broader claim this one bears on
+- [The review attributes to Wilson et al. a significant comprehension cost for instructor-present video lectures relative to audio-only](instructor-present-comprehension-cost-wilson.md) — possibly the same claim (merge candidate)

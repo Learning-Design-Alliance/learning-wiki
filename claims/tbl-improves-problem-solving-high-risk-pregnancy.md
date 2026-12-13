@@ -1,0 +1,52 @@
+---
+type: claim
+title: "TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures"
+description: "TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures"
+id: tbl-improves-problem-solving-high-risk-pregnancy
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-13
+evidence_strength: moderate
+newest_evidence: 2021
+sources:
+  - id: lee-sunhee-2021
+    resource: "https://doi.org/10.4069/kjwhn.2021.11.16"
+    title: "Lee Sunhee, Park Hyun Jung. (2021). The effects of team-based learning on nursing students’ learning performance with a focus on high-risk pregnancy in Korea: a quasi-experimental study. Korean Journal of Women Health Nursing. https://doi.org/10.4069/kjwhn.2021.11.16"
+    author: Lee Sunhee, Park Hyun Jung
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 2
+---
+
+# TBL improves nursing students' problem-solving ability in high-risk pregnancy nursing compared with instructor-centered lectures
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q2`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The experimental group's problem-solving ability gain was significantly larger than the control group's (t=–2.59, p=.011). [→ Lee Sunhee 2021](#lee-sunhee-2021)
+
+## Evidence
+
+### Lee Sunhee 2021
+
+Lee Sunhee, Park Hyun Jung. (2021). The effects of team-based learning on nursing students’ learning performance with a focus on high-risk pregnancy in Korea: a quasi-experimental study. Korean Journal of Women Health Nursing. https://doi.org/10.4069/kjwhn.2021.11.16
+
+`q2 · i?` · `causal · r2`
+
+Quasi-experimental nonequivalent control group pretest-posttest study of 91 junior nursing students (45 TBL, 46 lecture). Posttest problem-solving means were "167.29±18.40" vs "158.57±16.49"; gains 19.09 vs 7.22, t=–2.59, p=.011. No effect size printed.
+
+> "the experimental group had a problem-solving ability score of 167.29±18.40, and the control group had a score of 158.57±16.49. The experimental group had an average score increase of 19.09 after the intervention, while that of the control group was 7.22. There was a statistically significant difference between the two groups (t=–2.59, p=.011)"
+
+## Discussion
+
+
+## Related Claims
+- [TBL improves nursing knowledge of high-risk pregnancy, especially analysis-focused and problem-solving items rather than short-answer items](tbl-improves-nursing-knowledge-analysis-items.md) — related
+- [TBL improves nursing students' self-directed learning ability in high-risk pregnancy nursing compared with lectures](tbl-improves-self-directed-learning-nursing.md) — related
+- [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — related
+- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
+- [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](tbl-no-communication-effect-three-sessions.md) — related

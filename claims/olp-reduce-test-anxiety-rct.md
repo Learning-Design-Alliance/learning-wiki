@@ -74,3 +74,4 @@ Post hoc paired t-tests in the same RCT showed the OLP group's test anxiety chan
 - [Open-label placebo improves exam performance only in students with a strong general belief in the benefit of medication](olp-exam-performance-bmq-benefit-interaction.md) — related
 - [Open-label placebo treatment does not improve medical students' midterm exam scores across the sample](olp-no-main-effect-exam-scores.md) — related
 - [Open-label placebo attenuates exam-related increases in fatigue and confusion](olp-reduces-fatigue-and-confusion-increases.md) — related
+- [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](cbt-anxiety-intervention-increases-academic-self-efficacy.md) — related

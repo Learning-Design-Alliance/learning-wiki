@@ -52,3 +52,4 @@ Randomized controlled trial with 68 children ages 3–5 with autism randomized t
 - [The joint attention advantage of the intervention group does not maintain at 4-month follow-up](joint-attention-effect-not-maintained-follow-up.md) — related
 - [The intervention does not produce significant immediate or follow-up gains on generalized social communication or standardized language measures](no-significant-gains-nls-pls.md) — related
 - [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
+- [JASPER shows no treatment effects on initiating joint attention or symbolic play types in toddlers, with no group differences at treatment or follow-up](no-jasper-effect-joint-attention-symbolic-play.md) — related

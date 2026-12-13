@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 245 claims (177 show a difference, 34 mixed, 34 no difference) · 170 studies (104 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 45 of 170 report an effect size · 238 claims rest on one study
+> **Evidence** · 248 claims (179 show a difference, 35 mixed, 34 no difference) · 172 studies (106 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 47 of 172 report an effect size · 241 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -316,6 +316,9 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [The intervention significantly improved children's receptive vocabulary on a context-sensitive test, with effects persisting six months after the intervention](../claims/ppvt-c-vocabulary-gains-persistent-follow-up.md) [+M] — measured as an outcome of the instruction studied
 - [AI-generated corpus instruction improved EFL learners' lexical bundle learning more than traditional textbook instruction over 14 sessions](../claims/aidc-improved-lexical-bundle-learning.md) [+M] — measured as an outcome of the instruction studied
 - [Mixed ANOVA shows significant main effects of time and of group membership on lexical bundles, grammar test scores, and willingness to communicate](../claims/aidc-time-group-main-effects-three-outcomes.md) [+M] — measured as an outcome of the instruction studied
+- [Dialogic book-sharing training produces significantly greater gains in infant expressive vocabulary (words understood and vocalized) than no intervention](../claims/bs-training-cdi-expressive-gain.md) [+M] — measured as an outcome of the instruction studied
+- [The intervention improved observational expressive vocabulary (number of different word roots, adjusted mean difference 11.4, effect size 0.38) but not parent-report or norm-referenced expressive vocabulary](../claims/caregiver-emt-observational-expressive-vocabulary-gain.md) [~W] — measured as an outcome of the instruction studied
+- [The intervention improved receptive vocabulary (PPVT-4 adjusted mean difference 5.3, effect size 0.35)](../claims/caregiver-emt-improves-receptive-vocabulary-ppvt.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

@@ -64,3 +64,4 @@ Self-reported study times recorded through the course's online studying platform
 - [Students perceived little to no busy work, with time spent directly tied to learning objectives](student-feedback-little-busy-work.md) — related
 - [Extra instructional time raised flipped learning effects, while formative assessment and feedback and instructor consistency showed no effects](flipped-confounds-time-feedback-instructor.md) — related
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — possibly the same claim (merge candidate)
+- [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related

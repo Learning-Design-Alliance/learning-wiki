@@ -66,3 +66,4 @@ Continuation of the Q18 topic-modeling analysis: participants judged ChatGPT cod
 
 ## Related Claims
 - [Workshop participants were mostly programming novices with little prior exposure to data structures, and 70% named the dictionary the data structure they liked most](dsascratch-participant-prior-experience-dictionary-preference.md) — related
+- [Students used ChatGPT more for code optimization and comparison than for code generation under adjusted assignments](chatgpt-use-optimization-over-generation.md) — related

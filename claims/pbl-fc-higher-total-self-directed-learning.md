@@ -54,3 +54,5 @@ Quasi-experimental controlled intervention with third-year clinical medicine stu
 - [The blended group's total independent learning ability score and its learning motivation, learn-and-collaborate, and self-management dimensions were significantly higher than the control group's](independent-learning-ability-dimensions-higher-blended-group.md) — related
 - [After one semester, blended teaching produced significant differences from traditional didactic teaching in all six SDL ability factors of medical students (p < 0.05)](blended-teaching-improves-all-six-sdl-factors.md) — related
 - [Formative evaluation improved self-directed learning ability overall and in four SRSSDL dimensions, with no significant difference in interpersonal skills](formative-evaluation-ed-intern-self-directed-learning.md) — related
+- [PBL produces greater gains in self-directed learning ability than SDL in nursing students](pbl-greater-sdla-gains-than-sdl-nursing.md) — related
+- [TFC students showed significantly greater improvement in self-directed learning ability than lecture-based students on the SDLI](tfc-improves-self-directed-learning-ability.md) — related

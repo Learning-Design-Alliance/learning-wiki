@@ -69,3 +69,4 @@ Follow-up assessment six months after the intervention ended, carried out for th
 ## Related Claims
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](no-distal-language-effects-ppvt-celf.md) — related
 - [Tier-2 vocabulary intervention had no effect on standardized measures of overall vocabulary knowledge (posttest PPVT)](tier2-intervention-no-effect-standardized-vocabulary.md) — related
+- [The intervention improved receptive vocabulary (PPVT-4 adjusted mean difference 5.3, effect size 0.35)](caregiver-emt-improves-receptive-vocabulary-ppvt.md) — a narrower finding that bears on this claim

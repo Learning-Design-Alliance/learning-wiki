@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 204 claims (132 show a difference, 37 mixed, 35 no difference) · 139 studies (62 causal, 30 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 53 of 139 report an effect size · 195 claims rest on one study
+> **Evidence** · 210 claims (135 show a difference, 38 mixed, 37 no difference) · 141 studies (64 causal, 30 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 54 of 141 report an effect size · 201 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -258,6 +258,12 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [Older hearing-impaired listeners showed much smaller generalisation gains than younger normally hearing listeners on untrained word recognition](../claims/cbat-generalisation-smaller-older-hearing-impaired.md) [~M] — measured as an outcome of the instruction studied
 - [Training set size moderates on-task word recognition gains: larger trained sets (600 words) yielded smaller improvements (about 20%) than smaller sets (150 words; 40–55%)](../claims/cbat-set-size-moderates-word-gains.md) [~W] — measured as an outcome of the instruction studied
 - [Working memory training improved reading in children with ADHD: word decoding quality and text reading speed and accuracy improved, with decoding-quality gains sustained eight months later](../claims/wm-training-improves-reading-adhd.md) [+M] — measured as an outcome of the instruction studied
+- [Eight weeks of phonics or sight word training alone produced no statistically significant valid effect on nonword reading accuracy or fluency in this sample](../claims/eight-week-single-training-nonword-null.md) [-M] — measured as an outcome of the instruction studied
+- [Eight weeks of specific phonics training produces large significant valid treatment effects on irregular word accuracy, word reading fluency and reading comprehension in poor readers](../claims/phonics-training-large-valid-effects-poor-readers.md) [+M] — measured as an outcome of the instruction studied
+- [Eight weeks of specific sight word training produces large significant valid treatment effects on trained and untrained irregular word accuracy and word reading fluency in poor readers](../claims/sight-word-training-large-valid-effects-irregular-words-fluency.md) [+M] — measured as an outcome of the instruction studied
+- [Order of phonics and sight word training had no significant effect on reading outcomes in poor readers aged 7–12 with some phonics-related skills](../claims/training-order-no-effect-poor-readers.md) [-M] — measured as an outcome of the instruction studied
+- [Sixteen weeks of combined sight word and phonics training produces a moderate significant valid treatment effect on nonword reading accuracy regardless of training order](../claims/combined-training-nonword-accuracy-moderate-effect.md) [+M] — measured as an outcome of the instruction studied
+- [The short-term gains on trained foundational skills were fragile and dissipated once the Control group also received intervention](../claims/rali-gains-fragile-short-lived.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

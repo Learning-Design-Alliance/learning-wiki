@@ -52,3 +52,4 @@ Mixed effects regression analysis of procedure time and instrument path length a
 - [Procedure time did not differ significantly between simulation and control groups](procedure-time-no-significant-difference.md) — related
 - [Trainees who combined mental practice with interactive 3D visual aids completed a simulated laparoscopic cholecystectomy significantly faster than controls watching a didactic video](3d-mp-faster-completion-than-video-control.md) — related
 - [Positive relationship between imagery task achievement and overall task performance supports incorporating imagery strategies into VR-based PM training](imagery-achievement-positive-relationship-vr-pmt.md) — reports the opposite
+- [Mental imagery preparation does not change operative time or rated independence for first cystoscopy](mental-imagery-no-difference-operative-time-independence.md) — related

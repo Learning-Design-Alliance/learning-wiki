@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 218 claims (152 show a difference, 39 mixed, 27 no difference) · 174 studies (65 causal, 29 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 26 of 174 report an effect size · 215 claims rest on one study
+> **Evidence** · 221 claims (153 show a difference, 40 mixed, 28 no difference) · 176 studies (67 causal, 29 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 28 of 176 report an effect size · 218 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -281,6 +281,9 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Teacher training in instructional language modification improved students' written expression and listening comprehension, but gains were not maintained](../claims/teacher-language-modification-training-effects.md) [~M] — measured as an outcome of the instruction studied
 - [Fast ForWord shows no reliable effect on single word reading, passage comprehension, receptive language or expressive language compared with untreated control groups](../claims/fast-forword-no-effect-untreated-controls.md) [-M] — measured as an outcome of the instruction studied
 - [Reading comprehension impairment arises from weaknesses in a range of oral language skills including poor vocabulary, weak grammar and poor oral comprehension](../claims/reading-comprehension-impairment-oral-language-weakness.md) [+M] — learners who differ on it differ in outcomes
+- [FSSP improved children's receptive and expressive language on the PLS-4 relative to waitlist](../claims/fssp-improves-preschool-language.md) [+M] — measured as an outcome of the instruction studied
+- [The caregiver-implemented intervention produced no improvement in broad-based expressive language (adjusted mean difference 0.37, P = .88)](../claims/caregiver-emt-no-broad-expressive-language-effect.md) [-M] — measured as an outcome of the instruction studied
+- [The intervention improved observational expressive vocabulary (number of different word roots, adjusted mean difference 11.4, effect size 0.38) but not parent-report or norm-referenced expressive vocabulary](../claims/caregiver-emt-observational-expressive-vocabulary-gain.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

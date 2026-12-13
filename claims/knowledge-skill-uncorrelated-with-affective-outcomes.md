@@ -49,3 +49,4 @@ Pearson correlation analysis among intervention-group variables (n = 36) found "
 - [Learning motivation, confidence in practice, and class satisfaction are strongly positively intercorrelated after mobile video learning](motivation-confidence-satisfaction-strong-correlations.md) — related
 - [Perceived usefulness of the mobile video correlates strongly with motivation, confidence, and satisfaction](perceived-usefulness-correlates-with-affective-outcomes.md) — related
 - [Number of video viewings correlates with confidence and satisfaction; device type does not relate to outcomes](viewing-frequency-correlates-confidence-satisfaction.md) — related
+- [After gamified FC intervention, motivation, confidence, knowledge, performance and preparation intensity were positively intercorrelated at T2](gamified-fc-t2-variable-correlations.md) — reports the opposite

@@ -55,3 +55,6 @@ Parent-completed EDAH scale scores (attention deficit, hyperactivity/impulsivity
 - [VRG training improved memory, perception, and self-control in people with intellectual disabilities across four studies with 167 participants](vrg-id-memory-self-control-gains.md) — related
 - [All reviewed studies examining behavioral regulation reported positive change in children who participated in MBIs](mbi-positive-behavioral-regulation.md) — related
 - [Working memory training produced no changes in parent or teacher symptom ratings at home or school in children with ADHD](wm-training-no-rating-scale-effects-adhd.md) — related
+- [CWMT Active shows no benefit over a well-controlled CWMT Placebo on parent- or teacher-rated ADHD symptoms](cwmt-no-benefit-adhd-symptoms.md) — related
+- [FSS produced no intervention effect on ADHD and ODD symptoms or on teacher-rated academic performance](fss-no-effect-symptoms-academic-performance.md) — related
+- [Children with ASD in all training conditions who completed the training improved in WM, cognitive flexibility, attention, and parent-rated outcomes, but not in inhibition](within-condition-gains-all-ef-training-conditions.md) — related

@@ -52,3 +52,5 @@ Multilevel (three-level in grades 1-10, two-level in grades 11-12) design parame
 - [Combining domain-identical pretests with cross-domain pretests, fluid intelligence, and/or sociodemographic covariates yields only small incremental gains in explained achievement variance](small-incremental-validity-beyond-ip.md) — related
 - [Within-school variation in baseline achievement is greater in middle school grades, but upper elementary grades show an offsetting amount of between-school variation](achievement-variation-offset-across-grade-bands.md) — related
 - [Sociodemographic covariates explain outcome variance at both student and school levels in PISA data](sociodemographic-covariates-explain-l1-l2-variance.md) — related
+- [Between-school achievement differences (ρL3) are markedly smaller in German elementary school (median .11) than in secondary school (median .35)](german-rho-l3-elementary-vs-secondary.md) — related
+- [Pretest scores explain substantial variance in achievement at all levels, with larger proportions at classroom and school levels in secondary than elementary school](pretest-explained-variance-german-grades.md) — related

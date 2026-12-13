@@ -50,3 +50,4 @@ Self-report questionnaire completed by the experimental group after assessment, 
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — related
 - [Students reported that pre-lab simulations improved conceptual understanding and confidence before physical experiments](openphys-understanding-confidence-gains.md) — related
 - [Students rated digital storytelling positively but a minority of the experimental group did not prefer it over standard teaching](eds-student-perceptions-economics-mixed.md) — related
+- [Experimental-group students responded positively to the self-built Vibrio cholerae virtual simulation experiment in end-of-term questionnaires](vibrio-cholerae-virtual-simulation-positive-questionnaire.md) — related

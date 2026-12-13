@@ -49,3 +49,4 @@ Concurrent validity study by Cadorin et al. (2016) among 428 Italian undergradua
 ## Related Claims
 - [Four validated self-report instruments based on Knowles's andragogical theory assess SDL abilities among nursing students and nurses](four-sdl-instruments-knowles-nursing.md) — related
 - [The review recommends the SDLI for assessing SDL abilities among nursing students and nurses, given its excellent methodological quality](sdli-recommended-gold-standard-nursing.md) — related
+- [TFC students showed significantly greater improvement in self-directed learning ability than lecture-based students on the SDLI](tfc-improves-self-directed-learning-ability.md) — related

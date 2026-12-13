@@ -65,3 +65,4 @@ Same randomized field experiment, teacher-side outcome: teachers assigned to lea
 
 ## Related Claims
 - [Teacher Treatment likely raises students' end-of-quarter grades but not mid-quarter grades](teacher-treatment-raises-end-of-quarter-grades.md) — related
+- [A similarity feedback intervention increased college students' perceived similarity with their instructors immediately and at semester's end, but instructors did not report feeling more similar](similarity-intervention-increased-student-not-instructor-perceived-similarity.md) — related

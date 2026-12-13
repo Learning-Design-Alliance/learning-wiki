@@ -59,3 +59,4 @@ Anonymous 5-point Likert questionnaire (151 of 158 returned, 95.57% recovery) an
 - [Micro-course plus flipped classroom and traditional teaching showed no statistical difference in student-rated capacity for self-study or analysis and problem solving](micro-course-fc-no-gain-self-study-problem-solving.md) — reports the opposite
 - [Instructors rate the integrated CBL, micro-learning, and bedside teaching model more favorably in post-class self-evaluations than the lecture-based model](cbl-ml-bt-higher-instructor-self-evaluation.md) — related
 - [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related
+- [Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability](tfc-student-experience-reported-competency-gains.md) — related

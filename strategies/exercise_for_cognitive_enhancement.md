@@ -58,9 +58,11 @@ Acute exercise has a reliable but time-dependent effect on cognition: moderate-i
 5. Pair exercise scheduling with [Distributed Practice](../strategies/distributed-practice.md) — spacing review sessions across days lets post-exercise consolidation windows do their work
 
 ## Related Strategies
+
 - [Distributed Practice](distributed-practice.md) — spaced sessions give exercise-driven consolidation time to act between encounters with material
 - [Active Recess](active-recess.md) — structured physical activity in school settings targeting attention and behavior
 - [Brain Breaks](brain-breaks.md) — short in-class movement breaks, the classroom-scale version of this strategy
+- [Use short, high-intensity exercise bouts as a time-efficient school-based regimen to enhance cognition](short-high-intensity-exercise-bouts-strategy.md)
 
 ## Examples
 - **Classroom physical activity programs** (e.g., [GoNoodle](https://www.gonoodle.com)) deliver 3–5 minute movement breaks between lessons; studies of such breaks show improved on-task behavior and attention [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]

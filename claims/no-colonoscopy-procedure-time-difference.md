@@ -53,3 +53,5 @@ Meta-analysis of colonoscopy RCTs; procedure-time outcome from "1 study, 16 part
 - [Feedback is necessary for performance improvement on virtual colonoscopy simulators; without feedback novices do not improve](no-feedback-no-learning-simulators.md) — related
 - Time to complete the procedure showed the lowest p value between groups but remained non-significant — related
 - [Most participants favor simulator implementation in endoscopy training, but few have institutional access](endonix-implementation-attitudes-and-access.md) — related
+- [Simulator-group trainees show a small but statistically significant longer total procedure time](bct-simulator-longer-total-procedure-time.md) — reports the opposite
+- [Adverse event rates do not differ significantly between simulator and control training groups](bct-simulator-no-adverse-event-difference.md) — related

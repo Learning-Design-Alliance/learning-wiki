@@ -79,3 +79,4 @@ Same posttest-only quasi-experiment; the PC factor (z=-1,183, p=.237) showed no 
 - [Productive failure plus debriefing training shifts problem-solving style toward rational-positive and away from negative-avoidant approaches](productive-failure-debriefing-problem-solving-styles.md) — related
 - [Among the three problem-solving components, only problem-solving confidence changed significantly after simulation-based training](problem-solving-confidence-only-component-changed.md) — related
 - [Traditional teacher-centered instruction and assessment produced no statistically significant change in prospective teachers' problem-solving self-perception](traditional-instruction-no-problem-solving-change.md) — related
+- [TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale](tfc-improves-problem-solving-skills.md) — related

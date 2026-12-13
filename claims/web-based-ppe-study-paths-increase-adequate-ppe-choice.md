@@ -49,3 +49,6 @@ Randomized controlled web-based trial of 176 completers (of 291 randomized) amon
 - [Most prehospital personnel could not accurately reconstruct PPE donning or doffing sequences despite improved PPE choice](donning-doffing-sequence-reconstruction-failure.md) — related
 - [Confidence in the ability to use PPE was maintained in the e-learning group but significantly decreased in the control group](e-learning-preserved-ppe-confidence.md) — related
 - [A gamified web platform significantly increases physiotherapy students' knowledge of pain neurophysiology (d = 0.76)](gamified-platform-increases-pain-neurophysiology-knowledge.md) — related
+- [A gamified e-learning module alone increased adequate PPE choice among prehospital personnel but failed to improve knowledge of correct doffing sequences](elearning-alone-insufficient-ppe-doffing-sequences.md) — related
+- [The e-learning module significantly improved adequate PPE choice only among student paramedics actively working in an ambulance service](elearning-ppe-benefit-only-actively-working-paramedics.md) — related
+- [Adequate choice of PPE increased significantly in both the e-learning and control groups after the intervention in student paramedics](ppe-choice-increased-both-groups-student-paramedics.md) — possibly the same claim (merge candidate)

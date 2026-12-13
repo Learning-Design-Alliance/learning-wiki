@@ -51,3 +51,6 @@ Generalized linear mixed-effects analysis in this quasi-experimental pretest–p
 - [Most posttest emotional intelligence measures significantly predicted final academic achievement, while gender, STEU and adaptability did not](posttest-ei-measures-predict-achievement-except-steu-adaptability.md) — related
 - [Emotional intelligence negatively predicts academic self-efficacy among Ghanaian pre-service teachers, contrary to prior literature](ei-negatively-predicts-ase-preservice.md) — related
 - [Teachers completing the online self-training modules achieved 90/90 post-test scores significantly higher than their pre-test scores](teacher-self-training-modules-posttest-gains.md) — related
+- [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related
+- [Multilevel modelling shows intervention type significantly predicts EQ-i post-test score, with control students expected to score 3.16 points lower](multilevel-eq-i-intervention-effect-significant.md) — related
+- [Multilevel modelling shows intervention type significantly predicts MSCEIT post-test score, with control students expected to score 534.89 points lower](multilevel-msceit-intervention-effect-significant.md) — related

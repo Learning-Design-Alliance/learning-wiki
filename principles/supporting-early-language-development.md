@@ -19,7 +19,7 @@ sources:
 # Support Early Language Development
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (21 for, 6 mixed, 3 against) · 31 studies (10 quant-synthesis, 8 causal, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 9 of 31 report an effect size · 24 claims rest on one study
+> **Evidence** · 33 claims (24 for, 6 mixed, 3 against) · 33 studies (10 causal, 10 quant-synthesis, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 11 of 33 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 
@@ -134,6 +134,9 @@ Claims bearing on the page that were read but not used as core evidence above.
 - [Teacher use of vocabulary support strategies during EMT play sessions is significantly related to child target word use within the session](../claims/vocabulary-supports-related-child-target-tokens.md) [+W] — attached 2026-11-01 from Ragan H. McLeod et al. (2019), which proposed "Teach vocabulary in play contexts by following the child's lead and using vocabulary supports".
 - [Treatment intensity moderated child performance: ADR in only one setting promoted higher achievement in language while ADR in both settings promoted higher achievement in early literacy](../claims/adr-treatment-intensity-moderates-language-literacy-outcomes.md) [+W] — attached 2026-12-02 from Cevriye Ergül et al. (2016), which proposed "Match the number of dialogic reading implementation settings to the targeted outcome domain".
 - [One year after the program, RRR children used more dialogue in their story retellings than control children (g = 0.68)](../claims/rrr-one-year-dialogue-quality-benefit.md) [+M] — attached 2026-12-10 from Reese et al. (2023), which proposed "Combined interactive reading with post-reading elaborative reminiscing at increasing demand levels".
+- [Systematic caregiver instruction produced large improvements in caregivers' use of all six language facilitation strategies (effect sizes 0.43 to 3.19)](../claims/caregiver-instruction-improves-all-facilitation-strategies.md) [+W] — attached 2026-12-13 from Megan Y Roberts (2015), which proposed "Teach caregivers language facilitation strategies to explicit criterion levels with continuous monitoring and coaching to achieve high fidelity of strategy use".
+- [Dialogic book-sharing training produces significantly greater gains in infant receptive vocabulary (words understood) than no intervention, as measured by carer report on the CDI](../claims/bs-training-cdi-comprehension-gain.md) [+W] — attached 2026-12-13 from Zahir Vally et al. (2015), which proposed "Dialogic book-sharing pattern built on active child participation, pointing and naming, animated attention support, graduated questioning, and linking book content to the child's world"; tests this page's relationship.
+- [Dialogic book-sharing training produces significantly greater gains in infant expressive vocabulary (words understood and vocalized) than no intervention](../claims/bs-training-cdi-expressive-gain.md) [+W] — attached 2026-12-13 from Zahir Vally et al. (2015), which proposed "Dialogic book-sharing pattern built on active child participation, pointing and naming, animated attention support, graduated questioning, and linking book content to the child's world"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

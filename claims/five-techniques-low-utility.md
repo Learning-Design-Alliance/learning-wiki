@@ -74,3 +74,4 @@ The monograph's overall assessment section lists the five low-utility techniques
 - [Mnemonic instruction improves recall of science facts in students with learning disabilities compared with questioning, free-study, and non-mnemonic instruction](mnemonic-instruction-science-facts-recall-ld.md) — related
 - [Rereading shows inconsistent and possibly short-lived benefits, and highlighting has failed to help students across populations](rereading-and-highlighting-weak-effects.md) — a narrower finding that bears on this claim
 - [Sixteen types of memory strategy training for older adults qualify as evidence-based under explicit criteria, with multiple mnemonic techniques producing lasting improvements](memory-strategy-training-evidence-based-elderly.md) — related
+- [Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions](imagery-instructions-improve-paired-associate-recall.md) — related

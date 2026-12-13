@@ -50,3 +50,4 @@ Multiple regression on z-standardized post-test epistemic curiosity controlling 
 - [Outdoor school ground lessons produce significantly higher post-test scientific curiosity than conventional teaching, while the control group's curiosity declined](outdoor-lessons-improve-scientific-curiosity.md) — related
 - [In the treatment condition, both epistemic curiosity and situational interest increased after problem presentation and decreased after the explanatory text](treatment-condition-arousal-decrease.md) — related
 - [Experimental and control groups showed no significant difference in total self-concept at post-test after the tablet-game intervention](no-group-difference-total-self-concept-posttest.md) — related
+- [Tablet-based video analysis produced no group differences in interest or curiosity, unlike the prior smartphone study](met-video-analysis-no-interest-curiosity-effect.md) — reports the opposite

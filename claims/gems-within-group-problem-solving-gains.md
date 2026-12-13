@@ -53,3 +53,4 @@ Wilcoxon Signed Rank tests on the 11 experimental-group children's pre- and post
 - [Parents reported that after GEMS education children's interest in science and mathematics increased and they asked more questions](gems-parents-report-increased-science-interest.md) — related
 - The experimental group's text production improved significantly from pre-test to post-test — related
 - [Total self-rated SAIL-10 and both self-rated domain scores were significantly higher from pre-workshop to post-workshop among students attending the prescribing skills workshop, in one uncontrolled pre-post study](prescribing-workshop-raises-ipl-acceptance.md) — related
+- [TFC improved problem-solving skills on the PSI, with the improvement not extending to the Negative Problem Orientation subscale](tfc-improves-problem-solving-skills.md) — related

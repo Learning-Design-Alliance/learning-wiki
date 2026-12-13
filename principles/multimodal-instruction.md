@@ -31,7 +31,7 @@ sources:
 # Multimodal Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 76 claims (43 for, 29 mixed, 4 against) · 67 studies (37 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 67 report an effect size · 70 claims rest on one study
+> **Evidence** · 78 claims (45 for, 29 mixed, 4 against) · 68 studies (38 causal, 13 review, 7 quant-synthesis, 3 associational, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 15 of 68 report an effect size · 72 claims rest on one study
 
 ## Conditional relationship
 
@@ -153,6 +153,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Thai EFL primary school students' reception test scores for form-meaning links rose significantly from pre-test to post-test after audio-visual input, in one single-group pre-post study](../claims/audio-visual-input-receptive-form-meaning-gain.md) [+W] — attached 2026-12-11 from Chowarat Lampai et al. (2023), which proposed "Incorporate more audio-visual input into classroom vocabulary activities"; tests this page's relationship.
 - [Audio-visual input significantly improved Thai EFL primary school students' production of form-meaning links](../claims/audio-visual-input-productive-form-meaning-gain.md) [+W] — attached 2026-12-11 from Chowarat Lampai et al. (2023), which proposed "Incorporate more audio-visual input into classroom vocabulary activities"; tests this page's relationship.
 - [Thai EFL primary school students reported a high overall level of agreement that audio-visual input helped them learn form-meaning links](../claims/high-overall-perception-audio-visual-input.md) [+W] — attached 2026-12-11 from Chowarat Lampai et al. (2023), which proposed "Incorporate more audio-visual input into classroom vocabulary activities".
+- [AR telestration guidance (iSurgeon) yields higher cumulative global and task-specific OSATS and GOALS scores than verbal-only guidance across ten repeated laparoscopic cholecystectomies](../claims/isurgeon-telestration-higher-osats-goals-scores.md) [+W] — attached 2026-12-13 from Cizmic A et al. (2023), which proposed "Provide visual AR telestration guidance in addition to verbal instruction when training novices in minimally invasive procedures"; tests this page's relationship.
+- [AR telestration guidance reduces intraoperative complications in novice-performed laparoscopic cholecystectomies compared with verbal-only guidance](../claims/isurgeon-fewer-complications.md) [+W] — attached 2026-12-13 from Cizmic A et al. (2023), which proposed "Provide visual AR telestration guidance in addition to verbal instruction when training novices in minimally invasive procedures"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

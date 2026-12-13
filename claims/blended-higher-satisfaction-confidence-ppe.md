@@ -51,3 +51,4 @@ Likert-scale questionnaires on satisfaction and confidence in using PPE were com
 - [Blended MHFA participants rate the course higher on amount learned, usefulness and intention to recommend than eLearning MHFA participants](mhfa-blended-higher-satisfaction.md) — related
 - [Blended and pure e-learning groups do not differ on perceived knowledge improvement, confidence, relevance, or willingness to repeat the training](no-group-differences-other-satisfaction-items.md) — reports the opposite
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
+- [Self-reported confidence in using PPE did not change after the course in either group](ppe-confidence-unchanged-after-course.md) — related

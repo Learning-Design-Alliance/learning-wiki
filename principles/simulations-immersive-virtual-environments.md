@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 619 claims (400 for, 194 mixed, 25 against) · 403 studies (192 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 4 associational), `q1`–`q4` · 69 of 403 report an effect size · 612 claims rest on one study
+> **Evidence** · 622 claims (401 for, 196 mixed, 25 against) · 405 studies (194 causal, 82 review, 45 design, 42 quant-synthesis, 27 qualitative, 11 theoretical, 4 associational), `q1`–`q4` · 70 of 405 report an effect size · 615 claims rest on one study
 
 ## Conditional relationship
 
@@ -617,6 +617,9 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [An 8-week educational LARP program produced significant pre-post gains in all three primary social–emotional competence dimensions for Chinese college students, with significant group×time interactions](../claims/larp-significant-gains-three-sec-dimensions.md) [+M] — attached 2026-12-12 from Zhang J et al. (2025), which proposed "Integrating educational LARPs into co-curricular programs requires pedagogically significant scripts, immersive authentic environments, and trained facilitators".
 - [ICU new nurses were satisfied with escape room training and mostly willing to repeat it](../claims/escape-room-satisfaction-willingness-icu-new-nurses.md) [+W] — attached 2026-12-12 from Qiulan Hu et al. (2025), which proposed "Use low-cost, prop-based escape room training for clinical nursing and medical education".
 - [Manikin-based training produced greater and more guideline-aligned chest compression depth than mixed reality at 1 month](../claims/manikin-greater-compression-depth-than-mr.md) [~W] — attached 2026-12-12 from Barlocco De La Vega S et al. (2025), which proposed "Use mixed reality as a time-efficient, individualized approach to BLS training where overall performance rather than compression depth is the priority"; tests this page's relationship.
+- [High fidelity and low fidelity simulation training produce statistically similar improvement in written exam and Megacode scores for undergraduate neonatal resuscitation training](../claims/hifi-vs-lofi-similar-improvement-neonatal-resuscitation.md) [~W] — attached 2026-12-13 from Nimbalkar A et al. (2015), which proposed "For new students learning technical and cognitive neonatal resuscitation skills, high fidelity simulators offer no added advantage over low fidelity mannequins, so due diligence on cost-benefit is warranted before acquisition".
+- [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](../claims/three-month-retention-similar-both-groups.md) [~W] — attached 2026-12-13 from Nimbalkar A et al. (2015), which proposed "For new students learning technical and cognitive neonatal resuscitation skills, high fidelity simulators offer no added advantage over low fidelity mannequins, so due diligence on cost-benefit is warranted before acquisition".
+- [Partial replacement of nursing-home clinical hours with simulation training yields larger knowledge gains than traditional clinical practice for first-year nursing students](../claims/simulation-partial-replacement-knowledge-gains-nursing-homes.md) [+W] — attached 2026-12-13 from Olaussen C et al. (2022), which proposed "Use simulation training as a partial replacement of clinical hours in nursing homes to improve first-year students' knowledge acquisition and meet unmet learning needs".
 
 ## Objective and learner-valued goal
 

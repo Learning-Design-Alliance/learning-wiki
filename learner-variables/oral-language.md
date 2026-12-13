@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 236 claims (154 show a difference, 43 mixed, 39 no difference) · 167 studies (79 causal, 32 associational, 27 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 51 of 167 report an effect size · 231 claims rest on one study
+> **Evidence** · 241 claims (157 show a difference, 44 mixed, 40 no difference) · 169 studies (81 causal, 32 associational, 27 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 53 of 169 report an effect size · 236 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -316,6 +316,11 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Teacher training in instructional language modification improved students' written expression and listening comprehension, but gains were not maintained](../claims/teacher-language-modification-training-effects.md) [~M] — measured as an outcome of the instruction studied
 - [Fast ForWord shows no reliable effect on single word reading, passage comprehension, receptive language or expressive language compared with untreated control groups](../claims/fast-forword-no-effect-untreated-controls.md) [-M] — measured as an outcome of the instruction studied
 - [Reading comprehension impairment arises from weaknesses in a range of oral language skills including poor vocabulary, weak grammar and poor oral comprehension](../claims/reading-comprehension-impairment-oral-language-weakness.md) [+M] — learners who differ on it differ in outcomes
+- [A 3-month caregiver-implemented intervention improved receptive language in toddlers with language delays (adjusted mean difference 5.3 on PLS-4, effect size 0.27)](../claims/caregiver-emt-improves-receptive-language-toddlers.md) [+W] — measured as an outcome of the instruction studied
+- [FSSP improved children's receptive and expressive language on the PLS-4 relative to waitlist](../claims/fssp-improves-preschool-language.md) [+M] — measured as an outcome of the instruction studied
+- [The caregiver-implemented intervention produced no improvement in broad-based expressive language (adjusted mean difference 0.37, P = .88)](../claims/caregiver-emt-no-broad-expressive-language-effect.md) [-M] — measured as an outcome of the instruction studied
+- [The intervention improved observational expressive vocabulary (number of different word roots, adjusted mean difference 11.4, effect size 0.38) but not parent-report or norm-referenced expressive vocabulary](../claims/caregiver-emt-observational-expressive-vocabulary-gain.md) [~W] — measured as an outcome of the instruction studied
+- [The intervention improved receptive vocabulary (PPVT-4 adjusted mean difference 5.3, effect size 0.35)](../claims/caregiver-emt-improves-receptive-vocabulary-ppvt.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

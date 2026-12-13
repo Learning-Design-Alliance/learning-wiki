@@ -60,3 +60,4 @@ A paired samples t-test compared the four-item composite behavior score (number 
 - [Primary care physicians' knowledge of when to refer perinatal patients to a psychiatrist rose from mean 1.90 pre-test to 3.13 post-test after training, in one uncontrolled pre-post study.](pmh-training-improves-referral-knowledge.md) — related
 - [Perceived importance of patient empowerment showed a positive but statistically non-significant trend after e-learning](elpas-patient-empowerment-nonsignificant-trend.md) — related
 - [Self-reported pre/post feedback on a Docker training event showed a perceived improvement in knowledge, but the measure only probes self-reported learning](docker-training-self-reported-knowledge-gain.md) — related
+- [The VOC learning benefit is retained at 12 months, with the original intervention group scoring on average 1.6 more questions correctly than controls](voc-12-month-retention-benefit.md) — related

@@ -55,3 +55,4 @@ Subgroup meta-regression restricted to face-to-face interventions (video- and ph
 - [Effects of school-based mindfulness interventions differ according to whether delivery is by an outside facilitator or by trained educators/teachers](mindfulness-facilitator-type-moderates-effects.md) — related
 - [Book-sharing interventions produce a large improvement in caregiver book-sharing competence (d=1.01)](book-sharing-caregiver-competence-large-effect.md) — related
 - [One-on-one delivery with a trained adult appeared more effective than small-group formats for oral reading fluency outcomes](one-on-one-adult-fluency-delivery-more-effective.md) — reports the opposite
+- [Systematic caregiver instruction produced large improvements in caregivers' use of all six language facilitation strategies (effect sizes 0.43 to 3.19)](caregiver-instruction-improves-all-facilitation-strategies.md) — related

@@ -45,6 +45,7 @@ The article recommends that future avatar-based training systems favor emotional
 ## Related Strategies
 
 - [Improve VR simulation realism by adding dynamic elements, animated avatars, and improved rendering](vr-realism-dynamic-avatars-rendering-strategy.md)
+- [Hybrid training pathways that pair GPT questioning practice with human or avatar-delivered non-verbal cues](hybrid-gpt-nonverbal-cue-training-pathways.md)
 
 ## Examples
 -

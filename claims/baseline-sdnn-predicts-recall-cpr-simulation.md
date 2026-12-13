@@ -48,3 +48,4 @@ Pearson correlation analysis in a randomized simulation study of 57 paramedic st
 - [Paramedic trainees with adequate chest compression rate have higher baseline SDNN than those with inadequate rate; compression depth shows no significant difference](baseline-sdnn-adequate-compression-rate.md) — related
 - [Three minutes of slow-paced breathing before simulated pediatric CPR does not improve recall, compression rate, depth, or cognitive appraisal versus a control video](short-spb-no-cpr-performance-benefit.md) — related
 - [Slow-paced breathing shows no significant Time-by-Group effects on perceived stress, RMSSD, SDNN, or verbal fluency in simulated CPR](spb-no-effect-stress-hrv-fluency.md) — related
+- [Change in resting heart rate predicts cognitive control gains but not working memory gains in the HIT group, and baseline fitness does not predict gains](heart-rate-change-predicts-cognitive-control-gains-only.md) — related
