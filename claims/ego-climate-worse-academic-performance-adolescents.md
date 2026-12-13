@@ -66,3 +66,4 @@ Female structural model shows the ego climate to academic performance path as "n
 ## Related Claims
 - [Task-involving motivational climate is positively associated with adolescent academic performance](task-climate-better-academic-performance-adolescents.md) — related
 - [In the whole sample, task climate relates negatively and ego climate positively to anxiety, and both climates relate positively to average mark](sem-whole-sample-climate-anxiety-mark.md) — reports the opposite
+- [Sport psychology constructs hypothesized to be detrimental to performance show a small pooled negative effect (d = -0.21)](sport-psychology-negative-constructs-small-negative-effect.md) — a broader claim this one bears on

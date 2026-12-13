@@ -42,6 +42,7 @@ The article recommends that future studies evaluate and assess the applicability
 ## Related Strategies
 
 - [Integrate MLM education longitudinally with experiential learning and robust program evaluation](mlm-longitudinal-experiential-integration-strategy.md)
+- [Conduct more empirical studies on pre-service teachers' AI use to build AI awareness and skills for future classrooms](more-research-preservice-teacher-ai-use.md)
 
 ## Examples
 -

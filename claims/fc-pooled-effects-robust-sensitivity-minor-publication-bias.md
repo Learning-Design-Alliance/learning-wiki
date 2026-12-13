@@ -50,3 +50,4 @@ Sensitivity analysis on the theoretical test score pool omitting studies one at 
 - [Publication bias tests indicate the pooled flipped classroom effect is unlikely to be inflated by publication bias](flipped-classroom-meta-analysis-publication-bias-robust.md) — related
 - [No single study affected the statistically significant PBL advantage in sensitivity analysis](pbl-advantage-robust-to-single-study-removal.md) — related
 - [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — related
+- [Findings favoring Montessori are robust despite some evidence of publication bias favoring Montessori in small studies](montessori-publication-bias-sensitivity-robust.md) — related

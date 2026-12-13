@@ -54,3 +54,4 @@ Meta-regression models fitted for the SEC, psychological distress, and well-bein
 - [SEL interventions for teachers show a statistically significant pooled effect on teachers' well-being (g = 0.35)](sel-teachers-wellbeing-g035.md) — related
 - [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — related
 - [Years of teaching experience was a significant covariate for all factors, yet the program remained effective after controlling for it](experience-significant-covariate-program-remains-effective.md) — related
+- [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](dosage-duration-null-social-communication-asd.md) — related

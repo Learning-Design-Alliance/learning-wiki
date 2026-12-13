@@ -56,3 +56,4 @@ Moderator analysis comparing high- and low-intensity treatment duration subgroup
 - [Moderator effects are mixed, with intervention quality appearing more crucial than length](intervention-quality-more-crucial-than-length.md) — reports the opposite
 - [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](brief-gamification-interventions-more-effective-than-years.md) — reports the opposite
 - [More time in student teaching yields more proficient teaching practices and better classroom quality, and more intense field experiences yield larger effects](student-teaching-time-dose-response.md) — a narrower finding that bears on this claim
+- [T-ES training spread over more than one day produced larger effects than single-day training, suggesting a possible dose-response relationship](multi-day-tes-larger-effect-than-single-day.md) — a narrower finding that bears on this claim

@@ -46,3 +46,4 @@ Meta-analysis of 36 effect sizes from ERIC, SAGE, SpringerLink and Google Schola
 
 ## Related Claims
 - Effect sizes across the included Indonesian blended-learning studies are heterogeneous, so a random effects model is used — related
+- [Learning with mathematical software produces a very high overall effect on students' mathematical ability compared with conventional approaches in Indonesian studies](mathematical-software-overall-effect-indonesia.md) — related

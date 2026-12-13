@@ -50,3 +50,5 @@ Subgroup analysis of chronic exercise effects on working memory by exercise sess
 - [VBC session length of over 20 minutes is likely optimal, with shorter sessions more often failing to show significant benefit](vbc-session-length-over-20-minutes.md) — reports the opposite
 - [Virtual simulation sessions longer than 30 minutes show greater skills demonstration effects than shorter sessions](virtual-simulation-duration-over-30-minutes-skills.md) — related
 - [Mean SAT performance increased with longer total test sessions, contradicting the expectation that longer tests impair performance](ackerman-kanfer-sat-performance-increased-longer-sessions.md) — reports the opposite
+- [In acute interventions, shorter exercise bouts are associated with greater improvements in attention and cognitive flexibility](acute-shorter-bouts-more-effective.md) — related
+- [In chronic interventions, a higher percentage of boys is associated with greater improvements in attention and working memory](chronic-boys-percentage-moderator.md) — related

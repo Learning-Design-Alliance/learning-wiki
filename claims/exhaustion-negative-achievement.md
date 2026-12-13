@@ -57,3 +57,4 @@ Robust variance random-effects meta-analysis pooling exhaustion–achievement co
 - [Higher burnout is associated with poorer academic outcomes in medical students](burnout-associated-poorer-academic-outcomes-medical-students.md) — a broader claim this one bears on
 - [Third-year dental students reported exhaustion and inadequacy above the SBI-9 scale average with cynicism below average](dental-students-burnout-exhaustion-high-cynicism-low.md) — related
 - [Exhaustion declines moderately over the Bachelor's programme, contrasting with prior research reporting rising burnout as medical students advance](exhaustion-moderate-decline-contrasts-prior-research.md) — related
+- [Teacher burnout is associated with worse student academic achievement in most reviewed studies, especially for the exhaustion dimension](teacher-burnout-worse-academic-achievement-review.md) — a broader claim this one bears on

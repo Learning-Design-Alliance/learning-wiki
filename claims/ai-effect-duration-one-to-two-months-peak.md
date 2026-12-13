@@ -9,7 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: mixed
 newest_evidence: 2026
-source_checked: 2026-10-20
+source_checked: 2026-12-13
 sources:
   - id: doğan-yunus-2026
     resource: "https://doi.org/10.3390/jintelligence14060109"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q4` · `i1`–`i3`
-> **Currency** · newest study 2026 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-13 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q4 i3` The highest effect size by intervention duration occurred for interventions lasting more than 1 month and up to 2 months (g = 0.833). [→ Doğan Yunus 2026](#dogan-yunus-2026)
@@ -95,3 +95,5 @@ In the same duration moderator analysis, the 1–7 day group showed a small, non
 - [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](brief-gamification-interventions-more-effective-than-years.md) — related
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related
 - [For HOTS, only duration of instruction is a significant moderator, with longer duration more effective; approach and orientation show no significant differences](stem-hots-only-duration-moderator-significant.md) — related
+- [Duration of gameful experience significantly moderates gamification effects, with interventions lasting more than one semester showing the largest effect](gamification-duration-moderator.md) — reports the opposite
+- [Interventions lasting three months to one year showed the greatest effects, while most interventions under three months showed no significant effects](intervention-duration-three-months-to-one-year.md) — reports the opposite

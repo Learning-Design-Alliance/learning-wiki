@@ -54,3 +54,4 @@ Thematic analysis of semi-structured interviews with six experimental-group stud
 - [Online corrective feedback produced larger reductions in sentence structure, grammar and vocabulary errors than conventional corrective feedback, which showed no grammar improvement](ocf-larger-error-reductions.md) — related
 - [Written corrective feedback reduces grammatical errors in EFL post-test writing](wcf-reduces-grammatical-errors-posttest.md) — related
 - [Written corrective feedback reduces lexical errors in EFL post-test writing](wcf-reduces-lexical-errors-posttest.md) — related
+- [A cited EFL case study found learners were more satisfied with teacher-mediated than ChatGPT-assisted writing tasks, valuing ChatGPT mainly for ease of use and grammar corrections](efl-learners-prefer-teacher-over-chatgpt-writing-tasks.md) — related

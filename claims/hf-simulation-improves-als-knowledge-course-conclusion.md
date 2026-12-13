@@ -63,3 +63,4 @@ Meta-analysis of 15 RCTs reporting knowledge at course conclusion, synthesized i
 - [In all eight reviewed laparoscopic skill training studies, high-fidelity simulators did not yield outcomes superior to low-fidelity simulators](laparoscopic-hf-not-superior-eight-studies.md) — reports the opposite
 - [Simulation training (high or low fidelity) improved performance compared to no training or didactic training alone](simulation-beats-no-training-or-didactic-only.md) — related
 - [HF and LF simulation training produce equivalent gains in theoretical ALS knowledge in fourth-year medical students](hf-lf-simulation-equivalent-knowledge-gains.md) — reports the opposite
+- [Digital technology-enhanced simulation outperforms traditional teaching with a large overall effect across 59 randomized studies of physicians and nurses](tes-large-overall-effect-vs-traditional-teaching.md) — related

@@ -49,3 +49,4 @@ Prospective single-group pre-post study at a tertiary care academic center in wh
 - [HDVM exposure reduced both Procedural Errors and Execution Errors during selective neck dissection](hdvm-reduces-procedural-and-execution-errors.md) — a narrower finding that bears on this claim
 - [Staff surgeon takeover events during residents' neck dissections fell from 66 before to 24 after HDVM exposure in one group with no comparison group](hdvm-reduces-staff-takeover-events.md) — related
 - [PGY-5 residents committed fewer errors on average than PGY-3 residents at baseline, which the authors cite as construct validity for error-based assessment](pgy5-fewer-errors-than-pgy3-construct-validity.md) — related
+- [OCHRA detects reduced technical errors after training interventions such as video teaching modules and self-administered checklists](ochra-detects-training-intervention-error-reduction.md) — a broader claim this one bears on

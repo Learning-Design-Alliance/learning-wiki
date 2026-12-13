@@ -72,3 +72,4 @@ Correlational analyses (N = 63) found no significant FAT-multiplication correlat
 - [Phonological awareness is uniquely associated with multiplication fact retrieval frequency, in both dyslexia and control groups](phonological-awareness-multiplication-fact-retrieval.md) — reports the opposite
 - [The association between phonological awareness and fact retrieval is prominent in multiplication but largely absent in subtraction at the subgroup level](phonological-awareness-multiplication-not-subtraction.md) — related
 - [Inhibition does not uniquely predict arithmetic fact retrieval above numerical magnitude processing](inhibition-no-unique-contribution-fact-retrieval.md) — related
+- [Dyslexic readers show significant deficits in phonological awareness, in both phonological manipulation and nonword repetition tasks](phonological-awareness-deficit-meta-analytic.md) — related

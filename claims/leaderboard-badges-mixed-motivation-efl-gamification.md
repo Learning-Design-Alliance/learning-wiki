@@ -72,3 +72,4 @@ The authors' qualitative conclusion that acknowledgments like badges and trophie
 - [Leaderboard gamification produced no significant improvement in autonomous motivation or self-efficacy](leaderboard-gamification-no-autonomous-motivation-self-efficacy-effect.md) — related
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — related
 - [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related
+- [Competition and social comparison in gamified designs can negatively affect some students' motivation and increase anxiety](gamification-competition-social-comparison-negative.md) — a broader claim this one bears on

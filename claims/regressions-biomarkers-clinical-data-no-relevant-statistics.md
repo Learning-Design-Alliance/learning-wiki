@@ -53,3 +53,4 @@ Secondary analysis reported in Tables 4–6 correlating each salivary biomarker 
 - [Hormone-based stress monitoring showed no statistically significant changes in several reviewed studies despite being the second most used physiological method](hormone-monitoring-null-changes-acute-stress.md) — a broader claim this one bears on
 - [Physical activity, demographic parameters and stress-related hormones explain around 61.9–77.9% of academic performance and executive functioning variation, especially in females](regression-model-explains-619-779-percent-variance.md) — related
 - [Salivary testosterone concentration differed between female and male adolescents before and after the intervention](sex-difference-salivary-testosterone-adolescents.md) — related
+- [Teacher burnout is associated with inflammatory markers (lower IL-4, higher TNF-alpha/IL-4 ratio) but not with salivary alpha-amylase](teacher-burnout-cytokines-autonomic-markers.md) — related

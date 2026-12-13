@@ -51,3 +51,6 @@ The review reports meta-analytic syntheses of SRL intervention studies, attribut
 - [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
 - [Interventions targeting different reading and skill content domains show mostly small differences, with average effect sizes of 0.14–0.22 all statistically significant](content-domain-effects-similar-range.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
+- [Combining metacognitive strategies with cognitive or motivational strategies benefited students more than cognitive strategies alone, per the meta-analysis the review reports](combined-meta-cog-motiv-strategies-benefit.md) — a narrower finding that bears on this claim
+- [SRL interventions targeting mathematics performance showed the highest effect (d = 1.00) versus reading and writing (d = 0.44) in the meta-analysis the review reports](math-highest-srl-intervention-effect-d1-00.md) — a narrower finding that bears on this claim
+- [SRL interventions were more effective for primary school students' mathematics performance (d = 0.96) than secondary school students (d = 0.23), per the meta-analysis the review reports](primary-more-effective-than-secondary-math-srl.md) — related

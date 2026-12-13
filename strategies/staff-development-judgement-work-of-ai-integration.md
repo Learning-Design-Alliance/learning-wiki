@@ -49,6 +49,7 @@ For the shift from teacher-centric delivery to AI-augmented facilitation, the ar
 - [Refocus education from reckoning skills towards judgement skills and problem formulation](prioritise-judgement-skills-and-problem-formulation-curriculum.md)
 - [Differentiate GenAI training by students' likely work function and integrate GenAI literacy across courses with faculty development](differentiated-genai-training-by-function.md)
 - [Map the progression of Intelligent-TPACK dimensions onto SQD-model pillars with curated AI tools, and embed self-efficacy sources in teacher training](map-itpack-onto-sqd-pillars.md)
+- [Involve teachers beyond algorithm training in decision-making on how AI systems for teaching are developed](involve-teachers-in-ai-development-decisions.md)
 
 ## Examples
 -

@@ -57,3 +57,4 @@ Meta-analysis of 54 effect sizes from 38 experimental studies with control class
 - [The RME approach produced a significantly larger gain in mathematical belief than traditional teaching (Cohen's d = 0.61)](rme-increases-mathematical-belief-gain.md) — a narrower finding that bears on this claim
 - [The RME approach produced significantly better arithmetic problem-solving gains than traditional teaching (Cohen's d = 0.25)](rme-improves-problem-solving-gain.md) — a narrower finding that bears on this claim
 - [RME and traditional teaching did not differ significantly in increasing mathematical representation gain scores](rme-no-representation-gain-difference.md) — reports the opposite
+- [Learning with mathematical software produces a very high overall effect on students' mathematical ability compared with conventional approaches in Indonesian studies](mathematical-software-overall-effect-indonesia.md) — related

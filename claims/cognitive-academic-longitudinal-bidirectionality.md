@@ -86,3 +86,4 @@ A preschool study (Schmitt et al., 2017) found bidirectional relations between e
 - [Relations between nonverbal reasoning and reading/mathematics increase with age, though the increase is small](reasoning-academic-relations-increase-with-age.md) — related
 - [Early working memory, processing speed, and attentive behavior predict later calculations, word-problem solving, and reading, but nonverbal reasoning is not significantly associated with any outcome](domain-general-predictors-null-nonverbal-reasoning.md) — related
 - [Cognitive-academic bidirectional relations appear weaker among disadvantaged children](weaker-bidirectionality-disadvantaged-children.md) — a narrower finding that bears on this claim
+- [Nonverbal reasoning shows a small but significant DD-control difference that does not predict word reading effect sizes](nonverbal-reasoning-small-deficit-no-reading-prediction.md) — related

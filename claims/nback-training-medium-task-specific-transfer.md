@@ -52,3 +52,4 @@ Three-level meta-analysis of 203 training-versus-control effect sizes from 33 ra
 - [Cognitive training produces large near-transfer gains on untrained verbal and visual working memory tests, but no significant effects on laboratory tests of inhibition or attention](cognitive-training-wm-near-transfer-no-inhibition-attention.md) — related
 - [Working memory training in older adults improved trained tasks and transferred to non-trained working memory measures](working-memory-training-transfers-untrained-tasks.md) — related
 - [Computerized cognitive training produces a small but statistically significant improvement in cognitive performance in healthy older adults](cct-small-significant-overall-effect-healthy-older-adults.md) — related
+- [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related

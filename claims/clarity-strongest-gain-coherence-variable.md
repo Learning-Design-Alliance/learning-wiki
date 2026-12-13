@@ -46,3 +46,4 @@ Dimension-specific analysis of the 30-student pilot found "Clarity improvements 
 
 ## Related Claims
 - [Temperature-construct interactions: constructs with moderate theoretical coherence benefited from higher temperatures, while well-defined constructs required deterministic settings](temperature-construct-type-interaction-coding.md) — related
+- [Most empathy training studies lack coherence between trained and evaluated empathy dimensions](incoherence-trained-evaluated-empathy-dimensions.md) — related

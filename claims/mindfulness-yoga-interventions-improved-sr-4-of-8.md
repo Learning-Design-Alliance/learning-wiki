@@ -57,3 +57,4 @@ Narrative review of 8 studies evaluating mindfulness and/or yoga techniques to e
 - [Mindfulness interventions consisting of combinations of various mindfulness activities show the largest effects on youth mental health and well-being](mindfulness-activity-combinations-largest-effects.md) — related
 - [Interventions were effective across all child and adolescent age groups, with no particular age group in which interventions were most effective.](sr-interventions-effective-across-all-age-groups.md) — related
 - [Family-based interventions improved self-regulation in 5 of 9 studies (56%) and had longer follow-up durations than other intervention types.](family-based-interventions-improved-sr-5-of-9.md) — related
+- [Most reviewed yoga and mindfulness interventions improved at least one social-emotional outcome in preschool-aged children](ymp-improve-at-least-one-sel-outcome-preschool.md) — related

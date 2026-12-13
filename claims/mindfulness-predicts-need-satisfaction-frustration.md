@@ -58,3 +58,4 @@ Cross-sectional survey regression analyses; mindfulness measured with the Chines
 - [A key divergence: SDT theorizes need thwarting as an active, independent dimension predicting unique negative outcomes, while HET focuses on positive teaching dimensions](need-thwarting-divergence-het-sdt.md) — related
 - [Mindfulness moderates the positive association between autonomy-supportive teaching and need satisfaction, strengthening it at higher mindfulness](mindfulness-moderates-teaching-need-satisfaction.md) — related
 - [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related
+- [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related

@@ -49,3 +49,4 @@ Planned contrast within the normal-performance subgroup (N = 324) of the t1–t2
 - [Musical competencies are positively related to phonological awareness in early childhood](musical-competencies-positively-related-phonological-awareness.md) — related
 - [A musical training in the penultimate preschool year had no effect on the development of phonological awareness (broad)](musical-training-no-effect-broad-phonological-awareness.md) — reports the opposite
 - [A musical training in the penultimate preschool year had no effect on phonological awareness (narrow)](musical-training-no-effect-narrow-phonological-awareness.md) — related
+- [Music training leads to small but significant gains in children's phonological awareness skills relative to control groups](music-training-gains-phonological-awareness.md) — related

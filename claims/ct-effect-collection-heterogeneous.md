@@ -49,3 +49,4 @@ Heterogeneity statistics from Table 1A's random-effects model for the collection
 - [The variability of feedback-intervention effects, including negative effects, exceeds sampling error and is robust to exclusion of a single prolific lab](fi-negative-effects-robust-not-sampling-error.md) — a broader claim this one bears on
 - [Effects of gamification on mathematics motivation show substantial heterogeneity (I² = 80.74%), mostly within-study](gamification-mathematics-heterogeneity-substantial.md) — a broader claim this one bears on
 - [An earlier synthesis by the same group (Abrami et al., 2008) found 161 effect sizes from 117 studies with an average effect of g+ = +0.34.](prior-ct-meta-analysis-g-034.md) — related
+- [The primary-outcome effect is reliable despite high heterogeneity (I2 = 78%)](self-concept-effect-reliable-despite-heterogeneity.md) — related

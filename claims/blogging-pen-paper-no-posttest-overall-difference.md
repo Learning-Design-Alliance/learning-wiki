@@ -50,3 +50,4 @@ Independent-samples t-test comparing posttest overall writing performance of the
 - [Both blogging and pen-and-paper groups improve significantly from pretest to posttest in overall writing performance and all five domains](both-groups-pre-post-writing-gains.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [Paper-and-pen peer comment activities significantly improve students' writing quality over a semester](paper-pen-peer-comments-improve-writing-quality.md) — related
+- [Digital tools were found to have a positive effect on writing motivation](digital-tools-positive-effect-writing-motivation.md) — related

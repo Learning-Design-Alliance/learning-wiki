@@ -88,3 +88,4 @@ Duration subgroup contrast; interventions over six weeks "showed significant eff
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — reports the opposite
 - [mCSCL effects vary significantly by intervention duration, peaking at 1–4 weeks](mcscl-intervention-duration-moderator.md) — related
 - [ITS effect sizes decrease as intervention duration increases](its-effects-decrease-longer-duration.md) — related
+- [Interventions lasting three months to one year showed the greatest effects, while most interventions under three months showed no significant effects](intervention-duration-three-months-to-one-year.md) — reports the opposite

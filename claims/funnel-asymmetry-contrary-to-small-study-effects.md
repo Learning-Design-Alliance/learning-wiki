@@ -74,3 +74,6 @@ Publication-bias analyses using multilevel Egger's regression and power-enhanced
 - [The enactment literature shows funnel-plot asymmetry consistent with publication bias, but bias-corrected estimates remain robust and positive](enactment-publication-bias-corrected-estimates-remain.md) — related
 - [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — related
 - [A funnel-plot analysis found no study selection bias inflating the online-in-person exam correlation](funnel-plot-no-selection-bias-online-exams.md) — related
+- [The evidence base for MBIs for teachers is limited by small samples, insufficient statistical power, absence of active controls, and possible selection and publication bias](mbi-teacher-evidence-base-limitations.md) — related
+- [Publication bias is present in the blended-versus-traditional outcomes literature, with positive results over-published](publication-bias-blended-outcomes.md) — related
+- [Publication bias inflates the pooled SA and PA effects; bias-adjusted estimates are 0.343 (SA) and 0.406 (PA)](publication-bias-in-sa-pa-meta-analysis.md) — related

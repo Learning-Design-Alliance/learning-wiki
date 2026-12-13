@@ -49,3 +49,4 @@ Across the included studies, learners consistently rated TBL favorably; for exam
 - [Two controlled studies found significantly higher examination scores and satisfaction in TBL groups compared with traditional lecture-based instruction](tbl-exam-scores-higher-than-lecture-two-studies.md) — related
 - [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) — related
 - [Student satisfaction with CBL, PBL and TBL in public health education was high, reported in 21 of 22 studies (95.4%)](high-satisfaction-21-of-22-public-health-active-learning.md) — a broader claim this one bears on
+- [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](tbl-improves-engagement.md) — related

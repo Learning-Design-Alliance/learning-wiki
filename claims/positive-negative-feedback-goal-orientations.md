@@ -51,3 +51,4 @@ The review narrates Erturan-Ilker (2014), a six-week physical education interven
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — related
 - [Error framing is expected to induce differential mastery and performance-avoid orientations, shaping self-efficacy and intrinsic motivation](error-framing-induces-goal-orientations.md) — related
 - [Achievement goal pursuit is largely stable across a semester, yet poor early exam performance predicts decreased mastery and performance-approach goal pursuit and increased performance-avoidance goal pursuit](exam-feedback-regulates-achievement-goals.md) — related
+- [Achievement Goal Theory-based interventions increased mastery/task-oriented climate in 6/45 studies and decreased ego orientation in 6/45, with one showing the reverse pattern](agt-task-climate-increase-ego-decrease.md) — related

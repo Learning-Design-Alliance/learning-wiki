@@ -48,3 +48,4 @@ Moderator analysis of student home discipline (Table 2 within-group Q = 20.53*);
 - [CAI effects are largest when used across several class meetings rather than an entire semester](cai-duration-several-classes-largest-effect.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
 - [Face-to-face course delivery with CAI outperforms online delivery of CAI in statistics education](cai-face-to-face-outperforms-online-delivery.md) — related
+- [Educational discipline significantly moderates gamification effects, with science showing the strongest effect and business the weakest](gamification-discipline-moderator.md) — related

@@ -58,3 +58,4 @@ Subgroup analysis of theoretical knowledge scores by intervention duration; the 
 - The authors argue the two-week experiment was too short for participants to acquire SQL skills, explaining the blended group's lower performance — a narrower finding that bears on this claim
 - Undergraduate students taught SQL face-to-face performed significantly higher on the SQL Final Test than students taught with a blended learning method over a two-week experiment — a narrower finding that bears on this claim
 - [A pilot study of 24 biology students found preliminary TBL effects but revealed design concerns about missing data, topic differences, and short TBL duration](pilot-study-tbl-design-concerns.md) — a narrower finding that bears on this claim
+- [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related

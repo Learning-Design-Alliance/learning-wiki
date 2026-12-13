@@ -71,3 +71,4 @@ Adverse-effect reporting within the meta-analysis's review of the five satisfact
 - [MetaRoundWorm users reported moderate simulator sickness, with disorientation most prominent](vr-condition-moderate-simulator-sickness.md) — related
 - [A majority of students experienced side effects such as dizziness, headache or nausea while viewing the 360° VR video](360-vr-video-side-effects-nausea-dizziness.md) — a narrower finding that bears on this claim
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](mr-device-well-tolerated-few-adverse-events.md) — related
+- [IVR teaching was used predominantly for procedural training, with single short sessions, and side effects were reported in a quarter of studies](ivr-teaching-characteristics-review.md) — related

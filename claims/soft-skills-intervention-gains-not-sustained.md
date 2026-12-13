@@ -105,3 +105,6 @@ The review attributes longitudinal findings to named recent investigations: Baug
 - [Reflective writing interventions significantly changed student empathy in all analysed studies](reflective-writing-empathy-change.md) — related
 - [No significant differences in emotional manifestation scores were found between intervention and control groups.](null-emotion-scores-combined-play-mindfulness.md) — related
 - [Gamification's short-term performance advantages over control groups do not necessarily translate into sustained improvements in final learning outcomes](short-term-gains-not-sustained-outcomes-gamification.md) — a narrower finding that bears on this claim
+- [Empathy gains after training can decline over time, and most studies lack follow-up](empathy-decline-over-time-weak-follow-up.md) — a narrower finding that bears on this claim
+- [Experiential empathy training interventions show improvement across studies, with further evidence of effectiveness against humanistic educational strategies](experiential-empathy-training-improvement-health-students.md) — related
+- [About two-thirds of empathy training studies demonstrate statistically significant empathy improvement](two-thirds-empathy-interventions-significant-improvement.md) — related

@@ -49,3 +49,4 @@ Subgroup analyses across the 43 theses (smaller k per moderator due to unreporte
 - [Number of vocabulary words taught alone does not significantly predict effect sizes in meta-regression](number-words-taught-non-significant-meta-regression.md) — a narrower finding that bears on this claim
 - [Question type, stem type, MCQ source, and web accessibility did not independently explain LLM accuracy heterogeneity in biomedical MCQ meta‐regressions](mcq-covariates-not-explaining-llm-accuracy-heterogeneity.md) — related
 - [Knowledge gains from e‐learning are not significantly moderated by study design, student level, delivery synchronicity, intervention duration, or repeat testing](elearning-ent-knowledge-moderators-null.md) — related
+- [All meta-analytic models exhibit null or low true heterogeneity, explained by control type, transfer distance, and statistical artifacts](wm-training-null-true-heterogeneity.md) — related

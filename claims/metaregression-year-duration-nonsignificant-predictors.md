@@ -54,3 +54,4 @@ Random-effects metaregression of the two coded continuous moderators (Table 4). 
 - [Research quality, publication year, sample size, and experiment duration do not predict peer learning effect sizes](continuous-variables-do-not-predict-peer-learning-effect.md) — related
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — related
 - [Tested covariates do not significantly predict the effects of SEL interventions for teachers](sel-teacher-intervention-covariates-non-significant.md) — related
+- [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](dosage-duration-null-social-communication-asd.md) — related

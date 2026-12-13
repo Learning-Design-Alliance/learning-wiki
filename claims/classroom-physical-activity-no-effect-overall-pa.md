@@ -58,3 +58,4 @@ Random-effects meta-analysis of 3 studies measuring physical activity over the s
 - [Moderate-intensity physical activity is positively associated with mathematics and overall academic achievement](moderate-intensity-activity-improves-mathematics-and-overall-achievement.md) — related
 - [School-based physical activity shows no significant effect on reading comprehension achievement](school-based-physical-activity-no-effect-reading-comprehension.md) — related
 - [Pooled association between physical activity and academic performance in university students is small and non-significant (r = 0.07)](pa-ap-pooled-null-university-students.md) — related
+- [Meta-analysis of RCTs shows interventions reducing sedentary behaviour decrease mean BMI in children and youth](rct-meta-analysis-sedentary-reduction-bmi.md) — related

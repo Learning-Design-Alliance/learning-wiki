@@ -60,3 +60,4 @@ Hierarchical regression analyses in the cross-sectional study of 187 Belgian, Ch
 - [Fractions knowledge is a critical domain-specific predictor of mathematics achievement in later grades](fractions-knowledge-predicts-later-achievement.md) — related
 - [Pretest fraction knowledge was correlated with pretest recall accuracy, extending the number-magnitude-memory relation from whole numbers to fractions](fraction-knowledge-recall-correlation.md) — related
 - [Circle models lead students to focus on the number of segments rather than their equality, so square models and number lines are more accurate fraction depictions](circle-models-fraction-equality-errors.md) — related
+- [The correlation is higher for fraction estimation than for whole-number estimation](fraction-estimation-correlates-more-strongly-than-whole-number.md) — related

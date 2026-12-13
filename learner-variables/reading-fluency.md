@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 178 claims (116 show a difference, 30 mixed, 32 no difference) · 108 studies (60 causal, 18 associational, 14 review, 11 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 35 of 108 report an effect size · 173 claims rest on one study
+> **Evidence** · 179 claims (116 show a difference, 30 mixed, 33 no difference) · 109 studies (60 causal, 18 associational, 14 review, 12 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 35 of 109 report an effect size · 174 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -230,6 +230,7 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Per-protocol analysis showed greater improvement in word-reading speed with Mila-Learn than with the placebo (5.44 points, Cohen's d = 0.44)](../claims/mila-learn-word-reading-speed-pp.md) [+M] — measured as an outcome of the instruction studied
 - [The VWM intervention did not significantly improve reading speed in students with SLD compared with the control group](../claims/vwm-intervention-no-reading-speed-gain-sld.md) [-M] — measured as an outcome of the instruction studied
 - [Largest effects on oral and silent reading speed from repeated reading with audiotaped previewing](../claims/largest-effects-oral-silent-reading-speed-audiotaped-previewing.md) [+M] — measured as an outcome of the instruction studied
+- [Music training shows no significant aggregate transfer effect on reading fluency in children](../claims/music-training-no-reading-fluency-effect.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

@@ -49,3 +49,4 @@ Heterogeneity analysis within the three-level CHE-RVE meta-analysis of 29 effect
 - [Most of the 45 reviewed studies report positive gamification effects on motivation and engagement in mathematics; only four report negative effects](gamification-mathematics-mostly-positive-four-negative.md) — related
 - [Effects of CT instruction are heterogeneous across studies (Q-Total = 5,275.62; I2 = 83.58), motivating moderator analysis.](ct-effect-collection-heterogeneous.md) — a narrower finding that bears on this claim
 - [Effect sizes for mathematics game-based learning are heterogeneous in magnitude and direction](gbl-math-effect-size-heterogeneity.md) — related
+- [Gamification shows a large statistically significant overall positive effect on student learning outcomes in educational settings (g = 0.822)](gamification-large-overall-effect-learning-outcomes.md) — related

@@ -88,3 +88,4 @@ The review's narrative synthesis of role play studies with medical and nursing s
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](sp-role-play-rated-more-realistic-motivating.md) — related
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
 - [SP educators' often-unseen methodological expertise underpins the effectiveness and safety of simulation-based learning yet remains underrepresented in scholarship](sp-educator-hidden-expertise-underpins-simulation.md) — related
+- [Experiential empathy training interventions show improvement across studies, with further evidence of effectiveness against humanistic educational strategies](experiential-empathy-training-improvement-health-students.md) — related

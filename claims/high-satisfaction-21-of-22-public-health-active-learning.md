@@ -56,3 +56,4 @@ Descriptive synthesis of the 22 included studies in the review's Results section
 - [Replacing Problem-Based Learning with Team-Based Learning in a large medical programme reduced weekly staff facilitator hours by 63% and room bookings by 84% while maintaining high student satisfaction.](tbl-reduces-staff-and-room-burden-maintains-satisfaction.md) — related
 - [Students prefer more contact hours for team-based learning and simulation and fewer for large group case-based learning](contact-hour-preferences-tbl-simulation-more.md) — related
 - [Tutor satisfaction with PBL is more neutral or unfavorable than student satisfaction](pbl-tutor-satisfaction-neutral-unfavorable.md) — related
+- [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](tbl-improves-engagement.md) — related

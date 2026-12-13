@@ -50,3 +50,4 @@ Longitudinal lottery-based comparison of 70 Montessori and 71 control children t
 - [Low-income children in high-fidelity Montessori significantly closed the achievement gap with higher-income children by the end of a longitudinal lottery study](montessori-closed-income-achievement-gap.md) — related
 - [Montessori preschool children show greater mastery orientation by the latter half of preschool](montessori-preschool-mastery-orientation.md) — related
 - [Montessori preschool children are relatively more positive about academic tasks than controls](montessori-preschool-school-enjoyment.md) — related
+- [Montessori shows positive effects on executive function (g = 0.36) and creativity (g = 0.26) with moderate-quality evidence, and on inner experience of school (g = 0.41) and social skills (g = 0.23) with low-quality evidence](montessori-executive-function-creativity-effects.md) — related

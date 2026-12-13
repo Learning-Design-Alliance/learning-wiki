@@ -52,3 +52,4 @@ Microgenetic experiment with 61 second graders whose pretest estimates fit a log
 - [Improvement in estimation accuracy was predicted by the log-linear discrepancy of each number, not by its distance from the feedback items](breadth-change-log-discrepancy-not-distance.md) — related
 - [A single feedback trial on the number 150 shifted most children from logarithmic to linear estimation abruptly](single-trial-feedback-abrupt-shift.md) — a narrower finding that bears on this claim
 - [Without feedback, children relying on a logarithmic representation continued to generate logarithmic estimates](no-feedback-logarithmic-stability.md) — related
+- [Estimation patterns relate to mathematical competence, with evidence pointing to both linear-logarithmic representation and proportional reasoning accounts](estimation-patterns-relate-to-math-competence.md) — related

@@ -59,3 +59,4 @@ The study compared comparable groups of Naval Air Reservists taught a series of 
 - [Televised Navy indoctrination instruction produced no differences in achievement scores compared with conventional instruction](navy-televised-indoctrination-no-achievement-differences.md) — related
 - Using television in army training is feasible, according to the summarized research — a broader claim this one bears on
 - Ten Army installations use television for teaching, with five more scheduled within the next year — related
+- [Video-based interventions outperformed conventional teaching methods in 7 of 9 comparison studies](video-beats-conventional-surgical-teaching.md) — a broader claim this one bears on

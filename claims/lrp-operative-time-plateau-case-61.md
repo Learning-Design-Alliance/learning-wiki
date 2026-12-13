@@ -79,3 +79,4 @@ CUSUM analysis of operative time showed a visual peak at Case 40 (maximum 576.7 
 - [CUSUM analysis of operative time identified an inflection point at approximately the 34th vaginal myomectomy case, marking transition to a stable proficiency phase](vm-cusum-inflection-34th-case.md) — related
 - [Operative time for radical prostatectomy is shorter in advanced learning curves than in initial learning curves](shorter-operative-time-advanced-learning-curve.md) — related
 - [No actual learning curve for TaTME could be extracted from the included studies because a proficiency curve has yet to be determined](tatme-learning-curve-not-extractable.md) — related
+- [OCHRA can quantify proficiency–gain curves marking a trainee's attainment of the proficiency zone, and P-GCs are surgeon- and operation-specific](ochra-proficiency-gain-curves.md) — related

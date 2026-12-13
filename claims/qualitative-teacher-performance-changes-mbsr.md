@@ -60,3 +60,4 @@ Qualitative interviews with intervention teachers, thematically coded by the mai
 - [Independent learners struggle to sustain focus and regulate emotion in unstructured or distracting study settings](independent-learners-focus-emotion-struggle.md) — related
 - [89% of interviewed PARLO teachers reported that reassessment opportunities led directly to better student learning of mathematics content.](parlo-reassessment-teacher-theme.md) — related
 - [Emotional regulation is a prerequisite for deep and sustained learning because emotional disturbances hinder cognitive engagement](emotional-regulation-prerequisite-deep-learning.md) — related
+- [Qualitative teacher reports corroborate quantitative findings, describing increased emotional awareness, reduced reactivity, and use of mindfulness practices in daily life](qualitative-teacher-reports-emotion-regulation.md) — related

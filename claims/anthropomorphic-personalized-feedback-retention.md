@@ -52,3 +52,4 @@ The article asserts this as an interpretive claim (type e) in its literature dis
 - [Participants generally felt humanlikeness should not be a design goal for a writing-support agent used as a tool](participants-prefer-tool-over-humanlike-agent.md) — related
 - [Students anthropomorphized the chatbot and built relationships with it through personal and social questions](children-anthropomorphize-educational-chatbot.md) — related
 - [All four GenAIbots could function as agents-to-think-with, fostering critical thinking, problem-solving, concept comprehension, personalised learning, and displaying subject-matter knowledge.](genaibots-function-as-agents-to-think-with.md) — related
+- [Non-task messages can initially aid learning but excessive non-task communication harms learning and creates uncanny-valley unease](pa-non-task-messages-uncanny-valley.md) — a narrower finding that bears on this claim

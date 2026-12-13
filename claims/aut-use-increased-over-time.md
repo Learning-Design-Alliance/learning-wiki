@@ -12,7 +12,7 @@ newest_evidence: 2026
 sources:
   - id: saretzki-2026
     resource: "https://doi.org/10.1037/aca0000691"
-    title: "Saretzki, J., Forthmann, B., & Benedek, M. (2026). A systematic quantitative review of divergent thinking assessments. Psychology of Aesthetics, Creativity, and the Arts, 20(1), 1-20."
+    title: "Saretzki, J., Forthmann, B., & Benedek, M. (2026). A systematic quantitative review of divergent thinking assessments. *Psychology of Aesthetics, Creativity, and the Arts, 20*(1), 1-20. [doi:10.1037/aca0000691](https://doi.org/10.1037/aca0000691)"
     author: "Saretzki, J., Forthmann, B., & Benedek, M."
     q: 3
     i: "?"

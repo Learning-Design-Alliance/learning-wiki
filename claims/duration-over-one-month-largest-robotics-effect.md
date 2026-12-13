@@ -61,3 +61,4 @@ Ad hoc subgroup analysis within the non-significant intervention-duration modera
 - [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related
 - [Learning duration, publication type, and publication year did not significantly moderate BL's advantage over OL](null-moderators-bl-vs-ol.md) — related
+- [Within-group intervention duration shows mixed effects on ES: largest at 10–12 weeks (1.67), with two-semesters-or-more studies (0.87) near the shortest period (0.84)](mall-within-group-duration-mixed-es.md) — related

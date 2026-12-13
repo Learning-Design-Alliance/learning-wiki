@@ -53,3 +53,4 @@ Random-effects meta-analysis of two RCTs (N=357) comparing DPBL with traditional
 - [Blended learning shows no significant knowledge advantage over traditional learning (pooled SMD=0.20, low-quality evidence)](blended-learning-no-knowledge-advantage.md) — related
 - [VR slightly improves postintervention knowledge of health professionals compared with traditional learning (SMD=0.44)](vr-improves-knowledge-versus-traditional-learning.md) — related
 - [VR produces a large improvement in postintervention cognitive skills compared with traditional learning (SMD=1.12)](vr-large-skill-gains-versus-traditional-learning.md) — related
+- [Compared with traditional training, offline digital education may have little effect or no difference on satisfaction scores in nurses and mental health therapists (SMD –0.07, low certainty evidence)](offline-education-little-effect-satisfaction.md) — related

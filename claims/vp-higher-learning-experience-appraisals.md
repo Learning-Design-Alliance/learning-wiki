@@ -57,3 +57,4 @@ Exit questionnaires with 15 closed questions on cognitive and affective states (
 - [Most participating clinicians rated the virtual patient as better than paper cases for training](vp-rated-better-than-paper-cases.md) — related
 - [Participants reported the case study format and small-group interaction were effective and engaging for learning RAI concepts](case-study-format-engagement-effectiveness.md) — related
 - [Expectations of the vast majority of workshop participants were met to a large extent or completely](quantum-workshop-expectations-met.md) — related
+- [Video-based interventions outperformed conventional teaching methods in 7 of 9 comparison studies](video-beats-conventional-surgical-teaching.md) — related

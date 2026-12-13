@@ -46,6 +46,7 @@ The article recommends four changes for future flipped-classroom research: "the 
 - [Future flipped classroom research should use larger multi-site samples, standardized facilitator training, and mixed-methods data collection](flipped-classroom-future-research-recommendations.md)
 - [Repeat flipped-learning studies across diverse subject areas and contexts before generalising effects](repeat-flipped-learning-studies-diverse-contexts-strategy.md)
 - [Extend meta-analytic synthesis of flipped learning to additional outcomes, samples, and regions](flipped-learning-future-meta-analysis-agenda.md)
+- [Extend meta-analytic research on flipped learning to attitudinal, motivational, and self-efficacy outcomes and to non-Turkish samples](extend-flipped-learning-meta-analysis-outcomes.md)
 
 ## Examples
 -

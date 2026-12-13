@@ -50,3 +50,4 @@ Pearson correlation analysis in the Results section of the 133-child study; corr
 - [General executive functions predict 14.7% of general academic achievement and 12.3% and 12.2% of Language Arts and Mathematics achievement in children aged 6–9](executive-functions-predict-achievement-6-9.md) — related
 - [Different domain-general factors uniquely account for variation in different arithmetic skills](domain-general-factors-skill-specific.md) — related
 - [IQ and working memory are reliable predictors of academic achievement at the beginning of school when domain knowledge is not controlled](iq-and-wm-predict-early-academic-achievement.md) — a broader claim this one bears on
+- [The HTKS is more strongly associated with children's mathematics performance than with language arts performance, both between and within studies](htks-stronger-mathematics-than-language-arts.md) — related

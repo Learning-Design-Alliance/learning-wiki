@@ -58,3 +58,4 @@ Hierarchical linear mixed-effects models across five time points found the time 
 - [A significant grouping main effect was found for anger aggression after the ten-week intervention](anger-aggression-grouping-main-effect.md) — related
 - [No significant main effect of time on social competence, anger aggression, or anxious withdrawal across the three groups before and after the intervention](no-time-effect-emotional-competence-preschool-pe.md) — related
 - [Video feedback supported students' motor skill progress, and exergame use produced notable improvements in locomotor skills in physical education](video-feedback-exergames-motor-skills.md) — related
+- [Early intervention produces significant improvements in social communication outcomes for young children with ASD (g = 0.355)](early-intervention-improves-social-communication-asd.md) — related

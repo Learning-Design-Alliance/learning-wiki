@@ -111,3 +111,4 @@ Reanalysis of the PALMA longitudinal study (five annual waves of mathematics dat
 - [Longitudinal studies of the anxiety–achievement direction yield mixed evidence: one bidirectional, one achievement-to-anxiety only](reading-anxiety-longitudinal-direction-mixed.md) — related
 - [Effort and math achievement show a reciprocal longitudinal relationship](reciprocal-effort-achievement-relationship.md) — related
 - [Students' prior outcomes predict later parental homework involvement, indicating reciprocal effects](reciprocal-effects-homework-involvement-outcomes.md) — related
+- [The correlation is higher in longitudinal designs than in concurrent assessments, and is significant in both predictive directions](longitudinal-designs-show-higher-correlations.md) — related

@@ -56,3 +56,4 @@ Moderator analysis within the FAT-PET model on the subsample excluding small-sam
 - [Number of treatment sessions received was not associated with end-of-treatment performance](dosage-not-associated-with-outcomes.md) — related
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — related
 - [The number of training sessions did not predict or moderate reading gains](training-sessions-not-predicting-reading-gains.md) — related
+- [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](dosage-duration-null-social-communication-asd.md) — related

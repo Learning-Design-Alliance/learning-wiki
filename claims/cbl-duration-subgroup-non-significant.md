@@ -46,3 +46,4 @@ Subgroup meta-analysis by intervention duration across the 13 studies. The longe
 - [Interventions lasting ≥24 weeks show larger effects on mathematics and overall academic achievement than shorter interventions](longer-interventions-improve-mathematics-and-overall-achievement.md) — related
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — reports the opposite
 - [ITS effect sizes decrease as intervention duration increases](its-effects-decrease-longer-duration.md) — reports the opposite
+- [Interventions lasting three months to one year showed the greatest effects, while most interventions under three months showed no significant effects](intervention-duration-three-months-to-one-year.md) — reports the opposite

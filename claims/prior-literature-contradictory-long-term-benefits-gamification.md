@@ -50,3 +50,4 @@ The review attributes this contradictory finding to a prior systematic review, c
 - [Evidence on learning effects of generative AI is contradictory, whereas studies on learning with smartphone experiments alone are coherently positive](contradictory-generative-ai-learning-evidence.md) — related
 - [AI-enhanced gamification yields more consistent and sustainable educational outcomes than standalone gamification, though efficacy depends on instructional design quality](ai-gamification-outperforms-standalone.md) — related
 - [The review reports contradictory evidence on whether gamification-driven motivation translates into academic achievement compared with traditional strategies](gamification-motivation-achievement-contradictory.md) — related
+- [Gamification strategies generally show a positive influence on students' motivation, but motivation can decline with long-term exposure](gamification-positive-motivation-declines-long-term.md) — related

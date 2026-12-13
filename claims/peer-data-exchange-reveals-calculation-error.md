@@ -49,3 +49,4 @@ Classroom observation of the peer data-exchange step of the lab. The article rep
 - [Role-based information asymmetry with infrared beaming encourages cross-team information exchange and collaborative discussion](role-asymmetry-beaming-promotes-cross-team-exchange.md) — related
 - [Students who used the projectile-alone mass instead of the combined spring-projectile system mass showed approximately 80% discrepancy between calculated velocities, versus approximately 6% for students using the correct mass](incorrect-mass-usage-80-percent-velocity-discrepancy.md) — related
 - [Student groups rarely fail to collect data revealing the ball bounce minimum, and the experiment's observational nature makes note keeping authentic](student-groups-reveal-bounce-minimum.md) — related
+- [Primary study effect sizes expressed as standardized mean differences are less reproducible than correlations (57% vs 33% irreproducible)](smds-less-reproducible-than-correlations.md) — related

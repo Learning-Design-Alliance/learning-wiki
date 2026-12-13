@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 181 claims (137 for, 41 mixed, 3 against) · 122 studies (51 associational, 26 causal, 14 review, 11 qualitative, 10 quant-synthesis, 6 theoretical, 4 design), `q1`–`q4` · 32 of 122 report an effect size · 174 claims rest on one study
+> **Evidence** · 183 claims (139 for, 41 mixed, 3 against) · 123 studies (51 associational, 26 causal, 15 review, 11 qualitative, 10 quant-synthesis, 6 theoretical, 4 design), `q1`–`q4` · 32 of 123 report an effect size · 176 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -238,6 +238,8 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [AI-integrated instruction enhances undergraduate EAP students’ self-determined motivation, with the largest effect for intrinsic motivation](../claims/ai-integrated-instruction-self-determined-motivation-gains.md) [+W] — attached 2026-12-11 from Yue Zhai et al. (2025), which proposed "Self-Determination Theory and Basic Psychological Needs as the framework linking conversational AI to autonomous motivation".
 - [Formative assessment significantly raised relatedness at Time 3, the only motivation domain with a significant group difference](../claims/fa-relatedness-only-significant-motivation-gain.md) [+W] — attached 2026-12-12 from Zhang H et al. (2025), which proposed "SDT-based framework of formative assessment as a motivational process satisfying autonomy, competence and relatedness"; tests this page's relationship.
 - [Motivation predicted EFL achievement under formative assessment but not under conventional instruction](../claims/motivation-predicts-achievement-only-under-fa.md) [~W] — attached 2026-12-12 from Zhang H et al. (2025), which proposed "SDT-based framework of formative assessment as a motivational process satisfying autonomy, competence and relatedness".
+- [School-based PA interventions grounded in SDT or AGT produced changes in motivation in all 45 reviewed studies, with autonomous-motivation changes in 31.1%](../claims/school-pa-motivational-interventions-change-motivation.md) [+W] — attached 2026-12-13 from Vaquero-Solís et al. (2020), which proposed "Self-Determination Theory as the dominant framework for school-based PA motivational interventions".
+- [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](../claims/bpn-effects-school-pa-interventions.md) [+W] — attached 2026-12-13 from Vaquero-Solís et al. (2020), which proposed "Self-Determination Theory as the dominant framework for school-based PA motivational interventions".
 
 ## The evidence by question
 

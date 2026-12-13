@@ -50,3 +50,4 @@ Growth curve model of change in expressive vocabulary between 19 and 25 months, 
 - [Processing speed at 19 months does not significantly influence linear vocabulary growth between 19 and 30 months](processing-speed-no-linear-vocabulary-growth-effect-19-30-months.md) — related
 - [Processing speed at 19 months correlates with expressive vocabulary between 18 and 31 months, but processing speed at 25 and 31 months does not](processing-speed-vocabulary-correlation-only-at-19-months.md) — related
 - [Faster processing speed at 19 months predicts faster syntactic growth between 19 and 30 months, controlling for concurrent vocabulary](processing-speed-predicts-syntactic-growth-controlling-vocabulary.md) — related
+- [Growth in duration of independent sitting from 3 to 5 months predicts receptive vocabulary at 10 and 14 months even controlling for concurrent general motor skills](sitting-growth-predicts-receptive-vocabulary.md) — related

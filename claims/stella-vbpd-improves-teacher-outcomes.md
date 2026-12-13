@@ -69,3 +69,4 @@ Quasi-experimental STeLLA-I study comparing 32 STeLLA teachers with 16 content d
 - [Classroom observations suggested increases in desired pedagogical practices after PD, but differences were not statistically significant](rwanda-literacy-boost-observed-practices-null.md) — reports the opposite
 - [An external implementation study rated the STeLLA® and comparison professional development programs similarly on provider effectiveness, pacing, engagement, and collaboration](stella-comparison-pd-equivalent-implementation-ratings.md) — related
 - [STeLLA content-plus-pedagogy PD produced greater student science gains than content-only training](stella-outperformed-content-only-pd.md) — related
+- [Professional development focused on teachers' content knowledge, pedagogical content knowledge, or how students learn is associated with larger student outcomes](pd-focus-content-knowledge-how-students-learn-larger-effects.md) — related

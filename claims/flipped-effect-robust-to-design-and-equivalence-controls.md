@@ -50,3 +50,4 @@ Moderator analyses using the random-effects model across the 28 studies. The art
 - [The active-learning advantage is robust to publication bias and to variation in methodological rigor of the included studies](active-learning-effect-robust-bias-and-rigor.md) — related
 - [Heterogeneity across flipped-classroom studies was consistently high (I² > 90%) and was largely not explained by prespecified subgroup analyses, indicating context-dependent effects](flipped-classroom-high-heterogeneity-context-dependent.md) — related
 - [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related
+- [Research design moderates the flipped classroom effect: RCT-based meta-analyses show g = 1.094 versus g = 0.412 for predominantly quasi-experimental ones](flipped-classroom-research-design-moderator.md) — reports the opposite

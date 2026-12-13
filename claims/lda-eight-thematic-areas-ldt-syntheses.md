@@ -60,3 +60,4 @@ An LDA analysis of titles and abstracts from the 242 catalogued syntheses "revea
 - Previous reviews of teachers' role in digitalizing education cluster into six main research themes, with digital literacy the most prominent (addressed in 14 of 23 reviews) — related
 - Most lecture capture research focuses on the US, UK and Australia, with Biological Sciences the most studied STEM subject area — related
 - [The review identifies emerging teacher competency domains: digital, AI, global, sustainability and metacognitive](emergence-new-teacher-competency-domains-digital-ai-global-sustainability-metacognitive.md) — related
+- [AI offers teachers advantages in three categories — planning, implementation, and assessment — with timely monitoring of learning processes the most prominent (f = 12)](ai-advantages-planning-implementation-assessment.md) — related

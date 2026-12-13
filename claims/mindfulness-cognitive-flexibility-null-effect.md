@@ -53,3 +53,4 @@ Univariate random-effects meta-analysis of cognitive flexibility outcomes among 
 - [Mindfulness meditation training shows a small-to-medium pooled effect on executive control in adult RCTs (g = 0.34)](mindfulness-executive-control-pooled-effect.md) — a broader claim this one bears on
 - [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — related
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — a broader claim this one bears on
+- [MBIs had positive effects on cognitive self-regulation in almost all reviewed studies of young children](mbi-positive-cognitive-regulation.md) — reports the opposite

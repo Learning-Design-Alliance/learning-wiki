@@ -49,3 +49,4 @@ Authors' summary interpretation reported in the abstract of this experimental st
 - [Blogging group outperforms pen-and-paper group on the content domain of posttest writing performance](blogging-content-domain-advantage.md) — related
 - [Blogging fostered positive student engagement and interest in learning activities across most studies, though experimental evidence was mixed](blogging-positive-engagement-mixed-experimental.md) — related
 - [Both blogging and pen-and-paper groups improve significantly from pretest to posttest in overall writing performance and all five domains](both-groups-pre-post-writing-gains.md) — related
+- [Digital tools were found to have a positive effect on writing motivation](digital-tools-positive-effect-writing-motivation.md) — a broader claim this one bears on

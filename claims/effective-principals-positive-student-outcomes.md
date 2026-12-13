@@ -55,3 +55,4 @@ The playbook reports, citing Grissom, Egalite, & Lindsay's systematic synthesis 
 - [Positive school climate, which principals shape, improves attendance, behavior, graduation, and achievement and buffers poverty effects](positive-school-climate-improves-attendance-achievement.md) — related
 - [Residency-trained principals raised math and reading test scores more than non-residency new principals in their first two years](residency-principals-raise-test-scores-first-two-years.md) — a narrower finding that bears on this claim
 - The year-two decline in school climate scores is attributed to a leadership change focused on improving test scores — a narrower finding that bears on this claim
+- [Principals of color appear especially likely to have positive impacts on students and teachers of color](principals-of-color-positive-impacts.md) — a narrower finding that bears on this claim

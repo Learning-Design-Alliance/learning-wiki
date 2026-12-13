@@ -69,3 +69,4 @@ Cadaveric task completion time in the randomized trial: IVR 17.1 vs control 25.3
 - [IVR-trained residents scored higher on verbal questioning about pathology recognition and procedural decision-making than video-trained controls](ivr-training-higher-verbal-questioning-scores.md) — related
 - [HMD VR training yielded higher OSATS scores and lower error rates than instructional video preparation for reverse shoulder arthroplasty in senior residents (review reports, citing Lohre et al.)](vr-rsa-osats-superiority-lohre-rct.md) — related
 - [Video-assessed technical skills (checklist and Global Rating Scale) showed no significant differences between the multimodal and simulation-only groups](checklist-grs-no-difference-cvc.md) — related
+- [Immersive virtual reality and simulation-based education outperformed standard video in the studies that compared them](vr-outperforms-standard-video-surgical-skills.md) — related

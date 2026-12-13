@@ -50,3 +50,4 @@ Quasi-experimental comparison of 35 video-assisted and 32 demonstration students
 - [Video-assisted teaching yields a larger knowledge improvement over time for wearing gowns and gloves than skill demonstration](video-greater-gown-glove-knowledge-gain.md) — reports the opposite
 - [Personalized video feedback does not produce a significant difference in BCLS knowledge scores compared with in-person feedback alone](pvf-no-significant-bcls-knowledge-difference.md) — related
 - [Video-assisted teaching added to traditional instruction produces higher ROM exercise practice skill scores in first-year nursing students one week after training](video-assisted-teaching-higher-rom-practice-skill-scores.md) — related
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — related

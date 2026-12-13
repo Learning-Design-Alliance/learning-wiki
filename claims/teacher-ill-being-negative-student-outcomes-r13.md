@@ -55,3 +55,4 @@ Three-level meta-analytic synthesis of teacher ill-being indicators (burnout, st
 - [Reduced efficacy shows the largest negative correlation with academic achievement (rc+ = −.39)](reduced-efficacy-largest-negative-achievement.md) — related
 - [Teacher Big Five domains show their largest associations with burnout for emotional stability and conscientiousness, but none of the burnout effects are statistically significant](teacher-personality-burnout-null-findings.md) — related
 - [Teacher well-being shows a small positive association with student motivation and achievement (r = .18) across 186 articles](teacher-well-being-positive-student-outcomes-r18.md) — related
+- [Teacher burnout is associated with more frequent illness in four of six reviewed studies, but the longitudinal study found no association with diagnosed illnesses](teacher-burnout-illnesses.md) — related

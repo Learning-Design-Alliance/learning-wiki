@@ -90,3 +90,4 @@ Across the regression analyses in the same survey, "students who reported higher
 - [Students entering nursing with only high school credits earn the lowest writing grades while reporting similar WSE and anxiety, suggesting inexperienced students over-inflate self-assessed writing self-efficacy](high-school-entry-lowest-grades-similar-wse.md) — related
 - [No differences between ESL and non-ESL students, or between more and less experienced writers, in grades, WSE, anxiety, or grammar/APA knowledge](no-esl-or-writing-experience-differences.md) — related
 - [Mathematics anxiety is primarily associated with cognitive disengagement, with assignment anxiety positively linked to disorganized learning strategies](math-anxiety-cognitive-disengagement-association.md) — related
+- [Self-efficacy was the motivational variable that most consistently uniquely predicted writing performance in regression models](self-efficacy-independent-predictor-writing-performance.md) — related

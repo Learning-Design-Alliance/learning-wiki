@@ -55,3 +55,4 @@ From the same mixed regression on MOOC log data: "shorter retention intervals be
 - [In a self-regulated MOOC, spacing study across more sessions predicts higher unit quiz performance within participants](self-regulated-spacing-predicts-mooc-quiz-performance.md) — related
 - [Students who spaced their study more also performed better on the MOOC final exam](spacing-predicts-final-exam-mooc.md) — related
 - [Age, curriculum type and retention interval predict basic science knowledge retention](age-curriculum-retention-interval-predict-retention.md) — related
+- [Context effects are larger at the longest retention interval (1 day to 1 week, d = .63) than at shorter intervals](long-retention-interval-larger-context-effects.md) — related

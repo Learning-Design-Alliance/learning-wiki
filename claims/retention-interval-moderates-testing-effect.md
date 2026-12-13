@@ -81,3 +81,4 @@ Meta-analytic review of testing versus restudy (159 effect sizes from 61 studies
 - [No evidence of forgetting was found over the 10-day retention interval compared with the 10-min interval](ci-no-forgetting-ten-day-interval.md) — related
 - [Environmental context effects are larger after retention intervals of one day to one week than after shorter intervals](long-retention-interval-larger-context-effects.md) — related
 - [Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year](no-text-retention-advantage-over-summaries.md) — related
+- [Story-to-test interval does not significantly moderate word comprehension](story-test-interval-not-a-moderator.md) — related

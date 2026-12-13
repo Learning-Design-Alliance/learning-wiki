@@ -74,3 +74,4 @@ A cited study reported in the review found highly rated principals reduced teach
 - [Teachers of color disproportionately enter through alternative certification pathways, which predict higher turnover](alternative-certification-pathway-turnover-teachers-of-color.md) — related
 - [Merit award winners were nearly three times as likely to leave their school the following year (16.9% vs 5.9%), mostly leaving the district](merit-award-winners-increased-principal-exit.md) — related
 - [Teachers with little or no pedagogical preparation are 2 to 3 times more likely to leave teaching than comprehensively prepared teachers](underprepared-teachers-leave-at-2-3-times-rate.md) — related
+- [Principals of color appear especially likely to have positive impacts on students and teachers of color](principals-of-color-positive-impacts.md) — related

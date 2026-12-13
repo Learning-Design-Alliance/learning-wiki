@@ -15,7 +15,7 @@ grain_size: unit, course
 # Team Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 127 claims (83 for, 40 mixed, 4 against) · 69 studies (24 causal, 18 quant-synthesis, 8 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 21 of 69 report an effect size · 117 claims rest on one study
+> **Evidence** · 129 claims (85 for, 40 mixed, 4 against) · 70 studies (24 causal, 18 quant-synthesis, 9 review, 8 design, 7 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 22 of 70 report an effect size · 119 claims rest on one study
 
 ## Description and scope
 
@@ -142,6 +142,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Evidence is not sufficiently strong to warrant that TBL is more effective than other teaching methods in undergraduate nursing education](../claims/tbl-not-proven-superior-other-methods-nursing.md) [~W] — attached 2026-12-01 from Alberti et al. (2021), which proposed "Implement TBL in nursing education while commissioning more rigorous mixed-method studies"; tests this page's relationship.
 - [Grading the individual readiness assurance test increases medical students' downloading of pre-class materials before team-based learning sessions](../claims/graded-irat-increases-pre-class-material-downloads.md) [+W] — attached 2026-12-02 from Koh Ying Yun Juliana et al. (2019), which proposed "Hold students individually accountable for pre-class preparation because lack of preparation hinders individual learning and team performance in TBL"; tests this page's relationship.
 - [Team-based learning and group discussions produced equivalent Berlin Questionnaire scores for critical appraisal in preclinical medical students, with no significant difference between the two formats](../claims/tbl-equivalent-to-group-discussions-critical-appraisal.md) [~W] — attached 2026-12-10 from Daou D et al. (2022), which proposed "TBL session sequence for critical appraisal: pre-reading, IRAT, GRAT, application exercise, and inter-group discussion"; tests this page's relationship.
+- [More than two-thirds of included studies report improved academic performance with team-based learning compared to traditional lecture-based teaching across health professions](../claims/tbl-improves-academic-performance-health-professions.md) [+W] — attached 2026-12-13 from Joshi Tilak et al. (2022), which proposed "Adopt team-based learning in health professions education to strengthen academic performance, engagement and communication alongside lecture-based teaching".
+- [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](../claims/tbl-improves-engagement.md) [+W] — attached 2026-12-13 from Joshi Tilak et al. (2022), which proposed "Adopt team-based learning in health professions education to strengthen academic performance, engagement and communication alongside lecture-based teaching".
 
 ## Illustrative design instance and observation record
 

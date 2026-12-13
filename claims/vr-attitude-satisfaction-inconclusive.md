@@ -68,3 +68,5 @@ Narrative synthesis of 12 trials (991 participants) assessing satisfaction, "mos
 - [VR slightly improves postintervention knowledge of health professionals compared with traditional learning (SMD=0.44)](vr-improves-knowledge-versus-traditional-learning.md) — related
 - [VR's score advantage over traditional methods (SMD = 0.81) does not hold against other 2D digital methods (SMD = 0.35, non-significant)](vr-anatomy-advantage-depends-on-comparator.md) — related
 - [No significant difference in learner satisfaction between mLearning and traditional learning (pooled SMD=0.39, very low-quality evidence)](mlearning-satisfaction-no-difference.md) — related
+- [Blended education produced greater postintervention satisfaction than digital education alone in one trial](blended-education-greater-satisfaction-smoking-cessation.md) — related
+- [Digital education improved health professionals' attitudes compared with usual learning in one trial](digital-education-improved-attitudes-smoking-cessation.md) — related

@@ -55,3 +55,4 @@ Meta-analytic moderator analysis of implementation period across five groups: th
 - [SEM intervention periods of no more than 18 sessions are effective; periods of 18 or more sessions show no significant effect](sem-period-moderator.md) — related
 - [The effect of drama on social communication skills differs significantly by implementation period, with 2-4 week interventions showing the highest effect size](drama-effect-differs-implementation-period.md) — related
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related
+- [Within-group intervention duration shows mixed effects on ES: largest at 10–12 weeks (1.67), with two-semesters-or-more studies (0.87) near the shortest period (0.84)](mall-within-group-duration-mixed-es.md) — related

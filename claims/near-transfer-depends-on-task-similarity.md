@@ -70,3 +70,4 @@ ANCOVA comparison of the two training groups on the task least similar to Cogmed
 - [Working memory training improves children's working memory performance relative to an adaptive control group, immediately and at 3 months](wm-training-near-transfer-adaptive-control-children.md) — related
 - [The REPeaT trial hypothesizes that improvements in working memory will be associated with gains in decision-making, mathematics achievement, social skills, behaviour, and quality of life (far transfer)](wm-gains-hypothesized-transfer-functional-outcomes-tbi.md) — related
 - [Near-transfer effects on tasks similar or identical to trained tasks are large and maintained at follow-up, but smaller with treated controls](wm-training-near-transfer-large-maintained.md) — related
+- [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related

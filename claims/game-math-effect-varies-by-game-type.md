@@ -50,3 +50,4 @@ Subgroup analysis over computer-assisted (ES = 0.472), pedagogical (0.859) and m
 - [The effect of games on mathematics achievement does not differ significantly by implementation period](game-math-effect-no-difference-implementation-period.md) — related
 - [The effect of games on mathematics achievement does not differ significantly by sample size](game-math-effect-no-difference-sample-size.md) — related
 - [Board games showed the largest effect size among game types (ES = 1.455), significantly outperforming the other game types](board-games-highest-effect-size.md) — related
+- [Effect sizes of mathematical software differ significantly by software type, with GeoGebra showing the largest effect](software-effect-by-software-type.md) — related

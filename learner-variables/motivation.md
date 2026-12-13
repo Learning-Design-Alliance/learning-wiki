@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 528 claims (336 show a difference, 135 mixed, 57 no difference) · 383 studies (145 associational, 125 causal, 50 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 101 of 383 report an effect size · 515 claims rest on one study
+> **Evidence** · 529 claims (337 show a difference, 135 mixed, 57 no difference) · 384 studies (145 associational, 125 causal, 51 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 101 of 384 report an effect size · 516 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -604,6 +604,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Intrinsic motivation partly explained the association between writing support type and scientific writing self-efficacy](../claims/intrinsic-motivation-mediation-support-type-self-efficacy.md) [+W] — measured as an outcome of the instruction studied
 - [Performance expectancy and effort expectancy showed non-significant effects on behavioral intention, consistent with a hygiene-factor account of GenAI utility](../claims/utility-expectancy-hygiene-factor-genai.md) [-M] — learners who differ on it differ in outcomes
 - [Personalized adaptive learning increased student engagement in 25 of 69 studies (36%), while 44 studies (64%) did not report engagement as an outcome](../claims/adaptive-learning-increased-engagement-25-of-69-studies.md) [+M] — measured as an outcome of the instruction studied
+- [Teacher burnout shows small-to-medium associations with lower quality student motivation, with cynicism linked to lower autonomous motivation](../claims/teacher-burnout-lower-quality-motivation-review.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

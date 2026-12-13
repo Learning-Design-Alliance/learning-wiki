@@ -78,3 +78,4 @@ In the same CB-SEM structural model of 498 medical undergraduates, the path from
 - [Participants reported moderate satisfaction of basic psychological needs and moderate successful academic identity](moderate-needs-identity-descriptives.md) — related
 - [Perceived teacher autonomy support positively predicts students' basic psychological needs satisfaction in college classes](autonomy-support-predicts-bpn-satisfaction-college.md) — related
 - [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related
+- [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related

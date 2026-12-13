@@ -53,3 +53,4 @@ Meta-analysis of 87 publications with 145 experimental comparisons using pretest
 - [Far-transfer effects at follow-up are absent, and the significant follow-up arithmetic effect appears artefactual](wm-training-follow-up-far-transfer-null.md) — related
 - [Working memory training yields reliable immediate improvements on verbal and visuospatial working memory measures (intermediate transfer)](wm-training-intermediate-transfer-gains.md) — related
 - [The small immediate effect on reading comprehension versus treated controls (g = 0.15) appears artefactual, driven by control-group declines](wm-training-reading-comprehension-artefactual.md) — related
+- [Far-transfer benefits of WM training do not persist at follow-up](wm-training-far-transfer-follow-up-null.md) — related

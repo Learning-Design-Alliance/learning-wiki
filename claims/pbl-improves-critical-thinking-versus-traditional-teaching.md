@@ -107,3 +107,4 @@ Table 2 characterizes the Oliveira et al. 2016 Cochrane/meta-analysis of 19 stud
 - [PBL significantly improves nursing students' critical thinking compared with traditional lectures, with a small pooled effect size (ES=0.29).](pbl-improves-nursing-critical-thinking-small-effect.md) — possibly the same claim (merge candidate)
 - [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](pbl-no-significant-effect-problem-solving.md) — related
 - [PBL shows no statistically significant effect on nursing students' self-directed learning compared with traditional lectures (ES=0.35, p=.23).](pbl-no-significant-effect-self-directed-learning.md) — related
+- [PBL intervention has a moderate overall positive effect on critical thinking in higher education (SMD = 0.640, p < 0.001)](pbl-overall-positive-effect-critical-thinking.md) — related

@@ -43,6 +43,7 @@ The report adapts the seven-domain "comprehensive, aligned" principal pipelineâ€
 - [SEAs can use turnaround competencies and BEIs across selection, mentor matching, supervisor coaching, and leader pipelines](sea-competency-uses-selection-development.md)
 - [Sequenced multi-year investment plan across teacher and principal pipelines, early childhood, high-poverty schools, funding, and assessment and accountability to achieve Leandro compliance](leandro-sequenced-investment-action-plan-strategy.md)
 - [Integrate technology across the entire instructional triangle of teachers, students, and instructional resources](integrate-technology-across-instructional-triangle.md)
+- [Focus principal preparation, pipeline, and in-service programs on high-leverage practice areas](principal-prep-high-leverage-practice-areas.md)
 
 ## Examples
 -

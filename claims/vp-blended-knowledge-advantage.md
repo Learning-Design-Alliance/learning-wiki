@@ -129,3 +129,6 @@ Random-effects pooled analysis of virtual patient blended learning versus tradit
 - [Blended learning shows a large positive pooled effect on knowledge acquisition compared with no intervention in health professions education](blended-learning-large-effect-versus-no-intervention.md) — related
 - [Blended learning is more effective than or at least as effective as nonblended learning for knowledge acquisition, with the adjusted effect small after publication-bias correction](blended-versus-nonblended-pooled-effect.md) — related
 - [Objective outcome assessment is associated with larger blended learning effect sizes than subjective assessment](objective-assessment-larger-effects.md) — related
+- [Blended education produces large improvements in knowledge and communication skills versus traditional education, but not in patient outcomes](blended-education-large-knowledge-skill-gains.md) — related
+- [Blended learning outcomes are significantly higher than traditional learning outcomes with a medium pooled effect size (d = 0.522)](blended-outcomes-higher-than-traditional-meta.md) — related
+- [Offline digital education may have little or no effect on patient-centered outcomes compared with blended learning or no intervention](offline-education-patient-outcomes-little-effect.md) — related

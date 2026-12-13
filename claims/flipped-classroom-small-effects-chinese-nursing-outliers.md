@@ -48,3 +48,5 @@ Results section 4.3.3 of the review on the n = 23 flipped classroom meta-analyse
 - [Blended learning and flipped classroom formats are more effective than face-to-face teaching, but reported effect sizes are predominantly small](blended-flipped-small-advantage-over-presence.md) — a broader claim this one bears on
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — a narrower finding that bears on this claim
 - [Publication bias is present in the flipped classroom meta-analysis evidence base](publication-bias-flipped-classroom-meta-analysis.md) — related
+- [Language of primary studies moderates the flipped classroom effect: Chinese-language meta-analyses show g = 1.094 versus g = 0.357 for English-language ones](flipped-classroom-language-moderator.md) — related
+- [Research design moderates the flipped classroom effect: RCT-based meta-analyses show g = 1.094 versus g = 0.412 for predominantly quasi-experimental ones](flipped-classroom-research-design-moderator.md) — related

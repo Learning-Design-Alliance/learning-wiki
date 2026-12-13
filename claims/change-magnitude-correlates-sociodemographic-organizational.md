@@ -49,3 +49,4 @@ Pearson correlations between magnitude of competency change and sociodemographic
 - [Principal burnout is negatively related to job satisfaction and self-efficacy and co-occurs with stress](burnout-correlates-satisfaction-efficacy-stress.md) — related
 - [Teacher self-efficacy shows negative associations with burnout factors](tse-negative-associations-burnout.md) — related
 - [Burnout and work engagement are the strongest correlates of teacher wellbeing](burnout-engagement-strongest-correlates.md) — related
+- [Teacher burnout is associated with more frequent somatic complaints across all six reviewed studies](teacher-burnout-somatic-complaints.md) — related

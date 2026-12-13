@@ -51,3 +51,4 @@ Stepwise multiple regression on post-training measures, groups collapsed to maxi
 - [Music training improves temporal processing (rhythm reproduction and temporal anisochrony detection) more than painting training](music-training-temporal-processing-dyslexia.md) — related
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — related
 - [Rhythm training does not transfer to phonological awareness or invented spelling in typically developing kindergartners](no-transfer-rhythm-training-literacy.md) — reports the opposite
+- [Transfer effects of music training on rhyming outcomes grow stronger with increased hours of training, with a modeled minimum of about 40 hours needed for a significant effect](training-hours-moderate-rhyming-transfer.md) — related

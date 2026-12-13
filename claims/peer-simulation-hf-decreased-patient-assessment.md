@@ -48,3 +48,4 @@ Observational comparison of Holter ECG heart rate variability in third-year nurs
 - [No significant between-group differences in heart rate, HF or LF/HF during the break phase, or in heart rate during patient assessment](no-hrv-difference-break-phase-and-hr-assessment.md) — reports the opposite
 - [Sympathetic stress marker (LF/HF) is significantly higher in peer simulation than individual simulation during the first patient assessment](peer-simulation-lfhf-increased-patient-assessment.md) — related
 - [Parasympathetic activity (HF heart rate variability) decreases significantly during individual patient‐observation phases of a peer‐learning simulation relative to baseline rest periods](hf-decreases-individual-observation-phases-peer-simulation.md) — related
+- [Teacher burnout is associated with higher sympathetic and lower parasympathetic activity but not heart rate variability](teacher-burnout-heart-function.md) — related

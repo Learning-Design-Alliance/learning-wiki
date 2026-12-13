@@ -56,3 +56,4 @@ ITT regression analysis of Head Start assignment on PPVT, Woodcock–Johnson III
 - [Head Start shows larger effects on cognitive outcomes relative to non-center care than relative to center care, with non-zero effects only for Non-Center Compliers](head-start-larger-effect-noncenter-compliers.md) — related
 - Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation — related
 - [Younger children and children with special educational needs reported greater feelings of loneliness in the trial](younger-children-send-greater-loneliness.md) — related
+- [Preschool main effects in ECLS-K depend strongly on definition: Head Start estimates always negative, non-Head Start preschool positive around 0.1–0.2 SD](eclsk-preschool-main-effect-depends-on-head-start-definition.md) — related

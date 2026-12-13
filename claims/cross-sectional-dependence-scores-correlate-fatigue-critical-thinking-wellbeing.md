@@ -55,3 +55,4 @@ Narrative synthesis of cross-sectional studies (Section 3.5.1) reporting that de
 - [Cognitive offloading to generative AI is associated with reduced learner engagement, lower critical thinking, and lower-quality reasoning](cognitive-offloading-reduces-engagement-critical-thinking.md) — related
 - [GenAI shows a dual-mechanism profile: meta-analytic learning benefits coexist with dependence-related costs to critical thinking](genai-dual-mechanism-amplifier-substitute.md) — related
 - [Academic procrastination correlates negatively with psychological well-being and academic achievement and positively with ego depletion](academic-procrastination-negative-correlations-wellbeing-achievement.md) — related
+- [The review reports a 2023 study finding a 40% increase in students' self-reported emotional well-being with AI-powered conversational systems, while noting the mechanisms remain unvalidated](ai-conversational-systems-40-percent-emotional-wellbeing.md) — related

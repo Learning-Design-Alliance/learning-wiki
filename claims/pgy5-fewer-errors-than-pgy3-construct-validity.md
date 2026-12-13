@@ -51,3 +51,5 @@ Comparison of baseline pre-module dissections across training year in the same p
 - [Very experienced RARP surgeons made 72% fewer procedure errors than novices in blinded video-based assessment](ves-fewer-errors-than-novices.md) — a broader claim this one bears on
 - [Skill and error scores did not differ across surgeon seniority groups, so construct validity was not established for the simpler suturing task](no-construct-validity-seniority-dvc-suturing.md) — related
 - [Surgical technique subcomponents of the rating scale discriminate PGY levels better than non-technical subcomponents](technical-subcomponents-greater-discernibility.md) — related
+- [OCHRA detects reduced technical errors after training interventions such as video teaching modules and self-administered checklists](ochra-detects-training-intervention-error-reduction.md) — related
+- [Surgical trainees committed about twice as many technical errors as specialist consultant/attending surgeons](ochra-trainees-twice-technical-errors.md) — related

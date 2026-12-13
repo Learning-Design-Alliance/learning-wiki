@@ -68,3 +68,4 @@ Regressing improvement on distance from feedback items, the 5- and 150-feedback 
 - [Feedback on numbers where logarithmic and linear representations are most discrepant (around 150) produces the greatest representational change in children's number-line estimation](log-discrepancy-feedback-greatest-change.md) — related
 - [Without feedback, children relying on a logarithmic representation continued to generate logarithmic estimates](no-feedback-logarithmic-stability.md) — related
 - [A single feedback trial on the number 150 shifted most children from logarithmic to linear estimation abruptly](single-trial-feedback-abrupt-shift.md) — related
+- [Estimation patterns relate to mathematical competence, with evidence pointing to both linear-logarithmic representation and proportional reasoning accounts](estimation-patterns-relate-to-math-competence.md) — related

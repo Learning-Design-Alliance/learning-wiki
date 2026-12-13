@@ -50,3 +50,4 @@ Repeated measures ANOVA (3×2×2) on broad phonological awareness from t3 to t4 
 - [The phonological training is the best predictor of narrow phonological awareness at t4, with the combined training significant but smaller](phonological-training-best-predictor-narrow-t4.md) — related
 - [Children with weak initial phonological awareness benefited from the phonological training on broad awareness, but the musical training had no effect](weak-initial-skills-benefit-phonological-training-broad.md) — reports the opposite
 - [A musical training in the penultimate preschool year had no effect on the development of phonological awareness (broad)](musical-training-no-effect-broad-phonological-awareness.md) — related
+- [Music training leads to small but significant gains in children's phonological awareness skills relative to control groups](music-training-gains-phonological-awareness.md) — related

@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 411 claims (283 show a difference, 79 mixed, 49 no difference) · 272 studies (105 associational, 79 causal, 31 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 64 of 272 report an effect size · 399 claims rest on one study
+> **Evidence** · 413 claims (284 show a difference, 80 mixed, 49 no difference) · 274 studies (105 associational, 79 causal, 33 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 65 of 274 report an effect size · 401 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -469,6 +469,8 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Students in grades 5-9 reported generally positive experiences with Brain Agents, citing improvements in self-awareness, focus, and emotional regulation](../claims/brain-agents-positive-student-experience.md) [+M] — measured as an outcome of the instruction studied
 - [Baseline state anxiety significantly predicts postintervention state anxiety](../claims/baseline-state-anxiety-predicts-postintervention-anxiety.md) [+M] — learners who differ on it differ in outcomes
 - [Higher trait anxiety predicted lower postintervention state anxiety in the mixed-effects model](../claims/trait-anxiety-negative-predictor-state-anxiety-lmm.md) [+M] — learners who differ on it differ in outcomes
+- [MBIs for teachers show most promise for the intermediary effect of emotion regulation, with larger and more frequently significant effects than for other outcomes](../claims/mbis-strongest-promise-teacher-emotion-regulation.md) [+M] — measured as an outcome of the instruction studied
+- [MBIs show mixed effects on young children's emotion regulation, with significant pre/post gains but small between-group effects in some studies](../claims/mbi-mixed-effects-emotion-regulation-young-children.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

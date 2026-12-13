@@ -73,3 +73,4 @@ Meta-analysis of 20 experimental/quasi-experimental studies (28 datasets) of fli
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — a narrower finding that bears on this claim
 - [Academic self-efficacy positively predicts learning engagement in a blended flipped research-methods course](academic-self-efficacy-positively-predicts-learning-engagement-blended-flipped.md) — related
 - [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related
+- [Findings on team-based learning versus alternatives are mixed in a minority of studies: no score difference for flipped modules in emergency medicine residents and better individual than group quiz performance](tbl-mixed-contradictory-findings.md) — a narrower finding that bears on this claim

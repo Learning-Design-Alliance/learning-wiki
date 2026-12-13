@@ -84,3 +84,4 @@ Subgroup analysis by study design of the self-confidence meta-analysis. The revi
 - [VR simulation as a teaching strategy improved nursing students' satisfaction, self-confidence, and performance](vr-simulation-nursing-satisfaction-self-confidence-performance.md) — related
 - [Educational interventions including reflective learning, peer counselling and attribution training can improve nursing students' professional self-concept](self-concept-interventions-effective.md) — related
 - [Evidence on child independence is inconclusive: positive under fixed-effect but not random-effect assumptions](fdk-child-independence-inconclusive.md) — related
+- [Digital technology-enhanced simulation outperforms traditional teaching with a large overall effect across 59 randomized studies of physicians and nurses](tes-large-overall-effect-vs-traditional-teaching.md) — related

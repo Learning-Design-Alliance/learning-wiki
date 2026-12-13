@@ -52,3 +52,4 @@ Narrative review synthesis attributing this pattern to multiple studies (Flook e
 ## Related Claims
 - [Lower-baseline participants often benefit more from executive-function training (compensation effects), and individual differences moderate training gains](compensation-effects-ef-training.md) — a broader claim this one bears on
 - [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — a narrower finding that bears on this claim
+- [Children with lower baseline social-emotional functioning showed the largest gains from YMP](ymp-lower-baseline-children-benefit-most.md) — related

@@ -47,3 +47,4 @@ Separate meta-analysis of 40 effect sizes from 19 studies (N = 5,552) linking pr
 ## Related Claims
 - [Self-reported media use correlates only moderately with logged measurements (r = 0.38)](self-reported-media-use-moderately-correlates-with-logs.md) — related
 - [The self-report–log association is not significantly moderated by medium, self-report form, or use category](no-significant-moderators-of-self-report-log-correlation.md) — related
+- [Self-report measures of time spent with social media correlate only moderately with log-based measures, and log-based measures have their own validity threats](self-report-log-measure-moderate-correlation-smu.md) — related

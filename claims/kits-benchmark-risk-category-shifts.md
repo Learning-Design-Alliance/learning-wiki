@@ -51,3 +51,4 @@ Descriptive benchmark analysis comparing percentages at low risk at T1 and T2 us
 - [Among students who started the year most at risk for reading difficulties, none of the three implementation features (timing, frequency, tutor qualifications) was associated with end-of-year literacy progress](ontrack-no-implementation-feature-progress-association.md) — related
 - [The KITS intervention has a significant indirect effect on kindergarten teacher-rated literacy through its effect on pre-kindergarten literacy skills (β = .09).](kits-indirect-effect-kindergarten-literacy.md) — related
 - [Intervention students are more likely to move up one or more performance-level categories from pre-test to post-test than control students](ct-intervention-increases-category-mobility.md) — related
+- [Coded features of new curriculum materials show no significant association with student outcomes](curriculum-material-features-no-significant-association.md) — reports the opposite

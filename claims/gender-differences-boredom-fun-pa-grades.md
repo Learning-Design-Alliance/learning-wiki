@@ -49,3 +49,4 @@ Gender main effect in the descriptive analysis of the 1100-adolescent cross-sect
 - [Adolescents with low general parental support (APAF1) report more boredom, less fun, less physical activity, lower academic performance and higher alcohol consumption](low-general-parental-support-worse-outcomes-adolescents.md) — related
 - [Older adolescents (15–16) show more boredom, less fun, less physical activity, lower academic performance and higher alcohol consumption than younger adolescents (12–14)](age-differences-older-adolescents-worse-outcomes.md) — related
 - [Higher parental support from active parents (APAF2) is associated with more fun and less alcohol consumption, but not with boredom, physical activity or academic performance](active-parents-support-fun-alcohol.md) — related
+- [Reviewed interventions produced positive effects on fun with boredom reduction in 10/45 studies and on perceived usefulness in several others](fun-boredom-usefulness-effects.md) — related

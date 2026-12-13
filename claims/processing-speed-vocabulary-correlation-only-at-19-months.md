@@ -53,3 +53,4 @@ Correlational analysis relating each child's mean RT at 19, 25 and 31 months to 
 - [Vocabulary size at 19 months is a strong predictor of later syntactic growth between 19 and 30 months](vocabulary-size-predicts-syntactic-growth-19-30-months.md) — related
 - [Early ANS acuity does not predict later expressive vocabulary; only initial vocabulary size predicts vocabulary six months later](ans-acuity-not-predicting-vocabulary-growth.md) — related
 - [Lexical processing speed at 36 months is associated with concurrent receptive vocabulary, but more weakly than at younger ages](lexical-processing-speed-36-months-concurrent-vocabulary-weaker.md) — related
+- [Growth in duration of independent sitting from 3 to 5 months predicts receptive vocabulary at 10 and 14 months even controlling for concurrent general motor skills](sitting-growth-predicts-receptive-vocabulary.md) — related

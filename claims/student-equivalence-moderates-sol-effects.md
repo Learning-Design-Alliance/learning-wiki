@@ -68,3 +68,4 @@ Mixed-effects moderator analysis on student equivalence in the synchronous vs. a
 - [Interactive lessons yield larger synchronous-versus-asynchronous affective effects than lectures (Q = 10.756, p = .001)](instructional-method-moderates-sol-affective.md) — related
 - [Learner level and discipline moderate synchronous learning effects, with graduate/professional learners and the education discipline showing larger affective effect sizes](learner-level-discipline-moderate-sol.md) — related
 - [Synchronous online discussions produce higher behavioral, emotional, and cognitive engagement than asynchronous online discussions in online math courses](synchronous-discussion-increases-engagement.md) — related
+- [The three methodologically strongest studies (equivalent SES and IQ, student random assignment) all showed large effect sizes on at least one reading-related outcome](rigorous-design-studies-large-effects.md) — related

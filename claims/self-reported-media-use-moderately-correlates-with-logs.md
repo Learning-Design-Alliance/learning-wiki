@@ -50,3 +50,4 @@ Meta-analysis of 66 effect sizes from 44 studies (total N = 52,007) using robust
 - [Self-reported problematic media use shows an even smaller association with logged usage (r = 0.25)](problematic-use-scales-smaller-association-with-logs.md) — related
 - [Self-reports are rarely an accurate reflection of logged media use](self-reports-rarely-accurate-reflection-of-logged-use.md) — related
 - [Reporting accuracy is not significantly moderated by medium or use category](no-significant-moderators-of-reporting-accuracy.md) — related
+- [Self-report measures of time spent with social media correlate only moderately with log-based measures, and log-based measures have their own validity threats](self-report-log-measure-moderate-correlation-smu.md) — possibly the same claim (merge candidate)

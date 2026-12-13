@@ -56,3 +56,4 @@ Behavioral results from an fMRI task comparing older children (10–13), adolesc
 - [High-intensity digital users show lower EF and reappraisal than moderate and low users, suggesting a threshold rather than linear dose-response pattern](digital-use-threshold-pattern-ef-er.md) — related
 - Instructed reappraisal success improves with age across ages 10-23, following linear and quadratic trends — possibly the same claim (merge candidate)
 - [Age-related differences in emotions and attitudes found at baseline were not detected after GE activities](ge-leveling-age-differences.md) — related
+- [Participant age shows a quadratic relationship with treatment effect size, with optimal social communication outcomes at mean age 3.81 years](age-quadratic-optimal-3-81-years-social-communication.md) — related

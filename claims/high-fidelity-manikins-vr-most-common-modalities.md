@@ -62,3 +62,4 @@ The review's synthesis of Table 3 modality data across the 30 included studies. 
 - [Rarely labeled virtual patient classes: Human Standardized Patients (4%), Case Presentations (3%), and High Fidelity Manikins (1%)](rare-vp-classes-human-standardized-patients-case-presentations-manikins.md) — related
 - [Live presentation is the most common delivery method for CBL, followed by computer or web-based and mixed modalities](cbl-delivery-methods-frequencies.md) — related
 - [Students suggested a hybrid online-offline teaching format and higher-fidelity simulators to improve the course](student-suggestions-hybrid-teaching-fidelity.md) — related
+- [High-fidelity mannequin or physical-environment simulation showed larger effects than VR sensory-environment simulation, with VP case-based T-ES showing the largest EMM of any modality](mannequin-physical-simulation-larger-effect-than-vr.md) — related

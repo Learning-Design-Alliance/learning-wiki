@@ -51,3 +51,4 @@ One-way ANCOVA controlling for pre-test mastery scores in the randomized trial f
 - [MPOWER did not significantly change composite purpose, purpose meaningfulness, or purpose engagement](mpower-no-effect-composite-purpose-subscales.md) — related
 - [Concept mapping training did not significantly increase mastery goal orientation in 5th grade students](concept-mapping-did-not-increase-mastery-goals.md) — related
 - [The interaction of academic self-efficacy and condition did not increase mastery goal orientation](self-efficacy-condition-interaction-no-mastery-effect.md) — related
+- [Achievement Goal Theory-based interventions increased mastery/task-oriented climate in 6/45 studies and decreased ego orientation in 6/45, with one showing the reverse pattern](agt-task-climate-increase-ego-decrease.md) — related

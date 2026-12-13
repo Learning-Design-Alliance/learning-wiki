@@ -48,3 +48,4 @@ Reliability analysis of the bespoke OCHRA tool applied through blinded, retrospe
 ## Related Claims
 - [Blinded gesture-level annotation of real robotic suturing video achieves strong to very strong inter-rater reliability for OSATS, M-GEARS and OCHRA](ochra-osats-mgears-reliability-real-robotic-video.md) — related
 - [Structured grading rubrics such as OSATS and GEARS are validated to reliably distinguish levels of surgical expertise and remain the standard approach to surgical skill assessment](structured-rubrics-standard-surgical-skill-assessment.md) — a broader claim this one bears on
+- [OCHRA shows inter-rater consistency of 85% and a strong proficiency–error frequency correlation (r = 0.79) in a 200-operation case series](ochra-reliability-inter-rater-85-percent.md) — related

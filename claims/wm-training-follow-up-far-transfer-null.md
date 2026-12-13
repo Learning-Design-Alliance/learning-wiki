@@ -48,3 +48,4 @@ Meta-analysis of delayed posttest outcomes (Table 2). The arithmetic effect for 
 - [Working memory training produces no reliable immediate far-transfer gains versus treated controls on nonverbal ability, verbal ability, word decoding, or arithmetic](wm-training-no-far-transfer-treated-controls.md) — related
 - [The small immediate effect on reading comprehension versus treated controls (g = 0.15) appears artefactual, driven by control-group declines](wm-training-reading-comprehension-artefactual.md) — related
 - [Gains on working memory measures do not mediate far-transfer gains across studies](wm-gains-do-not-mediate-far-transfer.md) — related
+- [Far-transfer benefits of WM training do not persist at follow-up](wm-training-far-transfer-follow-up-null.md) — possibly the same claim (merge candidate)

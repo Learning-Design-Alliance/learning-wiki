@@ -49,3 +49,4 @@ Cross-over trial with senior Year 6 Medicine students (n = 12) in a Pathology se
 - [Students' perceived understanding of microscopic morphology rose from before to after annotation activities in one uncontrolled pre-post study, in both junior and senior cohorts](annotation-activities-improve-perceived-understanding.md) — related
 - [Senior students rated learning effectiveness through collaboration significantly higher than junior students](senior-students-rate-collaboration-effectiveness-higher.md) — related
 - [Students' open-ended feedback most frequently praised the ability to annotate, the user-friendly interface, improved understanding, collaboration and engagement](positive-perceptions-annotation-activities.md) — related
+- [Collaborative-phase quiz scores were 70% greater than individual-phase scores in an included medical-student study](collaborative-phase-quiz-scores-greater.md) — related

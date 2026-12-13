@@ -49,6 +49,7 @@ The paper recommends that teachers actively use AI tools that prioritize explain
 - [Developers should prioritize user understanding and bias mitigation, while policymakers should mandate explainability, accountability, and educator AI training](developer-policymaker-recommendations-hcxai.md)
 - [Center co-design with teachers and students throughout AI tool R&D, using human-in-the-loop workflows as a primary risk mitigation](co-design-human-in-the-loop-ai-edtech-strategy.md)
 - [Design AI-assisted activities that require students to explain reasoning and evaluate AI outputs against disciplinary criteria](ai-assisted-activities-requiring-explanation-and-evaluation.md)
+- [Involve teachers beyond algorithm training in decision-making on how AI systems for teaching are developed](involve-teachers-in-ai-development-decisions.md)
 
 ## Examples
 -

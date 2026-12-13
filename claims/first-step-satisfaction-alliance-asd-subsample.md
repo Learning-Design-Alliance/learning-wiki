@@ -49,3 +49,4 @@ Post-intervention Satisfaction survey (alphas .91 and .94) and Alliance survey (
 - [Teachers, parents, and coaches report high satisfaction and strong coach-teacher alliance with First Step Next](fsn-high-satisfaction-alliance.md) — possibly the same claim (merge candidate)
 - [Preschool First Step was implemented with high fidelity and was feasible and socially acceptable for children at risk for ASD and their teachers and parents](first-step-fidelity-feasibility-asd-risk.md) — related
 - [Teachers rated the CSC coaching as highly satisfactory (TCES total M = 89.92)](high-teacher-satisfaction-csc-coaching.md) — related
+- [Teachers generally found MBIs feasible, acceptable, and desirable, but parent-teacher rating discrepancies and low parent participation limit generalization evidence](mbi-social-validity-parent-discrepancy.md) — related

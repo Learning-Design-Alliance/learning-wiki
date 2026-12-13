@@ -71,3 +71,4 @@ This is the strongest-evidence study in this ingest batch: a randomized comparis
 - [Constructing and materiality posed the main computational making challenges: frayed conductive thread caused short circuits, and two pairs' projects failed without substantial assistance](materiality-and-construction-challenges.md) — related
 - [The workshop significantly improved matching polarity and reduced missing-connection errors, while other circuit features improved non-significantly](polarity-and-missing-connections-significant-gains.md) — related
 - [pClone and rClone activity kits significantly and with large effect improved students' knowledge of transcription- and translation-related material in pre-/post-test assessments](pclone-rclone-learning-gains.md) — related
+- [Coded features of new curriculum materials show no significant association with student outcomes](curriculum-material-features-no-significant-association.md) — reports the opposite

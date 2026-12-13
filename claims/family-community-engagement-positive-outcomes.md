@@ -59,3 +59,4 @@ The report's synthesis finding for Pillar 3, based on 29 studies including 13 re
 - [Family engagement in schools is closely linked to improved student academic achievement, social skills, and fewer behavior issues](family-engagement-linked-student-outcomes.md) — related
 - [Implementing dialogic leadership is associated with improved academic outcomes, reduced absenteeism and increased learning progress](dialogic-leadership-improves-academic-outcomes.md) — related
 - [Non-academic student supports, including social-emotional learning strategies and parent and family outreach, are positively associated with early literacy intervention effects on alphabetics outcomes](non-academic-supports-positively-associated-alphabetics.md) — related
+- [Social presence is associated with positive communication outcomes including trust, enjoyment, persuasion, and attraction](social-presence-positive-outcomes-association.md) — related

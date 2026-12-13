@@ -97,3 +97,4 @@ Simple main effects follow-up from the same ANCOVA study, reported in the Result
 - [Collaborating the Jigsaw cooperative model with problem-based learning is followed by significantly higher critical-thinking test scores in VHS accounting students](jigsaw-pbl-collaboration-critical-thinking-gain.md) — related
 - [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
 - [PBL with professional cloud tools produced significantly higher post-test programming scores than traditional instruction](cl-pbl-cloud-posttest-significant.md) — related
+- [PBL intervention has a moderate overall positive effect on critical thinking in higher education (SMD = 0.640, p < 0.001)](pbl-overall-positive-effect-critical-thinking.md) — related

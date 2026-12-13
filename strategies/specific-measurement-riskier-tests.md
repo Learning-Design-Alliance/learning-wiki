@@ -40,6 +40,7 @@ The article recommends that future assessments use more cognitively complex and 
 ## Related Strategies
 
 - [Use snapshot mastery patterns to identify plausible next learning targets when longitudinal logs are unavailable](snapshot-next-skill-targets-strategy.md)
+- [Prioritize fine motor skill measurement and specific-skill onset measures in future motor-language research](prioritize-fine-motor-and-specific-skill-onset-measures.md)
 
 ## Examples
 -

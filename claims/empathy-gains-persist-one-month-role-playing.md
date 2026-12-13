@@ -73,3 +73,4 @@ Bonferroni-corrected paired comparison within the experimental group across time
 - [The program showed a delayed effect on perspective-taking at 6 months, with controls deteriorating while intervention students maintained empathy levels](doremifa-delayed-perspective-taking-effect.md) — related
 - [Improved school engagement was sustained at 3-month follow-up, with no significant post-test to follow-up difference in the intervention group](engagement-gains-sustained-follow-up.md) — a narrower finding that bears on this claim
 - [Intervention students scored 2.4 points higher than controls on overall professional competency at post-test, with the improvement sustained at follow-up](phr-posttest-overall-pc-2-4-point-advantage.md) — related
+- [Empathy gains after training can decline over time, and most studies lack follow-up](empathy-decline-over-time-weak-follow-up.md) — related

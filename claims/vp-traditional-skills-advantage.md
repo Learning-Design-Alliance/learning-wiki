@@ -106,3 +106,5 @@ Random-effects meta-analysis of randomized trials comparing virtual patients wit
 - [Virtual simulation improves applied knowledge (clinical reasoning know-how) compared with control groups](virtual-simulation-improves-applied-knowledge-clinical-reasoning.md) — related
 - [VR medical education significantly improves skills of current and prospective health personnel (g = 0.72)](vr-education-improves-health-personnel-skills.md) — related
 - [Participants rated CBT Trainer moderately favorably against traditional peer role-play (mean 5.90/10)](cbt-trainer-moderate-favorability-vs-role-play.md) — related
+- [High-fidelity mannequin or physical-environment simulation showed larger effects than VR sensory-environment simulation, with VP case-based T-ES showing the largest EMM of any modality](mannequin-physical-simulation-larger-effect-than-vr.md) — related
+- [Digital technology-enhanced simulation outperforms traditional teaching with a large overall effect across 59 randomized studies of physicians and nurses](tes-large-overall-effect-vs-traditional-teaching.md) — related

@@ -49,3 +49,4 @@ Null result from the same moderated-mediation regression analysis (Table 5) on N
 - [Parent-child relationship does not significantly moderate the indirect effect of video game playing on achievement via learning attitude](no-moderation-learning-attitude-indirect-path.md) — related
 - [Gender does not significantly moderate the effect of AI-supported PBL on computational thinking or academic achievement](gender-does-not-moderate-ai-pbl-effects.md) — related
 - [Self-efficacy does not significantly moderate the relationship between AI anxiety and career decisions](self-efficacy-moderation-insignificant-ai-anxiety.md) — related
+- [Measurement of student outcomes and publication type do not significantly moderate gamification effects](gamification-outcome-measure-publication-type-null-moderators.md) — related

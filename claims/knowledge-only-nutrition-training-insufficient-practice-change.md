@@ -51,3 +51,4 @@ Synthesis of included studies reporting that "significant gains in knowledge did
 - [Digital education on clinical practice guidelines produces little or no change in healthcare professionals' behaviour, except email-delivered spaced education](digital-education-guidelines-behaviour-null-except-spaced.md) — related
 - [Providing healthcare professionals with local, practically relevant tools and messages facilitated uptake of nutrition messages and changed practice behaviour](local-practical-tools-nutrition-messages.md) — a narrower finding that bears on this claim
 - [Interventions improving healthcare professionals' own personal health habits led to healthier lifestyles and greater counselling confidence](personal-health-habits-nutrition-counselling.md) — related
+- [Improvements in health care professionals' knowledge and skills do not translate into improved patient outcomes or clear economic benefit](knowledge-gains-no-patient-outcome-benefit.md) — related

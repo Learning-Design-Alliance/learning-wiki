@@ -70,3 +70,4 @@ Tukey HSD post-hoc analysis of IPQ Presence scores by phenotype in the same coho
 - [Prior VR experience had no statistically significant impact on survey scores except a sense of virtual presence (IPQ, p < 0.05)](prior-vr-experience-null-except-presence.md) — related
 - [MRT and VVIQ scores are uncorrelated (r = 0.01), and neither significantly affected survey scores except VVIQ on extraneous cognitive load (p < 0.05)](mrt-vviq-uncorrelated-null-main-effects.md) — related
 - [Perceived quality of the VR experience correlates positively with motivation (Attention, Relevance, Confidence, Satisfaction) and sense of virtual presence (p < 0.05)](vr-experience-quality-positive-motivation-correlations.md) — related
+- [Beyond immersive qualities, individual communication strategies and contextual differences significantly affect social presence](context-and-individual-factors-affect-social-presence.md) — a broader claim this one bears on

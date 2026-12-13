@@ -56,6 +56,7 @@ The authors recommend that training for beginners be dominated by theoretical le
 - [Prioritize layered models for budget-limited institutions and reserve VR simulators for advanced individualized training](budget-tiered-simulation-tool-selection.md)
 - [Use an integrated laparoscopic surgical training program combining different training modalities](integrated-laparoscopic-training-program-strategy.md)
 - [Use dynamic perfused-cadaver simulation to overcome insufficient annual caseload in subspecialized surgical training](dynamic-cadaver-simulation-for-low-caseload-subspecialties.md)
+- [Use a progressive curriculum from low-fidelity to high-fidelity simulation, reserving high-fidelity simulation for refining performance](progressive-low-to-high-fidelity-simulation-curriculum.md)
 
 ## Examples
 -

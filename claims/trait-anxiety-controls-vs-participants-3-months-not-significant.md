@@ -54,3 +54,4 @@ Between-group Mann-Whitney comparison at 3 months in the pilot case-control stud
 - [CPR self-efficacy significantly improved 3 months after simulation-based training among professional caregivers](cpr-self-efficacy-improved-3-months-after-simulation-training.md) — related
 - [State anxiety significantly improved 3 months after simulation-based training, though trained participants had higher baseline state anxiety than controls](state-anxiety-improved-3-months-after-simulation-training.md) — related
 - [Mean anxiety decreased slightly before state exams without a statistically significant change in overall anxiety level between time points](anxiety-unchanged-before-state-exams.md) — related
+- [Effects of generalized resiliency training on quality of life, self-efficacy, depression, stress, and anxiety were favorable but not statistically significant at 3 months](generalized-training-null-secondary-outcomes.md) — related

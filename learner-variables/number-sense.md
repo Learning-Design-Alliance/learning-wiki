@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 166 claims (115 show a difference, 28 mixed, 23 no difference) · 75 studies (35 causal, 30 associational, 4 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 31 of 75 report an effect size · 160 claims rest on one study
+> **Evidence** · 172 claims (116 show a difference, 33 mixed, 23 no difference) · 76 studies (35 causal, 30 associational, 4 review, 2 qualitative, 2 design, 2 theoretical, 1 quant-synthesis), `q1`–`q4` · 32 of 76 report an effect size · 166 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -216,6 +216,12 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Magnitude comparison gains did not differ significantly between app-trained groups and the control group](../claims/magnitude-comparison-gains-null.md) [-M] — measured as an outcome of the instruction studied
 - [In covariate-controlled mixed-effect regression of early numeracy scale gains, group membership was a significant predictor, while DAS outcomes were not](../claims/group-predicts-early-numeracy-gains-controlled-models.md) [+W] — measured as an outcome of the instruction studied
 - [Uncontrolled comparisons showed significantly greater pre-to-post gains for intervention children on DAS early number, DAS verbal comprehension and preschool early numeracy](../claims/uncontrolled-child-outcome-gains-favor-intervention.md) [+W] — measured as an outcome of the instruction studied
+- [Estimation patterns relate to mathematical competence, with evidence pointing to both linear-logarithmic representation and proportional reasoning accounts](../claims/estimation-patterns-relate-to-math-competence.md) [~W] — learners who differ on it differ in outcomes
+- [Number line estimation correlates more strongly with mathematical competence than magnitude comparison, but only for six- to nine-year-olds when age is held constant](../claims/number-line-beats-magnitude-comparison-age-specific.md) [~M] — learners who differ on it differ in outcomes
+- [Number line estimation correlates substantially with broader mathematical competence (r = .443 averaged over 263 effect sizes)](../claims/number-line-estimation-correlates-with-math-competence-r443.md) [+M] — learners who differ on it differ in outcomes
+- [The correlation is higher for fraction estimation than for whole-number estimation](../claims/fraction-estimation-correlates-more-strongly-than-whole-number.md) [~M] — learners who differ on it differ in outcomes
+- [The correlation is significantly positive for bounded number lines but not for unbounded number lines](../claims/bounded-lines-correlate-unbounded-do-not.md) [~M] — learners who differ on it differ in outcomes
+- [The estimation-competence correlation increases with age, mainly because fractions are used more often in older children](../claims/number-line-competence-correlation-increases-with-age.md) [~M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

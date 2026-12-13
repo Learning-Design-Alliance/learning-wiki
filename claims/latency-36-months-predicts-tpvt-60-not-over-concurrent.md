@@ -69,3 +69,4 @@ Regression adding TPVT at 36 months to the model: overall latency 'no longer is 
 - [Lexical processing latency at 36 months predicts school readiness (BSRA) at 60 months for overall and noun-trial latency, but not verb-trial latency](latency-36-months-predicts-bsra-60-months.md) — related
 - [Lexical processing speed at 36 months is associated with concurrent receptive vocabulary, but more weakly than at younger ages](lexical-processing-speed-36-months-concurrent-vocabulary-weaker.md) — related
 - [Verb trials with dynamic scenes yield longer latencies than noun trials with static images, and noun and verb latencies are moderately correlated](verb-latency-longer-noun-latency-moderately-correlated.md) — related
+- [Growth in duration of independent sitting from 3 to 5 months predicts receptive vocabulary at 10 and 14 months even controlling for concurrent general motor skills](sitting-growth-predicts-receptive-vocabulary.md) — related

@@ -85,3 +85,4 @@ Subgroup analysis by intervention duration (Table 4): 1–4 weeks (4 effect quan
 - [Behavioral/advance organizers show an effect size of ES = 0.41 that increases with prolonged use](advance-organizers-effect-increases-with-use.md) — related
 - [Course durations within one week yield significantly greater informal PjBL effects than longer durations](within-a-week-duration-greater-pjbl-effect.md) — related
 - [Brief gamified interventions produce larger behavioral-change effects than weeks-long or multi-year interventions](brief-gamification-interventions-more-effective-than-years.md) — reports the opposite
+- [T-ES training spread over more than one day produced larger effects than single-day training, suggesting a possible dose-response relationship](multi-day-tes-larger-effect-than-single-day.md) — a narrower finding that bears on this claim

@@ -51,6 +51,7 @@ The authors recommend moving beyond correlational longitudinal surveys to design
 - [Use longitudinal designs combining experimental manipulation with alternating measurement of motivation and achievement to establish causal reciprocity](designs-for-causal-reciprocal-inference.md)
 - [Future research should replicate the model in diverse educational domains and use experimental and intervention methods](tcm-future-research-replication-and-experimental-designs.md)
 - [Use cognitive-task indicators and experimental mindfulness-training trials instead of GPA-based performance measures](cognitive-tasks-and-experimental-mindfulness-trials-strategy.md)
+- [Future music-training literacy studies should control IQ, SES, control-intervention content, training type and duration, and use random assignment](music-literacy-study-design-recommendations.md)
 
 ## Examples
 -

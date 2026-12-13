@@ -49,3 +49,4 @@ The review reports population-level survey evidence (HBSC 2021/2022) as descript
 - [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — related
 - [The review reports the prevalence of social network addiction in the student population as 59.4%, regardless of age, gender, or education](social-network-addiction-prevalence-students-59-4-percent.md) — related
+- [Time spent with social media explains only 6% of problematic SMU, which is characterized by preoccupation, inability to stop, and neglect of life areas](time-spent-explains-6-percent-problematic-smu.md) — related

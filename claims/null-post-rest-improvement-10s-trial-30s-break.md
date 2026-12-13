@@ -48,3 +48,4 @@ Four paired-samples t-tests compared RTs of the last two training trials with po
 - [Both inter-trial break time and on-task trial time significantly affect post-rest RT improvement after a 300 s rest](break-and-trial-time-affect-post-rest-improvement.md) — related
 - [The smaller the ratio of break time to on-task trial time during training, the larger the post-rest RT improvement](smaller-break-to-trial-ratio-larger-post-rest-improvement.md) — a broader claim this one bears on
 - [Reactive inhibition builds within trials during motor sequence practice, appearing as slower responses later in each trial](reactive-inhibition-builds-within-motor-trials.md) — related
+- [Micro-breaks improve performance after clerical and creative tasks but not cognitively demanding tasks](antecedent-task-moderates-performance.md) — related

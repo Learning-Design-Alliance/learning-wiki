@@ -81,3 +81,5 @@ The review reports girls aged 10 and 13 randomly assigned to yoga or physical tr
 - [Yoga and regular PE classes both improved body image and mood with no significant difference between groups (review reports Halliwell et al., 2018)](yoga-versus-pe-body-image-null-difference.md) — related
 - [Training benefits in character reading and rapid naming were greater for children younger than 10 years old than for older children](age-under-10-moderates-phonological-training-benefits.md) — related
 - [Age moderated intervention effects: younger children (7–9 years) gained more cognitive flexibility while older children (10–12 years) gained more working memory](age-moderation-ef-pa-effects.md) — related
+- [Most reviewed yoga and mindfulness interventions improved at least one social-emotional outcome in preschool-aged children](ymp-improve-at-least-one-sel-outcome-preschool.md) — related
+- [Children with lower baseline social-emotional functioning showed the largest gains from YMP](ymp-lower-baseline-children-benefit-most.md) — related

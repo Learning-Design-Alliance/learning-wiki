@@ -49,3 +49,6 @@ Global three-level meta-analysis pooling the four self-regulated learning outcom
 - [SA versus control on general regulatory strategies yielded a medium overall effect of g = 0.22 that was marginal (p = .061, CI spanning zero)](sa-general-regulatory-strategies-g-0-22-marginal.md) — related
 - [Qualitative self-assessment (e.g. reflective comments) produced a significantly larger effect on general regulatory strategies (g = .74) than no qualitative assessment (g = −0.009)](qualitative-sa-larger-effect-general-regulatory.md) — related
 - [Combined SA+PA (mixed) interventions showed no statistically significant effect on affective outcomes (g = 0.130, p = .534), based on only two studies](sa-pa-mixed-no-significant-affective-effect.md) — related
+- [Combined SA+PA (mixed) interventions significantly improve academic performance (g = 0.448) but less than either intervention alone](mixed-sa-pa-intervention-effect.md) — related
+- [Self-assessment interventions significantly improve academic performance compared with control conditions (g = 0.584)](sa-intervention-improves-academic-performance.md) — related
+- [No statistically significant difference between the effects of SA and PA interventions when compared within the same studies](sa-vs-pa-no-significant-difference.md) — related

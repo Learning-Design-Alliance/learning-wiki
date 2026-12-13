@@ -61,3 +61,4 @@ Pilot non-randomised waitlist-controlled study of 32 self-selected German school
 - CALM improved positive affect and distress tolerance — related
 - [The MBSR intervention prevented a significant drop in mindfulness, which declined significantly in controls](mbsr-maintained-mindfulness-six-months.md) — related
 - [Training effects differed across domains: the control group caught up with the intervention group on structure and checking-understanding items, while change in dealing with emotions was small or non-significant](domain-heterogeneous-training-effects-coaching-oncology.md) — related
+- [Qualitative teacher reports corroborate quantitative findings, describing increased emotional awareness, reduced reactivity, and use of mindfulness practices in daily life](qualitative-teacher-reports-emotion-regulation.md) — related

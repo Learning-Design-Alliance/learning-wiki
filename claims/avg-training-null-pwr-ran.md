@@ -77,3 +77,4 @@ Alternative repeated-measures linear mixed effects analysis with time, group and
 - [Interventions explicitly described as multisensory do not differ in effectiveness from interventions not characterized as multisensory for students with or at risk for dyslexia](multisensory-instruction-no-differential-effect.md) — related
 - [Working memory did not change from before to after the phonological training programs, with no session-by-group interaction](working-memory-unchanged-phonological-training.md) — related
 - [Action video game training improves rapid automatic naming speed in dyslexic children relative to a treatment-as-usual comparison group](avg-training-improves-rapid-naming-dyslexia.md) — related
+- [Dyslexic readers show significant deficits in rapid automatized naming and in short-term/working memory](ran-and-wm-deficits-meta-analytic.md) — related

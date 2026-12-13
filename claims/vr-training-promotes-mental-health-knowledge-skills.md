@@ -57,3 +57,4 @@ Systematic review narrative synthesis of eight studies (four RCTs, four non-rand
 - [VP training does not enhance knowledge about mental disorders](vp-training-no-knowledge-gains.md) — related
 - [Game ratings do not differ significantly between health care professionals and students and the general public, though playtime is shorter among health care respondents](no-rating-differences-hcp-versus-general-public.md) — related
 - [Psychophysiological improvement during VR training correlates almost perfectly with mental health improvement](correlation-psychophysiological-mental-health-vr.md) — related
+- [Improvements in health care professionals' knowledge and skills do not translate into improved patient outcomes or clear economic benefit](knowledge-gains-no-patient-outcome-benefit.md) — related

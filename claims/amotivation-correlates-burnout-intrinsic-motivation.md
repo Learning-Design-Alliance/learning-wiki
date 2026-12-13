@@ -51,3 +51,4 @@ Pearson correlation analysis (Table 3) among motivation, burnout, and performanc
 - [Intrinsic and extrinsic motivation each positively predict academic success, while amotivation shows no significant direct effect](motivation-predicts-academic-success-nursing-gpa.md) — related
 - [Academic burnout lowers intrinsic and extrinsic motivation and raises amotivation, but has no significant direct effect on academic success](academic-burnout-motivation-paths-nursing.md) — related
 - [ER difficulties are positively associated with each burnout dimension: cynicism, emotional exhaustion, and lack of efficacy](er-difficulties-burnout-dimensions.md) — related
+- [Teacher burnout shows small-to-medium associations with lower quality student motivation, with cynicism linked to lower autonomous motivation](teacher-burnout-lower-quality-motivation-review.md) — related

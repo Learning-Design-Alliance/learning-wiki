@@ -46,6 +46,7 @@ The authors' forward-looking recommendations from this trial: "Future studies sh
 
 - [Future studies of physical activity and adolescent cognition should measure activity objectively and routinely analyze sex as a moderator](future-pa-cognition-studies-objective-measurement-sex-moderation.md)
 - [Nursing educators implementing STEM-concept education should use concept mapping, case-based multidisciplinary sessions, dynamic group sessions and reflective writing, and examine effects over a longer period](nursing-stem-educators-concept-mapping-strategy.md)
+- [Design future school PA interventions with durations of three months to one year, web-based reinforcement, active breaks, and focus on female adolescents](future-school-pa-intervention-recommendations.md)
 
 ## Examples
 -

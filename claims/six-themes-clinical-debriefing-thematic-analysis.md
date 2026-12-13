@@ -55,3 +55,4 @@ Qualitative thematic analysis conducted over three months by two independent rev
 - [Thematic analysis of open-ended responses identifies communication, leadership and teamwork as the most valued learning outcomes, especially in IP courses](simulation-debrief-themes-communication-leadership-teamwork.md) — related
 - [Students in project-based lab teams most often described functional team dynamics, though self-formed friend teams were not always functional](project-team-dynamics-functional.md) — related
 - [Students' open-ended feedback centered on teamwork, freedom and autonomy, the link between theory and reality, time constraints, low-cost tools, and the pleasure of being in the forest](student-feedback-themes-forest-physics.md) — related
+- [Peer feedback's effect on team dynamics is split, with four studies reporting positive and two negative outcomes](peer-feedback-team-dynamics-split-outcomes.md) — related

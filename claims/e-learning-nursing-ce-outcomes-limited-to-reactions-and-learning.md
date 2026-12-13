@@ -59,3 +59,4 @@ Systematic review of systematic reviews (SRSRs) of e-learning in nursing continu
 - [A 2016 systematic search identified 84 articles on audio podcasts in medical education, stratified by Kirkpatrick's hierarchy as 24 reaction, 11 learning, 1 behavior, and 0 patient-outcome studies](84-articles-podcasts-kirkpatrick-stratification.md) — related
 - [E-learning for POCUS research lacks Kirkpatrick level 3 and level 4 outcomes](pocus-e-learning-kirkpatrick-level-3-4-gap.md) — related
 - [Evidence for VS effectiveness in undergraduate medical education concentrates at Kirkpatrick Level 2b (knowledge/skills), with no studies reaching practice-change or patient-outcome levels](vs-review-kirkpatrick-level-2b-dominance.md) — related
+- [No included study reached translational outcomes beyond the clinical-context level: no evidence of effects on patient or systemic outcomes](no-patient-outcome-evidence-video-surgical-education.md) — related

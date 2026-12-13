@@ -64,3 +64,4 @@ Meta-regression of chronic exercise studies on working memory, showing type and 
 - [Age moderates exercise effects in opposite directions: adolescents benefit more for inhibitory control, younger children more for working memory](age-moderates-exercise-effects-opposite-directions.md) — related
 - [Open-skill exercises yield larger executive function benefits than closed-skill exercises for inhibitory control and working memory](open-skill-exercise-larger-ef-benefits.md) — possibly the same claim (merge candidate)
 - [Aerobic exercise improves executive functioning, most notably inhibitory control, in typically developing children, though evidence is tentative and one week-long study found no main effect](aerobic-exercise-improves-executive-function-children.md) — related
+- [In chronic interventions, a higher percentage of boys is associated with greater improvements in attention and working memory](chronic-boys-percentage-moderator.md) — related

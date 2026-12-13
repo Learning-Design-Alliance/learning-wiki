@@ -52,3 +52,4 @@ Three-level meta-analysis of combined SA+PA interventions versus control on affe
 - [For self-regulated learning strategy outcomes, PA and mixed SA+PA interventions showed higher effectiveness (large effect size) than SA interventions (medium effect)](pa-and-sa-pa-larger-srl-effects-than-sa.md) — related
 - [Self-assessment and peer-assessment interventions have positive effects on self-regulated learning strategies and affective outcomes (Hedges' g = 0.205 to 0.683)](sa-pa-positive-effects-srl-strategies-affective-outcomes.md) — related
 - [SA versus control on general regulatory strategies yielded a medium overall effect of g = 0.22 that was marginal (p = .061, CI spanning zero)](sa-general-regulatory-strategies-g-0-22-marginal.md) — related
+- [Combined SA+PA (mixed) interventions significantly improve academic performance (g = 0.448) but less than either intervention alone](mixed-sa-pa-intervention-effect.md) — related

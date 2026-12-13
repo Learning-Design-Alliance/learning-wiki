@@ -58,3 +58,4 @@ Exploratory RVE meta-regression across studies comparing intensity categories; t
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
 - [The intended intensity of PAL depends on the desired learning outcome, setting, and teacher capability](pal-intensity-learning-outcome-dependence.md) — related
 - [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](active-break-moderators-intensity-deliverer.md) — related
+- [Longer micro-breaks predict larger performance boosts (meta-regression b = .07)](break-duration-moderates-performance.md) — related

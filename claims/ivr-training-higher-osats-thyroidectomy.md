@@ -56,3 +56,4 @@ Blinded randomized controlled trial of 17 randomized residents (8 IVR, 8 control
 - [Senior orthopedic residents trained with immersive virtual reality achieved higher OSATS scores on a cadaveric reverse shoulder arthroplasty than video-trained controls](ivr-training-higher-osats-scores-rsa-residents.md) — related
 - [No between-group difference in thyroid examination performance after video access, with both groups performing at a uniformly high standard](no-video-effect-thyroid-examination.md) — related
 - [HMD VR training yielded higher OSATS scores and lower error rates than instructional video preparation for reverse shoulder arthroplasty in senior residents (review reports, citing Lohre et al.)](vr-rsa-osats-superiority-lohre-rct.md) — related
+- [Immersive virtual reality and simulation-based education outperformed standard video in the studies that compared them](vr-outperforms-standard-video-surgical-skills.md) — related

@@ -55,3 +55,5 @@ Random-effects meta-analysis of 6 studies (n=345) comparing blended learning (mL
 - [Blended online digital education showed no statistically significant difference from traditional learning in postintervention knowledge (pooled SMD=0.18)](blended-online-de-knowledge-null-smd-018.md) — possibly the same claim (merge candidate)
 - [Patients' satisfaction was slightly higher after traditional small-group discussions than after blended online digital education in one included trial (SMD=–0.43)](patient-satisfaction-favored-traditional-fleetwood.md) — related
 - [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — related
+- [Blended education produces large improvements in knowledge and communication skills versus traditional education, but not in patient outcomes](blended-education-large-knowledge-skill-gains.md) — reports the opposite
+- [Blended learning outcomes are significantly higher than traditional learning outcomes with a medium pooled effect size (d = 0.522)](blended-outcomes-higher-than-traditional-meta.md) — reports the opposite

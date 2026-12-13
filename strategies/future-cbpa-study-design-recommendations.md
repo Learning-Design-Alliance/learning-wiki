@@ -54,6 +54,7 @@ The review's forward-looking design recommendation is that "Future studies shoul
 - [Design future PA-performance research with adequate control groups and sample size, valid and reliable measurement instruments, compliance measurement, and appropriate data analysis](pa-research-recommendations-design.md)
 - [Future studies of physical activity and adolescent cognition should measure activity objectively and routinely analyze sex as a moderator](future-pa-cognition-studies-objective-measurement-sex-moderation.md)
 - [Plan training periods precisely, support children during training, and add a reward system](plan-support-reward-training-interventions.md)
+- [Design future school PA interventions with durations of three months to one year, web-based reinforcement, active breaks, and focus on female adolescents](future-school-pa-intervention-recommendations.md)
 
 ## Examples
 -

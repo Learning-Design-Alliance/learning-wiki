@@ -48,6 +48,7 @@ The report recommends leveraging the deeper and more collaborative partnerships 
 - [Strengthen administrator induction by integrating it into a continuum of supports, mandating coach training and consistent coaching intervals, building program–district partnerships, and using CalAPA results to inform coaching](strengthen-induction-continuum-coaching-partnerships.md)
 - [Develop high-quality principal preparation through district-university partnerships with internships and mentorship](high-quality-principal-preparation-partnerships.md)
 - [Strengthen teacher pipelines and remove biased promotion barriers to build the principal pipeline](strengthen-teacher-pipelines-principal-pipeline.md)
+- [Focus principal preparation, pipeline, and in-service programs on high-leverage practice areas](principal-prep-high-leverage-practice-areas.md)
 
 ## Examples
 -

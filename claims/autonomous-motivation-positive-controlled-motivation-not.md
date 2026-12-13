@@ -74,3 +74,4 @@ Review synthesis of seven studies evaluating motivational variables among medica
 - [Learning motivation significantly and positively predicts the affection component of learning attitude](motivation-predicts-affection-component.md) — related
 - [Learning motivation significantly and positively predicts behavioral tendency, the attitude component it most strongly predicts in this study](motivation-predicts-behavioral-tendency.md) — related
 - [Learning motivation significantly and positively predicts the cognition component of learning attitude](motivation-predicts-cognition-component.md) — related
+- [Writing motivation was positively associated with writing performance in 29 of 32 studies, with associations generally weak to moderate](motivation-positively-associated-writing-performance.md) — a narrower finding that bears on this claim

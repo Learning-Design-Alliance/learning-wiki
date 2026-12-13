@@ -51,6 +51,8 @@ The review's future-directions section recommends that progress depends on "the 
 - [Use multimodal data channels combining subjective and objective measures to overcome single-channel constraints in SSRL research](multimodal-multichannel-ssrl-measurement.md)
 - [Combine subjective and objective multimodal measurement (self-report, facial expression, physiological data) to capture academic emotions during learning](multimodal-academic-emotion-measurement.md)
 - [Adopt multi-level, multimodal and observational research designs to study integrated regulation of learning](multimodal-ethnographic-regulation-research-strategy.md)
+- [Adopt measures capturing content and quality of social media interactions, including Screenomics, mobile sensing, data download packages, and mock SM sites](content-quality-smu-measures-strategy.md)
+- [Enrich AI-based education systems with multimodal data, including physiological data, to better understand teaching and learning processes](multimodal-data-for-teacher-ai-systems.md)
 
 ## Examples
 -

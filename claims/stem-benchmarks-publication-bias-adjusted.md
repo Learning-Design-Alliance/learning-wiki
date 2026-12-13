@@ -50,3 +50,4 @@ Limit meta-analysis re-estimated effects at the limit of infinite precision unde
 - [Desired outcomes show markedly larger benchmarks than undesired outcomes, the strongest contrast in the study](valence-benchmark-contrast.md) — related
 - [Bias-adjusted posterior-predictive benchmarks for STEM moderator effect sizes (0.18, 0.38, 0.64 at the 25th, 50th, 75th percentiles) fall below both Cohen's conventional thresholds and raw empirical quartiles](bias-adjusted-moderator-benchmarks-stem.md) — related
 - [Publication-bias-adjusted estimates remain significant but smaller (g=0.13–0.21), with under half of effect sizes individually significant](tmr-publication-bias-adjusted-still-significant.md) — related
+- [The overall effect corresponds to students moving from the 50th to the 88th percentile in mathematical ability](software-effect-percentile-shift.md) — related

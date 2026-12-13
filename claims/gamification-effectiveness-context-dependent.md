@@ -81,3 +81,4 @@ The discussion attributes this null result to Kirsch & Spreckelsen (2023), citin
 - [The 7-week cooperative-games program worked better than the 14-week program](short-program-outperformed-long-program.md) — a narrower finding that bears on this claim
 - [Cooperative-only versus mixed cooperative-and-competitive game mechanics showed no statistically significant difference in classroom climate or engagement outcomes](game-mechanics-no-differential-effect.md) — related
 - [Team-based competitive–collaborative setups outperform pure competition on behavioural indicators](team-competitive-collaborative-beats-pure-competition.md) — related
+- [Competition and social comparison in gamified designs can negatively affect some students' motivation and increase anxiety](gamification-competition-social-comparison-negative.md) — a narrower finding that bears on this claim

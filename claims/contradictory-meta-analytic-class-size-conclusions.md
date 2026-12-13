@@ -46,3 +46,4 @@ The article quotes Hattie (2009, p. 88) concluding that "reducing class size has
 
 ## Related Claims
 - [Prior reviews report inconsistent effects of physical activity on academic achievement, with small positive relationships in some meta-analyses and null findings in other studies](inconsistent-pa-achievement-literature.md) — related
+- [Reviews report only slight or small positive effects of pedagogical agents on learning, with inconsistent and contradictory results](pa-small-slight-learning-effects-reviews.md) — related

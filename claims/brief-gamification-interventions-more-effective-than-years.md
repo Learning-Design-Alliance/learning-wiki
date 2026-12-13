@@ -53,3 +53,5 @@ Moderator analysis of pooled effect sizes by intervention length in the meta-ana
 - [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — reports the opposite
 - [Longer VR interventions (at least 1 day) show larger score effects than interventions under 1 day](vr-anatomy-duration-moderates-effects.md) — reports the opposite
 - [Gamification effects are larger for adults and K-12 students than for college students](gamification-age-moderator-adults-college-students.md) — related
+- [Duration of gameful experience significantly moderates gamification effects, with interventions lasting more than one semester showing the largest effect](gamification-duration-moderator.md) — related
+- [Design principles for educational gamification significantly moderate effects: combining mechanics, dynamics, and esthetics yields the largest effect, while dynamics plus esthetics alone shows a negative effect](gamification-mda-design-principles-moderator.md) — related

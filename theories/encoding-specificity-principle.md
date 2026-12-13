@@ -13,7 +13,7 @@ generated:
 # Encoding Specificity Principle
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 7 claims (6 for, 1 mixed) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 mixed) · 3 studies (2 causal, 1 quant-synthesis), `q3` · 1 of 3 report an effect size · 8 claims rest on one study
 
 ## Description
 Tulving and Thomson (1973) state the principle in its broadest form as: only that can be retrieved that has been stored, and how it can be retrieved depends on how it was stored. Its testable form is that the memory trace of an event, and hence what makes an effective retrieval cue, is set by the specific encoding operations performed when the event was studied. A cue works if the information it carries was part of the trace, not because it is generally associated with the item.
@@ -42,6 +42,7 @@ For instruction, the principle explains why knowledge learned with one set of cu
 - [Ambient odor cues facilitated recall only when present at both encoding and retrieval, confirming encoding specificity for odor cues](../claims/odor-cue-encoding-retrieval-overlap-interaction.md) [+W] — attached 2026-12-10 from Herz (1997), which proposed "Contextual distinctiveness account of odor-based context-dependent memory"; tests this page's relationship.
 - [When present at both encoding and retrieval, recall with the novel osmanthus cue was virtually identical to the familiar peppermint cue](../claims/novel-odor-not-superior-to-familiar-distinctive-cue.md) [+W] — attached 2026-12-10 from Herz (1997), which proposed "Contextual distinctiveness account of odor-based context-dependent memory".
 - [One Experiment 2 odor substudy showed no significant effects or interactions, with an attenuated trend toward higher recall at study and test](../claims/pine-odor-substudy-no-significant-effects.md) [~W] — attached 2026-12-10 from Herz (1997), which proposed "Contextual distinctiveness account of odor-based context-dependent memory".
+- [Nonassociative processing at input produces larger context effects (d = .33) than associative interitem processing (d = .13), supporting the outshining/overshadowing hypotheses](../claims/associative-processing-reduces-context-effects.md) [+W] — attached 2026-12-13 from Steven M. Smith et al. (2001), which proposed "Environmental suppression theory of incidental context-dependent memory: two guiding principles (overshadowing/outshining and mental reinstatement)".
 
 ## Related Theories
 - [Information Processing Theory](information-processing-theory.md): the broader account of encoding, storage and retrieval.

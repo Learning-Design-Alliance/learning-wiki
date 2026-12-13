@@ -49,3 +49,4 @@ Null mixed ANOVA results for the PSS, PCL-5, and PHQ-9 in the complete randomize
 - [Disaster workers randomly assigned to the DWRT workshop report significantly greater increases in overall healthy lifestyle behaviors over 3 months than waitlist controls](dwrt-increases-healthy-lifestyle-behaviors.md) — related
 - [DWRT participants improve significantly more than waitlist controls on physical activity, spiritual growth, and stress management subscales](dwrt-improves-activity-growth-stress-management-subscales.md) — related
 - [Among trauma-exposed participants, DWRT produces significant condition-by-time interactions for stress management, spiritual growth, and interpersonal relations relative to waitlist](dwrt-trauma-exposed-lifestyle-subscales.md) — related
+- [Trauma-induced stress-directed resiliency training programs significantly reduce stress and depression](trauma-directed-resiliency-training-reduces-stress-depression.md) — reports the opposite

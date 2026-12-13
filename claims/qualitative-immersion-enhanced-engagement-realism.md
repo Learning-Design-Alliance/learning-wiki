@@ -112,3 +112,4 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Clinician educators identified increasing student numbers as the main factor affecting clinical teaching and suggested video demonstrations as one way to cope with larger groups](assessors-video-coping-large-groups.md) — related
 - [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — related
 - [Nursing students overwhelmingly preferred interactive over noninteractive simulation](cl-students-prefer-interactive-simulation.md) — related
+- [Comparisons between different digital education modalities show no significant differences in knowledge, attitudes, or patient outcomes, though feedback increases engagement](digital-versus-digital-no-difference-feedback-engagement.md) — related

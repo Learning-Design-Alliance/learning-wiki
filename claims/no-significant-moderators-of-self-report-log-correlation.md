@@ -49,3 +49,4 @@ Post hoc moderator analyses found no moderation by population, design, or loggin
 - [Reporting accuracy is not significantly moderated by medium or use category](no-significant-moderators-of-reporting-accuracy.md) — related
 - [Self-reported media use correlates only moderately with logged measurements (r = 0.38)](self-reported-media-use-moderately-correlates-with-logs.md) — a broader claim this one bears on
 - [Self-reported problematic media use shows an even smaller association with logged usage (r = 0.25)](problematic-use-scales-smaller-association-with-logs.md) — related
+- [Self-report measures of time spent with social media correlate only moderately with log-based measures, and log-based measures have their own validity threats](self-report-log-measure-moderate-correlation-smu.md) — related

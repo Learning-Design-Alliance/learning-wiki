@@ -81,3 +81,4 @@ The review reports Davis et al.'s randomized assignment of sedentary overweight 
 - [Aerobic running improved creative capacity in schoolchildren but made no contribution to behavior or perceptual functioning](aerobic-running-creative-capacity-not-behavior.md) — related
 - [Children performing regular integrated aerobic activity performed significantly better on intelligence testing and state social studies tests, with non-significant gains in English/language arts, math, and science](integrated-apa-better-intelligence-social-studies-not-ela-math-science.md) — related
 - [Fourth-grade children performed better on the Woodcock-Johnson Test following aerobic exercise compared to a control group](aerobic-walking-concentration-caterino-polak-1999.md) — related
+- [T-ES training spread over more than one day produced larger effects than single-day training, suggesting a possible dose-response relationship](multi-day-tes-larger-effect-than-single-day.md) — related

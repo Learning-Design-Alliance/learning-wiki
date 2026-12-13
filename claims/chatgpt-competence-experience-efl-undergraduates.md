@@ -57,3 +57,4 @@ Thematic analysis of semi-structured interviews (30–45 min) with 25 Malaysian 
 - [An AI chatbot-based language learning companion (Ellie) was associated with significant improvements in English proficiency among Korean high school students](ellie-chatbot-english-proficiency-gains.md) — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — related
 - [Chinese EFL undergraduates perceived WeChat as user-friendly for collaborative writing and reported improved confidence, vocabulary and grammar](efl-student-perceptions-wechat-collaborative-writing.md) — related
+- [A cited EFL case study found learners were more satisfied with teacher-mediated than ChatGPT-assisted writing tasks, valuing ChatGPT mainly for ease of use and grammar corrections](efl-learners-prefer-teacher-over-chatgpt-writing-tasks.md) — related

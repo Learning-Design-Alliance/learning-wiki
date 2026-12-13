@@ -49,3 +49,4 @@ Moderator analysis of 78 studies split into four publication-year groups. Table 
 - [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — a broader claim this one bears on
 - [GenAI function, intervention duration, publication year, and gender were not significant moderators of GenAI's motivational effect](genai-motivation-null-moderators-function-duration-year-gender.md) — related
 - [The effect of computer-based teaching on academic success does not differ significantly by subject area](cbt-effect-no-difference-by-course-type.md) — related
+- [No significant effect size differences were found for subject discipline, literature sources, year of publication, meta-analytic quality, or instructor equivalence](flipped-classroom-non-significant-moderators.md) — related

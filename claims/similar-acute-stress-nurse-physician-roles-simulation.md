@@ -49,3 +49,4 @@ Cross-sectional study of 16 residents in 24 simulations; Mann-Whitney U tests co
 - [Acute stress response in simulated emergencies is measured with multiple cardiovascular, endocrine, immune and psychological markers because no gold standard exists](multimarker-acute-stress-measurement-simulation.md) — related
 - [The authors conclude that different roles during emergency simulations evoke similar engagement, as indicated by acute stress levels](similar-engagement-across-roles-stress-indicator.md) — a broader claim this one bears on
 - [Loose parts play reduced salivary cortisol acutely during the 24th session, with no overall pre–post or between-group differences](lpp-acute-cortisol-decrease-24th-session.md) — related
+- [T-ES effects are greatest in nurses, nursing students and resident physicians and smallest in medical students and practicing physicians](tes-effects-greatest-nurses-residents.md) — related

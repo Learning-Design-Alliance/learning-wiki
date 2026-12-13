@@ -51,3 +51,4 @@ Moderator analysis across the 20 included studies (Table 2): between-group effec
 - [The social nature of learning activities shows no detectable moderating effect on flipped classroom learning gains](social-activity-no-moderating-effect-flipped.md) — related
 - [The effect of academic interest on academic performance varies across disciplines, largest in natural sciences and smallest in social sciences](academic-interest-effect-varies-by-discipline.md) — related
 - [Intervention effects on LPCFL were significantly positive in all three discipline groups, largest for humanities and smallest for science and engineering students](discipline-heterogeneity-lpcfl-intervention.md) — related
+- [Educational discipline significantly moderates gamification effects, with science showing the strongest effect and business the weakest](gamification-discipline-moderator.md) — related

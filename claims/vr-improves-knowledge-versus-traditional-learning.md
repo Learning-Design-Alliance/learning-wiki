@@ -49,3 +49,5 @@ Random-effects meta-analysis of 8 randomized trials (603 participants) comparing
 - [VR produces a large improvement in postintervention cognitive skills compared with traditional learning (SMD=1.12)](vr-large-skill-gains-versus-traditional-learning.md) — related
 - [VR modestly improves postintervention knowledge compared with other digital education (SMD=0.43), with high heterogeneity](vr-knowledge-versus-other-digital-education.md) — related
 - [DPBL may slightly improve postintervention skills compared with traditional PBL](dpbl-skills-versus-traditional-pbl.md) — related
+- [Digital education improves diabetes management–related knowledge and skills of health care professionals more than traditional education, though evidence is heterogeneous and low quality](digital-education-beats-traditional-diabetes-knowledge-skills.md) — a broader claim this one bears on
+- [Compared with traditional learning, PowerPoint presentations may improve knowledge of patient care personnel and pharmacists (SMD 0.76, low certainty evidence)](powerpoint-offline-education-improves-knowledge.md) — related

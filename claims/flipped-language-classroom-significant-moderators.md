@@ -51,3 +51,4 @@ Subgroup analyses of ten categorical moderators across the 26 studies, each test
 - [Intervention dosage (duration, frequency, intensity) shows no consistent association with app effect sizes](app-dosage-no-consistent-association.md) — related
 - [Publication type, course type, educational level, and experimental duration did not significantly moderate the effect of context-based learning on academic achievement](cbl-achievement-non-significant-moderators.md) — related
 - [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — related
+- [Research design moderates the flipped classroom effect: RCT-based meta-analyses show g = 1.094 versus g = 0.412 for predominantly quasi-experimental ones](flipped-classroom-research-design-moderator.md) — related

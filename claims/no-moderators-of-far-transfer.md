@@ -50,3 +50,5 @@ Moderator analyses (Q tests between subsets) across the broad included corpus, c
 - [Near transfer from cognitive training is real and appears moderated by participant age, unlike far transfer](near-transfer-real-age-moderated.md) — related
 - [Gains on working memory measures do not mediate far-transfer gains across studies](wm-gains-do-not-mediate-far-transfer.md) — related
 - [Moderator analyses show no effects of age, training dose, training type (single vs. dual), or transfer task content on n-back training transfer](no-moderator-effects-nback-training.md) — possibly the same claim (merge candidate)
+- [Control-group type is the only significant categorical moderator of far-transfer effects; age, outcome measure, and training-task type are not](wm-training-far-transfer-moderators-control-type-only.md) — related
+- [The size of near-transfer effects is a function of transfer distance: nearest-transfer effects exceed less-near-transfer effects](wm-training-transfer-distance-moderates-near-transfer.md) — related

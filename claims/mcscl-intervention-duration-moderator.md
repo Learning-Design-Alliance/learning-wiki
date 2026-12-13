@@ -57,3 +57,4 @@ Random-effects moderator analysis of intervention duration. Table 4 reports g = 
 - [Reporting accuracy is not significantly moderated by medium or use category](no-significant-moderators-of-reporting-accuracy.md) — related
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related
 - [AI intervention effects vary by duration: under three weeks largest (g = 6.538), over six weeks strong (g = 1.535), three to six weeks smallest (g = 0.605)](ai-intervention-duration-moderator.md) — related
+- [Treatment effect sizes do not differ significantly by who implements the intervention (clinician, parent, or school staff)](implementer-type-no-significant-difference-social-communication.md) — related

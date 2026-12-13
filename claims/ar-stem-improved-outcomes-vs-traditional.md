@@ -46,3 +46,4 @@ Narrative attribution within the present review's previous-literature-reviews se
 
 ## Related Claims
 - [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — related
+- [The review reports that 64% of students who used AI tools outperformed their peers in traditional settings in learning outcomes, per a 2022 World Economic Forum survey](wef-2022-64-percent-ai-tool-users-outperformed.md) — related

@@ -49,3 +49,4 @@ Meta-regression models (random effects, method of moments) across studies report
 - [Participant and training characteristics show virtually no moderator effects on far transfer](no-moderators-of-far-transfer.md) — related
 - [Placebo effects on far transfer occur in working memory training (about 0.15–0.20 SMD) but not in video-game training](placebo-effects-wm-training.md) — related
 - [Far-transfer effects at follow-up are absent, and the significant follow-up arithmetic effect appears artefactual](wm-training-follow-up-far-transfer-null.md) — related
+- [Far-transfer benefits of WM training do not persist at follow-up](wm-training-far-transfer-follow-up-null.md) — related

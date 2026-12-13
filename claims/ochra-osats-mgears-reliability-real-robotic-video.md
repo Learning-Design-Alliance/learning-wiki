@@ -72,3 +72,4 @@ Rater training analysis on 10 JIGSAWS videos before the main annotation. The art
 - [The assessment tools show strong concurrent validity, correlating moderately to strongly in dry and VR tasks](concurrent-validity-m-gears-apms-ochra.md) — related
 - [The OCHRA error-assessment tool shows excellent inter-rater reliability in robotic basic skills assessment](ochra-inter-rater-reliability-excellent.md) — related
 - [OSATS shows very good inter-observer reliability for assessing technical proficiency on an inanimate PJ model](osats-interobserver-reliability-inanimate-pj-model.md) — related
+- [OCHRA shows inter-rater consistency of 85% and a strong proficiency–error frequency correlation (r = 0.79) in a 200-operation case series](ochra-reliability-inter-rater-85-percent.md) — related
