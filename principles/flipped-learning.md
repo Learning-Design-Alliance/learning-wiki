@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 257 claims (162 for, 89 mixed, 6 against) · 166 studies (108 causal, 22 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 46 of 166 report an effect size · 245 claims rest on one study
+> **Evidence** · 258 claims (163 for, 89 mixed, 6 against) · 167 studies (108 causal, 23 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 47 of 167 report an effect size · 246 claims rest on one study
 
 ## Conditional relationship
 
@@ -298,6 +298,7 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Undergraduate music theory students taught with the flipped classroom module achieved significantly higher post-test cognitive ability scores than traditional-classroom peers](../claims/cl-fcm-post-cognitive-advantage.md) [+W] — attached 2026-12-12 from Zhu Q et al. (2025), which proposed "Three-phase weekly flipped cycle: pre-class preparation, in-class collaboration, and post-class reinforcement"; tests this page's relationship.
 - [Undergraduate music theory students taught with the flipped classroom module achieved significantly higher post-test musical element skills scores than traditional-classroom peers](../claims/cl-fcm-post-skills-advantage.md) [+W] — attached 2026-12-12 from Zhu Q et al. (2025), which proposed "Three-phase weekly flipped cycle: pre-class preparation, in-class collaboration, and post-class reinforcement"; tests this page's relationship.
 - [Musical element skills gains from pre-test to post-test were statistically significant only in the flipped classroom group, not in the traditional classroom group](../claims/cl-fcm-skills-gain-within-group-only.md) [+W] — attached 2026-12-12 from Zhu Q et al. (2025), which proposed "Three-phase weekly flipped cycle: pre-class preparation, in-class collaboration, and post-class reinforcement".
+- [Flipped classroom teaching improves nursing students' self-directed learning](../claims/fc-improves-self-directed-learning.md) [+W] — attached 2026-12-13 from Liu Y-Q et al. (2018), which proposed "The flipped classroom is effective for developing self-directed learning in nursing education"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

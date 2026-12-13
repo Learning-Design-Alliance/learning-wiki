@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2016
 sources:
   - id: wang-2016
-    resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093758/"
-    title: "Wang, J., Xu, Y., Liu, X., Xiong, W., Xie, J., & Zhao, J. (2016). Assessing the effectiveness of problem-based learning in physical diagnostics education in China: a meta-analysis. Scientific Reports. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093758/"
+    resource: "https://doi.org/10.1038/srep36279"
+    title: "Wang, J., Xu, Y., Liu, X., Xiong, W., Xie, J., & Zhao, J. (2016). Assessing the effectiveness of problem-based learning in physical diagnostics education in China: a meta-analysis. Scientific Reports. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093758/. [doi:10.1038/srep36279](https://doi.org/10.1038/srep36279)"
     author: "Wang, J., Xu, Y., Liu, X., Xiong, W., Xie, J., & Zhao, J."
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Wang 2016
 
-Wang, J., Xu, Y., Liu, X., Xiong, W., Xie, J., & Zhao, J. (2016). Assessing the effectiveness of problem-based learning in physical diagnostics education in China: a meta-analysis. Scientific Reports. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093758/
+Wang, J., Xu, Y., Liu, X., Xiong, W., Xie, J., & Zhao, J. (2016). Assessing the effectiveness of problem-based learning in physical diagnostics education in China: a meta-analysis. Scientific Reports. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5093758/. [doi:10.1038/srep36279](https://doi.org/10.1038/srep36279)
 
 `q3 · i?` · `quant-synthesis · r2`
 

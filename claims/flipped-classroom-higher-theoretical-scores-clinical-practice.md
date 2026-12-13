@@ -52,3 +52,4 @@ Meta-analysis of 18 RCTs (1,460 participants) using random effect models due to 
 - Included RCTs of flipped classrooms in Chinese clinical practice show high risk of methodological bias — related
 - [PBL teaching yields higher knowledge scores than traditional teaching in orthopaedics education](pbl-higher-knowledge-scores-orthopaedics.md) — related
 - [Flipped classroom combined with active-learning activities yields higher pooled exam scores than flipped classroom with minimal discussion in introductory A&P](flipped-active-learning-higher-pooled-exam-scores-ap.md) — related
+- [Flipped classroom significantly improves Chinese nursing students' theoretical knowledge scores compared to lecture-based learning](fc-improves-theoretical-knowledge-scores-china.md) — related

@@ -2,7 +2,7 @@
 
 Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not.
 
-**6832 entries** · 0 stable · 6832 in review · 0 drafts
+**6833 entries** · 0 stable · 6833 in review · 0 drafts
 
 ---
 
@@ -4020,6 +4020,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [OUSD open-access dual enrollment support model with the Point Person role](ousd-point-person-support-model.md) - Oakland Unified School District's support model for open-access dual enrollment centers on the Point Person: \"a designated K–12 staff member in each dual enrollment classroom whose explicit role is to stay in proactiv...
 * [Out-of-school lab for social sciences as a setting for PF-based learning of research methods](out-of-school-social-science-lab-pf-setting.md) - The studies took place in an interdisciplinary out-of-school lab at a large German university, offering projects for secondary students.
 * [Out-of-school lab sequence combining learning-by-doing, cooperative learning in mixed-school groups, and learning-by-teaching on return to class](lab-visit-do-cooperate-teach-pattern.md) - A reusable activity pattern for research-lab visits: students execute the experiment actively (learning-by-doing), groups are often composed of students from different schools so they share knowledge toward the common...
+* [Outcome-based education (OBE): a pedagogical theory that designs instruction around clearly communicated outcomes](outcome-based-education-pedagogical-theory.md) - Outcome-based education (OBE) is, as the article defines it, a \"pedagogical theory which emphasizes designing and implementing an educational intervention around goals or outcomes\" that \"are clearly communicated with...
 * [Outcomes-based curriculum alignment process: goals, course objectives, and assessment linked to degree-level outcomes](outcomes-based-alignment-process-kanabar.md) - The article describes an outcomes-based approach in which program goals, course objectives, and assessment are explicitly aligned.
 * [Outdoor in-situ gamma-ray survey with Web-GIS result sharing](outdoor-insitu-gamma-survey-webgis.md) - A 4-hour outdoor activity in which students wear the NaI(Tl) detector in a backpack and perform 180 s acquisitions at sampling points chosen to cover different ground coverage types (asphalt, grass, brick), recording...
 * [Outdoor survival shelter-building activity with a three-category formative and summative rubric](shelter-building-activity-three-category-rubric.md) - The studied instructional element is a group shelter-building task: students in 'groups of four or five' constructed a one-person overnight shelter for fall Michigan conditions, supported by a 2-page design reading de...

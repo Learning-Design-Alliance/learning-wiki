@@ -66,3 +66,4 @@ Analytical calculation based on the estimated variance components: pooled model 
 ## Related Claims
 - [Between-district ICCs increased by roughly 30% between the 2000 and 2011 student cohorts](between-district-icc-increased-across-cohorts.md) — related
 - [In SEDA district data, on average about 65% (ELA) and 64% (Math) of variance in log standard deviation estimates is between rather than within districts](seda-log-sd-variance-65-percent-between-districts.md) — related
+- [The pooled standard deviation is the best estimate of the population standard deviation for between-group designs assuming homogeneous variances](pooled-sd-best-divider-between-group.md) — related

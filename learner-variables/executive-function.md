@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 219 claims (132 show a difference, 44 mixed, 43 no difference) · 137 studies (48 causal, 45 associational, 20 review, 17 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 40 of 137 report an effect size · 214 claims rest on one study
+> **Evidence** · 222 claims (133 show a difference, 46 mixed, 43 no difference) · 138 studies (48 causal, 45 associational, 20 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 41 of 138 report an effect size · 217 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -257,6 +257,9 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Executive-function improvements were component-specific: working memory and cognitive flexibility improved most, coordination groups excelled in task-switching, and aerobic and team sports groups showed comparable inhibitory-control gains](../claims/ef-component-specific-pa-effects.md) [~M] — measured as an outcome of the instruction studied
 - [Improvements in motor competence correlated strongly with executive-function gains (r = 0.58–0.72) across intervention groups](../claims/motor-competence-ef-correlation-r58-72.md) [+M] — measured as an outcome of the instruction studied
 - [Individual differences in pre-test performance and executive functions predicted the gains obtained by the training](../claims/pretest-performance-and-ef-predict-training-gains.md) [+M] — learners who differ on it differ in outcomes
+- [Executive functioning was improved by exergame interventions signiﬁcantly more than control conditions, but with evidence of heterogeneity](../claims/exergames-improve-executive-functioning-pooled.md) [~M] — measured as an outcome of the instruction studied
+- [Large positive eﬀects of exergames were observed for inhibitory control without heterogeneity between studies](../claims/exergames-improve-inhibitory-control-subgroup.md) [+M] — measured as an outcome of the instruction studied
+- [Task-switching/ﬂexibility improved with exergames (g = 0.388, 95% CI = 0.002–0.694, p = 0.049, I2 = 51.1%)](../claims/exergames-improve-task-switching-flexibility-subgroup.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

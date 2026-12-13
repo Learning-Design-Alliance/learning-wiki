@@ -73,3 +73,4 @@ Sub-group analysis of nine studies comparing PA interventions to traditional PE 
 - [Physical activity interventions significantly improve composite academic scores (pooled ES 0.26)](pa-interventions-improve-composite-scores.md) — related
 - [Physical activity interventions significantly improve mathematics-related skills in children (pooled ES 0.21)](pa-interventions-improve-mathematics-skills.md) — related
 - [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — related
+- [Exergame interventions have moderately-large positive eﬀects on global cognition in comparison to control conditions](exergames-improve-global-cognition-versus-controls.md) — related

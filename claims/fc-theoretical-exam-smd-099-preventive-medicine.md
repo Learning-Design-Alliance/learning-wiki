@@ -98,3 +98,5 @@ Meta-analysis of 24 studies comparing theoretical exam scores between FC and LBL
 - [Flipped classrooms improve knowledge acquisition in physiotherapy education compared to traditional classroom teaching](flipped-classroom-knowledge-acquisition-physiotherapy.md) — related
 - [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — related
+- [Flipped classroom significantly improves Chinese nursing students' theoretical knowledge scores compared to lecture-based learning](fc-improves-theoretical-knowledge-scores-china.md) — related
+- [Subgroup analyses of theoretical scores show higher FC scores in some segments, limited by heterogeneity the subgroups were unable to reduce](fc-theoretical-subgroups-heterogeneity-limited.md) — related

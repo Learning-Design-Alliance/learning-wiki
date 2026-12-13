@@ -46,3 +46,4 @@ Protocol statement in the Statistical analyses section; these are planned analys
 
 ## Related Claims
 - [Post-course intention was significantly higher among physicians who reported adopting the targeted behavior six months later](post-course-intention-associated-with-six-month-behavior-adoption.md) — related
+- [Applying a learning theory is associated with validated instruments and statistically significant primary outcomes](learning-theory-associated-with-validated-instruments-and-significant-outcomes.md) — related

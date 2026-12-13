@@ -52,3 +52,4 @@ This is the authors' theoretical argument stated in the abstract, not a tested r
 - [mGBL makes more sense for teaching lower-level enabling content than complex performances that mix multiple learning domains](mgbl-suits-lower-level-enabling-content.md) — related
 - [Barach argues game-based learning needs more pedagogical rigor, scaffolding integration, and learner accountability through design](need-pedagogical-rigor-learning-games.md) — related
 - [The article argues that the findings of the Giannakas et al. (2018) review of mobile game-based learning can be used by practitioners, scholars and designers to utilise mGBL approaches to support and enhance learning](mbl-review-findings-usable-by-practitioners.md) — related
+- [Design-based games seemed more effective than educational or entertainment games, with 17 of 28 results practically significant](design-based-games-more-practically-significant-than-educational-entertainment-games.md) — related

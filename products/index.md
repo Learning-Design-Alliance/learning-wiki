@@ -2,7 +2,7 @@
 
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
-**6660 entries** · 0 stable · 6660 in review · 0 drafts
+**6662 entries** · 0 stable · 6662 in review · 0 drafts
 
 ---
 
@@ -4520,6 +4520,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [PSP-1](psp-1.md) - PSP-1 is a Croatian standardized behavioral test battery developed for screening auditory processing skills and auditory processing disorder in children aged 5.5–11.5 years.
 * [PSPA index from Chile's Agency of Quality Education](pspa-index-from-chiles-agency-of-quality-education.md) - A 0–100 composite school-assessment index developed and administered by Chile's Agency of Quality Education to measure schools' promotion of physical activity and classify them as PSPA or non-PSPA.
 * [PSRBVBQ](psrbvbq.md) - The PSRBVBQ is a situational-judgment questionnaire developed by Bush and Harrison that uses bullying vignettes to assess perceived severity and teachers' likelihood of responding to bullies and victims.
+* [psychmeta](psychmeta.md) - psychmeta is a free, open-source R package created by Dahlke et al.
 * [psychofit](psychofit.md) - psychofit is MATLAB software implementing constrained maximum-likelihood fitting of psychometric functions and Monte Carlo goodness-of-fit testing, developed by Wichmann et al.
 * [Psychology MOOC GT - Spring 2013 dataset](psychology-mooc-gt-spring-2013-dataset.md) - A PSLC DataShop dataset containing learner response and skill-tagging data from the Open Learning Initiative's Psychology MOOC GT Spring 2013 course.
 * [Psychomotor Assessment Scale for Pre-schoolers](psychomotor-assessment-scale-for-pre-schoolers.md) - A preschool assessment instrument developed by Borrego-Balsalobre et al.
@@ -5870,6 +5871,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [The Writing Road to Reading](the-writing-road-to-reading.md) - Spalding's The Writing Road to Reading is a comprehensive K–6 speech-to-print literacy curriculum developed and provided by Spalding Education International, integrating explicit instruction in phonemic awareness, phonics, spelling, writing, and reading comprehension.
 * [THE-RCT restricted-access database and the public empirical-benchmarks effect-size dataset](the-rct-restricted-access-database-and-the-public-empirical-benchmarks-effect-size-dataset.md) - MDRC and ICPSR provide a restricted-access student-level database of postsecondary randomized controlled trials alongside a public study-level effect-estimate benchmark dataset and adjustment tool.
 * [THE-RCT: The Higher Education Randomized Controlled Trials Restricted Access File and associated public benchmark database](the-rct-the-higher-education-randomized-controlled-trials-restricted-access-file-and-assoc.md) - A dataset created by MDRC and housed at ICPSR that contains student-level data from postsecondary randomized controlled trials alongside a public study-level effect-size benchmark database.
+* [Theory-Technology Alignment Framework (TTAF)](theory-technology-alignment-framework-ttaf.md) - A framework proposed by Marusic et al.
 * [Thermal Concept Evaluation (TCE) thermodynamics assessment dataset](thermal-concept-evaluation-tce-thermodynamics-assessment-dataset.md) - A reusable dataset of responses to Yeo and Zadnik’s 26-item multiple-choice Thermal Concept Evaluation, with distractors mapped to documented thermodynamics misconceptions, for high-school and introductory-university learners.
 * [Thermal-fluids team conversation transcript dataset with human mechanistic-reasoning annotations](thermal-fluids-team-conversation-transcript-dataset-with-human-mechanistic-reasoning-annot.md) - A dataset of audio-transcribed undergraduate thermal-fluid problem-solving sessions with expert utterance-level annotations of mechanistic reasoning, created by Gili et al.
 * [Thermos](thermos.md) - Thermos is a student-facing learning analytics dashboard developed to visualize motivation, engagement, group-work skills, and study progress while offering actionable self-regulation support and connection suggestions.
