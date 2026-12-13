@@ -69,3 +69,4 @@ Null result from the same data set: 14 of 47 direct-only images (30%), 4 of 18 i
 - [Fewer than half of textbook images requiring comparison have an optimal spatial layout (direct placement) for structural alignment](fewer-than-half-images-direct-placement.md)
 - [Over a third of images in middle school life science textbooks prompt students to compare visual units](textbook-images-prompt-comparison-37-percent.md)
 - [Anatomy images were more likely than evolution images to have direct placement only](anatomy-more-direct-placement-than-evolution.md) — related
+- [Prediction intervals contain the null more often for continuous outcomes (80.4%) than for dichotomous outcomes (65.8%)](pi-contains-null-80-4-percent-continuous-vs-65-8-percent-dichotomous.md) — related

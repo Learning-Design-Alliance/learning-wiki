@@ -71,3 +71,4 @@ Post-hoc t-contrasts (p uncorrected < 0.005) in the same 25-participant whole-br
 - [Physicists with a Ph.D. are slightly more accurate judging physics statements than biology statements (d = 0.5)](physicists-more-accurate-physics-than-biology-statements.md) — related
 - [Problem difficulty, but not accuracy or self-reported strategy, positively modulates dorsal attention and occipital activity during physics problem solving](difficulty-not-accuracy-modulates-brain-activity.md) — related
 - [Expertise-related activation differences appear in secondary frontal regions only for specific decision conditions](superior-frontal-activation-expertise-incorrect-decisions.md) — related
+- [Object identity memory recruits bilateral inferior frontal gyrus, left cerebellar lobule VI and left ventral visual cortex](object-identity-bilateral-ifg-cerebellum.md) — related

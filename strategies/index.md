@@ -2,7 +2,7 @@
 
 Concrete teaching activity recipes — specific, implementable approaches.
 
-**19326 entries** · 0 stable · 19325 in review · 1 drafts
+**19327 entries** · 0 stable · 19326 in review · 1 drafts
 
 ---
 
@@ -13680,6 +13680,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Simulation Based Medical Training](simulation-based-medical-training.md) - Learners rehearse clinical skills and decisions in realistic but risk-free simulated environments — manikins, task trainers, standardized patients, or virtual scenarios — followed by structured debriefing.
 * [Simulation Based Practice](simulation-based-practice.md) - Learners rehearse a task in a simplified, safe, interactive replica of a real-world environment, receiving feedback on performance without real-world consequences.
 * [Simulation Based Training](simulation-based-training.md) - Learners practice skills in a replicated or synthetic task environment where errors are safe and performance can be systematically varied, observed, and debriefed.
+* [Simulation functions can make Monte Carlo research on PMA methods more reproducible and easier to conduct](simulation-functions-reproducible-monte-carlo-pma-research.md) - The article recommends using psychmeta's simulation functions to support Monte Carlo research on psychometric meta-analysis methods.
 * [Simulation-based assessment gate requiring three passed assessments before clinical intubation practice](simulation-assessment-gate-clinical-practice.md) - The program used a simulation-based gatekeeping strategy: \"STRs must pass three separate assessments, each requiring a success rate of 90% or higher, completion within 5 min, and the occurrence of no more than one com...
 * [Simulation-based mastery learning course with at-home simulator practice supported by written and video instructions](sbml-course-home-practice-video-instructions.md) - The article implemented the simulator within a simulation-based mastery learning (SBML) course for first-year surgery residents, who took simulators home for deliberate practice.
 * [Simulation-based pre-validation of adaptive coaching systems before classroom deployment](simulation-prevalidation-before-classroom-deployment.md) - The authors advocate evaluating adaptive coaching logic on LLM-based simulated learners before classroom deployment, citing practical, ethical, and institutional considerations.

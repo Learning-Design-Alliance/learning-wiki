@@ -56,3 +56,4 @@ Thematic analysis of RQ 3 data from included studies; the review reports that "T
 - [According to the study's mapping onto Barnett's framework, SBL in nursing education can promote only the 2 lowest levels of criticality (critical skills and reflexivity), not the highest levels.](sbl-promotes-two-lowest-criticality-levels.md) — related
 - [The flipped classroom model has been proposed to support high-level cognitive skills, critical thinking, motivation, and interactions in nursing education](flipped-classroom-high-level-cognitive-skills-nursing.md) — related
 - [Learners report that ASR score feedback generates motivation, supports autonomy, and enables targeted practice](asr-score-feedback-motivation-autonomy.md) — related
+- [Team-based learning facilitates critical reasoning and team working, empowering nurses to provide safe care with confidence](tbl-facilitates-critical-reasoning-and-team-working.md) — related

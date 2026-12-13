@@ -62,3 +62,4 @@ Meta-analysis pooling 12 longitudinal physical activity program studies in child
 - [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](executive-function-most-consistent-pa-domain.md) — related
 - [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — a broader claim this one bears on
 - [Intervention duration of at least 24 academic hours had negligible impact on reported positive outcomes, except a low-medium association with social-domain outcomes](intervention-duration-negligible-impact-except-social.md) — related
+- [Executive functioning was improved by exergame interventions signiﬁcantly more than control conditions, but with evidence of heterogeneity](exergames-improve-executive-functioning-pooled.md) — related

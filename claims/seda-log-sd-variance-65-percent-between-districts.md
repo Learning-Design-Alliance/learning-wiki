@@ -47,3 +47,4 @@ Precision-weighted hierarchical linear model analysis of SEDA log standard devia
 ## Related Claims
 - [District-specific grade and year trends in log standard deviations are statistically significant and reduce unexplained within-district variability by roughly 35% (ELA) and 29% (Math)](district-grade-year-trends-reduce-within-district-sd-variability.md) — related
 - [Between-district ICCs are generally larger in math than in ELA by approximately 12%, yet the two subjects' ICCs are highly correlated across states](math-iccs-larger-than-ela-but-highly-correlated.md) — related
+- [The pooled standard deviation is the best estimate of the population standard deviation for between-group designs assuming homogeneous variances](pooled-sd-best-divider-between-group.md) — related

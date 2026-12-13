@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 121 claims (75 for, 36 mixed, 10 against) · 119 studies (52 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 30 of 119 report an effect size · 107 claims rest on one study
+> **Evidence** · 122 claims (76 for, 36 mixed, 10 against) · 120 studies (53 causal, 20 quant-synthesis, 13 theoretical, 12 review, 11 design, 7 qualitative, 4 associational), `q1`–`q4` · 30 of 120 report an effect size · 108 claims rest on one study
 
 ## Conditional relationship
 
@@ -194,6 +194,7 @@ The heading is kept because tools look for it; new links land here unread. Re-re
 - [Project-based IBL with the INTe-L strategy produced significantly higher post-test scores than instructivist teaching in third graders](../claims/project-ibl-intel-posttest-significant-advantage.md) [+W] — attached 2026-12-10 from Gerhátová et al. (2021), which proposed "Guide young pupils' inquiry: the teacher sets the problem, pupils propose the solution"; tests this page's relationship.
 - [Gender moderates the effects of an inquiry-based final project, with significant gains for girls in problem-solving self-efficacy and no significant change for boys](../claims/gender-moderation-inquiry-robotics-gains.md) [+W] — attached 2026-12-12 from Rina Zviel-Girshin et al. (2025), which proposed "Use diverse instructional approaches, including early inquiry-based robotics projects, to strengthen girls' technical confidence before later gender gaps emerge".
 - [Guided inquiry-based laboratory instruction (GIBLEI) produced significantly higher overall attitudes toward biology than traditional laboratory instruction among Ethiopian grade 10 students](../claims/giblei-overall-attitude-posttest-advantage.md) [+W] — attached 2026-12-12 from Chengere AM et al. (2025), which proposed "GIBLEI: an eight-step guided inquiry laboratory cycle structured by the 5E lesson plan format for resource-constrained secondary schools".
+- [Redesigned SSIBL chemistry curricula produced statistically significant pre-to-post scientific literacy gains in all three learning modules](../claims/ssibl-curriculum-scientific-literacy-gains.md) [+W] — attached 2026-12-13 from Eleni A. Kyza et al. (2025), which proposed "Six design criteria for good SSIBL scenarios, from open solutions to student action"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

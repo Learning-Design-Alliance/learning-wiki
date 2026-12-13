@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 161 claims (108 show a difference, 31 mixed, 22 no difference) · 99 studies (45 causal, 28 associational, 13 review, 8 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 25 of 99 report an effect size · 159 claims rest on one study
+> **Evidence** · 162 claims (109 show a difference, 31 mixed, 22 no difference) · 100 studies (45 causal, 28 associational, 13 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 26 of 100 report an effect size · 160 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -206,6 +206,7 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Both embodied and non-embodied spatial training improved trained spatial skills compared to active control](../claims/spatial-training-near-transfer-both-modalities.md) [+M] — measured as an outcome of the instruction studied
 - [The AEL intervention showed no effect on visual–spatial working memory (d < 0.01, p = .827)](../claims/ael-working-memory-null-effect.md) [-W] — measured as an outcome of the instruction studied
 - [On Exercise 10 (shortest distance between two skew lines), CADOP students scored higher than Monge students in Spatial Reasoning (3.17 vs. 2.60) and Completion and Consistency (3.60 vs. 3.07)](../claims/cadop-higher-scores-exercise-10-skew-lines.md) [+M] — measured as an outcome of the instruction studied
+- [Exergames signiﬁcantly improved visuospatial skills](../claims/exergames-improve-visuospatial-skills.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

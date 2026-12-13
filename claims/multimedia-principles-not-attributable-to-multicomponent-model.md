@@ -51,3 +51,4 @@ Theoretical review argument from Schweppe and Rummer (2014), restated in this re
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — related
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [Schweppe and Rummer's rejection of the multicomponent model as a basis for multimedia theories rests on a misinterpretation of the working memory–long-term memory relationship](s-r-misinterpret-multicomponent-model-structural-separation.md) — related
+- [Problem-based learning is the most commonly applied learning theory in digital education interventions](problem-based-learning-most-common-theory.md) — related

@@ -92,3 +92,5 @@ Cluster RCT in Indonesian midwifery students (TBL = 62; LBL = 53) reported in th
 - [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
 - [TBL students maintain clinical reasoning scores above the accomplishment rate at 2 weeks while LBL students fall below it](tbl-maintains-clinical-reasoning-above-accomplishment-rate.md) — related
 - [TBL's positive effect on students' perception of the methodology disappeared one month later in the Sakamoto trial](tbl-perception-benefit-fades-one-month.md) — related
+- [Team-based learning is associated with higher student attainment and practice development, especially amongst lower achieving nursing and midwifery students](tbl-higher-student-attainment-and-practice-development.md) — related
+- [The literature on team-based learning in nursing and midwifery higher education is limited and inconclusive, with no significant negative student experiences identified](tbl-literature-limited-and-inconclusive-no-negative-experiences.md) — related

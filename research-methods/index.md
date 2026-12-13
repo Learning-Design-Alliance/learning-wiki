@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1784 entries** · 0 stable · 1784 in review · 0 drafts
+**1785 entries** · 0 stable · 1785 in review · 0 drafts
 
 ---
 
@@ -466,6 +466,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Exclusive-category curricular-proposal evaluation grid](exclusive-category-curricular-proposal-evaluation-grid.md) - The authors analyzed all reports with a qualitative grid following \"empirical research methods where research questions are dominant with respect to class analysis\".
 * [Executive LLM adaptive assessment method](executive-llm-adaptive-assessment-method.md) - The Executive LLM is a single LLM that generates responses for all AI teammates, has access to the pedagogical rubrics, and is prompted to \"create situations that will allow the subject to demonstrate their skill, so that their skill level can be quantitatively inferred\".
 * [Expanded seven-step self-directed learning (SDL) framework for identifying SDL activities and assessment methods](expanded-seven-step-self-directed-learning-sdl-framework-for-identifying-sdl-activities-an.md) - The authors developed an SDL framework from a literature review of accreditation standards and guidelines across health professions education programs.
+* [Expanded typology of feedback and five-area classification of feedback models](expanded-typology-of-feedback-and-five-area-classification-of-feedback-models.md) - The review offers an expanded typology of feedback and classifies the fourteen analyzed models into five thematic areas.
 * [Experimental Modeling Framework (EMF) for analyzing model-based reasoning in experimental physics](experimental-modeling-framework-emf-for-analyzing-model-based-reasoning-in-experimental-ph.md) - The EMF describes how physicists iteratively revise system models, physical apparatus, and measurement tools in response to discrepant measurements and predictions.
 * [Experimental Modeling Framework (EMF) for physicists' model-based reasoning about experimental systems](experimental-modeling-framework-emf-for-physicists-model-based-reasoning-about-experimenta.md) - The Experimental Modeling Framework is the second of two complementary frameworks the authors use to investigate student troubleshooting in upper-division electronics.
 * [Expert-derived Q-matrix construction for cognitive diagnostic assessment](expert-derived-q-matrix-construction-for-cognitive-diagnostic-assessment.md) - The expert-based Q-matrix is a mapping of question items to skills produced through expert judgment.

@@ -147454,5 +147454,57 @@
  "formative-assessment\tpost-intervention enjoyment\tpre-intervention enjoyment": {
   "label": "post-intervention vs pre-intervention",
   "treatment_is_a": true
+ },
+ "active-learning\tTBL-based educational programme\tad hoc education": {
+  "label": "Team-based learning vs traditional or ad hoc education",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\ttraditional teaching": {
+  "label": "Flipped classroom vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with pre-class instruction and in-class group interaction\ttraditional teaching": {
+  "label": "Flipped classroom vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with pre-class self-learning and in-class problem solving\ttraditional lecture-based learning": {
+  "label": "Flipped classroom vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with self-learning by video and in-class problem-solving\ttraditional lecture-based learning": {
+  "label": "Flipped classroom vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam activity in TBL\tother satisfaction factors": {
+  "label": "Team activity in team-based learning vs other satisfaction factors",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\tno comparison stated": {
+  "label": "Team-based learning vs no stated comparison",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\tstandard lecture or didactic teaching": {
+  "label": "Team-based learning vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\ttraditional instructor-led learning": {
+  "label": "Team-based learning vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\ttraditional lecture or instructor-led learning": {
+  "label": "Team-based learning vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\ttraditional or ad hoc education": {
+  "label": "Team-based learning vs traditional or ad hoc education",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning\ttraditional teaching approaches": {
+  "label": "Team-based learning vs traditional teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning (TBL)\ttraditional instructor-led learning": {
+  "label": "Team-based learning vs traditional teaching",
+  "treatment_is_a": true
  }
 }

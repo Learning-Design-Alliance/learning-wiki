@@ -60,3 +60,4 @@ Publication bias assessment (Figure 2 funnel plot plus Egger test) of the 20 inc
 - [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related
 - [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — reports the opposite
 - [A funnel-plot analysis found no study selection bias inflating the online-in-person exam correlation](funnel-plot-no-selection-bias-online-exams.md) — related
+- [High heterogeneity and publication bias were present, which may have influenced the reliability of the FC effect](heterogeneity-and-publication-bias-present.md) — reports the opposite

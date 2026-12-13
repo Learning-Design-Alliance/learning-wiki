@@ -67,3 +67,4 @@ Qualitative thematic analysis of reflective narratives from 103 students, coded 
 - [An effective simulated team training session ends with a second scenario for active experimentation after debriefing](second-scenario-active-experimentation-sim-team-training.md) — related
 - [Students' perceptions of the simulated learning environment cluster into three positive themes (preparation for professional practice, exposure to different body types, positive challenge) and two negative themes (lack of feedback, stressful situation)](sp-perceptions-five-themes.md) — related
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
+- [Team-based learning facilitates critical reasoning and team working, empowering nurses to provide safe care with confidence](tbl-facilitates-critical-reasoning-and-team-working.md) — related

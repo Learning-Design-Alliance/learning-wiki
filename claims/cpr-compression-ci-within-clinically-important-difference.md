@@ -49,3 +49,4 @@ Student's t-test on the normally distributed primary outcome (total chest compre
 - [A 90-minute ERC-guideline BLS training in a block schedule yields acceptable short- and long-term retention of chain-of-survival activation and high-quality chest compressions](bls-block-training-effective-core-skills.md) — related
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related
+- [The central t method is equivalent to the noncentral method when n exceeds 20 per group in between-group designs or 24 pairs in repeated-measures designs](central-method-equivalent-noncentral-large-n.md) — related
