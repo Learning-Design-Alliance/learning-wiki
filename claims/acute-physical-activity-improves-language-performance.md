@@ -72,3 +72,4 @@ Sub-group univariate meta-analysis of language sub-domains. Reading showed a sig
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — related
 - [Acute physical activity improves mathematics performance in school-aged youth (Hedge's g = 0.29 multivariate)](acute-physical-activity-improves-mathematics-performance.md) — related
 - [Reading comprehension improved following acute exercise, while no differences were observed for spelling and mathematics](acute-exercise-reading-comprehension-hillman-2009b.md) — related
+- [Acute exercise improves reading achievement on the WRAT3 but not spelling or arithmetic](acute-exercise-improves-wrat3-reading-only.md) — a narrower finding that bears on this claim

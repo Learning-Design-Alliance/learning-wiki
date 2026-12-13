@@ -69,3 +69,4 @@ The review attributes, citing Goldin-Meadow and colleagues and Roth's review, th
 - [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — related
 - [Gesturing during explanation reduces cognitive load, freeing resources for a concurrent memory task](gesturing-reduces-cognitive-load-dual-task.md) — related
 - [Newly introduced freewriting eased students’ problems starting writing and supported idea generation and imaginative engagement](freewriting-eases-starting-and-idea-generation.md) — related
+- [Gesturing supports working memory processing by off-loading information to the motor modality](gesturing-offloads-working-memory.md) — related

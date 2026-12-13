@@ -70,3 +70,4 @@ The review reports that facilitator-led clarification followed the t-RAT in many
 - [Students particularly value the IRAT and AES within the closing session for gauging their own knowledge and applying it to clinically pertinent scenarios.](students-value-irat-and-aes-in-closing-session.md) — related
 - [The TBL readiness assessment process provides immediate feedback that may drive mastery-experience and verbal-persuasion self-efficacy gains](tbl-readiness-assessment-immediate-feedback-mastery-source.md) — related
 - [Web-based immediate feedback during remote facilitation improved knowledge more than no facilitation in one included study](web-immediate-feedback-beats-no-facilitation.md) — related
+- [Eleven of the reviewed TBL programs provided immediate feedback after the tRAT via class discussion, with scratch-off sheets, audience response systems, and scanners as alternatives](tbl-immediate-feedback-methods-review.md) — related

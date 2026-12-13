@@ -47,3 +47,4 @@ The review reports the choice-honoring comparison across all of Kornell and Metc
 
 ## Related Claims
 - [Younger and older adults select study items in an easy-to-difficult order, consistent with the region of proximal learning model](rpl-easy-to-difficult-selection-both-ages.md) — related
+- [Honoring learners' own study choices produces superior learning](honoring-study-choices-improves-learning.md) — possibly the same claim (merge candidate)

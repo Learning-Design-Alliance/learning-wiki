@@ -59,3 +59,4 @@ Linear regression analyses predicting problem-solving performance from the ratin
 - [Mental effort did not explain the testing effect: retrieval practice effort did not predict delayed test scores](mental-effort-does-not-explain-testing-effect.md) — related
 - [Task complexity increased perceived mental effort during problem-solving in both conditions](task-complexity-increases-mental-effort-both-conditions.md) — related
 - [Externally and mentally relating information did not significantly improve learning over only mentally relating in Experiment 1](external-relating-not-significant-exp1.md) — related
+- [One-time single-item cognitive load measurement at the end of a task series yields higher ratings than the average of multiple repeated measurements, so load and performance should be measured repeatedly and analysed multilevel](repeated-cognitive-load-measurement-beats-one-time-single-item.md) — related

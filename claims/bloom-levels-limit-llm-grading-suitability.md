@@ -51,3 +51,4 @@ Authors' interpretation in the discussion, linking the observed grading results 
 - [Most student–AI interactions occur at the understand and apply Bloom levels, with analyze appearing rarely](cognitive-intent-mostly-understand-apply.md) — related
 - [DRM knowledge scores rose from pre-test to post-test after e-learning in one group with no comparison group; recall and comprehension were reported as comparatively stronger than complex decision-making knowledge afterward](e-learning-serves-recall-not-complex-decisions.md) — related
 - [Most learning outcomes in Miami University's cybersecurity curriculum sit at the low Bloom's Taxonomy levels of Remember, Understand, and Apply](cybersec-curriculum-los-low-bloom-distribution.md) — related
+- [GPT-4 generates college-level biology questions proficiently at lower Bloom's Taxonomy levels but struggles at higher levels](gpt4-question-generation-blooms-taxonomy-levels.md) — related

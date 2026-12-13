@@ -83,3 +83,4 @@ The article reports, citing Zhang et al. (2016), a team-composition study whose 
 - [Because instructional strategies beneficial for novices may not benefit expert learners (expertise reversal effect), simulation's effectiveness in CME should be established empirically rather than inferred from non-CME studies](expertise-reversal-cme-simulation-evidence.md) — related
 - [Students devise three forward-propulsion methods, and propeller propulsion usually fails under load](three-propulsion-methods-propeller-fails-loaded.md) — related
 - [Simulations predict higher final knowledge when students form clusters than when working individually, with low-achieving students most favored](cluster-formation-improves-simulated-achievement.md) — related
+- [Collaborating learners can overcome individual working memory limitations (collective working memory effect)](collaborative-learning-collective-working-memory-advantage.md) — related

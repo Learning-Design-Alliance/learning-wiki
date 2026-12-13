@@ -58,3 +58,4 @@ Prospective randomized single-blinded study of 96 fourth-year medical students r
 - [Final-year medical students rate near-peer OSCE revision teaching as comparable to consultant-led teaching (73.2%)](near-peer-teaching-comparable-to-consultant-led-osce-revision.md) — related
 - [Adding a near-peer teaching course to the routine physical examination course significantly improves third-year medical students' OSCE total scores compared to the routine course alone](near-peer-addition-improves-osce-total-score.md) — related
 - [Adding point-of-care ultrasound to physical examination sessions increased the number of students who received outstanding scores on an OSCE](ultrasound-increased-outstanding-osce-scores-dinh.md) — related
+- [Randomized study: medical students taught by trained fourth-year peers performed more operative steps correctly than resident-led groups](peer-assisted-learning-more-correct-steps.md) — related

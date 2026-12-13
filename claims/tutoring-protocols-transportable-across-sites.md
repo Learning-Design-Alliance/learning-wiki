@@ -48,3 +48,4 @@ Fidelity check based on audiotaped sessions sampled at 16.8%, scored by four res
 - ATC was implemented with fidelity in four of five program components in both implementation years, with little cross-site variation — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [Audiotaped fidelity checks showed near-complete implementation of essential lesson points at the distal Houston site](fuchs-2008-high-fidelity-distal-site.md) — possibly the same claim (merge candidate)
+- [Tutoring implementation fidelity was high and statistically comparable across the two practice conditions](high-comparable-fidelity-across-practice-conditions.md) — related

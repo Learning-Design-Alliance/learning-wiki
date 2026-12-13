@@ -79,3 +79,4 @@ Narrative account of the Klepsch et al. (2017) validation using informed and na�
 - [Germane cognitive load did not differ significantly between the exploRNN and text groups](no-gcl-difference-explornn-text.md) — related
 - [Germane load showed a degree of negative correlation with total score and CA2, suggesting assessment policies may not reward deep reflection](germane-load-negative-correlation-ca2.md) — related
 - [Applying a learning theory is associated with validated instruments and statistically significant primary outcomes](learning-theory-associated-with-validated-instruments-and-significant-outcomes.md) — related
+- [The active item correlates strongly with the GCL scale and the passive item with the ICL scale, with weaker passive-ECL links, replicated in two studies](active-passive-correlations-gcl-icl.md) — related

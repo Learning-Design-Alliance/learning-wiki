@@ -47,6 +47,7 @@ Because self-assessment feedback did not improve accuracy in either experiment, 
 
 - [Direct SSA research toward the five identified known unknowns](ssa-research-agenda-five-known-unknowns.md)
 - [Prompt learners to monitor performance-based rather than explanation-based cues in the initial problem-solving phase](prompt-performance-based-cues-strategy.md)
+- [Design and test predictive cue prompts for medical students' conceptual learning and clinical reasoning](predictive-cue-prompts-medical-education-strategy.md)
 
 ## Examples
 -

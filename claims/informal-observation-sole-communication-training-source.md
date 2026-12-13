@@ -51,3 +51,4 @@ Self-report survey item in the COSTRUIRE study. The article reports that "inform
 - [85.2% of surgical trainees report having communicated a difficult diagnosis without supervision during training](unsupervised-difficult-diagnosis-communication-prevalence.md) — related
 - [Surgical nurses in this sample acquired most NPWT knowledge informally, with only 19% reporting formal training](npwt-knowledge-informal-sources-nurses.md) — related
 - [Most medical students in the study (73%) had never previously received direct patient feedback during medical school](most-students-never-received-direct-patient-feedback.md) — related
+- [Survey of 74 graduating surgery residents found 73% selected the subspecialty of their mentor](mentor-subspecialty-selection-73-percent.md) — related

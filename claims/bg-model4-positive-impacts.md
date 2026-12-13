@@ -52,3 +52,4 @@ Second-set intent-to-treat models on a smaller stable sample with child and clas
 - [Gains in attention/impulse control and executive function partially mediated the CSRP's effects on preacademic skills; effortful control did not mediate any outcome](self-regulation-partially-mediate-csrp-preacademic-gains.md) — related
 - [The socioemotionally oriented CSRP intervention significantly improved low-income preschoolers' vocabulary, letter-naming, and math skills without any academic instruction](csrp-improved-preacademic-skills.md) — related
 - [CSRP improved low-income children's executive function and pre-academic skills from fall to spring of the Head Start year, with effect sizes ranging from .34 to .63](csrp-improved-executive-function-and-preacademic-skills.md) — related
+- [The five EF measures are significantly interrelated at moderate magnitude in fall and spring of Head Start](ef-measures-moderate-intercorrelations.md) — related

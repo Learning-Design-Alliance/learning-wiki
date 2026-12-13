@@ -52,3 +52,4 @@ The 4-Months Interval RI/E model showed that children's math ability self-concep
 - [Positive reciprocal relations exist between math and German grades but not between math and German self-concepts at cross-lags](positive-grade-reciprocal-relations-no-self-concept-reciprocity.md) — related
 - [Skill development effects (grades → same-domain self-concept) are present from Grade 2 in math and Grade 3 onward in German](skill-development-effects-grades-2-4.md) — related
 - [Higher academic achievement predicts higher academic self-concept over time](higher-grades-predict-higher-asc-longitudinally.md) — related
+- [Higher absolute comparison-level choice is associated with higher academic self-concept and higher subsequent grades (cognitive upward assimilation)](upward-comparison-choice-assimilation-self-concept.md) — related

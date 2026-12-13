@@ -53,3 +53,4 @@ Descriptive subgroup comparison reported in the discussion of the class-randomiz
 - [Vocabulary development was broadly similar for students with and without a learning disability, while reading comprehension gains decelerated for both groups yet the LD group started over a standard deviation lower](vocabulary-similar-reading-gains-decelerate.md) — related
 - Students with SLD taught with the keyword strategy reach science concept performance similar to typically developing peers — related
 - Keyword strategy instruction significantly improves science concept scores of middle school students with SLD compared to control instruction — related
+- [Torgesen's 1977 study found students with reading disabilities used fewer spontaneous strategies and recalled less, but strategy instruction raised recall to levels not significantly different from nondisabled peers](torgesen-1977-strategy-instruction-closed-recall-gap.md) — related

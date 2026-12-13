@@ -51,3 +51,5 @@ Post hoc comparison within Experiment 2's ANOVA: blocked-spaced (M = .75, SD = .
 - [Inserting trivia questions between interleaved exemplars impairs inductive learning when it disrupts juxtaposition of categories, with total spacing held constant](interrupting-juxtaposition-impairs-inductive-learning.md) — related
 - [Increasing temporal spacing between paintings while keeping a blocked-by-artist sequence produces test performance no better than massed presentation (Experiment 1)](temporal-spacing-alone-insufficient-for-induction.md) — reports the opposite
 - [When exemplars are already interleaved, larger temporal spacing between same-category exemplars yields better inductive learning than smaller spacing](larger-spacing-better-interleaved-induction.md) — related
+- [Attention diminishes across exemplars in massed blocks but not spaced blocks, supporting the attention attenuation hypothesis](attention-attenuation-in-massed-blocks.md) — related
+- [Spaced study improves classification of novel bird exemplars relative to massed study in young adults](spacing-improves-novel-bird-classification.md) — related

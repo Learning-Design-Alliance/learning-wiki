@@ -64,3 +64,4 @@ A conceptual conference paper, not a review, that presents and argues for an int
 - [Success/external attributions correlate negatively with achievement while failure/external attributions are virtually uncorrelated with it — an anomaly the authors cannot explain](external-attribution-achievement-anomaly.md) — related
 - [A disposition to attribute success to internal causes is positively correlated with self-concept](success-internal-attribution-positively-correlated-self-concept.md) — related
 - [Helplessness effects transfer across situations, tasks, and motivational systems](helplessness-transfer-generality.md) — related
+- [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](attribution-retraining-growth-mindset-benefits.md) — related

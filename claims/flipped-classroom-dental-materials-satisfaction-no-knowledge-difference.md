@@ -78,3 +78,4 @@ Controlled before-and-after study (Binnie et al.) evaluating undergraduate denta
 - [After the flipped classroom transition, students submitted significantly more course evaluation comments, and nearly all agreed the course was enjoyable and the format effective](more-scef-comments-and-high-agreement-after-fc.md) — related
 - [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — related
 - [Students in the flipped section reported higher satisfaction and perceived learning despite equivalent exam grades](flipped-section-higher-perceived-learning-satisfaction.md) — related
+- [Medical students typically indicate a preference for flipped classroom active learning environments over traditional lecture-based instruction](students-prefer-flipped-over-lecture.md) — related

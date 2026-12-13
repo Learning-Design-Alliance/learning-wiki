@@ -87,3 +87,4 @@ Study 1b replication analysis in introductory chemistry with the same six LIWC m
 - [Prosocial utility-value prompts increase prosocial and communion word use relative to the standard personal-relevance prompt](prosocial-uvi-prompts-increase-prosocial-and-communion-words.md) — related
 - [UV writing assignments showed more personal focus, more social and cognitive process content, and higher articulated utility value than control summary assignments](uv-writing-style-content-versus-control.md) — related
 - [FG-URM students became particularly engaged with utility-value writing, and essay length partially mediated the intervention's effect on their course grades](uv-essay-engagement-mediates-fg-urm-grade-benefit.md) — related
+- [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](utility-value-intervention-intro-biology-first-gen-urm.md) — related

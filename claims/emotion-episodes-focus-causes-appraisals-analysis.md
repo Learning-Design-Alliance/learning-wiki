@@ -47,3 +47,4 @@ Quantitative descriptive analysis of retrospective interviews with university st
 
 ## Related Claims
 - [Emotional micro-interventions perform three simultaneous functions: validate the emotion, reframe the cognitive appraisal, and connect struggle to a larger narrative](micro-intervention-triple-function-validate-reframe-connect.md) — related
+- [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](attribution-retraining-growth-mindset-benefits.md) — related

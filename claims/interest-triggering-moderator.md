@@ -56,3 +56,4 @@ Categorical moderator analysis (analog-to-the-ANOVA) on immediate post-tests. In
 - [Related decorative pictures do not increase triggered or maintained situational interest; in Experiment 2 they reduced maintained interest](related-pictures-no-interest-increase.md) — related
 - [Programs focusing solely on motivation are equally effective in stimulating affirming motivations and reading comprehension as programs combining motivational support with skills instruction](motivation-only-equally-effective.md) — related
 - [Effects on affirming motivations were largest for teacher reports, but this rests on a single study](teacher-report-measurement-moderator.md) — related
+- [Catchy situational interest triggers help students low in individual interest but backfire for students with more developed interest](interest-triggers-moderated-by-individual-interest.md) — related

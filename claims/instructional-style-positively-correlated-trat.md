@@ -52,3 +52,4 @@ Multilevel linear regression adjusted for online accesses and session attendance
 - [Seven of nine readiness assurance questions achieved the maximum score during the t-RAT](seven-of-nine-max-t-rat.md) — related
 - [TBL improves team readiness assurance test scores compared to individual tests](tbl-grat-outperforms-irat.md) — related
 - [Number of online accesses, not instructional style, predicted individual knowledge acquisition (IRAT) scores](online-accesses-predict-irat-not-instructional-style.md) — related
+- [Undersized two-student teams scored significantly lower on readiness assurance tests than regular-sized five-to-seven-student teams](undersized-tbl-teams-lower-rat-scores.md) — related

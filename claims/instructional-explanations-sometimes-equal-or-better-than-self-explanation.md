@@ -125,3 +125,4 @@ and transfer"
 - [Self-explanation prompts did not improve learning more than solving additional practice problems at equal time on task](self-explanation-no-benefit-over-extra-practice.md) — related
 - [Computer-delivered content-free prompts elicited effective self-explanations, with human and automatic prompting equally effective](computer-prompted-self-explanation-human-automatic-equivalent.md) — related
 - [Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related
+- [Novice students learn more from studying worked examples than from solving equivalent problems (worked-example effect)](worked-example-effect-novices.md) — related

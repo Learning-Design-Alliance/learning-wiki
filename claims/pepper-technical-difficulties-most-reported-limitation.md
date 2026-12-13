@@ -76,3 +76,4 @@ Review synthesis of implementation issues across the 13 included studies. The re
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
 - [Pre-service teachers valued AI-generated feedback for immediacy and improvement suggestions but reported lack of precision and technical issues as drawbacks](ai-feedback-immediacy-advantage-precision-limitation.md) — related
 - [DST implementation faced technological barriers, digital literacy issues, feasibility concerns, and needs for culturally tailored interventions](dst-implementation-challenges-immigrant-groups.md) — related
+- [Students report lack of community, technical problems, and difficulty understanding instructional goals as major barriers to online learning](student-perceived-barriers-online-learning.md) — related

@@ -50,6 +50,7 @@ This is the concrete recipe the article used in its blended learning semester. A
 ## Related Strategies
 
 - [Use pre-recorded sub-lectures of roughly 10 minutes with interspersed graded assessments, and use synchronous time for active engagement](short-prerecorded-sublectures-interspersed-assessments.md)
+- [Prerecord lectures, keep a backup plan, and make online courses interactive to solve technical and engagement problems](prerecord-backup-plan-interactive-online-courses.md)
 
 ## Examples
 -

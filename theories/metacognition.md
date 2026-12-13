@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 536 claims (261 for, 245 mixed, 30 against) · 292 studies (144 causal, 63 associational, 34 review, 16 theoretical, 14 quant-synthesis, 13 qualitative, 8 design), `q1`–`q4` · 96 of 292 report an effect size · 529 claims rest on one study
+> **Evidence** · 538 claims (262 for, 246 mixed, 30 against) · 293 studies (145 causal, 63 associational, 34 review, 16 theoretical, 14 quant-synthesis, 13 qualitative, 8 design), `q1`–`q4` · 96 of 293 report an effect size · 531 claims rest on one study
 
 ## Description
 Metacognition is knowledge about, and the ability to regulate, one's own cognitive processes — realistically judging how difficult a task will be, monitoring whether a strategy is working, and adjusting accordingly. It is closely related to, but distinct from, [Executive Function Development](executive-function-development.md): executive function is the underlying capacity to control and coordinate cognition, while metacognition is specifically the learner's own knowledge *about* that cognition and the strategies available to direct it.
@@ -581,6 +581,8 @@ A rough age-8 inflection point has been observed in some longitudinal work: stra
 - [A 12-hour MMS training course has a statistically significant positive impact on postgraduate students' overall metacognitive competencies](../claims/mms-training-improves-metacognitive-competencies.md) [+W] — attached 2026-12-06 from Fariba Dezhbankhan et al. (2021), which proposed "Metacognition Management System (MMS): a conceptual framework integrating metacognition components, processes and functions via the PDCA cycle".
 - [Drawing conditions detected more comprehension errors than reading control, with prompted comparison highest](../claims/drawing-increases-self-monitoring-events.md) [+W] — attached 2026-12-12 from Van Meter (2001), which proposed "Drawing construction as a generative strategy that improves self-monitoring by prompting connections across text".
 - [The majority of self-monitoring events occurred during drawing construction in the draw condition](../claims/self-monitoring-events-during-drawing-majority.md) [+W] — attached 2026-12-12 from Van Meter (2001), which proposed "Drawing construction as a generative strategy that improves self-monitoring by prompting connections across text".
+- [Reading the texts improved judgment accuracy relative to a no-reading control, with no interaction with knowledge, but reading reduced confidence bias more for higher-knowledge readers](../claims/reading-improves-judgments-no-knowledge-interaction.md) [+W] — attached 2026-12-13 from Thomas D. Griffin et al. (2009), which proposed "Cue-utilization model of metacomprehension judgments: heuristic, representation-based, and postdiction routes to comprehension judgments".
+- [Topic familiarity is only weakly used as a basis for comprehension judgments, and reliance on a familiarity heuristic is unrelated to domain knowledge](../claims/familiarity-heuristic-use-limited-and-unrelated-to-expertise.md) [~W] — attached 2026-12-13 from Thomas D. Griffin et al. (2009), which proposed "Cue-utilization model of metacomprehension judgments: heuristic, representation-based, and postdiction routes to comprehension judgments".
 
 ## The evidence by question
 

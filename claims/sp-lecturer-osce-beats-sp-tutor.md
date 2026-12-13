@@ -48,3 +48,4 @@ Randomized trial comparing lecturer-led versus tutor-led SP training in a three-
 - [The OSCE advantage of both comparison groups over the SP-Tutor group is concentrated in the psychosocial and risk-related anamnesis category](osce-advantage-psychosocial-risk-anamnesis.md) — a narrower finding that bears on this claim
 - [Tutor-led students trained mainly with role-play achieve significantly better OSCE scores than tutor-led students trained with simulated patients](rp-tutor-osce-beats-sp-tutor.md) — related
 - [Satisfaction with course leadership correlates with perceived benefit from instructor feedback only in tutor-taught groups, not in the lecturer-taught group](satisfaction-feedback-link-tutor-only.md) — related
+- [Randomized study: medical students taught by trained fourth-year peers performed more operative steps correctly than resident-led groups](peer-assisted-learning-more-correct-steps.md) — reports the opposite

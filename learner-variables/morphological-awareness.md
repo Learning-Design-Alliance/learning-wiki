@@ -13,7 +13,7 @@ generated:
 # Morphological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 34 claims (24 show a difference, 5 mixed, 5 no difference) · 22 studies (13 causal, 6 quant-synthesis, 2 associational, 1 qualitative), `q2`–`q4` · 8 of 22 report an effect size · 33 claims rest on one study
+> **Evidence** · 35 claims (25 show a difference, 5 mixed, 5 no difference) · 23 studies (13 causal, 6 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q2`–`q4` · 8 of 23 report an effect size · 34 claims rest on one study
 
 ## Description
 Morphological awareness is recognising and using morphemes, the smallest meaningful parts of words, such as the root and prefix in *replay*. This page also covers morphological knowledge, the LVN's name for the same capacity in older children. Learners who understand morphemes can treat them as building blocks, recognising, understanding and producing longer, more complex words when reading and writing. It also includes knowing how stress and pronunciation change between related words (*sign* and *signature*) and how some morphemes carry grammatical meaning (adding *-ed* for the past tense). It is measured with tasks in which learners choose or complete the right word form, such as picking the suffix that fits a sentence.
@@ -83,6 +83,7 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Word part strategy instruction produced higher posttest Test of Word Part use scores than control instruction among Thai primary school learners](../claims/twp-posttest-word-part-instruction-effect.md) [+M] — measured as an outcome of the instruction studied
 - [Linear growth best fit morphology and CC3 irregular words, while a diminishing negative quadratic best fit the other outcomes](../claims/linear-versus-diminishing-growth-patterns-outcomes.md) [+W] — measured as an outcome of the instruction studied
 - [Growth within the intervention period correlated with phonological awareness (r = .31), RAN (r = .34), word reading (r = .35), oral language (r = .19), and spelling/orthography (r = .38)](../claims/blc-correlations-with-growth-within-intervention.md) [+M] — measured as an outcome of the instruction studied
+- [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](../claims/heritage-language-skills-transfer-english-literacy.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **The Suffix Choice Test** (Nagy et al., 2003): recognising, understanding and using morphemes by choosing the right suffixed form.

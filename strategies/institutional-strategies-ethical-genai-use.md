@@ -61,6 +61,7 @@ Based on the model's findings, the authors recommend a set of institutional acti
 - [Enable phase: update ethics, privacy and academic integrity guidelines, upskill staff and students, and make evaluation GenAI-friendly](genai-enable-phase-guidelines-and-upskilling.md)
 - [Stakeholder actions for responsible AI integration: funding, policy, organizations, departments](stakeholder-actions-responsible-ai-integration.md)
 - [Institutions should implement AI literacy training, ethical guidelines, and curriculum redesign for generative AI adoption](institutional-ai-literacy-ethics-curriculum-strategies.md)
+- [Academic institutions should develop LLM-use guidelines, subscribe to detection tools, provide training, and favor assessment for learning](institutional-guidelines-training-llm-use.md)
 
 ## Examples
 -

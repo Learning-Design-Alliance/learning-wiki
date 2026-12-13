@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 350 claims (252 show a difference, 55 mixed, 43 no difference) · 241 studies (107 causal, 64 associational, 23 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 62 of 241 report an effect size · 343 claims rest on one study
+> **Evidence** · 356 claims (256 show a difference, 57 mixed, 43 no difference) · 244 studies (107 causal, 64 associational, 26 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 62 of 244 report an effect size · 349 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -395,6 +395,12 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Post hoc comparisons show group III (strategic, direct) higher in utility value than group II (random, open) after r1, g2, and r2, and group I higher than group II after g1 and r1](../claims/post-hoc-group-iii-higher-utility-value-than-group-ii.md) [+M] — measured as an outcome of the instruction studied
 - [Utility value showed significant time and group main effects across the Moonshot intervention](../claims/utility-value-time-and-group-main-effects-moonshot.md) [+M] — measured as an outcome of the instruction studied
 - [At-risk writers reported lower writing enjoyment; enjoyment stayed stable for them but declined significantly for developing writers](../claims/enjoyment-lower-at-risk-declining-developing.md) [~M] — measured as an outcome of the instruction studied
+- [Catchy situational interest triggers help students low in individual interest but backfire for students with more developed interest](../claims/interest-triggers-moderated-by-individual-interest.md) [~M] — an instructional effect differs with it
+- [Complex problems promote learning and repeatedly trigger situational interest, unlike intriguing problems whose interest declines once solved](../claims/complex-problems-repeatedly-trigger-situational-interest.md) [+M] — measured as an outcome of the instruction studied
+- [Directly communicated utility value benefits students with well-developed interests, while self-generated utility value is more effective for students initially low in interest](../claims/direct-versus-self-generated-utility-value-moderation.md) [+M] — an instructional effect differs with it
+- [Game mechanic selection affects motivation: the numeric condition reported greater situational interest than the rule condition](../claims/numeric-mechanic-greater-situational-interest.md) [+M] — measured as an outcome of the instruction studied
+- [Personalized math problems increase effort and performance, with the largest benefits for struggling students and those low in individual interest](../claims/personalized-math-problems-improve-performance.md) [+M] — an instructional effect differs with it
+- [Utility-value writing interventions enhance science interest and grades for students with low success expectancies](../claims/utility-value-writing-intervention-science-interest.md) [~W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

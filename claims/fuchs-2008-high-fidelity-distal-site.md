@@ -50,3 +50,4 @@ Audiotape fidelity checks at the distal Houston site recorded mean percentages o
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [Most ERWC teachers completed required professional learning (82-99 percent), but only 0-3 percent taught the curriculum with fidelity across the three study years](erwc-high-pd-fidelity-low-curriculum-fidelity.md) — related
 - [Tutoring sessions were implemented with high procedural fidelity (mean 93.4%)](treatment-fidelity-peer-tutoring-sessions.md) — related
+- [Tutoring implementation fidelity was high and statistically comparable across the two practice conditions](high-comparable-fidelity-across-practice-conditions.md) — related

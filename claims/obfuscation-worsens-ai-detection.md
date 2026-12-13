@@ -70,3 +70,4 @@ Accuracy results for the machine-paraphrased document class (06-Para): "The over
 - [Simple paraphrasing and self-editing counter-measures collapse AI detection rates to near-random levels](paraphrasing-defeats-ai-detectors.md) — related
 - [After humanization with Undetectable AI, fewer than 4% of AI-labeled rewrites remain detectable (FNR > 96%) for Pangram and GPTZero](humanization-drives-detection-below-4-percent.md) — related
 - [AI-generated-text detectors are reported as ineffective against current sophisticated language models, and students can alter text to evade detection](ai-text-detectors-ineffective.md) — a broader claim this one bears on
+- [AI-generated text detectors can be evaded by minor edits, as one cited study found that adding a single word reduced detected fake level from 99% to 24%](ai-text-detectors-evaded-by-single-word-edit.md) — related

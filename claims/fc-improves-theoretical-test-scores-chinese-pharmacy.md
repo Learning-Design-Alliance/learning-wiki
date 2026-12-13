@@ -53,3 +53,4 @@ Meta-analysis of ten randomized controlled studies (1,131 participants) pooling 
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — related
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — a broader claim this one bears on
 - [Flipped classroom significantly improves Chinese nursing students' theoretical knowledge scores compared to lecture-based learning](fc-improves-theoretical-knowledge-scores-china.md) — related
+- [Flipped classroom learning is associated with significantly higher examination scores than lecture-based learning in higher education (pooled SMD 0.468)](fc-better-examination-scores-than-lb.md) — related

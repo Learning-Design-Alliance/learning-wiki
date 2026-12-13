@@ -50,3 +50,4 @@ The review reports Cribbs et al.'s logistic regression study of mathematics iden
 - [Male secondary students report significantly higher STEM career interest than female students across AI, computer science, and engineering at baseline](baseline-male-higher-stem-career-interest-ai-literacy.md) — related
 - [Males were more than 2.5 times as likely as females to make a STEM career choice in the TEDS sample](male-female-stem-choice-disparity-teds.md) — related
 - [Female participants reported significantly higher maths anxiety and general anxiety, while males reported higher maths self-efficacy and maths interest](sex-differences-maths-anxiety-motivation-means.md) — related
+- [Mathematically capable individuals with high verbal ability are less likely to pursue STEM careers, and this group includes more females than males](high-math-high-verbal-less-likely-stem.md) — related

@@ -76,3 +76,5 @@ Multilevel Model 2 (Table 1) predicting mathematics self-concept from student ac
 - [No significant latent interaction between gender and individual achievement on academic self-concept](no-gender-by-achievement-interaction-self-concept.md) — related
 - [No significant school-to-school variation in the effect of individual achievement on academic self-concept](random-slopes-no-school-variation-ach-asc.md) — related
 - [School mean achievement is negatively correlated with student self-concept of learning mathematics and science in Taiwan (BFLPE)](school-mean-achievement-negative-self-concept-bflpe-taiwan.md) — related
+- [Class-average ability has a negative effect on academic self-concept (the BFLPE) in both Math and French, controlling for individual ability](bflpe-negative-class-average-ability-effect.md) — related
+- [Negative effects of school-average achievement on math self-concept (BFLPE)](bflpe-school-average-achievement-negative-msc.md) — related

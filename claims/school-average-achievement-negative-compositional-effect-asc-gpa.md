@@ -67,3 +67,4 @@ Doubly-latent multilevel SEM analysis of ELS:2002 data (N = 16,197 students, 751
 - [The negative BFLPE varies somewhat with individual achievement via a small but significant latent cross-level interaction](cross-level-interaction-bflpe-varies-with-individual-achievement.md) — related
 - [No significant latent interaction between gender and individual achievement on academic self-concept](no-gender-by-achievement-interaction-self-concept.md) — related
 - [No significant school-to-school variation in the effect of individual achievement on academic self-concept](random-slopes-no-school-variation-ach-asc.md) — related
+- [Class-average ability has a negative effect on academic self-concept (the BFLPE) in both Math and French, controlling for individual ability](bflpe-negative-class-average-ability-effect.md) — related

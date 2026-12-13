@@ -52,3 +52,4 @@ Qualitative analysis of open questionnaire answers in the exploratory study; stu
 - [Technical difficulties were the most frequently reported implementation limitation, mentioned in ten of the thirteen studies](pepper-technical-difficulties-most-reported-limitation.md) — related
 - The study school faced contextual barriers to game-based learning: teacher shortage, low teacher pedagogic profile, minimal ICT infrastructure, remoteness, and overcrowding — related
 - [Unequal access to stylus-enabled writing devices within a group slowed online collaborative discussions](device-inequality-slows-online-group-discussions.md) — possibly the same claim (merge candidate)
+- [Students report lack of community, technical problems, and difficulty understanding instructional goals as major barriers to online learning](student-perceived-barriers-online-learning.md) — related

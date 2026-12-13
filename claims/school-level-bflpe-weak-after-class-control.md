@@ -52,3 +52,4 @@ Cross-classified multilevel analysis of the Austrian 2012 national educational s
 - [School-average achievement negatively predicts academic self-concept (BFLPE) and GPA in the comprehensive doubly-latent model](school-average-achievement-negative-compositional-effect-asc-gpa.md) — related
 - [The Big-Fish-Little-Pond effect on mathematics self-concept is negative and statistically significant in all three countries under a fully specified doubly latent model](bflpe-negative-significant-all-countries.md) — related
 - [The BFLPE is stronger in countries whose educational systems are more stratified by achievement, especially for mathematics](bflpe-stronger-ability-stratified-systems-primary.md) — related
+- [Negative effects of school-average achievement on math self-concept (BFLPE)](bflpe-school-average-achievement-negative-msc.md) — related

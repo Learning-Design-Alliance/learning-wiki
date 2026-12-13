@@ -56,3 +56,4 @@ Results of a three-wave random intercept cross-lagged panel model (Model 1) in a
 - [Prior mathematics achievement predicts subsequent intrinsic motivation in mathematics across grades 1 to 4](achievement-predicts-later-math-intrinsic-motivation.md) — related
 - [Intrinsic motivation in mathematics did not predict later mathematics achievement at any time point](math-intrinsic-motivation-does-not-predict-achievement.md) — reports the opposite
 - [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — reports the opposite
+- [Reciprocal effects between math self-concept and math achievement over five secondary school years (REM)](reciprocal-effects-msc-achievement-german-secondary.md) — related

@@ -53,3 +53,4 @@ The authors' framing statement about digital education, presented without eviden
 - [Equitable access emerged as a prominent governance theme, with one-third of panelists explicitly mentioning equity or inclusion](genai-equitable-access-governance-theme.md) — related
 - [Scalability and accessibility gaps persist: software systems struggle to reach under-resourced regions while robot systems face high hardware costs](tutoring-systems-scalability-gaps.md) — related
 - [Technological prerequisites such as internet access and device availability were identified only by the South African panel, with equity of education as a distal outcome](technological-prerequisites-south-african-panel-equity.md) — related
+- [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related

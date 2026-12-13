@@ -49,3 +49,4 @@ Moderator analysis (analog to ANOVA) within the 242-study meta-analysis testing 
 - [Meta-analysis of 242 studies finds a negligible overall gender difference in mathematics performance (d = +0.05)](meta-analysis-negligible-gender-difference-math-d005.md) — a broader claim this one bears on
 - [The gender difference favoring males appears among White samples (d = +0.13) but not ethnic-minority samples (d = −0.05) in U.S. studies](ethnicity-moderates-gender-math-gap-whites-only.md) — related
 - [Gender differences in mathematics performance are negligible in elementary and middle school, peak at d = +0.23 in high school, and decline in college and adulthood](age-moderates-gender-math-gap-peak-high-school.md) — related
+- [Mean gender differences in math ability are negligible, but males are overrepresented in the extreme right tail of the distribution](negligible-mean-math-gaps-male-right-tail-overrepresentation.md) — related

@@ -19,7 +19,7 @@ sources:
 # Three-level RTI prevention model for identifying learning disabilities
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 3 studies (2 causal, 1 quant-synthesis), `q2`–`q3` · 1 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 8 claims (6 for, 2 mixed) · 4 studies (2 causal, 1 quant-synthesis, 1 review), `q2`–`q3` · 1 of 4 report an effect size · 8 claims rest on one study
 
 ## Description
 A response-to-intervention framework that organizes general instruction, targeted tutoring, and special education evaluation around students' measured progress and responsiveness.
@@ -32,6 +32,7 @@ A response-to-intervention framework that organizes general instruction, targete
 - **Response to Intervention as a pre-referral service delivery model**: Response to Intervention (RTI) is a service model "designed to meet the learning needs of students prior to diagnosis and placement in special education settings". It uses universal screening to identify struggling students early so the general education teacher can provide remediation using the regular curriculum supplemented with additional instructional resources, preventing over-representation, misidentification, and labeling of students as learning disabled. The model merges accountability practices of general and special education teachers to ensure students make academic progress, and is supported through IDEIA. The article studies how teachers implement this model in practice. (Carol Hall (2013))
 - **Response-to-intervention (RtI) three-tier framework**: RtI is described as "a prevention oriented approach to learning needs wherein there are direct links from assessment to instruction", with regular ongoing progress monitoring. Its three tiers are "early intervention for prevention of problems for all learners (Tier 1), curriculum modifications for at-risk learners (Tier 2), and instructional treatment for students with specific disabilities (Tier 3)", with Tier 2 typically delivered in small groups. The article stresses RtI is a framework, not an instructional program, and used a Tier 2 small-group format to deliver the PAL lesson plans. (Hooper et al. (2013))
 - **The RtI model as a three-tier framework of increasing intervention intensity for reading difficulties**: The review describes the response to intervention model as an alternative to the IQ-achievement discrepancy model, whose "core components are high-quality classroom instruction, universal assessment, continuous monitoring of progress, research-based interventions, and ﬁdelity of educational interventions". Its peculiarity is that "the more severe the students' needs, the greater the intensity of the intervention". Tier 1 is whole-class preventive instruction with universal screening three times a year; Tier 2 is small-group focused intervention (three to six students, about 40-min daily sessions, monthly monitoring); Tier 3 is individualized intensive intervention (one to three students, 60-min daily sessions, weekly monitoring). The review uses this framework to organize its analysis of identification, monitoring and intervention practices across 31 studies. (Arias-Gundín et al. (2021))
+- **RTI as a multitier prevention and LD-identification framework built on screening, progress monitoring, and layered intervention**: The article describes RTI as an education reform whose essential components are "screening, progress monitoring, research-principled general education instruction, and supplemental intervention." Tier 1 is core classroom instruction, Tier 2 is supplemental small-group tutoring for students who do not meet grade-level expectations, and Tier 3 is intensive, long-term intervention associated with special education. RTI has been codified into federal law as a method for LD identification and is permitted in all 50 states. The framework aims both to prevent academic difficulty and to improve the validity of learning disabilities identification. (Fuchs Lynn S. (2012))
 
 ### Claims
 - [Screening tools in the Three Tier model show a moderate pooled correlation with academic achievement outcomes (r = .51), with very high heterogeneity](../claims/screening-pooled-correlation-r51-three-tier.md) [+M]
@@ -39,6 +40,9 @@ A response-to-intervention framework that organizes general instruction, targete
 - [General education teachers at RTI demonstration schools and comparable schools show no significant difference in self-reported RTI implementation practices](../claims/rti-demonstration-schools-no-difference-self-reported-practices.md) [+M]
 - [PAL lesson plans delivered in a Tier 2 RtI model produced an accelerated rate of growth in writing skills for at-risk second graders](../claims/pal-tier2-accelerated-writing-growth.md) [+M]
 - [At-risk second graders with globally lower cognitive functioning (Low-g latent class) responded most positively to the PAL intervention, with a large effect by fall of third grade](../claims/low-g-latent-class-large-treatment-response.md) [~M]
+- [One-time brief universal screening shows unacceptably high false-positive rates, especially in the early grades](../claims/universal-screening-high-false-positives.md) [+M]
+- [A second stage of screening improves accurate identification of students needing supplemental reading or mathematics intervention](../claims/multistage-screening-accurate-identification.md) [+M]
+- [Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics](../claims/tier2-standardized-approaches-favored.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -52,6 +56,7 @@ A response-to-intervention framework that organizes general instruction, targete
 - Carol Hall, Jamie Mahoney. (2013). Response To Intervention: Research And Practice. Contemporary Issues In Education Research, 6(3). https://www.clutejournals.com
 - Hooper, S. R., Costa, L.-J. C., McBee, M., Anderson, K. L., Yerby, D. C., Childress, A., & Knuth, S. B. (2013). A written language intervention for at-risk second grade students: a randomized controlled trial of the process assessment of the learner lesson plans in a tier 2 response-to-intervention (RtI) model. Ann. of Dyslexia, 63, 44-64. https://doi.org/10.1007/s11881-011-0056-y
 - Arias-Gundín, O.; García Llamazares, A. (2021). Efficacy of the RtI Model in the Treatment of Reading Learning Disabilities. Educ. Sci. 2021, 11, 209. https://doi.org/10.3390/educsci11050209
+- Fuchs Lynn S., Vaughn Sharon. (2012). Responsiveness-to-Intervention: A Decade Later. Journal of Learning Disabilities. https://doi.org/10.1177/0022219412442150
 
 # Three-level RTI prevention model for identifying learning disabilities
 

@@ -53,3 +53,5 @@ First-grade administration of the Working Memory Test Battery for Children to 27
 - [Children with LA show a less severe impairment pattern than children with MLD, differing only on symbolic approximate addition](la-less-severe-pattern-than-mld.md) — related
 - [People with MLD show medium pooled deficits in working memory (g = 0.68) and rapid automatized naming (g = 0.70)](mld-working-memory-ran-deficits.md) — related
 - [Most children with MLD or low achievement exhibit deficits in both domain-general and numerical factors, supporting a multiple deficits view](multiple-deficits-view-number-difficulties.md) — related
+- [Children with MLD show deficits across all math cognition tasks, many partially or fully mediated by working memory or speed of processing](mld-broad-math-cognition-deficits-wm-mediated.md) — related
+- [Children with MLD show substantial deficits on all three working memory components and slower processing speed than both LA and TA children](mld-working-memory-speed-deficits.md) — related

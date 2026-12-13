@@ -68,3 +68,4 @@ Experiment with 53 UCLA undergraduates studying 16 butterfly species, all interl
 - [Increasing temporal spacing between paintings while keeping a blocked-by-artist sequence produces test performance no better than massed presentation (Experiment 1)](temporal-spacing-alone-insufficient-for-induction.md) — related
 - [Interleaving, not temporal spacing, drove the spacing effect in inductive category learning under high memory load](interleaving-not-temporal-spacing-critical-induction.md) — related
 - [Adding temporal spacing to blocked schedules improved classification performance (Experiment 2)](spacing-improves-blocked-classification.md) — related
+- [Spaced study improves classification of novel bird exemplars relative to massed study in young adults](spacing-improves-novel-bird-classification.md) — related

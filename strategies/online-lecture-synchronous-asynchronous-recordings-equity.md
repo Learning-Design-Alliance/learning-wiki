@@ -48,6 +48,7 @@ The article advises lecture-based course instructors to decide whether to delive
 - [Offer course lectures both live and as posted recordings to balance equity of access with schedule and accountability](offer-lectures-synchronous-and-recorded.md)
 - [Pre-recorded Instructional Video](pre-recorded_instructional_video.md)
 - [Begin web-based distance education with asynchronous delivery (prerecorded lectures, presentations, or SMS text messages) before attempting synchronous forms](asynchronous-first-distance-education-rollout.md)
+- [Prerecord lectures, keep a backup plan, and make online courses interactive to solve technical and engagement problems](prerecord-backup-plan-interactive-online-courses.md)
 
 ## Examples
 -

@@ -69,3 +69,4 @@ A z-score analysis of the same experiment contrasted the MP-DP difference in rec
 - [Across item types, items given high recall-likelihood ratings are recalled with greater probability than items given lower ratings](jol-predicts-relative-recall-within-types.md) — related
 - [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings does not alter this effect](spacing-effect-free-recall-dp-beats-mp.md) — related
 - [Items rated for recall likelihood are recalled at a higher overall level than nonrated items, though extra effective study time confounds this](rating-boosts-recall-overall-level.md) — related
+- [Metacognitive judgments (JOLs, CLJs, and confidence judgments) are sensitive to the benefits of spaced study](metacognitive-judgments-sensitive-to-spacing.md) — reports the opposite

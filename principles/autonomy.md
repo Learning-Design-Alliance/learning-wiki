@@ -42,7 +42,7 @@ sources:
 # Autonomy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 86 claims (46 for, 37 mixed, 3 against) · 75 studies (20 causal, 16 associational, 13 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 10 of 75 report an effect size · 78 claims rest on one study
+> **Evidence** · 88 claims (48 for, 37 mixed, 3 against) · 77 studies (21 causal, 16 associational, 14 review, 10 theoretical, 6 qualitative, 6 design, 4 quant-synthesis), `q1`–`q4` · 11 of 77 report an effect size · 80 claims rest on one study
 
 ## Conditional relationship
 
@@ -179,6 +179,8 @@ Read against the model on 2026-10-19. Of the eighteen claims that had gathered h
 - [The opportunity to choose during encoding enhances 24-hour declarative memory even when choices do not affect the memoranda](../claims/choice-opportunity-enhances-declarative-memory.md) [+W] — attached 2026-12-10 from Murty et al. (2015), which proposed "Build simple, content-independent opportunities to choose into learning experiences to enhance declarative memory".
 - [Offering choice over instructionally incidental features increased children's liking of the activity](../claims/cordova-lepper-1996-choice-liking.md) [+W] — attached 2026-12-12 from Cordova et al. (1996), which proposed "Offer learners choice over instructionally incidental features of learning activities"; tests this page's relationship.
 - [Contextualization, personalization, and choice each improved children's learning of order-of-operations material on a delayed written posttest](../claims/cordova-lepper-1996-motivational-context-learning.md) [+W] — attached 2026-12-12 from Cordova et al. (1996), which proposed "Offer learners choice over instructionally incidental features of learning activities".
+- [In a pilot experiment, the purpose manipulation increased the personal meaningfulness of tedious academic tasks relative to a neutral control](../claims/purpose-manipulation-increases-task-meaningfulness.md) [+W] — attached 2026-12-13 from Yeager et al. (2014), which proposed "Design purpose interventions to catalyze students' own reflections rather than telling them what their purpose should be".
+- [Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance](../claims/autonomy-support-choice-engagement-motivation.md) [+W] — attached 2026-12-13 from Lisa Linnenbrink-Garcia et al. (2016), which proposed "Support students' autonomy through opportunities for student decision making and direction"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -58,3 +58,5 @@ Authors' interpretation of the post-hoc comparisons across the comparison and ap
 - [No profile distinguishes more severe, persistent, or specific MLD from less severe MLD on cognitive skills](no-distinct-mld-subtype-profile.md) — reports the opposite
 - [Multidigit skills deficits differentiate number difficulty groups more clearly than single digit processing or domain-general deficits](multidigit-deficits-differentiate-groups.md) — related
 - [Number-processing deficits represent the most pervasive profile, lowering performance across the whole mathematics battery](number-processing-deficit-lowest-across-battery.md) — related
+- [Compared with LA peers, children with MLD use less mature counting procedures, commit more counting and retrieval errors, and rarely use decomposition or retrieval in addition](mld-addition-strategy-deficits-versus-la.md) — related
+- [Children with MLD show deficits across all math cognition tasks, many partially or fully mediated by working memory or speed of processing](mld-broad-math-cognition-deficits-wm-mediated.md) — related

@@ -51,3 +51,4 @@ Within-subjects experiment with 33 Dutch secondary teachers judging anonymous st
 - [A brief cue-diagnosticity intervention did not significantly improve teachers' judgment accuracy, presumably because accuracy was already relatively high](diagnosticity-intervention-no-accuracy-gain.md) — related
 - [When making accurate judgments, teachers used diagnostic cues to a greater extent, but also used non-diagnostic cues (IQ and reading self-concept)](accurate-judgments-greater-diagnostic-cue-use-plus-nondiagnostic.md) — related
 - [The cue-diagnosticity intervention improved teachers' calibration: confidence and judgment accuracy became more aligned](diagnosticity-intervention-improves-calibration.md) — related
+- [Cue-only delayed judgments of learning are highly diagnostic of future performance](cue-only-delayed-jols-diagnostic.md) — related

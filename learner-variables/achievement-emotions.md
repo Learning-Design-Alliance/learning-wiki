@@ -13,7 +13,7 @@ generated:
 # Achievement Emotions
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 329 claims (226 show a difference, 71 mixed, 32 no difference) · 210 studies (77 associational, 68 causal, 19 review, 17 qualitative, 15 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 50 of 210 report an effect size · 325 claims rest on one study
+> **Evidence** · 332 claims (228 show a difference, 72 mixed, 32 no difference) · 212 studies (78 associational, 68 causal, 20 review, 17 qualitative, 15 design, 10 theoretical, 4 quant-synthesis), `q1`–`q4` · 50 of 212 report an effect size · 328 claims rest on one study
 
 ## Description
 Achievement emotions are the emotions learners feel about learning activities (enjoyment, boredom, frustration) and about their outcomes (pride, shame, hope, hopelessness). In control-value theory they arise from how much control a learner feels over an activity and how much they value it. Positive activating emotions such as enjoyment go with engagement and achievement, deactivating ones such as boredom with disengagement, and the relationship runs both ways. Anxiety is an achievement emotion with its own page, [academic anxiety](academic-anxiety.md); enjoyment overlaps with [interest](interest.md).
@@ -374,6 +374,9 @@ Achievement emotions are the emotions learners feel about learning activities (e
 - [Negative activating emotions (anger, anxiety, shame) show variable linkages with learning but negative links with effort and performance](../claims/negative-activating-emotions-variable-learning-effects.md) [~W] — learners who differ on it differ in outcomes
 - [Positive activating emotions (enjoyment, hope, pride) relate positively to motivation, flexible strategies, self-regulation, and GPA](../claims/positive-activating-emotions-linked-to-learning-and-gpa.md) [+W] — learners who differ on it differ in outcomes
 - [Reciprocal emotion-achievement effects are invariant across the three German school tracks and across one-year intervals (developmental equilibrium)](../claims/emotion-achievement-effects-invariant-across-tracks-and-time.md) [+W] — learners who differ on it differ in outcomes
+- [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](../claims/boredom-negatively-related-academic-performance.md) [+M] — learners who differ on it differ in outcomes
+- [Boredom's relations with learning strategies diverge from expectations: no significant correlation with elaboration and a small positive correlation with rehearsal](../claims/boredom-elaboration-null-rehearsal-positive.md) [~M] — learners who differ on it differ in outcomes
+- [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](../claims/control-value-appraisals-shape-achievement-emotions.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

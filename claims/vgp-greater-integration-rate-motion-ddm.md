@@ -55,3 +55,5 @@ Drift diffusion model fits to individual subjects' RT and accuracy data in Exper
 - [Video gaming experience is tentatively associated with greater fluoroscopy-time reduction in simulator training](video-gaming-experience-tentative-fluoroscopy-reduction-association.md) — related
 - [Habitual action video game players show a positive average cognitive advantage of about half a standard deviation (g = 0.55) in cross-sectional studies](avgp-cross-sectional-g-055.md) — a broader claim this one bears on
 - [Action video game training improved reading in dyslexic children while non-action training did not, with generalization limited](action-video-game-training-improved-reading-dyslexia.md) — related
+- [Non-players' visual abilities showed a marked rise from pre-training to post-training after action video game training, in one uncontrolled pre-post study](action-game-training-improves-non-players-visual-attention.md) — related
+- [Habitual video-game players show changes in different aspects of visual attention compared with non-video-game players](habitual-players-differ-in-visual-attention-aspects.md) — related

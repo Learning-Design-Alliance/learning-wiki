@@ -50,3 +50,6 @@ Authors' summary of the randomized trial's spring-of-first-grade impacts: non-sp
 ## Related Claims
 - [Both intervention variants significantly outperformed control on first-grade mathematics outcomes at spring of first grade](significant-first-grade-math-intervention-immediate-effects.md) — related
 - [Speeded strategic practice outperforms nonspeeded practice on arithmetic (ES = 0.44) but not on transfer outcomes](speeded-practice-arithmetic-advantage-es-044.md) — related
+- [Number knowledge tutoring with either form of practice produces stronger mathematics learning than no tutoring for at-risk first graders on all four outcomes](number-knowledge-tutoring-beats-control-first-grade.md) — related
+- [Speeded practice generated far more opportunities to respond than nonspeeded practice](speeded-practice-more-opportunities-to-respond.md) — related
+- [Speeded practice outperforms nonspeeded practice on arithmetic and 2-digit calculations, with comparable effects on number knowledge and word problems](speeded-vs-nonspeeded-practice-outcome-dependent.md) — a broader claim this one bears on

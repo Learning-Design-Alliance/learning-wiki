@@ -62,3 +62,4 @@ Findings from the authors' reading of participants' critical evaluations in the 
 - [Confabulation risk is highest for AI tutoring and lowest for AI-as-student use](confabulation-risk-varies-by-ai-use-case.md) — related
 - [In API-based evaluation, ChatGPT's assessment of technical and conceptual content is irregular and often inaccurate](chatgpt-api-unreliable-technical-assessment.md) — related
 - [GenAI-provided scholarly references were largely inaccurate in an author demonstration](genai-reference-hallucination-demonstration.md) — a narrower finding that bears on this claim
+- [LLMs such as GPT-4 generate citations that do not exist or are irrelevant to the topic, per studies the article cites](llms-generate-nonexistent-or-irrelevant-citations.md) — possibly the same claim (merge candidate)

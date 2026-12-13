@@ -92,3 +92,4 @@ The current page supports a moderate claim about mathematics performance, not a 
 - [Studying worked examples takes far less time than solving the equivalent conventional algebra problems during acquisition](worked-examples-less-acquisition-time-algebra.md) — related
 - [Worked example groups used fewer unnecessary expansion moves, indicating less inappropriate application of previously acquired schemas](worked-examples-reduce-unnecessary-expansion.md) — related
 - [Conventional training generated significantly more initial incorrect solutions than completion training, though errors on condition-independent problems did not differ](conventional-more-incorrect-solutions-than-completion.md) — related
+- [Novice students learn more from studying worked examples than from solving equivalent problems (worked-example effect)](worked-example-effect-novices.md) — a broader claim this one bears on

@@ -53,3 +53,4 @@ Narrative review of perceptual, motor, and cognitive skill-learning studies (e.g
 - [N-back working memory training produces a medium-sized transfer effect to untrained n-back tasks in healthy adults](nback-training-medium-task-specific-transfer.md) — related
 - [VR training simulators develop perceptual-motor skills for machinery operation, but real-world skill transfer remains difficult to assess](vr-simulators-perceptual-motor-skills-transfer-challenge.md) — related
 - [Brain games produce statistically significant cognitive performance gains in older adults, but gains are modest and do not detect improvements over control tasks or produce far transfer](brain-gains-modest-no-far-transfer.md) — related
+- [Perceptual learning, when it occurs, tends to be specific to the trained task, with generalization to new tasks rarely found](perceptual-learning-tends-task-specific.md) — a narrower finding that bears on this claim

@@ -51,3 +51,4 @@ Moderator analyses across the two meta-analyses examined which cognitive domains
 - [Video-game play and mind-brain training literatures suggest the possibility of training selective attention](video-game-and-mind-brain-training-selective-attention.md) — related
 - [Action-video-game training improves only the cognitive abilities targeted by the specific game played, supporting common-elements theory](video-game-training-domain-specific-gains.md) — reports the opposite
 - [Action video game experience enhances a range of perceptual, attentional, and visuomotor skills, with causation established by training studies with active control groups](action-video-game-general-learning.md) — related
+- [Action video game playing is capable of altering a range of visual skills, unlike typical task-specific perceptual learning](action-video-game-playing-alters-range-of-visual-skills.md) — related

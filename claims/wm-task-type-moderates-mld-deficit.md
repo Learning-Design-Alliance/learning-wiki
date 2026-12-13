@@ -66,3 +66,4 @@ Null moderator result within the meta-analysis: numerical content of working-mem
 ## Related Claims
 - [Working memory, processing speed, and verbal comprehension weaknesses are shared across reading and math deficits](shared-wm-speed-verbal-comprehension-rd-md.md) — related
 - [Visuo-spatial working memory and inhibition jointly predict mathematics performance in 9–10-year-old children](visuospatial-wm-inhibition-predict-maths.md) — related
+- [Children with MLD show substantial deficits on all three working memory components and slower processing speed than both LA and TA children](mld-working-memory-speed-deficits.md) — related

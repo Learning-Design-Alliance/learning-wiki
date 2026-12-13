@@ -69,3 +69,4 @@ Task-level comparison of metacognitive efficiency across the three analysed task
 - [Metacognitive sensitivity increases with age between 5 and 8 years, similarly across number and emotion domains](metacognitive-sensitivity-increases-age-5-to-8.md) — related
 - [Metacognitive sensitivity is domain-specific in early childhood: number-domain and emotion-domain measures are uncorrelated](metacognition-domain-specific-early-childhood.md) — reports the opposite
 - [Memory metacognitive efficiency correlates with Wechsler Memory Scale scores, but perceptual metacognition does not](memory-metacognition-correlates-with-wms-scores.md) — related
+- [Meta-d′ is the review's preferred measure of metacognitive sensitivity, robust to bias and interpretable relative to d′](meta-dprime-preferred-metacognitive-sensitivity-measure.md) — related

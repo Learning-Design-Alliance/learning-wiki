@@ -56,3 +56,4 @@ Editors' framing (type e) of the Suthers, Dwyer, Medina and Vatrapu opening arti
 - CSCL theory has contributed more to understanding collaboration and group cognition than to technology design and analytic methodology — related
 - [Openness entails inherent partial understanding of learner actions in collaborative settings](openness-partial-understanding-collaborative-learning.md) — related
 - [CSCL is often based on learners' written argumentative discourse about problem perspectives with the goal of acquiring knowledge](cscl-based-on-written-argumentative-discourse.md) — related
+- [The more a CSCL practice requires transactive application of knowledge, the better that knowledge is learned](transactive-knowledge-application-improves-learning.md) — related

@@ -70,3 +70,4 @@ The review's synthesis of out-of-class activity studies reports that videos are 
 - [Game duration moderates the effect of game-based learning on motivation, with longer game sessions showing a larger effect than shorter sessions](longer-game-sessions-larger-motivation-effect.md) — related
 - [Monitoring tool effects were larger in shorter interventions, contrary to the duration hypothesis](monitoring-effects-larger-shorter-interventions.md) — related
 - [Shorter interventions (15 hours or less) show significantly larger mean effects than interventions of 26 hours or more](shorter-interventions-larger-effects.md) — related
+- [Both shorter (≤63 hours) and longer (>63 hours) intensive interventions produce significant moderate effects, suggesting number of sessions may matter more than hours](sessions-matter-more-than-hours-intensive-reading.md) — related

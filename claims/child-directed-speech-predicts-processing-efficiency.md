@@ -54,3 +54,4 @@ Correlational analysis linking LENA-measured child-directed speech to performanc
 - [Overheard adult speech is unrelated to 24-month vocabulary, unlike child-directed speech](overheard-speech-unrelated-vocabulary.md) — related
 - [Infants' preference for and learning benefit from child-directed speech change over development, with CDS advantages diminishing by the third year](cds-benefits-vary-developmental-window.md) — related
 - [Word discovery algorithm finds no learning advantage for child-directed over adult-directed speech](child-directed-speech-no-word-learning-advantage.md) — related
+- [Differences in maternal speech properties fully mediated an SES-related difference in 2-year-olds' vocabulary](maternal-speech-mediation-ses-vocabulary.md) — related

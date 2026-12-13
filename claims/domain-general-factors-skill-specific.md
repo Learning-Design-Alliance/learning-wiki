@@ -62,3 +62,4 @@ Fixed-order regression analyses for written arithmetic in 258 third graders. Whe
 - [Exploratory findings: learning parameters predict reading speed, passage dictation, and Arabic number reading, but not written calculations](learning-parameters-predict-mixed-tasks-exploratory.md) — related
 - [Complex EF correlates more strongly with applied problem-solving than with calculation, revealing intra-domain variability within math](ef-stronger-with-applied-problems-than-calculation.md) — related
 - [The visuospatial sketch pad uniquely predicted mathematics achievement while the phonological loop uniquely predicted word reading](visuospatial-predicts-math-phonological-reading.md) — related
+- [Cognitive and behavioral performance EF measures show differentiated unique prediction: cognitive measures uniquely predict emergent literacy, behavioral measures uniquely predict social-emotional outcomes](cognitive-vs-behavioral-ef-unique-variance.md) — related

@@ -106,3 +106,4 @@ Planned comparison within the blocked condition of the same experiment showed sp
 - [Study schedule and temporal spacing interact in determining classification performance (Experiment 2)](schedule-spacing-interaction-classification.md) — possibly the same claim (merge candidate)
 - [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](spacing-harms-interleaved-classification.md) — related
 - [Adding temporal spacing to blocked schedules improved classification performance (Experiment 2)](spacing-improves-blocked-classification.md) — a narrower finding that bears on this claim
+- [Attention diminishes across exemplars in massed blocks but not spaced blocks, supporting the attention attenuation hypothesis](attention-attenuation-in-massed-blocks.md) — related

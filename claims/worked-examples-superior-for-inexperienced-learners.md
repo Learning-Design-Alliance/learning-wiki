@@ -52,3 +52,4 @@ Experiment 1, with separate 2 (instructional procedure) x 3 (stages) ANOVAs for 
 - [Split-attention worked examples lose their advantage over conventional practice, while integrated formats restore it](split-attention-effect-in-worked-examples.md) — related
 - [Less knowledgeable learners performed significantly better after worked examples than problem solving in coordinate geometry](worked-examples-benefit-novices.md) — a narrower finding that bears on this claim
 - [The review reports that the modality effect reverses with expertise: audio-visual presentations helped inexperienced learners, but after further training a diagram-only condition showed a substantial advantage](expertise-reversal-modality-effect-review.md) — related
+- [Novice students learn more from studying worked examples than from solving equivalent problems (worked-example effect)](worked-example-effect-novices.md) — a broader claim this one bears on

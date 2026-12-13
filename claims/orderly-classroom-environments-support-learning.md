@@ -55,3 +55,4 @@ The review reports an experimental study (citing Bullard 2013) in which kinderga
 - [Sketching and viewing animations produced the best understanding of a geoscience text, while the photograph condition produced the worst](sketching-animation-best-understanding-photograph-worst.md) — related
 - [During Kid Space sessions, on-task children looked at the projected screen about three-quarters of the time and at physical elements of the room the rest](kid-space-less-screen-attention.md) — related
 - [The authors interpret the real-world group's worst performance as evidence that layout learning is highly sensitive to distraction in crowded group field trips](layout-learning-sensitive-to-distraction.md) — a narrower finding that bears on this claim
+- [Decorated classroom environments consume children's working memory resources and lower test scores](decorated-classroom-consumes-wm-lowers-scores.md) — related

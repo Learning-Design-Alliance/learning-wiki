@@ -13,7 +13,7 @@ generated:
 # Access
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 151 claims (113 show a difference, 26 mixed, 12 no difference) · 115 studies (40 associational, 19 causal, 18 design, 17 review, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 115 report an effect size · 146 claims rest on one study
+> **Evidence** · 151 claims (113 show a difference, 26 mixed, 12 no difference) · 116 studies (40 associational, 19 causal, 18 review, 18 design, 11 qualitative, 7 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 116 report an effect size · 146 claims rest on one study
 
 ## Description
 Whether a learner can perceive and operate the material at all: device, bandwidth, screen reader, captions, motor demands. Distinct from [digital literacy](digital-literacy.md), which is whether they can *drive* it. Access is binary in a way the other dimensions are not — a design that cannot be perceived does not teach less, it teaches nothing — which is why it is checked rather than optimised.

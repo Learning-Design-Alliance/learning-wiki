@@ -1,0 +1,53 @@
+---
+type: claim
+title: Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics
+description: Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics
+id: tier2-standardized-approaches-favored
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-13
+evidence_strength: moderate
+newest_evidence: 2012
+sources:
+  - id: fuchs-lynn-s-2012
+    resource: "https://doi.org/10.1177/0022219412442150"
+    title: "Fuchs Lynn S., Vaughn Sharon. (2012). Responsiveness-to-Intervention: A Decade Later. Journal of Learning Disabilities. https://doi.org/10.1177/0022219412442150"
+    author: Fuchs Lynn S., Vaughn Sharon
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 3
+---
+
+# Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · review `r3` · `q2`
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` The extant evidence favors more standardized approaches for early reading and mathematics, in which schools select packaged interventions based on efficacy for high-priority skills. [→ Fuchs Lynn S. 2012](#fuchs-lynn-s-2012)
+
+## Evidence
+
+### Fuchs Lynn S. 2012
+
+Fuchs Lynn S., Vaughn Sharon. (2012). Responsiveness-to-Intervention: A Decade Later. Journal of Learning Disabilities. https://doi.org/10.1177/0022219412442150
+
+`q2 · i?` · `review · r3`
+
+The review contrasts problem-solving approaches, which select intervention based on individual students' needs, with standardized approaches using packaged validated interventions, and reports the evidence favors the latter for early reading and mathematics. No effect size is printed.
+
+> "The extant evidence favors more standardized approaches for early reading (e.g., D. Fuchs, Compton, Fuchs, & Davis, 2008; Wanzek & Vaughn, 2007) and mathematics (L. S. Fuchs, Compton, Fuchs, Paulsen, Bryant, & Hamlett, 2005; L. S. Fuchs et al., 2012)."
+
+## Discussion
+
+
+## Related Claims
+- [LD prevalence hovered at 4% under validated Tier 2 small-group tutoring mathematics interventions, a small reduction versus the discrepancy system](rti-math-prevalence-4-percent.md) — a narrower finding that bears on this claim
+- [First-graders with mathematics difficulties receiving the Tier 2 early numeracy intervention outperformed comparison students on the aligned TEMI-PM Total Score progress-monitoring measure (g* = .50)](tier2-early-numeracy-intervention-temi-pm-total-gain.md) — a narrower finding that bears on this claim
+- [A standalone tier 2 early literacy intervention did not significantly improve reading or language outcomes relative to an embedded intervention in grades K–2, except for grade 2 spelling](standalone-not-better-than-embedded-tier2-literacy-except-spelling.md) — related
+- [Initial vocabulary knowledge moderated the Tier-2 intervention effect on target word learning, favoring students with higher initial PPVT scores](initial-vocabulary-moderates-target-word-intervention-effect.md) — related
+- [At-risk kindergarten students receiving the ROOTS Tier 2 intervention made significantly greater mathematics gains than at-risk control peers on the TEMA standard score](roots-at-risk-gains-tema-significant.md) — a narrower finding that bears on this claim
+- [Kindergartners with mathematics difficulties randomly assigned to the ROOTS intervention made significantly greater fall-to-spring gains than control students on the NSB, ASPENS, TEMA-3, and RAENS](roots-replication-significant-gains-four-measures.md) — a narrower finding that bears on this claim

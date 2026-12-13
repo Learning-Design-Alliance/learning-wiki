@@ -56,3 +56,4 @@ Cross-sectional correlational analysis of 304 teacher candidates at İnönü Uni
 - [Problem solving skills and communication skills showed a strong positive and significant correlation (r=.822)](pss-cs-positive-correlation-r822.md) — related
 - [Mathematical problem solving, communication, and self-proficiency were positively and significantly correlated](mps-mc-spr-positive-correlation.md) — related
 - [Curriculum engagement was strongly positively correlated with competency development (r = 0.76)](engagement-competency-correlation-r076.md) — related
+- [Universities affected by earthquakes and hurricanes used e-learning tools to continue teaching after disasters](disaster-case-studies-elearning-continuity.md) — related

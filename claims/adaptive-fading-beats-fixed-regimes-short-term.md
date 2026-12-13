@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: weak
 newest_evidence: 2018
+source_checked: 2026-12-13
 sources:
   - id: noroozi-2018
     resource: "https://doi.org/10.1007/s10648-017-9400-z"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-13 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` An empirical study concluded adaptive fading tuned to discourse quality can be much more effective than fixed regimes for internal script development. [→ Noroozi 2018](#noroozi-2018)
@@ -67,3 +68,4 @@ The authors state plainly that "there is no evidence for longer-term effects of 
 - [Adaptive fading with periodic reinforcement yields higher independence than fixed-high or linear-decay scaffolding in simulation](adaptive-fading-beats-fixed-and-linear-scaffolding.md) — related
 - [Fading of instructional support in collaborative argumentation has produced mixed results, with effectiveness depending on the fading criterion used](fading-collaborative-argumentation-mixed-results.md) — related
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
+- [Effects of fading external collaboration scripts are mixed and depend on securing continuous application of the scripted strategy](fading-external-scripts-mixed-effects.md) — related

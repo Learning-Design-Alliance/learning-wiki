@@ -67,3 +67,4 @@ The review attributes this to a pilot randomized study by Gutierrez et al. (2023
 - [Students found the preparatory online learning module useful background for the euthanasia simulation](online-module-useful-background-euthanasia.md) — a narrower finding that bears on this claim
 - [Higher cognitive load during simulation is associated with a reduced odds of subsequently identifying a trained clinical sign](cognitive-load-negatively-associated-diagnostic-performance.md) — related
 - [The module reports design and alignment only, with no measured learning gains or classroom efficacy data](no-efficacy-data-reported-module.md) — reports the opposite
+- [A whole-task hypothesis-driven physical examination with somewhat higher intrinsic cognitive load yielded better backward and forward diagnostic reasoning than a part-task OSCE](hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning.md) — related

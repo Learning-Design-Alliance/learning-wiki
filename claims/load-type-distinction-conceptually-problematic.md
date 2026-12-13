@@ -54,3 +54,4 @@ The review quotes Paas et al. (2004) to show the extraneous/germane distinction 
 - [AI tutoring imposes significantly higher extraneous cognitive load than expert instruction](ai-tutoring-higher-extraneous-cognitive-load.md) — related
 - [Cognitive load theory explains how clinical reasoning learning manages working memory capacity](cognitive-load-theory-clinical-reasoning-working-memory.md) — related
 - [Real-time AI instruction produces significantly higher extraneous cognitive load than in-person expert instruction, with no group differences in intrinsic or germane load](icems-higher-extraneous-cognitive-load.md) — related
+- [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](expertise-reversal-support-should-fade.md) — related

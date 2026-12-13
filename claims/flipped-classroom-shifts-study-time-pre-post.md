@@ -62,3 +62,4 @@ Time-use comparison from the questionnaire of the two groups of 16 students; Tab
 - [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related
 - [TBL students spent significantly more time learning and used more diverse learning methods than lecture-based students](tbl-increases-learning-time-and-method-diversity.md) — reports the opposite
 - [PBL–CBL students spent significantly more recorded time preparing before class than traditional-group students](pbl-cbl-more-preclass-preparation-time.md) — related
+- [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — related

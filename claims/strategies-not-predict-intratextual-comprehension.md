@@ -54,3 +54,4 @@ Hierarchical multiple regression with intratextual comprehension (IntraVT) as th
 - [An emotional connection to nature, rather than conservation knowledge, is a powerful predictor of children's conservation behavior](emotional-connection-predicts-conservation-behavior.md) — related
 - [Prior knowledge significantly predicted comprehension and transfer performance in the replication, and motivation during learning predicted retention](prior-knowledge-motivation-predictors-replication.md) — related
 - [Metacognition and comprehension strategy use are weakly to moderately associated with intertextual integration among K-12 students](metacognition-strategy-use-correlates-intertextual-integration.md) — related
+- [Baseball knowledge predicts comprehension of baseball texts but not non-baseball texts, validating the knowledge measure](baseball-knowledge-predicts-domain-comprehension-selectively.md) — related

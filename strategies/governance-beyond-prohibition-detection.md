@@ -106,6 +106,7 @@ The article recommends that effective institutional governance extend beyond pro
 - [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
 - [Institutions should implement AI literacy training, ethical guidelines, and curriculum redesign for generative AI adoption](institutional-ai-literacy-ethics-curriculum-strategies.md)
 - [Shift institutional professional development toward Pedagogical AI Orchestration and require human validation filters for AI feedback](pedagogical-ai-orchestration-training-and-guardrails.md)
+- [Academic institutions should develop LLM-use guidelines, subscribe to detection tools, provide training, and favor assessment for learning](institutional-guidelines-training-llm-use.md)
 
 ## Examples
 -

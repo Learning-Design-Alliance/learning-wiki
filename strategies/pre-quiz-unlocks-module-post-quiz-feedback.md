@@ -54,6 +54,7 @@ Before class, students complete a short ungraded quiz that gates access to the w
 - [Assign pre-class draft answers with attempt credit to ensure preparation for in-class problem solving](attempt-credit-flipped-classroom-preparation.md)
 - [Use a compulsory but ungraded quiz to verify student familiarity with orientation material](compulsory-ungraded-orientation-quiz.md)
 - [Test-drive draft pre-/post-quizzes with colleagues and former students before first use](test-drive-draft-pre-post-quiz.md)
+- [Reinforce student accountability and preparedness in flipped classrooms via in-class review of pre-class formative quizzes, low-stakes readiness quizzes, and trained small-group facilitators](fc-accountability-facilitator-training-strategy.md)
 
 ## Examples
 -

@@ -56,3 +56,4 @@ Randomized comparison of 38 simulation and 37 lecture PGY-I residents taught by 
 - [The hybrid CBL-SST-simulator model shows no significant difference from lecture-based learning in theoretical knowledge scores](hybrid-cbl-sst-no-difference-theoretical-knowledge.md) — related
 - [Peer-taught simulation leads to equivalent knowledge acquisition compared with physician-taught simulation in an emergency medicine clerkship](peer-taught-simulation-equivalent-knowledge-acquisition.md) — related
 - [Both peer-led and instructor-led debriefing groups made significant knowledge gains from pre-test to post-test](knowledge-gains-both-debriefing-groups.md) — related
+- [Randomized study: medical students taught by trained fourth-year peers performed more operative steps correctly than resident-led groups](peer-assisted-learning-more-correct-steps.md) — related

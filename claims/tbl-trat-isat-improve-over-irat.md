@@ -69,3 +69,4 @@ Discussion of performance results: the authors state the tRAT gain is expected b
 - [Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education](flipped-classroom-higher-irat-scores-dental-rct.md) — related
 - [Instructional style was positively correlated with team readiness assurance test (TRAT) scores after adjustment](instructional-style-positively-correlated-trat.md) — related
 - [Lecture group showed larger IRAT-to-TRAT score gains (98% vs 65%) while the total TRAT difference between formats was not statistically significant](trat-gains-lecture-group-98-percent.md) — related
+- [Eleven of the reviewed TBL programs provided immediate feedback after the tRAT via class discussion, with scratch-off sheets, audience response systems, and scanners as alternatives](tbl-immediate-feedback-methods-review.md) — related

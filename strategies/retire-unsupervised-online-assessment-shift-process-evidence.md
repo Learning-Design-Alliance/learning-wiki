@@ -54,6 +54,7 @@ The article recommends a decisive, discontinuous response to AI capability growt
 - [Match exam format to question type: use open-book for long-answer deep-thinking questions and closed-book or AI-restricted invigilated formats for short-answer recall questions](match-exam-format-to-question-type-llm-era.md)
 - [Redesign assessment toward process- and performance-based, synchronous, and interpersonal formats rather than output-based detection](process-performance-assessment-redesign-strategy.md)
 - [Pivot online assessment from memorization-based questions toward reasoning and application, leveraging online delivery advantages](pivot-online-assessment-reasoning-application.md)
+- [Educators should redesign assignments toward multimodal, higher-order activities and have students check, critique, and improve LLM responses](educator-redesign-assignments-critique-llm-responses.md)
 
 ## Examples
 -

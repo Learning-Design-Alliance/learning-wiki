@@ -68,3 +68,4 @@ RVE meta-regression Model 2 (Table 6) with dosage moderators; log2 duration coef
 - [Most reviewed SEM interventions fell short of recommended large-unit teaching hours and used low weekly frequency](sem-interventions-insufficient-frequency.md) — related
 - [Reviewed studies report that application times of gamified strategies were too short to notice significant changes, and researchers recommend larger groups and longer durations](short-application-times-limit-gamification-effects.md) — related
 - [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](dosage-duration-null-social-communication-asd.md) — related
+- [Both shorter (≤63 hours) and longer (>63 hours) intensive interventions produce significant moderate effects, suggesting number of sessions may matter more than hours](sessions-matter-more-than-hours-intensive-reading.md) — related

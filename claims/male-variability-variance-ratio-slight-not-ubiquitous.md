@@ -68,3 +68,4 @@ Mixed-effects analysis of variance ratios computed parallel to the Study 1 effec
 - [Boys and girls show equal variability in early mathematical performance across all measured tasks](no-gender-difference-variability-early-math-performance.md) — related
 - [Large U.S. probability-sample datasets show small or negligible gender differences (average d = +0.07)](national-datasets-gender-difference-d007.md) — related
 - [Meta-analysis of 242 studies finds a negligible overall gender difference in mathematics performance (d = +0.05)](meta-analysis-negligible-gender-difference-math-d005.md) — related
+- [Distribution differences in mathematical ability do not appear to be a leading or sole cause of female underrepresentation in STEM careers](math-ability-distribution-not-sole-cause-female-stem-gap.md) — a broader claim this one bears on

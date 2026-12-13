@@ -97,3 +97,4 @@ Univariate ANOVAs across TEDS continuous variables; the article reports sex expl
 - [Math interest and recognition positively predict engineering career choice, with a recognition-by-gender interaction stronger for females](math-interest-recognition-predict-engineering-choice.md) — related
 - [Gender differences in AEQ emotions are small and setting-specific, replicating higher female anxiety](aeq-gender-differences-small-setting-specific.md) — a broader claim this one bears on
 - [Females show more mathematics anxiety than males despite similar performance, and mathematics anxiety independently predicts girls' performance after controlling for test anxiety](gender-differences-math-anxiety-girls-performance.md) — related
+- [Single-sex schooling shows mixed academic benefits for girls and no demonstrated advantage in STEM enrollment, advanced course placement, or STEM career choice](single-sex-schooling-mixed-stem-outcomes.md) — related

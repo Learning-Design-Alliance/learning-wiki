@@ -54,3 +54,4 @@ Quasi-experimental study of K-12 pre-engineering physics students (n=41 experime
 - [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
 - [The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-achievement-shs.md) — related
+- [Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE advantage](fc-prepost-grades-significant-osce-null.md) — related

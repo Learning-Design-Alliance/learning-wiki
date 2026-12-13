@@ -69,3 +69,4 @@ Same Model 9 results, lower panel (emotions→relationship). The article reports
 - [Reciprocal associations between relationship quality and emotions are largely equivalent across school domains](domain-equivalence-relationship-emotions-links.md) — related
 - [The strength of reciprocal relationship-emotion associations differs across discrete achievement emotions](emotion-specific-strength-relationship-links.md) — a broader claim this one bears on
 - [Teacher-student relationship quality is positively associated with enjoyment and negatively associated with anxiety and boredom among Chinese college EFL learners](tsrq-associated-with-efl-achievement-emotions.md) — reports the opposite
+- [Boredom is among the most frequently experienced negative emotions in academic situations, reported in 42.2% of episodes](boredom-frequent-negative-academic-emotion.md) — related

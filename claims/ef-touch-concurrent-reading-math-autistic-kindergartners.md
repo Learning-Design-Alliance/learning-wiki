@@ -49,3 +49,4 @@ Multiple regression analyses at kindergarten entry in a longitudinal sample of 6
 - [Preschool working memory–flexibility predicts later math achievement, especially in Grade 3](preschool-wm-flexibility-predicts-math-achievement.md) — a broader claim this one bears on
 - [Among kindergartners with low number sense, attention problems and executive functioning each uniquely predict first-grade mathematics outcomes](ef-attention-unique-predictors-first-grade-math-low-number-sense.md) — a broader claim this one bears on
 - [IQ and working memory are reliable predictors of academic achievement at the beginning of school when domain knowledge is not controlled](iq-and-wm-predict-early-academic-achievement.md) — a broader claim this one bears on
+- [Children's EF skills at the start of prekindergarten predict gains in language/emergent literacy skills and end-of-year behavioral outcomes](initial-ef-predicts-head-start-readiness-gains.md) — related

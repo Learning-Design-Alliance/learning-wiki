@@ -55,3 +55,4 @@ Posttest MANCOVA on 81 students with prior tutor progress as covariate. The arti
 - [Adding self-explanation prompts to tutored practice produced greater explanation ability and conceptual transfer without extra instructional time](self-explanation-prompts-improve-transfer.md) — related
 - [Adding diagram application explanations to practice showed no additive learning benefits over diagram interaction alone](diagram-application-explanations-no-additive-benefit.md) — related
 - [Tutor log data show no condition differences in answer or reason entry times, arguing against extraneous cognitive load as the main explanation for diagram interaction benefits](tutor-log-no-extraneous-load-time-differences.md) — related
+- [Game mechanic selection affects motivation: the numeric condition reported greater situational interest than the rule condition](numeric-mechanic-greater-situational-interest.md) — related

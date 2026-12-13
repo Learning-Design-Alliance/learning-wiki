@@ -72,3 +72,7 @@ Multilevel reanalysis (Seaton et al. 2008c) of Huguet et al. (2001) data from 1,
 - [BFLPE is stronger on the regular class level and strongest on the domain-specific math class level](math-class-strongest-bflpe-course-tracking.md) — related
 - [Prior longitudinal and cross-cultural studies support the BFLPE's temporal development and generalizability](bflpe-longitudinal-cross-cultural-prior-evidence.md) — related
 - [Comparison target, sample size, and publication year do not significantly moderate the BFLPE](bflpe-null-moderators-target-samplesize-year.md) — related
+- [Class-average ability has a negative effect on academic self-concept (the BFLPE) in both Math and French, controlling for individual ability](bflpe-negative-class-average-ability-effect.md) — related
+- [Higher class-average ability predicts higher absolute comparison-level choice: students in high-ability classes deliberately choose more capable comparison targets](class-ability-raises-comparison-level-choice.md) — related
+- [Controlling for perceived relative standing in class eliminates the BFLPE, supporting forced class comparison as its basis](perceived-relative-standing-eliminates-bflpe.md) — related
+- [Imposed comparative evaluation against a chosen target produces contrast: feeling inferior to the target lowers self-concept, and the BFLPE is reduced but remains significant](relative-comparison-choice-contrast-effect.md) — related

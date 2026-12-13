@@ -52,3 +52,4 @@ Subgroup meta-analysis by outcome measure (Table 3). Printed effect sizes: exam 
 - [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80), with larger effects among residents and in theoretical-course settings](flipped-classroom-procedural-skills-medical-education.md) — related
 - Flipped courses show no reduction in academic performance compared with lecture-based courses. — reports the opposite
 - [The flipped classroom alone showed no significant advantage over traditional teaching on class performance, practical assessment, or theoretical examination in this course](fcm-alone-no-advantage-over-traditional.md) — reports the opposite
+- [Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE advantage](fc-prepost-grades-significant-osce-null.md) — reports the opposite

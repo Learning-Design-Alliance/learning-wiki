@@ -48,6 +48,7 @@ Based on their finding that a quarter of students reported academic decline and 
 - [Pursue active curricular innovation and transformation to maintain and improve medical postgraduates' mental health and academic performance](active-curricular-innovation-transformation-medical-postgraduates.md)
 - [Daily teleconferences and interval wellness surveys to protect team psychosocial well-being during remote rotations](daily-teleconference-wellbeing-monitoring-strategy.md)
 - [Develop targeted supportive interventions for female and Italian freshmen and interventions to mitigate the pandemic's emotional impact and help freshmen regain future perspective](targeted-supportive-interventions-pandemic-freshmen.md)
+- [Institutions should conduct scenario planning and build resilience, including robust IT infrastructure, before disaster strikes](scenario-planning-resilience-before-disaster.md)
 
 ## Examples
 -

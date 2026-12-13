@@ -69,3 +69,4 @@ The review reports, citing Janebi and Haghighatpasand (2019), that an adventure 
 - Word analysis of 103 educational digital game studies reveals diverse terminology for the same concept — related
 - [Students gained more productive than receptive vocabulary knowledge, a disparity the authors attribute to the design and format of the tests](productive-exceeds-receptive-test-format.md) — related
 - [Viewing captioned instructional videos significantly improves EFL learners' vocabulary acquisition compared to viewing without captions.](captions-improve-vocabulary-acquisition-efl.md) — related
+- [Game mechanics mismatched with the learning goal produce worse vocabulary learning than observing the same gameplay](mechanic-goal-mismatch-worse-vocabulary-learning.md) — related

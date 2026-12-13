@@ -55,3 +55,4 @@ Observational report from the dental programme's own course evaluations after th
 - [Research-based interactive teaching techniques developed in undergraduate courses can be successfully employed in graduate courses](per-techniques-work-in-graduate-courses.md) — related
 - [A previous direct-lesson introduction of Audacity produced weak engagement and no materials, while the flipped-classroom format produced engagement and educational materials](direct-lesson-vs-flipped-engagement-contrast.md) — related
 - [A fully student-led seminar unit on complex systems research topics was reported to yield high engagement and enrolment growth](student-led-seminars-high-engagement.md) — related
+- [Objective indicators corroborate student-reported engagement in flipped classrooms, including increased attendance and high video access rates](fc-objective-engagement-evidence.md) — related

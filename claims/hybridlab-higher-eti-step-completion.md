@@ -69,3 +69,4 @@ Table 2 reports the overall checklist score as a median of 53% (IQR 23%) in the 
 - [Hybrid-group learners reported significantly higher satisfaction with the module than conventional-group learners, while confidence to pass the final test did not differ](hybridlab-satisfaction-higher-confidence-similar.md) — related
 - [Hands-on CPR, endotracheal intubation, and defibrillation operational scores rose significantly from pre-test to post-test in paediatric postgraduates after integrated simulation with TBL, in a single-group pre-post study](simulation-tbl-improves-paediatric-cpr-skill-scores.md) — related
 - [Change in student confidence after training was greater for cadaver-trained than manikin-trained students](cadaver-training-greater-confidence-gain.md) — related
+- [Randomized study: medical students taught by trained fourth-year peers performed more operative steps correctly than resident-led groups](peer-assisted-learning-more-correct-steps.md) — related

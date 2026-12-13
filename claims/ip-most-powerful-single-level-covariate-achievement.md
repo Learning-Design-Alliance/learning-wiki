@@ -67,3 +67,4 @@ Meta-analytic integration of single-level design parameters estimated from six G
 - [Sociodemographic covariates explain outcome variance at both student and school levels in PISA data](sociodemographic-covariates-explain-l1-l2-variance.md) — related
 - [Pretest scores explain substantial variance in achievement at all levels, with larger proportions at classroom and school levels in secondary than elementary school](pretest-explained-variance-german-grades.md) — related
 - [Sociodemographic covariates are powerful predictors at classroom and school levels (medians R²L2 = .55, R²L3 = .85) but considerably less effective at the student level (median .04)](sociodemographic-r2-by-level-germany.md) — related
+- [Primary-school grades correlate more strongly with secondary-school test scores than secondary-school grades do](primary-grades-correlate-more-with-secondary-test-scores.md) — related

@@ -72,6 +72,7 @@ The article recommends that EBP educational interventions be embedded in institu
 - [Post-course refreshers, support and mentorship, plus preparing placement sites and educating nurses, families and policy makers about palliative care](palliative-transfer-support-strategy.md)
 - [Implement structured professional development that pairs technical skills with pedagogical strategies, hands-on workshops, peer collaboration, and ongoing mentorship](strategy-pedagogy-focused-digital-pd-programs.md)
 - [Introduce PBL gradually with clear guidelines, mentorship, and institutional backing, supported by dedicated teacher training workshops and preparation time](pbl-physics-gradual-introduction-teacher-support.md)
+- [Implement core teacher-education and continuing education courses on student interest development processes](teacher-education-course-interest-development.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 216 claims (121 show a difference, 60 mixed, 35 no difference) · 176 studies (75 causal, 37 associational, 29 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 37 of 176 report an effect size · 207 claims rest on one study
+> **Evidence** · 216 claims (121 show a difference, 60 mixed, 35 no difference) · 177 studies (75 causal, 37 associational, 30 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 37 of 177 report an effect size · 207 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].

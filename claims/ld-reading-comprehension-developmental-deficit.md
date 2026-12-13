@@ -81,3 +81,4 @@ Authors' interpretation of the multiple-group model and split violin and traject
 - [Students with weak initial socio-communicative skills continue to show deficits despite communication training, per the authors' interpretation](weak-initial-interactional-skills-persist.md) — related
 - [Cognitive-academic bidirectional relations appear weaker among disadvantaged children](weaker-bidirectionality-disadvantaged-children.md) — related
 - [After the intervention, performance levels were equalized between children with LD and children with TD in several tasks](intervention-equalized-performance-with-td-peers.md) — reports the opposite
+- [Torgesen's 1977 study found students with reading disabilities used fewer spontaneous strategies and recalled less, but strategy instruction raised recall to levels not significantly different from nondisabled peers](torgesen-1977-strategy-instruction-closed-recall-gap.md) — related

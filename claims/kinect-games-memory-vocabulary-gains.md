@@ -45,3 +45,4 @@ The review reports, citing Kosmas et al. (2019), a mixed-methods study of 52 Gre
 ## Related Claims
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related
 - [Playful active lessons improved preschoolers' vocabulary and narrative comprehension (review reports Cámara-Martínez et al., 2022)](active-lessons-preschool-vocabulary-comprehension.md) — related
+- [Gesture-based activities in a Kinect literacy game enhanced key literacy outcomes for beginning readers](kinect-gestures-enhance-literacy-outcomes.md) — related

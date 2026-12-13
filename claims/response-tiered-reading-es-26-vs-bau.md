@@ -49,3 +49,4 @@ From the multiple-indicator, multilevel growth model fit to the three-year rando
 - [Treatment students' reading growth slope exceeded that of both BaU students and typical readers over the three years](treatment-slope-exceeded-bau-and-typical-readers.md) — related
 - [The intervention produced no statistically significant effects on standardized measures of reading comprehension](no-transfer-to-standardized-reading-comprehension.md) — related
 - [Despite intervention gains, roughly half of students in both conditions remained below a standard score of 85 in reading at posttest](students-remain-below-grade-level-posttest.md) — related
+- [A yearlong Tier 2 reading intervention produced small overall advantages over comparison instruction for sixth-grade struggling readers (median d = +0.16)](tier2-middle-school-reading-small-effects.md) — related

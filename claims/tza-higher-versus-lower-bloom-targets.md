@@ -52,3 +52,4 @@ Target Zone Accuracy results over 2,520 tasks (Table 2) measuring adherence to t
 - [LLMs show a directional asymmetry in educational control: they reliably increase cognitive demand but struggle to lower it](llm-upward-cognitive-shift-asymmetry.md) — a broader claim this one bears on
 - [Cognitive leap is the most prevalent deviation pattern of LLM-generated questions, and fine-grained prompting amplifies upward shifts while suppressing cognitive regression](cogleap-dominant-fgp-suppresses-regression.md) — a broader claim this one bears on
 - [Assignments at the first five levels of Bloom's taxonomy are suited to LLM grading, while Create-level assignments are more challenging for LLMs to assess](bloom-levels-limit-llm-grading-suitability.md) — related
+- [GPT-4 generates college-level biology questions proficiently at lower Bloom's Taxonomy levels but struggles at higher levels](gpt4-question-generation-blooms-taxonomy-levels.md) — reports the opposite

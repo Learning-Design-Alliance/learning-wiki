@@ -122,3 +122,4 @@ The authors meta-analyzed 29 experimental and quasi-experimental studies of stud
 - [Essay quality (AP rubric) did not significantly differ across conditions despite Script&Shift having the highest mean](no-essay-quality-difference-across-conditions.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — a narrower finding that bears on this claim
 - [NAEP 1992: planning-page use was rare and linked to significantly higher writing performance, and frequent revisers outperformed infrequent revisers](naep-planning-revision-writing-performance.md) — related
+- [Meta-analyses identify effective writing and mathematics instructional practices with moderate effect sizes](writing-mathematics-effective-practices-effect-sizes.md) — related

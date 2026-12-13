@@ -95,3 +95,4 @@ Model 3 of the same meta-regression added instructional focus, outcome proximity
 - [The number of training sessions did not predict or moderate reading gains](training-sessions-not-predicting-reading-gains.md) — reports the opposite
 - [Teachers' mediation skills at the 10th session correlated moderately with children's language improvement, suggesting a dose–response relation](mediation-dose-response-language-gains.md) — related
 - [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](dosage-duration-null-social-communication-asd.md) — reports the opposite
+- [Publication year and pretest reading ability did not predict effect sizes of intensive early reading interventions](publication-year-pretest-ability-null-moderators.md) — related

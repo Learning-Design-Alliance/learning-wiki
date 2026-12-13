@@ -51,3 +51,4 @@ Pairwise moderator comparisons in the combined random-effects meta-analysis trea
 - [Monitoring tool effects were larger in shorter interventions, contrary to the duration hypothesis](monitoring-effects-larger-shorter-interventions.md) — related
 - [Game duration moderates the effect of game-based learning on motivation, with longer game sessions showing a larger effect than shorter sessions](longer-game-sessions-larger-motivation-effect.md) — reports the opposite
 - [Spacing of study sessions and video modality mediate learning attitude effects in flipped classrooms](spacing-and-video-modality-mediate-learning-attitude.md) — related
+- [Both shorter (≤63 hours) and longer (>63 hours) intensive interventions produce significant moderate effects, suggesting number of sessions may matter more than hours](sessions-matter-more-than-hours-intensive-reading.md) — reports the opposite

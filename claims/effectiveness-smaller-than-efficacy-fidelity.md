@@ -46,3 +46,4 @@ Cross-study comparison reported in the Findings/Results section of this effectiv
 
 ## Related Claims
 - [Number Rockets participation significantly improves grade 1 at-risk students' TEMA-3 mathematics scores in a large-scale effectiveness trial](number-rockets-tema3-effect-034.md) — related
+- [LD prevalence hovered at 4% under validated Tier 2 small-group tutoring mathematics interventions, a small reduction versus the discrepancy system](rti-math-prevalence-4-percent.md) — related

@@ -47,3 +47,4 @@ Observational analysis of PC1/PC2 scatter plots color-coded by department (Fig 4
 ## Related Claims
 - [Principal component analysis of PORTAAL practices identifies a learner-centered set (volunteer/random-call answers, prompting logic, positive feedback) opposed to an instruction-centered set](portaal-pca-two-teaching-modes.md) — related
 - [Overall intensity of use of the ten PORTAAL practices shows no significant correlation with student exam scores](practice-intensity-no-exam-correlation.md) — related
+- [Chemistry classes tend toward the didactic style while biology classes are relatively more frequently student-centered](discipline-differences-instructional-style.md) — related

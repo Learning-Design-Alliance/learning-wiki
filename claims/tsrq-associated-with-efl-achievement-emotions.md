@@ -57,3 +57,4 @@ Latent structural equation model among 1103 Chinese college EFL learners surveye
 - [EFL PsyCap is negatively associated with academic boredom and positively with behavioural engagement, and boredom negatively predicts engagement and achievement](psycap-boredom-engagement-paths.md) — related
 - [Foreign language enjoyment, boredom, and anxiety each significantly mediate the relationship between social support and English academic achievement](fl-emotions-mediate-support-achievement.md) — related
 - [A 13-week PERMA-based positive education intervention significantly reduced learning-related academic boredom among Chinese college students relative to a control group](perma-pe-intervention-reduces-learning-related-boredom.md) — related
+- [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](control-value-appraisals-shape-achievement-emotions.md) — related

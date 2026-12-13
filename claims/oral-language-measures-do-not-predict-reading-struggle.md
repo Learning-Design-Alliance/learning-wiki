@@ -67,3 +67,4 @@ The guide's summary, in Recommendation 1's carry-out section, of studies contras
 - [A general oral language factor comprising syntax and vocabulary indicators significantly predicts reading comprehension in all grades 4–10, in models whose latent factors together account for 72%–99% of its variance](general-oral-language-factor-predicts-comprehension.md) — reports the opposite
 - The literature review reports multiple ways YouTube can support language learning, including listening skills, reading comprehension and learner autonomy — related
 - [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](code-related-skills-remain-important-throughout.md) — related
+- [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](heritage-language-skills-transfer-english-literacy.md) — reports the opposite

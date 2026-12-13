@@ -73,3 +73,4 @@ Experiment 1 post-study recall; the printed test is "t (94) = 6.45, p < .001" ov
 - [Study time allocation becomes more strategic with age: older learners allocate relatively more time to difficult items, and the easy-difficult allocation gap is larger in the untimed condition](strategic-study-time-allocation-develops-with-age.md) — reports the opposite
 - [Related word pairs were far better recalled than unrelated pairs, while younger and older adults recalled a similar overall proportion of pairs](relatedness-and-age-main-effects-recall.md) — related
 - [Deliberate item selection and self-perpetuating perseverance can conflict: participants choose easy items but persist longest on difficult ones](selection-perseverance-conflict.md) — related
+- [Participants allocate more study time to spaced than massed exemplars, and older adults study longer than young adults](study-time-allocated-spaced-versus-massed.md) — related

@@ -49,3 +49,4 @@ Author-conducted demonstration repeating quantitative and qualitative prompts in
 - [GPT-2 generates different text for the same prompt across repeated runs, demonstrating its stochastic output](gpt2-stochastic-output-varies-across-runs.md) — a narrower finding that bears on this claim
 - [The GPT-4o question generator repeatedly asked the same questions, an issue the authors attribute to zero temperature and prompts that did not emphasize adapting to learner responses](cl-gpt4o-repeated-questions-limitation.md) — related
 - [Detection-oriented integrity approaches are increasingly misaligned with GenAI-augmented assessment (theoretical argument)](detection-approaches-misaligned-genai-assessment.md) — related
+- [The same prompt submitted simultaneously by three researchers returned three responses of different quality, illustrating LLM output inconsistency](llm-same-prompt-different-quality-responses.md) — related

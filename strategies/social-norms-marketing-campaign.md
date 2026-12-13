@@ -85,6 +85,7 @@ The strategy rests on the social-psychological finding that pluralistic ignoranc
 - [Belonging Interventions](belonging-interventions.md) — same social-perception mechanism applied to academic identity
 - [Public Commitment](public_commitment.md) — complementary: visible peer behavior creates the norms the campaign publicizes
 - [Withhold peer-comparison feedback until a significant percentage of the group has achieved high performance, to accommodate social pressure](withhold-peer-comparison-until-group-performance-high.md)
+- [Combine social marketing campaigns with community-based interventions to increase physical activity in adolescent girls](social-marketing-community-interventions-girls-activity.md)
 
 ## Examples
 - **Northern Illinois University** — the landmark social norms alcohol campaign (1990s) reported sustained reductions in heavy drinking through repeated "most students drink moderately" messaging ([http://www.socialnorms.org](http://www.socialnorms.org), archived).

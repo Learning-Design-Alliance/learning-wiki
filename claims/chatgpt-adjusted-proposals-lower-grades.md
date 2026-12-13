@@ -49,3 +49,4 @@ The article reports, citing reference [6], a study of asking LLMs to write and e
 - [Prior studies summarised in one article report that students rate instructor feedback above AI-generated feedback, and rate AI feedback lower once they know its origin](students-prefer-human-feedback-over-ai.md) — related
 - [Gender and culture influence how proposals are written and how successful they are, and dual-anonymous peer review at ESO has not cancelled the gender gap in proposal success rates](gender-bias-proposal-review.md) — related
 - [GenAI can provide personalised feedback in group work, but the depth of personalisation is contested](genai-personalised-feedback-contested-depth.md) — related
+- [ChatGPT generates more in-depth and fluent feedback that coherently summarises student performance compared to human educators](chatgpt-feedback-more-in-depth-than-human-educators.md) — related

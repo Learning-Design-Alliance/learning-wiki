@@ -52,3 +52,4 @@ Whole-brain group by time ANOVA on fMRI data from 40 children (n = 23 exercise, 
 - [Acute moderate-intensity treadmill walking selectively improves inhibitory control on incongruent flanker trials in preadolescent children](acute-walking-improves-inhibition-incongruent-flanker.md) — related
 - [No significant group by time differences in antisaccade or flanker task performance despite brain activation changes](no-performance-changes-despite-activation-changes.md) — related
 - [Acute moderate-intensity aerobic exercise improves children's inhibitory control and selectively improves reading achievement](acute-quantitative-exercise-improves-inhibitory-control-reading.md) — related
+- [Acute treadmill walking does not change flanker reaction time in preadolescent children](acute-exercise-no-flanker-rt-effect-children.md) — related

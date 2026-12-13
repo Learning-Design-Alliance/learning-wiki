@@ -53,6 +53,7 @@ The evaluation's development recommendation for PAL: address inconsistent delive
 - [Increase school consultation and broaden recruitment when implementing B2S at scale](b2s-scale-up-adaptations-strategy.md)
 - [Trials of school-based physical activity should combine objective activity assessment with qualitative fidelity assessment and a pilot phase](objective-assessment-plus-fidelity-assessment-strategy.md)
 - [Support Head Start teachers with manualized enrichment curricula plus weekly mentoring to raise implementation fidelity of research-based practices](manualized-curriculum-with-weekly-mentoring-fidelity-strategy.md)
+- [Prepare scale-up readiness supports: cost tools, materials, training, technical assistance, fidelity monitoring, and recruitment systems](scaleup-readiness-supports-strategy.md)
 
 ## Examples
 -

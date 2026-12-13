@@ -51,6 +51,7 @@ Debriefing is described as one of the most important features of in situ SET and
 - [Three-phase debriefing (reaction, analysis, summary) with formative critical-actions feedback](three-phase-debriefing-ecpr-simulation-strategy.md)
 - [In-situ simulation case with three consecutive crisis elements and GAS-model debriefing for bronchoscopy team training](in-situ-bronchoscopy-crisis-simulation-case-strategy.md)
 - [Three-phase debriefing (meeting, analysis, summary) after the simulated scene](three-phase-debriefing-meeting-analysis-summary.md)
+- [Four-element post-operative debriefing: reflection, rules, reinforcement, correction](four-element-postoperative-debriefing.md)
 
 ## Examples
 -

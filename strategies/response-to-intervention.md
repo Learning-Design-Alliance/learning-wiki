@@ -106,6 +106,8 @@ RTI replaces a wait-to-fail referral model with proactive, data-based prevention
 - [Use diagnostic and biweekly progress-monitoring data to individualize intensive small-group reading instruction within a clinical teaching model](data-driven-individualized-small-group-reading-strategy.md)
 - [Differentiate non-responsive students into subgroups and match them to qualitatively different or more intensive interventions](differentiate-nonresponders-tailored-instruction.md)
 - [Allow direct referral from Tier 1 to Tier 3 for students who cannot learn in a group setting](flexible-tier1-to-tier3-referral.md)
+- [Use multistage screening to simultaneously route students to short-term tutoring or immediate intensive intervention](multistage-screening-routing-strategy.md)
+- [Use a time-limited small-group number sense intervention as Tier-style prevention within response-to-intervention models](number-sense-intervention-rti-prevention-strategy.md)
 
 ## Examples
 - **Early reading RTI in Minnesota and Ohio statewide initiatives** — universal DIBELS screening three times per year, with Tier 2 small-group phonics intervention and weekly oral-reading-fluency monitoring; both states documented reduced special education identification rates in participating districts.

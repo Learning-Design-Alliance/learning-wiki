@@ -69,6 +69,7 @@ Playful spaces work because they lower the social and cognitive cost of experime
 - [Provide open-ended, making-focused environments with space to experiment and invent as a route to powerful mathematical discoveries](open-ended-making-environments-math-discoveries.md)
 - [Open-ended group exploration: let students build the largest and most exotic nuclei and submit their discoveries](open-group-exotic-nuclei-building-strategy.md)
 - [Playful service-learning project: student groups design games for real special-needs cases and donate them to schools](playful-sl-game-design-donation-project.md)
+- [Design games for graceful failure so failure becomes an expected step in learning](graceful-failure-design-strategy.md)
 
 ## Examples
 - **[Scratch](https://scratch.mit.edu)** — MIT's block-based coding environment; learners build projects with immediate visual feedback and no penalty for broken code, embodying a playful digital space.

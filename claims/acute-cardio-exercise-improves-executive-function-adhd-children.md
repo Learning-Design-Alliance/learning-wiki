@@ -79,3 +79,4 @@ The review reports improved academic performance "in both children with ADHD and
 - [In university students, walks or sitting in natural settings after cognitive fatigue improve some attention and working memory measures, with null results for others](green-exposure-university-cognitive-benefits.md) — related
 - [Swimming training improves academic performance in reading comprehension, math, and pass marks in children with ADHD](swimming-improves-academic-performance-adhd.md) — a narrower finding that bears on this claim
 - [Acute physical activity significantly improves processing speed, attention and inhibition, but not cognitive flexibility or working memory](acute-pa-domain-effects.md) — related
+- [Acute exercise improves reading achievement on the WRAT3 but not spelling or arithmetic](acute-exercise-improves-wrat3-reading-only.md) — related

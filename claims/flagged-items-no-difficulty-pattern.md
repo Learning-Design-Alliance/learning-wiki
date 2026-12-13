@@ -52,3 +52,4 @@ Descriptive examination of histograms (Figure 3.5) plotting original item diffic
 - [Both item-level and test-level analyses indicate the MAP Growth measurement scales are remaining stable](map-growth-scales-remaining-stable.md) — related
 - [The number of flagged items was unrelated to equating order, and flagged items showed no meaningful content-property pattern](flagged-items-unrelated-to-equating-order-and-content.md) — related
 - [Average drift in MAP Growth item difficulty estimates is negligible across subjects, with original-new correlations above 0.99](map-growth-average-difficulty-drift-negligible.md) — related
+- [Average effect sizes in most thematic subgroups show non-linear dynamics over time, with different patterns per subgroup](effect-size-temporal-dynamics-nonlinear-by-subgroup.md) — related

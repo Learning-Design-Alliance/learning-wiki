@@ -55,3 +55,4 @@ Narrative review synthesis attributing this identification to Dewaele and collea
 - [Over six months, English vocabulary, relative monitoring accuracy and metacognitive control improved, and boredom increased, while enjoyment and anxiety showed no significant change](developmental-changes-l2-metacognition-emotions-t0-t1.md) — related
 - [Academic emotions—enjoyment, anxiety, and boredom—mediate the association between perceived AI-adaptive environments and SRL, accounting for 54.8% of the total effect](academic-emotions-mediate-ai-environment-srl.md) — related
 - [Individual differences such as trait emotional intelligence and learner autonomy shape emotional experiences during language development](individual-differences-shape-sla-emotion-dynamics.md) — related
+- [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](control-value-appraisals-shape-achievement-emotions.md) — related

@@ -113,3 +113,4 @@ Content analysis of risks/limitations across the 18 included studies, coded into
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
 - [Privacy concerns, algorithmic biases, and the digital divide challenge the integration of AI in education](privacy-concerns-algorithmic-biases-and-the-digital-divide-challenge-ai-in-education.md) — related
+- [A systematic review found 92% of GenAI tools used for supporting learning are transparent only to AI experts, not to educators, students, or other stakeholders](92-percent-genai-learning-tools-transparent-only-to-experts.md) — related

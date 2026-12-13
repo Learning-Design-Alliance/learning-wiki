@@ -49,3 +49,4 @@ The review's issues synthesis reports "the mental expenditure posed on trainees"
 - [The authors attribute the trainee–instructor competency rating gap to lack of timely feedback and heavy instructor workloads, drawing on interviews with trainee nurses only](qualitative-explanation-competency-gap-feedback-workload.md) — related
 - [Evaluation-system factors—doubted anonymity, insufficient feedback, tight timing, heavy workload, and unclear indicators—drive self-protective and arbitrary SET scoring](evaluation-system-factors-anonymity-feedback-timing.md) — related
 - [Only four formative assessment strategies appear in interpreter-training research, with self-assessment most common (75%)](four-strategies-self-assessment-dominant-interpreter-training.md) — related
+- [De-biasing strategies are judged insufficient for improving trainees' monitoring of clinical reasoning](de-biasing-insufficient-clinical-reasoning-monitoring.md) — related

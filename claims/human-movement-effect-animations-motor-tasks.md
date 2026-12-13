@@ -60,3 +60,4 @@ A theoretical review in cognitive load theory, which reports two studies by othe
 - [Students' metacognitive reflections recommend instructors use concrete experiments and practical movement situations when teaching graphical representation](instructor-concrete-experiments-recommendation.md) — related
 - [Physics teachers at the surveyed schools rely on static, non-interactive media and have not widely adopted interactive multimedia](static-media-dominance-teacher-barriers.md) — related
 - [Motion graphic animation video produces significantly higher fifth-grade science cognitive achievement than still-picture media](motion-graphic-video-improves-science-achievement.md) — related
+- [Students engaging with a virtual tutor imitating human-like emotional behavior showed superior learning outcomes to those with a non-emotional tutor, per a cited study](emotional-virtual-tutor-superior-learning-outcomes.md) — related

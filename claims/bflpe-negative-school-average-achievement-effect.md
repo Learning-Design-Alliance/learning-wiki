@@ -77,3 +77,4 @@ Multilevel latent contextual analysis of the same German student sample comparin
 - [Class/school average achievement has a significant negative effect on student academic self-concept (BFLPE), pooled β = −0.28](bflpe-pooled-negative-effect-asc.md) — a broader claim this one bears on
 - [No significant latent interaction between gender and individual achievement on academic self-concept](no-gender-by-achievement-interaction-self-concept.md) — related
 - [No significant school-to-school variation in the effect of individual achievement on academic self-concept](random-slopes-no-school-variation-ach-asc.md) — related
+- [Class-average ability has a negative effect on academic self-concept (the BFLPE) in both Math and French, controlling for individual ability](bflpe-negative-class-average-ability-effect.md) — related

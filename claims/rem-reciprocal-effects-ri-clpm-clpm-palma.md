@@ -112,3 +112,5 @@ Reanalysis of the PALMA longitudinal study (five annual waves of mathematics dat
 - [Effort and math achievement show a reciprocal longitudinal relationship](reciprocal-effort-achievement-relationship.md) — related
 - [Students' prior outcomes predict later parental homework involvement, indicating reciprocal effects](reciprocal-effects-homework-involvement-outcomes.md) — related
 - [The correlation is higher in longitudinal designs than in concurrent assessments, and is significant in both predictive directions](longitudinal-designs-show-higher-correlations.md) — related
+- [Developmental equilibrium: paths are invariant across Years 5 through 9](developmental-equilibrium-path-invariance-years-5-9.md) — related
+- [Reciprocal effects between math self-concept and math achievement over five secondary school years (REM)](reciprocal-effects-msc-achievement-german-secondary.md) — possibly the same claim (merge candidate)

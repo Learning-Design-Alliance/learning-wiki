@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 766 claims (403 show a difference, 205 mixed, 158 no difference) · 548 studies (301 associational, 156 causal, 31 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 76 of 548 report an effect size · 755 claims rest on one study
+> **Evidence** · 770 claims (407 show a difference, 205 mixed, 158 no difference) · 550 studies (302 associational, 156 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 77 of 550 report an effect size · 759 claims rest on one study
 
 ## How to read this page
 
@@ -898,6 +898,10 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Women are less likely than men to identify as engineers, with first-year women below 50% identification](../claims/women-less-likely-identify-as-engineers.md) [+W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [The flipped classroom improvement in respiratory pathophysiology was significant in male students but not in female students, and males outperformed females in 2018](../claims/fc-gender-difference-improvement.md) [~M] — an instructional effect differs by group
 - [Childhood self-control's predictive implications were equally evident among boys and girls, though girls showed higher mean self-control](../claims/self-control-gender-similar-prediction.md) [-M] — an instructional effect differs by group
+- [Gender differences in lifestyle values and work-family balance preferences emerge in adulthood and contribute to women leaving math-intensive STEM](../claims/lifestyle-values-work-family-balance-stem-attrition.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Girls were less active than boys in nearly all countries, with 27 countries at 90% or more insufficient activity for girls versus two for boys](../claims/girls-less-active-nearly-all-countries.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Large gender differences in career preferences: males prefer working with objects, females with people, and communal goals pull women away from math-intensive STEM](../claims/large-gender-differences-in-people-versus-things-career-preferences.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Relative cognitive strengths predict STEM career choice better than absolute ability, with women more likely to hold balanced math-verbal profiles](../claims/relative-cognitive-strengths-predict-stem-career-choice.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

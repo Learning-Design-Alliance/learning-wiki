@@ -46,3 +46,4 @@ Analysis of clicker-episode percentages for 25 instructors from nine departments
 
 ## Related Claims
 - [Campus-wide clicker use falls into three predominant modes: Peer Discussion, Individual Thinking, and Alternative Collaboration.](three-modes-of-clicker-use.md) — a broader claim this one bears on
+- [Individual STEM faculty vary instructional style within a course, and at least four observations are needed for reliable characterization](four-observations-reliable-teaching-characterization.md) — related

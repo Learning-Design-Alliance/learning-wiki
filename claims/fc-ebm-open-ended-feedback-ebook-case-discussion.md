@@ -73,3 +73,4 @@ Student feedback quoted verbatim in the open-ended questions analysis; some stud
 - [For complex problem-solving, eBook learning produced significantly smaller knowledge gains than both eCase learning and case-based classroom teaching, which performed comparably](ebook-inferior-for-complex-problem-solving.md) — related
 - [A small number of MF + CBL students did not favour the model because it was more time consuming and energy consuming than self-study](mf-cbl-time-energy-dissatisfaction.md) — related
 - [Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability](tfc-student-experience-reported-competency-gains.md) — related
+- [Flipped classroom approaches do not significantly, consistently, or meaningfully improve medical student examination performance, despite positive student perceptions of learning gains](fc-inconsistent-exam-performance-gains.md) — related

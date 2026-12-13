@@ -88,3 +88,4 @@ Questionnaire with five-point Likert scales and open-text feedback in both user-
 - [Pedagogical challenges of AI in science education include limited subject-matter comprehension, contextual adaptability, model variability, and ethical risks such as data fabrication](ai-science-education-pedagogical-challenges.md) — related
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related
+- [The same prompt submitted simultaneously by three researchers returned three responses of different quality, illustrating LLM output inconsistency](llm-same-prompt-different-quality-responses.md) — related

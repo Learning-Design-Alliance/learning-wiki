@@ -69,3 +69,4 @@ Online experiment with 102 Mechanical Turk participants studying photos of eight
 - [Study schedule and temporal spacing interact in determining classification performance (Experiment 2)](schedule-spacing-interaction-classification.md) — related
 - [Adding temporal spacing to interleaved schedules marginally decreased classification performance (Experiment 2)](spacing-harms-interleaved-classification.md) — related
 - [Adding temporal spacing to blocked schedules improved classification performance (Experiment 2)](spacing-improves-blocked-classification.md) — related
+- [Spaced study improves classification of novel bird exemplars relative to massed study in young adults](spacing-improves-novel-bird-classification.md) — related

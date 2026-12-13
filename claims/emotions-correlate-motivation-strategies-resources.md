@@ -87,3 +87,6 @@ Same correlational dataset (N = 230 university students). The authors report rel
 - [Physics interest was strongly correlated with interest/enjoyment, value/usefulness, autonomy, and performance-approach orientation](physics-interest-intrinsic-motivation-correlations.md) — related
 - [Hopelessness and boredom show uniformly negative linkages with motivation, strategies, self-regulation, and performance](negative-deactivating-emotions-uniformly-negative-linkages.md) — related
 - [Positive activating emotions (enjoyment, hope, pride) relate positively to motivation, flexible strategies, self-regulation, and GPA](positive-activating-emotions-linked-to-learning-and-gpa.md) — possibly the same claim (merge candidate)
+- [Achievement boredom relates positively to attention problems and negatively to intrinsic motivation, effort, and self-regulation of learning](boredom-attention-motivation-effort-selfregulation.md) — a narrower finding that bears on this claim
+- [Boredom is among the most frequently experienced negative emotions in academic situations, reported in 42.2% of episodes](boredom-frequent-negative-academic-emotion.md) — related
+- [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — related

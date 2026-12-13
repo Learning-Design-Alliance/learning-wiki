@@ -57,3 +57,4 @@ Comparison of self-reported study times before and after class between the two g
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — related
 - [Students spent less total time doing activities than reading pages, arguing against time-on-task as an explanation for the doing advantage](doing-time-less-than-reading-time.md) — related
 - [PBL–CBL students spent significantly more recorded time preparing before class than traditional-group students](pbl-cbl-more-preclass-preparation-time.md) — related
+- [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — related

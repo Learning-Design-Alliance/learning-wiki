@@ -50,3 +50,5 @@ Pre-registered online mixed-factor experiment with 481 younger and older adults 
 - [Exploratory analyses suggest older adults' negative reactivity was specific to unrelated word pairs, with no reactivity for related pairs in either age group](older-adults-negative-reactivity-unrelated-pairs-exploratory.md) — a narrower finding that bears on this claim
 - [Making JOLs is not a neutral act: metacognitive ratings reactively affect subsequent learning, so experiments need judgment-free conditions](jol-reactivity-requires-judgment-free-control-condition.md) — a broader claim this one bears on
 - [Both JOLs and JOFs reactively enhance cued recall of word pairs, with minimal difference between their reactivity effects](jol-jof-reactivity-word-pairs-cued-recall.md) — related
+- [Making JOLs improves cued recall of related word pairs relative to not making JOLs](jols-improve-cued-recall-related-pairs.md) — related
+- [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) — reports the opposite

@@ -54,3 +54,4 @@ Qualitative synthesis of four inhibition studies using the flanker task, Stroop 
 - [Acute moderate-intensity treadmill walking selectively improves inhibitory control on incongruent flanker trials in preadolescent children](acute-walking-improves-inhibition-incongruent-flanker.md) — related
 - [Acute moderate-intensity aerobic exercise improves children's inhibitory control and selectively improves reading achievement](acute-quantitative-exercise-improves-inhibitory-control-reading.md) — related
 - [Qualitative exercise interventions provide only limited support for the mental-engagement hypothesis, and few studies isolate task complexity](limited-support-mental-engagement-hypothesis.md) — related
+- [Acute moderate treadmill walking improves response accuracy on incongruent flanker trials in preadolescent children](acute-exercise-improves-incongruent-flanker-accuracy-children.md) — related

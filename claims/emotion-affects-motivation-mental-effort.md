@@ -63,3 +63,4 @@ Theoretical argument from the article's abstract, the fourth perspective. It pro
 - [Learners report paying more attention during learning with a positive instructor than with a negative instructor.](positive-instructors-attention-video.md) — a narrower finding that bears on this claim
 - [Culture-based education positively impacts student social-emotional well-being and math and reading test scores](culture-based-education-wellbeing-and-scores.md) — related
 - [In a digital game-based learning setting, self-efficacy and learning motivation positively affect learning performance, and emotional state negatively affects learning motivation and self-efficacy](sct-paths-dgbl-motivation-performance.md) — a narrower finding that bears on this claim
+- [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](control-value-appraisals-shape-achievement-emotions.md) — related

@@ -60,3 +60,4 @@ One-week delayed post-test in the same 14-participant between-subjects experimen
 - [All four instructional approaches, including a two-sentence reminder, produced durable learning-oriented prompting gains that persisted six weeks later](brief-instruction-durable-prompting-gains.md) — related
 - [Learning by teaching with an LLM-simulated beginner student shifts vocabulary posttest score distributions positively at three and seven days, suggesting high memory retention relative to a baseline without LLMs](cl-llm-lbt-vocabulary-retention-3-7-days.md) — related
 - [Metaverse-based vocabulary lessons showed significantly higher delayed retention than traditional instruction on a test taken 25 days after the post-test](mblt-vocabulary-retention-advantage.md) — related
+- [Game mechanics mismatched with the learning goal produce worse vocabulary learning than observing the same gameplay](mechanic-goal-mismatch-worse-vocabulary-learning.md) — related

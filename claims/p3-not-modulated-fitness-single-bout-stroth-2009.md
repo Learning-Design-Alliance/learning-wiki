@@ -56,3 +56,4 @@ A null ERP finding from Stroth et al. (2009), reported in this review, in which 
 - [Acute moderate aerobic exercise speeds children's reaction times without improving accuracy, with greater speed gains on choice than simple reaction time tasks](acute-exercise-speeds-reaction-time-not-accuracy.md) — related
 - [A 9-month classroom-based physical activity intervention did not affect executive functions, aerobic fitness, or body mass index in 7-year-olds](active-math-no-effect-secondary-outcomes.md) — related
 - [Physically fit children show faster cognitive processing and greater attention allocation on EEG measures than less fit children](fit-children-faster-processing-greater-attention-eeg.md) — related
+- [Acute exercise increases P3 amplitude, with selective effects for incongruent trials at centro-parietal sites](acute-exercise-increases-p3-amplitude-children.md) — reports the opposite

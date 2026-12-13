@@ -53,3 +53,4 @@ Full MSEM models with classroom conditions and appraisals as latent predictors a
 - [Student teachers experience enjoyment as the predominant emotion during practicum lessons, with intense anxiety in about 14% of lessons](student-teachers-enjoyment-predominant-anxiety-14-percent.md) — related
 - [Perceived control and value are antecedents of enjoyment and anxiety in technology-based learning, with enjoyment positively and anxiety negatively related to both appraisals](tble-enjoyment-anxiety-control-value-appraisals.md) — related
 - [Students report significantly higher positive emotions during ESL lessons, with no significant change in negative emotions or anxiety](esl-increases-student-positive-emotions.md) — related
+- [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](control-value-appraisals-shape-achievement-emotions.md) — related

@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/reporting-standards-benefits.md
+---
+
+# Revision history: [claims/reporting-standards-benefits](../claims/reporting-standards-benefits.md)
+
+### 2026-12-13 · ingest · process:wiki-ingest
+Ingested from cc-2008-reporting-standards-for-research-in-psychology-why-do-we-need-th (Reporting standards for research in psychology: Why do we need them? What might they be?) via eval_harness.py + ingest_extractions.py

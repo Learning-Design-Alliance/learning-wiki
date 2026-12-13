@@ -51,6 +51,7 @@ Midway through the semester, students write a 2-4 page ACS-style mini review on 
 
 - [Detect machine-generated writing by checking citations, originality, factual errors, grammar, contextual awareness, and with language-analysis tools](detect-chatgpt-writing-signs-and-tools.md)
 - [Cautious, verified use of ChatGPT with critical cross-referencing of AI-provided sources](cautious-verified-chatgpt-use-strategy.md)
+- [Teach learners to critically evaluate AI-generated content by cross-referencing reliable sources, questioning plausibility, and recognising hallucination signs](critical-evaluation-of-ai-generated-content-strategy.md)
 
 ## Examples
 -

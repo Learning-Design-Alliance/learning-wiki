@@ -144,3 +144,4 @@ Do not conflate example→problem pairs with completion problems: the latter omi
 - Prior laboratory research shows interleaving worked examples with problems improves learning for novices — related
 - [A fully learned curriculum (deterministic ordering of generator inputs) makes GTN training more effective than other curriculum variants](gtn-full-curriculum-outperforms-other-variants.md) — related
 - [Review reports cases sequenced task support stepwise from worked-out demonstration toward independent execution of the full procedure](4cid-case-support-fading-to-independent-execution.md) — related
+- [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — related

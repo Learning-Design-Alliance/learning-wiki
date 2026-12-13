@@ -56,3 +56,4 @@ Semi-experimental pre-test/post-test study with two groups of 30 medical student
 - [Medical students taught with combined CBL/FC outperform lecture-based peers on clinical case scenarios in nephrology bedside teaching](cbl-fc-superior-clinical-case-scenario-nephrology.md) — related
 - [Flipped learning effects are significantly larger in practical subjects than in theoretical subjects (Q = 13.59, p < 0.001)](subject-type-moderates-flipped-learning-effect.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — a broader claim this one bears on
+- [In a flipped anatomy course, students outperformed conventionally taught peers on assessment items assessing higher levels of cognition but not on knowledge items](fc-anatomy-higher-cognition-items.md) — related

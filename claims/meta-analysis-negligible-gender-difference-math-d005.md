@@ -72,3 +72,4 @@ Meta-analysis of 242 articles, 441 samples, and 1,286,350 people, using a mixed-
 - [The magnitude of the gender difference varies with sample selectivity: d = +0.07 for general-population samples versus d = +0.40 for highly selective samples](sample-selectivity-moderates-gender-math-gap.md) — a narrower finding that bears on this claim
 - [Publication year did not significantly predict gender differences in mathematics performance from 1990 to 2007](no-publication-year-trend-gender-difference.md) — related
 - [Males show a small overall advantage in mathematics performance (d = 0.083) across studies published 2010–2022](small-overall-male-advantage-mathematics-meta-analysis.md) — reports the opposite
+- [Mean gender differences in math ability are negligible, but males are overrepresented in the extreme right tail of the distribution](negligible-mean-math-gaps-male-right-tail-overrepresentation.md) — possibly the same claim (merge candidate)

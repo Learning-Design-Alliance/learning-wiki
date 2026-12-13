@@ -82,3 +82,4 @@ Test II followed study phase II, in which participants studied six new artists w
 - [Interleaved practice yields better auscultation performance than blocked practice in nursing students' diagnostic training](interleaved-practice-better-auscultation-than-blocked.md) — related
 - [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — related
 - [Interleaving, not temporal spacing, drove the spacing effect in inductive category learning under high memory load](interleaving-not-temporal-spacing-critical-induction.md) — related
+- [Classification performance is better for studied than for novel exemplars across the experiments](classification-better-studied-than-novel-exemplars.md) — related

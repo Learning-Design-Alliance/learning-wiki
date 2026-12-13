@@ -13,7 +13,7 @@ generated:
 # Instinct, Drive, and Arousal Theories
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (1 mixed, 1 against) · 2 studies (1 associational, 1 theoretical), `q1`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 3 studies (1 causal, 1 associational, 1 theoretical), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 These three theories represent an early, largely biological line of thinking about motivation, each superseding the last, and each still echoed in later frameworks.
@@ -52,6 +52,7 @@ These three theories represent an early, largely biological line of thinking abo
 
 - [No evidence for a curvilinear relationship between arousal and test performance](../claims/no-curvilinear-arousal-performance.md) [-W]
 - [The article argues that the expressive instinct drives children to objectify mental states through muscular activity, increasingly the musculature of speech](../claims/expressive-instinct-speech-development.md) [~W]
+- [Under medium-difficulty visual discrimination, an intermediate electric shock strength is more favorable to habit formation than either a weak or a strong shock](../claims/intermediate-stimulus-optimal-medium-discrimination.md) [+W] — attached 2026-12-13 from Yerkes et al. (1908), which proposed "The relation of stimulus strength to habit-formation rate depends on the difficulty of the habit"; tests this page's relationship.
 
 ## Related Theories
 
@@ -68,6 +69,6 @@ These three theories represent an early, largely biological line of thinking abo
 - Faris, E. (1921). Are instincts data or a theory? *American Journal of Sociology, 27*(2), 184-196.
 - Graham, S., & Weiner, B. (1996). Theories and principles of motivation. In D. C. Berliner & R. C. Calfee (Eds.), *Handbook of educational psychology* (pp. 63-84). Macmillan.
 - Berlyne, D. E. (1960). *Conflict, arousal, and curiosity*. McGraw-Hill.
-- Yerkes, R. M., & Dodson, J. D. (1908). The relation of strength of stimulus to rapidity of habit-formation. *Journal of Comparative Neurology and Psychology, 18*(5), 459-482.
+- Yerkes, R. M., & Dodson, J. D. (1908). The relation of strength of stimulus to rapidity of habit-formation. *Journal of Comparative Neurology and Psychology, 18*(5), 459-482. [doi:10.1002/cne.920180503](https://doi.org/10.1002/cne.920180503)
 - Spielman, R. M., Jenkins, W. J., & Lovett, M. D. (2020). *Psychology 2e*. OpenStax.
 - Arduini-Van Hoose, N. (2020). Instinct, drive, and arousal theories. In *Educational psychology*. Retrieved from https://edpsych.pressbooks.sunycreate.cloud. CC BY-NC-SA 4.0.

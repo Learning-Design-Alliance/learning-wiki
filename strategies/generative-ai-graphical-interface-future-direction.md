@@ -43,6 +43,7 @@ In the discussion the authors propose extending the system: 'Looking ahead, we c
 - [Future directions: auto-generate edge-case test scenarios and integrate learning-science guidance into AI tutor authoring](future-ai-tutor-authoring-edge-cases-and-learning-science-guidance.md)
 - [Future improvements: real-world user studies, advanced student modeling, and spaced repetition](future-work-user-studies-student-modeling-spaced-repetition.md)
 - [Expand the VSP case library, stratify difficulty, and add richer interactivity and non-verbal cue capture](expand-vsp-case-library-and-nonverbal-cues.md)
+- [Develop educational materials and expand Bayesian functionality to teach Bayesian inference with JASP](jasp-educational-materials-strategy.md)
 
 ## Examples
 -

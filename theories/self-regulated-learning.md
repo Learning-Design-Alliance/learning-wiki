@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 346 claims (171 for, 160 mixed, 15 against) · 260 studies (81 causal, 77 associational, 33 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 62 of 260 report an effect size · 325 claims rest on one study
+> **Evidence** · 347 claims (172 for, 160 mixed, 15 against) · 261 studies (81 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 62 of 261 report an effect size · 326 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -394,6 +394,7 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Performance and self-reflection phases of SRL show larger associations with achievement than the forethought phase among Chinese students](../claims/srl-performance-self-reflection-phases-larger-than-forethought.md) [~W] — attached 2026-12-13 from Li J et al. (2018), which proposed "Zimmerman's cyclical model of self-regulated learning (forethought, performance, self-reflection phases)".
 - [Item selection depends on mastery goals: learners choose yet-to-be-learned items when mastery is possible but the easiest unlearned items when mastery is impossible](../claims/rpl-selection-depends-on-mastery-goal.md) [+W] — attached 2026-12-13 from Nate Kornell et al. (2007), which proposed "Region of proximal learning (RPL) framework of study-time allocation"; tests this page's relationship.
 - [Honoring learners' study choices improves learning, and participants whose choices violate the region of proximal learning model perform poorly](../claims/rpl-choice-honoring-improves-learning.md) [+W] — attached 2026-12-13 from Nate Kornell et al. (2007), which proposed "Region of proximal learning (RPL) framework of study-time allocation"; tests this page's relationship.
+- [When already-learned items are eliminated, people choose the easiest remaining items, supporting the region-of-proximal-learning framework over discrepancy reduction](../claims/choose-easiest-unlearned-items-first.md) [+W] — attached 2026-12-13 from Metcalfe et al. (2009), which proposed "Region-of-proximal-learning framework of study-time allocation".
 
 ## The evidence by question
 

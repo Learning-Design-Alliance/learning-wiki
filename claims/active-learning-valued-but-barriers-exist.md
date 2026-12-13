@@ -58,3 +58,4 @@ Survey participants overwhelmingly endorsed active learning (72% strongly agree,
 - [Senior faculty influence, limited institutional technology support, variable trainee competence, and time constraints are perceived barriers to adopting preferred teaching styles](barriers-to-teaching-style-change.md) — related
 - [Faculty identify setting, faculty, and resident barriers to facilitating active learning in resident conferences](faculty-barriers-active-learning-resident-conferences.md) — related
 - [Classroom response systems, employed wisely, can transform one-way lectures into dynamic discussions even in very large classes](classroom-response-systems-transform-lecture.md) — related
+- [Flexible-seating classrooms are more likely to be student-centered, yet about half of flexible-seating classes remain didactic](flexible-seating-half-still-didactic.md) — related

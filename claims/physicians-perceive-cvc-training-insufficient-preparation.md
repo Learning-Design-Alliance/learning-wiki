@@ -49,3 +49,4 @@ Qualitative study with semi-structured interviews of six physicians across five 
 - [Physicians reported manikin-based training was regarded as inadequate for replicating technical nuances and anatomical variability of real patients](manikin-training-inadequate-real-patient-variability-cvc.md) — related
 - [Physicians called for standardized CVC training protocols across programs and reliable access to high-quality training resources](physicians-call-for-standardized-cvc-protocols-and-resources.md) — related
 - [Manikin fidelity was reportedly more of an issue for nurses than doctors, who could interact via history-taking and directing treatment](manikin-fidelity-nurse-difficulty.md) — related
+- [28–42% of residents report feeling inadequately trained to safely perform practical procedures alone for the first time](residents-inadequately-trained-28-42-percent.md) — related

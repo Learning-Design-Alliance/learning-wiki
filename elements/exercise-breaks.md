@@ -113,6 +113,7 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - [Implement acute physical activity breaks of at least 10 minutes at moderate intensity with behavior change techniques](../strategies/strategy-acute-pa-breaks-10min-moderate-with-bcts.md)
 - [Deliver classroom-based physical activity with an academic focus to potentially support both academic performance and overall physical activity levels](../strategies/classroom-based-pa-academic-focus-strategy.md)
 - [Select exercise break content via a pilot measuring heart rate intensity, fun and difficulty ratings, and classroom feasibility](../strategies/pilot-select-exercise-break-videos-strategy.md)
+- [Use single bouts of moderate aerobic exercise during the school day to support attention and reading performance](../strategies/acute-exercise-bouts-school-day-strategy.md)
 
 ## Key Sources
 - Hillman, C. H., Erickson, K. I., & Kramer, A. F. (2008). Be smart, exercise your heart: Exercise effects on brain and cognition. *Nature Reviews Neuroscience, 9*(1), 58–65. [doi:10.1038/nrn2298](https://doi.org/10.1038/nrn2298)

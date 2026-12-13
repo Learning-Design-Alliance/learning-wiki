@@ -95,3 +95,4 @@ Meta-analytic synthesis for reading achievement found "female students showed be
 - No significant gender difference in mathematics achievement within the performance-assessment experimental group — related
 - [Meta-analysis of 242 studies finds a negligible overall gender difference in mathematics performance (d = +0.05)](meta-analysis-negligible-gender-difference-math-d005.md) — related
 - [Large U.S. probability-sample datasets show small or negligible gender differences (average d = +0.07)](national-datasets-gender-difference-d007.md) — related
+- [Mean gender differences in math ability are negligible, but males are overrepresented in the extreme right tail of the distribution](negligible-mean-math-gaps-male-right-tail-overrepresentation.md) — related

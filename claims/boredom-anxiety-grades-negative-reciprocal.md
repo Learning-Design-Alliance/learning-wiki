@@ -55,3 +55,4 @@ Reciprocal effects models for learning-related boredom and anxiety with grades s
 - [Grades and positive affect show significant positive reciprocal within-person effects, and grades and negative affect show significant negative reciprocal effects](grades-affect-tripartite-reciprocal.md) — a broader claim this one bears on
 - [Enjoyment and math grades are linked by positive reciprocal effects over time](enjoyment-grades-positive-reciprocal-effects.md) — related
 - [Teacher-rated effort has a reciprocal relationship with children's math grades across the primary years](teacher-rated-effort-reciprocal-math-grades.md) — related
+- [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — a narrower finding that bears on this claim

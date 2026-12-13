@@ -59,3 +59,4 @@ Linear regressions with condition as independent variable and the three self-rep
 - [Adaptivity does not sacrifice enjoyment](bkt-adaptivity-no-enjoyment-cost.md) — possibly the same claim (merge candidate)
 - [There is a boundary condition for adaptive difficulty effects: adaptation strength must surpass a threshold to influence motivational outcomes](difficulty-adaptation-strength-threshold-boundary-condition.md) — related
 - [Academic emotional guidance showed no significant influence on learning effects in two studies, though it improved memory and mental load](academic-emotion-guidance-null-learning-effect.md) — related
+- [Tutoring condition produced no differences in children's attitudes, motivation, or effort](no-condition-differences-attitudes-motivation-effort.md) — related

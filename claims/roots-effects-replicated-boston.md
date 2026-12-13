@@ -78,3 +78,4 @@ Discussion comparison of the two trials: the Oregon study found no significant N
 - [The ROOTS kindergarten mathematics intervention significantly improved fall-to-spring gains on three of six outcome measures compared with control, with positive effect sizes on all measures](roots-kindergarten-intervention-efficacy.md) — related
 - [The intervention produced a large treatment effect on sixth graders' recognition of taught bound roots](large-treatment-effect-root-recognition-grade-6.md) — related
 - [ROOTS participants demonstrated positive intervention effects on proximal and distal mathematics measures across two cohorts](roots-positive-effects-two-cohorts.md) — related
+- [An 8-week small-group number sense intervention produces significantly higher Number Sense Brief scores than business-as-usual at posttest and delayed posttest in low-income kindergartners](number-sense-intervention-nsb-gains-low-income-kindergarten.md) — related

@@ -79,3 +79,4 @@ Two-level moderator regressions for separate outcomes. Dimensionality significan
 - [Growth mindset is positively associated with mastery-approach, mastery-avoidance, and performance-approach goals and negatively with performance-avoidance goals](growth-mindset-predicts-achievement-goal-orientations.md) — related
 - [Nationality and publication status moderate mastery-based goal–performance correlations; age and sex do not](nationality-publication-moderate-mastery-goals.md) — related
 - [Study quality and publication status do not drive the pooled tutoring estimate; unpublished studies show slightly larger effects](no-publication-bias-in-tutoring-meta-analysis.md) — related
+- [Flipped classroom outcomes improve progressively by publication year, with meta-regression showing a significant year–effect-size correlation](fc-outcomes-improve-by-publication-year.md) — related

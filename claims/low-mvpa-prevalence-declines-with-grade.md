@@ -50,3 +50,4 @@ Descriptive characteristics of the cross-sectional sample of 2653 students: "onl
 - [Children and adolescents who meet the WHO PA guideline are more likely to report no academic burden than those who do not](mvpa-meeting-guidelines-no-academic-burden.md) — related
 - [Meeting the PA guideline is associated with above-average achievement and no academic burden only in middle school students, not primary or high school students](mvpa-middle-school-only-association.md) — related
 - [Evidence on PA effects on children's learning is limited, with only one cross-sectional study meeting inclusion criteria](pa-learning-evidence-limited-one-study.md) — related
+- [Girls were less active than boys in nearly all countries, with 27 countries at 90% or more insufficient activity for girls versus two for boys](girls-less-active-nearly-all-countries.md) — related

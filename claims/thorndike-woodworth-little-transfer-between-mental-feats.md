@@ -50,3 +50,4 @@ The review reports the 1900 Thorndike and Woodworth experiments on dynamical cor
 - [Experimental studies report transfer of training across diverse operations, from sensory discrimination to memorizing](transfer-of-training-diverse-operations-review.md) — related
 - [Correlations between performance on different intellectual tasks fail to reach 1.00, indicating specialization of intelligence](intellectual-task-correlations-below-unity-specialization.md) — related
 - [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — possibly the same claim (merge candidate)
+- [Perceptual learning, when it occurs, tends to be specific to the trained task, with generalization to new tasks rarely found](perceptual-learning-tends-task-specific.md) — a narrower finding that bears on this claim

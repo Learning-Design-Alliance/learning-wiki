@@ -53,3 +53,4 @@ In the laboratory experiment's testing phase, groups collaborated without suppor
 - [Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than learners guided by an external collaboration script or unsupported learners](reflection-scaffold-beats-script-collaboration-knowledge.md) — related
 - [After working with the script, students improved their individual task representation of high-level tasks and their strategy reflection](post-script-improvement-task-representation-strategy-reflection.md) — related
 - [Quality of knowledge construction after the first individual task significantly predicted quality after the subsequent collaborative task](test1-covariate-significant-predictor-test2.md) — related
+- [External scripts targeted at too low a hierarchical level can impede knowledge acquisition (overscripting)](optimal-external-scripting-level-overscripting.md) — related

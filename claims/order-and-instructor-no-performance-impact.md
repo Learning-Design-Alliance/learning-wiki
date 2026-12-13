@@ -52,3 +52,4 @@ Order-effect independent t tests across the counterbalanced streams in the 56-pa
 - [Learning performance did not differ between evening and morning learning sessions, and there were no order effects of the counterbalanced conditions](no-order-effect-equal-learning-evening-morning.md) — related
 - [Mixed-reality feedback condition did not significantly affect novices' visual attention or mental workload during laparoscopic training](mr-feedback-no-significant-effect-attention-workload.md) — related
 - [The confidence interval excludes the prespecified 3-point clinically relevant difference, suggesting equivalence of the two debriefing timings](debriefing-timing-equivalence-three-point-threshold.md) — related
+- [Session order (rest first vs. exercise first) did not affect any dependent measure](session-order-null-hillman-2009.md) — related

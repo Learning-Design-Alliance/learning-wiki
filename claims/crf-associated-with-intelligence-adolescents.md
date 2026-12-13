@@ -53,3 +53,4 @@ Cross-sectional linear regression analysis in a convenience sample of 403 Spanis
 - [In adolescents, physical fitness components except balance are positively associated with academic achievement, with aerobic endurance the strongest (r=0.49)](pf-components-associated-adolescent-academic-achievement.md) — related
 - [Laboratory-based lower-limb muscular strength (1-RM leg press) is associated with mathematics skills and persists after adjustment for BMI and cardiorespiratory fitness](leg-press-mathematics-association-persists-adjustment.md) — related
 - [Higher cardiorespiratory fitness is associated with higher academic performance across subjects in children](higher-crf-higher-academic-performance-children.md) — related
+- [Motor competence is positively associated with cardiorespiratory fitness and muscular strength/endurance, with associations strengthening from childhood into adolescence](mc-associated-cardiorespiratory-fitness-muscular-strength.md) — related

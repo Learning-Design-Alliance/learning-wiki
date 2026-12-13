@@ -51,3 +51,4 @@ In the same 24-subject free recall experiment, subjects rated twice-presented it
 - [Across item types, items given high recall-likelihood ratings are recalled with greater probability than items given lower ratings](jol-predicts-relative-recall-within-types.md) — related
 - [Items rated for recall likelihood are recalled at a higher overall level than nonrated items, though extra effective study time confounds this](rating-boosts-recall-overall-level.md) — related
 - [Preschool children benefit from repetition in free recall, recalling repeated pictures better than once-presented ones](preschoolers-benefit-from-repetition-free-recall.md) — related
+- [Metacognitive judgments (JOLs, CLJs, and confidence judgments) are sensitive to the benefits of spaced study](metacognitive-judgments-sensitive-to-spacing.md) — related

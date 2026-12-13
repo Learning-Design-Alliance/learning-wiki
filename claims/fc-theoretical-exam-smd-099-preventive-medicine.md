@@ -100,3 +100,4 @@ Meta-analysis of 24 studies comparing theoretical exam scores between FC and LBL
 - [Flipped classroom implementation improves grade 9 students' critical thinking skills relative to traditional instruction](fc-improves-grade9-critical-thinking.md) — related
 - [Flipped classroom significantly improves Chinese nursing students' theoretical knowledge scores compared to lecture-based learning](fc-improves-theoretical-knowledge-scores-china.md) — related
 - [Subgroup analyses of theoretical scores show higher FC scores in some segments, limited by heterogeneity the subgroups were unable to reduce](fc-theoretical-subgroups-heterogeneity-limited.md) — related
+- [Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE advantage](fc-prepost-grades-significant-osce-null.md) — related

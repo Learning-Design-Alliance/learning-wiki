@@ -51,3 +51,4 @@ Multivariate logistic regression on the 1976-participant survey with ASAS as dep
 - [PTSD symptoms showed only weak evidence of an association with overall school maladaptation](yushu-ptsd-school-maladaptation-weak-association.md) — related
 - [Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis](female-sex-mixed-academic-performance-association.md) — related
 - [Fourth-year students had lower odds of poor sleep quality than second-year students](fourth-year-lower-odds-poor-sleep-quality.md) — related
+- [Universities affected by earthquakes and hurricanes used e-learning tools to continue teaching after disasters](disaster-case-studies-elearning-continuity.md) — related

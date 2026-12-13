@@ -59,3 +59,6 @@ Authors' methodological conclusion drawn from the N = 161 experiment: making JOL
 - [Reactivity differs by rating scope: item-focused confidence ratings impaired rule learning while task-focused judgments of learning did not](rating-scope-confidence-versus-jol-reactivity.md) — related
 - [Both JOLs and JOFs reactively enhance cued recall of word pairs, with minimal difference between their reactivity effects](jol-jof-reactivity-word-pairs-cued-recall.md) — related
 - [Incidental weight cues affected metacognitive judgments but not recall performance](incidental-weight-cues-judgments-not-recall.md) — related
+- [Experiment 2's cued-recall replication of JOL reactivity for related pairs was numerically but not significantly different](exp2-cued-recall-marginal-reactivity.md) — a narrower finding that bears on this claim
+- [Making JOLs improves cued recall of related word pairs relative to not making JOLs](jols-improve-cued-recall-related-pairs.md) — a narrower finding that bears on this claim
+- [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) — a narrower finding that bears on this claim

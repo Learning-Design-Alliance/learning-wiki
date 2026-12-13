@@ -68,3 +68,5 @@ Between-subject experiment (N = 51) comparing split-source versus integrated tex
 - [Students using ChatGPT 3.5 experience lower extraneous cognitive load than students using Google during a web research task](llm-search-lower-extraneous-cognitive-load.md) — related
 - [Task difficulty (easy vs difficult simultaneous-equation problems) has significant main effects on intrinsic and extraneous cognitive load, but not on germane load](task-difficulty-raises-intrinsic-and-extraneous-but-not-germane-load-in-algebra.md) — related
 - [An integrated format facilitated understanding more than a split-source format in Experiment 1](integrated-format-beats-split-source-exp1.md) — related
+- [In study 2, split-source material raised extraneous load relative to integrated material, with no ICL differences](split-source-material-raises-ecl.md) — a narrower finding that bears on this claim
+- [In study 1, worked examples reduced extraneous load and improved learning outcome, while ICL showed no group differences](worked-examples-reduce-ecl-improve-outcome.md) — possibly the same claim (merge candidate)

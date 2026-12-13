@@ -52,6 +52,7 @@ The article recommends that editors, publishers, and editorial committees at edu
 - [Adopt open science practices—data and code sharing, pre-registration, and Registered Reports—to improve reproducibility and replicability](open-science-preregistration-reproducibility.md)
 - [Share all study materials on open repositories to enhance reproducibility and transparency](share-study-materials-open-repositories.md)
 - [Reduce systematic bias in published findings through pre-registration of analysis plans and registration and reporting of all study results](preregistration-and-full-results-reporting-strategy.md)
+- [Use standardized supplemental websites to resolve the tension between complete reporting and print space limits](supplemental-websites-for-complete-reporting.md)
 
 ## Examples
 -

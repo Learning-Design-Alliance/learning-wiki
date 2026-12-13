@@ -67,3 +67,4 @@ The review's comparative framing: it reports that the effect's empirical pattern
 - [Teaching method and learner creativity interacted in their effects on EFL writing performance](method-creativity-interaction-efl-writing.md) — a narrower finding that bears on this claim
 - [The expertise reversal effect is a strong overall interaction effect (d = 0.971)](expertise-reversal-strong-interaction-effect.md) — related
 - [Prior knowledge does not moderate the effect of integrated presentation on knowledge application](prior-knowledge-no-moderation-integration.md) — a narrower finding that bears on this claim
+- [In study 2, an aptitude-treatment interaction produced matching patterns on GCL, the active item, and learning outcome: serialists benefited from split-source and holists from integrated material](ati-learning-style-gcl-active-outcome.md) — a narrower finding that bears on this claim

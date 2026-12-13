@@ -116,3 +116,4 @@ Observation from the WBA transcripts (e.g. a developmental psychology question i
 - [GenAI-provided scholarly references were largely inaccurate in an author demonstration](genai-reference-hallucination-demonstration.md) — related
 - [AI-generated misinformation adds a fact-checking layer to science communication, with teachers acting as misinformation detectors who help students verify answers](ai-misinformation-detector-teachers.md) — related
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related
+- [LLMs such as GPT-4 generate citations that do not exist or are irrelevant to the topic, per studies the article cites](llms-generate-nonexistent-or-irrelevant-citations.md) — possibly the same claim (merge candidate)

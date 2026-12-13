@@ -73,3 +73,4 @@ In the waiting-list control group's post-intervention flanker data, accuracy imp
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
 - [Reading accuracy and fluency did not change significantly during the no-intervention waiting period in control classes](no-intervention-period-no-reading-gains.md) — related
 - [Ten weekly sessions of rPA-coupled cognitive training were significantly more effective than waitlist in adolescents with developmental dyslexia](rpa-cognitive-training-more-effective-than-waitlist-dd.md) — related
+- [Fitness-related accuracy improvements are set-size dependent: significant for the three-letter condition (d = 0.73), not detected for the one- or five-letter conditions](fitness-accuracy-effect-set-size-dependent.md) — related

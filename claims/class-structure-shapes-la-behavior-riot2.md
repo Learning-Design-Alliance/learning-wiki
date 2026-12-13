@@ -50,3 +50,4 @@ Observational analysis of a 60-minute segment of a different interactive lecture
 - [Time allocation between whole class discussion and small group work varies vastly between sections of the same course](wcd-sg-time-allocation-variation.md) — related
 - [LAs tend to engage in more dialogue than their faculty partners, which the authors connect to pedagogical training emphasizing dialogue](las-more-dialogue-than-faculty.md) — related
 - [LAs increase time spent in productive clicker-question discussion, and the discussion techniques LAs use shape that discussion](la-technique-shapes-clicker-discussion.md) — related
+- [Lecturing dominates undergraduate STEM classes, occupying on average 74.9% of two-minute intervals, with students primarily listening](lecture-dominates-undergraduate-stem-classes.md) — related

@@ -94,3 +94,4 @@ Questionnaire item on help with communication skills: "74.51 (76/102)" experimen
 - [Students taught emergency medicine with micro-course plus flipped classroom scored significantly higher on the final theory examination than students taught with traditional didactic teaching](micro-course-fc-higher-theory-test-scores.md) — related
 - [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related
 - [Satisfied and unsatisfied students did not differ significantly in self-perceived skill ratings in either teaching group](no-satisfaction-skill-rating-difference-satisfied-unsatisfied.md) — related
+- [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](flipped-classroom-motivation-understanding-exam-prep.md) — related

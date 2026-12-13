@@ -90,3 +90,4 @@ Fixed-effects internal mini meta-analysis of all four studies using partial corr
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [School interest predicts lower temptation toward entertaining diversions during tedious academic work](school-interest-predicts-lower-temptation.md) — related
 - [Self-efficacy does not reliably predict engagement in effortful tasks](self-efficacy-does-not-predict-effortful-engagement.md) — a broader claim this one bears on
+- [Behavior on the diligence task—solving boring math problems despite tempting media—positively predicts college persistence six to ten months later](diligence-task-predicts-college-persistence.md) — related

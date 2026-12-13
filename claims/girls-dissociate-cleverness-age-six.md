@@ -56,3 +56,5 @@ The article reports, citing Bian et al. (2017, 2018) and Archer et al. (2012), t
 - [Lack of diversity in computing stems from social and structural barriers, not ability or interest](structural-barriers-not-ability-limit-computing-diversity.md) — related
 - [Among five tested factors, only discussing the underrepresentation of women positively correlated with high-school girls' interest in physical science careers](discussing-underrepresentation-boosts-girls-interest.md) — related
 - [Cleverness attribution favored the in-group demonstrator only when both models succeeded, and efficacy did not drive cleverness attribution](cleverness-attribution-group-control-only.md) — related
+- [Distribution differences in mathematical ability do not appear to be a leading or sole cause of female underrepresentation in STEM careers](math-ability-distribution-not-sole-cause-female-stem-gap.md) — related
+- [Single-sex schooling shows mixed academic benefits for girls and no demonstrated advantage in STEM enrollment, advanced course placement, or STEM career choice](single-sex-schooling-mixed-stem-outcomes.md) — related

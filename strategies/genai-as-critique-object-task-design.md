@@ -51,6 +51,7 @@ The article recommends creative task designs in which generative AI is integrate
 - [Require students to justify AI-assisted solutions and compare AI-generated with self-developed code](justify-and-compare-ai-assisted-solutions.md)
 - [Differentiate T2I pedagogy by student profile and adopt a stage-sensitive approach to AI literacy and assessment in studio courses](differentiated-stage-sensitive-t2i-pedagogy.md)
 - [Include digital content creation with generative AI as part of assessment and grading in higher education courses](genai-content-creation-as-assessment.md)
+- [Teach learners to critically evaluate AI-generated content by cross-referencing reliable sources, questioning plausibility, and recognising hallucination signs](critical-evaluation-of-ai-generated-content-strategy.md)
 
 ## Examples
 -

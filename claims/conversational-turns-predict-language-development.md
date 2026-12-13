@@ -118,3 +118,4 @@ The shift from "word count" to "conversational turns" as the operative mechanism
 - [Word discovery algorithm finds no learning advantage for child-directed over adult-directed speech](child-directed-speech-no-word-learning-advantage.md) — related
 - [Parent coaching increases parent–child conversational turn-taking between 6 and 18 months](parent-coaching-increases-conversational-turns.md) — related
 - [Children from low and high SES do not differ in memory, attentional, or linguistic functions](no-ses-differences-memory-attention-language.md) — related
+- [Children from low SES homes show lower oral language skill than more advantaged children from infancy through high school, and the gap widens with age](ses-gap-oral-language-widens-with-age.md) — related

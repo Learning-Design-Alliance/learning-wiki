@@ -54,3 +54,4 @@ Authors' interpretation in the Discussion, not a tested result: the deliberately
 - [Most residents in the learning-by-teaching condition could describe the deliberate reflection procedure after the learning phase, but not all described it completely](residents-learned-reflection-steps-in-learning-phase.md) — related
 - [Deliberate reflection on clinical cases increases medical students' engagement in a subsequent learning activity, measured as study time](deliberate-reflection-increases-study-time.md) — related
 - [The authors conclude that reflection by itself may not suffice for helping students learn a complex writing task](reflection-alone-insufficient-complex-writing.md) — related
+- [De-biasing strategies are judged insufficient for improving trainees' monitoring of clinical reasoning](de-biasing-insufficient-clinical-reasoning-monitoring.md) — related

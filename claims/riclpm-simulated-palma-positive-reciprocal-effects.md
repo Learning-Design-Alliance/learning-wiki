@@ -72,3 +72,4 @@ SEM analysis of simulated data with the same correlations and sample size (N = 3
 - [A majority of longitudinal samples report reciprocal motivation–achievement relations, with a stronger pathway from achievement to motivation](systematic-review-reciprocity-majority.md) — related
 - [Higher mathematics achievement was statistically significantly associated with higher mathematics self-concept](math-achievement-associated-with-self-concept.md) — related
 - [Procedural knowledge longitudinally predicts later conceptual knowledge in mathematics as much as vice versa](procedural-predicts-conceptual-longitudinally-math.md) — related
+- [Reciprocal effects between math self-concept and math achievement over five secondary school years (REM)](reciprocal-effects-msc-achievement-german-secondary.md) — related

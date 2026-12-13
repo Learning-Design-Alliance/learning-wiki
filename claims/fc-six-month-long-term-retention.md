@@ -54,3 +54,4 @@ Six-month long-term test covering FC #1 and #2 topics, second semester, 15 quest
 - [Long-term learning at eight months did not differ significantly between flipped classroom and lecture-based groups](flipped-classroom-no-long-term-learning-difference.md) — related
 - [A higher percentage of flipped learning participants called emergency services immediately after training, a difference that disappeared at 6 months](flipped-learning-call-119-immediate-advantage.md) — related
 - [Traditional text-based study, but not the computer game, produced significant long-term knowledge retention gains at six months](traditional-method-long-term-retention-gains.md) — related
+- [In a flipped anatomy course, students outperformed conventionally taught peers on assessment items assessing higher levels of cognition but not on knowledge items](fc-anatomy-higher-cognition-items.md) — related

@@ -51,3 +51,4 @@ Experiment 1 ANCOVA comparing CSCL script conditions on domain-specific MAS with
 - [Effects of collaboration scripts combined with heuristic worked examples on mathematical argumentation skills depend on prior knowledge and working-memory capacity, consistent with a Matthew Effect](script-worked-example-fading-matthew-effect.md) — related
 - [Computer-supported argument scaffolds improve argumentation within the scaffolded task, but argumentation does not mediate effects on domain-specific knowledge acquisition](argument-scaffolds-proximal-success-no-knowledge-mediation.md) — related
 - [Worked examples and argumentative feedback scripts improve argumentative essay quality and domain knowledge](worked-examples-scripting-improve-argumentative-essays.md) — related
+- [Learners with more elaborate internal collaboration scripts contribute more appropriate arguments in CSCL discussions](internal-scripts-guide-collaboration-quality.md) — related

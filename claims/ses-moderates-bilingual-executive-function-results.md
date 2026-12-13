@@ -55,3 +55,4 @@ Review narrative in the Results section on participant characteristics: parental
 - [The bilingual advantage on hard items cannot be attributed to SES differences](ses-ruled-out-bilingual-advantage.md) — related
 - [Simultaneous multilinguals show a small but reliable educational attainment advantage over monolinguals at ages 11 and 16 in UK adolescents](sm-attainment-advantage-ages-11-16.md) — a narrower finding that bears on this claim
 - [At baseline, bilingual language-minority preschoolers showed lower notational knowledge than monolingual peers independent of SES, while their phonological awareness was comparable](baseline-notational-gap-blm-preschoolers.md) — related
+- [Bilingual children on average have lower skill in each language than monolinguals, but equal or exceed monolinguals in total language knowledge across both languages](bilingual-per-language-lag-total-knowledge-equal.md) — related

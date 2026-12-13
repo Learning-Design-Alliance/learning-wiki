@@ -50,3 +50,4 @@ Secondary analyses of trial-by-trial confidence ratings and reaction times found
 - [In the WAKE group, retention of relevant associations was worse than retention of irrelevant associations — the opposite of the sleep-group effect](wake-relevance-opposing-retention-effect.md) — related
 - [Sleep benefited retention only for associations of future relevance: the SLEEP group retained relevant associations better than the WAKE group, with no group difference for irrelevant associations](sleep-benefits-only-relevant-associations.md) — related
 - [Time spent asleep in the SLEEP group correlated positively with retention of relevant associations, but not with overall or irrelevant retention](sleep-duration-correlates-relevant-retention.md) — related
+- [Reaction time on the Sternberg task shows no group effects: it shortens with time and lengthens with set size for both groups](sternberg-rt-no-group-effect.md) — related

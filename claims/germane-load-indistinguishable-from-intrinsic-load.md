@@ -53,3 +53,4 @@ Theoretical argument in the article's abstract: the author contends that "german
 - [Element interactivity underlies extraneous cognitive load as well as intrinsic cognitive load](element-interactivity-underlies-extraneous-load.md) — related
 - [Intrinsic and extraneous load are distinguished by whether element interactivity is essential to the task or a function of instructional procedures](intrinsic-extraneous-distinction-essential-vs-instructional.md) — related
 - [CDM-AIR declares four falsification conditions, including moderation nullity and context redundancy](cdm-air-falsification-conditions.md) — related
+- [The germane cognitive load factor failed to receive further empirical support in follow-up studies, motivating a return to a two-factor intrinsic/extraneous framework](germane-load-lacks-empirical-support-two-factor-framework.md) — related

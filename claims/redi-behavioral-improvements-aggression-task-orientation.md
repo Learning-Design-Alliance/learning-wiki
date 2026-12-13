@@ -48,3 +48,6 @@ HLM analyses of teacher, observer, and parent behavioral ratings in the randomiz
 ## Related Claims
 - [The REDI intervention improves positive emotional climate in Head Start classrooms.](redi-improves-positive-emotional-climate.md) — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
+- [The REDI intervention improves two EF measures: DCCS (marginal, effect size .20) and task orientation (significant, effect size .28)](redi-improves-dccs-task-orientation.md) — possibly the same claim (merge candidate)
+- [One year after REDI, children showed sustained reductions in aggressive-disruptive behavior at both school and home](redi-sustained-aggression-reduction-kindergarten.md) — related
+- [Improvements in task orientation partially mediate REDI intervention effects on phonological sensitivity, print knowledge, and observer-rated social competence and aggression](task-orientation-mediation.md) — related

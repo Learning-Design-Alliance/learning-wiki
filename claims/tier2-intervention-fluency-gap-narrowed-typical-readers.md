@@ -72,3 +72,4 @@ Descriptive gap analysis within the same RCT: the fluency gap between the compar
 - [Repeated peer reading did not produce transferable fluency gains on the AIMSweb posttest for most struggling adolescent readers](repeated-reading-no-fluency-transfer-adolescents.md) — related
 - [Remedial reading programs show effects around 0.49 for struggling readers and 0.54 for more severe difficulties](remedial-reading-programs-effectful-struggling-readers.md) — a broader claim this one bears on
 - [The Tier-2 intervention did not significantly improve reading pleasure or self-concept as a reader relative to delayed intervention, though self-concept increased over time in both at-risk groups](tier2-intervention-no-motivation-effects-pleasure-self-concept.md) — related
+- [Typical readers outperformed Tier 2 students on all measures at both pretest and posttest, indicating the gap with typical peers was not closed](gap-with-typical-readers-not-closed.md) — related

@@ -58,3 +58,4 @@ Pairwise comparisons with Bonferroni correction (corrected alpha = .002) in the 
 - [Monitoring accuracy interventions are less effective for secondary school students than for elementary students and adults](monitoring-accuracy-interventions-least-effective-secondary-students.md) — related
 - Risk of bias did not significantly affect effect sizes in the intervention studies, though six of ten had moderate and four serious overall bias — related
 - [Secondary students tend to overestimate their text comprehension, though monitoring is relatively accurate in this sample](students-overestimate-text-comprehension-delayed-diagramming.md) — related
+- [Keyword generation after study improves relative monitoring accuracy (r = 0.71 vs 0.25 without)](keyword-generation-improves-relative-monitoring-accuracy.md) — related

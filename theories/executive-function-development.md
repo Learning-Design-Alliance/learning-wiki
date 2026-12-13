@@ -13,7 +13,7 @@ generated:
 # Executive Function Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 239 claims (115 for, 119 mixed, 5 against) · 141 studies (73 associational, 28 review, 25 causal, 11 quant-synthesis, 4 theoretical), `q1`–`q4` · 52 of 141 report an effect size · 231 claims rest on one study
+> **Evidence** · 241 claims (115 for, 121 mixed, 5 against) · 142 studies (73 associational, 28 review, 26 causal, 11 quant-synthesis, 4 theoretical), `q1`–`q4` · 53 of 142 report an effect size · 233 claims rest on one study
 
 ## Description
 Executive functions are the self-regulatory processes that let a person inhibit an impulsive response, flexibly shift between tasks or perspectives, hold and manipulate information in mind, and organize behavior toward a goal rather than react automatically to the immediate situation. They emerge gradually starting in early childhood and continue developing through adolescence, driven both by brain maturation — particularly of the prefrontal cortex, which matures later than most other brain regions — and by experience (Fay-Stammbach, Hawes, & Meredith, 2014).
@@ -281,6 +281,8 @@ Executive function is closely tied to, but distinct from, adolescent risk-taking
 - [Randomized controlled trials of chronic PA programs show significant improvements in executive function, with dose-response relationships for attendance and PA amount](../claims/rct-chronic-pa-executive-function-dose-response.md) [+W] — attached 2026-12-13 from Donnelly Joseph E. et al. (2016), which proposed "The EF hypothesis: exercise induces neural changes in prefrontal regions tied to executive function"; tests this page's relationship.
 - [Complex EF performance on the three CAS Planning tasks improves until at least age 15, with significant age differences on all three tasks](../claims/complex-ef-improves-until-age-15.md) [+W] — attached 2026-12-13 from Best John R. et al. (2011), which proposed "Multi-componential framework of executive function with complex EF tasks requiring coordination of inhibition, working-memory updating, and shifting".
 - [EF–achievement correlations are moderate to moderately large at all ages and follow a remarkably similar developmental pattern for math and reading, supporting a domain-general EF contribution](../claims/domain-general-ef-achievement-correlation-pattern.md) [+W] — attached 2026-12-13 from Best John R. et al. (2011), which proposed "Multi-componential framework of executive function with complex EF tasks requiring coordination of inhibition, working-memory updating, and shifting".
+- [Cognitive and behavioral performance EF measures show differentiated unique prediction: cognitive measures uniquely predict emergent literacy, behavioral measures uniquely predict social-emotional outcomes](../claims/cognitive-vs-behavioral-ef-unique-variance.md) [~W] — attached 2026-12-13 from Bierman et al. (2008), which proposed "Executive function as a three-component executive regulatory system supporting school readiness".
+- [The five EF measures are significantly interrelated at moderate magnitude in fall and spring of Head Start](../claims/ef-measures-moderate-intercorrelations.md) [~M] — attached 2026-12-13 from Bierman et al. (2008), which proposed "Executive function as a three-component executive regulatory system supporting school readiness".
 
 ## Related Theories
 

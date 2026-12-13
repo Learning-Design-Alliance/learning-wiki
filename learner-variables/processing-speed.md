@@ -13,7 +13,7 @@ generated:
 # Processing Speed
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 138 claims (78 show a difference, 38 mixed, 22 no difference) · 101 studies (48 causal, 32 associational, 13 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 35 of 101 report an effect size · 135 claims rest on one study
+> **Evidence** · 139 claims (79 show a difference, 38 mixed, 22 no difference) · 102 studies (48 causal, 33 associational, 13 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 35 of 102 report an effect size · 136 claims rest on one study
 
 ## Description
 Processing speed (the LVN calls it speed of processing) is how quickly a learner perceives and processes information and formulates a response. Reading and mathematics both require it constantly: a reader takes in letters, words, punctuation and layout, a mathematics learner numbers, shapes and symbols, and each has to choose and apply the right skills fast enough to keep the whole task in view. It grows quickly in the early years and keeps improving through adolescence, may dip during puberty, and declines with age in older adults. It is measured with timed tasks, such as pattern-matching and cancellation subtests of cognitive batteries and rapid automatised naming, though naming tasks also draw on vocabulary. It is related to [working memory](working-memory.md), since faster processing lets more be rehearsed and held, and to fluid reasoning in [general cognitive ability](general-cognitive-ability.md). Slow processing is also reported in learners with hearing loss and with dyslexia, which overlaps [learning disabilities](learning-disabilities.md).
@@ -178,6 +178,7 @@ Processing speed (the LVN calls it speed of processing) is how quickly a learner
 - [Reaction time interference control changed significantly more in favor of control schools than intervention schools (5.0 ms, p = 0.03), a finding the authors consider possibly spurious](../claims/control-favoring-interference-reaction-time-change.md) [~M] — measured as an outcome of the instruction studied
 - [Short-term total sleep deprivation (24–48 hr) significantly reduces performance in all six cognitive domains except processing-speed accuracy and reasoning accuracy](../claims/sd-impairs-all-cognitive-domains-except-two-accuracy-outcomes.md) [-M] — measured as an outcome of the instruction studied
 - [Working memory training produced a significant group effect on processing speed in children with ADHD, significant only immediately after training](../claims/wm-training-processing-speed-effect-adhd-pt1-only.md) [~M] — measured as an outcome of the instruction studied
+- [Children with MLD show deficits across all math cognition tasks, many partially or fully mediated by working memory or speed of processing](../claims/mld-broad-math-cognition-deficits-wm-mediated.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Woodcock-Johnson Tests of Cognitive Abilities** (Schrank, Mather, & McGrew, 2014): includes number-pattern matching, pair cancellation and letter-pattern matching subtests of processing speed.

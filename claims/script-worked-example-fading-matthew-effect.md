@@ -54,3 +54,4 @@ The editorial summarizes the third paper on post-secondary mathematics argumenta
 - [In Experiment 1, the CSCL script condition significantly affected domain-specific MAS, with only the maximal script significantly outperforming the minimal script](maximal-cscl-script-outperformed-minimal-domain-specific-mas.md) — related
 - [Prior research indicates argumentative scripts improve argumentation skill development but not participation and interactivity](argumentative-scripts-improve-skills-not-participation.md) — related
 - [Worked examples and argumentative feedback scripts improve argumentative essay quality and domain knowledge](worked-examples-scripting-improve-argumentative-essays.md) — related
+- [Learners with more elaborate internal collaboration scripts contribute more appropriate arguments in CSCL discussions](internal-scripts-guide-collaboration-quality.md) — related

@@ -46,3 +46,4 @@ The review reports a longitudinal study by Trautwein (2007) with secondary Germa
 - [Across basic and extended RI-CLPMs and CLPMs of five-wave secondary-school data, math self-concept and achievement show consistent reciprocal (bidirectional) directional ordering](rem-reciprocal-effects-ri-clpm-clpm-palma.md) — related
 - [In math and English, students' prior academic self-concept positively predicts their later intrinsic value and attainment value across secondary school](self-concept-predicts-later-value-math-english.md) — related
 - [In German, students' prior intrinsic value and attainment value positively predict their later academic self-concept](value-predicts-later-self-concept-german.md) — related
+- [Reciprocal effects between math self-concept and math achievement over five secondary school years (REM)](reciprocal-effects-msc-achievement-german-secondary.md) — related

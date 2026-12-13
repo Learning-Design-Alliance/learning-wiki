@@ -58,3 +58,4 @@ Randomized controlled trial of 79 third-grade students in eight Pennsylvania sch
 - [Fluency Formula™ shows a positive but statistically non-significant effect on second-grade oral reading fluency (effect size 0.26, improvement index +10)](fluency-formula-positive-nonsignificant-fluency-effect.md) — related
 - [Reading Partners tutoring significantly improves reading comprehension for grade 2-4 struggling readers, with a total effect size of +0.10](reading-partners-tutoring-comprehension-effect.md) — related
 - [No evidence demonstrates unique, reliable, or EL-specific gains attributable to readers' theater alone](readers-theater-alone-no-unique-eb-gains-evidence.md) — related
+- [Intensive early reading interventions (100+ sessions) produce positive reading outcomes for struggling readers in kindergarten through third grade](intensive-early-reading-interventions-positive-outcomes-k-3.md) — related

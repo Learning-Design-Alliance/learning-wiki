@@ -51,6 +51,7 @@ The chapter recommends adapting or redesigning assessment to account for intenti
 - [Redesign assessment so AI-generated text cannot substitute for student work: reflective, contextualised and project-based assignments](assessment-redesign-reflective-contextualised-assignments.md)
 - [Use iterative draft review, real-time demonstration, DOPs and regular check-ins to keep portfolio and practical assessment robust against GenAI](iterative-review-dops-portfolio-authenticity.md)
 - [Redesign assessment toward process- and performance-based, synchronous, and interpersonal formats rather than output-based detection](process-performance-assessment-redesign-strategy.md)
+- [Educators should redesign assignments toward multimodal, higher-order activities and have students check, critique, and improve LLM responses](educator-redesign-assignments-critique-llm-responses.md)
 
 ## Examples
 -

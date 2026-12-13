@@ -58,3 +58,4 @@ Anonymous end-of-rotation survey collected over nine months (97 surveys); studen
 - [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related
 - [83% of students in the blended semester preferred the blended format over a traditional lecture format when given the option](students-prefer-blended-format-83-percent.md) — related
 - [Students prefer case-based learning to traditional didactic lecturing (review-reported)](students-prefer-cbl-over-didactic-lecturing.md) — related
+- [Medical students typically indicate a preference for flipped classroom active learning environments over traditional lecture-based instruction](students-prefer-flipped-over-lecture.md) — a broader claim this one bears on

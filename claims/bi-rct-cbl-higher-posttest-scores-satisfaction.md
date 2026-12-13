@@ -107,3 +107,4 @@ Randomised controlled trial (Bi et al., 2019) in which 80 first-year postgraduat
 - [Students prefer case-based learning to traditional didactic lecturing (review-reported)](students-prefer-cbl-over-didactic-lecturing.md) — related
 - [Reviewed pre/post studies reported statistically significant knowledge gains after online CBL, with mixed results at topic level in one study](cl-002-online-cbl-prepost-knowledge-gains.md) — related
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related
+- [The flipped classroom advantage is not observed in randomised controlled trials, non-USA countries, nursing and other health disciplines, or 2013–2014 publication years](fc-advantage-absent-rct-nonusa-nursing.md) — related

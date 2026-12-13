@@ -49,3 +49,4 @@ The review reports on Ozcakar's randomized two-group pre-post comparison (n = 52
 - [Verbal feedback alone produced no significant improvement in assessor-rated scores except for the history taking ability score](verbal-feedback-alone-limited-gains.md) — related
 - [Student self-assessment gains showed an almost opposite pattern to assessor ratings, rising significantly in the control group but not the video-feedback group](self-assessment-opposite-pattern.md) — related
 - [History taking ability scores improved significantly in both feedback groups, while communication scores did not differ between groups](history-taking-ability-gains-both-groups.md) — related
+- [Watching videotapes of expert surgeons improved medical students' subsequent procedure performance versus watching none](expert-videotape-modeling-improves-performance.md) — related

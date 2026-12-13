@@ -60,3 +60,4 @@ Covariate associations from the LSEM of 1103 Chinese college EFL learners (71.0%
 - [In AI-mediated active learning, female EFL students show higher engagement and greater improvement than male students](ai-active-learning-gender-engagement-females.md) — related
 - [Gender, age and SES correlate with EFL PsyCap, boredom, engagement and achievement](gender-age-ses-efl-outcomes.md) — related
 - [Gender and parental education predict math emotions and achievement, with boys reporting more enjoyment and less anxiety](gender-ses-covariate-effects-math-emotions.md) — related
+- [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](control-value-appraisals-shape-achievement-emotions.md) — related

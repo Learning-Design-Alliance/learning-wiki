@@ -84,3 +84,4 @@ Dependent-samples comparison of correlations on the same 32 tasks: the mental-ef
 - [Working memory and perceived cognitive load were not significantly correlated in this sample](wm-cognitive-load-uncorrelated.md) — related
 - [Subjective rating scales, especially the Paas scale, are the most efficient measures of cognitive load in authentic assessment settings](paas-scale-authentic-cl-measurement.md) — related
 - [Students rate their amount of invested mental effort higher for the expository writing task than for the Intus 3 video program](intus3-text-task-higher-mental-effort.md) — related
+- [One-time single-item cognitive load measurement at the end of a task series yields higher ratings than the average of multiple repeated measurements, so load and performance should be measured repeatedly and analysed multilevel](repeated-cognitive-load-measurement-beats-one-time-single-item.md) — related

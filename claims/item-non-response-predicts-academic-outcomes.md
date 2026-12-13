@@ -46,3 +46,4 @@ Linear regression and linear probability models (Table 4) predicting nine academ
 
 ## Related Claims
 - [Careless answering predicts academic outcomes with somewhat smaller associations: about 0.12 standard deviation decrease in GPA per standard deviation increase](careless-answering-predicts-academic-outcomes.md) — related
+- [A self-transcendent purpose for learning predicts college enrollment the Fall after high school graduation, controlling for GPA, demographics, and other motives](purpose-predicts-college-persistence.md) — related

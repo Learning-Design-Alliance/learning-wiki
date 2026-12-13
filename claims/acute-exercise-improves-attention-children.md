@@ -63,3 +63,5 @@ The review attributes to Hillman et al. (2009) the finding that "single, acute b
 - [Acute single bouts of physical activity show beneficial but task-specific and mixed effects on children's cognitive performance](acute-pa-mixed-task-specific-cognition-effects.md) — related
 - [Acute moderate-intensity aerobic exercise improves children's inhibitory control and selectively improves reading achievement](acute-quantitative-exercise-improves-inhibitory-control-reading.md) — possibly the same claim (merge candidate)
 - [Physical fitness and physical activity are positively associated with children's cognitive functioning, with an Evidence Category rating of B](pa-fitness-positive-association-child-cognition-category-b.md) — a broader claim this one bears on
+- [Acute moderate treadmill walking improves response accuracy on incongruent flanker trials in preadolescent children](acute-exercise-improves-incongruent-flanker-accuracy-children.md) — a narrower finding that bears on this claim
+- [Acute treadmill walking does not change flanker reaction time in preadolescent children](acute-exercise-no-flanker-rt-effect-children.md) — related

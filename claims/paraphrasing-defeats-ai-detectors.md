@@ -73,3 +73,4 @@ The paper reports, citing Liang et al. (2023), two parallel experiments across s
 - [Detection rates for ChatGPT-generated essays responding to US Common App college admission essay prompts fell to near zero from before to after a literary self-edit prompt, in one uncontrolled pre-post study](literary-self-edit-prompt-bypasses-gpt-detectors.md) — a narrower finding that bears on this claim
 - [Manual editing and machine paraphrasing of AI-generated text sharply reduce detection accuracy](obfuscation-worsens-ai-detection.md) — related
 - [Educators respond to GenAI with three assessment models, per the cited review](three-genai-assessment-models.md) — related
+- [AI-generated text detectors can be evaded by minor edits, as one cited study found that adding a single word reduced detected fake level from 99% to 24%](ai-text-detectors-evaded-by-single-word-edit.md) — related

@@ -44,6 +44,7 @@ Based on the finding that standardized Passport to Literacy benefited mid-to-hig
 - [Treat intensive retreat practice as a candidate active ingredient when designing and studying long-term mindfulness interventions](retreat-practice-active-ingredient-strategy.md)
 - [Intensify and individualize upper-elementary reading remediation beyond standard intervention dosage](intensify-individualize-upper-elementary-reading-remediation.md)
 - [Intensify upper-elementary reading interventions through longer duration, smaller groups, customization, and cross-content instruction](intensify-reading-interventions-strategy.md)
+- [Research agenda for intensive early reading interventions: small groups, Grades 2-3, multicomponent instruction, individualized approaches, and standardized pretest reporting](intensive-reading-research-agenda-strategy.md)
 
 ## Examples
 -

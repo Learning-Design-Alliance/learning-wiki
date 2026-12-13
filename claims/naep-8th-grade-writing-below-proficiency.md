@@ -51,3 +51,4 @@ The article reports, citing the 2011 NAEP writing assessment, that only 27% of 8
 - [A large share of black fourth-graders score below NAEP Basic in reading, and the article argues many are children with undiagnosed dyslexia](naep-below-basic-black-fourth-graders-dyslexia.md) — related
 - [Percentages of students at or above NAEP Proficient were unchanged in mathematics and lower in reading since 2017 at grades 4 and 8](naep-2019-proficient-unchanged-math-lower-reading.md) — related
 - Below Basic adults read far fewer words per minute than higher-level readers, with 49% reading at 60 wcpm or slower — related
+- [The 2013 NAEP reading assessment found 65% of fourth graders and 64% of eighth graders were not proficient readers, improving little from prior decades](naep-2013-65-percent-fourth-graders-not-proficient.md) — related

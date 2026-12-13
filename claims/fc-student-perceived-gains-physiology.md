@@ -75,3 +75,6 @@ The same anonymous survey asked about ability gains: "most of students perceived
 - [Students' self-reported mastery of knowledge improved after the flipped classroom across all four measured knowledge factors](flipped-classroom-knowledge-mastery-improvement-radiology.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
 - [Medical students reported that the flipped classroom improved self-learning ability and supported its continued use](students-report-fc-improved-self-learning.md) — related
+- [Flipped classroom approaches do not significantly, consistently, or meaningfully improve medical student examination performance, despite positive student perceptions of learning gains](fc-inconsistent-exam-performance-gains.md) — related
+- [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related
+- [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](flipped-classroom-motivation-understanding-exam-prep.md) — related

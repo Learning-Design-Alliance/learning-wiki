@@ -50,3 +50,4 @@ Comparison of BMV performance scores (mean of two blinded assessors) among 5th-y
 - [Video-debriefing improved bag-mask ventilation skill at immediate post-test, the only individual skill component significant at that time point](video-debriefing-improved-bmv-post-test.md) — related
 - [Nursing students who watched a refresher video performed better on a technique assessment than students who received written information](video-refresher-beats-written-refresher-nursing-technique.md) — possibly the same claim (merge candidate)
 - [Classes that did both pre-and post-test statistically performed significantly more than those who only performed post-test](pretest-posttest-classes-outperformed-posttest-only-rtop.md) — related
+- [Watching videotapes of expert surgeons improved medical students' subsequent procedure performance versus watching none](expert-videotape-modeling-improves-performance.md) — related

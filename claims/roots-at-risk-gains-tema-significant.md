@@ -58,3 +58,4 @@ Cluster-randomized trial with 29 classrooms (14 treatment, 15 control) using a n
 - [Kindergartners at risk for mathematics difficulties who participated in the ROOTS intervention demonstrated larger informal and formal early number skills gains than control peers](roots-participation-larger-informal-formal-number-skills-gains.md) — related
 - [ROOTS participants demonstrated positive intervention effects on proximal and distal mathematics measures across two cohorts](roots-positive-effects-two-cohorts.md) — related
 - At-risk tutored students gained nearly 20 NCE points while non-tutored at-risk peers declined from fall to spring — related
+- [Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics](tier2-standardized-approaches-favored.md) — a broader claim this one bears on

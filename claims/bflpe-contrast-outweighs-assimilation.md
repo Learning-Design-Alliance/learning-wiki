@@ -55,3 +55,4 @@ Narrative review of Marsh et al. (2000), a longitudinal study of a large represe
 - [No statistically significant assimilation effect (BIRGE) of belonging to a higher-achieving clique within the classroom on ASC change](no-birge-assimilation-clique-level.md) — related
 - [Prior longitudinal and cross-cultural studies support the BFLPE's temporal development and generalizability](bflpe-longitudinal-cross-cultural-prior-evidence.md) — related
 - [By the end of grade 5 the assimilation effect of early transition is weaker than the contrast effect, though still significant](assimilation-weaker-than-contrast-at-t2.md) — related
+- [Higher absolute comparison-level choice is associated with higher academic self-concept and higher subsequent grades (cognitive upward assimilation)](upward-comparison-choice-assimilation-self-concept.md) — related

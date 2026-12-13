@@ -46,6 +46,7 @@ Based on the low certainty of evidence for both academic performance and satisfa
 - [Prioritize high-quality RCTs with standardized assessment tools and subjective outcomes in future flipped classroom research](prioritize-high-quality-rcts-standardized-assessment.md)
 - [Future active-classroom research should use adequately powered, well-randomized trials measuring a wide range of student outcomes](active-classroom-research-design-recommendations.md)
 - [Future flipped-classroom research should address pre-class workload, video style, and longitudinal effects](fc-future-research-workload-video-style-longitudinal.md)
+- [Future flipped classroom research should use a standardised FC format, rigorous designs and assessments of higher cognitive learning and behaviour change](fc-future-research-rigour-strategy.md)
 
 ## Examples
 -

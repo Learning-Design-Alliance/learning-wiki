@@ -52,3 +52,4 @@ Association rule mining result for boredom from the same dataset; Table 2 lists 
 - [The emote-aloud procedure is limited by non-reporting and floor effects: 2 of 7 participants did not verbalise affective states and four states were removed from analysis](emote-aloud-floor-effects-limitation.md)
 - [Emote-aloud protocols show learner emotions correlate systematically with AutoTutor dialogue features](emote-aloud-emotions-correlate-with-dialogue-features.md) — related
 - [Other facial action units, face tilt, and gaze direction did not show significant differences as indicators of L2 comprehension](other-aus-gaze-tilt-null-difference.md) — related
+- [Eye closure and gaze aversion reduce WM load and improve memory performance](eye-closure-reduces-wm-load-improves-memory.md) — related

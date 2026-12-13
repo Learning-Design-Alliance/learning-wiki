@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 226 claims (154 show a difference, 42 mixed, 30 no difference) · 179 studies (70 causal, 29 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 29 of 179 report an effect size · 223 claims rest on one study
+> **Evidence** · 227 claims (155 show a difference, 42 mixed, 30 no difference) · 180 studies (70 causal, 30 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 8 theoretical), `q1`–`q4` · 29 of 180 report an effect size · 224 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -289,6 +289,7 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [FPI did not produce a significant main effect on children's expressive language gains from baseline to 12-month follow up](../claims/fpi-no-main-effect-expressive-language.md) [-M] — measured as an outcome of the instruction studied
 - [No overall between-group differences in expressive language or nonverbal cognition, despite moderate effect sizes favoring the IS group](../claims/no-group-difference-expressive-language-nonverbal-cognition.md) [~M] — measured as an outcome of the instruction studied
 - [Short-term gains in maternal synchronization did not significantly predict long-term expressive language gains, and no moderation of this link was found](../claims/no-mediation-synchronization-to-language-gains.md) [-M] — measured as an outcome of the instruction studied
+- [Oral language skill at kindergarten entry explained most of the effect of SES on elementary school performance](../claims/oral-language-mediation-ses-achievement.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

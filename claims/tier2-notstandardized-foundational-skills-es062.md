@@ -56,3 +56,5 @@ Random-effects meta-analysis of 33 studies using not-standardized foundational s
 - [Tier 2 type reading interventions produce a small-to-moderate positive effect (mean ES = 0.38) on standardized language/comprehension measures in grades K-3](tier2-standardized-language-comprehension-es038.md) — related
 - [Reading interventions including foundational skills instruction produce a statistically significant positive mean effect (g = 0.33) on norm-referenced reading outcomes for Grade K-5 students with or at risk for dyslexia](dyslexia-intervention-main-effect-g-033.md) — related
 - [Early reading interventions in Grades K-3 yield moderate positive effects on code-focused reading skills](k-3-code-focused-interventions-moderate-effects.md) — related
+- [Study-wise effect sizes of intensive early reading interventions show no statistically significant or meaningful heterogeneity](no-heterogeneity-intensive-early-reading-effects.md) — related
+- [One-on-one intensive early reading intervention shows a larger mean effect (ES = 0.59) than small-group delivery (ES = 0.33), as limited exploratory evidence](one-on-one-larger-effect-than-group-intensive-reading.md) — related

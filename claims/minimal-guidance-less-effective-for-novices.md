@@ -348,3 +348,5 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Authors hypothesize the null VP-construction effect reflects the expertise reversal effect in novice learners](expertise-reversal-vp-construction-hypothesis.md) — related
 - [A cognitive load effect is demonstrated when a new instructional procedure outperforms a commonly used procedure in a randomised controlled experiment](cognitive-load-effect-demonstration-criteria.md) — a broader claim this one bears on
 - [Effects of active methodologies are design-dependent, with stronger gains under authentic tasks, explicit scaffolding, and aligned assessment, and a documented risk of cognitive overload](active-methodologies-design-dependent-effects.md) — related
+- [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](expertise-reversal-support-should-fade.md) — related
+- [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — related

@@ -53,3 +53,4 @@ Pearson correlation analyses in the 36-participant sample related ERP predictabi
 - [Instruction-related brain-state changes were not associated with behavioral improvements (null brain-behavior correlation)](no-brain-behavior-cap-behavior-associations.md) — reports the opposite
 - [Reaction times are faster for predictable targets, but the RT benefit of prediction diminishes with progressing age](rt-prediction-benefit-reduced-with-older-age.md) — related
 - [Higher-fit children exhibited larger P3 amplitude and shorter P3 latency with better task performance compared to lower-fit children](higher-fit-children-larger-p3-shorter-latency-hillman-2005.md) — related
+- [The intervention group exhibits larger initial CNV amplitude at post-test, with the group difference in pre–post change significant at the frontal site Fz](intervention-larger-frontal-icnv-posttest.md) — related

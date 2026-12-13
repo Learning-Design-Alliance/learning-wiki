@@ -54,6 +54,7 @@ The article's Enable phase prescribes concrete institutional actions: course and
 - [Institutions should adopt clear, prominently displayed AI policies and cultivate AI literacy for ethical, employability-oriented use](clear-ai-policies-and-ai-literacy-strategy.md)
 - [Strengthen institutional policies, ethics education, verification, disclosure, and data protection to support ethical GenAI use](institutional-strategies-ethical-genai-use.md)
 - [Institutional integrity programs combining ethical AI-use guidelines, clear definitions of dishonesty, and risk-awareness education](integrity-programs-ethical-ai-use-guidelines.md)
+- [Educators should redesign assignments toward multimodal, higher-order activities and have students check, critique, and improve LLM responses](educator-redesign-assignments-critique-llm-responses.md)
 
 ## Examples
 -

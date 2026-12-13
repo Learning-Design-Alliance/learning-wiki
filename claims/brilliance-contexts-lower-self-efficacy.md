@@ -58,3 +58,4 @@ The review reports, citing Jenifer et al. (2023), a correlational gender differe
 - Students in the equity-oriented pedagogy reported positive psychosocial outcomes, a growth mindset, and reduced stereotype threat — related
 - [Preservice teachers' FABs decline over four years of university teacher education in five of six subject groups](fab-decline-over-teacher-education.md) — related
 - [Gender predicts initial FAB levels but is unrelated to change over time; prior achievement predicts neither](gender-predicts-initial-fab-not-change.md) — related
+- [Parents who endorse math-gender stereotypes underestimate daughters' and overestimate sons' math ability, shaping children's ability beliefs and career choices](parental-math-gender-stereotypes-children-ability-beliefs.md) — related

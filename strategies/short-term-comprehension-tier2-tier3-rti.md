@@ -48,6 +48,7 @@ The article recommends short-term, targeted comprehension interventions for uppe
 ## Related Strategies
 
 - [Response To Intervention](response-to-intervention.md)
+- [Use a time-limited small-group number sense intervention as Tier-style prevention within response-to-intervention models](number-sense-intervention-rti-prevention-strategy.md)
 
 ## Examples
 -

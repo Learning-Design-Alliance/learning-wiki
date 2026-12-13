@@ -69,3 +69,4 @@ The review describes Adams et al's pilot study comparing a new MI training proto
 - [Process-oriented (bottom-up) therapies for DCD show weak or null effects, while task-oriented approaches are effective in improving motor performance](process-oriented-weak-task-oriented-effective-dcd.md) — related
 - [A four-week home-based online typing-game intervention improves children's MABC-2 manual dexterity standard scores compared to a control group](typing-intervention-improves-mabc2-manual-dexterity.md) — related
 - [The MI strategy had a significant effect on BMS mastery but no separate effect on S.C.](mi-main-effect-bms-not-sc.md) — a narrower finding that bears on this claim
+- [Research on Delacato's neurological organization exercises and perceptual-motor interventions was equivocal, with most studies finding them ineffective for remediating reading problems](delacato-exercises-equivocal-mostly-ineffective.md) — related

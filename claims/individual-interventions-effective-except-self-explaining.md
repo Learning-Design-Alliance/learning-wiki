@@ -70,3 +70,5 @@ Mixed-effects moderator analysis across the seven intervention categories (Table
 - Risk of bias did not significantly affect effect sizes in the intervention studies, though six of ten had moderate and four serious overall bias — related
 - [Model answers and self-assessment instructions showed no significant effect on monitoring accuracy after delayed diagramming](model-answers-no-monitoring-accuracy-effect.md) — related
 - [Concept maps enhance comprehension and recall of class material compared with strategies such as listening to lectures or rereading, though evidence is mixed](concept-maps-enhance-comprehension-recall.md) — reports the opposite
+- [Delayed, self-generated cue prompts are the effective form: delay and self-generation are crucial characteristics](delay-and-self-generation-crucial-cue-prompts.md) — related
+- [Keyword generation after study improves relative monitoring accuracy (r = 0.71 vs 0.25 without)](keyword-generation-improves-relative-monitoring-accuracy.md) — a narrower finding that bears on this claim

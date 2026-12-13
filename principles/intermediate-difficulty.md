@@ -82,6 +82,10 @@ Record performance at a stated difficulty with the support given; "too hard" is 
 
 - [Non-linear (Goldilocks) effects of expectations and aspirations on outcomes are small and largely non-significant](../claims/goldilocks-effect-not-supported-expectations.md) [-W]
 
+## Examples
+
+- [Design games for graceful failure so failure becomes an expected step in learning](../strategies/graceful-failure-design-strategy.md)
+
 ## Related Principles
 
 - [Classroom Space and Procedural Design](classroom-space-and-procedural-design.md)

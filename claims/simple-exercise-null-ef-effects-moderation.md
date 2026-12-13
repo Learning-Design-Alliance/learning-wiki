@@ -72,3 +72,4 @@ Study comparing 20 minutes of stationary bicycling at moderate intensity to watc
 - [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — related
 - [Acute moderate-intensity aerobic exercise improves children's inhibitory control and selectively improves reading achievement](acute-quantitative-exercise-improves-inhibitory-control-reading.md) — related
 - [Aerobic exercise or resistance training without a cognitive component produces little or no EF benefit](mindless-aerobic-exercise-little-ef-benefit.md) — a broader claim this one bears on
+- [Acute treadmill walking does not change flanker reaction time in preadolescent children](acute-exercise-no-flanker-rt-effect-children.md) — related

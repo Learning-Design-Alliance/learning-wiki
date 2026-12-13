@@ -139,3 +139,4 @@ SEM analysis of 15,356 Dutch 9th grade students from 651 classes in 95 schools t
 - [The classic I/E model applies to third-grade elementary school students, with positive within-domain and negative cross-domain achievement–self-concept relations](ie-model-holds-third-grade.md) — a narrower finding that bears on this claim
 - [DCT extension: far-domain contrast effects significantly negative while near-domain paths are not significantly different from zero (Study 1)](dct-near-far-contrast-difference.md) — related
 - [Classic I/E model replicated: matching achievement-self-concept paths substantially positive and far cross-paths negative (Study 1)](ie-matching-positive-far-negative-study1.md) — a narrower finding that bears on this claim
+- [Math school grades positively predict math self-concept while German grades negatively predict it (I/E model)](ie-model-math-grades-positive-german-grades-negative-msc.md) — a narrower finding that bears on this claim

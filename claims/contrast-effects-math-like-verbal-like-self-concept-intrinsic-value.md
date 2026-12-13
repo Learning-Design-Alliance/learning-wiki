@@ -79,3 +79,4 @@ For intrinsic value outcomes in the same GI/E model, the article reports "few ne
 - [No dimensional contrast effects appear between math and writing achievement and self-concepts in grades 1 to 3](no-math-writing-contrast-effects.md) — related
 - [A GI/E-model-like pattern holds for intrinsic value in third graders: positive within-domain and negative cross-domain achievement–intrinsic value relations](gie-pattern-intrinsic-value-third-grade.md) — related
 - [Physical education achievement relates positively to physical ability self-concept and intrinsic value in third graders](physical-ability-within-domain-relations.md) — a narrower finding that bears on this claim
+- [Math school grades positively predict math self-concept while German grades negatively predict it (I/E model)](ie-model-math-grades-positive-german-grades-negative-msc.md) — related

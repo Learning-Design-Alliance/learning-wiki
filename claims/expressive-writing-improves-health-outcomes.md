@@ -101,3 +101,4 @@ The canonical paradigm (Pennebaker's expressive writing paradigm) asks participa
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — related
 - Bodily health and activity make for a normal and happy emotional life, supported by serviceable physical outlets — related
 - [Gratitude and strengths-reflection activities were rejected as public classroom disclosures but accepted as discrete short summary activities](gratitude-strengths-context-dependent.md) — a narrower finding that bears on this claim
+- [Brief expressive writing before a test improves performance by freeing WM resources tied to worries about failure](expressive-writing-frees-wm-from-test-worry.md) — related

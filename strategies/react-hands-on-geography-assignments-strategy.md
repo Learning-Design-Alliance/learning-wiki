@@ -51,6 +51,7 @@ The article's implementable recipe is to teach geography through REACT by assign
 
 - [Reading and Writing for Real-World Math Applications](reading_and_writing_for_real-world_math_applications.md)
 - [Implement choice-based personalization at scale by letting learners focus assignments on their own locale or background](choice-based-personalization-at-scale-strategy.md)
+- [Increase subjective task values through choice, real-world ties, group work, hands-on activities, and effort-focused evaluation](task-value-teaching-practices-stem-motivation.md)
 
 ## Examples
 -

@@ -74,3 +74,4 @@ Same log-based correlation analysis on Platform B: time on exercises correlated 
 - [Post-test scores correlated with PLC, shorter learning duration, feedback frequency, and behavioral engagement, but not with cognitive or emotional engagement](posttest-correlations-plc-behavioral-indicators.md) — related
 - [Try-Step Abuse (fast solution attempts) was not correlated with learning, and fast attempts were almost as often correct as deliberate ones](try-step-abuse-not-correlated-with-learning.md) — related
 - [Engagement metrics correlated with post-test performance, most strongly quiz attempts in the adaptive group](engagement-correlations-posttest-performance.md) — related
+- [Fast solution attempts were not associated with lower correctness: 60% of fast attempts were correct versus 62% of deliberate attempts](fast-attempts-not-harmful-correctness.md) — related

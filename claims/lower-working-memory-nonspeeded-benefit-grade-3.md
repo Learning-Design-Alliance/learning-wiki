@@ -50,3 +50,5 @@ Exploratory moderation models adding intervention-by-moderator interactions, eac
 ## Related Claims
 - [Strategy instruction effects on word problem solving in children with math difficulties are moderated by working memory capacity, favoring high-WMC levels](wmc-moderates-strategy-instruction-md-word-problems.md) — related
 - [The authors propose feedback as a working-memory aid that may increase the testing effect for learners with lower WM capacity](feedback-as-wm-aid-for-retrieval-practice.md) — related
+- [Speeded practice generated far more opportunities to respond than nonspeeded practice](speeded-practice-more-opportunities-to-respond.md) — related
+- [Speeded practice outperforms nonspeeded practice on arithmetic and 2-digit calculations, with comparable effects on number knowledge and word problems](speeded-vs-nonspeeded-practice-outcome-dependent.md) — related

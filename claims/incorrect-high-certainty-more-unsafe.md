@@ -52,3 +52,4 @@ Logistic regression among the 2569 incorrect responses found "questions answered
 - [Higher student certainty in MCQ responses is associated with higher odds of answering correctly](mcq-certainty-odds-of-correctness.md) — related
 - [Stated confidence discriminates correct from incorrect responses (GPT-5.2 AUROC approximately 0.87 to 0.90), though most configurations are net underconfident](llm-confidence-discriminates-correctness.md) — related
 - [Certainty-rated pre- and post-test results flagged 14 of 50 MCQs for review of question formulation and content delivery, leading to course changes the following year](crmcq-flagged-14-of-50-mcqs-review.md) — related
+- [Test-taking behaviour provides accurate self-monitoring cues: deferral, response time, flagging and answer changing relate to correctness](test-taking-behaviour-cues-accurate-monitoring.md) — related

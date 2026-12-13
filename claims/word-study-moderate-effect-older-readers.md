@@ -54,3 +54,4 @@ Meta-analytic review (Scammacca et al., 2007) of word study interventions for ol
 - [Computer-assisted word reading interventions transfer to reading comprehension with an average effect size of 0.21](word-reading-intervention-transfer-comprehension-021.md) — related
 - [Academic vocabulary instruction improves morphological awareness skills](alias-academic-vocabulary-improves-morphological-awareness.md) — related
 - [STARI improved word recognition, morphological awareness, and efficiency of basic reading comprehension among struggling adolescent readers](stari-itt-gains-word-recognition-morphology-efficiency.md) — a narrower finding that bears on this claim
+- [Reading interventions for older struggling students yield positive effects, with larger effects on experimenter-designed than standardized measures](adolescent-reading-intervention-effects-scammacca.md) — related

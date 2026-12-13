@@ -49,3 +49,4 @@ The article's stated rationale, presented as an argument in the abstract rather 
 - [Qualitative analysis identified three mediating processes in KBM: discourse-driven idea improvement, analytics-supported meta-reflection, and model construction for system refinement](kbm-three-mediating-processes.md) — related
 - [Argumentative dialogs between humans and generative AI can support knowledge transformation when prompted appropriately](human-ai-argumentative-dialog-knowledge-transformation.md) — related
 - [GenAI can most effectively support knowledge building in the Collaboration Zone as a dialogic 'sparring partner'](genai-collaboration-zone-sparring-partner.md) — related
+- [Situational affordances and learner goals influence the configuration of internal collaboration scripts](situational-affordances-and-goals-shape-script-configuration.md) — related

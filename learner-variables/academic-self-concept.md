@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 260 claims (176 show a difference, 59 mixed, 25 no difference) · 135 studies (67 associational, 39 causal, 14 review, 8 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 36 of 135 report an effect size · 257 claims rest on one study
+> **Evidence** · 270 claims (186 show a difference, 59 mixed, 25 no difference) · 138 studies (69 associational, 39 causal, 15 review, 8 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 36 of 138 report an effect size · 267 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -298,6 +298,16 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Poor readers show poorer academic self-concept than typical readers (SMD −0.67, a possible moderate association)](../claims/poor-readers-lower-academic-self-concept.md) [+M] — measured as an outcome of the instruction studied
 - [Poor readers show poorer math self-concept than typical readers (SMD −0.64, a possible moderate association)](../claims/poor-readers-lower-math-self-concept.md) [+M] — measured as an outcome of the instruction studied
 - [Academic self-concept and self-esteem tend to decline across the transition, though findings are inconsistent](../claims/self-concept-self-esteem-decline-transition.md) [~M] — measured as an outcome of the instruction studied
+- [Class-average ability has a negative effect on academic self-concept (the BFLPE) in both Math and French, controlling for individual ability](../claims/bflpe-negative-class-average-ability-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Controlling for perceived relative standing in class eliminates the BFLPE, supporting forced class comparison as its basis](../claims/perceived-relative-standing-eliminates-bflpe.md) [+M] — measured as an outcome of the instruction studied
+- [Higher absolute comparison-level choice is associated with higher academic self-concept and higher subsequent grades (cognitive upward assimilation)](../claims/upward-comparison-choice-assimilation-self-concept.md) [+M] — measured as an outcome of the instruction studied
+- [Imposed comparative evaluation against a chosen target produces contrast: feeling inferior to the target lowers self-concept, and the BFLPE is reduced but remains significant](../claims/relative-comparison-choice-contrast-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Math ability self-concept predicts advanced math enrollment and STEM career entry, but is necessary rather than sufficient for such choices](../claims/ability-self-concept-necessary-not-sufficient-stem-choice.md) [+M] — learners who differ on it differ in outcomes
+- [Math school grades positively predict math self-concept while German grades negatively predict it (I/E model)](../claims/ie-model-math-grades-positive-german-grades-negative-msc.md) [+M] — measured as an outcome of the instruction studied
+- [Math self-concept correlates more strongly with school grades than with test scores](../claims/msc-grades-correlate-more-than-test-scores.md) [+M] — learners who differ on it differ in outcomes
+- [Negative effects of school-average achievement on math self-concept (BFLPE)](../claims/bflpe-school-average-achievement-negative-msc.md) [+M] — measured as an outcome of the instruction studied
+- [Reciprocal effects between math self-concept and math achievement over five secondary school years (REM)](../claims/reciprocal-effects-msc-achievement-german-secondary.md) [+M] — learners who differ on it differ in outcomes
+- [Students perceive themselves as similar to their slightly more capable comparison targets, evidencing cognitive upward assimilation](../claims/perceived-similarity-upward-targets.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

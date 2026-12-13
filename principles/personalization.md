@@ -27,7 +27,7 @@ sources:
 # Personalization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 130 claims (77 for, 43 mixed, 10 against) · 130 studies (40 causal, 34 review, 13 theoretical, 12 qualitative, 11 associational, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 130 report an effect size · 124 claims rest on one study
+> **Evidence** · 131 claims (78 for, 43 mixed, 10 against) · 131 studies (40 causal, 35 review, 13 theoretical, 12 qualitative, 11 associational, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 131 report an effect size · 125 claims rest on one study
 
 ## Conditional relationship
 
@@ -196,6 +196,7 @@ Claims this page cited that were re-read against the model (on 2026-10-15, and a
 - [Individual students read significantly faster in their best fitting font than their font clash (101 WPM difference), and no font was more likely to be an individual fit or clash](../claims/individual-font-fit-clash-speed-gains.md) [+W] — attached 2026-12-11 from Day et al. (2024), which proposed "Individuate format readability in digital learning environments rather than applying one-size-fits-all text formatting"; tests this page's relationship.
 - [No spacing variation was universally optimal at the group level, but individual students read significantly faster in their spacing fit than clash (82 WPM difference), and no spacing was more likely a fit or clash](../claims/no-universal-spacing-individual-spacing-gains.md) [+W] — attached 2026-12-11 from Day et al. (2024), which proposed "Individuate format readability in digital learning environments rather than applying one-size-fits-all text formatting"; tests this page's relationship.
 - [Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group](../claims/di-post-test-empowered-learning-exceeds-control.md) [+W] — attached 2026-12-12 from Titus (2025), which proposed "Integrate differentiated instructional strategies into teacher education curricula so teachers can plan individualised differentiation"; tests this page's relationship.
+- [Personalized math problems increase effort and performance, with the largest benefits for struggling students and those low in individual interest](../claims/personalized-math-problems-improve-performance.md) [+W] — attached 2026-12-13 from Harackiewicz Judith M. et al. (2016), which proposed "Personalization interventions vary along three design dimensions: depth, grain size, and ownership"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

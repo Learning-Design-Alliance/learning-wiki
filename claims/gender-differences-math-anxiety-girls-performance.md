@@ -54,3 +54,4 @@ The review reports, citing Devine et al. (2012), a study of 433 British secondar
 - [Girls exhibited a stronger decrease in mathematics ASC than boys over the school year, while school type did not predict ASC development](girls-stronger-asc-decrease-school-type-null.md) — related
 - [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
 - [Sustained attention predicted mathematics scores in boys but not in girls, a sex difference the study reports as contradicting its assumption](sustained-attention-math-boys-only.md) — related
+- [Female students report higher trait mathematics anxiety than males, but show no gender difference in state anxiety during math tests or classes](gender-gap-trait-not-state-math-anxiety.md) — related

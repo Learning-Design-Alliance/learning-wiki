@@ -42,6 +42,7 @@ For promoting activity among students who might have a disadvantaged background,
 - [Government–school–family coordination with autonomy-supportive, feedback-rich school sports plans to promote participation](sports-participation-three-party-intervention-strategy.md)
 - [Design gender-tailored school-based PA health promotion interventions](gender-tailored-school-pa-interventions.md)
 - [Create opportunities and environments promoting physical activity in students with low academic achievement to help reduce school dropout](pa-opportunities-for-low-achievers-strategy.md)
+- [Combine social marketing campaigns with community-based interventions to increase physical activity in adolescent girls](social-marketing-community-interventions-girls-activity.md)
 
 ## Examples
 -
