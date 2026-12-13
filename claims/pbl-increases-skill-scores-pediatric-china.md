@@ -54,3 +54,4 @@ Meta-analysis of 5 studies reporting skill scores (187 PBL and 183 LBL students)
 - [PBL significantly increases theoretical knowledge scores compared with LBL in Chinese pediatric medical education (SMD 1.16)](pbl-increases-theoretical-knowledge-scores-pediatric-china.md) — related
 - [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — related
 - [PBL+LBL significantly increases medical writing scores compared with LBL alone](pbl-lbl-increases-medical-writing-scores.md) — related
+- [PBL used alone is more favorable than a mixed PBL+LBL model compared with LBL](pbl-alone-more-favorable-than-mixed-model.md) — related

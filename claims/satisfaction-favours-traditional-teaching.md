@@ -49,3 +49,4 @@ Random-effects meta-analysis of two studies [22, 24] assessing satisfaction; Fig
 - [PBL methods produce significantly better radiographic interpretation skills than traditional teaching among dental students (pooled MD 0.54)](pbl-improves-radiographic-interpretation-skills.md) — related
 - [Students report higher teaching interest and satisfaction in PBL than in traditional teaching in orthopaedics education](pbl-higher-interest-satisfaction-orthopaedics.md) — reports the opposite
 - [PBL is associated with improved trainee satisfaction in PGME (8 of 12 reaction studies reported high satisfaction)](pbl-improves-resident-satisfaction.md) — reports the opposite
+- [Students report higher satisfaction and more positive perception of hybrid-PBL than of TT or pure PBL across all studies that measured perception](h-pbl-higher-student-satisfaction.md) — reports the opposite

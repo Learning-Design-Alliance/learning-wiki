@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 307 claims (232 show a difference, 52 mixed, 23 no difference) · 235 studies (123 associational, 46 causal, 34 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 235 report an effect size · 305 claims rest on one study
+> **Evidence** · 308 claims (233 show a difference, 52 mixed, 23 no difference) · 236 studies (123 associational, 46 causal, 35 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 236 report an effect size · 306 claims rest on one study
 
 ## How to read this page
 
@@ -358,6 +358,7 @@ Race and ethnicity are social categories, recorded in most education research fr
 - [TN-VPK achievement effects were moderated by ethnicity in 3rd grade: Hispanic nonparticipants outperformed Hispanic participants](../claims/tn-vpk-hispanic-ethnicity-moderation-third-grade.md) [+W] — an instructional effect differs by group
 - [Teaching practices validating students' cultural backgrounds moderated the racial gap in Math, eliminating it in high-implementation classrooms but not in other subjects](../claims/cultural-background-practices-moderate-math-racial-gap.md) [~M] — an instructional effect differs by group
 - [Principals of color appear especially likely to have positive impacts on students and teachers of color](../claims/principals-of-color-positive-impacts.md) [+M] — an instructional effect differs by group
+- [A de-tracked accelerated mathematics reform increased the probability of students earning diplomas, with the largest gains for FSM-ineligible African-American/Latino students](../claims/detracking-reform-diploma-attainment-increase.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *For whom: does it narrow gaps for underrepresented and low-income students?* [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]

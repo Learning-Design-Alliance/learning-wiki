@@ -53,3 +53,4 @@ Confirmatory factor analysis of performance data from 1300 children on the train
 - [Cowan's three-factor embedded processes model fit young children's working memory data slightly better than Baddeley and Hitch's three-factor model and decisively better than Baddeley's four-factor episodic buffer model](cowan-embedded-processes-model-best-fit-young-children.md) — related
 - [Working memory capacity increases with age independently of knowledge, encoding speed, and articulation](developmental-capacity-gain-primary.md) — related
 - [Brain games produce statistically significant cognitive performance gains in older adults, but gains are modest and do not detect improvements over control tasks or produce far transfer](brain-gains-modest-no-far-transfer.md) — related
+- [Inter-individual differences, in particular initial WM capacity, influence successful application of the WM training intervention](initial-wm-capacity-mediates-training-response.md) — related

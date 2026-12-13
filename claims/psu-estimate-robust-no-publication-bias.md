@@ -52,3 +52,4 @@ Sensitivity analysis using GOSH-plot influence analyses identified four outlier 
 - [Publication bias could not be ruled out in the pooled teacher-student SEC estimate, though the association persisted across sensitivity analyses](sec-pooled-estimate-publication-bias-caution.md) — related
 - [Problematic smartphone use shows a small negative pooled correlation with academic achievement (r = −0.110)](psu-negative-small-correlation-academic-achievement.md) — related
 - [The passive brain drain effect of mere smartphone presence is highly susceptible to publication bias and often statistically indistinguishable from zero](smartphone-presence-brain-drain-publication-bias-null.md) — related
+- [The overall effect is robust to one-study-removed and outlier analyses](chess-meta-analysis-robustness-sensitivity.md) — related

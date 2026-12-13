@@ -48,6 +48,7 @@ The authors recommend design improvements for future studies of accent bias in O
 
 - [Use objective outcome measures (blinded OSCE, standardized tests, structured scales) in future ECE research](objective-outcomes-for-ece-research.md)
 - [Future simulation research should use rigorous designs, standardized tools, and transparent reporting](strategy-rigorous-simulation-research-design.md)
+- [Improve creativity scoring procedures: blinded multi-rater scoring, validated manuals, and objective originality indices](creativity-scoring-procedure-recommendations.md)
 
 ## Examples
 -

@@ -41,6 +41,7 @@ The editorial recommends that future research on embodied cognition and language
 - [Prioritise longitudinal validation, pedagogical grounding, governed adoption of agent infrastructures, and ethics with human oversight in educational agentic AI research](agentic-ai-education-future-priorities.md)
 - [Study cognition with methods that allow real-world AI use, including longitudinal designs tracking self-regulation formation](research-methods-ai-present-cognition.md)
 - [Study effort regulation in real-world, personally relevant contexts over longer timeframes, including via ecological momentary assessment](study-effort-regulation-real-world-contexts.md)
+- [Two research avenues: relative effectiveness comparisons and dialogue systems as SLA hypothesis testbeds](dialogue-based-call-future-research-avenues.md)
 
 ## Examples
 -

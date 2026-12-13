@@ -53,3 +53,4 @@ A study-selection-bias analysis of the S2020 course effect sizes using the funne
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related
 - [The pooled effect of writing instruction for US ELL students is robust to sensitivity analyses but funnel plot asymmetry suggests possible missing positive effect sizes](sensitivity-and-bias-checks-ell-writing-meta.md) — related
 - [Publication bias could not be ruled out in the pooled teacher-student SEC estimate, though the association persisted across sensitivity analyses](sec-pooled-estimate-publication-bias-caution.md) — related
+- [Publication-bias analyses suggest the chess-player advantage is not an artifact of suppressed small studies](chess-meta-analysis-publication-bias.md) — related

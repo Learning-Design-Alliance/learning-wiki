@@ -45,6 +45,7 @@ The article recommends that elementary science teachers first diagnose students'
 
 - [Adapt L2 teaching approaches to learners' field dependence-independence after assessing their cognitive style](adapt-teaching-to-cognitive-style-fd-fid.md)
 - [Survey students' learning-style distribution to choose between flipped and face-to-face classroom formats](survey-learning-styles-to-select-classroom-format.md)
+- [Adaptive switching between less-guided (PBL) and more-guided (lecture-based) formats based on regular assessment of student progress](h-pbl-adaptive-guidance-switching.md)
 
 ## Examples
 -

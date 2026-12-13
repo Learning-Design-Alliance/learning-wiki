@@ -77,6 +77,7 @@ The review recommends that future research adopt more rigorous methodologies, in
 - [Standardize implementation reporting (duration, assessment alignment, teacher preparation, collaboration structures) in reviews and primary studies of active methodologies](standardize-implementation-reporting-active-methodologies.md)
 - [Design active learning research with clear definitions, versatile measures, and longitudinal controlled pre-post designs](active-learning-research-design-recommendations.md)
 - [Strengthen empathy intervention research through multicentre trials, dimension-specific reporting, data triangulation and monitoring](empathy-research-design-recommendations.md)
+- [Conduct a large, well-designed, preferably multicenter RCT of virtual simulation for competent and safe clinical robotic-assisted surgery](multicenter-rct-robotic-simulator-efficacy.md)
 
 ## Examples
 -

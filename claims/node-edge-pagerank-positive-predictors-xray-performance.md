@@ -47,3 +47,4 @@ Same mixed linear model of normalized BFD scores (3,425 observations, 165 partic
 ## Related Claims
 - [Transition entropy is a significant negative predictor of dental X-ray anomaly detection performance](transition-entropy-negative-predictor-xray-performance.md) — related
 - [Time series clustering of network metrics identifies distinct developmental trajectories of visual search](time-series-clustering-distinct-gaze-trajectories.md) — related
+- [PageRank applied to language networks better accounted for fluency task responses than word frequency or associate frequency](pagerank-language-networks-fluency-prediction.md) — related

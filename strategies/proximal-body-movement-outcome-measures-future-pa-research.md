@@ -49,6 +49,7 @@ The article recommends that future intervention studies broaden their outcome me
 - [Attach a minimal terminology statement (term, operational definition, hypothesized pathway) to each study](minimal-terminology-statement-per-study.md)
 - [Plan ICM evaluations with multiple proximal outcome criteria, multiple data sources and time points, capture of unintended effects, moderators and process data](icm-evaluation-planning-strategy.md)
 - [Target distal and proximal environmental pathways of genetic nurture in compensatory educational interventions](compensatory-interventions-genetic-nurture-pathways.md)
+- [Design future exercise interventions for schizophrenia with adequate weekly dosage, professional supervision, and complete outcome data](future-exercise-intervention-design-recommendations.md)
 
 ## Examples
 -

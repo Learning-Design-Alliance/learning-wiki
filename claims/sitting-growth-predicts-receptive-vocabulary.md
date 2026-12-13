@@ -52,3 +52,4 @@ Longitudinal study reviewed by the article measuring infant sitting via video co
 - [Faster processing speed predicts greater vocabulary growth only for children with smaller vocabularies at 19 months](processing-speed-predicts-vocabulary-growth-low-vocabulary-only.md) — related
 - [Overall lexical processing latency at 36 months predicts receptive vocabulary at 60 months, but not over and above concurrent vocabulary](latency-36-months-predicts-tpvt-60-not-over-concurrent.md) — related
 - [Walking experience longitudinally predicts receptive and expressive vocabulary size in infants transitioning from crawling to walking](walking-experience-predicts-vocabulary.md) — related
+- [Higher prone position (tummy time) duration at 4 months is favourably associated with gross motor development and milestone achievement at 6 months but not at 24 months](prone-position-gross-motor-6-months-not-24.md) — related

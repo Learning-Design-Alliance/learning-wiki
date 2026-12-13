@@ -50,3 +50,4 @@ Sensitivity analysis adding a years-since-treatment control to the two-level wei
 - [The stimulation intervention raised the quality of the home environment during treatment, but the effect on maternal stimulation activities faded after the intervention ended](jamaica-stimulation-home-inventory-fading.md) — related
 - [Post-intervention reading differences did not increase over time, contradicting the Matthew-effect prediction of growing divergence](no-matthew-effect-divergence-after-remediation.md) — related
 - [Out-of-school contexts — home cognitive stimulation and household poverty — partly explain both the kindergarten-year advantage of full-day kindergarten and its later fade-out](home-contexts-explain-part-of-full-day-advantage.md) — related
+- [Evidence for fade-out of intervention effects is inconclusive, with only four studies assessable](fade-out-evidence-inconclusive-four-studies.md) — related

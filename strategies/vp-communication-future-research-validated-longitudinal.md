@@ -72,6 +72,7 @@ The review recommends that future research prioritize standardized and validated
 - [Future mLearning research agenda: validated measures, powered trials, theoretical grounding, LMIC and allied-health coverage, cost and retention data](mlearning-future-research-agenda.md)
 - [Design critical procedure simulation studies with larger samples, evidence-based benchmarks, and translational outcomes](design-recommendations-procedure-retention-research.md)
 - [Prioritize methodologically sound research on long-term effectiveness, other outcomes, cost-effectiveness, and untested forms of digital education for communication skills training](future-research-needs-communication-digital-education.md)
+- [Future physical examination instruction research should compare CAI with F2F across more health professions, assess both knowledge and skill retention, and attend to educational design differences](cai-pe-future-research-recommendations.md)
 
 ## Examples
 -

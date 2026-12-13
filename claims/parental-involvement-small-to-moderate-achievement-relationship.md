@@ -62,3 +62,4 @@ The article's meta-analysis of the quantitative literature on parental involveme
 - Texting parents about tests, homework and lesson content produced a small positive effect on maths attainment (ES 0.067) in a cluster RCT — a narrower finding that bears on this claim
 - [Home-based involvement in intellectual enrichment not directly related to school foreshadows enhanced achievement, but homework assistance shows inconsistent links](home-based-involvement-mixed-effects.md) — a narrower finding that bears on this claim
 - [Parental involvement shows a positive, significant meta-analytic effect on high school achievement](parental-involvement-positive-achievement.md) — possibly the same claim (merge candidate)
+- [Parental academic involvement is associated with stronger maths achievement of children in disadvantaged localities](parental-academic-involvement-disadvantaged-maths.md) — a narrower finding that bears on this claim

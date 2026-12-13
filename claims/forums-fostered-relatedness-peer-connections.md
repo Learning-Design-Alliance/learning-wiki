@@ -59,3 +59,4 @@ Theme 3 from inductive interview analysis; 73 codes related to positive peer rel
 - [A minority of teachers found group process, connection, and conveying themes more difficult online than in-person](online-mbp-group-process-challenges.md) — related
 - [Medical school social events centred on alcohol culture left BME students uncomfortable and isolated from peers](bme-students-social-events-alcohol.md) — related
 - [Web-forum peer interaction produced significantly greater student satisfaction with the social aspect of e-learning](web-forum-raises-social-satisfaction.md) — related
+- [Social support features of DBCIs positively influence engagement, with baseline social support moderating use of social elements](social-support-features-increase-engagement.md) — a broader claim this one bears on

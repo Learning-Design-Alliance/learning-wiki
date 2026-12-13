@@ -74,3 +74,4 @@ Structural equation modeling (model A) on data from three MI courses (N = 221), 
 - [Students in large Modeling Instruction introductory physics courses showed a statistically significant decrease in overall physics self-efficacy](mi-large-class-self-efficacy-decrease.md) — related
 - [Structural models including the PageRank centrality variable explain significantly more variance than otherwise similar models without it](centrality-improves-model-fit.md) — a broader claim this one bears on
 - [Incoming physics and general science interest predict end-of-course physics self-efficacy, not the reverse, in active-learning physics courses](interest-drives-self-efficacy-directionality.md) — related
+- [PageRank applied to language networks better accounted for fluency task responses than word frequency or associate frequency](pagerank-language-networks-fluency-prediction.md) — related

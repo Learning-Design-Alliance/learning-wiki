@@ -46,3 +46,4 @@ Publication-bias assessment of the pooled effect using funnel-plot inspection an
 
 ## Related Claims
 - [Publication bias analyses suggest the pooled effect may be underestimated: trim-and-fill raises the mean effect from g = 0.24 to g = 0.29, with no evidence of funnel plot asymmetry](publication-bias-trim-fill-raises-effect.md) — reports the opposite
+- [Publication-bias analyses suggest the chess-player advantage is not an artifact of suppressed small studies](chess-meta-analysis-publication-bias.md) — related

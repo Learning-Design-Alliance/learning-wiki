@@ -50,3 +50,4 @@ Observational measures coded from videotaped parent-child interactions in a semi
 ## Related Claims
 - [Early Head Start improved 3-year-old children's cognitive and language development relative to control children in a 17-site randomized trial](ehs-age3-cognitive-language-gains.md) — related
 - [Early Head Start showed no difference in children's parent-rated health status and only a marginal immunization difference at age 3](ehs-no-child-health-impact.md) — related
+- [Enrolment in Early Head Start was associated with higher cognitive skill scores at age three for children in poverty](early-head-start-higher-cognitive-scores-age-three.md) — related

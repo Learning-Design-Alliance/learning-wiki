@@ -62,3 +62,5 @@ Random-effects meta-analysis of 52 RCTs (4,885 participants) of at least 4 h of 
 - [Working memory training yields reliable immediate improvements on verbal and visuospatial working memory measures (intermediate transfer)](wm-training-intermediate-transfer-gains.md) — related
 - [In older adults (>50 years), long-term moderate-to-vigorous PA improves cognition with small-to-moderate effects, moderated by sex and cognitive domain](pa-older-adults-cognition-moderate-effects.md) — related
 - [N-back working memory training produces a medium-sized transfer effect to untrained n-back tasks in healthy adults](nback-training-medium-task-specific-transfer.md) — related
+- [AVG training yields moderate-to-small benefits in specific cognitive domains: visuospatial (d = 0.54), processing speed/attention (d = 0.50), executive function (d = 0.49), memory (d = 0.33)](avg-training-domain-specific-effects.md) — related
+- [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related

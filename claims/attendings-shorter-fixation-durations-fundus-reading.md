@@ -52,3 +52,5 @@ Observational eye-tracking study with five participants per experience group (PG
 - [Blink rate decreases with ophthalmology experience, though PGY4 residents show a higher blink rate than PGY3s](blink-rate-decreases-with-experience-pgy4-anomaly.md) — related
 - [Higher- and lower-level referees show no significant differences in fixation and saccade measures](no-expertise-differences-referee-gaze-behavior.md) — reports the opposite
 - [Coverage, search-pattern heterogeneity, interruptions, and review time showed no statistically significant change with feedback](secondary-search-metrics-no-significant-change.md) — related
+- [Expertise differences in visual attention to abnormalities depend on task type: fixation on lesions decreases in detection-only tasks but increases when interpretation is added](attention-to-abnormalities-task-dependent.md) — related
+- [Visual search time generally decreases with increasing levels of expertise in radiological image viewing, though some studies found no significant difference](search-time-decreases-with-expertise-radiology.md) — related

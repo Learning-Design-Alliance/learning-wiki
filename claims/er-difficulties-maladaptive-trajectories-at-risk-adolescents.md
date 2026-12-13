@@ -60,3 +60,4 @@ The review reports a longitudinal Australian community-sample study of adolescen
 - Neurophysiological measures are markedly underrepresented in research on at-risk adolescent regulation and, when used, are deployed as adjunctive indicators concentrated in specific clinical risk profiles — related
 - [Regulatory difficulty in digital engagement is positively associated with total aggression in adolescents (β = 0.380)](regulatory-difficulty-positive-total-aggression.md) — a narrower finding that bears on this claim
 - [Low self-esteem is associated with significantly higher scores on maladaptive behaviors including procrastination, self-injury, and suicidal behaviors](low-self-esteem-linked-maladaptive-behaviors.md) — related
+- [Bullying victimization is associated with suicidal ideation, suicide attempts and non-suicidal self-injury, with dose-response for ideation](bullying-victimization-suicidality-nssi.md) — related

@@ -73,3 +73,4 @@ Same RCT, norm-referenced TNL-2 outcomes at posttest. Both subtests favored SKIL
 - [Oral narrative advantage is maintained five months after intervention on the researcher-designed rubric but not on the norm-referenced TNL-2](skill-oral-narration-followup-maintenance.md) — related
 - [Oral narration gains generalize to written narration at posttest and are maintained at follow-up](skill-written-narration-gains.md) — related
 - [Emplotment, characterization, generation, and narration improved significantly with moderate effect sizes under generative AI platforms](genai-narrative-dimensions-moderate-gains.md) — related
+- [Teacher training in instructional language modification improved students' written expression and listening comprehension, but gains were not maintained](teacher-language-modification-training-effects.md) — related

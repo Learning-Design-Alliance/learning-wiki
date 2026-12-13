@@ -49,3 +49,4 @@ Quasi-experimental pre/post comparison of two randomly distributed groups of pre
 - [Experiencing cooperative learning raises the Index of CL use among pre-service teachers compared with conceptual training alone](cl-experience-raises-index-of-cl-use.md) — related
 - [Cooperative learning raised expectancy-component motivation (control of learning beliefs, self-efficacy for learning and performance) more than lecture-based teaching](cooperative-learning-expectancy-components-motivation.md) — related
 - [Pre-service teachers identify key implementation factors for peer tutoring in primary classrooms after experiencing it](pt-implementation-factors-identified.md) — related
+- [Higher education students experienced greater achievement motivation under Cooperative Learning, per Wang (2012)](cl-pe-achievement-motivation-wang.md) — related

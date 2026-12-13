@@ -58,3 +58,4 @@ Meta-analysis of WM training in typically developing children found a robust nea
 - [LEAPS produced small significant improvements in children's working memory (Cohen's d = 0.1) and inhibitory control (Cohen's d = 0.2)](leaps-executive-function-small-effects.md) — a narrower finding that bears on this claim
 - [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related
 - [The size of near-transfer effects is a function of transfer distance: nearest-transfer effects exceed less-near-transfer effects](wm-training-transfer-distance-moderates-near-transfer.md) — related
+- [Music training shows slightly greater effects on intelligence (d = 0.35) and memory (d = 0.34) than on other outcome measures](music-training-intelligence-memory-effects.md) — related

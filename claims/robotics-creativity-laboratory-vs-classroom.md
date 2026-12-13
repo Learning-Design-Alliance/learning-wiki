@@ -50,3 +50,4 @@ Teaching-location moderator analysis within the meta-analysis. The classroom eff
 - [Study setting significantly moderates GenAI productivity effects: laboratory experiments show large significant gains (g = 0.73) while enterprise (g = 0.19) and open-source (g = 0.01) effects are substantially smaller and non-significant.](study-setting-moderates-genai-productivity-gains.md) — related
 - [Teaching programs such as hands-on creation, experimental verification, and process participation are exceptionally effective at enhancing student innovation ability](robotics-teaching-programs-innovation-effect.md) — related
 - [Class-set experiment kits enable small-group hands-on experimentation in ordinary science classes](class-set-kits-enable-small-group-hands-on-experiments.md) — related
+- [Touchscreen learning is more beneficial in classrooms than in laboratories](classroom-environment-stronger-touchscreen-effect.md) — related

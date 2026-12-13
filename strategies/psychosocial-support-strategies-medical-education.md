@@ -89,6 +89,7 @@ Based on the review's findings that distress and burnout hinder performance whil
 - [Implement support and counseling programs that raise satisfaction and motivation, and integrate engagement-promoting activities into learning experiences](support-counseling-programs-for-engagement-and-retention.md)
 - [Integrate CBI stress-coping principles into university curricula and student support services](integrate-cbi-stress-coping-university-curriculum-policy.md)
 - [Add social-inclusion and peer-emotional-support dynamics to gamified physical education](add-emotional-support-dynamics-gamification.md)
+- [Medical schools should destigmatize mental illness, promote help-seeking, and offer structured anxiety-reduction programs](medical-school-destigmatize-help-seeking-anxiety-programs.md)
 
 ## Examples
 -

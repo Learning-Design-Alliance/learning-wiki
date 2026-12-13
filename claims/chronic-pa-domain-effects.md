@@ -70,3 +70,5 @@ Meta-analysis of chronic-intervention studies on academic performance (k = 15). 
 - [Acute physical activity significantly improves processing speed, attention and inhibition, but not cognitive flexibility or working memory](acute-pa-domain-effects.md) — related
 - [Acute exercise produces an overall small positive effect on cognition, with executive functions benefiting most and effects lasting up to two hours post-exercise](acute-exercise-small-positive-executive-cognition-effect.md) — related
 - [Chronic exercise significantly improves working memory, inhibitory control, and cognitive flexibility in children and adolescents](chronic-exercise-improves-executive-function-children.md) — related
+- [AVG training yields moderate-to-small benefits in specific cognitive domains: visuospatial (d = 0.54), processing speed/attention (d = 0.50), executive function (d = 0.49), memory (d = 0.33)](avg-training-domain-specific-effects.md) — related
+- [Exercise significantly improves working memory, social cognition, and attention/vigilance, but not processing speed, verbal memory, visual memory, or reasoning](exercise-cognitive-domain-differential-effects.md) — related

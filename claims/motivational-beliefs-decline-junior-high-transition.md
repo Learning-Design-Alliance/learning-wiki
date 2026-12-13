@@ -48,3 +48,4 @@ Longitudinal within-classroom study (N = 3000) with four waves across the junior
 ## Related Claims
 - [Junior high math teachers were more controlling and less supportive than elementary teachers, and classrooms with the strongest such changes showed the largest declines in math motivation](junior-high-teachers-more-controlling-motivation-declines.md) — a narrower finding that bears on this claim
 - [Prevalence of decreased intrinsic academic motivation is approximately twice as high in junior high as in elementary students](motivation-decline-prevalence-doubles-junior-high.md) — related
+- [Academic self-concept and self-esteem tend to decline across the transition, though findings are inconsistent](self-concept-self-esteem-decline-transition.md) — related

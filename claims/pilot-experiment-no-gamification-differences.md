@@ -51,3 +51,4 @@ Laboratory pilot experiment with 19 psychology students (11 gamified, 8 nongamif
 - [In a single real-life session, a gamified Web-based well-being intervention produced higher cognitive engagement (involvement) than the nongamified version of the same intervention](gamification-increases-involvement-single-session.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — reports the opposite
 - [Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time](gamification-overall-positive-behavioral-outcomes.md) — related
+- [Gamification boosts participant motivation and engagement, and gamelike training tasks can increase training trial completion and accuracy in children with ADHD](gamification-increases-motivation-and-engagement.md) — related

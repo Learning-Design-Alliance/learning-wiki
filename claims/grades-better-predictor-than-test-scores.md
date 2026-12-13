@@ -94,3 +94,4 @@ Review synthesis of predictive studies (Box 1.1), citing University of Californi
 - [Self-rated EI predicts grades more strongly than standardized test scores](self-rated-ei-stronger-for-grades-than-test-scores.md) — related
 - [Prior academic achievement (e.g., HSGPA, entrance exams) is more strongly related to academic performance than SES](prior-achievement-stronger-than-ses.md) — related
 - [Prior academic achievement (university entrance grade) significantly predicted final academic achievement at the end of the bachelor's degree](prior-achievement-predicts-final-achievement.md) — a narrower finding that bears on this claim
+- [High school debate participation is associated with improved graduation and college-readiness outcomes for at-risk adolescents](debate-participation-at-risk-college-readiness.md) — related

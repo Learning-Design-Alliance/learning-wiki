@@ -51,3 +51,4 @@ Meta-analysis pooling theoretical examination scores from 13 studies (1545 parti
 - [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — related
 - [In nonrandomized studies of undergraduate (5-year program) students, TBL showed a large positive effect on examination scores with reduced heterogeneity (SMD = 4.39)](tbl-undergraduate-subgroup-effect.md) — a narrower finding that bears on this claim
 - [PBL yields higher course examination scores than LBL in introductory Chinese undergraduate medical courses](pbl-higher-examination-scores-chinese-medical-courses.md) — related
+- [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related

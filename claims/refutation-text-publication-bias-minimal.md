@@ -50,3 +50,4 @@ Duval and Tweedie's trim-and-fill analysis within the same random-effects meta-a
 - [Sensitivity and publication-bias analyses indicate the pooled CBL effect is stable despite slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
 - Publication bias checks indicate the positive FCM effect is robust: trim-and-fill estimate 0.21619 and fail-safe number 5725.2 — related
 - [Findings favoring Montessori are robust despite some evidence of publication bias favoring Montessori in small studies](montessori-publication-bias-sensitivity-robust.md) — related
+- [The pooled ToM training effect is robust to publication bias by fail-safe N and trim-and-fill analyses](tom-training-effect-robust-publication-bias.md) — related

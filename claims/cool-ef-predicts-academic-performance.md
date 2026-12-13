@@ -70,3 +70,4 @@ Same hierarchical regression analyses (Tables 13–14). The article reports that
 - [Cognitive learning outcomes dominate the reviewed meta-analyses; skills measures appear in 26–43% and student assessments in only 13–26% of studies](outcome-measures-coverage-imbalance.md) — related
 - [Changes in inhibition control and working memory, but not cognitive flexibility, predict change in children's emotional competence](ic-wm-change-predicts-ec-change.md) — related
 - [Only a few executive functions correlated with math school results, with design fluency the sole significant posttest correlate in the experimental condition](few-ef-correlates-math-results-design-fluency-roma.md) — related
+- [Hot and cool executive functioning are ends of a continuum, though the distinction faces psychometric validation difficulties](hot-cool-ef-continuum.md) — related

@@ -71,3 +71,5 @@ Degree-by-degree dominance analyses show the trait measure is usually the weakes
 - [Predictor patterns for future academic performance differ substantially across degree programs, with total explained variance ranging from 20.3% (graphic design) to 68.6% (optometry)](degree-level-predictor-patterns-differ.md) — related
 - [The EI–AP association varies by academic performance measure, with GPA the most used (Z = 0.28, K = 30) and WAEC the largest (Z = 0.74, K = 1)](ap-measure-variation-ei-association.md) — related
 - [EI explains additional variance in academic performance after controlling for intelligence and Big Five personality](ei-incremental-validity-over-intelligence-personality.md) — related
+- [Trait EI measures predict typical behavior better than ability EI measures, which are tests of maximal performance](trait-ei-predicts-typical-behavior-better-than-ability-ei.md) — reports the opposite
+- [Self-report trait EI measures are susceptible to faking, mainly when results are seen by someone of importance](trait-ei-self-report-faking-susceptibility.md) — related

@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/transition-no-progress-galton.md
+---
+
+# Revision history: [claims/transition-no-progress-galton](../claims/transition-no-progress-galton.md)
+
+### 2026-12-13 · ingest · process:wiki-ingest
+Ingested from cc-evans-2018-a-review-of-the-academic-and-psychological-impact-of-the-tr (A Review of the Academic and Psychological Impact of the Transition to Secondary Education) via eval_harness.py + ingest_extractions.py

@@ -75,3 +75,4 @@ Normative age-equivalent estimates from the clinical test manuals expressed comp
 - [Increasing attentional demands via eye-movement control during action video game training does not enhance efficacy over regular mouse-based training](eye-tracking-avg-training-no-greater-efficacy.md) — related
 - [Action video game training does not significantly change eye-movement behaviour during rapid naming in dyslexic children beyond a general time effect](avg-training-no-eye-movement-improvement-rapid-naming.md) — related
 - [Scenario-based reading and writing education does not yield a differential improvement in VET students' reading comprehension relative to regular instruction](scenario-based-reading-writing-no-reading-effect.md) — related
+- [One month of daily QMT improved speeded reading in dyslexic and control adults and increased cerebellar alpha power in dyslexics](qmt-reading-cerebellar-alpha-dyslexics.md) — related

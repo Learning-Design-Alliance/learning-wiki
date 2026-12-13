@@ -65,3 +65,4 @@ Model M5 (Table 4) combining student characteristics, contextual factors, famili
 - [Male students reported higher self-efficacy than female students in both Studies 2 and 3, and self-efficacy mediated the gender effect on learning in Study 3](gender-self-efficacy-difference-mediation.md) — related
 - [Test anxiety was not a significant predictor of assessment scores despite women reporting higher anxiety](test-anxiety-not-significant-predictor.md) — related
 - [Women reported lower self-efficacy and higher test anxiety than men in an active-learning introductory physics course](women-lower-self-efficacy-higher-test-anxiety.md) — related
+- [Personality traits are associated with medical students' self-determined motivation](personality-traits-associated-with-self-determined-motivation.md) — related

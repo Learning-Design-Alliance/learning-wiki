@@ -45,6 +45,7 @@ The review recommends that "future studies aim to compare in-person assessments 
 ## Related Strategies
 
 - [Match the teleOSCE configuration to the scenario type: video interface for communication-focused stations, multiple cameras and fabricated clinical information for complex observation tasks](teleosce-configuration-matched-to-scenario-type.md)
+- [Future physical examination instruction research should compare CAI with F2F across more health professions, assess both knowledge and skill retention, and attend to educational design differences](cai-pe-future-research-recommendations.md)
 
 ## Examples
 -

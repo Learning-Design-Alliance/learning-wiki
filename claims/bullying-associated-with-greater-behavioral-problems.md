@@ -62,3 +62,4 @@ Cross-sectional ABCD analysis using caregiver-reported CBCL. The study reports "
 - [Bullying at age 9 predicts psychological difficulties at age 13, and difficulties at 13 predict lower mathematics and literacy scores at age 15](bullying-predicts-difficulties-which-predict-achievement.md) — related
 - [Trajectories of problems from 1½ to 10 years show decreasing aggressive behavior but stable emotional and attention problems](problem-trajectories-aggression-decreases.md) — related
 - [At baseline, teachers rated girls higher on social skills and boys higher on problem behaviors, including internalizing problems](preschool-gender-differences-social-skills-baseline.md) — related
+- [Bullying victimization is associated with suicidal ideation, suicide attempts and non-suicidal self-injury, with dose-response for ideation](bullying-victimization-suicidality-nssi.md) — related

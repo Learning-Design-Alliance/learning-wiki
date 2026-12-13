@@ -184,3 +184,4 @@ Open questions include the optimal pacing of the letter–sound sequence, how mu
 - [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](three-cueing-lacks-support.md) — related
 - [A supplementary iPad phonics program with picture-embedded cues produced greater growth in word reading and decoding than an active control in bilingual kindergarteners](see-word-reading-rct-literacy-gains.md) — a narrower finding that bears on this claim
 - [The synthetic phonics trial significantly improved students' text comprehension scores](comprehension-significant-prepost-gain.md) — a narrower finding that bears on this claim
+- [No RCT evidence exists for tutor-led one-to-one word recognition or decoding instruction, or for oral language comprehension intervention, at secondary level](secondary-reading-evidence-gaps-decoding-oral-language.md) — related

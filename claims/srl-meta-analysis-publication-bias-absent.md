@@ -145,3 +145,6 @@ Publication-bias assessment of the 21-study meta-analysis using a thesis-vs-arti
 - [The overall feedback effect is robust to publication bias and holds for delayed post-tests](feedback-effect-robustness-delayed-posttest.md) — related
 - [Publication bias is present in the blended-versus-traditional outcomes literature, with positive results over-published](publication-bias-blended-outcomes.md) — reports the opposite
 - [Publication bias inflates the pooled SA and PA effects; bias-adjusted estimates are 0.343 (SA) and 0.406 (PA)](publication-bias-in-sa-pa-meta-analysis.md) — related
+- [Publication-bias analyses suggest the chess-player advantage is not an artifact of suppressed small studies](chess-meta-analysis-publication-bias.md) — related
+- [The pooled ToM training effect is robust to publication bias by fail-safe N and trim-and-fill analyses](tom-training-effect-robust-publication-bias.md) — related
+- [Publication bias is unlikely to explain the pooled touchscreen learning effect](touchscreen-meta-analysis-publication-bias-unlikely.md) — related

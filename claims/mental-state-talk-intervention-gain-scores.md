@@ -48,3 +48,4 @@ Gain-score analysis comparing posttest and pretest for each child in the quasi-e
 - [After a 12-week teacher mental state talk intervention, the experimental group significantly outperformed the control group on posttest theory of mind](teacher-mental-state-talk-posttest-tom-advantage.md) — related
 - [Before the intervention, the experimental and control groups showed no significant differences in pretest theory of mind scores](teacher-mental-state-talk-pretest-equivalence.md) — related
 - [Short-term ToM and SIP trainings produced differential improvements in pre-schoolers' social cognition, with gains in social problem-solving for both experimental groups](differential-effects-short-term-tom-sip-training-preschoolers.md) — related
+- [Theory-of-mind training procedures improve children's ToM skills more than control procedures, with a pooled between-group effect size of Hedges' g = 0.75](tom-training-pooled-between-group-effect-g-075.md) — related

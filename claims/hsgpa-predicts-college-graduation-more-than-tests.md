@@ -78,3 +78,4 @@ In the same Chicago study, the authors report that "an unweighted GPA of 3.0" ma
 - [Math placement score and high school GPA predict early graduation, while AP credits do not strongly predict graduating early](preparation-predicts-early-graduation-not-ap-credits.md) — related
 - [Space Explorers graduates matriculate in college as science majors at a rate 500% better than predicted by combined national and Chicago Public Schools statistics](space-explorers-graduates-science-majors.md) — related
 - [Tulsa pre-K attendance was not associated with high school ACT/SAT scores, GPA, AP/IB course counts, or advanced math taking](tulsa-prek-no-high-school-achievement-association.md) — related
+- [High school debate participation is associated with improved graduation and college-readiness outcomes for at-risk adolescents](debate-participation-at-risk-college-readiness.md) — related

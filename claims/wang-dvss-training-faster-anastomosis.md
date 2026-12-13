@@ -49,3 +49,4 @@ Non-randomized controlled trial (Table 3) with six certified robotic urologists,
 - [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
 - [Coronary anastomosis simulation training is associated with faster task completion than no formal simulation training](simulation-improves-coronary-anastomosis-time.md) — a broader claim this one bears on
 - [VR-training group outperforms controls on dVSS simulator objective scores for most tasks](dvss-objective-scores-training-group-outperforms.md) — related
+- [In one RCT of skills transfer, the simulator-trained experimental group outperformed controls on overall GEARS score (p = 0.012) for urethrovesical anastomosis on an inanimate model](rct-skills-transfer-gears-anastomosis.md) — related

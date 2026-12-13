@@ -71,3 +71,4 @@ Cross-case qualitative finding (RQ1-3) from documents, interviews, and walkthrou
 - [Faculty identify administrative workload as a primary barrier to intrinsic motivation and teaching innovation](administrative-workload-barrier-faculty-innovation.md) — related
 - [The article claims the ownership principle immediately generates rich school structures and selection criteria for new elements](ownership-principle-generates-structures.md) — related
 - [AI-based tools substantially lighten instructor workload by automating grading, feedback analysis, and adaptive teaching support](ai-automation-lightens-instructor-workload.md) — related
+- [A bottom-up approach giving community nurses ownership and flexibility to adapt the innovation facilitated implementation](bottom-up-ownership-flexibility-facilitator.md) — related

@@ -48,3 +48,5 @@ AOI analysis of video N5 (hydronephrosis): semi-experts rose from 20.7% to 40.1%
 - [Radiologists and radiographers detect salient visceral abnormalities equally well, both outperforming naïve students](salient-abnormality-detection-experts-semiexperts.md) — related
 - [Only radiologists increased fixations on the lymph-node area when enlarged nodes were actually present](experts-increase-fixations-eln-area.md) — reports the opposite
 - [Radiologists outperform radiographers and psychology students in detecting enlarged lymph nodes in dynamic CT videos](radiologists-outperform-in-eln-detection.md) — related
+- [Expertise differences in visual attention to abnormalities depend on task type: fixation on lesions decreases in detection-only tasks but increases when interpretation is added](attention-to-abnormalities-task-dependent.md) — related
+- [Experts fixate on abnormalities faster and make more fixations than less proficient observers, while total fixation duration shows no significant expert-level differences](experts-fixate-faster-on-abnormalities.md) — related

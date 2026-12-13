@@ -78,3 +78,4 @@ Interaction quantity analysis of transcript data from the same 40 triads; combin
 - [Off-task activity appeared more common in the larger six-to-seven-member teams than in the compact teams, though not in every larger team](off-task-more-common-in-larger-making-teams.md) — related
 - Group discussion and interaction quality in cooperative learning groups was deeply affected by the group leader's attitude — related
 - [The relation between classroom centrality and performance depends on the nature of the task and learning environment](task-type-moderates-centrality-performance.md) — related
+- [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — related

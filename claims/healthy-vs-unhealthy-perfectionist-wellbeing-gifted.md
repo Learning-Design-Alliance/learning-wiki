@@ -46,3 +46,4 @@ Synthesis of seven group-based studies (n = 2088 gifted students) examining emot
 
 ## Related Claims
 - [Perfectionistic concerns are consistently related to maladaptive outcomes in academically gifted students while perfectionistic strivings show mixed outcomes](pc-debilitating-ps-mixed-gifted-students.md) — related
+- [Perfectionistic concerns in athletes display a maladaptive profile of motivation and emotion/wellbeing correlates and are unrelated to performance](pc-maladaptive-profile-athletes.md) — related

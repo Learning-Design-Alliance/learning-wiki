@@ -59,3 +59,4 @@ Repeated-measures ANCOVA comparing 11 experimental and 9 control children with A
 - [Structured sports games produce significantly higher post-intervention locomotor motor competence than psychomotricity activities and control in 5-year-old children](sg-greater-locomotor-mc-post-intervention.md) — related
 - [Video feedback supported students' motor skill progress, and exergame use produced notable improvements in locomotor skills in physical education](video-feedback-exergames-motor-skills.md) — related
 - [A 12-week structured physical activity course improves preschoolers' total gross motor scores, with basketball and physical training producing higher post-intervention scores than roller skating](structured-courses-improve-preschool-gross-motor-total.md) — related
+- [FMS interventions produce large effects on object control skills (SMDbetween 1.36) and locomotor skills (SMDbetween 0.94) in young children](fms-interventions-large-effects-ocs-lms.md) — related

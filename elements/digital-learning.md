@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 88 claims (51 for, 33 mixed, 4 against) · 71 studies (37 causal, 9 review, 7 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 11 of 71 report an effect size · 86 claims rest on one study
+> **Evidence** · 89 claims (51 for, 33 mixed, 5 against) · 72 studies (37 causal, 9 review, 8 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 11 of 72 report an effect size · 87 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -127,6 +127,7 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](../claims/instagram-feed-vocabulary-ev-gain.md) [+W] — attached 2026-12-11 from Almohesh et al. (2024), which proposed "Researcher-built Instagram feed page for teaching and practicing English vocabulary"; tests this page's relationship.
 - [Instagram feed-based vocabulary activities increased on-line engagement of intermediate EFL learners relative to control](../claims/instagram-feed-online-engagement-increase.md) [+W] — attached 2026-12-11 from Almohesh et al. (2024), which proposed "Researcher-built Instagram feed page for teaching and practicing English vocabulary"; tests this page's relationship.
 - [A 7-day Instagram intervention of daily positive messages about aging reduced negative stereotypes towards aging, as measured by lower CENVE scores post-intervention](../claims/instagram-positive-aging-psychoeducation-reduces-cenve.md) [+W] — attached 2026-12-12 from Fuente-Hernández L et al. (2025), which proposed "La Etapa Plateada: a week-long Instagram account posting daily positive messages about aging".
+- [CAI and F2F instruction show no statistically significant difference in knowledge outcomes for learning physical examination (MD = 5.39 favoring CAI, 95% CI: −2.05 to 12.84)](../claims/cai-f2f-no-significant-knowledge-difference-pe.md) [-W] — attached 2026-12-13 from Tomesko Jennifer et al. (2017), which proposed "Systematic review and meta-analysis of CAI versus F2F for teaching physical examination (7 studies, 436 students)".
 
 ## Related Elements
 

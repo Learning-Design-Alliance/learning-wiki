@@ -53,3 +53,4 @@ Longitudinal multilevel study of 4198 students in 169 classrooms at two time poi
 - [Positive associations of peer cooperation and competition with mastery-approach goals persist after controlling for motives, demographics, and a proxy for performance-approach goals](peer-effects-robust-to-covariates.md) — related
 - [Individual-level classroom goal structures and prior individual achievement goals predict changes in the corresponding individual achievement goals](individual-level-goal-structures-predict-goal-change.md) — related
 - [Between-classroom variation in individual achievement goals is small, explaining only 3–4% of variance at T2](small-between-class-variance-achievement-goals.md) — related
+- [Classroom goal structure shifts from mastery to performance goals across the transition, which is detrimental to school engagement](mastery-to-performance-goal-shift-transition.md) — related

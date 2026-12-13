@@ -52,3 +52,4 @@ Random-effects subanalysis of three studies (n=422) in which CAI was combined wi
 - [Specific CAI learning materials and activities — case scenarios, explanatory images, self-assessment with automated feedback, and chat rooms — are associated with better ECG competence than face-to-face teaching](cai-materials-activities-subanalyses.md) — related
 - [CAI is not better than face-to-face teaching for acquiring ECG competence overall, with high heterogeneity among studies](cai-no-overall-advantage-ecg-competence.md) — related
 - [Subanalyses by training level tend to favour CAI for both medical students and residents, though confidence intervals are imprecise](cai-students-residents-subanalysis.md) — related
+- [CAI and F2F instruction show no statistically significant difference in skill acquisition outcomes for physical examination (MD = 0.35, 95% CI: −5.30 to 6.01)](cai-f2f-no-significant-skill-difference-pe.md) — related

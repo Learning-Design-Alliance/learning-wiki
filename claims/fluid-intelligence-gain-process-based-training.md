@@ -51,3 +51,4 @@ Meta-analytic synthesis of far-transfer effects on fluid-intelligence measures a
 - [Process-based EF and WM training yields significant near-transfer effects and smaller, mostly significant far-transfer effects in older adults](near-far-transfer-process-based-training-older-adults.md) — related
 - [N-back training produces very small transfer effects to fluid intelligence and cognitive control tasks](nback-training-very-small-far-transfer-gf-control.md) — reports the opposite
 - [Process-based EF and WM training compares favorably with other cognitive interventions for older adults, including aerobic training](process-based-training-compares-favorably-other-interventions.md) — related
+- [Music training shows slightly greater effects on intelligence (d = 0.35) and memory (d = 0.34) than on other outcome measures](music-training-intelligence-memory-effects.md) — related

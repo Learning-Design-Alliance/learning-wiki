@@ -71,3 +71,4 @@ The review reports Vansteenkiste et al.'s two-sample study of Chinese students i
 - [Neither intervention produced significant gains on most motivation components or on the reunion and comparison meanings of addition](math-routines-null-effects-other-components.md) — a narrower finding that bears on this claim
 - [Amotivation negatively affects academic achievement while self-regulation positively affects it](amotivation-negatively-predicts-achievement.md) — related
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — related
+- [Autonomous motivation is associated with better affective outcomes, while amotivation is associated with worse ones](autonomous-motivation-affective-outcomes.md) — related

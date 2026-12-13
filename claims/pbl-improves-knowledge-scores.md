@@ -58,3 +58,4 @@ Random-effects meta-analysis of four studies (116 PBL and 117 TT students) asses
 - [No significant difference between PBL-CBL and traditional groups in post-class basic knowledge or skills scores](pbl-cbl-no-difference-basic-knowledge-skills-scores.md) — reports the opposite
 - [TBL and lecture-based instruction show no statistically significant difference in PA students' chest radiograph interpretation test scores](tbl-noninferior-lecture-chest-radiograph-interpretation.md) — related
 - [Virtual education produced higher theoretical test scores than traditional education for radiographic interpretation of bony lesions of the jaw](virtual-education-higher-theoretical-test-score-bony-lesions.md) — related
+- [Students in hybrid-PBL obtain better theoretical knowledge results than students in traditional teaching in higher biomedical education, though not in all studies](h-pbl-beats-tt-theoretical-knowledge.md) — related

@@ -71,3 +71,4 @@ Same retrieval ERP ANOVA: main effect of trial type with "larger P3 amplitude in
 - [Encoding P3 amplitude is reduced in ADHD adolescents during visual WM encoding, in both early and late time windows](reduced-encoding-p3-adhd.md) — related
 - [Visual WM binding of color and shape is intact in ADHD: no group differences behaviorally or electrophysiologically, with Bayesian support for null Group x Condition interactions](wm-binding-intact-in-adhd.md) — reports the opposite
 - [Selective attention facilitates working memory retrieval, and selecting from WM resembles visual search](attention-facilitates-wm-retrieval.md) — related
+- [Attention, working memory, fluency, preparatory processing, and concept formation deficits do not discriminate ASD, ADHD, and ASD + ADHD groups](non-distinctive-ef-domains-asd-adhd.md) — related

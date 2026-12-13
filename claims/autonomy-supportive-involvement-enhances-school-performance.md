@@ -73,3 +73,4 @@ The review reports mediation evidence consistent with motivational development m
 - [Positive parental involvement predicted children's conscientiousness and intrinsic motivation](parental-involvement-predicts-conscientiousness-motivation.md) — related
 - [School belonging mediated the relations of parental involvement and individual factors with academic achievement](school-belonging-mediation-achievement.md) — related
 - [Controlling, punitive or uninvolved parental styles relate to poorer achievement, while supportive autonomy-encouraging styles relate to better achievement, per the review's report](parental-control-versus-support-achievement.md) — possibly the same claim (merge candidate)
+- [Parental academic involvement is associated with stronger maths achievement of children in disadvantaged localities](parental-academic-involvement-disadvantaged-maths.md) — related

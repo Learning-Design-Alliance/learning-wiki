@@ -93,3 +93,5 @@ The review reports, citing Frazier-Wood et al. (2012), Karalunas et al. (2014) a
 - [Sleep deprivation is associated with reduced psychomotor vigilance, impaired reaction time, and greater perceived workload and stress in astronauts](sleep-deprivation-impairst-astronaut-performance.md) — related
 - [Testing elementary psychic states is a poor direct measure of adult intelligence, but attention or memory measures are legitimate indirect indices in children](indirect-intelligence-measurement-children.md) — related
 - [Adults with ADHD and adults with dyslexia show poorer reinforcement learning performance than matched controls across simple and complex multidimensional tasks](adhd-dyslexia-poorer-performance-reinforcement-learning-tasks.md) — a narrower finding that bears on this claim
+- [The ASD + ADHD group shares flexibility and planning deficits with ASD and response inhibition deficits with ADHD](asd-adhd-additive-comorbidity-ef.md) — related
+- [Response inhibition deficits are more impaired in ADHD and ASD + ADHD groups than in ASD and TD groups](inhibition-deficit-adhd-asd-adhd.md) — related

@@ -71,3 +71,4 @@ Sensitivity meta-regression including the outlier study (Gumus & Atalmis, 2011) 
 - [Academic year was not retained in any of the seven regression models and showed no significant association with any achievement measure](academic-year-not-associated-achievement.md) — related
 - [The paper-based reading advantage has increased over publication years 2000-2017](paper-advantage-increases-over-years.md) — reports the opposite
 - [Publication year did not predict effect size from 1990 to 2007, indicating no discernible trend toward smaller gender differences](no-publication-year-trend-gender-difference.md) — related
+- [Year of publication is a significant predictor of smaller effect sizes for supplemental reading interventions on both standardized foundational reading skills and language/comprehension measures](publication-year-predicts-smaller-reading-intervention-effects.md) — related

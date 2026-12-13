@@ -56,3 +56,4 @@ Narrative review synthesis reporting the reviewed meta-analysis (Xiong et al.) f
 - [Simulation-based training improves laparoscopic performance time in the operating room](simulation-training-improves-performance-time.md) — a broader claim this one bears on
 - [All participants improved their surgical performance over the course of the training sessions](all-attendees-improved-surgical-performance-training.md) — related
 - [Low-cost physical simulators embedded in a urological emergency curriculum produced statistically significant performance improvements](urologic-emergency-physical-simulation-curriculum-gains.md) — related
+- [No augmented reality application for medical training has completed a full validation process, and no follow-up studies on skill retention or clinical improvement could be identified](no-ara-completed-full-validation-process.md) — related

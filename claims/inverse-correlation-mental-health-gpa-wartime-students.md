@@ -88,3 +88,4 @@ Pearson correlation analysis of GPA (n = 1,304) against DASS-21 and IES-R scores
 - [Higher mindfulness predicts lower odds of stress and depression in multiple logistic regression](mindfulness-predicts-lower-odds-stress-depression.md) — related
 - [The innovation group achieved lower OSCE scores, a difference not mediated by motivation or stress and predicted by structural factors](sdt-course-lower-osce-scores.md) — related
 - [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related
+- [Autonomous motivation is associated with better affective outcomes, while amotivation is associated with worse ones](autonomous-motivation-affective-outcomes.md) — related

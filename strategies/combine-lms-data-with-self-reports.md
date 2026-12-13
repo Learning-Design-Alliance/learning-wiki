@@ -49,6 +49,7 @@ The review recommends that "LMS data are preferably combined with self-reports o
 - [Combine log-derived behavioral engagement measures with process data and self-report to assess learner engagement in AI-supported practice](combine-log-effort-with-process-and-selfreport-data.md)
 - [Integrate server-log network analysis with other methodological approaches to capture student learning strategies](integrate-log-network-analysis-with-other-methods.md)
 - [Use multimodal data and time-sensitive analyses to capture situational motivational processes](multimodal-data-time-sensitive-analyses-motivation.md)
+- [Use simulation-based assessment as one component of a multimodal assessment approach rather than as a stand-alone tool](multimodal-simulation-assessment-strategy.md)
 
 ## Examples
 -

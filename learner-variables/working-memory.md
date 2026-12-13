@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 211 claims (120 show a difference, 58 mixed, 33 no difference) · 171 studies (72 causal, 37 associational, 28 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 37 of 171 report an effect size · 202 claims rest on one study
+> **Evidence** · 212 claims (120 show a difference, 59 mixed, 33 no difference) · 172 studies (73 causal, 37 associational, 28 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 37 of 172 report an effect size · 203 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -257,6 +257,7 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](../claims/vwm-intervention-greater-vwm-capacity-gains-sld.md) [+M] — measured as an outcome of the instruction studied
 - [Working memory training improves verbal working memory performance (near-transfer)](../claims/wm-training-verbal-wm-near-transfer.md) [+M] — measured as an outcome of the instruction studied
 - [Working memory training improves visuospatial working memory performance (near-transfer)](../claims/wm-training-visuospatial-near-transfer.md) [+M] — measured as an outcome of the instruction studied
+- [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](../claims/wome-older-adults-rct-near-transfer-short-term.md) [~W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

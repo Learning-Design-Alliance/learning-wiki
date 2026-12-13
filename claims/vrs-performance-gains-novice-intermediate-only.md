@@ -59,3 +59,4 @@ Review reports on one included study (Thomsen): significant improvement of OSACS
 - [Approximately 92% of novices reported improved surgical performance after training on the MaiSurge model, while few experts did](maisurge-novices-perceived-improvement.md) — a narrower finding that bears on this claim
 - [The review reports VR simulation steepens the learning curve, but studies disagree on whether experienced surgeons or novices improve faster](vr-learning-curve-experience-level-disagreement.md) — related
 - [On the simulator's first exercise, expert and intermediate surgeons completed the trajectory faster than inexperienced interns and novices](experts-intermediates-faster-exercise1.md) — related
+- [Virtual reality simulators showed construct validity by differentiating technical skill levels from novice to expert clinicians](virtual-reality-construct-validity-skill-levels.md) — related

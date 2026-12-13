@@ -90,3 +90,4 @@ Per-mode effect sizes the authors provide for reader edification despite the non
 - [WPS text-structure intervention improves word-problem solving among second graders with comorbid RC and WPS difficulty (acquisition effects)](wps-text-structure-intervention-acquisition-wps-comorbid.md) — related
 - [RC text-structure intervention transfers to word-problem solving (cross-domain far transfer versus control)](rc-intervention-transfers-to-wps.md) — related
 - [Students in both the experimental and control groups successfully boosted their reading speed and comprehension](experimental-and-control-groups-boosted-reading-speed-and-comprehension.md) — related
+- [Reading comprehension strategy instruction with attribution retraining produced large effects on summarisation and strategy awareness, maintained only for the combined condition](strategy-instruction-attribution-retraining-large-effects.md) — related

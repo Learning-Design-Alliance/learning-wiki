@@ -54,3 +54,4 @@ The WWC synthesis covering measures including the Clinical Evaluation of Languag
 - [Fast ForWord Language has potentially positive effects on English language development of elementary school English language learners](fast-forword-language-potentially-positive-english-language-development.md) — related
 - [The extent of evidence for Fast ForWord is small for alphabetics and reading fluency and medium to large for comprehension and general literacy achievement](fast-forword-extent-of-evidence-ratings.md) — related
 - [Auditory training programs such as Fast ForWord do not have reliable effects on reading performance according to meta-analytic reviews](fastforword-auditory-training-no-reliable-reading-effects.md) — a broader claim this one bears on
+- [Fast ForWord computer-assisted intervention produced gains in all conditions with no differential benefit over active control](fast-forword-no-differential-benefit.md) — related

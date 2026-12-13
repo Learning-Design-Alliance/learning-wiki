@@ -43,6 +43,7 @@ The authors propose that applying a "one-size fits all" approach to students wit
 - [Sequence SEL intervention content by developmental stage, targeting skills most salient to each grade or age that serve as building blocks for later complex skills](developmentally-sequenced-sel-skills.md)
 - [Train teachers of students with autism on evidence-based strategies applied in the natural environment](teacher-training-evidence-based-strategies-natural-environment-autism.md)
 - [Use individual interviews to build a mathematical profile for personalised instruction](mathematical-profile-interviews-personalisation.md)
+- [Design specialized, individualized AVG training matched to participant age and specific training goals](individualized-avg-training-design-strategy.md)
 
 ## Examples
 -

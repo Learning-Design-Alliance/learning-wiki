@@ -58,3 +58,4 @@ Narrative review of 8 studies evaluating mindfulness and/or yoga techniques to e
 - [Interventions were effective across all child and adolescent age groups, with no particular age group in which interventions were most effective.](sr-interventions-effective-across-all-age-groups.md) — related
 - [Family-based interventions improved self-regulation in 5 of 9 studies (56%) and had longer follow-up durations than other intervention types.](family-based-interventions-improved-sr-5-of-9.md) — related
 - [Most reviewed yoga and mindfulness interventions improved at least one social-emotional outcome in preschool-aged children](ymp-improve-at-least-one-sel-outcome-preschool.md) — related
+- [The CLASS–child outcomes evidence base comprises 35 studies (39 samples) of 15,167 preschool children, all conducted in the USA, mostly with at-risk children](class-evidence-base-35-studies-15167-children-usa.md) — related

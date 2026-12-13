@@ -55,3 +55,4 @@ Sensitivity analysis removing each study sequentially to assess its influence on
 - [The pooled VR score effect is robust to study removal and shows no significant publication bias](vr-anatomy-effect-robust-no-publication-bias.md) — related
 - [The pooled PBL effect is robust to exclusion of any single study, and no publication bias is detected](pbl-pooled-effect-robust-no-publication-bias.md) — related
 - [Pooled FC effects on theoretical scores are robust in sensitivity analysis with only minor publication bias](fc-pooled-effects-robust-sensitivity-minor-publication-bias.md) — related
+- [Sensitivity analysis and funnel plot indicate the pooled PBL effect is robust with no significant publication bias](pbl-meta-analysis-robust-no-publication-bias.md) — related

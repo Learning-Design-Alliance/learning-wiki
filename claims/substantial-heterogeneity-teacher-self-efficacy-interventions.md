@@ -50,3 +50,4 @@ Heterogeneity assessment printed alongside the pooled effect: "a substantial amo
 - [Substantial unexplained heterogeneity characterises short-term effects of targeted K-6 interventions](substantial-heterogeneity-short-term-effects.md) — related
 - [Effect sizes across the included studies are highly heterogeneous (I² = 91.37%), indicating moderating factors](high-heterogeneity-innovative-models-critical-thinking.md) — related
 - [The combined meta-regression model of sample size and number of vocabulary items taught is significant, accounting for 44.7% of between-study variance](combined-meta-regression-model-447-percent-variance.md) — related
+- [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related

@@ -50,3 +50,4 @@ Mixed survey and interview findings: the learning online with others category sc
 - Gaps in reflective training: 42.9 per cent of trainees had not experienced on-line collaborative talk and 42 per cent had not been asked to produce written assignments about ELT in Oman — related
 - [Leaderboards prompt upward comparison with group members, continued effort, and forum-based opinion comparison in fully online courses](leaderboard-upward-comparison-and-effort-perceptions.md) — related
 - [The authors observed higher course motivation among students using the analogy-based simulations](observed-motivation-analogy-simulation-students.md) — related
+- [Social support features of DBCIs positively influence engagement, with baseline social support moderating use of social elements](social-support-features-increase-engagement.md) — reports the opposite

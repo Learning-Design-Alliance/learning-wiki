@@ -47,3 +47,4 @@ The review attributes these figures to Lichand et al. (2021) on secondary educat
 ## Related Claims
 - [Text-message nudges achieving impacts of the same order as remote remedial instruction indicates motivation itself carries much of remote-learning effectiveness](nudge-impacts-match-remedial-instruction-order.md) — related
 - [First-year dropout doubled to 17% during fully remote learning and recovered to 6% under limited contact teaching](dropout-doubled-remote-learning.md) — related
+- [Professional support features positively influence engagement, but coaching contact can increase dropout in some situations](professional-support-features-engagement-mixed.md) — related

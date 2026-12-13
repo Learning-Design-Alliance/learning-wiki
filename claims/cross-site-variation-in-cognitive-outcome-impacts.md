@@ -59,3 +59,4 @@ Multisite impact-variation analysis (Bloom & Weiland, 2015; n = 3,465–3,529 de
 - Head Start reduced individual residual outcome variance for treatment group members on receptive vocabulary and early numeracy, indicating compression of the outcome distribution — related
 - Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation — related
 - An additional hour per day in Head Start increases applied math problem (WJ) scores by .046 SD, with a significant age-cohort difference — related
+- [Enrolment in Early Head Start was associated with higher cognitive skill scores at age three for children in poverty](early-head-start-higher-cognitive-scores-age-three.md) — related

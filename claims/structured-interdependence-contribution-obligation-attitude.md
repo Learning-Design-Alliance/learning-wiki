@@ -56,3 +56,4 @@ Attitude results from the four-condition experiment (Table 2, item significant a
 - [Teaching practices are associated with sense of belonging: higher group work characterizes agreement on most items that differ](group-work-belonging-simplex.md) — related
 - [Requiring each student to individually perform all kit experiments and an individual extension eliminated freeloaders, by students' overwhelming agreement (SU35)](individual-kit-experiments-eliminated-freeloaders.md) — related
 - [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](lesson-observation-confirmed-five-cl-principles.md) — related
+- [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — related

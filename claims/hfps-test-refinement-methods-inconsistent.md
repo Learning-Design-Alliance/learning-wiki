@@ -66,3 +66,4 @@ The review reports "Many of the investigators, twenty eight percent, used 2 or m
 - [Usability and practicality of HFPS testing occasions and tools were only anecdotally reported, with no explicit cost/benefit literature found in anesthesiology](hfps-practicality-anecdotal-no-cost-benefit.md) — related
 - [Scenario, manikin brand and control intervention explain heterogeneity only for self-efficacy, not for the other HFPS learning outcomes](hfps-heterogeneity-moderators-self-efficacy-only.md) — related
 - [Modified Delphi (round-table) discussion was the most common item-selection method for HFPS performance assessments, while item response theory was used in none of the reviewed studies](modified-delphi-item-selection-irt-unused.md) — related
+- [Simulation-based assessment is more robust when used in combination with other assessment tools and with more than one simulation scenario](simulation-assessment-more-robust-combined-multiple-scenarios.md) — related

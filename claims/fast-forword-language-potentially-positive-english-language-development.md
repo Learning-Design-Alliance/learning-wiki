@@ -56,3 +56,4 @@ Randomized controlled trial meeting WWC evidence standards, part of a study of 8
 - [Fast ForWord has no discernible effects on alphabetics and general literacy achievement and potentially positive effects on reading fluency and comprehension for adolescent learners](fast-forword-no-discernible-effects-alphabetics-general-literacy.md) — related
 - [All five studies of Fast ForWord in the general literacy achievement domain showed indeterminate effects](fast-forword-general-literacy-indeterminate.md) — related
 - [Both studies of Fast ForWord in the alphabetics domain showed indeterminate effects, with no statistically significant or substantively important effects](fast-forword-alphabetics-indeterminate.md) — related
+- [Fast ForWord computer-assisted intervention produced gains in all conditions with no differential benefit over active control](fast-forword-no-differential-benefit.md) — related

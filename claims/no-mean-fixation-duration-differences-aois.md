@@ -53,3 +53,4 @@ Descriptive analysis of mean fixation duration per AOI in phase 1: "The mean fix
 - [Shorter total fixation duration on the low-power field main object is the sole independent predictor of high diagnostic accuracy](lpf-fixation-duration-sole-independent-predictor-accuracy.md) — related
 - [Training increases students' focus on LPF main object targets and HPF cytoplasm](training-increases-focus-on-target-aois.md) — related
 - [Expert Photoshop users fixated most frequently on the Toolbox area and least frequently on the Menu area while explaining tasks](experts-fixate-toolbox-most-menu-least.md) — related
+- [Experts fixate on abnormalities faster and make more fixations than less proficient observers, while total fixation duration shows no significant expert-level differences](experts-fixate-faster-on-abnormalities.md) — related

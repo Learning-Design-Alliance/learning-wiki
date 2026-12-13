@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 762 claims (535 for, 200 mixed, 27 against) · 494 studies (237 causal, 94 design, 82 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 69 of 494 report an effect size · 749 claims rest on one study
+> **Evidence** · 763 claims (536 for, 200 mixed, 27 against) · 495 studies (237 causal, 94 design, 83 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 70 of 495 report an effect size · 749 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -829,6 +829,7 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Across the 5 simulation cases, case scores increased and operation times decreased with increasing training](../claims/case-scores-time-decrease-across-five-tccc-cases.md) [+W] — attached 2026-12-11 from Zhu S et al. (2024), which proposed "TCCC serious game with a four-element learning path: microcourses, self-test, game simulation, and record query"; tests this page's relationship.
 - [Medical students spoke with significantly higher and more variable pitch after TeamSTEPPS virtual simulation training](../claims/cl-medical-students-higher-pitch-post-teamstepps.md) [+W] — attached 2026-12-12 from Sarvestan Javad et al. (2025), which proposed "TeamSTEPPS virtual simulation IPE program with 3D computer-based or VR COVID-19 pneumonia emergency department scenario".
 - [Simulation-based concept development activities produced significantly higher chemical kinetics post-activity scores than instructor-centered lecture, with a large effect (Cohen's f = 0.570)](../claims/sim-recitation-kinetics-post-activity-large-effect.md) [+W] — attached 2026-12-12 from Pooja Ajayan et al. (2025), which proposed "Simulation-based collaborative concept development activities for discussion sections (PhET and AACT)"; tests this page's relationship.
+- [Virtual robotic-surgery simulators rate well for realism and usefulness as training tools, but varied training methodologies limit construct-validity assessment](../claims/simulator-face-content-validity-good-construct-limited.md) [+W] — attached 2026-12-13 from Moglia et al. (2016), which proposed "Virtual reality simulators for robot-assisted surgery (da Vinci Skills Simulator, dV-Trainer, RoSS)".
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

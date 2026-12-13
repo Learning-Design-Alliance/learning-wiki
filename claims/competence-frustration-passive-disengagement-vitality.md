@@ -75,3 +75,4 @@ Primary structural model path from the SEM of pupil and teacher questionnaires: 
 - [Consistent with a dual process model of engagement, structure shows stronger associations with engagement than with disengagement](structure-stronger-engagement-than-disengagement.md) — related
 - [Team members' judgments of the leader's confidence correlate with their own confidence, while observers' judgments do not](observer-vs-member-judgment-of-leader-confidence.md) — related
 - [Teachers completing astronomy research PD report needing step-by-step guidance and support, without which they may disengage](research-pd-support-prevents-disengagement.md) — related
+- [Control features positively influence engagement; an RCT found participants disengaged more when content was delivered sequentially](control-features-sequential-delivery-disengagement.md) — related

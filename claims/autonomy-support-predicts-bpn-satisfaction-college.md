@@ -60,3 +60,4 @@ Structural equation model (SEM) with the MLR estimator in a survey of 443 Sports
 - [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related
 - [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related
 - [The review concludes school-context interventions have an important medium effect on the most autonomous forms of motivation, with changes mostly predicted by BPN support and satisfaction](medium-effect-autonomous-motivation.md) — related
+- [Personality traits are associated with medical students' self-determined motivation](personality-traits-associated-with-self-determined-motivation.md) — related

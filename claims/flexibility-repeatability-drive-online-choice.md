@@ -54,3 +54,4 @@ Interview findings from ten medical students; one student described being able t
 - [Students feel 'lost at sea' when facing a large, poorly signposted elearning resource, hindering study-time allocation](elearning-lost-at-sea-theme.md) — related
 - [Over 90% of students reported choosing the course section because of its time of day, not the instructor's active-learning reputation](section-choice-time-of-day-confound-check.md) — related
 - [Flexibility in uptake and implementation of university materials was a responsive feature that gave teachers agency to adopt resources at their own pace](flexibility-in-uptake-gives-teachers-agency.md) — related
+- [Digital education characteristics believed to improve knowledge include flexible access, repeatable interactive lessons, and practice exercises with feedback](digital-education-characteristics-improve-knowledge.md) — related

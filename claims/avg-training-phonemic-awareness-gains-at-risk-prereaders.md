@@ -80,3 +80,4 @@ Bootstrap post-hoc pairwise comparisons after the significant omnibus ANCOVA. AV
 - [Action video game training improved reading in dyslexic children while non-action training did not, with generalization limited](action-video-game-training-improved-reading-dyslexia.md) — related
 - [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](lss-training-large-fluency-gains-dyslexia.md) — related
 - [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — related
+- [Active-control studies show significantly larger AVG training effects than passive-control studies (d = 0.81 vs 0.33), an effect confounded with age](active-vs-passive-control-avg-effects.md) — related

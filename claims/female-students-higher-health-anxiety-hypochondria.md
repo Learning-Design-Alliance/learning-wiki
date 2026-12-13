@@ -50,3 +50,4 @@ Cross-sectional comparison by gender (Table 2) of SHAI main-section classificati
 - [Students who experienced MSS most of the time or always had higher hypochondriac levels (OR = 2.93, P = .03) but anxiety differences were not statistically significant](frequent-mss-experience-hypochondria-or-2-93.md) — related
 - [Among KSU health professions students, the overall prevalence of medical student syndrome measured by the SHAI was 8.5%](mss-prevalence-8-5-percent-ksu-health-colleges.md) — related
 - [Third-year students reported more anxiety and hypochondria symptoms than students in other academic years](third-year-students-more-anxiety-hypochondria.md) — related
+- [No statistically significant difference in anxiety prevalence between female and male medical students](medical-student-anxiety-gender-no-significant-difference.md) — reports the opposite

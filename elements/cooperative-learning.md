@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 46 claims (31 for, 13 mixed, 2 against) · 36 studies (23 causal, 9 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 10 of 36 report an effect size · 44 claims rest on one study
+> **Evidence** · 47 claims (32 for, 13 mixed, 2 against) · 37 studies (23 causal, 10 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 10 of 37 report an effect size · 45 claims rest on one study
 
 ## Description
 Cooperative learning organizes instruction so that small groups of learners work interdependently toward a shared goal, with each member responsible for both their own learning and their teammates' learning. It is distinguished from mere group work by deliberate structuring: positive interdependence, individual accountability, promotive interaction, social skills, and group processing (Johnson & Johnson's five elements).
@@ -99,6 +99,7 @@ Cooperative learning reliably improves achievement when group goals and individu
 - [A year-long Cooperative Project-Based Learning intervention significantly increased moral emotions in Primary Education students compared to a control group](../claims/cpbl-intervention-increased-moral-emotions.md) [+M] — attached 2026-12-10 from Antonio L. González-Gómez et al. (2021), which proposed "Cooperative Project-Based Learning intervention creating prosocial-values stories in literacy lessons".
 - [The Cooperative Project-Based Learning intervention significantly increased anger management compared to control, with a very small printed effect size](../claims/cpbl-intervention-increased-anger-management.md) [+W] — attached 2026-12-10 from Antonio L. González-Gómez et al. (2021), which proposed "Cooperative Project-Based Learning intervention creating prosocial-values stories in literacy lessons".
 - [Online empathy did not change significantly after the Cooperative Project-Based Learning intervention](../claims/cpbl-no-online-empathy-change.md) [~W] — attached 2026-12-10 from Antonio L. González-Gómez et al. (2021), which proposed "Cooperative Project-Based Learning intervention creating prosocial-values stories in literacy lessons".
+- [42 of 45 primary studies (92.33%) reported statistically significant effects of cooperative learning on mathematics achievement, 3 did not](../claims/cooperative-learning-math-nigeria-primary-studies-significant.md) [+W] — attached 2026-12-13 from Chika Charity Ugwuanyi (2015), which proposed "Corpus of 45 Nigerian studies on cooperative learning and mathematics achievement, 2000–2013".
 
 ## Related Elements
 - [Coaching](coaching.md) — the teacher's role shifts to monitoring groups and intervening at the process level

@@ -52,6 +52,7 @@ The authors propose that cardiology training programs help novices develop targe
 - [Use validated EEG and eye-tracking models to provide objective, expert-free performance and learning-rate feedback in surgical residency training](eeg-eye-tracking-objective-ras-training-assessment.md)
 - [Use eye tracking and neurophysiological measures to assess expertise and human factors in simulated medical emergencies](eye-tracking-assessment-simulated-emergencies.md)
 - [Use gaze-based network metrics for real-time self-assessment feedback and personalized learning interventions in visual tasks](gaze-network-metrics-self-assessment-feedback-strategy.md)
+- [Teach novices where to look in clinical circumstances and use Eye Movement Modelling Examples rather than instructing faster looking](teach-where-to-look-emme.md)
 
 ## Examples
 -

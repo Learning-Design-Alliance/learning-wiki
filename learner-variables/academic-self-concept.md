@@ -13,7 +13,7 @@ generated:
 # Academic Self-Concept
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 259 claims (176 show a difference, 58 mixed, 25 no difference) · 134 studies (67 associational, 39 causal, 13 review, 8 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 36 of 134 report an effect size · 256 claims rest on one study
+> **Evidence** · 260 claims (176 show a difference, 59 mixed, 25 no difference) · 135 studies (67 associational, 39 causal, 14 review, 8 quant-synthesis, 3 qualitative, 3 design, 1 theoretical), `q1`–`q4` · 36 of 135 report an effect size · 257 claims rest on one study
 
 ## Description
 Academic self-concept is a learner's self-perception of ability in a domain ("I am good at maths"). It is domain-specific: mathematics self-concept and verbal self-concept are only weakly related, because learners compare their own subjects with one another as well as with other learners (the internal/external frame of reference model). It is formed partly by comparison with classmates, so the same learner may report a lower self-concept in a high-achieving class (the big-fish-little-pond effect). Self-concept and achievement affect each other over time. It is related to but distinct from [self-efficacy](self-efficacy.md), which is confidence about succeeding at specific tasks.
@@ -297,6 +297,7 @@ Academic self-concept is a learner's self-perception of ability in a domain ("I 
 - [Poor readers show a large deficit in reading/writing/spelling self-concept (SMD −1.03, a possible large association)](../claims/poor-readers-reading-writing-spelling-self-concept-deficit.md) [+W] — measured as an outcome of the instruction studied
 - [Poor readers show poorer academic self-concept than typical readers (SMD −0.67, a possible moderate association)](../claims/poor-readers-lower-academic-self-concept.md) [+M] — measured as an outcome of the instruction studied
 - [Poor readers show poorer math self-concept than typical readers (SMD −0.64, a possible moderate association)](../claims/poor-readers-lower-math-self-concept.md) [+M] — measured as an outcome of the instruction studied
+- [Academic self-concept and self-esteem tend to decline across the transition, though findings are inconsistent](../claims/self-concept-self-esteem-decline-transition.md) [~M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

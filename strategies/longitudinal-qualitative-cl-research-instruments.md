@@ -40,6 +40,7 @@ The article recommends that future studies investigate the affective and incubat
 ## Related Strategies
 
 - [Assess motivational development with multi-faceted, ongoing, longitudinal measures including scaffolding observation](multifaceted-ongoing-motivational-development-assessment.md)
+- [Future Cooperative Learning research in physical education should use longer interventions, maintain model fidelity, and explore structures beyond learning teams](cl-pe-future-research-recommendations.md)
 
 ## Examples
 -

@@ -74,3 +74,4 @@ The review reports that Berges et al.'s simulator metrics "failed to achieve con
 - [Competence knowledge and competence application are strongly but distinguishably correlated](competence-knowledge-application-correlated.md) — related
 - [Assessment tools may disproportionately favour technical skills because they are easier to measure, contributing to underrepresentation of relational competencies](assessment-tools-favour-measurable-technical-skills.md) — related
 - [Preexisting knowledge positively impacts simulator performance (construct validity), though the supporting study had a low group size](ips-construct-validity-preexisting-knowledge.md) — related
+- [Reviewed arthroscopy simulator validation studies report a positive correlation between experience level and simulator performance, supporting construct validity for skill assessment](arthroscopy-simulators-construct-validity-experience-correlation.md) — reports the opposite

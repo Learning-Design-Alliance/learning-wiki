@@ -53,3 +53,4 @@ Reported in the Discussion as a partial disconfirmation of Hypothesis 3, based o
 - [Autonomous extrinsic motivation correlated positively with intrinsic motivation and CBT, with a general positive attitude toward computer-based testing among Iranian paramedical students](autonomous-extrinsic-motivation-positive-cbt-attitude.md) — related
 - [Extrinsic motivation is negatively correlated with both GPA and standardized test scores](extrinsic-motivation-negatively-correlated-achievement.md) — reports the opposite
 - [Reading motivation plays a significant role in reading literacy, with intrinsic motivation positively and extrinsic motivation negatively related to later reading literacy](reading-motivation-role-in-reading-literacy.md) — reports the opposite
+- [Autonomous motivation is positively associated with academic performance, engagement, and deep study strategies](autonomous-motivation-behavioural-outcomes.md) — related

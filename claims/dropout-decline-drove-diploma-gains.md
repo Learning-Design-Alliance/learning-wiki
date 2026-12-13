@@ -56,3 +56,4 @@ Analysis of student outcomes at age 19 across cohorts (Figure 3, Table 1). The s
 - [Dropout intentions increased over the school year among 9th-grade students](dropout-intentions-increase-over-school-year.md) — related
 - Attendance and dropout improved after year one of the intervention and reverted after the project ended — related
 - [Arizona State University's use of Knewton since 2011 was accompanied by dropout falling from 13% to 6% and completion rising from 66% to 75%](knewton-asu-dropout-completion-change.md) — related
+- [A de-tracked accelerated mathematics reform increased the probability of students earning diplomas, with the largest gains for FSM-ineligible African-American/Latino students](detracking-reform-diploma-attainment-increase.md) — a broader claim this one bears on

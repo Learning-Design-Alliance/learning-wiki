@@ -72,3 +72,4 @@ Subgroup analysis of theoretical knowledge scores by intervention method (TBL al
 - [Students perceived PBL as more effective than TBL for knowledge acquisition, teamwork support, and higher marks](pbl-perceived-more-effective-learning-tbl-nu-survey.md) — related
 - [TBL students report significantly higher classroom engagement than LBL students across all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — a narrower finding that bears on this claim
 - [Knowledge acquisition ability did not differ significantly between the PBL-CBL and LBL groups](no-difference-knowledge-acquisition-ability-icd.md) — related
+- [PBL used alone is more favorable than a mixed PBL+LBL model compared with LBL](pbl-alone-more-favorable-than-mixed-model.md) — related

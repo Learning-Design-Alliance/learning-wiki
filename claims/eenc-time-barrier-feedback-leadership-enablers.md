@@ -92,3 +92,4 @@ Providers reported that commitments and support from hospital leadership encoura
 - [Workplace awareness of the training topic, own-time scheduling, and continuing medical education accreditation points facilitate uptake of a digital communication training](facilitators-awareness-accreditation-points.md) — related
 - [At endline, the partial intervention group significantly outperformed the control and full groups on the care-of-newborn composite outcome](partial-group-outperformed-care-of-newborn-composite.md) — related
 - [Leaders providing individualized support and facilitation (time, money, resources) enhances sustainability of educational innovations](leader-individualized-support-facilitation-sustainability.md) — related
+- [Evidence that an innovation saves clinical time, is cost-effective and easy to use encourages community nurses to continue implementation](time-saving-ease-of-use-facilitator.md) — related

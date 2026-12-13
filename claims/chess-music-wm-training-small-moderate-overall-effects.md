@@ -57,3 +57,5 @@ Three meta-analyses of experimental studies (chess, music instruction, WM traini
 - [Chess instruction significantly improved young children's mathematics scores compared with no-instruction controls (Cohen's d = 0.90)](chess-teaching-improves-math-scores.md) — a narrower finding that bears on this claim
 - [Chess instruction significantly improved young children's patience compared with no-instruction controls (Cohen's d = 0.80)](chess-teaching-improves-patience-self-discipline.md) — a narrower finding that bears on this claim
 - [WM training in TD children produces a small-to-medium near-transfer effect on memory-task performance at immediate posttest](wm-training-near-transfer-memory-tasks-td-children.md) — related
+- [Music training shows slightly greater effects on intelligence (d = 0.35) and memory (d = 0.34) than on other outcome measures](music-training-intelligence-memory-effects.md) — related
+- [Music training has a small overall far-transfer effect (d = 0.16) on children's and young adolescents' non-music cognitive and academic skills](music-training-small-overall-transfer-effect.md) — a narrower finding that bears on this claim

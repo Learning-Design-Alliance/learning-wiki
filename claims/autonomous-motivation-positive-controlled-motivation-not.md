@@ -75,3 +75,6 @@ Review synthesis of seven studies evaluating motivational variables among medica
 - [Learning motivation significantly and positively predicts behavioral tendency, the attitude component it most strongly predicts in this study](motivation-predicts-behavioral-tendency.md) — related
 - [Learning motivation significantly and positively predicts the cognition component of learning attitude](motivation-predicts-cognition-component.md) — related
 - [Writing motivation was positively associated with writing performance in 29 of 32 studies, with associations generally weak to moderate](motivation-positively-associated-writing-performance.md) — a narrower finding that bears on this claim
+- [Autonomous motivation is associated with better affective outcomes, while amotivation is associated with worse ones](autonomous-motivation-affective-outcomes.md) — related
+- [Autonomous motivation is positively associated with academic performance, engagement, and deep study strategies](autonomous-motivation-behavioural-outcomes.md) — possibly the same claim (merge candidate)
+- [Self-determined motivation is positively associated with cognitive outcomes including reflection and psychosocial beliefs](autonomous-motivation-cognitive-outcomes.md) — related

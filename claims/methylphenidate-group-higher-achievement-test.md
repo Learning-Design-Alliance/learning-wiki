@@ -47,3 +47,4 @@ Between-groups differences model in the cross-sectional 12-year-old sample compa
 ## Related Claims
 - [Socioeconomic status does not differ between families of children with ADHD using methylphenidate and those not taking medication](ses-similar-medicated-unmedicated-adhd-groups.md) — related
 - [Children with ADHD on methylphenidate were more likely than unmedicated children with ADHD to attend higher levels of secondary education](methylphenidate-secondary-school-level-odds.md) — related
+- [Methylphenidate significantly improves math accuracy in children with ADHD, but the gain is small (3.0%)](mph-small-math-accuracy-improvement.md) — related

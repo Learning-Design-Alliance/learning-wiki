@@ -80,3 +80,4 @@ Correlational analysis of all measured variables (Table 1) among 188 adult learn
 - [Academic self-efficacy negatively predicts cognitive load in a blended flipped research-methods course](academic-self-efficacy-negatively-predicts-cognitive-load-blended-flipped.md) — related
 - [Academic self-efficacy positively predicts learning engagement in a blended flipped research-methods course](academic-self-efficacy-positively-predicts-learning-engagement-blended-flipped.md) — related
 - [The educational model positively influenced learning motivation, self-efficacy, student engagement, and academic performance, with durable effects at follow-up](model-improved-motivation-efficacy-engagement-performance.md) — related
+- [Autonomous motivation is positively associated with academic performance, engagement, and deep study strategies](autonomous-motivation-behavioural-outcomes.md) — possibly the same claim (merge candidate)

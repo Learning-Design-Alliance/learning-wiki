@@ -47,3 +47,4 @@ Mann-Whitney U comparison of five fellowship-trained experts against 20 post-tra
 ## Related Claims
 - [Residents' overall arthroscopic performance z-scores rose significantly from pre-training to post-training after a standardized competency-based virtual reality simulator training program, in one uncontrolled pre-post study](competency-based-vr-simulator-training-improves-arthroscopy-z-scores.md) — related
 - [Residents' overall ASSET performance score rose significantly from pre- to post simulator training in a single-group pre-post comparison](asset-score-improves-after-competency-based-simulator-training.md) — related
+- [Seventy-five percent of arthroscopy simulator validation studies showed improvement in task performance after simulator training](seventy-five-percent-validation-studies-improvement-after-training.md) — related

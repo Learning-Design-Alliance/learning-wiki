@@ -46,6 +46,7 @@ This strategy asks educators to build a classroom culture that treats asking for
 - [Building a Supportive Classroom Environment for Mistakes](building_a_supportive_classroom_environment_for_mistakes.md)
 - [Encourage Student Self-Advocacy](encourage_student_self-advocacy.md)
 - [Share information about existing school and community health resources with students and their families, prioritizing youth-friendly resources](share-health-resource-information-students-families.md)
+- [Medical schools should destigmatize mental illness, promote help-seeking, and offer structured anxiety-reduction programs](medical-school-destigmatize-help-seeking-anxiety-programs.md)
 
 ## Examples
 -

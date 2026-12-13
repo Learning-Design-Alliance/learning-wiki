@@ -62,3 +62,4 @@ Principal stratification analysis (Feller et al., 2016; N = 4,385) using a Bayes
 - [Early Head Start impacts were strongest and most numerous in programs offering a mix of home-visiting and center-based services that fully implemented the performance standards early](ehs-mixed-approach-early-implementation-strongest-impacts.md) — related
 - [No moderator effects of child care setting characteristics or most program characteristics on intervention effectiveness](null-moderators-child-care-program-characteristics.md) — reports the opposite
 - [No intervention-control difference in receptive vocabulary (PPVT) gains over the school year](no-group-difference-receptive-vocabulary-ppvt-gains.md) — related
+- [Enrolment in Early Head Start was associated with higher cognitive skill scores at age three for children in poverty](early-head-start-higher-cognitive-scores-age-three.md) — related

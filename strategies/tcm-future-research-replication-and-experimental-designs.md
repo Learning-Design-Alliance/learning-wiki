@@ -48,6 +48,7 @@ Based on the meta-analysis and review, the authors recommend that "future resear
 - [Future mGBL research should avoid research to prove and embrace research to improve](mgbl-research-to-improve-not-prove.md)
 - [Repeat flipped-learning studies across diverse subject areas and contexts before generalising effects](repeat-flipped-learning-studies-diverse-contexts-strategy.md)
 - [Future research recommendations for Facebook-based writing education studies](facebook-writing-education-future-research-strategy.md)
+- [Future Cooperative Learning research in physical education should use longer interventions, maintain model fidelity, and explore structures beyond learning teams](cl-pe-future-research-recommendations.md)
 
 ## Examples
 -

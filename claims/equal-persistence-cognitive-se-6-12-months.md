@@ -53,3 +53,4 @@ Meta-regression of 86 educational RCTs with follow-up, testing whether post-test
 - [Social-emotional impacts were smaller at post-test (0.14 SD) and minimally different at 6- to 12-month follow-up (0.16 SD)](se-posttest-impacts-smaller-0-14-sd.md) — related
 - [Post-test impacts predicted 6- to 12-month follow-up impacts at a similar conditional persistence rate across outcome types (slope 0.45; outcome-type interaction non-significant)](similar-conditional-persistence-6-12-months.md) — possibly the same claim (merge candidate)
 - [At 1- to 2-year follow-up, post-test impacts showed little overall predictive association, with cognitive skills if anything more predictive than social-emotional skills (both non-significant)](lower-persistence-1-2-years-cognitive-greater.md) — related
+- [Effects of non-cognitive skills on cognitive and language outcomes appear limited to about 0.2 SD or less](noncognitive-cognitive-language-effects-le-0-2.md) — related

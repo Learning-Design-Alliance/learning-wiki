@@ -50,6 +50,7 @@ The authors recommend a balanced training program in which intraoperative video-
 - [Include video-based SA training with interposed questions as one component of a multimodal laparoscopic training curriculum](video-sa-training-multimodal-curriculum-strategy.md)
 - [Sequence laparoscopic training from box trainers and simulators with preset proficiency benchmarks before cadaver training](simulator-benchmarks-before-cadaver-training.md)
 - [Integrate multiple simulation modalities into a blended simulation-based surgical curriculum rather than using simulation as an adjunct](blended-simulation-curriculum-integration-strategy.md)
+- [Use simulation-based assessment as one component of a multimodal assessment approach rather than as a stand-alone tool](multimodal-simulation-assessment-strategy.md)
 
 ## Examples
 -

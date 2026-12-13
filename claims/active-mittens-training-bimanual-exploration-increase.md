@@ -49,3 +49,4 @@ Repeated-measures MANOVA of the object exploration assessment (N=16 per conditio
 - [Active-training infants looked more at the out-of-reach rattle than passive-training infants across visits 2 and 3](active-training-more-looking-out-of-reach-rattle.md) — related
 - [Across visits 1 and 3, passive-training infants spent more time reaching for the teether than active-training infants](passive-condition-more-reaching-teether.md) — related
 - [No differences in exploration patterns between training groups were found immediately after training concluded](no-immediate-post-training-exploration-differences.md) — related
+- [Physical activity interventions significantly increase motor development in infants and preschoolers in most randomized and non-randomized intervention studies](pa-interventions-improve-motor-development-early-years.md) — related

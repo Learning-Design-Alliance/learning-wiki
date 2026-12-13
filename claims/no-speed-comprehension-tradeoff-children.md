@@ -68,3 +68,4 @@ Paired samples t-test comparing comprehension on individual students' spacing fi
 - [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related
 - [Students' fastest passages fell disproportionately in the second half of the assessment, and mean WPMs were higher on the later spacing passages than the font passages](reading-speed-increased-across-arf-c-test.md) — related
 - [MAP Growth RIT scores predicted ARF-C comprehension, while passage familiarity predicted neither reading speed nor comprehension](rit-predicts-comprehension-familiarity-null.md) — related
+- [Accuracy gains from repeated reading generalize and maintain less well than rate and comprehension gains, and increasing rate may trade off against accuracy](rr-accuracy-generalization-tradeoff.md) — related

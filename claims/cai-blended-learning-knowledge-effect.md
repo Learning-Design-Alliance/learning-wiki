@@ -49,3 +49,4 @@ Random-effects pooled analysis of computer-assisted instruction blended learning
 - [Distributed CAI instruction beats face-to-face teaching, but only when CAI is part of blended learning](distributed-cai-benefit-only-blended.md) — related
 - [A meta-analysis found blended learning in the health professions seems more effective or at least as effective as traditional instruction for knowledge acquisition](blended-learning-meta-analysis-knowledge-acquisition.md) — a broader claim this one bears on
 - [Offline blended learning shows no significant pooled knowledge benefit over traditional learning](offline-blended-learning-null-effect.md) — related
+- [CAI and F2F instruction show no statistically significant difference in skill acquisition outcomes for physical examination (MD = 0.35, 95% CI: −5.30 to 6.01)](cai-f2f-no-significant-skill-difference-pe.md) — related

@@ -49,3 +49,4 @@ Three-level meta-analytic model of 190 between-subject effect sizes from 52 stud
 - [Movement-meaning congruency is the only moderator consistently associated with stronger embodied vocabulary learning effects across both research designs](movement-meaning-congruency-moderates-vocabulary-learning.md) — related
 - [Amount of sensorimotor engagement, target language, proficiency, and type of embodied interaction do not significantly moderate embodied vocabulary learning effects](non-significant-moderators-embodied-vocabulary.md) — related
 - [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — a broader claim this one bears on
+- [Study design moderates read-aloud effects: between-subject studies show larger effects (d̄ = .61) than within-subject studies (d̄ = .15, non-significant)](study-design-moderator-between-within-subject.md) — related

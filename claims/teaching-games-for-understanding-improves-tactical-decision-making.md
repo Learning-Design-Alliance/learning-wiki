@@ -92,3 +92,4 @@ tactical understanding to other domains.
 - [TGfU implementations in schools are typically short-term, which the review judges too short to achieve significant outcomes](tgfu-short-implementation-duration-limitation.md) — related
 - Model-based training produced positive dynamics of technical and tactical actions in competition compared with the control group — related
 - [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — related
+- [Cooperative Learning in physical education enhances game play intensity, motor skill replication, and tactical understanding, attributed to promotive face-to-face interaction](cl-pe-academic-learning-physical-cognitive.md) — related

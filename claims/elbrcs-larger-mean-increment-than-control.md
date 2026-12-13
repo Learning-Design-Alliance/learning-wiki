@@ -57,3 +57,4 @@ Descriptive comparison in Table 2 (N = 45 per group): experimental means 53.26 (
 - [Both groups improved from baseline, with substantially greater gains in the rubric group](rubric-group-greater-pre-post-gains-crown-preparation.md) — related
 - [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — a broader claim this one bears on
 - [Students in both the experimental and control groups successfully boosted their reading speed and comprehension](experimental-and-control-groups-boosted-reading-speed-and-comprehension.md) — related
+- [In the Brooks et al. RCT, the ICT intervention group scored lower than controls on reading at post-test with no delayed benefit](brooks-ict-reading-lower-posttest.md) — related

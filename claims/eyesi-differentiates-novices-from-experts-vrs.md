@@ -66,3 +66,4 @@ Qualitative synthesis of seven included studies in a systematic review. The revi
 - [Validated intraoperative CRT performance metrics reliably distinguish novice from experienced implanters and differentiate performance within similar-experience groups](pbp-metrics-distinguish-novice-expert-crt.md) — related
 - [Machine learning applied to virtual reality simulation data can automatically differentiate surgical expertise and provide feedback on operative performance](ml-differentiates-surgical-expertise-vr.md) — related
 - [Repeated-measures ANOVA showed game-based learning significantly improved ability to distinguish surgical instruments](repeated-measures-game-based-improved-instrument-discrimination.md) — related
+- [Virtual reality simulators showed construct validity by differentiating technical skill levels from novice to expert clinicians](virtual-reality-construct-validity-skill-levels.md) — a broader claim this one bears on

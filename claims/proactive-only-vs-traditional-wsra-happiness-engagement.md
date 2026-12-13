@@ -50,3 +50,4 @@ Quasi-experimental comparison (Norris 2019, as reported in the review) across th
 - [Students gave positive feedback on both non-conventional activities, reporting greater interest, understanding and proactivity](positive-student-feedback-interventions.md) — related
 - [Most studies of Whole School Restorative Approaches report positive changes, especially in social and emotional skills and behavior](wsra-review-most-studies-positive-social-emotional-behavior.md) — related
 - [Restorative group conferencing in secondary education eases tensions and prevents expulsion, but formal conferencing showed no effect on happiness or school engagement](conferencing-eases-tensions-null-wellbeing.md) — reports the opposite
+- [Including a community component is associated with significantly higher social and emotional adjustment effect sizes in whole school interventions](community-component-moderates-sel-outcomes.md) — related

@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 179 claims (116 show a difference, 30 mixed, 33 no difference) · 109 studies (60 causal, 18 associational, 14 review, 12 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 35 of 109 report an effect size · 174 claims rest on one study
+> **Evidence** · 186 claims (120 show a difference, 32 mixed, 34 no difference) · 111 studies (60 causal, 18 associational, 15 review, 13 quant-synthesis, 3 design, 2 theoretical), `q1`–`q4` · 37 of 111 report an effect size · 181 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -231,6 +231,13 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [The VWM intervention did not significantly improve reading speed in students with SLD compared with the control group](../claims/vwm-intervention-no-reading-speed-gain-sld.md) [-M] — measured as an outcome of the instruction studied
 - [Largest effects on oral and silent reading speed from repeated reading with audiotaped previewing](../claims/largest-effects-oral-silent-reading-speed-audiotaped-previewing.md) [+M] — measured as an outcome of the instruction studied
 - [Music training shows no significant aggregate transfer effect on reading fluency in children](../claims/music-training-no-reading-fluency-effect.md) [-M] — measured as an outcome of the instruction studied
+- [Accuracy gains from repeated reading generalize and maintain less well than rate and comprehension gains, and increasing rate may trade off against accuracy](../claims/rr-accuracy-generalization-tradeoff.md) [~W] — measured as an outcome of the instruction studied
+- [Assisted reading with audiobooks produced greater oral reading fluency gains than sustained silent reading](../claims/assisted-audiobook-reading-fluency-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Methylphenidate increases the number of reading items attempted (medium effect, d = .47) but not reading accuracy](../claims/mph-reading-speed-not-accuracy.md) [-M] — measured as an outcome of the instruction studied
+- [Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization](../claims/rr-moderators-criterion-text-difficulty.md) [~W] — measured as an outcome of the instruction studied
+- [Providing a model of fluent reading (adult, proficient peer, or video self-modeling) improved reading rates, and video self-modeling outperformed video peer modeling](../claims/fluent-reading-modeling-improves-rr.md) [+W] — measured as an outcome of the instruction studied
+- [Repeated reading is associated with positive outcomes in reading rate, accuracy, and comprehension for elementary students with LD](../claims/rr-positive-outcomes-students-with-ld.md) [+W] — measured as an outcome of the instruction studied
+- [Repeated reading outperformed continuous reading and no-treatment comparison on standardized fluency and comprehension measures in the O'Connor et al. group study](../claims/rr-outperforms-continuous-reading-oconnor.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

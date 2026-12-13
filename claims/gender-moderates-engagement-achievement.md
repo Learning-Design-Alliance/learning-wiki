@@ -50,3 +50,4 @@ Meta-regression of average effect sizes. The article reports significant gender 
 
 ## Related Claims
 - [Cultural value moderates engagement–achievement correlations: Eastern students higher for overall, emotional, and cognitive engagement; the behavioral comparison is printed inconsistently](cultural-value-moderates-engagement-achievement.md) — related
+- [The SRL–achievement association gradually declined from 1998 to 2016, while the moderating effect of the proportion of female was not found](srl-publication-year-decline-gender-null.md) — related

@@ -46,6 +46,7 @@ The authors recommend preserving anonymity in online parenting support because i
 - [Encouraging Help-Seeking Behavior](encouraging_help-seeking_behavior.md)
 - [Offer privacy-preserving participation alternatives such as on-site labs and bootable privacy-oriented operating systems](privacy-preserving-collection-alternatives.md)
 - [Building a Supportive Classroom Environment for Mistakes](building_a_supportive_classroom_environment_for_mistakes.md)
+- [Medical schools should destigmatize mental illness, promote help-seeking, and offer structured anxiety-reduction programs](medical-school-destigmatize-help-seeking-anxiety-programs.md)
 
 ## Examples
 -

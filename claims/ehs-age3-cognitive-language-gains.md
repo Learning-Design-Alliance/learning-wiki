@@ -85,3 +85,4 @@ The article reports standardized magnitudes for these outcomes: "Effect sizes ra
 ## Related Claims
 - [Early Head Start 3-year-olds showed higher engagement of the parent and sustained attention with objects during semistructured play than control children](ehs-age3-engagement-attention-gains.md) — related
 - [Early Head Start 3-year-olds were rated by their parents as lower in aggressive behavior than control children](ehs-age3-lower-aggressive-behavior.md) — related
+- [Enrolment in Early Head Start was associated with higher cognitive skill scores at age three for children in poverty](early-head-start-higher-cognitive-scores-age-three.md) — possibly the same claim (merge candidate)

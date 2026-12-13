@@ -51,3 +51,4 @@ O'Connor et al.'s quasi-experimental comparison of one-on-one continuous reading
 ## Related Claims
 - [A meta-analysis of 18 repeated reading studies found moderate mean fluency gains and smaller comprehension gains, with adult implementation, speed cueing, and three to four readings as effective components](therrien-meta-analysis-repeated-reading-components.md) — related
 - [Interventions produced large, significant effects on prosody in the three studies that measured it](fluency-interventions-prosody-large-effects.md) — related
+- [Repeated reading outperformed continuous reading and no-treatment comparison on standardized fluency and comprehension measures in the O'Connor et al. group study](rr-outperforms-continuous-reading-oconnor.md) — reports the opposite

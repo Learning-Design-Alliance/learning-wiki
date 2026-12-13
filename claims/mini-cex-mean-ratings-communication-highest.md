@@ -50,3 +50,4 @@ Descriptive statistics from the main study's 104 evaluations of 53 trainees. The
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related
 - [PGY2 trainees scored significantly better than PGY1 trainees in organization and efficiency, communication skills, and overall performance on the pharmacist Mini-CEX](pgy2-outperform-pgy1-mini-cex-domains.md) — related
 - [Mini-CEX ratings were uniformly high and the seven clinical performance domains showed moderate to strong positive intercorrelations](minicex-high-ratings-domain-intercorrelations.md) — related
+- [Mini-CEX shows a small positive effect on trainee performance (Kirkpatrick level 2b), pooled SMD = 0.26](mini-cex-positive-effect-trainee-performance-smd-026.md) — related

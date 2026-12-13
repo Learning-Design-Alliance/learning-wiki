@@ -126,3 +126,4 @@ Publication bias assessment using funnel plots, trim-and-fill, and Egger's regre
 - [The overall feedback effect is robust to publication bias and holds for delayed post-tests](feedback-effect-robustness-delayed-posttest.md) — related
 - [Publication bias is present in the blended-versus-traditional outcomes literature, with positive results over-published](publication-bias-blended-outcomes.md) — related
 - [Publication bias inflates the pooled SA and PA effects; bias-adjusted estimates are 0.343 (SA) and 0.406 (PA)](publication-bias-in-sa-pa-meta-analysis.md) — related
+- [Mean age and proportion of female students do not significantly moderate anxiety prevalence across studies, and no publication bias is detected](anxiety-prevalence-moderators-meta-regression-null.md) — related

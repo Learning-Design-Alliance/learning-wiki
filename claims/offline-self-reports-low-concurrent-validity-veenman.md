@@ -56,3 +56,4 @@ Narrative review passage in which the editorial attributes to Veenman the positi
 - [The on-line measure of metacognition (metacognitive behavior) showed a stronger effect on programming performance than the off-line measure (metacognitive awareness)](on-line-metacognition-stronger-effect-than-off-line.md) — a narrower finding that bears on this claim
 - [Metacognitive behavior has a strong positive effect on object-oriented programming performance (γ2 = 0.52, p < 0.001), explaining 27% of variance](metacognitive-behavior-strong-effect-oop-27-percent-variance.md) — related
 - [Students' post-task self-assessment partially reflects their measured overreliance behavior](overreliance-self-assessment-partial-awareness.md) — a narrower finding that bears on this claim
+- [Trait EI measures predict typical behavior better than ability EI measures, which are tests of maximal performance](trait-ei-predicts-typical-behavior-better-than-ability-ei.md) — reports the opposite

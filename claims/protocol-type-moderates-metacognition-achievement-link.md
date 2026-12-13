@@ -53,3 +53,4 @@ A meta-analysis of assessment protocols reviewed in the operational-definitions 
 - [Confidence bias is strongly dependent on cognitive task performance (r = 0.51 with decision analysis), whereas confidence judgement is only modestly correlated (r = 0.16)](confidence-bias-dependent-on-task-performance.md) — related
 - [Think-aloud student interviews led to wording and spacing changes on CURrENT questions](think-aloud-interviews-improved-current-question-wording.md) — related
 - [The multi-context educational data mining method finds a much stronger state-behavior relationship (r2 = 0.55) than traditional questionnaire methods (r2 under 0.07)](multi-context-eddm-more-powerful-than-questionnaires.md) — a narrower finding that bears on this claim
+- [Self/informant questionnaire measures of EF yield much larger effect sizes than psychometric tests or experimental tasks in ASD](ef-questionnaire-format-inflates-effect-size.md) — related

@@ -51,3 +51,4 @@ Psychometric validation of the six-test VR spatial orientation battery in the TE
 - [The tendency to follow advice shows good test-retest reliability across two sessions (~0.73), behaving as a stable trait-like bias](advice-following-test-retest-reliability.md) — related
 - The six spatial orientation tests cluster into a single Navigation factor that is 64% heritable and captures 66–100% of each test's heritability — related
 - [The Who Has More task showed moderate test-retest reliability (r = .46) in preschoolers, and the authors call for more stable ANS measures for this age](ans-task-moderate-test-retest-reliability-preschoolers.md) — related
+- [Gamified cognitive assessments were typically validated successfully against nongamelike counterparts, with sample intertask correlations of 0.45-0.60](gamified-assessments-validate-successfully.md) — related

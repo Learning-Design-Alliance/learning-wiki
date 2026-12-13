@@ -70,3 +70,4 @@ Publication bias analyses (funnel plot, Egger's regression, trim-and-fill) withi
 - [Flipped classroom shows a significant positive effect on higher education students' learning outcomes (g = 0.45; 0.37 after trim-and-fill adjustment)](flipped-classroom-positive-effect-second-order-meta-analysis.md) — related
 - [Publication bias is present in the blended-versus-traditional outcomes literature, with positive results over-published](publication-bias-blended-outcomes.md) — reports the opposite
 - [Publication bias inflates the pooled SA and PA effects; bias-adjusted estimates are 0.343 (SA) and 0.406 (PA)](publication-bias-in-sa-pa-meta-analysis.md) — related
+- [Publication-bias analyses suggest the chess-player advantage is not an artifact of suppressed small studies](chess-meta-analysis-publication-bias.md) — related

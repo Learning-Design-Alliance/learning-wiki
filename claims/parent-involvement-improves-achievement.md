@@ -218,3 +218,4 @@ Most figures were read from the authors' accepted manuscript, which this wiki ca
 - [Parental homework involvement relates more strongly to motivational outcomes than to achievement outcomes](homework-involvement-stronger-motivational-outcomes.md) — related
 - [Perceived parental support and competence to help with homework are positively related to educational outcomes](parental-support-competence-positive-outcomes.md) — a narrower finding that bears on this claim
 - [Family background shows small associations with parental homework involvement, strongest for perceived competence and support](family-background-weakly-predicts-homework-involvement.md) — related
+- [Parental academic involvement is associated with stronger maths achievement of children in disadvantaged localities](parental-academic-involvement-disadvantaged-maths.md) — a narrower finding that bears on this claim

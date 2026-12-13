@@ -51,3 +51,4 @@ Questionnaire results on opinions about D-UPS among Dutch urology residents and 
 - [Residents prefer to practice certain procedures on simulation models first, especially in endourology and laparoscopy](residents-prefer-simulation-first-endourology.md) — related
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](osce-high-acceptance-interns-valuable-continue.md) — related
 - [Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course](residents-endorse-simulation-curriculum.md) — related
+- [Large majorities of orthopaedic program directors and residents agree that surgical skills simulation should become a required part of orthopaedic training](surgeons-support-required-simulation-training.md) — related

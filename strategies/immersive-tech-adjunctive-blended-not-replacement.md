@@ -101,6 +101,7 @@ The review recommends a measured adoption strategy: immersive technologies and v
 - [Adopt the flipped classroom approach to teach studio-based Visual Art subjects and supplement it with virtual simulations](adopt-fc-studio-visual-art-strategy.md)
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
 - [Deploy VR self-training for BLS where trainees are dispersed or traditional formats are unavailable, such as pandemics](vr-bls-self-training-dispersed-regions-pandemics.md)
+- [Use simulation-based assessment as one component of a multimodal assessment approach rather than as a stand-alone tool](multimodal-simulation-assessment-strategy.md)
 
 ## Examples
 -

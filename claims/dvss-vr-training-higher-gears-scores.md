@@ -57,3 +57,4 @@ Randomized controlled comparison on the dVSS simulator after proficiency-based V
 - [Blinded GEARS scores rose from pre-test to post-test after completing RoSTraC step 2 on a robotic gastroenterostomy task, in one group with no comparison group](rostrac-step2-gears-improvement.md) — related
 - [Any VR training (procedural or basic) yields significantly higher GEARS scores than no training in novices transferring robotic skills to a cadaveric RARP task](any-vr-training-higher-gears-than-no-training.md) — related
 - [Procedural VR training is more effective than both basic VR training and no training for robotic surgical skill transfer](procedural-vr-more-effective-than-basic-vr.md) — a narrower finding that bears on this claim
+- [In one RCT of skills transfer, the simulator-trained experimental group outperformed controls on overall GEARS score (p = 0.012) for urethrovesical anastomosis on an inanimate model](rct-skills-transfer-gears-anastomosis.md) — related

@@ -51,3 +51,4 @@ Between-group eye-tracking analysis of image coverage in the same five-group obs
 - [Average saccade length decreases progressively with ophthalmology experience, with attendings' saccades significantly shorter than PGY2s'](saccade-length-decreases-with-experience.md) — related
 - [Higher- and lower-level referees show no significant differences in fixation and saccade measures](no-expertise-differences-referee-gaze-behavior.md) — reports the opposite
 - [Coverage, search-pattern heterogeneity, interruptions, and review time showed no statistically significant change with feedback](secondary-search-metrics-no-significant-change.md) — related
+- [Visual search time generally decreases with increasing levels of expertise in radiological image viewing, though some studies found no significant difference](search-time-decreases-with-expertise-radiology.md) — related

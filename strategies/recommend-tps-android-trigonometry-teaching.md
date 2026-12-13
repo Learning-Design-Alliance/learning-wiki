@@ -50,6 +50,7 @@ Based on the finding that the integrated approach outperformed conventional teac
 - [Mathematics teachers should incorporate concept mapping and cooperative learning strategies in senior secondary trigonometry instruction](incorporate-concept-mapping-cooperative-learning-trigonometry.md)
 - [Adopt cooperative TGT as an alternative mathematics teaching approach, supported by teacher training and ministry guidelines](tgt-implementation-strategy-religious-schools.md)
 - [Use cooperative learning as an alternative to lecture method in biology, supported by teacher training and policy guidelines](cl-alternative-to-lecture-biology-strategy.md)
+- [Train serving and pre-service mathematics teachers to use cooperative learning effectively](train-teachers-cooperative-learning-math-nigeria.md)
 
 ## Examples
 -

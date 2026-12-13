@@ -71,3 +71,4 @@ Far-transfer meta-analysis (different construct than trained): gain about 0.4 SD
 - [No reliable age differences in training or transfer gains between younger and older adults in process-based training studies](no-age-differences-process-based-training-gains.md) — related
 - [Working-memory and executive-function training do not differ reliably in their effects, and gains do not vary with training time, adaptivity, or control type](no-moderator-effects-training-type-time-adaptivity.md) — related
 - [Process-based EF and WM training compares favorably with other cognitive interventions for older adults, including aerobic training](process-based-training-compares-favorably-other-interventions.md) — related
+- [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related

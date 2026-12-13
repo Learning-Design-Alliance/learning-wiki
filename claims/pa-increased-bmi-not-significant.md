@@ -48,3 +48,4 @@ The review's physical-behavior synthesis reports "a statistically significant in
 ## Related Claims
 - [Meta-analysis of RCTs shows interventions reducing sedentary behaviour decrease mean BMI in children and youth](rct-meta-analysis-sedentary-reduction-bmi.md) — reports the opposite
 - [Four years of specialist-taught PE did not increase habitual daily physical activity averaged over seven days](specialist-pe-no-habitual-pa-effect-look.md) — related
+- [Physical activity interventions show no significant difference in BMI versus control in a meta-analysis of four early-years studies](pa-interventions-null-bmi-meta-analysis-early-years.md) — related

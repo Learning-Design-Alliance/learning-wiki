@@ -61,3 +61,4 @@ Multiple linear regression with GPA as dependent variable and depression, anxiet
 - [Higher depression, anxiety, and stress scores are associated with students reporting that the pandemic worsened their academic performance](negative-affectivity-associated-worse-academic-performance-post-covid.md) — related
 - [Higher mindfulness predicts lower odds of stress and depression in multiple logistic regression](mindfulness-predicts-lower-odds-stress-depression.md) — related
 - [The relationship between assessment stress or anxiety and performance is inconsistent across studies](assessment-stress-performance-relationship-inconsistent.md) — related
+- [Autonomous motivation is associated with better affective outcomes, while amotivation is associated with worse ones](autonomous-motivation-affective-outcomes.md) — related

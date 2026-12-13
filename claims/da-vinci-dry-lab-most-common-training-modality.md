@@ -51,3 +51,4 @@ Narrative synthesis of the 209 included studies, grouped by training modality. T
 - [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](rcts-no-significant-difference-vr-trained-versus-controls.md) — related
 - [A systematic review identified 131 original studies describing 93 different ophthalmic simulation models, distributed across virtual reality, wet-lab, dry-lab and e-learning modalities.](131-studies-93-ophthalmic-simulators-four-modalities.md) — related
 - [Dry-lab training promotes technical skill development more than VR training](dry-lab-training-exceeds-vr-robotic-skills.md) — related
+- [No consensus exists on the most effective tasks and metrics for the da Vinci Skills Simulator and dV-Trainer; RoSS consensus rests on only two studies with four exercises](no-consensus-tasks-metrics-dvss-dvtrainer.md) — related

@@ -51,3 +51,4 @@ The brief reports, citing Charles (1992), that research on classroom management 
 - [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) — related
 - [Administrative support, student discipline, and faculty influence are associated with teacher turnover after controlling for teacher and school characteristics](organizational-conditions-predict-teacher-turnover.md) — related
 - [Teachers who find their administrators unsupportive are more than twice as likely to leave as those who feel well-supported](administrative-support-double-attrition-odds.md) — related
+- [Control features positively influence engagement; an RCT found participants disengaged more when content was delivered sequentially](control-features-sequential-delivery-disengagement.md) — related

@@ -50,3 +50,4 @@ Synthesis of reliability and validity evidence for the 66 tools against common a
 - [Only one mathematical assessment and one screener (NSS) met the acceptability threshold for predictive validity](predictive-validity-rarely-established.md) — a narrower finding that bears on this claim
 - [Concurrent validity evidence is sparse: only 11 assessments and one screener aligned with other validated measurement tools](concurrent-validity-sparse-11-assessments-one-screener.md) — a narrower finding that bears on this claim
 - [Only four screeners demonstrated acceptable diagnostic accuracy for distinguishing children with or at-risk of mathematical learning difficulties](four-screeners-acceptable-diagnostic-accuracy.md) — a narrower finding that bears on this claim
+- [Common ability EI measures tend to have relatively poor reliability and validity and do not strongly predict outcomes they theoretically should](ability-ei-measures-poor-psychometrics.md) — related

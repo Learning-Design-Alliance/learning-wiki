@@ -52,3 +52,4 @@ Direct-effect paths from the extra-training mediation model (n = 243, prospectiv
 - [Perfectionistic strivings positively predict the clinical dimension of performance only, with the authors cautioning about maladaptive combinations with evaluative concerns](perfectionistic-strivings-clinical-dimension-only.md) — related
 - [Perfectionistic strivings show a significant small-to-medium positive relationship with academic achievement (r+ = .24)](perfectionistic-strivings-positive-achievement.md) — a broader claim this one bears on
 - [Perfectionistic concerns are consistently related to maladaptive outcomes in academically gifted students while perfectionistic strivings show mixed outcomes](pc-debilitating-ps-mixed-gifted-students.md) — related
+- [Perfectionistic concerns in athletes display a maladaptive profile of motivation and emotion/wellbeing correlates and are unrelated to performance](pc-maladaptive-profile-athletes.md) — related

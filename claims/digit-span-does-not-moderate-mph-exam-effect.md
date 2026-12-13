@@ -48,3 +48,4 @@ Multivariate analysis in a reduced dataset of 60 participants (PLA-PLA n = 22, M
 - [The authors argue that improvements in working memory and processing speed from MPH do not translate into better exam performance](cognitive-gains-do-not-translate-to-exam-performance.md) — related
 - [Methylphenidate does not improve performance on factual multiple-choice, inference multiple-choice, or open-ended inference exam questions when taken either before studying or before the exam](mph-no-improvement-exam-question-types.md) — related
 - [Methylphenidate does not change total exam points or final grades relative to placebo](mph-no-change-total-points-grades.md) — related
+- [Evidence for methylphenidate effects on spelling accuracy is inconclusive](mph-spelling-evidence-inconclusive.md) — related

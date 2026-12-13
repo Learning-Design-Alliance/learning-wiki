@@ -51,3 +51,4 @@ Principal component analysis with oblique rotation of seven Time 1 task Z-scores
 - [Time perception and working memory deficits predict word reading and numeration across time, more strongly than other neuropsychological constructs](time-perception-working-memory-predict-academics.md) — related
 - [The dissociation between working memory gains and absent ADHD symptom reduction suggests strengthening working memory is neither necessary nor sufficient for symptom reduction](wm-symptom-dissociation-mechanism-accounts.md) — related
 - [Task aversiveness by itself predicts task avoidance rather than task delay, requiring temporal discounting to account for procrastination](task-aversiveness-predicts-avoidance-not-delay.md) — related
+- [Children with ADHD show both steeper discounting of future rewards and a riskier style on gambling tasks compared to typically developing children](adhd-steeper-discounting-riskier-gambling.md) — related

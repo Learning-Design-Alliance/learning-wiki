@@ -52,3 +52,4 @@ Cross-sectional survey of 630 primary school adolescents in governmental schools
 - [Household food insecurity prevalence among primary school adolescents in Hargeisa City was 59.21%](food-insecurity-prevalence-59-percent-hargeisa-adolescents.md) — related
 - [Household food security during gestation is independently associated with higher odds of achieving University Entrance in Pacific youth](gestational-food-security-university-entrance-odds.md) — related
 - [Four studies found no significant association between food insecurity and academic performance, plausibly explained by non-standard measurement tools and restricted sampling](null-findings-food-insecurity-measurement-explanation.md) — related
+- [Adolescent and household food insecurity is positively associated with school absenteeism and lower educational attainment](food-insecurity-absenteeism-attainment.md) — related

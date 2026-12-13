@@ -70,3 +70,4 @@ Reinstatement test in Experiment 3, which used a doubled 0.8 mA reinstatement sh
 - [When the platform remains available during extinction, avoidance responding in male rats drops significantly after a single extinction session](avoidance-reduces-after-one-extinction-session.md) — related
 - [Two days of platform-mediated avoidance training are sufficient for male rats to acquire signaled avoidance of a tone-signaled foot shock](two-days-sufficient-pma-avoidance-acquisition.md) — related
 - [Persistent or resistant avoidance after extinction is rare in this 2-day platform-mediated avoidance procedure, unlike the roughly 25% previously reported](persistent-avoidance-rare-two-day-pma.md) — related
+- [Avoidance responses persist after Pavlovian fear extinction, contradicting fear-reduction accounts](avoidance-persists-after-fear-extinction.md) — related

@@ -47,3 +47,4 @@ Blinded consensus ASSET scoring (two experienced surgeons) of four arthroscopy t
 ## Related Claims
 - [Residents' overall arthroscopic performance z-scores rose significantly from pre-training to post-training after a standardized competency-based virtual reality simulator training program, in one uncontrolled pre-post study](competency-based-vr-simulator-training-improves-arthroscopy-z-scores.md) — related
 - [After training, residents reach near-expert knee arthroscopy performance but remain significantly below experts in shoulder tasks](post-training-residents-near-expert-knee-not-shoulder.md) — related
+- [Seventy-five percent of arthroscopy simulator validation studies showed improvement in task performance after simulator training](seventy-five-percent-validation-studies-improvement-after-training.md) — a broader claim this one bears on

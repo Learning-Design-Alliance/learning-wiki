@@ -56,3 +56,4 @@ Exploratory subgroup analysis within the pooled score-based synthesis, stratifie
 - [TBL improves theoretical test scores in both experiments-oriented and theory-oriented pharmacy courses](tbl-effective-experiments-and-theory-oriented-courses.md) — related
 - [Graph theory can reveal hidden subgroups divided by gender within a larger discussion group](gender-divided-hidden-subgroups.md) — related
 - [Flipped classroom benefits both theory-oriented and experiment-oriented pharmacy curricula](fc-benefits-theory-and-experiment-oriented-curricula.md) — related
+- [PBL shows a larger effect in laboratory courses than in theory courses](pbl-larger-effect-laboratory-than-theory-courses.md) — related

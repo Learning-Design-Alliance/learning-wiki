@@ -55,3 +55,4 @@ Random-effects metaregression of the two coded continuous moderators (Table 4). 
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — related
 - [Tested covariates do not significantly predict the effects of SEL interventions for teachers](sel-teacher-intervention-covariates-non-significant.md) — related
 - [Total intervention dosage and duration are not significant predictors of social communication treatment effect sizes](dosage-duration-null-social-communication-asd.md) — related
+- [Year of publication is a significant predictor of smaller effect sizes for supplemental reading interventions on both standardized foundational reading skills and language/comprehension measures](publication-year-predicts-smaller-reading-intervention-effects.md) — related

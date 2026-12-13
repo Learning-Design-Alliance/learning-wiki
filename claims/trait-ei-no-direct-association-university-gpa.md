@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: mixed
 newest_evidence: 2022
+source_checked: 2026-12-13
 sources:
   - id: juan-carlos-pérez-gonzález-2022
     resource: "https://doi.org/10.1007/s11409-022-09315-w"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-13 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Trait EI did not significantly predict GPA in either correlations or regressions, but correlated significantly with other non-cognitive variables. [→ Juan-Carlos Pérez-González 2022](#juan-carlos-perez-gonzalez-2022)
@@ -90,3 +91,6 @@ Null direct association between global trait EI (TEIQue) and GPA in this sample,
 - [Emotional intelligence and multiple intelligences show no remarkable values in this meta-analysis, with mixed evidence in the literature](emotional-multiple-intelligences-not-significant.md) — related
 - [Meta-regression Model 8 found no differences concerning Language- and Maths-measured performance](performance-type-no-moderator-ei-correlation.md) — related
 - [Positive school climate predicts GPA and subjective well-being beyond other variables, per the review's report](positive-school-climate-predicts-gpa-and-wellbeing.md) — related
+- [Trait EI measures predict typical behavior better than ability EI measures, which are tests of maximal performance](trait-ei-predicts-typical-behavior-better-than-ability-ei.md) — related
+- [Trait EI is positively correlated with self-efficacy appraisal and negatively correlated with expressive suppression](trait-ei-self-efficacy-suppression.md) — related
+- [Self-report trait EI measures are susceptible to faking, mainly when results are seen by someone of importance](trait-ei-self-report-faking-susceptibility.md) — related

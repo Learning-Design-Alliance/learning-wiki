@@ -52,3 +52,4 @@ In the same repeated-measures experiment, the TOST equivalence test for correlat
 - [Quality of evidence generation relates positively to diagnostic accuracy for virtual patients but not for standardized patients](evidence-quality-accuracy-vps-only.md) — related
 - [Medical students perceive standardized patients as more authentic than virtual patients across realness, involvement, and spatial presence in performance-based assessment](sps-higher-perceived-authenticity-than-vps.md) — related
 - [Quantity of evidence generation is higher for standardized patients than for virtual patients but is unrelated to diagnostic accuracy](evidence-quantity-higher-sps-unrelated-to-accuracy.md) — related
+- [Standardized patient assessments should not be used in isolation to assess clinical competence](sp-assessments-not-in-isolation.md) — related

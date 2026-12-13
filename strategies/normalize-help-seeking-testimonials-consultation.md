@@ -48,6 +48,7 @@ The paper recommends medical schools annually ask graduating students and facult
 - [Replace deficit-framed remediation language with conditioning and qualification-standard terminology](destigmatizing-remediation-language.md)
 - [Deliver a brief online role model letter that normalizes belonging concerns, frames academics as an investment, and exemplifies overcoming challenges](brief-online-role-model-letter-strategy.md)
 - [Hold a kick-off event aligning coaching with school and district goals, and leverage early volunteers' testimonials to build teacher buy-in](kickoff-and-testimonials-build-coaching-buy-in.md)
+- [Medical schools should destigmatize mental illness, promote help-seeking, and offer structured anxiety-reduction programs](medical-school-destigmatize-help-seeking-anxiety-programs.md)
 
 ## Examples
 -

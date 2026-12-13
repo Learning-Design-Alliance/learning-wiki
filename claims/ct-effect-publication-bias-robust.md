@@ -54,3 +54,4 @@ Publication-bias analysis conducted in Comprehensive Meta-Analysis within the re
 - [Publication bias does not explain the significant positive outcomes of the 7E learning cycle in this meta-analysis](7e-meta-analysis-no-publication-bias.md) — related
 - The digital story meta-analysis is resistant to publication bias by fail-safe N and trim-and-fill tests — related
 - [An earlier synthesis by the same group (Abrami et al., 2008) found 161 effect sizes from 117 studies with an average effect of g+ = +0.34.](prior-ct-meta-analysis-g-034.md) — related
+- [The pooled ToM training effect is robust to publication bias by fail-safe N and trim-and-fill analyses](tom-training-effect-robust-publication-bias.md) — related

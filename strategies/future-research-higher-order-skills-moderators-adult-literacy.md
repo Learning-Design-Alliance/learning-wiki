@@ -46,7 +46,8 @@ The authors identify gaps for future work: comprehension monitoring, verbal reas
 - [Real word decoding relates more strongly to adult reading comprehension (r = .52) than pseudoword decoding (r = .42), though not significantly](../claims/real-word-vs-pseudoword-decoding-adults.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Future research should assess learner reading skills, tool features, and system-wide usage tracking](tts-future-research-recommendations.md)
 
 ## Examples
 -

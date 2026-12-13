@@ -70,3 +70,4 @@ Secondary correlational analysis linking six specific GBA competencies to techni
 - [The VR laparoscopic camera navigation test discriminates between novice medical students and experienced surgical residents](vr-camera-navigation-test-discriminates-novices-experienced.md) — related
 - [Residents with previous video game experience scored significantly better on the pre-training laparoscopic exercise](videogame-experience-better-pre-training-scores.md) — related
 - [Childhood video-game experience relates to baseline theoretical TEE knowledge only, with no significant differences after training](video-game-experience-baseline-tee-knowledge-only.md) — related
+- [Mixed-domain measurement is a recurring validity problem for gamified cognitive tests, as when Space Code's correlations proved unstable across studies](mixed-domain-measurement-problem-gamified-tests.md) — related

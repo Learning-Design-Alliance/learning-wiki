@@ -66,3 +66,4 @@ Cross-sectional ANCOVA of 136 adolescents in six age groups (12–17), controlli
 - [Performance on working memory measures follows broadly similar linear functions of age between 4 and 15 years](linear-age-functions-wm-measures-4-15.md) — related
 - [The basic modular structure of working memory is present from 6 years of age and possibly earlier, with each component undergoing sizable expansion in functional capacity through the school years to adolescence](wm-modular-structure-from-6-capacity-expansion.md) — related
 - [Executive function component scores increased with age between four and seven years](ef-component-scores-improve-age-four-to-seven.md) — related
+- [Hot and cool executive functioning are ends of a continuum, though the distinction faces psychometric validation difficulties](hot-cool-ef-continuum.md) — related

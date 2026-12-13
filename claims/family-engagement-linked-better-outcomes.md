@@ -70,3 +70,4 @@ The playbook asserts, citing background research, that family engagement is "con
 - [Teachers and families were both described as sources of students' prejudice toward mathematics, which participants linked to reduced interest, participation, and failure](teacher-and-family-sources-math-prejudice.md) — related
 - [Teachers were more involved with students who felt less competent, performed lower, and were less task-focused](teacher-involvement-lower-competence-students.md) — related
 - [Families interacted with their children around science at home and shared their explorations with teachers, which parents found valuable for learning](sistem-family-home-science-explorations.md) — a narrower finding that bears on this claim
+- [Parental academic involvement is associated with stronger maths achievement of children in disadvantaged localities](parental-academic-involvement-disadvantaged-maths.md) — related

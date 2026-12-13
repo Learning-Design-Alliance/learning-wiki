@@ -63,3 +63,4 @@ Cross-sectional online survey of Ukrainian university students conducted Septemb
 - [Moderate-to-severe stress and depression are highly prevalent among the sampled medical students](high-stress-depression-prevalence-ksu-medical-students.md) — related
 - [Preexisting PTSD, perceived stress, and depression did not moderate physiological stress responses to AR simulation](preexisting-traits-no-moderation-ar.md) — related
 - [University students experienced elevated depression and anxiety symptoms during the COVID-19 pandemic, with elevated rates persisting at least 12 months beyond the acute phase](pandemic-elevated-depression-anxiety-university-students.md) — related
+- [Medical students show substantially higher anxiety prevalence than the general population across screening instruments](medical-student-anxiety-higher-than-general-population.md) — related

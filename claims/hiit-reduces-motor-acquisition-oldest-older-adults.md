@@ -51,3 +51,4 @@ Linear mixed model analysis of acquisition data from a randomised between-groups
 - [The timing of acute exercise relative to learning modulates memory consolidation](acute-exercise-timing-memory.md) — related
 - [The HIIT benefit on skill learning is driven primarily by improved accuracy, shown by a Group × Block interaction for force error](hiit-skill-gains-driven-by-accuracy.md) — related
 - [A preceding HIIT bout enhances skill acquisition on a novel visuomotor task relative to an active control, with group differences emerging from Block 4 of practice](hiit-priming-enhances-motor-skill-acquisition.md) — reports the opposite
+- [High-intensity exercise concurrently administered impairs convergent thinking in unfit individuals, while rest may similarly impair convergent thinking in regular exercisers](high-intensity-exercise-impairs-convergent-thinking.md) — related

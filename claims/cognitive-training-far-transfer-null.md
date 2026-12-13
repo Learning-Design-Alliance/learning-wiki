@@ -75,3 +75,4 @@ Second-order meta-analysis integrating 14 independent first-order meta-analyses 
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](expertise-depends-on-domain-specific-pattern-base.md) — related
 - [No evidence of publication bias in the far-transfer meta-analysis; duration of training is marginally inversely related to effect sizes](no-publication-bias-far-transfer-meta-analysis.md) — related
 - [All meta-analytic models exhibit null or low true heterogeneity, explained by control type, transfer distance, and statistical artifacts](wm-training-null-true-heterogeneity.md) — related
+- [The true effect size is uncertain within roughly 0.30–0.49, likely a medium effect](chess-advantage-true-effect-size-medium.md) — related

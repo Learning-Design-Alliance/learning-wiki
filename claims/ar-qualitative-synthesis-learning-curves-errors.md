@@ -53,3 +53,4 @@ Narrative synthesis of the eight qualitative studies (including ProMIS, eoSim, A
 - [Simulation-based training reduces intraoperative errors in laparoscopic surgery](simulation-training-reduces-intraoperative-errors.md) — related
 - [VR training improves surgical performance and reduces the learning curve for complex procedures](vr-training-improves-surgical-performance.md) — related
 - [AR instructions do not shorten training times; they are associated with slightly higher training times in both procedures](ar-instructions-slightly-higher-training-times.md) — reports the opposite
+- [The ProMIS augmented reality simulator shows face and construct validity for training laparoscopic tasks, with experts significantly outperforming novices on time, motion analysis and error score](promis-ar-simulator-construct-validity-laparoscopic.md) — a narrower finding that bears on this claim

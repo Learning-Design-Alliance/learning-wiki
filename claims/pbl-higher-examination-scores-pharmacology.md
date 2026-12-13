@@ -85,3 +85,4 @@ Meta-analysis of 30 comparative studies involving 4119 participants reporting ex
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related
 - [Pharmacy students achieved high learning scores on the project-based business canvas examination](high-project-based-learning-scores-canvas-exam.md) — related
 - [Online feedback practice yielded higher average final exam scores than face-to-face practice in engineering laboratory courses](online-feedback-practice-higher-final-scores.md) — related
+- [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related

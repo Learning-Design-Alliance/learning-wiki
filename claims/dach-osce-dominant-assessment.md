@@ -69,3 +69,4 @@ Descriptive survey result on assessment modality. Of the 35 programmes testing c
 - [Examiner training was the most frequently used quality-assurance measure, but practices varied widely across programmes](dach-examiner-training-quality-assurance.md) — related
 - [Role-play with simulated patients and feedback were the most frequently used instructional methods for communicative competencies](dach-sp-roleplay-feedback-instruction.md) — related
 - [Feedback on assessment results was mostly limited to overall results, and no feedback model has standardised practice](dach-assessment-feedback-limited.md) — related
+- [Most OSCEs using the identified communication rating scales were exclusively summative, making scale quality consequential for pass-fail decisions](osce-communication-scales-mostly-summative.md) — a broader claim this one bears on

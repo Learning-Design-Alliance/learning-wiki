@@ -47,3 +47,4 @@ Mixed-effect ANOVA on sensitivity across four sessions in a block-randomized tri
 ## Related Claims
 - [Detection accuracy improved more rapidly across the four training sessions in the feedback group (session effect p = 0.0001)](feedback-accelerates-accuracy-gain-across-sessions.md) — related
 - [Eye-tracking-based VR feedback with simulated ED interruptions was feasible to implement in a pilot trial](eye-tracking-vr-feedback-feasibility-pilot.md) — related
+- [In stack-mode CT lung nodule detection, drillers reached larger lung coverage and identified more pulmonary nodules than scanners](drillers-outperform-scanners-stack-ct.md) — related

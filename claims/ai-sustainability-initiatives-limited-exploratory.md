@@ -54,3 +54,4 @@ A descriptive finding of the scoping review across its 100 included studies. The
 - [AI-based assessment practices within PBL contexts remain underdeveloped, with limited empirical evidence on automated feedback, formative assessment, and learning analytics](ai-pbl-assessment-underdeveloped-gap.md) — related
 - [Attention across the SDGs is uneven, with focus on SDG 9 but limited engagement with SDG 4 and SDG 14](uneven-sdg-attention-sdg9-versus-sdg4-sdg14.md) — related
 - The evidence base for AI-SSP assessment remained concentrated in pilot, feasibility, proof-of-concept, and validation work, with only 10% of studies providing evidence beyond initial development or short-term evaluation — a narrower finding that bears on this claim
+- [Dialogue-based CALL systems remain proof-of-concept prototypes, with lack of research community associated with lack of sustainability](dialogue-based-call-unsustainability-proof-of-concept.md) — related

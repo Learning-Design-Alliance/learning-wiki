@@ -46,3 +46,4 @@ Burn-down chart analysis of system logs from the 30-subject evaluation, plotting
 
 ## Related Claims
 - [Task progression graphs show difficult Narrative Manager events raise the distance-to-goal curve while assistive events such as hiding materials produce flat zones that cost user time](event-effects-on-task-progression.md) — related
+- [Form-focused and goal-oriented systems show significant effects on their own; narrative and reactive systems remain unclear](form-focused-goal-oriented-systems-significant.md) — related

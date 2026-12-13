@@ -54,3 +54,4 @@ Sensitivity-oriented re-analysis of four remaining studies (250 cases, 256 contr
 - [No single study affected the statistically significant PBL advantage in sensitivity analysis](pbl-advantage-robust-to-single-study-removal.md) — related
 - [In the clinical medicine subgroup, PBL students' total examination scores were significantly higher than controls (Hedges' g = 2.086)](pbl-clinical-medicine-subgroup-scores.md) — related
 - [PBL is associated with significantly higher total medical psychology examination scores than traditional lecture-based teaching in China (Hedges' g = 1.510)](pbl-higher-medical-psychology-scores-china.md) — related
+- [Sensitivity analysis excluding Rickard et al. (2012) leaves the overall effect modest (d = 0.20) but makes the mathematics effect significantly positive](sensitivity-analysis-rickard-exclusion-mathematics.md) — related

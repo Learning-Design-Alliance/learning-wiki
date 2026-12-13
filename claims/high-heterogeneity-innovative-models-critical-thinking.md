@@ -76,3 +76,5 @@ Heterogeneity test of the 19 coded studies using Q and I² statistics with a 95%
 - [Effect sizes show substantial unexplained heterogeneity in both synergy and augmentation](human-ai-synergy-effect-heterogeneity-high.md) — related
 - [Substantial heterogeneity between studies in the effects of interventions on teacher self-efficacy](substantial-heterogeneity-teacher-self-efficacy-interventions.md) — related
 - [The primary-outcome effect is reliable despite high heterogeneity (I2 = 78%)](self-concept-effect-reliable-despite-heterogeneity.md) — related
+- [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related
+- [Most perfectionism–criterion relationships show statistically significant heterogeneity across studies](heterogeneity-perfectionism-effect-sizes.md) — related

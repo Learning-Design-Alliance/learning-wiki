@@ -50,3 +50,4 @@ The review's synthesis of longitudinal studies of parents' beliefs about childre
 - [Authoritative parenting prospectively predicts higher academic achievement of Lebanese adolescents six months later, compared to neglectful, permissive and authoritarian styles](authoritative-parenting-predicts-achievement-lebanese-adolescents.md) — related
 - [Self-efficacy and intention sequentially mediate the relationship between parenting style and academic achievement six months later](serial-mediation-self-efficacy-intention-parenting-achievement.md) — related
 - [Children's adult-reported and observed effortful control in early elementary school prospectively predicts academic achievement 6 years later](ec-prospective-achievement-six-year.md) — related
+- [Parental academic involvement is associated with stronger maths achievement of children in disadvantaged localities](parental-academic-involvement-disadvantaged-maths.md) — related

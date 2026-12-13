@@ -54,3 +54,4 @@ Qualitative thematic analysis (hybrid deductive-inductive coding in Atlas.ti, 76
 - [Interviewed experimental-group students reported using self-regulated learning strategies across forethought, performance and self-reflection phases in their independent studies](jigsaw-iv-students-report-srl-phases.md) — related
 - [Growth mindset is positively associated with SRL strategies across all three phases of Zimmerman's cycle, with pooled correlations of r = 0.55 (forethought), r = 0.49 (performance), and r = 0.52 (self-reflection)](growth-mindset-positive-across-srl-phases.md) — related
 - [SRL outcomes co-occur with pathway: Path B studies report enhanced codes on every dimension](srl-outcomes-by-pathway.md) — related
+- [Performance and self-reflection phases of SRL show larger associations with achievement than the forethought phase among Chinese students](srl-performance-self-reflection-phases-larger-than-forethought.md) — related

@@ -117,3 +117,4 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Interviewed students reported empathy development through role-playing and enhanced cooperation awareness and skills](larp-qualitative-empathy-cooperation-themes.md) — related
 - [Interviewed students reported enhanced sociability through peer interaction alongside heterogeneous assertiveness experiences](larp-qualitative-sociability-assertiveness-themes.md) — related
 - [School happiness is promoted by a sense of belonging, interpersonal relationships, academic self-efficacy and teachers' personal and pedagogical skills](school-happiness-dimensions-synthesis.md) — related
+- [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related

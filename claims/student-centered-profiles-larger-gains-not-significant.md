@@ -49,3 +49,4 @@ Preliminary analysis assigning each course to the profile of at least two of its
 - [SCALE-UP courses show significantly larger conceptual learning gains than Peer Instruction or ISLE courses](scale-up-larger-gains-than-peer-instruction-isle.md) — related
 - [Among group-work subtypes, only the presence of worksheets showed a clear effect on learning gains; clicker questions showed a very weak effect](worksheets-clear-effect-clickers-weak.md) — related
 - [Clickers add no significant conceptual-learning or problem-solving benefit over flashcards within Peer Instruction](clickers-no-added-learning-benefit-over-flashcards.md) — related
+- [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related

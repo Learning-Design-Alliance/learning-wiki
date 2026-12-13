@@ -52,3 +52,4 @@ The study explored profiles' associations with occupational well-being across th
 - [With growing job experience, teachers may shift toward different, more adaptive emotion regulation strategies](job-experience-shift-toward-adaptive-er-strategies.md) — related
 - [Teachers use a wide variety of emotion regulation strategies whose combined use has implications for their occupational well-being](teachers-wide-variety-er-strategies-wellbeing-implications.md) — a broader claim this one bears on
 - [Five distinct emotion regulation profiles emerge among teachers, three common to both measurement bursts and two unique to one burst](five-teacher-er-profiles-three-common-two-burst-unique.md) — related
+- [A meta-analysis of 90 studies coded 200 effect sizes from 23,174 adult participants linking EI to ER strategy families](ei-er-meta-90-studies-23174-adults.md) — related

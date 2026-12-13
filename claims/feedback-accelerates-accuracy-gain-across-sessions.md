@@ -49,3 +49,4 @@ Mixed-effect ANOVA (Table 2) on sensitivity across four one-hour sessions in the
 - [Cadets trained with the memory-replay multimodal-feedback system improved takeoff performance more rapidly than cadets in traditional training](etg-faster-takeoff-improvement-than-ttg.md) — related
 - [The efficient training group achieved rapid flight-control improvement after the first training session, whereas the traditional group improved significantly only after the third](etg-rapid-flight-control-gain-first-session.md) — related
 - [UP improvement over repeated XR sessions is greater and faster for ventriculostomy than for tumor resection](procedure-variability-moderates-xr-learning-gains.md) — related
+- [In stack-mode CT lung nodule detection, drillers reached larger lung coverage and identified more pulmonary nodules than scanners](drillers-outperform-scanners-stack-ct.md) — related

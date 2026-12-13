@@ -78,3 +78,4 @@ From the same interview-based thematic analysis of tutors' experiences and profe
 - [Peer contact and tutor role-model experiences constitute the dominant social learning benefits reported by international tutees](peer-exam-prep-social-learning-benefits.md) — related
 - [A multicenter narrative study examines contextual mediation and reflective meaning-making in professional identity formation during clinical medical education](multicenter-narrative-pif-contextual-mediation.md) — related
 - [Peer feedback contributed positively to nursing students' construction of professional identity, a finding the article reports as new](peer-feedback-professional-identity-nursing-students.md) — related
+- [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related

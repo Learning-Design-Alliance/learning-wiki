@@ -51,3 +51,4 @@ Systematic review of 11 randomized trials (8 individually randomized, 3 cluster 
 - [Blended education produced greater postintervention satisfaction than digital education alone in one trial](blended-education-greater-satisfaction-smoking-cessation.md) — related
 - [Evidence that interactional skills can be acquired through training exists across health disciplines, but the volume of high-quality trials is small](interactional-skills-acquirable-through-training.md) — a broader claim this one bears on
 - [Both e-learning and role-playing formats equally and significantly increase medical students' theoretical knowledge of smoking cessation](both-formats-equal-knowledge-gain.md) — a narrower finding that bears on this claim
+- [Prior systematic reviews indicate digital education programs are at least as effective as traditional learning for health professionals' outcomes](digital-education-at-least-as-effective-as-traditional.md) — a broader claim this one bears on

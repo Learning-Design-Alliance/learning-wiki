@@ -51,3 +51,4 @@ Path analysis of survey data from 597 Portuguese adolescents aged 15–17 using 
 - [EI mediates the relationship between mindfulness and both well-being and school results](ei-mediates-mindfulness-well-being-achievement.md) — related
 - [Trait EI is positively associated with well-being but not significantly with school results in adolescents](trait-ei-well-being-not-school-results.md) — related
 - [Trait emotional intelligence showed no significant association with university GPA, despite correlating with engagement, SRL strategies and self-efficacy](trait-ei-no-direct-association-university-gpa.md) — related
+- [Trait EI is negatively correlated with rumination and positively correlated with mindful attention in the attentional deployment family](trait-ei-rumination-mindful-attention.md) — related

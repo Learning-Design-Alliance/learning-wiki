@@ -60,3 +60,4 @@ Reliability analysis of all pretest and posttest Ottawa CRM GRS scores assigned 
 - [December provisional and January final MAPAS recommendations show good agreement (Kappa 0.46)](december-january-recommendation-agreement-kappa.md) — related
 - [VRDC assessments showed strong inter-rater reliability across all five managerial competencies (rwg = 0.82–0.95; ICC(2) = 0.76–0.92)](vrdc-strong-inter-rater-reliability.md) — related
 - [Relaxing breathing interventions did not change non-technical skills (Ottawa GRS) performance in simulation](breathing-no-effect-non-technical-skills.md) — related
+- [Checklists showed superior interrater reliability to global rating scales in a high-fidelity pediatric simulation assessment](checklists-superior-interrater-reliability-global-ratings.md) — related

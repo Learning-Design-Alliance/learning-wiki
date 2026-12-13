@@ -66,3 +66,4 @@ Review's account of two studies using 5 days of accelerometer measurement; no si
 ## Related Claims
 - [Evidence on cognitive function benefits of forest preschool is mixed: teacher-rated global cognition improved, but executive functions and working memory showed no significant differences](forest-school-cognitive-function-mixed.md) — related
 - Forest-school benefits are measured with heterogeneous methods, mostly questionnaires and tasks administered to children, with only two studies using objective measures — related
+- [In cross-sectional studies, MVPA, VPA, indoor physical activity, and prone position show favourable associations with motor development while LPA and outdoor physical activity are primarily null](mvpa-vpa-prone-favourable-motor-development-cross-sectional.md) — related

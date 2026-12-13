@@ -32,7 +32,7 @@ sources:
 # Problem-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 156 claims (68 for, 78 mixed, 10 against) · 94 studies (32 quant-synthesis, 25 causal, 13 review, 8 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 23 of 94 report an effect size · 151 claims rest on one study
+> **Evidence** · 158 claims (70 for, 78 mixed, 10 against) · 95 studies (33 quant-synthesis, 25 causal, 13 review, 8 associational, 8 qualitative, 6 theoretical, 2 design), `q1`–`q4` · 24 of 95 report an effect size · 153 claims rest on one study
 
 ## Conditional relationship
 
@@ -148,6 +148,8 @@ On 2026-10-19 (wave 2) the other claims linked here were read and moved into the
 - [Problem-based learning produced a significant difference in prospective teachers' development of science process skills in favor of the PBL group](../claims/pbl-significant-difference-science-process-skills.md) [+W] — attached 2026-12-05 from Ramis Bayrak (2020), which proposed "Use problem-based learning rather than traditional instruction when the goal is teaching chemistry concepts related to solids"; tests this page's relationship.
 - [Prospective teachers' attitudes towards chemistry differed significantly between groups in favor of problem-based learning](../claims/pbl-significant-difference-attitudes-toward-chemistry.md) [+W] — attached 2026-12-05 from Ramis Bayrak (2020), which proposed "Use problem-based learning rather than traditional instruction when the goal is teaching chemistry concepts related to solids"; tests this page's relationship.
 - [The review identifies educator resistance and resource constraints as PBL implementation challenges in legal education, with advocacy and partnerships as countermeasures](../claims/pbl-legal-implementation-challenges-countermeasures.md) [~W] — attached 2026-12-12 from Pu Zhao (2025), which proposed "Design PBL problems for legal education with complexity, multidimensionality, and openness, drawn from real legal incidents".
+- [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](../claims/pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) [+W] — attached 2026-12-13 from Sayyah Mehdi et al. (2017), which proposed "Adopt PBL as an alternative to lecture-based learning in undergraduate medical education, with attention to evaluation methods targeting higher-level cognition"; tests this page's relationship.
+- [PBL used alone is more favorable than a mixed PBL+LBL model compared with LBL](../claims/pbl-alone-more-favorable-than-mixed-model.md) [+W] — attached 2026-12-13 from Sayyah Mehdi et al. (2017), which proposed "Adopt PBL as an alternative to lecture-based learning in undergraduate medical education, with attention to evaluation methods targeting higher-level cognition"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

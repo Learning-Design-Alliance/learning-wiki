@@ -52,6 +52,7 @@ The article recommends that, given the need for valid skill ratings in AI develo
 - [Adopt a modified GESEA-based scoring system for multidirectional suturing assessment](modified-gesea-scoring-multidirectional-suturing.md)
 - [Validate the stepwise assessment tool by having blinded experts rate endoscopic videos of resident and expert cases step by step using GEARS](blinded-video-rating-gears-validation-strategy.md)
 - [Evaluate procedural training with a combination of a specific checklist and a Global Rating Scale applied to blinded video assessment](checklist-plus-grs-video-assessment-strategy.md)
+- [Improve creativity scoring procedures: blinded multi-rater scoring, validated manuals, and objective originality indices](creativity-scoring-procedure-recommendations.md)
 
 ## Examples
 -

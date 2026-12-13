@@ -56,3 +56,4 @@ Subgroup meta-analyses across participant-, intervention-, context- and outcome-
 - [Reported benefits of physical activity programs on executive functions depend on program duration and the executive domain analyzed](pa-program-duration-dependent-ef-benefits.md) — reports the opposite
 - [A 10-minute bout of moderate-intensity exercise improves Stroop inhibitory control with increased left dorsolateral prefrontal activation in young adults](moderate-exercise-stroop-dlpfc-activation.md) — related
 - [In acute interventions, shorter exercise bouts are associated with greater improvements in attention and cognitive flexibility](acute-shorter-bouts-more-effective.md) — reports the opposite
+- [Acute moderate-intensity exercise shows weak-to-modest support for benefiting creativity, primarily divergent thinking](acute-moderate-intensity-exercise-benefits-divergent-thinking.md) — related

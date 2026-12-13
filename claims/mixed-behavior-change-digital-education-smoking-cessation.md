@@ -68,3 +68,4 @@ Randomized trial (Gordon 2013) comparing a Web-based tobacco cessation education
 - [Digital education is at least as effective as usual or traditional learning for improving health professionals' knowledge and skill in delivering smoking cessation therapy](digital-education-at-least-as-effective-smoking-cessation-training.md) — related
 - [Blended education produced greater postintervention satisfaction than digital education alone in one trial](blended-education-greater-satisfaction-smoking-cessation.md) — related
 - [Digital education improved health professionals' attitudes compared with usual learning in one trial](digital-education-improved-attitudes-smoking-cessation.md) — related
+- [Prior systematic reviews indicate digital education programs are at least as effective as traditional learning for health professionals' outcomes](digital-education-at-least-as-effective-as-traditional.md) — related

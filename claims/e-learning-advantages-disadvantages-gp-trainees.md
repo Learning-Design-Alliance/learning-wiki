@@ -55,3 +55,4 @@ Reported advantages and disadvantages from the trainee and lecturer evaluation o
 - [Flexible time allocation and repeatability were the main reasons students chose the online format](flexibility-repeatability-drive-online-choice.md) — a narrower finding that bears on this claim
 - [Tutors and students identified advantages of the fully online format, including participation from across Africa, cost-effectiveness and learning at one's own time and pace](online-ebm-module-advantages-global-access-flexibility.md) — related
 - [Digital education carries stated potential advantages and disadvantages for health professions education](dhec-potential-advantages-disadvantages-digital-education.md) — a broader claim this one bears on
+- [Evidence that an innovation saves clinical time, is cost-effective and easy to use encourages community nurses to continue implementation](time-saving-ease-of-use-facilitator.md) — related

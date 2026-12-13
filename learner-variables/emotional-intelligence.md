@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 215 claims (146 show a difference, 41 mixed, 28 no difference) · 134 studies (64 causal, 29 associational, 17 review, 16 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 48 of 134 report an effect size · 207 claims rest on one study
+> **Evidence** · 221 claims (151 show a difference, 42 mixed, 28 no difference) · 136 studies (64 causal, 29 associational, 18 review, 17 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 49 of 136 report an effect size · 213 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -259,6 +259,12 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Participation in the Online Wellbeing Course changed teachers’ pre-to-post outcomes across perceived stress, socio-emotional competence, and self-efficacy relative to control](../claims/owc-glm-time-group-interaction-outcomes.md) [+M] — measured as an outcome of the instruction studied
 - [Teachers in the OWC group showed significantly greater pre-to-post gains in socio-emotional competence and self-efficacy than control teachers](../claims/owc-improved-sec-self-efficacy.md) [+W] — measured as an outcome of the instruction studied
 - [Teaching experience predicted gains in socio-emotional competence but not changes in self-efficacy or perceived stress](../claims/teaching-experience-predicted-sec-gains-only.md) [+W] — measured as an outcome of the instruction studied
+- [High trait EI individuals forecast emotions more accurately, select situations effectively, and tend to confront rather than avoid adversity when confrontation brings long-term benefits](../claims/trait-ei-situation-selection-confront-avoid.md) [~M] — learners who differ on it differ in outcomes
+- [The review's synthesis concludes high EI individuals regulate emotions successfully but flexibly, leaving room for emotions to emerge](../claims/high-ei-flexible-emotion-regulation.md) [+W] — learners who differ on it differ in outcomes
+- [Trait EI is negatively correlated with rumination and positively correlated with mindful attention in the attentional deployment family](../claims/trait-ei-rumination-mindful-attention.md) [+M] — learners who differ on it differ in outcomes
+- [Trait EI is positively correlated with self-efficacy appraisal and negatively correlated with expressive suppression](../claims/trait-ei-self-efficacy-suppression.md) [+M] — learners who differ on it differ in outcomes
+- [Trait EI is strongly positively correlated with problem-focused coping in the situation modification family](../claims/trait-ei-problem-focused-coping-r57.md) [+M] — learners who differ on it differ in outcomes
+- [Trait EI shows incremental validity over other predictors for task-induced stress outcomes](../claims/trait-ei-incremental-validity-task-stress.md) [+W] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

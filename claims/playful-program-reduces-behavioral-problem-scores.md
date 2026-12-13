@@ -49,3 +49,4 @@ Kolmogorov-Smirnov tests between the treatment group's two measurements showed b
 - [A 4-week structured playful activity program during schoolyard breaks improves kindergarten children's total social skills](structured-playfulness-program-improves-kindergarten-social-skills.md) — related
 - [Swimming training reduces parent-rated externalizing behavior problems in children with ADHD](swimming-reduces-externalizing-behavior-adhd.md) — related
 - [Swimming training reduces parent-rated internalizing behavior problems in children with ADHD](swimming-reduces-internalizing-behavior-adhd.md) — related
+- [Externalizing behaviors and conduct problems before the transition are associated with poorer academic outcomes after it](externalizing-behaviors-transition-gpa.md) — related

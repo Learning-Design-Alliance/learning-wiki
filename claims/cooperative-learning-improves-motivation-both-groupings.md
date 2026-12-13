@@ -51,3 +51,4 @@ Summary of the study's dependent-sample t-test results for the ARCS Motivation S
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
 - [No signiﬁcant diﬀerences in learning eﬀectiveness or learning motivation were found between free grouping and skills-based grouping](no-difference-between-free-and-skills-grouping.md) — related
+- [Higher education students experienced greater achievement motivation under Cooperative Learning, per Wang (2012)](cl-pe-achievement-motivation-wang.md) — a narrower finding that bears on this claim

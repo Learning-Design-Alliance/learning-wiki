@@ -57,6 +57,7 @@ The review recommends that medical and nursing faculties teach with "augmented r
 - [Develop multi-scenario VR programs for rare obstetric emergencies, enhanced with artificial intelligence](vr-multi-scenario-obstetric-emergency-training-strategy.md)
 - [Integrate real-world tasks into escape rooms to link course knowledge with daily life](integrate-real-world-tasks-in-escape-rooms.md)
 - [Use virtual escape rooms as a low-cost synchronous alternative or complement to didactic lectures](virtual-escape-room-implementation-strategy.md)
+- [Use augmented reality to train situational awareness in operating-room curricula](ar-training-situational-awareness-operating-room.md)
 
 ## Examples
 -

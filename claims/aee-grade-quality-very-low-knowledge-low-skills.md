@@ -54,3 +54,4 @@ GRADE assessment conducted independently and in duplicate for each outcome, cons
 - [Certainty of evidence for narrative medicine education effects is rated very low under GRADE](narrative-medicine-evidence-very-low-certainty.md)
 - [Certainty of evidence for e-learning effects on oral health outcomes is very low or low per GRADE assessment](e-learning-oral-health-certainty-very-low.md) — related
 - [The certainty of evidence for offline digital education is low to very low, driven by high risk of bias, heterogeneity, indirectness, and imprecision](offline-education-low-certainty-evidence.md) — related
+- [GRADE-rated quality of evidence is low for both knowledge and skill outcomes comparing CAI with F2F instruction in physical examination education](grade-low-quality-cai-f2f-pe-evidence.md) — related

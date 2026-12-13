@@ -44,6 +44,7 @@ Because self-regulated learning strategies showed a large pooled effect on achie
 - [Have pre-service teachers plan classroom activities with mind maps and model their use with students](mind-map-planning-teacher-education-strategy.md)
 - [Use activity based learning in language lessons and train teachers to implement it](abl-speaking-teacher-training-strategy.md)
 - [Include intentional training on self-regulated learning strategies in distance-education courses for health professionals](self-regulation-training-for-distance-education-learners.md)
+- [Train teachers in SRL theory and models, both pre-service and in-service](teacher-training-srl-theory-and-models.md)
 
 ## Examples
 -

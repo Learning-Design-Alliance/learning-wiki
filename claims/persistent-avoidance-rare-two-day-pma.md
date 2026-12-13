@@ -66,3 +66,4 @@ Preregistered classification of resistant Avoiders in Experiment 3, with shorten
 - [A history of avoidance does not significantly influence extinction of auditory-cued fear in male rats, whether or not avoidance remains possible during extinction](avoidance-history-no-effect-extinction-cued-fear.md) — related
 - [A history of avoidance partially counters reinstatement of fear: Yoked controls showed more lever-press suppression than Avoiders at reinstatement test in Experiment 2, but not in Experiment 3](avoidance-history-partially-counters-reinstatement.md) — related
 - [When the platform remains available during extinction, avoidance responding in male rats drops significantly after a single extinction session](avoidance-reduces-after-one-extinction-session.md) — related
+- [Avoidance responses persist after Pavlovian fear extinction, contradicting fear-reduction accounts](avoidance-persists-after-fear-extinction.md) — reports the opposite

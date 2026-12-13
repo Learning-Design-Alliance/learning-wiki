@@ -50,6 +50,7 @@ Table 5 of the article summarizes implementation steps for reducing heterogeneit
 
 - [Examine the causal relationship between arts involvement and academic performance with experimental designs controlling for IQ and motivation](experimental-design-arts-transfer-causality.md)
 - [Design future cluster-randomized education trials with at least 24 schools (12 intervention, 12 control) and 24 children per school, plus placebo interventions and developmental-antecedent covariates](future-cluster-rct-design-recommendations-music-reading.md)
+- [Future music-training transfer studies should use random allocation plus an active control group and measure both cognitive and academic outcomes](rigorous-transfer-study-design-recommendation.md)
 
 ## Examples
 -

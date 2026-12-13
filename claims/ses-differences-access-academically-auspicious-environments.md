@@ -62,3 +62,4 @@ A review article synthesizing data on learning environments and early academic c
 - [Educational expectations, classroom and school environment, and teacher–student relationships mediate the association of SES with academic achievement](educational-expectations-school-environment-mediation-achievement.md) — related
 - [Higher-quality emotional and instructional support in preschool classrooms is associated with greater gains in children's academic and social outcomes, with no threshold above which quality stops mattering](no-good-enough-threshold-classroom-quality-preschool.md) — related
 - [Culture-based education positively impacts student social-emotional well-being and math and reading test scores](culture-based-education-wellbeing-and-scores.md) — related
+- [Positive teacher expectations, support and motivation have progressive effects on students, particularly lower-income students](teacher-expectations-support-lower-income-students.md) — related

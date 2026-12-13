@@ -52,3 +52,4 @@ Exploratory (not preregistered) subsample mixed effects models on participants w
 - [Attrition was significantly higher in the app group than in the wait-list control group](hmp-trial-higher-attrition-treatment-group.md) — related
 - [A five-week P4C intervention lowered anxiety symptoms in elementary students compared to a wait-list control group](p4c-decreased-anxiety-elementary-cluster-trial.md) — related
 - [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related
+- [Prevention effects on depression and anxiety symptoms persist at reduced magnitude up to 12-month follow-up](prevention-effects-persist-12-month-followup.md) — related

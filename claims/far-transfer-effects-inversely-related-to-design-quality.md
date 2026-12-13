@@ -54,3 +54,5 @@ Meta-analysis of WM training studies: 0.18 SD with passive controls (k = 34) ver
 - [Chess instruction significantly improved young children's patience compared with no-instruction controls (Cohen's d = 0.80)](chess-teaching-improves-patience-self-discipline.md) — related
 - [No evidence of publication bias in the far-transfer meta-analysis; duration of training is marginally inversely related to effect sizes](no-publication-bias-far-transfer-meta-analysis.md) — related
 - [Working memory training improves verbal working memory performance (near-transfer)](wm-training-verbal-wm-near-transfer.md) — related
+- [Music training shows slightly greater effects on intelligence (d = 0.35) and memory (d = 0.34) than on other outcome measures](music-training-intelligence-memory-effects.md) — reports the opposite
+- [Music training has a small overall far-transfer effect (d = 0.16) on children's and young adolescents' non-music cognitive and academic skills](music-training-small-overall-transfer-effect.md) — related

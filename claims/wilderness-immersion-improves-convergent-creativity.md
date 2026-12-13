@@ -49,3 +49,4 @@ The review reports a between-subjects experiment in which hikers completed the R
 
 ## Related Claims
 - [Open inquiry enhances students' scientific and thinking skills, including metacognitive and creative thinking](open-inquiry-scientific-thinking-skills.md) — related
+- [Walking increases divergent thinking performance on the AUT but decreases convergent RAT performance (Oppezzo & Schwartz, 2014, as reviewed)](walking-increases-aut-decreases-rat.md) — related

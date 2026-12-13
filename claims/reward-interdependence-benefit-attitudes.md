@@ -72,3 +72,4 @@ One experiment is recorded (Brewer & Klein 2003); the outcome is self-reported a
 - [Students reported increased interaction and better group functioning under PBL 2.0](pbl2-0-increased-interaction.md) — related
 - [Traditional group work without structured interdependence was followed by falling learning and achievement goals and rising social reinforcement goals](unstructured-group-work-shifts-goals-social-reinforcement.md) — related
 - [Four themes affect social interdependence in online collaborative learning: communication, task-sharing process, perception of other groups, and working facilities](four-themes-social-interdependence-ocl.md) — related
+- [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — related
