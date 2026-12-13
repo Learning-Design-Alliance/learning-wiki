@@ -72,3 +72,10 @@ Same two-level HLM on the cluster-randomized trial; the standardized estimate "e
 - [The REDI intervention improves classroom management, especially proactive-preventive strategies.](redi-improves-classroom-management.md) — related
 - [The REDI intervention improves positive emotional climate in Head Start classrooms.](redi-improves-positive-emotional-climate.md) — related
 - [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — related
+- [Head Start REDI increased the likelihood of following the low-decreasing aggressive-oppositional behavior trajectory through third grade (OR = 1.88)](redi-aggressive-oppositional-low-decreasing-trajectory.md) — related
+- [Head Start REDI increased the likelihood of following the most optimal low-stable attention problems trajectory through third grade (OR = 1.60)](redi-attention-problems-low-stable-trajectory.md) — related
+- [Head Start REDI increased the likelihood of following the high-stable learning engagement trajectory through third grade (OR = 1.93)](redi-learning-engagement-high-stable-trajectory.md) — related
+- [Head Start REDI increased the likelihood that children followed optimal social-emotional developmental trajectories through third grade across six domains](redi-optimal-social-emotional-trajectories-six-domains.md) — related
+- [Head Start REDI increased the likelihood of following the most optimal low-variable peer rejection trajectory through third grade (OR = 1.66)](redi-peer-rejection-low-variable-trajectory.md) — related
+- [Head Start REDI increased the likelihood of following the most optimal social competence trajectory through third grade (OR = 1.80)](redi-social-competence-high-increasing-trajectory.md) — related
+- [Head Start REDI increased the likelihood of following the high-stable student-teacher closeness trajectory through third grade (OR = 1.72)](redi-student-teacher-closeness-high-stable-trajectory.md) — related

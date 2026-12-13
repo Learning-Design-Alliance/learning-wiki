@@ -59,3 +59,4 @@ Reliability analysis of blinded dual-rater scoring in the 17-case video review, 
 - [Blinded evaluators showed significant inter-rater correlation on the Task Specific Evaluation but not on the Global Evaluation of Mastoidectomy](inter-rater-reliability-task-specific-significant-global-not.md) — a narrower finding that bears on this claim
 - [Overconfidence was not observed in this cohort, though the questionnaire for it showed poor reliability](overconfidence-not-observed-poor-reliability.md) — related
 - [Technical quality of student physics videos correlates with the exactness of the physics discussed](technical-quality-correlates-with-physics-correctness.md) — related
+- [Rater agreement on the performance test was moderate (ICC 0.69) and the two raters differed significantly on Reporter and Manager elements](rater-agreement-and-rater-differences-rime-elements.md) — related

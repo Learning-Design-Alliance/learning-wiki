@@ -26,7 +26,7 @@ sources:
 # Mindfulness Activities
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (9 for, 11 mixed, 1 against) · 13 studies (5 quant-synthesis, 5 review, 1 causal, 1 design, 1 theoretical), `q1`–`q4` · 3 of 13 report an effect size · 19 claims rest on one study
+> **Evidence** · 22 claims (10 for, 11 mixed, 1 against) · 14 studies (5 quant-synthesis, 5 review, 2 causal, 1 design, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -127,6 +127,7 @@ Claims bearing on the page that the model above uses only in passing or not at a
 - [Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency](../claims/sr-interventions-improve-cognitive-regulation-young-adults.md) [+M] — self-regulation interventions in general (60 studies, per a practice brief), the broader claim the mindfulness-programme claim bears on; no effect sizes.
 - [System usability was rated low in both conditions, with no significant difference between them](../claims/low-usability-both-conditions.md) [~M] — the same tutor experiment; usability, not learning; bears on the page only as context for the null learning result.
 - [Teacher mindfulness and stress-management training is linked to gains in educator well-being and self-regulation skills](../claims/mindfulness-positive-effects-educator-wellbeing.md) [+W] — about teachers' own training, cited second-hand; bears on the page only through the adult who models the routine.
+- [MSS participants were a third less likely to be in the clinical range of distress during the examination period, with a number needed to treat of about six](../claims/mss-reduces-clinical-range-distress-nnt-six.md) [+W] — attached 2026-12-13 from Galante Julieta et al. (2018), which proposed "Offer openly accessible mindfulness courses to the well student population as one component of a wider student mental health strategy".
 
 ## Objective and learner-valued goal
 

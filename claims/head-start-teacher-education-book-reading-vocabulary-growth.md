@@ -51,3 +51,4 @@ The synthesis reports, citing Gerde and Powell, a study within an IES-supported 
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — a broader claim this one bears on
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — related
+- [The National Head Start/Public School Early Childhood Transition Demonstration showed no overall program effect on children's outcomes](hst-transition-demonstration-no-overall-effect.md) — related

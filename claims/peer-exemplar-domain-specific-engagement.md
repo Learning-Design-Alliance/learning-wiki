@@ -50,3 +50,4 @@ ANCOVA analyses of the four service domains in the classroom quasi-experiment fo
 - [Logistic regression showed attainable exemplars were more likely than unattainable exemplars to produce post-test service engagement](attainable-vs-unattainable-binary-engagement.md) — related
 - [Attainable exemplars were perceived as significantly easier to emulate than unattainable or historic exemplars in both experiments](attainable-exemplars-easier-to-emulate.md) — related
 - [The peer-exemplar intervention did not significantly change students' service intention during the intervention period](peer-exemplars-no-service-intention-effect.md) — related
+- [MSS participants more often donated their participation vouchers to charity than support as usual participants](mss-increases-voucher-donation-altruism.md) — related

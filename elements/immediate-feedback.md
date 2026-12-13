@@ -18,7 +18,7 @@ sources:
 # Immediate Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 5 studies (2 causal, 2 review, 1 theoretical), `q1`–`q3` · 0 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 6 studies (3 causal, 2 review, 1 theoretical), `q1`–`q3` · 0 of 6 report an effect size · 7 claims rest on one study
 
 ## Description
 Immediate feedback is the element in which response information is delivered close to the learner's action so it can still shape the next step. This page captures the element-level implementation of the broader immediate-feedback principle.
@@ -52,6 +52,8 @@ Immediate feedback is the element in which response information is delivered clo
 - [Team RATs almost always reuse the i-RAT MCQs immediately afterwards, with in-session immediate feedback via IF-AT mechanisms and facilitator-led clarification](../claims/trat-same-mcqs-immediate-feedback-ifat.md) [+W]
 - [Device-measured CPR quality after the course reached only the basic performance level, at 43.7%](../claims/device-measured-cpr-quality-basic-level.md) [~W] — attached 2026-11-09 from Tobase Lucia et al. (2017), which proposed "Immediate-feedback electronic devices for monitoring CPR performance".
 - [Mechanical feedback device outperforms standard BLS without feedback on effective compression ratio](../claims/mechanical-feedback-device-higher-ecr-than-standard-bls.md) [+W] — attached 2026-12-13 from Pavo N et al. (2016), which proposed "HeartStart MRx with Q-CPR-Technology mechanical audio-visual CPR feedback device"; tests this page's relationship.
+- [Real-time feedback improved total CC score and CC rate compliance in simulated pediatric resuscitation](../claims/cc-quality-improved-real-time-feedback.md) [+W] — attached 2026-12-13 from Michael Wagner et al. (2022), which proposed "Real-time feedback devices for pediatric resuscitation (SimPad SkillReporter and Monivent Neo Training)"; tests this page's relationship.
+- [Real-time feedback improved tidal volume compliance and reduced mask leak in simulated neonatal ventilation](../claims/ventilation-quality-improved-real-time-feedback.md) [+W] — attached 2026-12-13 from Michael Wagner et al. (2022), which proposed "Real-time feedback devices for pediatric resuscitation (SimPad SkillReporter and Monivent Neo Training)"; tests this page's relationship.
 
 ## Related Elements
 - [Feedback](feedback.md)

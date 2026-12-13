@@ -64,3 +64,4 @@ Mixed-model 2 (group) × 2 (time) ANOVA in a quasi-experimental pre–post study
 - [Control-group students gained hand grip strength more than TPSR-based basketball students](cl-control-greater-grip-strength-gain.md) — related
 - [The MOGBA group showed declining muscular fitness relative to control, with negative effect sizes for standing jump and plank](mogba-rct-muscular-fitness-decline.md) — related
 - [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related
+- [Both the yoga and physical exercise groups showed significant increases in BMI and in the number of sit-ups in 30 seconds over three months](bmi-situps-increased-both-groups.md) — related

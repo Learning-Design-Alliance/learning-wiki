@@ -52,6 +52,7 @@ The article's intervention is a blended workshop in which both groups "completed
 - [Structure pre-clerkship communication education as a lecture-based theory section followed by standardized-patient simulation with feedback and reflection](lbc-then-cbc-communication-curriculum-strategy.md)
 - [Give the face-to-face feedback a more prominent role in order and emphasis when delivering the doktormitSDM module](doktormitsdm-emphasize-face-to-face-feedback.md)
 - [Hands-on workshop using video-recorded real cases with role-play and alternating roles for counseling practice](video-case-role-play-counseling-workshop.md)
+- [Open a skills course with a standardized online learning introduction and announce the ensuing knowledge test to raise motivation](announced-mc-test-online-introduction-strategy.md)
 
 ## Examples
 -

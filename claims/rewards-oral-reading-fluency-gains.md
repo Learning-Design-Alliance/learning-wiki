@@ -51,3 +51,4 @@ ANCOVA on DIBELS Oral Reading Fluency median words-correct-per-minute scores (85
 - [Supplemental REWARDS word recognition instruction added to Corrective Reading Decoding produced statistically significant greater gains in basic reading skills than CRD alone in middle school students with reading difficulties](rewards-adds-basic-reading-gains-over-crd.md) — related
 - [CRD+REWARDS students gained significantly more word attack skill than CRD-only students, with a moderate effect size](rewards-word-attack-moderate-effect.md) — related
 - [The REWARDS supplement did not produce statistically significant greater gains on Letter-Word Identification or Passage Comprehension relative to CRD alone](rewards-no-significant-letter-word-passage-gains.md) — related
+- [No treatment effects on oral reading fluency: DIBELS WCPM showed no group differences across all four conditions](dibels-wcpm-no-group-differences.md) — reports the opposite

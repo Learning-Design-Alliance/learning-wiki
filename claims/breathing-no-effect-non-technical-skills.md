@@ -49,3 +49,4 @@ Secondary-endpoint analysis of Ottawa Crisis Resource Management Global Rating S
 - [Both breathing interventions lower self-reported stress and raise internal relaxation before simulated critical scenarios](breathing-lowers-stress-raises-relaxation.md) — related
 - [Two independent faculty raters using the Ottawa CRM Global Rating Scale showed good interrater agreement (kappa = 0.74, 95% CI 0.66–0.82)](ottawa-crm-grs-interrater-kappa-074.md) — related
 - [Five minutes of relaxing breathing, with or without cardiac biofeedback, improves overall performance during high-fidelity simulation of critical care situations](relaxing-breathing-improves-simulation-overall-performance.md) — related
+- [The control podcast group significantly under-performed all other groups on all three measures of simulated airway-crisis clinical skill](podcast-control-underperforms-clinical-skills.md) — related

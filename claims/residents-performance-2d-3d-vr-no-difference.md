@@ -59,3 +59,4 @@ The review reports, from Sytek et al.'s mixed-methods study assessing orthodonti
 - [Residents across all training years showed high acceptance of 3D training and supported its early introduction in residency](high-acceptance-of-3d-training-residents.md) — related
 - [Nonimmersive 2D virtual simulation shows greater skills effects than immersive 3D environments](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [A 3D presentation of drug-receptor interactions significantly enhanced students' understanding compared with conventional 2D graphics in an included randomized controlled trial](3d-drug-receptor-presentation-enhanced-understanding.md) — reports the opposite
+- [Students who viewed the 3D animations found the interactive multimedia teaching methods a valuable supplement to conventional surgical videos.](3d-animation-valued-as-supplement.md) — related

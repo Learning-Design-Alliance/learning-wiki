@@ -56,3 +56,4 @@ Null ANCOVA results in the pilot randomized trial (N=104); the discussion states
 - [Changes in mindfulness at post-test mediate training effects on self-regulation at 3-month follow-up](mindfulness-mediation-teacher-self-regulation.md) — related
 - [The CBT-MBSR program significantly increased mindfulness among TVET students relative to waitlist control, continuing to rise at follow-up](cbt-mbsr-increased-mindfulness-tvet.md) — reports the opposite
 - [An SEL program with mindfulness training (MindUP) improved diurnal cortisol slopes and social-emotional, self-concept, and math outcomes versus an active control](mindup-cortisol-randomized-trial.md) — related
+- [Mindfulness training did not increase self-reported mindfulness (CAMS-R) in meditators or controls](mindfulness-training-no-cams-r-change.md) — related

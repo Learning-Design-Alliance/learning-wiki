@@ -47,6 +47,7 @@ The intervention used the Teach-Model-Coach-Review (TMCR) framework in every ses
 - [Use coached, developmentally appropriate play activities with caregivers to promote responsive parenting in low-resource settings](coached-play-activities-responsive-parenting.md)
 - [Family Engagement Supporting Children With Disabilities](family_engagement-supporting_children_with_disabilities.md)
 - [Implement Reading Edge with two days of initial teacher training plus monthly in-class coaching and peer support structures](reading-edge-training-coaching-rollout.md)
+- [Integrate speech-generating device modeling into naturalistic intervention from the start of treatment](sgd-modeling-within-naturalistic-intervention-strategy.md)
 
 ## Examples
 -

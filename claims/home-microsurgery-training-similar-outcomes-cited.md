@@ -70,3 +70,4 @@ The article reports, citing a study in minimal-access surgical simulation compar
 - [Threading a 9.0 needle takes novices equally long with microscope and Symani robot](no-time-difference-needle-threading-microscope-symani.md) — related
 - [Augmented-reality HOST skills training yields better anastomosis skill scores than control in a review-reported randomized controlled trial](host-ar-training-improves-anastomosis-scores.md) — related
 - [A randomized controlled trial cited by the article found webinar-based and participative self-study learning produced significant and similar knowledge and ability gains](joshi-rct-webinar-vs-participative-learning.md) — related
+- [Self-administered at-home delivery of visual speed of processing training was comparably effective to structured on-site delivery despite substantially lower adherence](cl-at-home-vsp-comparable-effectiveness.md) — related

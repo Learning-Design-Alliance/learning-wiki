@@ -78,3 +78,4 @@ The review's synthesis of brain-game studies, including Gates et al.'s review of
 - [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related
 - [Letting older adults choose their own encoding strategy produces transfer to unrelated tasks, whereas a taught specific strategy does not](strategy-self-generation-transfer-elderly.md) — related
 - [Stroop-task training in elderly improves trained-task performance but shows no transfer](stroop-training-no-transfer-elderly.md) — a narrower finding that bears on this claim
+- [Ten hours of visual speed of processing training produced significant small-to-medium improvements on the UFOV primary outcome versus an attention control group in middle-aged and older adults](cl-ufov-improvement-vsp-training.md) — related

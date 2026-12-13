@@ -115,6 +115,7 @@ Math Talks operationalize [Active Learning](../principles/active-learning.md) an
 - [Use low-stakes, multiple-entry warm-ups like \"Which One Doesn't Belong?\" to reduce fear of wrong answers](which-one-doesnt-belong-low-stakes-warmup.md)
 - [Position students as partners in instruction and assessment](position-students-as-partners-fa.md)
 - [Parallel Sowing: teacher-guided elicitation of partial intuitions to seed multiple solution branches](parallel-sowing-questioning-strategy.md)
+- [Teach a nine-question self-talk routine for the procedural steps of two-digit computation](self-talk-task-analytic-routine-two-digit-computation.md)
 
 ## Related Elements
 - [Eliciting Student Thinking](../elements/eliciting-student-thinking.md) — the core facilitation move; the talk exists to surface reasoning

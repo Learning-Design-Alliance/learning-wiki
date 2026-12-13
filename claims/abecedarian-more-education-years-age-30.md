@@ -48,3 +48,4 @@ Intent-to-treat ANOVA comparing all individuals randomly assigned to the infant/
 - [Mean age at first parity was almost two years higher for the treated group (d = .52)](abecedarian-later-first-parity.md) — related
 - [Treated participants were over four times more likely to have earned a Bachelor's degree or higher by age 30 (OR = 4.60)](abecedarian-college-graduation-or-4-60.md) — related
 - [Abecedarian reduced special education placement and grade retention relative to controls, consistent with foot-in-the-door advantages in school structures](abecedarian-special-education-grade-retention-effects.md) — related
+- [Abecedarian children receiving both preschool and school-age intervention surpassed preschool-only peers by one-third of a standard deviation at age 8, with the advantage fading by age 21](abecedarian-extended-intervention-dosage-effect.md) — related

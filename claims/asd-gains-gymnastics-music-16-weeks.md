@@ -52,3 +52,4 @@ Within-group pre/post comparison of the 15 children with ASD in the randomized c
 - [Twelve-year-olds in the play-based after-school program improved Flamingo balance test performance relative to regular physical education (group×time interaction, F(1,46) = 9.16, p < 0.01)](play-based-program-improved-flamingo-balance.md) — related
 - [Twelve weeks of scientific gymnastics exercises significantly improved static and dynamic balance in children aged 3–6 (p < 0.01)](gymnastics-improves-static-dynamic-balance-children.md) — related
 - [Gymnastics training improved children's balance significantly more than a frequency-matched irregular physical activity control, which showed no significant change](gymnastics-superior-irregular-activity-balance.md) — related
+- [Plate tapping time improved in the yoga group alone while flamingo balance (preferred leg) worsened in the physical exercise group](plate-tapping-yoga-balance-worsened-physical-exercise.md) — related

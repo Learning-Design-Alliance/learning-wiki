@@ -54,3 +54,4 @@ Pearson bivariate correlation matrix (Table 3) relating the three MBI-SS burnout
 - [Stress management mediates the relationship between repeating a year and all three burnout dimensions](stress-management-mediates-repeat-year-burnout.md) — related
 - [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — related
 - [The programme was not effective for the intrapersonal and stress management scales](intrapersonal-stress-scales-not-improved.md) — related
+- [Changes in teacher burnout parameters correlate with negative affect and perceived stress](burnout-change-correlates-negative-affect-perceived-stress.md) — related

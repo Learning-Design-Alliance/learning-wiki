@@ -78,3 +78,5 @@ The review reports moderator findings: trainees with elevated baseline duration 
 - [Recruiting elderly visually impaired participants to a multi-visit randomized trial proved extremely difficult: only 10 of 145 referred patients completed](rct-recruitment-difficulty-elderly-low-vision.md) — related
 - [Commercial-style cognitive training regimens for older adults improve trained abilities with gains maintained for months to years, but substantial transfer to everyday life remains elusive](brain-training-gains-limited-transfer.md) — a broader claim this one bears on
 - [Training novel activities such as piano instruction in elderly produces transfer to attention and planning tasks and structural brain changes](novel-activity-training-transfer-elderly.md) — related
+- [Ten hours of visual speed of processing training produced significant small-to-medium improvements on the UFOV primary outcome versus an attention control group in middle-aged and older adults](cl-ufov-improvement-vsp-training.md) — related
+- [Booster training enlarged UFOV gains but produced no additional benefit on any secondary outcome](cl-vsp-booster-ufov-only.md) — related

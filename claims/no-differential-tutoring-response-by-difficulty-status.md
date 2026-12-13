@@ -53,3 +53,5 @@ Posttest analysis of covariance in the randomized trial tested treatment, diffic
 - [Adding conceptual instruction to fact retrieval practice yields no additional fact retrieval benefit](conceptual-instruction-no-added-fact-retrieval-benefit.md) — related
 - [MD-only third graders in fact retrieval tutoring outperform PROC/E and control students on fact retrieval](md-only-fact-retrieval-tutoring-gains.md) — related
 - [Both tutoring conditions improve procedural calculation relative to no tutoring, with no difference between them](tutoring-improves-procedural-calculation.md) — related
+- [At pretest, tutoring condition and difficulty status interacted significantly for story problems](fuchs-2008-pretest-story-problems-interaction.md) — related
+- [Remediation effects did not differ between students with mathematics difficulty alone (MD) and mathematics difficulty with reading difficulty (MDRD)](fuchs-2008-remediation-not-differential-by-difficulty-status.md) — possibly the same claim (merge candidate)

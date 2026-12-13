@@ -45,6 +45,7 @@ The authors' forward-looking design recommendation arising from their null feedb
 
 - [Explicitly guide students to use contrasting cases as grounded feedback by prompting intuitive predictions](guide-contrasting-case-use-predictions.md)
 - [Incorporate additional tasks on STEM and global challenges into inquiry-based activities](incorporate-stem-global-challenges-tasks-into-ibse.md)
+- [Incorporate educational design elements such as advance organizers, behavioral objectives, interactivity, and feedback into internet CME activities](internet-cme-design-elements-optimization-strategy.md)
 
 ## Examples
 -

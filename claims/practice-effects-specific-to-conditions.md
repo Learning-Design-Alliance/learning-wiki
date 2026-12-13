@@ -51,3 +51,4 @@ Theoretical conclusion drawn from the experiment's results and introspections. T
 - [Practice gains are greater for nonsense material (average final gain 28%) than for sense-material (average final gain 10%).](nonsense-material-gains-exceed-sense-material.md) — related
 - Systematic practise gives little warrant for markedly improving adults' quick visual perception; the slight poetry gain is attributed to familiarity with the poem — related
 - Retroactive inhibition fails to appear when memorized syllables are merely recognized rather than actively reproduced — related
+- [Retention and reproduction depend to a very great degree on the intensity of attention and interest attached to the mental states at first presentation.](retention-depends-attention-interest-first-presentation.md) — related

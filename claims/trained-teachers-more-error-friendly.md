@@ -64,3 +64,4 @@ Exploratory case study of one control-condition teacher's videotaped lessons; at
 - [Teachers used three main pedagogical approaches in plenary feedback discussions: student-centered, teacher-centered, and shared marking scheme](three-plenary-feedback-approaches.md) — related
 - [Adding error-analysis strategy instruction to error-tolerant culture training yields no additional benefit over culture training alone](no-differential-benefit-strategy-instruction.md) — related
 - [Error-tolerant classroom culture training reduces students' fear of making errors in mathematics lessons](error-tolerant-culture-reduces-fear-of-errors.md) — related
+- [Positive error handling increased primary school pupils' perception of being in a trustful and supportive learning climate compared with neutral error handling](positive-error-handling-increases-trustful-climate-perception.md) — related

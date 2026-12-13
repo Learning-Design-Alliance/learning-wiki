@@ -54,3 +54,4 @@ Multilevel modeling of teacher-rated SDQ total difficulties in the quasi-experim
 - [A 1-year school-based karate intervention reduced conduct problems in children aged 7–8 years compared with traditional PE lessons](karate-intervention-reduces-conduct-problems.md) — related
 - [After the waiting-list classes received Quiet Time, their emotional and behavioral difficulties stabilized or improved despite end-of-year exam stress](qt-waiting-list-crossover-stabilization.md) — related
 - [Teachers reported high satisfaction with the Roundies program and its components](roundies-teacher-satisfaction-97-percent.md) — related
+- [No significant group-by-time interactions on the SDQ emotional symptoms, conduct problems, or peer problems subscales](calm-space-null-behavior-subscale-interactions.md) — related

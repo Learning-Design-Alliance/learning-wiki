@@ -50,3 +50,4 @@ The study compared cognitive profiles of adequate versus inadequate Tier 3 respo
 - [Adequate responders differ from typical readers on verbal knowledge, listening comprehension, working memory, and phonological awareness](adequate-responders-still-below-typical-on-cognitive-measures.md) — related
 - [Phonological awareness and rapid naming differentiate inadequate responders with word reading deficits from those without](phonological-processing-separates-inadequate-responder-subgroups.md) — related
 - [Reading comprehension impairment arises from weaknesses in a range of oral language skills including poor vocabulary, weak grammar and poor oral comprehension](reading-comprehension-impairment-oral-language-weakness.md) — related
+- [Children with the most severe language difficulties responded to the intervention to the same degree as children with less severe difficulties](equal-response-across-severity-neli.md) — related

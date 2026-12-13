@@ -52,3 +52,4 @@ Preliminary analysis recording heart rate (Polar S610i) during 20 PE lessons of 
 - [Fitness infusion is the most effective strategy for increasing MVPA during physical education lessons, and prior PE interventions raised MVPA by 24% on average](fitness-infusion-most-effective-mvpa-strategy.md) — related
 - [CLIL Physical Education lessons produce higher moderate-to-vigorous physical activity than non-CLIL lessons](clil-pe-higher-mvpa-than-non-clil.md) — reports the opposite
 - [An additional two-hour weekly vigorous-intensity exercise program for obese children produced only little effects on attitudes toward physical education](two-hour-vigorous-program-little-attitude-effect.md) — related
+- [F&V lessons generated MVPA during on average 60% of lesson time, with high intensity exercise during only about 1%](fv-lessons-60-percent-mvpa.md) — related

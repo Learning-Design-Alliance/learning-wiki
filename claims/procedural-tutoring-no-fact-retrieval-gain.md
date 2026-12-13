@@ -55,3 +55,5 @@ In the randomized trial, the PROC/E condition controlled instructional time but 
 - [Tutoring condition interacts with MD subtype status in effects on third graders' fact retrieval skill](fact-retrieval-tutoring-md-subtype-interaction.md) — related
 - [Math fact retrieval (MFR) fluency training before Wayang tutoring improved math learning (Wayang vs. no-Wayang d = 0.39), with the Wayang-MFR combination scoring highest](mfr-fluency-training-improves-learning.md) — related
 - [Tutoring efficacy does not differ for students with mathematics difficulty alone versus mathematics plus reading difficulty](no-differential-tutoring-response-by-difficulty-status.md) — related
+- [Fact retrieval tutoring produced higher posttest fact retrieval skill than the procedural/estimation, combined, and word-identification tutoring conditions](fuchs-2008-fact-retrieval-tutoring-fact-retrieval-gain.md) — related
+- [Procedural/estimation tutoring, whether alone or combined with fact retrieval tutoring, enhanced computational estimation skill at posttest](fuchs-2008-procedural-estimation-tutoring-estimation-gain.md) — related

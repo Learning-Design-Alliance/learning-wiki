@@ -48,3 +48,4 @@ Quasi-experimental accelerometry analysis of 49 students aged 13-14 taught the s
 - [Fitness infusion is the most effective strategy for increasing MVPA during physical education lessons, and prior PE interventions raised MVPA by 24% on average](fitness-infusion-most-effective-mvpa-strategy.md) — a broader claim this one bears on
 - [Specialist-taught PE lessons produced more minutes of student MVPA than generalist-taught PE lessons, but the proportion of lesson time in MVPA did not differ](specialist-pe-more-mvpa-minutes-per-lesson-look.md) — related
 - [Teachers and students perceive that CLIL increases collaboration, helpfulness and interactions among Physical Education students](clil-pe-perceived-increase-collaboration.md) — related
+- [F&V lessons generated MVPA during on average 60% of lesson time, with high intensity exercise during only about 1%](fv-lessons-60-percent-mvpa.md) — related

@@ -64,3 +64,5 @@ Objective manikin-based metrics recorded during the 2-minute compression task in
 - [CPR feedback devices during training improve compression depth compliance immediately after training (SMD 0.98)](feedback-devices-improve-depth-compliance-acquisition.md) — related
 - [Scores on the 12-item BLS checklist improved significantly on ten of twelve items over the three post-training tests](bls-checklist-items-improved-ten-of-twelve.md) — related
 - [Manikin-based training produced greater and more guideline-aligned chest compression depth than mixed reality at 1 month](manikin-greater-compression-depth-than-mr.md) — related
+- [Real-time feedback improved total CC score and CC rate compliance in simulated pediatric resuscitation](cc-quality-improved-real-time-feedback.md) — related
+- [Post-test chest compression rates and depths were mostly within ERC recommended ranges, with no significant differences between group sizes](post-test-compression-quality-within-recommended-ranges.md) — related

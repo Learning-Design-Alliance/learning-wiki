@@ -50,3 +50,4 @@ Parent surveys (234 pretest, 176 posttest) showed no statistically significant s
 - [The control group also improved significantly on most sub-dimensions, but no sub-dimension reached full development and its general developmental level did not change significantly](control-group-prepost-gains-limited.md) — related
 - [MUECIP significantly increased the experimental group's general developmental level and sub-dimension scores from pretest to posttest](muecip-experimental-group-prepost-gains.md) — related
 - [Teachers rated the SBSM curriculum highly effective and observed higher student participation than prior curricula](sbsm-teachers-rated-highly-effective-higher-participation.md) — related
+- [No significant time, group or interaction effects were found for any of the five quality of life dimensions rated by parents or the child](no-quality-of-life-effects-either-training.md) — related

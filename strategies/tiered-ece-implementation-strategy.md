@@ -146,6 +146,7 @@ The authors recommend a sequenced implementation model: "It is recommended to ac
 - [Hybrid teaching sequence: simulation to introduce concepts, real experiment to manipulate, then simulation to model and generalize](hybrid-simulation-real-experiment-sequence.md)
 - [Allocate student volunteers to low-risk prevention activities and limit clinical-setting volunteering to well-prepared clinical-year students](low-risk-volunteer-allocation-clinical-years-only.md)
 - [Blend AI-powered VRS, human-controlled VRS with medical students, and face-to-face simulation in a sequenced interprofessional sepsis training approach](blended-ai-human-vrs-face-to-face-sepsis-sequence.md)
+- [Use virtual patients as the first rung in escalating simulations from computer-based to live SP to actual clinical encounters](escalating-simulations-vp-to-sp-to-clinical.md)
 
 ## Examples
 -

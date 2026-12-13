@@ -53,3 +53,4 @@ Analytical modification of the ACT-R equations (Equation 5) presented in the dyn
 - [A single time-invariant ACT-R forgetting function cannot simultaneously capture recall accuracy on short and long between-session intervals](single-forgetting-function-fails-across-timescales.md) — related
 - [Spacing effects are not always monotonic: the model captured Young's (1971) nonmonotonic spacing function](nonmonotonic-spacing-effect-young-fit.md) — related
 - [In continuous recognition memory, the lag function is inverted U-shaped after a short retention interval and monotonically increasing after a long retention interval](spacing-lag-function-shape-depends-on-cue-bias-and-retention-interval.md) — related
+- [Existing knowledge cannot answer how forgetfulness depends on time without repetitions, or what proportion increased certainty of reproduction bears to the number of repetitions.](forgetting-time-and-repetition-questions-unanswered.md) — related

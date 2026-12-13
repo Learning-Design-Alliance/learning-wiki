@@ -53,3 +53,4 @@ Attrition analysis of the 637 baseline participants (336 treatment, 301 control)
 - [Treatment and control groups were statistically equivalent at baseline on math scores, gender, and age](rori-study-baseline-equivalence.md) — related
 - [Endline examination scores were predicted by female gender, younger age, and higher baseline scores, and by daily-question accuracy but not group allocation or years of experience](mcme-endline-score-predictors-regression.md) — related
 - [Dropout was unequally distributed across the four groups, with the essay-task groups losing the most participants](unequal-dropout-essay-task-groups.md) — related
+- [Children with higher ADHD severity scores were more likely to drop out of the serious game trial](higher-adhd-severity-predicts-dropout-serious-game-trial.md) — related

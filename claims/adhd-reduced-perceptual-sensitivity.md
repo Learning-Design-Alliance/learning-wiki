@@ -51,3 +51,4 @@ SDT analysis across the k = 31 studies reporting raw hit and false alarm rates. 
 - [CPT task parameters moderate ADHD effect sizes and modeling parameters: target frequency, ISI, task length, and trial number are associated with δ, d', and v](cpt-task-parameter-moderators.md) — related
 - [Corrected population effect sizes for children with ADHD's overall CPT performance are large, ranging from δ = 0.61 (RT) to δ = 1.34 (omissions)](large-corrected-cpt-effect-sizes-adhd.md) — related
 - [Children with ADHD have slower drift rates (v) than controls, with no group differences in boundary separation or nondecision time](adhd-slower-drift-rate.md) — related
+- [Children with ADHD perform differently from typically developing children on a Virtual Classroom continuous performance task, including significantly greater distractor-induced body movement](virtual-classroom-cpt-adhd-performance-differences.md) — related

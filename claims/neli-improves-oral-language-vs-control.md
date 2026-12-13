@@ -1,0 +1,52 @@
+---
+type: claim
+title: Both a 20-week and a 30-week TA-delivered oral language intervention produced significantly greater oral language gains than an untreated waiting control, maintained at delayed follow-up
+description: Both a 20-week and a 30-week TA-delivered oral language intervention produced significantly greater oral language gains than an untreated waiting control, maintained at delayed follow-up
+id: neli-improves-oral-language-vs-control
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-13
+evidence_strength: moderate
+newest_evidence: 2017
+sources:
+  - id: fricke-2017
+    resource: "https://doi.org/10.1111/jcpp.12737"
+    title: "Fricke, S., Burgoyne, K., Bowyer-Crane, C., Kyriacou, M., Zosimidou, A., Maxwell, L., Lervåg, A. O., Snowling, M. J., & Hulme, C. (2017). The efficacy of early language intervention in mainstream school settings: A Randomised Controlled Trial. Journal of Child Psychology & Psychiatry. https://doi.org/10.1111/jcpp.12737"
+    author: "Fricke, S., Burgoyne, K., Bowyer-Crane, C., Kyriacou, M., Zosimidou, A., Maxwell, L., Lervåg, A. O., Snowling, M. J., & Hulme, C."
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 3
+---
+
+# Both a 20-week and a 30-week TA-delivered oral language intervention produced significantly greater oral language gains than an untreated waiting control, maintained at delayed follow-up
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r3` · `q3`
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Both intervention groups showed significantly greater increases on language post-test and delayed follow-up factors than the waiting control group, with printed effect sizes of .21 (20-week) and .30 (30-week). [→ Fricke 2017](#fricke-2017)
+
+## Evidence
+
+### Fricke 2017
+
+Fricke, S., Burgoyne, K., Bowyer-Crane, C., Kyriacou, M., Zosimidou, A., Maxwell, L., Lervåg, A. O., Snowling, M. J., & Hulme, C. (2017). The efficacy of early language intervention in mainstream school settings: A Randomised Controlled Trial. Journal of Child Psychology & Psychiatry. https://doi.org/10.1111/jcpp.12737
+
+`q3 · i?` · `causal · r3`
+
+SEM analysis of the RCT (N=394 children, 34 schools) with latent language factors at pre-test, post-test and delayed follow-up. Both groups showed a "significantly greater increase in their scores on the language post$test and delayed follow$up factors" than waiting controls; the article prints effect sizes of .21 and .30 without a named statistic symbol, so no standardised magnitude is coded.
+
+> "both the 20$week and 30$week intervention groups show a significantly greater increase in their scores on the language post$test and delayed follow$up factors (controlling for pre$test scores) than the waiting control group (=.21 [95% CI .044$.366] and =.30 [95% CI .130$.468] respectively)"
+
+## Discussion
+
+
+## Learner Variables
+- [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Both programmes improved directly taught vocabulary relative to waiting control, with effects tending to be larger at post-test than at delayed follow-up](neli-taught-vocabulary-effects-larger-posttest.md) — related
+- [The 30-week programme starting in nursery did not produce significantly larger oral language gains than the 20-week programme starting in Reception](no-difference-30-vs-20-week-neli.md) — related

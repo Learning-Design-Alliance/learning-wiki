@@ -59,3 +59,4 @@ Gross D, Pietri ES, Anderson G, Moyano-Camihort K, Graham MJ. (2015). Increased 
 - [Female students outperformed males at Activity 1 but underperformed in semester 2 activities](gender-grade-pattern-flips-across-semesters.md) — related
 - [Flipped-teaching students outperformed controls in retained learning effectiveness on national model exams taken after the course ended](flipped-electronics-retained-effectiveness.md) — related
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related
+- [The flipped classroom improvement in respiratory pathophysiology was significant in male students but not in female students, and males outperformed females in 2018](fc-gender-difference-improvement.md) — reports the opposite

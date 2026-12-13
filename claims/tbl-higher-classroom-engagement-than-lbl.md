@@ -71,3 +71,6 @@ In the same trial, the intervention group showed no significant CES changes acro
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — related
 - [TBL is associated with higher practical skill scores than LBL in Chinese neurology education (SMD = 1.72)](tbl-higher-practical-skill-scores-neurology-china.md) — related
 - [Team-based learning is associated with significantly higher student engagement than traditional didactic lectures in nursing and midwifery higher education](tbl-higher-student-engagement-than-lectures.md) — possibly the same claim (merge candidate)
+- [TBL students spent significantly more time learning and used more diverse learning methods than lecture-based students](tbl-increases-learning-time-and-method-diversity.md) — related
+- [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — related
+- [Team-based learning produced significantly higher test scores than lecture-based learning on a test taken one week after class (ITT2)](tbl-itt2-retention-advantage-over-lbl.md) — related

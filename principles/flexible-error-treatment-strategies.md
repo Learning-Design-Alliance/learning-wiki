@@ -31,7 +31,7 @@ sources:
 # Employ flexible error treatment strategies matched to objectives, competence, affect, and correction effectiveness
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 49 claims (25 for, 23 mixed, 1 against) · 37 studies (18 causal, 8 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 7 of 37 report an effect size · 45 claims rest on one study
+> **Evidence** · 50 claims (26 for, 23 mixed, 1 against) · 38 studies (19 causal, 8 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 7 of 38 report an effect size · 46 claims rest on one study
 
 ## Conditional relationship
 
@@ -152,6 +152,7 @@ Claims bearing on the page that have not been read against the model above; each
 - [The authors interpret corrective feedback, rather than output production alone, as the factor most responsible for the experimental group's improved receptive vocabulary performance](../claims/feedback-more-responsible-than-output-interpretation.md) [+W] — attached 2026-11-03 from Mohammad Nowbakht (2015), which proposed "Give output production and corrective feedback, particularly clarification requests, a special role in vocabulary teaching programs".
 - [Post-test (delayed) task-based feedback raised perceived competence more than immediate feedback and more than performance-based feedback](../claims/post-test-feedback-raises-perceived-competence.md) [+W] — attached 2026-11-05 from Reiser et al. (2026), which proposed "Select feedback designs by aligning enrichment strategy and timing with the specific learning outcomes targeted, since no single feedback version optimally fosters all outcomes".
 - [Affective-motivational and combined prompts increase persistence after error feedback (Study 2)](../claims/affective-motivational-prompts-increase-persistence.md) [+M] — attached 2026-12-01 from Tulis et al. (2025), which proposed "Provide scaffolding and prompts for adaptive error responses immediately after error feedback"; tests this page's relationship.
+- [Positive error handling increased primary school pupils' perception of being in a trustful and supportive learning climate compared with neutral error handling](../claims/positive-error-handling-increases-trustful-climate-perception.md) [+W] — attached 2026-12-13 from Soncini A. et al. (2021), which proposed "Handle pupils' errors with constructive, encouraging strategies that support learning from errors to foster a trustful and supportive classroom climate".
 
 ## Objective and learner-valued goal
 

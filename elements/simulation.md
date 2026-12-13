@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 767 claims (538 for, 201 mixed, 28 against) · 499 studies (241 causal, 94 design, 83 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 73 of 499 report an effect size · 753 claims rest on one study
+> **Evidence** · 769 claims (539 for, 202 mixed, 28 against) · 501 studies (243 causal, 94 design, 83 review, 39 quant-synthesis, 21 associational, 18 qualitative, 3 theoretical), `q1`–`q4` · 73 of 501 report an effect size · 755 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -834,6 +834,8 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [GPT-simulated patient training produced significantly higher post-training structured clinical examination scores than traditional role-playing in fifth-year medical students](../claims/gpt-simulation-higher-post-training-osce-history-taking.md) [+M] — attached 2026-12-13 from Zhen Wang et al. (2025), which proposed "GPT-based simulated patient system for history-taking training built via prompt engineering on the ChatGPT GPTs platform"; tests this page's relationship.
 - [Fourth-year medical students who practiced medical interviews with AI-simulated patients scored significantly higher on the pre-CC OSCE total score evaluation than a control group practicing only with traditional methods](../claims/ai-simulated-patients-higher-precc-osce-total-score.md) [+M] — attached 2026-12-13 from Lesselroth Blake et al. (2024), which proposed "GPT-4 Turbo-powered AI-simulated patient platform on miibo and LINE for medical interview practice"; tests this page's relationship.
 - [Experimental-group students responded positively to the self-built Vibrio cholerae virtual simulation experiment in end-of-term questionnaires](../claims/vibrio-cholerae-virtual-simulation-positive-questionnaire.md) [~W] — attached 2026-12-13 from Meng L et al. (2024), which proposed "Self-built virtual simulation experiment “Detection of Vibrio cholerae”".
+- [VR-trained novices scored significantly higher than standard-guide trainees in all Global Assessment categories for a simulated tibial IMN procedure](../claims/vr-higher-global-assessment-scores-phase1.md) [+W] — attached 2026-12-13 from Blumstein Gideon et al. (2020), which proposed "Osso VR hands-on surgical training platform for tibial IMN"; tests this page's relationship.
+- [Participants who experienced both modalities rated live standardized patients (3.55) and virtual patients (3.50) equally effective, with no significant difference between the two](../claims/vp-sp-equal-rated-effectiveness-cme.md) [~M] — attached 2026-12-13 from Triola M et al. (2006), which proposed "Web-based virtual patient application for practicing psychosocial screening and diagnosis of disaster-related stress disorders".
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

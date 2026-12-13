@@ -47,3 +47,4 @@ Group comparison from the RIAS analysis of recorded simulations, reported with T
 ## Related Claims
 - [In recorded EOL simulations, healthcare providers' cognitive utterances predominate over affective expressions by an order of magnitude](eol-simulation-cognitive-utterances-dominate.md) — related
 - [In EOL simulations providers talked about twice as often as the actors, and silences longer than 5 seconds were rare](eol-simulation-talk-over-listening.md) — related
+- [Treatment outcomes did not differ between the male physician and female nurse-practitioner providers](no-provider-differences-ibs-gis-open-label.md) — related

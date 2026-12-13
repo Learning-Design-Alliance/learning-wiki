@@ -48,6 +48,7 @@ The protocol prescribes a set of implementation strategies to optimise adherence
 - [Head teachers should involve parents through meetings, report card attendance, and joint improvement plans](head-teacher-parental-involvement-practices.md)
 - [Design joint school–family work programs that make parents aware of their support for adolescent physical activity](joint-school-family-parental-support-programs.md)
 - [Community mobilization through sensitization campaigns, monthly meetings, and VDC/SMC involvement](score-community-mobilization-vdc-smc.md)
+- [Assisted delivery rollout with staged researcher support to improve intervention adherence](acti-break-assisted-delivery-rollout.md)
 
 ## Examples
 -

@@ -50,3 +50,4 @@ Exploratory within-pair comparison (Table 6) of the fifteen second participants 
 - [Pair training favored the intervention group on instrument movements and instrument pathway only during the fourth MIS RYGB, with no difference in performance time](pair-training-no-time-difference-instrument-metrics.md) — related
 - [Pair-trained students reported higher confidence in their performance but perceived the procedure as less challenging than solo-trained students](qcm-confidence-challenge-pair-training.md) — related
 - [The advantage of pair training on reaching proficiency was strongest at the fourth repetition and diminished by the fifth in ITT analysis](itt-pair-training-effect-fourth-repetition.md) — related
+- [Paired training is hypothesized to aid laparoscopic skill learning through knowledge exchange, active reflection during pauses, error analysis, and model learning](paired-training-hypothesized-advantages-laparoscopy.md) — related

@@ -52,6 +52,7 @@ The intervention's teacher training consisted of four workshops (two before the 
 - [Sustained teacher professional development with coaching and professional learning communities](sustained-pd-coaching-plc-teacher-training.md)
 - [Implement Reading Edge with two days of initial teacher training plus monthly in-class coaching and peer support structures](reading-edge-training-coaching-rollout.md)
 - [Implement strategy interventions through regular teachers with minimal professional development and structured materials](teacher-led-minimal-pd-intervention-strategy.md)
+- [Four-day teacher training course developing teachers' own abilities to design physically active math lessons](active-math-teacher-training-course.md)
 
 ## Examples
 -

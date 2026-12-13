@@ -74,3 +74,4 @@ Outcome results from the randomised control study of 73 university students, in 
 - [Students learned from the electronic text in the Technology Management study, but the aid conditions showed no overall effect on learning outcomes](tm-study-learning-gains-no-condition-effect.md) — related
 - [Experimental-group students scored significantly higher than controls on all three MSLQ subscales (cognitive, metacognitive, resource management)](srl-lms-raises-all-mslq-subscale-scores.md) — related
 - [Teachers' diaries reported student improvement in critical thinking and metacognitive skills, while contradictions in texts were often missed by students](teacher-diaries-engagement-and-missed-contradictions.md) — related
+- [Combining mental practice with modeling improved the key events checklist beyond either strategy alone, but added no further gains on the other two clinical performance measures](combined-strategy-key-events-gain-only.md) — related

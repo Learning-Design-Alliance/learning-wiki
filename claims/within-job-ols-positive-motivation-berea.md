@@ -46,3 +46,4 @@ OLS estimates of the hours-GPA coefficient on the subsample assigned to each fir
 - [Ols Positive Hours Grades Berea](ols-positive-hours-grades-berea.md)
 - [First-year students assigned to jobs with higher average work hours tend to fare worse academically](higher-hours-jobs-lower-grades-berea.md) — related
 - [Instrumental variables estimates indicate an additional work hour lowers first-semester grade point average by .162](iv-negative-hour-gpa-berea.md) — related
+- [OLS estimates associate one hour of PASS attendance with a 0.07 increase in standardized grades, with no evidence of selection on observables into participation](ols-pass-attendance-grade-association.md) — related

@@ -55,3 +55,4 @@ Path analysis (Amos 19) of questionnaire data from 608 students aged 11–15 in 
 - [Students' perceptions of a controlling teaching style are negatively associated with their global intrinsic motivation in high school physical education](controlling-teaching-negative-intrinsic-motivation-pe.md) — related
 - [The full structural model linking controlling teaching style through motivation, importance, intentions, and activity to life satisfaction achieved acceptable fit with all paths significant](sem-model-acceptable-fit-all-paths-significant.md) — related
 - [The review concludes school-context interventions have an important medium effect on the most autonomous forms of motivation, with changes mostly predicted by BPN support and satisfaction](medium-effect-autonomous-motivation.md) — related
+- [Autonomy-supportive and controlling teacher behaviours were orthogonal in observed PE communications](autonomy-support-orthogonal-to-controlling-behaviours.md) — related

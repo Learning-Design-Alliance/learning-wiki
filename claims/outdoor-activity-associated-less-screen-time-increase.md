@@ -48,3 +48,4 @@ Questionnaire-based behavioral outcome in the cluster randomized trial. The arti
 - [Adding 2 hours of after-school outdoor physical activity is noninferior to free after-school time in mathematics scores among grade 3-4 children over 1 academic year](after-school-physical-activity-noninferior-math-scores.md) — related
 - [Upright active desks reduce classroom sitting time and increase standing time in primary-school children](upright-desks-reduce-classroom-sitting-time.md) — related
 - [Outdoor after-school physical activity did not significantly reduce incident myopia over 1 academic year](outdoor-activity-no-significant-myopia-incidence-reduction.md) — related
+- [Intervention children increased their physical activity knowledge significantly more than control children over the 8-month study](abc-physical-activity-knowledge-gain.md) — related

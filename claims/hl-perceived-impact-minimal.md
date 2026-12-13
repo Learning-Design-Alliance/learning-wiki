@@ -55,3 +55,4 @@ Post-implementation caregiver focus groups (17 caregivers) explored perceived im
 - [Experiential learning approaches are a particularly strong strategy for improving primary school children's nutritional knowledge (Md = 1.35)](experiential-learning-nutritional-knowledge-md-1-35.md) — related
 - [Children were highly engaged in and enjoyed the HL activities, with participation increasing in 60% of observed sessions](hl-activities-engagement-enjoyment.md) — related
 - [Caregiver training programs that include an individual training component yield higher effect sizes than programs without one](individual-training-component-moderator.md) — related
+- [Intervention troop leaders promoted physical activity and healthful eating more frequently, and discouraged them less frequently, than control troop leaders](snap-leader-health-promotion-behaviors-increased.md) — related

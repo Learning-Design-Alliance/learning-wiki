@@ -47,6 +47,7 @@ REDI trainers (experienced master teachers) spent about three hours per week in 
 ## Related Strategies
 
 - [Support REDI implementation with brief inservice training plus weekly coaching from local consultants](redi-training-weekly-coaching-model.md)
+- [Assisted delivery rollout with staged researcher support to improve intervention adherence](acti-break-assisted-delivery-rollout.md)
 
 ## Examples
 -

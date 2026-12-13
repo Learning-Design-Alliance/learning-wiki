@@ -56,3 +56,4 @@ Model-fitting analysis of naturalistic recall data from an adaptive fact-learnin
 - [Amnesic patient H. M. showed essentially the same long-term decay rate as normal subjects, with the deficit localized to initial degree of learning](hm-amnesic-decay-rate-normal-acquisition-deficit.md) — related
 - [Within a timescale of minutes, two distinct fast-acting processes with different error sensitivity and retention drive motor adaptation](two-fast-adaptive-processes-short-term-motor-adaptation.md) — related
 - [Forgetting rate of a learning event depends on activation at practice time, capturing the spacing effect](decay-depends-on-activation-spacing-effect.md) — related
+- [Existing knowledge cannot answer how forgetfulness depends on time without repetitions, or what proportion increased certainty of reproduction bears to the number of repetitions.](forgetting-time-and-repetition-questions-unanswered.md) — related

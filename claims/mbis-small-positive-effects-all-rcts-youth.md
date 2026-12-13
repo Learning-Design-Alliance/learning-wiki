@@ -109,3 +109,5 @@ Random effects meta-analysis of 33 RCTs including 3,666 children and adolescents
 - [Participant age moderates effects, with youths showing smaller quasi-experimental effects than young adults and adults](age-moderates-video-game-effects.md) — related
 - [Meditation effects on youth depression were inconsistent: 1 of 3 studies showed significant reductions while 2 null studies had low baseline depression scores](sitting-meditation-youth-depression-mixed.md) — a narrower finding that bears on this claim
 - [Youth meditation effect sizes are slightly smaller than those reported in adult samples, with both typically yielding small-to-medium effects](youth-meditation-effects-smaller-than-adults.md) — related
+- [Classroom mindfulness meditation and a matched active control produced equally large reductions in sixth-graders' internalizing, externalizing, and attention problems](mindfulness-rct-ysr-improvements-both-groups.md) — a narrower finding that bears on this claim
+- [Mindfulness training did not increase self-reported mindfulness (CAMS-R) in meditators or controls](mindfulness-training-no-cams-r-change.md) — reports the opposite

@@ -51,3 +51,4 @@ Warmth trajectory class comparisons (Results, Table 2): the high-declining warmt
 - [Low warmth trajectories predict lower achievement gains for boys but not for girls](warmth-trajectories-boys-not-girls.md) — related
 - [Demographic covariates were significantly associated with latent class membership](covariates-associated-latent-class-membership.md) — related
 - [Teacher-student relationships decline across middle and secondary school, characterised by less closeness and more conflict and distance](tsr-decline-middle-secondary-schools.md) — related
+- [Head Start REDI increased the likelihood of following the high-stable student-teacher closeness trajectory through third grade (OR = 1.72)](redi-student-teacher-closeness-high-stable-trajectory.md) — related

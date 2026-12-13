@@ -57,3 +57,4 @@ Satisfaction questionnaire (pooled intervention and control data, N=44) reported
 - [Participants were highly satisfied with the Web-based simulation and rated its quality positively](web-simulation-high-satisfaction-ratings.md) — related
 - [GPs rated the supportive genetics website highly and most often consulted basic-genetics pages such as family tree drawing](website-satisfaction-family-tree-pages.md) — related
 - [In-person workshop participants reported statistically significantly higher satisfaction than web-based participants at posttest](in-person-dlw-workshop-higher-satisfaction.md) — related
+- [Students rated the ELPAS course as usable and were satisfied with all three modules](elpas-usability-satisfaction.md) — related

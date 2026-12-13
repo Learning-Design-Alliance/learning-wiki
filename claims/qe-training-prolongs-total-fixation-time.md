@@ -51,3 +51,4 @@ Total fixation time, the sum of fixation durations in the interest area, was ext
 - [Quiet eye training prolonged quiet eye movement time during pressured putting](qe-training-prolongs-quiet-eye-movement-time.md) — related
 - [Quiet eye training reduced self-assessed pressure when putting under pressure](qe-training-reduces-self-assessed-pressure.md) — related
 - [Quiet eye training reduced state anxiety when putting under pressure](qe-training-reduces-state-anxiety.md) — related
+- [Total viewing duration of the test display showed no significant group or condition effects](cl-no-total-viewing-duration-group-differences.md) — related

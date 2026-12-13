@@ -56,3 +56,4 @@ Baseline comparison of completers (n=116) and non-completers (n=26) in the inter
 - [Students who dropped out before endline had lower baseline math scores than completers, though age and gender did not differ](rori-study-attrition-baseline-difference.md) — related
 - [Dropout was unequally distributed across the four groups, with the essay-task groups losing the most participants](unequal-dropout-essay-task-groups.md) — related
 - [Students who dropped out reported higher baseline self‐efficacy and communication skills](dropout-higher-baseline-self-efficacy-communication-skills.md) — related
+- [Children with higher ADHD severity scores were more likely to drop out of the serious game trial](higher-adhd-severity-predicts-dropout-serious-game-trial.md) — related

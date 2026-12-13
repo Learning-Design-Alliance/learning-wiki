@@ -26,7 +26,7 @@ sources:
 # Physical Activity
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 53 claims (26 for, 24 mixed, 3 against) · 41 studies (16 causal, 11 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 7 of 41 report an effect size · 47 claims rest on one study
+> **Evidence** · 54 claims (27 for, 24 mixed, 3 against) · 42 studies (17 causal, 11 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 8 of 42 report an effect size · 48 claims rest on one study
 
 ## Conditional relationship
 
@@ -158,6 +158,7 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [Moderators of active-break effects on attention: exercise intensity and the person delivering the break are key, unresolved factors](../claims/active-break-moderators-intensity-deliverer.md) [~W] — attached 2026-12-02 from Infantes-Paniagua et al. (2021), which proposed "Train teachers to implement active breaks and to monitor exercise intensity with feasible in-class measures".
 - [In acute interventions, shorter exercise bouts are associated with greater improvements in attention and cognitive flexibility](../claims/acute-shorter-bouts-more-effective.md) [~W] — attached 2026-12-13 from Haverkamp et al. (2020), which proposed "Prefer chronic physical activity interventions over acute bouts when aiming to improve cognitive outcomes and academic performance in adolescents and young adults".
 - [Daily 10-min classroom exercise breaks increased children's moderate-to-vigorous physical activity during school hours by 2.9 min per day](../claims/exercise-breaks-increase-school-mvpa-2-9-min.md) [+W] — attached 2026-12-13 from van den Berg V et al. (2019), which proposed "Implement daily short classroom exercise breaks to promote children's physical activity during school time, without adverse effect on cognitive performance".
+- [Time-on-task was significantly higher after F&V lessons than after regular control lessons (ES = 0.41), with effects emerging at the midway and end observations](../claims/fv-lessons-increase-time-on-task.md) [+W] — attached 2026-12-13 from Marijke J Mullender-Wijnsma et al. (2015), which proposed "Use physically active academic lessons to increase academic engagement and physical activity without losing academic instruction time"; tests this page's relationship.
 
 ## Claims
 

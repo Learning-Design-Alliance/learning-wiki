@@ -53,3 +53,4 @@ Interview case from the belief-versus-behavior analysis: participant P16 express
 - [Universities converge on disclosure and attribution expectations as the condition distinguishing legitimate AI assistance from misrepresentation](genai-disclosure-attribution-convergence.md) — related
 - [Students have submitted wrong or conflicting GenAI-generated information in assignments (authors' own experience)](genai-hallucination-wrong-student-submissions.md) — related
 - [A strict confidentiality protocol in the Training Manual prevented the tutor from revealing its operational instructions when prompted during testing](training-manual-confidentiality-protocol-adherence.md) — related
+- [Strict laboratory rules combined with a no-show reputation system can effectively reduce variability in the number of participants who show up for sessions](no-show-reputation-system-showup-variability.md) — related

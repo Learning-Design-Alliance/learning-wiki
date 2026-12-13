@@ -63,3 +63,4 @@ Nine-month daily afterschool physical activity program study by Kamijo et al. in
 - [The A + PAAC trial will test cognitive function, cardiovascular fitness, daily physical activity, BMI and attention-to-task as potential mediators of any achievement effect](a-paac-mediator-measures.md) — related
 - [Physical fitness correlates positively with academic performance in secondary students](fitness-academic-positive-correlation.md) — related
 - [Structured soccer sessions improved attention, working memory, planning, and inhibition in children relative to sedentary controls](soccer-intervention-cognitive-gains-children.md) — related
+- [Nine months of after-school aerobic exercise increased VO2max percentile in preadolescent children relative to wait-list controls](cl-vo2max-group-time-interaction-fitkids.md) — related

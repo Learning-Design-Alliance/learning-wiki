@@ -51,3 +51,4 @@ Secondary ITT and per-protocol analysis of repetitions-to-proficiency in the ran
 - [Pair-trained students experienced fewer bleeding complications than solo-trained students in the fifth and sixth MIS RYGB repetitions](pair-training-fewer-bleeding-complications.md) — related
 - [Pair-trained students reported higher confidence in their performance but perceived the procedure as less challenging than solo-trained students](qcm-confidence-challenge-pair-training.md) — related
 - [Within pairs, the second-performing participant outperformed their partner and solo-trained participants on some BOSATS comparisons](second-participant-bosats-advantage.md) — related
+- [Paired training is hypothesized to aid laparoscopic skill learning through knowledge exchange, active reflection during pauses, error analysis, and model learning](paired-training-hypothesized-advantages-laparoscopy.md) — related

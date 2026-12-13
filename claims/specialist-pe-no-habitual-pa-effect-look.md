@@ -55,3 +55,4 @@ Linear mixed-effects analysis of seven-day pedometer data collected yearly from 
 - [Most reviewed interventions significantly increased physical activity, but BMI reductions did not reach significance and sedentary-lifestyle results were mixed](pa-increased-bmi-not-significant.md) — related
 - [Aerobically intense PE sessions produced significantly higher physical activity and MVPA and lower sedentary time than standard PE sessions in young children](intense-pe-higher-mvpa-than-standard-pe-young-children.md) — related
 - [PAAC children were more physically active across the day, on weekends, and in moderate-to-vigorous activity than control children](paac-increases-daily-physical-activity.md) — reports the opposite
+- [Intervention children increased their physical activity knowledge significantly more than control children over the 8-month study](abc-physical-activity-knowledge-gain.md) — related

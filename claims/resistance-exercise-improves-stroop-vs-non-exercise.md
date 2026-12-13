@@ -48,3 +48,4 @@ In the same randomized crossover study, cognition was measured with the Victoria
 - [Aerobic exercise did not significantly improve math test performance or Stroop performance compared to non-exercise in this sample](aerobic-exercise-not-significant-vs-non-exercise.md) — related
 - [Resistance exercise outperforms aerobic exercise on Stroop Test cognition but not on math performance](resistance-beats-aerobic-on-stroop-not-math.md) — related
 - [Acute resistance exercise improves middle school students' standardized math test performance compared to non-exercise](resistance-exercise-improves-math-scores-vs-non-exercise.md) — related
+- [Three months of yoga or physical exercise improved Stroop word, color and color-word scores in both groups, with altered interference scores in the physical exercise group](stroop-improvement-both-groups-interference-physical-exercise.md) — related

@@ -49,3 +49,4 @@ This is the stated hypothesis of a planned parallel-group randomised controlled 
 - [PBL produced no significant group effect or change over time in general self-efficacy (GSES)](pbl-no-self-efficacy-effect.md) — related
 - [Group patient education led by personnel skilled in the chosen educational model improved knowledge, empowerment or self-efficacy in diabetes and COPD reviews](group-education-skilled-leaders-improve-outcomes.md) — a broader claim this one bears on
 - [A prior study using PBL after CHD significantly improved hope for the future and illness knowledge compared to controls after one year](tingstrom-pbl-improved-hope-knowledge.md) — related
+- [Access to social support sections or the gaming experience, each with informational sections, increased empowerment over time relative to control](social-support-and-gaming-increased-empowerment.md) — related

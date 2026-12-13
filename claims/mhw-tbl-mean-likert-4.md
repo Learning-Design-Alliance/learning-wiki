@@ -70,3 +70,4 @@ Descriptive statistical analysis of the pilot's 5-point Likert questionnaire (1 
 - [User satisfaction and motivation metrics consistently exceeded 4.75/5 across all measured dimensions](satisfaction-motivation-above-4-75.md) — related
 - [Participants rated the educational board game extremely positively on satisfaction, enjoyment, usefulness and willingness to recommend it.](board-game-high-satisfaction-ratings.md) — related
 - [First-year students evaluated the DETerminator learning experience positively, with interest in learning mathematics averaging 3.64 and enjoyment of mathematics 3.26 on a 5-point scale](determinant-gbl-student-attitudes-questionnaire.md) — related
+- [Students evaluated the TBL teaching model positively in a post-class feedback survey](tbl-positive-student-feedback.md) — related

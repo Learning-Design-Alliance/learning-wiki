@@ -75,3 +75,4 @@ The review contrasts the Abecedarian Project, begun a decade after Perry, which 
 - [Preschool attendees outperform informal-care peers on academic achievement from kindergarten through early adolescence](preschool-academic-benefits-persist-through-adolescence.md) — related
 - [The rescaling artifact cannot by itself explain the majority of fadeout of early interventions or of teacher effects](rescaling-artifact-cannot-explain-majority-of-fadeout.md) — related
 - [Early math intervention effects fadeout substantially, with 45% to 79% of original impacts decaying in the first year after end of treatment](early-math-intervention-fadeout-45-79-percent.md) — a narrower finding that bears on this claim
+- [Abecedarian children receiving both preschool and school-age intervention surpassed preschool-only peers by one-third of a standard deviation at age 8, with the advantage fading by age 21](abecedarian-extended-intervention-dosage-effect.md) — related

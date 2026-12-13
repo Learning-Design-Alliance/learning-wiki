@@ -52,3 +52,4 @@ Intent-to-treat mixed effects regression in the randomized trial found no group 
 - [The serious-game intervention produced no statistically significant group differences on parent-rated observation measures of attention deficit and hyperactivity/impulsivity (EDAH)](serious-game-intervention-no-edah-observation-change.md) — related
 - [CWMT Active shows no significant benefit over CWMT Placebo on complex working memory (storage plus processing/manipulation) in children with ADHD](cwmt-no-benefit-complex-working-memory.md) — related
 - [Active training time remained significantly lower in CWMT Placebo than CWMT Active despite titration efforts, limiting full equivalence of treatment components](cwmt-placebo-training-time-inequivalence.md) — related
+- [No significant time, group or interaction effects were found for any of the five quality of life dimensions rated by parents or the child](no-quality-of-life-effects-either-training.md) — related

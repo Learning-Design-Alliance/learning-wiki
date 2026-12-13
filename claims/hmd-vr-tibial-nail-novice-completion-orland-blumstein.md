@@ -87,3 +87,5 @@ The review reports, citing Blumstein et al., a two-group RCT of medical students
 - [VR training shifts residents' self-rated ease of understanding and performance ratings upward, though the trend was not statistically significant](vr-improves-self-assessed-performance.md) — related
 - [Prior VR training significantly speeds femoral nailing synthetic-bone performance in both cohorts (about 7 minutes faster, P<.01; about 4 minutes faster, P=.05)](vr-pretraining-faster-femoral-nailing.md) — related
 - [Review-reported OST-HMD telementoring studies describe improved information exchange, fewer focus shifts, reduced placement error and improved trainee surgical confidence](telementoring-ost-hmd-reported-benefits.md) — related
+- [VR-trained novices scored significantly higher than standard-guide trainees in all Global Assessment categories for a simulated tibial IMN procedure](vr-higher-global-assessment-scores-phase1.md) — related
+- [VR-trained novices completed a significantly higher percentage of procedure-specific checklist steps correctly than standard-guide trainees](vr-more-checklist-steps-correct-phase1.md) — related

@@ -54,3 +54,4 @@ Mixed ANOVA for repeated measures in the same randomized trial of fifty 12-year-
 - [Coordinative exercise training improved static balance in adolescents, who performed significantly better than the CVE and control groups after the intervention](ce-improves-static-balance-adolescents.md) — related
 - [Control-group children following regular PE classes improved significantly only in aiming and catching and total percentile score, with no significant change in balance](regular-pe-classes-improved-aiming-catching-only.md) — related
 - [Gymnastics training improved children's balance significantly more than a frequency-matched irregular physical activity control, which showed no significant change](gymnastics-superior-irregular-activity-balance.md) — related
+- [Plate tapping time improved in the yoga group alone while flamingo balance (preferred leg) worsened in the physical exercise group](plate-tapping-yoga-balance-worsened-physical-exercise.md) — related

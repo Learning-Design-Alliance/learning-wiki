@@ -54,3 +54,4 @@ The article's synthesis across three longitudinal datasets (BSS, ECLS-K, GRD) co
 - [Seasonal patterns of gap growth did not consistently replicate across datasets, subjects, grade levels, or measures of advantage](seasonal-gap-growth-patterns-not-replicable.md) — related
 - [The ECLS-K longitudinal science scale spans only third through eighth grade because the science assessment is not comparable to the K-1 general knowledge assessment](ecls-k-science-scale-spans-grades-3-8.md) — related
 - [Years of education and income showed no effect on any of the three change patterns](no-education-income-effect-change-patterns.md) — related
+- [Apparent CWMT advantages on academic accuracy measures reflected a baseline difference that disappeared after entering Dyslexia as a covariate](dyslexia-confound-academic-advantage-cwmt.md) — related

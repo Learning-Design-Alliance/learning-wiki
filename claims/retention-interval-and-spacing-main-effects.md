@@ -57,3 +57,4 @@ Repeated-measures ANOVA of S2 data (repetitions × spacing × S2 trial × retent
 - [Spaced repetition via mobile platforms improves both immediate recall and delayed retention (review citing Lei and Reynolds, 2022)](spaced-repetition-mobile-immediate-delayed-retention.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related
 - [Forgetting rate of a learning event depends on activation at practice time, capturing the spacing effect](decay-depends-on-activation-spacing-effect.md) — related
+- [Existing knowledge cannot answer how forgetfulness depends on time without repetitions, or what proportion increased certainty of reproduction bears to the number of repetitions.](forgetting-time-and-repetition-questions-unanswered.md) — related

@@ -68,3 +68,4 @@ Meta-analysis of two studies measuring subjective workload with the NASA Task Lo
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
 - [TutorLoop significantly reduces workload relative to DRL Only, implicating LLM-based refinement in mitigating cognitive burden](tutorloop-reduces-workload-versus-drl-only.md) — a narrower finding that bears on this claim
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — a narrower finding that bears on this claim
+- [Real-time feedback increased subjective workload in both resuscitation tasks](subjective-workload-increased-with-feedback.md) — reports the opposite

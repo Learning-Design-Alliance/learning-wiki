@@ -46,3 +46,4 @@ Pearson correlation analysis of the post-intervention scores of the completing p
 - [In one single-group pre-post study with no comparison group, left-behind children's self-rated academic self-efficacy, self-esteem, and general self-efficacy scores rose significantly from pre-test to post-test after the Latino Dance intervention](cl-latino-dance-increases-lbc-self-efficacy.md) — related
 - [Self-esteem acted as a partial mediator between student academic self-efficacy and general self-efficacy among left-behind children](cl-self-esteem-partial-mediator-ase-gse.md) — related
 - [Latino Dance intervention significantly increased all three sub-dimensions (talent, context, effort) of students' academic self-efficacy](cl-latino-dance-increases-ase-subdimensions.md) — related
+- [The yoga group showed significant increases in total, general and parental self-esteem over three months](yoga-improved-total-general-parental-self-esteem.md) — related

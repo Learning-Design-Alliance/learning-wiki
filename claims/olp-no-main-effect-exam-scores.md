@@ -50,3 +50,5 @@ Randomized controlled trial comparing exam scores (percentage of correct answers
 - [Within the OLP group, general belief in medication benefit correlates positively with exam score and negatively with exam-related tension increases](olp-group-bmq-correlations-exam-tension.md) — related
 - [Open-label placebos reduce test anxiety in university students more than a no-treatment control group over two weeks before an exam](olp-reduce-test-anxiety-rct.md) — related
 - [Open-label placebo attenuates the exam-related increase in perceived stress in healthy students](olp-reduces-exam-related-perceived-stress.md) — related
+- [Open-label placebo reduces back-related disability more than treatment as usual alone over 3 weeks](olp-reduces-back-related-disability.md) — related
+- [Patients understood they were taking placebo and most no-treatment patients were not disappointed with their assignment](patients-understood-open-label-placebo-checkout.md) — related

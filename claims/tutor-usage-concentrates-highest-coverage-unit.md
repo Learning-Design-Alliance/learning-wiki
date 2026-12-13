@@ -48,3 +48,4 @@ Descriptive analysis of transaction distribution across the four College Algebra
 - [Voluntary tutor usage is positively correlated with Unit 1 assessment grades among adult learners (Transactions coefficient 0.26, p < 0.001)](tutor-transactions-positive-grade-correlation.md) — related
 - [Adult learners use voluntary tutors predominantly on Thursdays and during evening and late-night hours](adult-tutor-temporal-usage-thursday-evening.md) — related
 - [Instructor co-designed tagging transforms raw LMS log data into structured event data reflecting course design and temporal context](clickstream-tagging-transforms-logs-into-contextualized-events.md) — related
+- [Delivered tutoring time differed by condition, with combined > the other three conditions](fuchs-2008-combined-tutoring-more-intervention-time.md) — related

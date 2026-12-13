@@ -52,3 +52,4 @@ Descriptive heart rate monitoring of 130 children across PE lessons using Polar 
 - [Fitness infusion is the most effective strategy for increasing MVPA during physical education lessons, and prior PE interventions raised MVPA by 24% on average](fitness-infusion-most-effective-mvpa-strategy.md) — related
 - [A pilot with fifteen adolescents wearing heart rate monitors indicated that the intervention's warm-up and infusions produced heart rates in the vigorous zone](vpa-warm-up-infusions-pilot-heart-rate-vigorous-zone.md) — related
 - [Enriched and traditional PE lessons did not differ in exercise intensity, supporting that effects reflect PE quality rather than quantity](pe-intensity-did-not-differ-between-conditions.md) — related
+- [F&V lessons generated MVPA during on average 60% of lesson time, with high intensity exercise during only about 1%](fv-lessons-60-percent-mvpa.md) — related

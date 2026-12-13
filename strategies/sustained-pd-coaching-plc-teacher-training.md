@@ -97,6 +97,7 @@ The intervention's delivery strategy is multi-year, job-embedded teacher trainin
 - [Two-phase leader training with weekly tips and motivational-interviewing support calls for afterschool physical literacy delivery](two-phase-leader-training-weekly-support-strategy.md)
 - [Deliver teacher emotional education online in weekly four-hour sessions combining guided work, self-guided work and an emotional diary](online-segmented-emotional-education-sessions.md)
 - [Peer coach model for building educator capacity to deliver a center-based physical activity program](ael-peer-coach-model.md)
+- [Four-day teacher training course developing teachers' own abilities to design physically active math lessons](active-math-teacher-training-course.md)
 
 ## Examples
 -

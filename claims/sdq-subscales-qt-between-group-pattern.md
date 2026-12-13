@@ -72,3 +72,6 @@ Table 2 between-group results: prosocial behavior F = .24, partial eta-squared .
 - [B2S was associated with significant improvements in emotional, behavioral symptoms and in youth and parent self-efficacy, with mixed results across SDQ subscales](b2s-symptom-and-self-efficacy-improvements.md) — related
 - [The Roundies program reduced teacher-rated SDQ total difficulties in children compared to a control group](roundies-sdq-total-difficulties-reduction.md) — related
 - [Repeated-measures analysis yielded p < 0.001 group differences in autonomy, PMI, teacher and school climate, prosocial behaviours, and general climate, with eta-squared effects up to 0.073](tpsr-between-group-prepost-differences.md) — related
+- [No significant group-by-time interactions on the SDQ emotional symptoms, conduct problems, or peer problems subscales](calm-space-null-behavior-subscale-interactions.md) — related
+- [Teacher-rated prosocial behavior improved for CalmSpace children relative to waitlist controls](calm-space-prosocial-behavior-improvement.md) — related
+- [Teacher-rated SDQ total difficulties improved more for CalmSpace children than for waitlist controls](calm-space-sdq-total-difficulties-improvement.md) — related

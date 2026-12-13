@@ -48,3 +48,4 @@ Model 1 multilevel logistic regression of PPV among 595 older adults completing 
 - [Prior experience providing dementia care is associated with higher PPV, and GPs with experience score higher on dementia-care skills](dementia-care-experience-ppv-skills.md) — related
 - [Physicians and nurses had significantly higher odds of high knowledge-based BLS competency than technicians and other clinical staff.](physicians-nurses-higher-bls-competency-than-technicians.md) — related
 - [More positive attitudes towards dementia care are associated with a lower positive screening rate and a higher positive predictive value](positive-attitudes-screening-rate-ppv.md) — related
+- [Treatment outcomes did not differ between the male physician and female nurse-practitioner providers](no-provider-differences-ibs-gis-open-label.md) — related

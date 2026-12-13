@@ -53,3 +53,4 @@ In the same randomized trial analyzed by mixed effects regression, none of the t
 - [CWMT Active shows no benefit over a well-controlled CWMT Placebo on parent- or teacher-rated ADHD symptoms](cwmt-no-benefit-adhd-symptoms.md) — related
 - [CWMT Active shows no significant benefit over CWMT Placebo on complex working memory (storage plus processing/manipulation) in children with ADHD](cwmt-no-benefit-complex-working-memory.md) — related
 - [Active training time remained significantly lower in CWMT Placebo than CWMT Active despite titration efforts, limiting full equivalence of treatment components](cwmt-placebo-training-time-inequivalence.md) — related
+- [Children with ADHD perform differently from typically developing children on a Virtual Classroom continuous performance task, including significantly greater distractor-induced body movement](virtual-classroom-cpt-adhd-performance-differences.md) — related

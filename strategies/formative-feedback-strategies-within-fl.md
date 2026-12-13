@@ -38,7 +38,8 @@ As a forward-looking recommendation, the authors propose enriching flipped learn
 - Actionable, consistent feedback supporting soft-skill development within active learning frameworks
 
 ## Related Strategies
-- 
+
+- [Incorporate educational design elements such as advance organizers, behavioral objectives, interactivity, and feedback into internet CME activities](internet-cme-design-elements-optimization-strategy.md)
 
 ## Examples
 -

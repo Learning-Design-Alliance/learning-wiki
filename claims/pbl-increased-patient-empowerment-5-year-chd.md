@@ -51,3 +51,4 @@ Stratified mixed-model analysis of the randomised COR-PRIM trial (n=72 PBL, n=71
 - [COR-PRIM is designed to test whether one year of PBL patient education improves beliefs, self-efficacy and empowerment to change self-care more than home-sent patient information](cor-prim-hypothesis-pbl-vs-home-sent-info.md) — related
 - [A pilot study found it feasible to organise the PBL patient education study in primary health care, with 53% of eligible patients joining](cor-prim-pilot-feasible-in-phc.md) — related
 - [A prior study using PBL after CHD significantly improved hope for the future and illness knowledge compared to controls after one year](tingstrom-pbl-improved-hope-knowledge.md) — related
+- [Access to social support sections or the gaming experience, each with informational sections, increased empowerment over time relative to control](social-support-and-gaming-increased-empowerment.md) — related

@@ -48,3 +48,4 @@ Meta-analysis of the small subset of studies reporting POT data (Table 1: k = 4-
 - [Effect sizes in previous ADHD CPT reviews were significantly attenuated because of uncorrected measurement artifacts](artifact-attenuation-prior-reviews.md) — related
 - [CPT task parameters moderate ADHD effect sizes and modeling parameters: target frequency, ISI, task length, and trial number are associated with δ, d', and v](cpt-task-parameter-moderators.md) — related
 - [Corrected population effect sizes for children with ADHD's overall CPT performance are large, ranging from δ = 0.61 (RT) to δ = 1.34 (omissions)](large-corrected-cpt-effect-sizes-adhd.md) — related
+- [Children with ADHD perform differently from typically developing children on a Virtual Classroom continuous performance task, including significantly greater distractor-induced body movement](virtual-classroom-cpt-adhd-performance-differences.md) — related

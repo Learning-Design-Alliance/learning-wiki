@@ -53,3 +53,4 @@ Open-label randomized controlled trial of 134 primary care physicians randomized
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Both booklet/CME-seminar and smartphone-application groups significantly increased pediatric oral health knowledge scores from baseline (p < 0.001).](smartphone-cme-knowledge-gains-within-groups.md) — related
 - [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related
+- [Effect sizes for internet CME were significantly higher for primary care participants than for specialists](primary-care-internet-cme-higher-effect-size.md) — related

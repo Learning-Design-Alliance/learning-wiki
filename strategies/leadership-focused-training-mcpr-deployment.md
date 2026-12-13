@@ -44,7 +44,8 @@ The authors recommend that training approaches address how teams lead the integr
 - [Higher TEAM global ratings are associated with shorter mechanical CPR deployment duration](../claims/team-rating-shorter-mcpr-deployment-duration.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Address the process of team-building in future CPR guidelines and training](hunziker-cpr-training-address-team-building.md)
 
 ## Examples
 -

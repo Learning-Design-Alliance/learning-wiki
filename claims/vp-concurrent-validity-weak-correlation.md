@@ -62,3 +62,4 @@ Concurrent validity study: the same 42 students completed two three-station OSCE
 - [Performance scores on IV injection models correlate only weakly with performance on real patients](low-correlation-model-real-patient-assessment.md) — related
 - [MPI total scores show moderate correlations with first-year OSCE performance (r = 0.24 physical examination, r = 0.33 communication, r = 0.30 total), supporting the extrapolation inference](mpi-predictive-validity-first-year-osce.md) — related
 - [Standardized patient assessments should not be used in isolation to assess clinical competence](sp-assessments-not-in-isolation.md) — related
+- [Virtual Library Task scores correlate highly with real-world library task performance and differentiate TBI patients from controls where the WCST does not](vlt-real-world-correlation-and-tbi-differentiation.md) — related

@@ -51,6 +51,7 @@ Because online, out-of-class assessments suffer lower completion, the authors re
 - [When administering pre/post assessments online, use in-class reminders, email reminders, and credit for participation to reach paper-equivalent participation rates](recommended-practices-raise-online-assessment-participation.md)
 - [Security and motivation measures for online unproctored RBA administration](online-unproctored-rba-security-measures.md)
 - [Allocate in-class time for survey completion to raise participation rates](in-class-time-for-survey-completion.md)
+- [Open a skills course with a standardized online learning introduction and announce the ensuing knowledge test to raise motivation](announced-mc-test-online-introduction-strategy.md)
 
 ## Examples
 -

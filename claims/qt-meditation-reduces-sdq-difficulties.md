@@ -60,3 +60,6 @@ Semi-randomized controlled trial with cross-over design: 54 QT students vs 39 wa
 - [Preschool PATHS was associated with an unexpected increase in teacher-rated hyperactivity/impulsivity relative to control](paths-preschool-hyperactivity-increase.md) — related
 - [The Roundies program reduced teacher-rated SDQ total difficulties in children compared to a control group](roundies-sdq-total-difficulties-reduction.md) — related
 - [Sitting meditation significantly improved social/behavioral problems in 7 of 9 reviewed youth studies, including absenteeism, rule infractions, externalizing and attentional problems](sitting-meditation-youth-social-behavioral-improvements.md) — a broader claim this one bears on
+- [No significant group-by-time interactions on the SDQ emotional symptoms, conduct problems, or peer problems subscales](calm-space-null-behavior-subscale-interactions.md) — related
+- [Teacher-rated SDQ total difficulties improved more for CalmSpace children than for waitlist controls](calm-space-sdq-total-difficulties-improvement.md) — related
+- [Meditators showed greater affect improvements than controls (d = 0.41) that fell just short of statistical significance](mindfulness-affect-gains-nonsignificant-d-041.md) — related

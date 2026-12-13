@@ -48,3 +48,9 @@ Randomized trial of the MQI Coaching model with 142 mathematics teachers (grades
 - [Mathematical sense-making received High ratings most frequently among the MQI dimensions, while linking representations and multiple solutions/procedures were most often rated Not Present](dimension-rating-distributions-vary.md) — related
 - [VBC advantage over controls is largest against no-specific-feedback controls and non-significant against controls receiving supplementary training material](vbc-advantage-varies-by-control-feedback-type.md) — related
 - [Multisource feedback with tailored coaching increased nurse ratings of paediatrics residents’ communication skills, timeliness, and responsibility while ratings decreased for the control group](multisource-feedback-rct-nurse-ratings-remediation.md) — related
+- [MQI Coaching improved student-rated Ambitious Instruction in the implementation year, with no significant follow-up-year effect](mqi-coaching-ambitious-instruction-year1.md) — related
+- [Teachers and coaches implemented the MQI Coaching routines with high fidelity and dosage](mqi-coaching-implementation-fidelity.md) — related
+- [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year](mqi-coaching-increased-math-teaching-retention.md) — related
+- [MQI Coaching increased the probability that lesson segments scored Mid or High on MQI items](mqi-coaching-mid-or-high-segment-probability.md) — related
+- [MQI Coaching produced large follow-up-year effects on observed instruction across three MQI dimensions](mqi-coaching-mqi-dimension-effects-followup.md) — possibly the same claim (merge candidate)
+- [MQI Coaching increased teachers' use of MQI-related language in analyzing stock clips but did not change critiques or planned changes for their own lessons](mqi-coaching-mqi-language-calibration.md) — related

@@ -56,6 +56,7 @@ The article recommends sequencing clinical skills practice so students first wor
 - [Staged sequence for student participation in professional observing: bibliography study, remote attendance at a training observing run, then conducting observations themselves under supervision](staged-professional-observing-sequence-strategy.md)
 - [Sequence animations across graded source/observer motion situations](graded-motion-situations-animation-sequence.md)
 - [Use role-playing and simulation practice as teaching strategies for musculoskeletal disorders in physiotherapy training](combine-lbp-reasoning-training-with-simulation-scenarios.md)
+- [Use virtual patients as the first rung in escalating simulations from computer-based to live SP to actual clinical encounters](escalating-simulations-vp-to-sp-to-clinical.md)
 
 ## Examples
 -

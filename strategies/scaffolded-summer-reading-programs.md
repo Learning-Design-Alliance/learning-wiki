@@ -20,7 +20,7 @@ sources:
 > **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
-Based on its review of experimentally evaluated voluntary summer reading programs (e.g., Kim, 2006; Kim & White, 2008), the article identifies the program features found effective: "programs that provide books matched to students’ reading levels, encourage children to practice reading orally, and are scaffolded". Parent scaffolding means adults assist beginning readers only when necessary, providing "just enough" help. The article contrasts these with programs that merely hand out books.
+Based on its review of experimentally evaluated voluntary summer reading programs (e.g., Kim, 2006; [Kim & White, 2008](https://doi.org/10.1080/10888430701746849)), the article identifies the program features found effective: "programs that provide books matched to students’ reading levels, encourage children to practice reading orally, and are scaffolded". Parent scaffolding means adults assist beginning readers only when necessary, providing "just enough" help. The article contrasts these with programs that merely hand out books.
 
 ## Design Implications
 

@@ -66,3 +66,5 @@ The article states benefits were sustained only for children entering higher-qua
 ## Related Claims
 - [The socioemotionally oriented CSRP intervention significantly improved low-income preschoolers' vocabulary, letter-naming, and math skills without any academic instruction](csrp-improved-preacademic-skills.md) — related
 - [Academic and nonacademic skills developed in preschool and early elementary years are foundational to important longer-term outcomes](early-years-skills-foundational-longer-term-outcomes.md) — a broader claim this one bears on
+- [The effects of the CSRP intervention on kindergarten outcomes were moderated by the academic performance of the schools children attended after Head Start](csrp-effects-moderated-by-subsequent-school-performance.md) — related
+- [The CSRP intervention showed no statistically significant effects on kindergarten academic or behavioral outcomes for children who attended low-performing schools](csrp-no-effects-low-performing-schools.md) — related

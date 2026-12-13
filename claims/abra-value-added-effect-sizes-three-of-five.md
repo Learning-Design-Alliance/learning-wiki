@@ -49,3 +49,4 @@ Value-added effect-size analysis of the cluster RCT (intervention d minus contro
 - [ABRA shows no significant inferential effects on phonological blending, word reading, or listening comprehension despite medium effect sizes on the first two](abra-null-inferential-effects-three-measures.md) — reports the opposite
 - [Four of six standards-meeting studies showed statistically significant positive effects and two showed substantively important positive effects on phonological processing](phonological-awareness-training-six-studies-significance-pattern.md) — a broader claim this one bears on
 - [In a Los Angeles RCT, Earobics® plus Open Court improved phonological awareness but not letter knowledge, phonics, or fluency](earobics-cognitive-concepts-2003-phonological-awareness-gains.md) — related
+- [Neither programme produced statistically significant gains in early literacy (letter-sound knowledge and word reading)](neli-no-early-literacy-gains.md) — related

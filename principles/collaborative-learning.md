@@ -47,7 +47,7 @@ sources:
 # Collaborative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 119 claims (54 for, 59 mixed, 6 against) · 114 studies (37 causal, 16 review, 16 theoretical, 14 associational, 13 quant-synthesis, 12 qualitative, 6 design), `q1`–`q4` · 20 of 114 report an effect size · 113 claims rest on one study
+> **Evidence** · 120 claims (55 for, 59 mixed, 6 against) · 115 studies (38 causal, 16 review, 16 theoretical, 14 associational, 13 quant-synthesis, 12 qualitative, 6 design), `q1`–`q4` · 21 of 115 report an effect size · 114 claims rest on one study
 
 ## Conditional relationship
 
@@ -186,6 +186,7 @@ Claims this page cites that do not change the model above. Each was read against
 - [Graduate students' CSEM performance rose from individual to group administration after unguided peer interaction, in one uncontrolled pre-post study](../claims/unguided-peer-interaction-improves-graduate-csem-scores.md) [+W] — attached 2026-11-21 from Ghimire et al. (2024), which proposed "Incorporate unguided peer group interaction inside and outside the classroom so students at all levels learn from each other"; tests this page's relationship.
 - [In one single-group pre-post study, Q14 (electrical shielding) group scores were 40% versus 26% individually, while on Q30 (Faraday's law) option E rose from 5% to 10% after peer interaction](../claims/peer-groups-converge-incorrect-beyond-zpf.md) [~W] — attached 2026-11-21 from Ghimire et al. (2024), which proposed "Incorporate unguided peer group interaction inside and outside the classroom so students at all levels learn from each other"; tests this page's relationship.
 - [Collaboration skills can be applied and cultivated among students through project-based learning](../claims/pbl-cultivates-collaboration.md) [+W] — attached 2026-12-10 from Dayang Suryati Ibrahim (2022), which proposed "Cultivate collaboration through project-based learning that combines structured discussion from explicit planning with student-centered activities".
+- [Dyad practice yields higher patient-encounter performance test scores than single practice 2 weeks after training](../claims/dyad-training-higher-patient-encounter-performance.md) [+M] — attached 2026-12-13 from Tolsgaard MG et al. (2013), which proposed "Use dyad practice to halve hands-on time without harming subsequent performance"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

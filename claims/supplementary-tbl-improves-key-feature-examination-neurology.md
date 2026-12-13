@@ -53,3 +53,4 @@ Static-group comparison in one neurology course: 11 voluntary TBL participants v
 - [Script concordance test performance rose significantly from pre-test to post-test in fourth-year medical students in one uncontrolled pre-post study of a team-based learning course on clinical symptoms](sct-performance-improves-after-tbl-clinical-reasoning.md) — related
 - [Active learning and team-based learning interventions have not consistently improved shelf exam scores](active-learning-no-consistent-shelf-improvement.md) — related
 - [TBL produces greater immediate knowledge gains than passive learning in undergraduate clinical neurology](tbl-greater-immediate-knowledge-gains-than-passive-learning-neurology.md) — related
+- [TBL and lecture-based learning showed no significant difference in immediate post-class test scores (ITT1)](tbl-itt1-no-immediate-advantage.md) — related

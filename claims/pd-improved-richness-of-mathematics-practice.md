@@ -120,3 +120,4 @@ Fall 2013 MQI video analysis from the same RCT, measured after Intel Math but be
 - [The 93-hour PD was implemented with high fidelity, and treatment teachers received 95 more hours of math-related PD than controls](pd-implemented-with-high-fidelity-95-hour-contrast.md) — related
 - [Mathematics and science PD interventions causally improve in-service teachers' knowledge and classroom instruction, with a pooled average impact estimate of +0.52 SD across randomized studies](pd-teacher-outcomes-pooled-052-sd.md) — a broader claim this one bears on
 - [Teaching practice dimensions show at most one marginal relationship with students' math test scores](teaching-practices-unrelated-to-math-test-scores.md) — related
+- [MQI Coaching increased the probability that lesson segments scored Mid or High on MQI items](mqi-coaching-mid-or-high-segment-probability.md) — related

@@ -48,3 +48,4 @@ Exploratory subscale follow-ups to the significant School Problems effect in the
 - [CBC improves teacher-reported school problems among rural K-3 students with disruptive behaviors more than business as usual](cbc-improves-teacher-reported-school-problems-rural.md) — a broader claim this one bears on
 - [The teacher-parent relationship improves under CBC and partially mediates CBC effects on several student outcomes](teacher-parent-relationship-partially-mediate-cbc-effects.md) — related
 - [CBC significantly improves directly observed classroom behaviors, including on-task, off-task, appropriate social behaviors, and motor movements, in rural classrooms](cbc-improves-observed-classroom-behaviors-rural.md) — related
+- [Parent and teacher ratings of attention problems improved over time in both groups, with no significant group or interaction effects](behavior-problem-ratings-time-effects-no-group-effect.md) — reports the opposite

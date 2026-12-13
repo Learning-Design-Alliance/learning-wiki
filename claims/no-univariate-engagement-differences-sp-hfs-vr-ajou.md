@@ -108,3 +108,4 @@ Univariate ANOVA on the flow sub-scale (four Exit Survey items measuring immersi
 - [Simulation method showed a significant multivariate effect on clinical performance confidence and its sub-factors](manova-multivariate-confidence-effect-sp-hfs-vr-ajou.md) — related
 - [One-way MANOVA found no significant difference between the two game-version groups on engagement or performance, with univariate effects stronger on engagement than performance.](manova-no-group-difference-engagement-performance.md) — related
 - [Sexual counseling skill scores did not differ significantly between the virtual patient, virtual peer, and face-to-face peer simulation groups](no-group-difference-in-sexual-counseling-skill-scores.md) — related
+- [No significant difference between AR-based and web-based groups in perceived balance between ability level and challenge](no-difference-challenge-skill-balance-ar-web.md) — related

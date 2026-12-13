@@ -13,7 +13,7 @@ generated:
 # Team-Based Learning (TBL)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 18 claims (16 for, 1 mixed, 1 against) · 9 studies (6 causal, 2 review, 1 quant-synthesis), `q2`–`q3` · 2 of 9 report an effect size · 18 claims rest on one study
+> **Evidence** · 19 claims (17 for, 1 mixed, 1 against) · 10 studies (7 causal, 2 review, 1 quant-synthesis), `q2`–`q3` · 2 of 10 report an effect size · 19 claims rest on one study
 
 ## Description
 A structured collaborative-learning framework supported by the Team-Based Learning Collaborative that organizes preparation, readiness assurance, feedback, team application activities, and peer evaluation.
@@ -29,6 +29,7 @@ A structured collaborative-learning framework supported by the Team-Based Learni
 - **Team-Based Learning as an active teaching methodology implemented in nursing education**: Team-Based Learning (TBL) is described in the review as "an active teaching methodology, recently implemented also in the field of nursing education". The review treats TBL as the intervention under appraisal, examining its effectiveness for learning outcomes, generic competencies, and student reactions and attitudes in undergraduate nursing programmes through experimental and quasi-experimental primary studies. (Alberti et al. (2021))
 - **Team-based learning instructional sequence: pre-class preparation, readiness assurance tests, feedback and problem-solving within the 4S framework**: The review describes team-based learning as an active-learning pedagogy originating in 1970 with Larry Michaelson, in which students work in teams of fewer than ten on a "significant problem, the same problem, where they had to make a specific choice and make a simultaneous report" under his 4S framework. Its operational sequence is that "TBL comprises pre-class preparation, individual readiness assurance test (IRAT), team readiness assurance test (TRAT), followed by feedback and problem-solving activities". Teachers act as facilitators while participants work in groups to solve problems through peer engagement, in contrast to tutor-centered didactic lecture. (Joshi Tilak et al. (2022))
 - **Three-stage TBL program on high-risk pregnancy for women's health nursing**: A 3-week team-based learning program applied three times (100 minutes weekly) in a women's health nursing class on placenta previa/abruption, gestational diabetes, and preterm labor/premature rupture of membranes. It followed "stage I (preparation)", "stage II (readiness assurance)", and "stage III (application)": individual prior self-learning from PowerPoint materials, individual and group readiness assessment with case-based questions in "six groups of four to five participants", and intergroup discussion with a closing mini-lecture. Eighteen validated problems (average CVI .94) supported the cases. (Lee Sunhee (2021))
+- **Team-based learning sequence for teaching symptomatology in a diagnostics course**: A team-based learning intervention for teaching the symptomatology of dyspnea and palpitation in a diagnostics course for third-year medical undergraduates. Students were "divided into eight subgroups, with six or seven students per subgroup"; after a one-week preview, subgroups took open-book IRAT-baseline and GRAT tests, heard a feedback lecture, jointly analyzed a clinical case, and completed an online peer review weighted into the TBL score. (Zeng Rui et al. (2017))
 
 ### Claims
 - [Faculty at one osteopathic medical school reported wide variation in how often they implemented the standard steps and components of the TBL process, with peer evaluation and appeals least frequently implemented](../claims/faculty-variation-tbl-implementation.md) [+M]
@@ -49,6 +50,7 @@ A structured collaborative-learning framework supported by the Team-Based Learni
 - [TBL improves nursing students' self-directed learning ability in high-risk pregnancy nursing compared with lectures](../claims/tbl-improves-self-directed-learning-nursing.md) [+M]
 - [TBL improves nursing knowledge of high-risk pregnancy, especially analysis-focused and problem-solving items rather than short-answer items](../claims/tbl-improves-nursing-knowledge-analysis-items.md) [+M]
 - [Three sessions of TBL did not significantly improve nursing students' communication ability relative to lectures](../claims/tbl-no-communication-effect-three-sessions.md) [-M]
+- [Within the TBL group, both terminal test scores were significantly higher than the individual baseline readiness test score](../claims/tbl-terminal-tests-exceed-irat-baseline.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -63,3 +65,4 @@ A structured collaborative-learning framework supported by the Team-Based Learni
 - Alberti, Sara; Motta, Paolo; Ferri, Paola; Bonetti, Loris. (2021). The effectiveness of team-based learning in nursing education: A systematic review. https://hdl.handle.net/11379/592326
 - Joshi Tilak, Budhathoki Pravash, Adhikari Anurag, Poudel Ayusha, Raut Sumit, Shrestha Dhan B. (2022). Team-Based Learning Among Health Care Professionals: A Systematic Review. Cureus. https://doi.org/10.7759/cureus.21252
 - Lee Sunhee, Park Hyun Jung. (2021). The effects of team-based learning on nursing students’ learning performance with a focus on high-risk pregnancy in Korea: a quasi-experimental study. Korean Journal of Women Health Nursing. https://doi.org/10.4069/kjwhn.2021.11.16
+- Zeng Rui, Xiang Lian-rui, Zeng Jing, Zuo Chuan. (2017). Applying team-based learning of diagnostics for undergraduate students: assessing teaching effectiveness by a randomized controlled trial study. Advances in Medical Education and Practice. https://doi.org/10.2147/AMEP.S127626

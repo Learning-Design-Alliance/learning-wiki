@@ -48,3 +48,4 @@ Baseline comparison in the controlled quasi-experimental study before the interv
 ## Related Claims
 - [E-learning on patient safety increased medical students' perceived preparedness for safe patient practice, sustained at one year](elpas-preparedness-increase-sustained.md) — related
 - [E-learning on patient safety showed no effect on medical students' error disclosure confidence](elpas-no-effect-error-disclosure.md) — related
+- [Attitudes towards patient safety improved on several GAPSQ dimensions after the e-learning course](elpas-attitude-dimension-gains.md) — related

@@ -47,6 +47,7 @@ In Youth COMPASS, each participant had a personally assigned coach — an accept
 ## Related Strategies
 
 - [Deliver ACT as four weekly 30-45 minute group sessions with experiential exercises, homework and weekly phone feedback](act-four-session-group-training-ice-hockey.md)
+- [Support at-home delivery of visual speed of processing training with automated weekly engagement reminders or a web-based platform](strategy-at-home-vsp-adherence-supports.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ The author retested subjects F and C from experiment III one month after learnin
 - [Learning-technique effects do not shrink across test delays from the same day to six months](learning-technique-effects-stable-over-test-delays-up-to-six-months.md) — related
 - [Television instruction was remembered at least as well as regular instruction after one month](tv-instruction-retention-comparable-army-basic.md) — related
 - [In Pyle's experiments women made better records than men](women-better-records-pyle-memory-experiments.md)
+- [Retention and reproduction differ across individuals and across phases of the same individual's existence.](retention-varies-individuals-and-life-phases.md) — related

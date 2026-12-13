@@ -69,3 +69,6 @@ Poisson GLMM analysis of highest play level achieved in the randomized trial. Th
 - [JASPER shows no treatment effects on initiating joint attention or symbolic play types in toddlers, with no group differences at treatment or follow-up](no-jasper-effect-joint-attention-symbolic-play.md) — related
 - [Both treatment groups made large developmental language gains over the study, with no differences between JASPER and PEI](language-gains-both-groups-no-treatment-difference.md) — related
 - [The PEI psychoeducational intervention reduces child-related parenting stress more than JASPER, with a small effect](pei-reduces-child-domain-parenting-stress.md) — related
+- [Parent-rated adherence and competence and concurrent service hours do not predict treatment outcomes in the caregiver-mediated trial](adherence-services-not-predict-outcomes.md) — related
+- [Among toddlers with autism in the immediate treatment group, joint engagement and responsiveness to joint attention did not change from posttreatment to one-year follow-up, while types of functional play acts rose over that period](gains-maintained-one-year.md) — reports the opposite
+- [Caregiver-mediated intervention increases diversity of functional play acts in toddlers with autism](it-more-functional-play-types.md) — related

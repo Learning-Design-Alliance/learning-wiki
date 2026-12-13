@@ -47,3 +47,4 @@ Behavioral log analysis of the same within-subjects pilot. Condition A averaged 
 ## Related Claims
 - [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — related
 - [Both moderate and high adaptivity significantly increase total VR session time compared with a non-adaptive baseline in Neapolitan Pizza VR](adaptive-gen-ai-increases-session-duration-vr.md) — related
+- [Delivered tutoring time differed by condition, with combined > the other three conditions](fuchs-2008-combined-tutoring-more-intervention-time.md) — related

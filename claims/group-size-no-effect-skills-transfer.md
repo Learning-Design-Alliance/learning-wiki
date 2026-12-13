@@ -59,3 +59,4 @@ Primary outcome of a randomised controlled trial with pre-post-transfer-test des
 - [Simulation-based ultrasound training improves OSAUS performance from pre- to post-test in both groups, with no interaction with training type](simulation-training-pre-post-gain-no-interaction.md) — related
 - [The training effect on clinical performance did not vary by hospital](no-hospital-effect-on-performance.md) — related
 - [A far greater proportion of simulation-trained residents passed a pre-established OSAUS pass/fail level than clinically trained controls](simulation-tvs-training-pass-fail-proportion.md) — related
+- [Dyad practice prompts higher confidence in managing future patient encounters than single practice](dyad-training-higher-confidence-patient-management.md) — related

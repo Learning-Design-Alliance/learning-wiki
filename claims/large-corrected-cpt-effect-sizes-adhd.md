@@ -54,3 +54,4 @@ Random-effects meta-analysis of 47 between-groups CPT studies of children aged 6
 - [The motivation manipulation improved attention performance in children with ADHD but did not change TD children's performance](motivation-improves-adhd-not-td-performance.md) — related
 - [Effect sizes for performance over time (POT) in CPT studies of ADHD are only small to moderate](small-pot-effect-sizes-adhd.md) — related
 - [Gamification can invalidate a cognitive assessment: Retirement Party failed to detect the commission-error deficit in ADHD adults that the Continuous Performance Task-II detected](gamification-can-invalidate-assessment-retirement-party.md) — related
+- [Children with ADHD perform differently from typically developing children on a Virtual Classroom continuous performance task, including significantly greater distractor-induced body movement](virtual-classroom-cpt-adhd-performance-differences.md) — a narrower finding that bears on this claim

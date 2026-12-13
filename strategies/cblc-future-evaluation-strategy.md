@@ -50,6 +50,7 @@ The authors recommend strengthening future evaluations of the CBLC by moving bey
 - [Use longitudinal follow-up assessments to evaluate knowledge retention and clinical application of TBL](longitudinal-assessment-tbl-retention.md)
 - [Design future AR simulation studies with objective performance measures, controlled comparative designs and validated usability instruments](ar-simulation-future-study-design-recommendations.md)
 - [Evaluate simulation training with pre- and post-simulation objective tests and delayed retention assessment](pre-post-osats-retention-evaluation-strategy.md)
+- [Assess outcomes of fictional narrative experiences with a temporal design measuring delayed rather than only immediate effects](temporal-design-fiction-narrative-outcomes.md)
 
 ## Examples
 -

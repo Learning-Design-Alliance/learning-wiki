@@ -50,3 +50,4 @@ The review concludes that more longitudinal studies are needed to see if the eff
 - [There is a need for a standardised, validated wellbeing instrument suitable for longitudinal use to evaluate primary-secondary transitions interventions](standardised-wellbeing-instrument-need.md) — related
 - [Nurse-led educational interventions may enhance nursing knowledge and decrease skin tear incidence.](nurse-led-education-improves-knowledge-and-reduces-skin-tear-incidence.md) — related
 - [Bronchoscopy manipulation skills may decay over time, necessitating periodic practice to maintain proficiency](bronchoscopy-skill-decay-periodic-practice.md) — a narrower finding that bears on this claim
+- [MSS improved wellbeing after the course and during the examination period compared with support as usual](mss-improves-wellbeing-wemwbs.md) — related

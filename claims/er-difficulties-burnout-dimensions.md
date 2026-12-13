@@ -63,3 +63,5 @@ Pooled random-effects correlations between ER difficulties and the three burnout
 - [The pooled prevalence of burnout among university students in low- and middle-income countries is 12.1%](lmic-university-student-burnout-pooled-prevalence-12-1.md) — related
 - [Higher self-regulation is associated with higher engagement and lower burnout in university students](self-regulation-engagement-burnout.md) — related
 - [Pooled effect sizes for all outcome variables ranged between .34 and .68, described as relatively strong](pooled-effect-sizes-034-to-068.md) — related
+- [Changes in teacher burnout parameters correlate with negative affect and perceived stress](burnout-change-correlates-negative-affect-perceived-stress.md) — related
+- [A 12-week IBSR program reduces teacher emotional exhaustion more than a passive control over the same period](ibsr-reduces-teacher-emotional-exhaustion.md) — related

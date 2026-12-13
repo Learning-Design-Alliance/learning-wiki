@@ -53,6 +53,7 @@ Because performance gains from game-based learning diminished by two months, the
 - [Supplement QStream programs with other implementation techniques such as audit and feedback to sustain behaviour change](supplement-qstream-with-audit-and-feedback.md)
 - [Add a reinforcing booster counseling session after a personalized risk reduction plan to help sustain safer sex behavior change](ciss-booster-session-sustain-behavior-change.md)
 - [Regular reminder tags after the intervention to sustain positive behaviour change in pain management](reminder-tags-sustain-pain-management-behaviour.md)
+- [Integrate brief patient safety e-learning modules longitudinally in the curriculum as learning boosters alongside hands-on training](elpas-longitudinal-learning-booster-strategy.md)
 
 ## Examples
 -

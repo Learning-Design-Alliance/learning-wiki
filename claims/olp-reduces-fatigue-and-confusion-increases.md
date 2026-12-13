@@ -66,3 +66,4 @@ General linear mixed model on POMS confusion-bewilderment subscale changes in th
 ## Related Claims
 - [Open-label placebos reduce test anxiety in university students more than a no-treatment control group over two weeks before an exam](olp-reduce-test-anxiety-rct.md) — related
 - [Open-label placebo attenuates the exam-related increase in perceived stress in healthy students](olp-reduces-exam-related-perceived-stress.md) — related
+- [Open-label placebo reduces back-related disability more than treatment as usual alone over 3 weeks](olp-reduces-back-related-disability.md) — related

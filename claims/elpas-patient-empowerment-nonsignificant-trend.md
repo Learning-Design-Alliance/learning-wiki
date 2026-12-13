@@ -48,3 +48,5 @@ Repeated-measures analysis of the GAPSQ patient involvement in reducing error su
 - [Gatekeeper behaviors (identifying, approaching, and referring distressed student veterans) trended upward from before to after training, but did not reach statistical significance on the composite measure, in one uncontrolled pre-post study.](voc-training-gatekeeper-behavior-trend.md) — related
 - [Two TENTS behaviors — communicating with patients and willingness to support others across roles — did not reach statistical significance after VR training](two-tents-behaviors-not-significant-after-vr-training.md) — related
 - [FICB procedural simulation produced positive but non-significant increases in residents' perceived comfort and knowledge with performing the procedure](ficb-procedural-simulation-confidence-trend-pilot.md) — related
+- [Attitudes towards patient safety improved on several GAPSQ dimensions after the e-learning course](elpas-attitude-dimension-gains.md) — related
+- [Error reporting confidence and the perceived importance of patient safety in the curriculum did not change significantly after the course](gapsq-subscales-unchanged-elpas.md) — related

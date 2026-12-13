@@ -50,3 +50,4 @@ Intention-to-treat multilevel mixed-effects analysis of the 6-week three-arm RCT
 - [MBP and MBP+VR stress reductions are maintained at 6-month follow-up with moderate-to-large effects](mbp-stress-effects-maintained-6-month-followup.md) — related
 - [Mindfulness and self-compassion improvements in parallel mediate the long-term effect of MBPs on perceived stress](mindfulness-self-compassion-mediate-mbp-stress-effect.md) — related
 - [Adding VR exposure to a mindfulness programme improves adherence and retention without changing efficacy](vr-exposure-improves-mbp-adherence-not-efficacy.md) — related
+- [An 8 week mindfulness course for university students (MSS) reduced psychological distress during the examination period compared with support as usual, with a moderate effect size](mss-reduces-exam-period-distress.md) — a narrower finding that bears on this claim

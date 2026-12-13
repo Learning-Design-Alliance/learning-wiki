@@ -84,3 +84,4 @@ Post hoc tests on the same repeated measures ANOVA of performance test percentag
 - [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related
 - [A significant time-by-group interaction in repeated-measures ANOVA indicated the AI group improved more substantially than the control group](ai-grammar-anova-time-group-interaction.md) — related
 - [Process competence grew significantly in both video conditions but not in the control group, with a trend-level interaction](stage3-process-video-gains-control-null-trend-interaction.md) — related
+- [RA knowledge did not change significantly during the intervention in any experimental condition](ra-knowledge-unchanged-all-conditions.md) — related

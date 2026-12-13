@@ -51,3 +51,4 @@ Item-level analysis of the same randomized trial (Table 2, median Q1-Q3 per item
 - [E-learning paramedics scored better on key NIHSS concepts and the consciousness-commands and ataxia items](elearning-better-key-concepts-commands-ataxia.md) — related
 - [Paramedics taught the NIHSS with an interactive e-learning module achieved better overall quiz scores than paramedics taught with the subtitled NIHSS video](elearning-module-better-nihss-quiz-scores-paramedics.md) — a broader claim this one bears on
 - [The video group scored better than the e-learning group on the dysarthria item, which the e-learning module lacked video extracts for](video-group-better-dysarthria-item.md) — related
+- [Dyad practice advantage concentrates on the RIME Manager element, with no significant differences on Reporter, Interpreter, or Educator elements](dyad-training-manager-element-advantage.md) — related

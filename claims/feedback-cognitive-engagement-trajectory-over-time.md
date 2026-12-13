@@ -47,3 +47,4 @@ Quasi-experiment across five content modules; Figure 2 plots the cognitive level
 ## Related Claims
 - [Facilitating feedback produced significantly higher cognitive engagement levels in original discussion postings in an online K-12 teacher training course](facilitating-feedback-higher-cognitive-engagement-original-postings.md) — a broader claim this one bears on
 - [Experimental-group semester grades rose while control-group grades declined over the semester, with a significant between-group post-test difference](3d-simulation-semester-grade-gains.md) — related
+- [Every mental content left to itself gradually loses its capacity for being revived under the influence of time.](unused-mental-content-loses-revival-capacity-time.md) — related

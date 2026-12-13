@@ -52,6 +52,7 @@ The article identifies four practices instructors can use to motivate students t
 - [Change assessment approaches under emergency online conditions: low-stakes assessments, group projects, honor-code exams, and equitable grading accommodations](flexible-online-assessment-low-stakes-group-projects-equity.md)
 - [Allocate in-class time for survey completion to raise participation rates](in-class-time-for-survey-completion.md)
 - [Use email reminders, with up to two reminders, to support completion in asynchronous Web-based e-learning studies](email-reminders-asynchronous-elearning-completion.md)
+- [Open a skills course with a standardized online learning introduction and announce the ensuing knowledge test to raise motivation](announced-mc-test-online-introduction-strategy.md)
 
 ## Examples
 -

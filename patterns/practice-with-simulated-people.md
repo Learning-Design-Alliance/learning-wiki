@@ -14,7 +14,7 @@ grain_size: unit
 # Practice with Simulated People
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 316 claims (178 for, 118 mixed, 20 against) · 180 studies (67 causal, 37 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 35 of 180 report an effect size · 307 claims rest on one study
+> **Evidence** · 318 claims (178 for, 120 mixed, 20 against) · 181 studies (68 causal, 37 review, 26 design, 21 qualitative, 17 quant-synthesis, 8 associational, 4 theoretical), `q1`–`q4` · 35 of 181 report an effect size · 309 claims rest on one study
 
 ## Description and scope
 
@@ -244,6 +244,8 @@ Read against the model on 2026-10-19; these bear on the page but do not change a
 - [Standardised patient simulation improved SE‐12 communication self-efficacy, maintained at 6 months](../claims/sp-simulation-self-efficacy-improved-maintained-6-months.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Use protocolised standardised patient simulation to train communication skills in undergraduate nursing".
 - [After standardised patient simulation, HP‐CSS perceived communication skills rose from pre-test to post-test and remained higher at 6 months in nursing students in a single-group pre-post study](../claims/sp-simulation-communication-skills-improved-maintained.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Use protocolised standardised patient simulation to train communication skills in undergraduate nursing".
 - [Students reported moderate-to-high transfer of simulation-learned communication skills to clinical practice at 6 months](../claims/sp-simulation-skills-transfer-clinical-practice-8-17.md) [+W] — attached 2026-12-11 from Cabañero‐Martínez et al. (2023), which proposed "Use protocolised standardised patient simulation to train communication skills in undergraduate nursing"; tests this page's relationship.
+- [In a randomized CME workshop trial, pre-post changes in comfort, reluctance, and preparedness to respond and screen were similar between live-SP and mixed VP/SP groups, with preparedness to care approaching significance favoring the VP group](../claims/vp-sp-equivalent-prepost-attitude-change.md) [~W] — attached 2026-12-13 from Triola M et al. (2006), which proposed "Include well-designed virtual patients as an efficient component of clinical skills training for practicing health care workers"; tests this page's relationship.
+- [Participants who experienced both modalities rated live standardized patients (3.55) and virtual patients (3.50) equally effective, with no significant difference between the two](../claims/vp-sp-equal-rated-effectiveness-cme.md) [~W] — attached 2026-12-13 from Triola M et al. (2006), which proposed "Include well-designed virtual patients as an efficient component of clinical skills training for practicing health care workers".
 
 ## Illustrative design instance and observation record
 

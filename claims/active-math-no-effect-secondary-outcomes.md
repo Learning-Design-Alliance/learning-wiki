@@ -62,3 +62,5 @@ Mixed effects models on the same cluster-randomized trial (Table 4): interventio
 - [Task-relevant physical activity integrated into math teaching increased math achievement (review reports Have et al., 2018)](task-relevant-activity-math-achievement-gain.md) — related
 - [No significant group differences were found in step count or body mass index following the combined play and mindfulness intervention.](null-step-count-bmi-combined-play-mindfulness.md) — related
 - [P3 amplitude was not modulated by either fitness or a single bout of aerobic exercise in children](p3-not-modulated-fitness-single-bout-stroth-2009.md) — related
+- [Intervention children increased their physical activity knowledge significantly more than control children over the 8-month study](abc-physical-activity-knowledge-gain.md) — related
+- [Both the yoga and physical exercise groups showed significant increases in BMI and in the number of sit-ups in 30 seconds over three months](bmi-situps-increased-both-groups.md) — related

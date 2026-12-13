@@ -49,6 +49,7 @@ The article recommends structured reminders as crucial to asynchronous Web-based
 - [Lower the barriers to first use and stimulate adherence with new content, reminders, and explicit usage expectations](reduce-startup-barriers-reminders-new-content.md)
 - [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](email-mms-personal-guidance-cme.md)
 - [Deliver guideline-based continuing education through a closed web-based platform with unique links when in-person sessions are disrupted](closed-web-based-guideline-education-strategy.md)
+- [Support at-home delivery of visual speed of processing training with automated weekly engagement reminders or a web-based platform](strategy-at-home-vsp-adherence-supports.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Case-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (27 for, 4 mixed, 4 against) · 38 studies (21 causal, 6 review, 4 quant-synthesis, 3 design, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 7 of 38 report an effect size · 29 claims rest on one study
+> **Evidence** · 36 claims (28 for, 4 mixed, 4 against) · 39 studies (21 causal, 6 review, 4 quant-synthesis, 3 design, 2 associational, 2 qualitative, 1 theoretical), `q1`–`q4` · 7 of 39 report an effect size · 30 claims rest on one study
 
 ## Description
 Case-based learning places learners in the role of analyst or decision-maker confronting a realistic scenario — a patient presentation, a business dilemma, a legal dispute — and asks them to apply theoretical concepts to interpret it and choose a course of action. The case functions as an authentic problem context in which abstract principles must be retrieved, adapted, and defended rather than merely recalled.
@@ -84,6 +84,7 @@ Case-based learning improves exam performance and supports transfer by forcing l
 - [Midwifery students' self-directed learning (SRSSDL) scores did not significantly change from pre-test to post-test over one semester of bedside case-based learning, in one group with no comparison group](../claims/bcbl-no-significant-srssdl-change.md) [-W] — attached 2026-12-11 from Zhang Y et al. (2024), which proposed "Bedside case-based learning (BCBL) model for midwifery clinical education".
 - [Midwifery students' critical thinking disposition (CTDI-CV) scores showed no statistically significant change from pre-test to post-test over one semester of bedside case-based learning, in one group with no comparison group](../claims/bcbl-no-significant-ctdi-cv-change.md) [-W] — attached 2026-12-11 from Zhang Y et al. (2024), which proposed "Bedside case-based learning (BCBL) model for midwifery clinical education".
 - [Nobel Prize case-based teaching produced a statistically significant improvement in overall critical thinking disposition scores compared with traditional teaching](../claims/nobel-prize-cbl-raises-ctdi-cv-total-score.md) [+M] — attached 2026-12-11 from Na Li et al. (2024), which proposed "Nobel Prize material library for Medical Immunology"; tests this page's relationship.
+- [Interactive case-based internet CME activities showed a significantly higher effect size than text-based clinical update activities](../claims/interactive-case-based-internet-cme-higher-effect-size.md) [+W] — attached 2026-12-13 from Casebeer L et al. (2008), which proposed "Two internet CME activity formats: text-based clinical updates and interactive case-based activities"; tests this page's relationship.
 
 ## The evidence by question
 - *Does teaching through realistic cases, by itself, raise learning?* [Case-based learning improves exam performance](../claims/case-based-learning-improves-exam-performance.md) [+M]

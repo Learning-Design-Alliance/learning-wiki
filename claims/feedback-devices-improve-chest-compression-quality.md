@@ -69,3 +69,4 @@ Manual chest compression tests at Resusci Anne QCPR stations with Session Viewer
 - [CPR feedback devices during training improve chest recoil compliance, with a larger effect in healthcare professionals (SMD 0.53)](feedback-devices-improve-recoil-compliance-acquisition.md) — a broader claim this one bears on
 - [CPR feedback devices during training lower mean compression rate immediately after training (SMD −0.29)](feedback-devices-lower-mean-compression-rate-acquisition.md) — related
 - [Manikin-based training produced greater and more guideline-aligned chest compression depth than mixed reality at 1 month](manikin-greater-compression-depth-than-mr.md) — related
+- [Post-test chest compression rates and depths were mostly within ERC recommended ranges, with no significant differences between group sizes](post-test-compression-quality-within-recommended-ranges.md) — related

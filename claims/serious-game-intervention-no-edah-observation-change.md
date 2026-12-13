@@ -58,3 +58,4 @@ Parent-completed EDAH scale scores (attention deficit, hyperactivity/impulsivity
 - [CWMT Active shows no benefit over a well-controlled CWMT Placebo on parent- or teacher-rated ADHD symptoms](cwmt-no-benefit-adhd-symptoms.md) — related
 - [FSS produced no intervention effect on ADHD and ODD symptoms or on teacher-rated academic performance](fss-no-effect-symptoms-academic-performance.md) — related
 - [Children with ASD in all training conditions who completed the training improved in WM, cognitive flexibility, attention, and parent-rated outcomes, but not in inhibition](within-condition-gains-all-ef-training-conditions.md) — related
+- [Children with ADHD who played Plan-It Commander showed significantly greater improvements in parent-rated time management skills than the crossover control group after 10 weeks](plan-it-commander-greater-parent-rated-time-management-gains.md) — related
