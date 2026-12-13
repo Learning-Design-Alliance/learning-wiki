@@ -46,7 +46,8 @@ Based on the finding that only the cognitive-oriented styles predicted engagemen
 - [Self-efficacy strongly and positively predicts Chinese EFL learners’ classroom engagement](../claims/self-efficacy-predicts-efl-classroom-engagement.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Stimulate flipped classroom effectiveness by structuring the learning process and targeting teacher training](structure-learning-process-and-teacher-training-strategy.md)
 
 ## Examples
 -

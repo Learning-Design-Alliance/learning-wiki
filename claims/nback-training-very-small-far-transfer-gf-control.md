@@ -58,3 +58,5 @@ Pooled estimates from the multi-level meta-analysis of 33 randomized controlled 
 - [Process-based training generalizes to fluid intelligence with a non-negligible gain of about 0.35 SD](fluid-intelligence-gain-process-based-training.md) — reports the opposite
 - [Music training shows slightly greater effects on intelligence (d = 0.35) and memory (d = 0.34) than on other outcome measures](music-training-intelligence-memory-effects.md) — related
 - [Skill learning is typically highly specific to the trained task, with little or no transfer even to very similar untrained tasks](specificity-of-skill-learning-limited-transfer.md) — related
+- [The gain in fluid intelligence is dosage-dependent: longer working-memory training yields larger Gf gains](gf-gain-dosage-dependent.md) — reports the opposite
+- [Training on an adaptive dual n-back working-memory task produces larger gains in fluid intelligence than retesting alone in healthy young adults](wm-training-transfers-to-fluid-intelligence.md) — reports the opposite

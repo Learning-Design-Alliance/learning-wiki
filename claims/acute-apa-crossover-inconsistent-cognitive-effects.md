@@ -69,3 +69,4 @@ The review describes a crossover trial of an acute aerobic bout in adolescents, 
 - [Aerobic exercise improves executive functioning, most notably inhibitory control, in typically developing children, though evidence is tentative and one week-long study found no main effect](aerobic-exercise-improves-executive-function-children.md) — related
 - [Age may moderate acute PA effects on attention: effects appeared for 9–10 year olds but not 7–8 year olds](age-moderates-pa-attention-effect.md) — related
 - [Aerobic physical activity has a generally positive effect on children's cognition, academic achievement, and psychosocial function](apa-positive-association-children-cognition-psychosocial.md) — related
+- [Exercise training shows little effect on children's global IQ, with early positive IQ results confounded by attention controls](exercise-little-effect-children-global-iq.md) — related

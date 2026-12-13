@@ -55,3 +55,4 @@ In the Torgesen et al. (2003) randomized controlled trial, passage comprehension
 - [No individual alphabetics outcome reached statistical significance in the WWC analysis](voyager-alphabetics-null-significance.md) — related
 - [Neither grade level nor outcome type significantly moderates the effects of Spanish reading programs](no-moderator-effects-grade-or-outcome.md) — related
 - [Scenario-based reading and writing education does not yield a differential improvement in VET students' reading comprehension relative to regular instruction](scenario-based-reading-writing-no-reading-effect.md) — related
+- [The RWT and LIPS computer-supported interventions did not differ significantly on any reading outcome at posttest or one-year follow-up](rwt-lips-no-significant-differences.md) — related

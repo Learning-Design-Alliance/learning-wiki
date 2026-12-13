@@ -55,3 +55,4 @@ Quasi-experimental comparison of in-school physical activity among 243 students;
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Classroom energizers improved on-task behaviour, but PA during a classroom task showed no improvement](energizers-on-task-behaviour-effect.md) — related
 - [Performance in mathematics tests significantly improved after school-based physical activity interventions compared with control groups](pa-interventions-improve-math-performance.md) — related
+- [In-class physical activity programs integrated with academic instruction improve children's academic performance and in-class behavior](in-class-pa-academic-integration-improves-performance.md) — related

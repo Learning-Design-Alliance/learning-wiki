@@ -75,3 +75,5 @@ Classroom experiment with 100 first-year Cognitive Psychology undergraduates in 
 - [Multiple-choice retrieval practice benefited learning in all seven reviewed classroom studies, across young adults and children](multiple-choice-tests-beneficial-classroom.md) — related
 - [Positive cueing occurred more often per student in groups that answered VSAQs before MCQs](positive-cueing-vsaqfirst-groups.md) — related
 - [Drawing with or without support produced no significant effects on the multiple-choice recognition posttest](no-drawing-effect-recognition-posttest.md) — related
+- [With immediate feedback, an initial short-answer test yields the best retention of educationally relevant text regardless of final test format](exp2-feedback-sa-test-best-final-retention.md) — related
+- [The testing effect across different final test types runs contrary to a transfer-appropriate-processing account](testing-effect-contrary-to-tap-view.md) — related

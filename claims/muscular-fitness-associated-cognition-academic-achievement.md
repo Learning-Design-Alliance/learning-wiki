@@ -64,3 +64,4 @@ Multilevel meta-analysis of cross-sectional (k = 35) and longitudinal (k = 8) ob
 - [Higher self-reported physical activity, grip strength, and VO2 max are independently associated with better concentration performance in disadvantaged children](fitness-activity-associated-concentration-performance.md) — a narrower finding that bears on this claim
 - [The fitness-academic performance relationship was strongest for aerobic fitness and weakest for muscular strength and flexibility](aerobic-fitness-strongest-relationship.md) — related
 - [Students high-fit in muscular strength in both years outperformed other strength-change groups on the exam](muscular-strength-hh-outperforms-exam.md) — a narrower finding that bears on this claim
+- [Cross-sectional studies show children with higher fitness display significantly better cognitive performance than lower-fit children, though directionality cannot be determined](fitness-cross-sectional-cognition-association.md) — related

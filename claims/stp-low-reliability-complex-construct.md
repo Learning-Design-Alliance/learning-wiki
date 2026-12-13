@@ -103,3 +103,4 @@ Human inter-rater reliability measured with Fleiss' κ among three researchers c
 - [Students in introductory mechanics showed high CT engagement on CPEs, averaging 16.51 of 20 sub-practices, with systems investigation most common (99%) and modular solutions least common (50%)](student-cpe-ct-engagement-baseline.md) — related
 - [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related
 - [Groups of four graders showed low inter-rater reliability when grading the same CS1 programming submissions](low-inter-rater-reliability-grading-cs1.md) — related
+- [Finer rater discriminations make reliability harder to obtain than sharply differentiated binary states](discrimination-fineness-affects-reliability.md) — related

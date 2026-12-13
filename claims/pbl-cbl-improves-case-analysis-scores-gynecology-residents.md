@@ -62,3 +62,4 @@ Quasi-experimental study of 50 gynecology residents assigned to PBL-CBL or tradi
 - [The PBL-CBL group outperformed the traditional group on every post-course test section: basic knowledge, clinical case analysis, and operation practice](pbl-cbl-better-all-test-sections.md) — a broader claim this one bears on
 - [Students taught with 3D-PBL-annotation teaching score significantly higher on subjective case-analysis questions than students taught by traditional lectures](3d-pbl-annotation-higher-case-analysis-scores.md) — related
 - [Interns taught with 3D printing + PBL achieved significantly higher post-class theoretical examination scores than interns taught with traditional methods](3d-printing-pbl-higher-post-class-theoretical-scores.md) — related
+- [In the PBL–CBL group, clinical case analysis scores improved more than basic knowledge scores](pbl-cbl-case-analysis-gains-exceed-basic-knowledge.md) — related

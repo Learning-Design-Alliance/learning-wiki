@@ -56,3 +56,4 @@ Single-center randomized superiority trial; 39 medical students randomized 1:1 t
 - [Shorter CPR training intervals yield faster skill acquisition: daily training outperforms quarterly by session 4](shorter-cpr-intervals-faster-acquisition.md) — related
 - [A non-significant trend showed a longer interval from traditional training to block performance in the simulation group than the control group](longer-training-to-block-interval-simulation-group-trend.md) — related
 - [Massed practice supports quicker acquisition but distributed practice yields better long-term retention of motor skills](distributed-practice-motor-learning-performance-dissociation.md) — related
+- [Spacing of study sessions and video modality mediate learning attitude effects in flipped classrooms](spacing-and-video-modality-mediate-learning-attitude.md) — related

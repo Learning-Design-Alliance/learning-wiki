@@ -59,8 +59,10 @@ The strategy combines three mechanisms: self-generated content benefits from the
 5. **Revisit.** Build brief check-ins where learners report whether and how they used the artifact; revise statements that feel stale or implausible.
 
 ## Related Strategies
+
 - [Positive Self-Talk Instruction](positive-self-talk-instruction.md) — the direct-teaching counterpart; the craft is a memory aid for it, not a substitute
 - [Goal Setting](../elements/goal-setting.md) — pairing affirmations with concrete strategies strengthens both
+- [Use concrete visual memory aids to help young children hold their goal in mind and exercise inhibitory control](visual-memory-aids-young-children-inhibitory-control.md)
 
 ## Examples
 - **Self-Talk Flower craft** — a paper flower with affirmations written on each petal ("I can try a different strategy"), small enough to keep in a pencil case and consult before independent work.

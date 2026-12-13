@@ -62,3 +62,4 @@ Authors' interpretation in the Discussion, not a tested result. They suggest "in
 - [A recency effect: being highly aerobically fit in the final year of junior high is more strongly associated with exam scores than being highly fit in year 1 or 2](recency-aerobic-fitness-final-year-exam-scores.md) — related
 - [School-based physical activity that improves fitness is suggested as potentially beneficial for both scholastic abilities and health](school-physical-activity-beneficial-scholastic-health.md) — a broader claim this one bears on
 - [The authors attribute the yoga effects to physical-activity-related brain changes, while noting research on mechanisms in children is very limited](yoga-mechanism-brain-changes-hypothesis.md) — related
+- [Aerobic fitness is positively associated with children's academic achievement in correlational studies, though findings are mixed](aerobic-fitness-correlated-children-academic-achievement.md) — related

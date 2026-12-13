@@ -79,3 +79,4 @@ Heterogeneity assessment in the re-analysis of Leary et al. (2013) data across 3
 - [Individual gains in skills and knowledge were highly heterogeneous, ranging from 13% to 48%](individual-gain-heterogeneity-13-48-percent.md) — a narrower finding that bears on this claim
 - [Students in a large biochemistry course using tutor-less PBL showed a statistically significant ~13% improvement in generic problem-solving test scores over one term, while control courses without PBL showed no significant change](tutor-less-pbl-large-classroom-improves-generic-problem-solving.md) — a narrower finding that bears on this claim
 - True effects in the choice-making re-analysis are highly heterogeneous across cases — related
+- [PBL meta-analytic results show a lack of homogeneity (Q = 954.27), indicating moderating factors need examination](pbl-outcomes-heterogeneity-q-954.md) — related

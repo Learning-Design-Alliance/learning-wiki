@@ -49,3 +49,4 @@ Authors' interpretive discussion (no new data): no functions were obtained above
 ## Related Claims
 - [In short-term free recall of words, the power function fit the forgetting curve best (98.0% variance accounted for)](word-recall-power-function-fit.md) — related
 - [Repeated retrieval practice alters the rate at which learned items are forgotten, according to learn-to-criterion studies and forgetting-curve analyses the chapter reviews](repeated-retrieval-alters-the-rate-of-forgetting.md) — related
+- [Testing reduces the rate of forgetting more than restudying according to power-function fits in two of three experiments, but ANOVA interactions were significant only in Experiment 2](testing-reduces-forgetting-rate-mixed-methods.md) — related

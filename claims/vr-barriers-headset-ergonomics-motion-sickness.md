@@ -51,3 +51,4 @@ Perceived disadvantages reported in the VR cohort's structured feedback and opti
 - [Approximately one quarter of XR-group participants reported cybersickness complaints](xr-cybersickness-complaints.md) — related
 - [Remote AR headset use imposes minimal reported ergonomic burden and no adverse events in neonatal resuscitation simulation](remote-ar-simulation-ergonomics-adverse-events.md) — related
 - [Mobile phone VR welding training produced cybersickness levels close to the high-end Oculus Quest](mobile-vr-cybersickness-comparable-oculus-quest.md) — related
+- [External factors including usability, cyber sickness, prior experience, and individual differences moderate IVR learning](external-factors-moderate-ivr-learning.md) — a broader claim this one bears on

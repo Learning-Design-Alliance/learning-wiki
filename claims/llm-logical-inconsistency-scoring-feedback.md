@@ -74,3 +74,4 @@ Qualitative constant comparative analysis of GPT-4's reasoning chains during the
 - [ChatGPT can perform worse when given more relevant evaluative information, suggesting a structural limitation in input integration](chatgpt-worse-with-more-information-structural-limitation.md) — related
 - [Despite ECD grounding, about 20% of the LLM-generated feedback contained minor to substantial errors, which students rarely detected](llm-feedback-20-percent-errors.md) — related
 - [AI feedback across rubric items was mostly correct application but included a non-negligible share of reasonable-but-superficial and invalid evaluations](ai-feedback-item-level-classification.md) — related
+- [Every ChatGPT response provides logical justification for its answer selection, and internal question information appears in 96.8% of responses](chatgpt-responses-logical-justification-internal-info.md) — related

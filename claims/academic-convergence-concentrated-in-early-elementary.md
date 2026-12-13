@@ -73,3 +73,4 @@ The same convergence analyses showed the preschool-related externalizing-behavio
 - [Test score gaps are already substantial when children enter school and grow relatively little afterward](gaps-form-mainly-early-childhood-before-school.md) — related
 - [Prior observational studies find full-day kindergarten literacy advantages that fail to persist beyond the kindergarten year](observational-full-day-advantages-fade-first-grade.md) — related
 - [Pre-K effects on standardized test scores faded to null by the end of high school while absenteeism effects remained generally durable](tulsa-prek-test-score-fadeout-attendance-durability.md) — related
+- [Once practice ends, EF benefits diminish, growing smaller as time since training increases](ef-benefits-diminish-after-practice-ends.md) — related

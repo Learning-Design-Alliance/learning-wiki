@@ -55,6 +55,7 @@ The article's authors propose that the strongest practical application of their 
 - [Design instructional environments to foster positive academic emotions: improve instruction quality, grant calibrated autonomy, match expectations to capabilities, increase success opportunities, and foster cooperative interaction structures](instructional-guidelines-foster-positive-academic-emotions.md)
 - [Foster positive teacher-student relationships through mindful practices, positive reinforcement, and out-of-class communication](relationship-practices-for-efl-emotions.md)
 - [Develop emotional intelligence programs in secondary education to prevent school burnout after adverse academic events](ei-programs-prevent-school-burnout-strategy.md)
+- [Attend to both directions of the emotion-achievement link in educational practice: foster positive emotions and support success to improve emotions](attend-to-emotions-and-achievement-reciprocally.md)
 
 ## Examples
 -

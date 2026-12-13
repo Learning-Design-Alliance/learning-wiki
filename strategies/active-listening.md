@@ -87,6 +87,7 @@ Active listening functions as a learning strategy because it improves the qualit
 - [Socratic Seminar](socratic-seminar.md) — extended discussion format where listening to and building on prior turns is the core skill
 - [Peer Feedback](../elements/peer-feedback.md) — feedback quality depends on accurately understanding the work and intent being reviewed
 - [Integrate the four core motivational interviewing skills into role-play conversations with virtual humans.](motivational-interviewing-role-play-strategy.md)
+- [Use classroom communication systems and structured peer dialogue to make feedback dialogic in large classes](clicker-feedback-dialogue-large-classes.md)
 
 ## Examples
 - **National School Reform Faculty Tuning Protocols** ([nsrfharmony.org](https://www.nsrfharmony.org)) — peer review protocols in which presenters speak uninterrupted while peers listen and only later question, making disciplined listening the engine of professional learning communities.

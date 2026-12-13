@@ -73,3 +73,4 @@ Narrative review of Hogan and Kintsch (1971), in which participants studied 40 w
 - [The testing effect replicates in actual classroom settings, with results generally favorable to retrieval practice regardless of feedback](testing-effect-replicates-classroom-settings.md) — related
 - [Retrieval practice during learning produces substantially better long-term retention than repeated studying](retrieval-practice-beats-repeated-study-long-term-retention.md) — possibly the same claim (merge candidate)
 - [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — related
+- [In a simulated classroom with art history lectures, prior short-answer tests produced the best performance on a criterial test 30 days later, and feedback had no effect](lecture-testing-effect-30-day-retention.md) — a narrower finding that bears on this claim

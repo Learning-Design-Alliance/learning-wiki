@@ -53,3 +53,5 @@ The review grades this as strong evidence, based on six SRs and meta-analyses su
 - [Age may moderate acute PA effects on attention: effects appeared for 9–10 year olds but not 7–8 year olds](age-moderates-pa-attention-effect.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with no consistent gain on attention or other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [Acute moderate-intensity exercise shows weak-to-modest support for benefiting creativity, primarily divergent thinking](acute-moderate-intensity-exercise-benefits-divergent-thinking.md) — related
+- [Acute single bouts of physical activity show beneficial but task-specific and mixed effects on children's cognitive performance](acute-pa-mixed-task-specific-cognition-effects.md) — reports the opposite
+- [Physical fitness and physical activity are positively associated with children's cognitive functioning, with an Evidence Category rating of B](pa-fitness-positive-association-child-cognition-category-b.md) — related

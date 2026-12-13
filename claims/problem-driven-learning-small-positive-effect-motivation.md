@@ -53,3 +53,4 @@ Three-level random-effects meta-analysis of 139 subsamples (N = 20,154) and 288 
 - [The review finds flipped learning, PBL, gamification, and collaborative learning adapted to digital environments produced positive effects on motivation, participation, and transversal competences](flipped-pbl-gamification-collaborative-digital-effects.md) — a broader claim this one bears on
 - [Heterogeneous PBL group learning serves as a transformative academic development tool, including for ESL students](heterogeneous-pbl-transformative-academic-development.md) — a narrower finding that bears on this claim
 - [Project-based learning has a moderate positive overall effect on English language proficiency (d = 0.75)](pjbl-moderate-overall-effect-english-proficiency.md) — related
+- [Across 82 studies and 201 outcomes, meta-analytic findings favor problem-based learning with a small pooled effect (d = 0.13)](pbl-meta-analysis-small-positive-effect-82-studies.md) — related

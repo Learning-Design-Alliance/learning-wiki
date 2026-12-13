@@ -68,3 +68,5 @@ Within-participant comparison in preadolescents (aged 11-12) of one hour of indi
 - [Exercise intensity differentially moderates acute exercise cognitive benefits, with moderate intensity favoring executive functions and high intensity favoring information processing](exercise-intensity-moderates-cognitive-benefits.md) — related
 - [Simple repetitive acute aerobic exercise shows null effects on some EF components, with effects varying by age and EF component](simple-exercise-null-ef-effects-moderation.md) — related
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
+- [Acute complex coordinative exercise and team games improve children's attention and memory encoding beyond moderate-intensity exercise](acute-qualitative-exercise-attention-memory-benefits.md) — related
+- [Aerobic exercise or resistance training without a cognitive component produces little or no EF benefit](mindless-aerobic-exercise-little-ef-benefit.md) — related

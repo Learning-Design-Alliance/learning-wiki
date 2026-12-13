@@ -72,3 +72,4 @@ Exploratory corrected t-test in the same Experiment 1 sample (n = 259), with pri
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — related
 - [Cued recall testing with correct-answer feedback significantly enhances vocabulary learning across three consecutive tests](feedback-enhances-vocabulary-learning-across-consecutive-tests.md) — related
 - [Retrieval practice alone (two rounds) did not enhance 48-h-delayed vocabulary test performance relative to restudying (Experiment 1)](exp1-no-testing-effect-without-keyword-48h.md) — related
+- [Testing with feedback enhances overall cued recall more than restudying across obscure facts and Swahili–English word pairs over intervals up to 42 days](testing-with-feedback-enhances-recall-over-restudy.md) — reports the opposite

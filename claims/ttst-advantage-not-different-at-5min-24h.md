@@ -75,3 +75,5 @@ Omnibus interaction test from the ANOVAs in Experiments 1 and 2, in which cued r
 - [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — reports the opposite
 - [Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year](no-text-retention-advantage-over-summaries.md) — related
 - [In paired vocabulary drill, longer lags between feedback tests sharply reduce accuracy on the second same-day test](longer-lags-reduce-sameday-test2-accuracy.md) — related
+- [Covert retrieval practice improves nonverbal map learning relative to additional study](covert-retrieval-improves-map-learning.md) — related
+- [Retrieval practice benefits generalize across test direction and slow the rate of forgetting](retrieval-practice-generalizes-slows-forgetting.md) — related

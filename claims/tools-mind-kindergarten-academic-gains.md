@@ -71,3 +71,4 @@ Treatment-by-poverty interaction in the cluster RCT: vocabulary effect specific 
 - [Executive function at 48 months positively predicts mathematics ability at prekindergarten, with effects persisting after cognitive covariate controls](executive-function-predicts-math-persisting-covariates.md) — related
 - [Previous research on the Tools preschool curriculum shows limited, mixed evidence, with positive effects tending to occur in low SES samples](prior-tools-preschool-research-mixed-evidence.md) — related
 - [By May, kindergarten children in Tools of the Mind classrooms made significantly greater reading progress than children in control classrooms, with three times as many reading at Grade 1 level or higher](tools-rct-greater-reading-progress.md) — related
+- [Those with the poorest EFs consistently gain the most from any program that improves EFs](poorest-efs-gain-most-from-ef-programs.md) — reports the opposite

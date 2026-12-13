@@ -88,3 +88,4 @@ Subgroup analysis of native English speakers (N = 91) in the same field experime
 - [The purpose intervention showed no significant main effect on writing scores against an active pro-learning control](no-main-effect-purpose-intervention-active-control.md) — related
 - [A purpose lay theory intervention improved writing performance only when paired with a purpose-affording teacher note](purpose-intervention-note-interaction-writing-scores.md) — related
 - [In theme-set courses, L2 students outperform native-speaking peers on unit surveys, reversing the control-group gap](theme-sets-reverse-l2-native-comprehension-gap.md) — related
+- [Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — related

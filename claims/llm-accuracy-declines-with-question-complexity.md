@@ -65,3 +65,5 @@ Difficulty–accuracy analysis (Fig. 5) of the 30-iteration accuracy data across
 - [ChatGPT-3.5's exam performance was directly proportional to question difficulty, though one study found no difficulty effect](chatgpt-performance-proportional-question-difficulty.md) — possibly the same claim (merge candidate)
 - [ChatGPT-4.0 accuracy is lowest on case analysis MCQs (58.5%) and only 33% on multi-answer case analysis questions](chatgpt-case-analysis-mcq-accuracy-lowest.md) — a narrower finding that bears on this claim
 - [ChatGPT group's advantage on the orthopedics test holds for A1, A2, and A3/4 questions but not for case analysis questions](chatgpt-gains-by-question-type-mixed.md) — related
+- [ChatGPT accuracy decreases significantly as AMBOSS question difficulty increases on Step 1 without the Attending Tip](chatgpt-accuracy-declines-with-question-difficulty.md) — a narrower finding that bears on this claim
+- [In a physiology course, student performance declined as exam-question Bloom's level rose (80% knowledge, 70% comprehension, 55% application points earned)](physiology-exam-performance-declines-with-bloom-level.md) — related

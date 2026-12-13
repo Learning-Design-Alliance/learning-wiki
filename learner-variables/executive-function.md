@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 229 claims (135 show a difference, 50 mixed, 44 no difference) · 144 studies (52 causal, 45 associational, 22 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 41 of 144 report an effect size · 224 claims rest on one study
+> **Evidence** · 232 claims (138 show a difference, 50 mixed, 44 no difference) · 145 studies (52 causal, 45 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 41 of 145 report an effect size · 227 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -267,6 +267,9 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [The WM training condition showed a trend toward greater improvement on near-transfer WM and ADHD-behavior, and the cognitive flexibility condition on near-transfer flexibility](../claims/trend-wm-condition-near-transfer-adhd.md) [~M] — measured as an outcome of the instruction studied
 - [Increased functional connectivity was associated with greater improvement in executive function](../claims/increased-functional-connectivity-associated-executive-function-improvement.md) [+M] — measured as an outcome of the instruction studied
 - [No significant group-by-time interaction on the Flanker inhibitory control task despite improvements in both conditions](../claims/calm-space-flanker-no-group-time-interaction.md) [-M] — measured as an outcome of the instruction studied
+- [Childhood inhibitory control predicts health, wealth, and law-abiding outcomes in adulthood, controlling for IQ, gender, social class, and home life](../claims/childhood-inhibitory-control-predicts-adult-outcomes.md) [+M] — learners who differ on it differ in outcomes
+- [Cognitive flexibility develops latest among the core EFs: children switch sorting dimensions around 4.5 to 5 years but only switch flexibly trial-by-trial at 7 to 9 years](../claims/cognitive-flexibility-late-trial-by-trial-switching.md) [+M] — measured as an outcome of the instruction studied
+- [Delay improves young children's inhibitory-control performance, supporting the passive-dissipation account rather than the answer-computation account](../claims/delay-improves-children-inhibitory-control-passive-dissipation.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

@@ -132,3 +132,4 @@ Between-subjects pilot by Verret et al. of a 10-week moderate- to high-intensity
 - [The serious-game intervention produced no statistically significant group differences on parent-rated observation measures of attention deficit and hyperactivity/impulsivity (EDAH)](serious-game-intervention-no-edah-observation-change.md) — related
 - [VRG training improved attentional awareness, self-regulation, and motivation in people with ADHD across eight reviewed studies](vrg-adhd-attention-self-regulation-gains.md) — related
 - [No tested mediator or moderator significantly affects methylphenidate efficacy on math accuracy or productivity](no-mediators-moderators-mph-academic-effects.md) — related
+- [Acute moderate-intensity aerobic exercise improves children's inhibitory control and selectively improves reading achievement](acute-quantitative-exercise-improves-inhibitory-control-reading.md) — related

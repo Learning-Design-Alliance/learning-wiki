@@ -62,3 +62,4 @@ Theoretical argument in a commentary: the authors argue that action helps when i
 - [Transforming quantum-mechanics concepts into concrete computer representations is proposed as a route to deeper understanding than abstract representations allow](computer-representations-deeper-quantum-understanding.md) — related
 - [Using graphs effectively in physics requires four general skills](four-skills-graphs-physics.md) — related
 - [In a 7-student narrative-to-graph study, conceptual actions 4–7 were not achieved and only two students moderately achieved the central action 5](narrative-graphic-actions-not-achieved.md) — related
+- [Off-line cognition is body based: sensorimotor mechanisms evolved for perception and action are run decoupled to support thinking](offline-cognition-body-based-sensorimotor-simulation.md) — a broader claim this one bears on

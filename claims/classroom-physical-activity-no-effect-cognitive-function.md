@@ -69,3 +69,4 @@ Random-effects meta-analysis combining five acute and chronic studies (fewer tha
 - [Active breaks show no significant effect on shifting versus controls (pooled ES = −0.18, trivial, trend favoring controls)](active-breaks-shifting-null-effect.md) — related
 - [The AEL intervention showed no statistically significant effect on attention shifting (d = 0.26, p = .084)](ael-attention-shifting-null-effect.md) — related
 - [Routine physical activity is associated with improved cognitive performance and academic achievement, but associations are usually small and inconsistent](physical-activity-cognitive-performance-small-inconsistent-associations.md) — a broader claim this one bears on
+- [Physical activity and physical education have a neutral effect on children's academic achievement, with Evidence Category rating C](pa-pe-neutral-academic-achievement-category-c.md) — related

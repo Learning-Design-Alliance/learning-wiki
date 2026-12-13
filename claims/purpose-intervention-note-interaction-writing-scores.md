@@ -68,3 +68,4 @@ Simple effect from the same OLS model within the purpose-affording note conditio
 - [Effects of the purpose intervention and note were concentrated among nonnative English-speaking students](purpose-intervention-effects-nonnative-english-speakers.md) — related
 - [The combined purpose intervention and note closed the writing performance gap between nonnative and native English speakers](combined-purpose-interventions-closed-nonnative-achievement-gap.md) — a narrower finding that bears on this claim
 - [A conservative Bayesian causal forest analysis supported the moderation by nonnative English speaker status](bcf-robustness-moderation-nonnative-speakers.md) — a narrower finding that bears on this claim
+- [Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — possibly the same claim (merge candidate)

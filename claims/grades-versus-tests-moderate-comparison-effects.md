@@ -72,3 +72,4 @@ Same moderator analysis: achievement correlations were substantially higher for 
 - [The 2I/E model's relations replicated with both grades and standardized test scores as achievement indicators (Studies 1 and 2)](2ie-model-grades-and-test-scores.md) — related
 - [Both positive matching-domain paths and negative non-matching-domain paths are larger for class marks based on classroom performance than for standardized test scores](class-marks-larger-paths-than-standardized-tests.md) — possibly the same claim (merge candidate)
 - [Achievement is positively related to self-concept in the corresponding domain at all grade levels, with the association strengthening from grade 1 to grade 3](corresponding-achievement-self-concept-paths-strengthen-with-grade.md) — related
+- [Emotion-achievement effects are weaker for standardized test scores than for end-of-the-year grades](emotion-effects-weaker-for-test-scores-than-grades.md) — related

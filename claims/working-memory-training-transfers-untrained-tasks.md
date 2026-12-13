@@ -58,3 +58,4 @@ Review synthesis of a 12-week working memory training study (Buschkuehl et al.) 
 - [N-back working memory training produces a medium-sized transfer effect to untrained n-back tasks in healthy adults](nback-training-medium-task-specific-transfer.md) — related
 - [WOME training in healthy older adults yields significant trained-task gains and near transfer to overall WM, but effects are short-term with limited far transfer](wome-older-adults-rct-near-transfer-short-term.md) — related
 - [Letter-memory updating training in older adults yields performance gains maintained up to 18 months with training-related striatal activation](updating-training-long-term-retention-elderly.md) — related
+- [Working-memory training transfers to the digit-span task but not to the reading-span task](transfer-to-digit-span-not-reading-span.md) — related

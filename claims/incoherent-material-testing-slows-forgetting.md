@@ -69,3 +69,4 @@ Follow-up t-tests within Experiment 2 conditions: the restudy condition showed a
 - [The retention-interval main effect shows forgetting occurred over one week in both experiments](one-week-forgetting-main-effect-both-experiments.md) — related
 - [Scrambling sentence order successfully disrupted text coherence as measured by latent semantic analysis](scrambling-disrupted-text-coherence-lsa.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related
+- [Testing reduces the rate of forgetting more than restudying according to power-function fits in two of three experiments, but ANOVA interactions were significant only in Experiment 2](testing-reduces-forgetting-rate-mixed-methods.md) — possibly the same claim (merge candidate)

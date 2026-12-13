@@ -50,3 +50,4 @@ Comparison of unadjusted FDA models fit to the longitudinal data: Model 2 (four 
 - [Number line estimation and numerical magnitude comparison correlate with mathematics achievement (r = .24 to .44), with number line estimation more strongly related in older children](number-sense-tasks-correlate-with-math-achievement.md) — related
 - [Previous domain knowledge accounts for most of the variance in later achievement, considerably reducing the predictive impact of IQ and WM](domain-knowledge-dominates-later-achievement.md) — related
 - [Simple on-line process measures (time per operation, errors, help seeking) model prior knowledge and predict probe-test outcomes](process-measures-model-ability-and-outcomes.md) — related
+- [Absolute number line error was the best single number line measure of first graders' linear number line knowledge](absolute-number-line-error-best-measure.md) — related

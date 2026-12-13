@@ -55,3 +55,4 @@ Review synthesis of mediation analyses across 11 studies assessing mediating fac
 - [Each additional ACE type is associated with 25% lower odds of high school graduation in a nationally representative longitudinal sample](each-additional-ace-25-percent-lower-graduation-odds.md) — a narrower finding that bears on this claim
 - [Sleep duration, mental health, and cognitive performance mediate the screen time–academic performance association](sleep-mental-health-cognition-mediate-screen-academic-association.md) — related
 - [Socio-economic status, academic achievement and family support mediate the mental health–dropout association](mediating-factors-mental-health-dropout.md) — a narrower finding that bears on this claim
+- [Adolescent snares (smoking, school dropout, teen parenthood) partially mediate but do not fully explain the link between childhood self-control and adult outcomes](adolescent-snares-partial-mediation.md) — related

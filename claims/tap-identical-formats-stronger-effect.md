@@ -57,3 +57,4 @@ Moderator analysis of transfer-appropriate processing (Table 2): identical forma
 - [Transfer from mini-game practice to spoken production is smaller than transfer to written tasks](spoken-transfer-weaker-than-written-transfer.md) — related
 - [No interaction between practice and final test question format: matching formats does not enhance the retrieval effect, challenging transfer-appropriate processing](no-format-interaction-challenges-tap.md) — reports the opposite
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — possibly the same claim (merge candidate)
+- [The testing effect across different final test types runs contrary to a transfer-appropriate-processing account](testing-effect-contrary-to-tap-view.md) — reports the opposite

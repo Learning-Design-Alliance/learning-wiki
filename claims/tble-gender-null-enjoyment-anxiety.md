@@ -47,3 +47,4 @@ Meta-analytic synthesis from the initial review's 149 studies; Table 2 reports t
 - [Female students report significantly less science confidence and enjoyment and more science anxiety than male peers, and higher prior math achievement predicts better attitudes](gender-and-sat-predict-science-attitudes.md) — reports the opposite
 - [Female nursing students report greater e-learning satisfaction, higher self-efficacy, and higher perceived academic performance than male students](female-nursing-students-higher-satisfaction-self-efficacy-performance.md) — related
 - [TBLEs show slightly more enjoyment and slightly less anxiety than non-TBLEs, but these differences are not statistically significant](tble-vs-nontble-enjoyment-anxiety-nonsignificant.md) — related
+- [Gender differences in AEQ emotions are small and setting-specific, replicating higher female anxiety](aeq-gender-differences-small-setting-specific.md) — reports the opposite

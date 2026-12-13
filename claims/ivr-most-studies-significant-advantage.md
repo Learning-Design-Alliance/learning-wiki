@@ -65,3 +65,4 @@ Systematic review synthesis of 29 experimental or quasi-experimental studies com
 - [IVR shows a clear advantage over teacher-based instruction and analog media, particularly for acquiring declarative knowledge](ivr-outperforms-analog-media-declarative-knowledge.md) — possibly the same claim (merge candidate)
 - [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — reports the opposite
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — a narrower finding that bears on this claim
+- [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — reports the opposite

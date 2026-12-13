@@ -67,3 +67,4 @@ Theoretical argument, not a tested result: the article formalizes Hypothesis 3 a
 - [Unstructured LLM use is associated with reduced engagement with primary reference texts and lower ability to identify hallucinations](unguided-llm-use-critical-appraisal-erosion.md) — a narrower finding that bears on this claim
 - [The author hypothesizes that changing from open-ended conversational prompts to task-based assignment prompts caused students to frame the activity as homework rather than conversation](framing-hypothesis-prompt-change-homework-frame.md) — related
 - [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
+- [Success on recognition-style verification items did not predict success on the transfer-oriented prediction task](verification-does-not-predict-prediction-success.md) — related

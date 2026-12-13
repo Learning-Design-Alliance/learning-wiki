@@ -115,3 +115,4 @@ Table 4 proportions for three dimensions: 97.14% vs 54.29% for practical operati
 - [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related
 - [Questionnaire satisfaction was higher in experimental group 2 than in experimental group 1, and higher in experimental group 1 than in the control group, across the five questionnaire items](satisfaction-exp2-exp1-control-ordering.md) — related
 - [The experimental group reported higher learning-effectiveness satisfaction than the control group across seven dimensions, each statistically significant](virtual-real-combination-higher-learning-satisfaction.md) — related
+- [Satisfied and unsatisfied students did not differ significantly in self-perceived skill ratings in either teaching group](no-satisfaction-skill-rating-difference-satisfied-unsatisfied.md) — related

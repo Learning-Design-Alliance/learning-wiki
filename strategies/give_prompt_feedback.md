@@ -63,6 +63,7 @@ Feedback is among the most powerful influences on achievement, but its effects a
 - [Metacognitive feedback with delay penalties proportional to value-of-computation differences](delay-penalty-metacognitive-feedback.md)
 - [Prioritize teacher-provided, content-specific feedback in K-12 settings, and build students' capacity to give peer feedback](prioritize-teacher-content-specific-feedback-k12.md)
 - [Model constructive evaluation by having the teacher openly improve through students' suggestions, so students learn that timely, constructive evaluation benefits both parts](teacher-models-constructive-evaluation.md)
+- [Design assessment so students can act on feedback and close the performance gap](closing-the-gap-resubmission-strategies.md)
 
 ## Examples
 - A tutor acknowledges a tutee's successes, names the single most important error, and assigns follow-up problems that give immediate feedback on whether the correction stuck.

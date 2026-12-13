@@ -51,3 +51,4 @@ Limitation finding within the Time dimension's automated precision feedback them
 ## Related Claims
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](vr-simulation-improves-ortho-technical-proficiency.md) — related
 - [Teachers reported that rubric-aligned AI feedback saved time on repetitive comments, enabling focus on higher-order instruction](teachers-report-time-savings-higher-order-instruction.md) — related
+- [Frequent regular feedback enables better student monitoring and self-regulation of progress (Gibbs and Simpson, attributed)](frequent-regular-feedback-self-regulation.md) — related

@@ -73,3 +73,4 @@ Experiment 1 correlational analyses of reselection with memory beliefs, working 
 - [Younger and older adults select study items in an easy-to-difficult order, consistent with the region of proximal learning model](rpl-easy-to-difficult-selection-both-ages.md) — related
 - [Training metacognitive self-regulation (self-testing plus selective restudy) produced greater paired-associate learning improvements in older adults than traditional encoding-strategy training when study was self-paced](metacognitive-selfregulation-training-beats-strategy-training.md) — related
 - [Dispositional performance goals negatively predict memory self-efficacy in younger and older adults](performance-goals-predict-lower-memory-self-efficacy.md) — related
+- [Item selection depends on mastery goals: learners choose yet-to-be-learned items when mastery is possible but the easiest unlearned items when mastery is impossible](rpl-selection-depends-on-mastery-goal.md) — related

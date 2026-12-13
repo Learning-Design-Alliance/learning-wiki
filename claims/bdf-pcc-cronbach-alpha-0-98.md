@@ -48,3 +48,4 @@ Reliability analysis reported in the Results section of the multisource feedback
 - [Cronbach's alpha equals the reliability of the scale score under classical test theory, domain sampling, and generalizability theory, and should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — a broader claim this one bears on
 - [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the test is not working as intended](high-alpha-indicates-domain-knowledge-test-failure.md) — related
 - [The scale shows high internal consistency, with total Cronbach's α of 0.984 and dimension coefficients from 0.947 to 0.978](scale-cronbach-alpha-high-internal-consistency.md) — related
+- [Alpha is affected by test length, so a high alpha does not always mean high internal consistency](alpha-affected-by-test-length.md) — related

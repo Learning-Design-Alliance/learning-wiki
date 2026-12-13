@@ -65,3 +65,4 @@ Questionnaire survey of both groups (n = 40 each) on satisfaction and self-perce
 - [DDBOO students rated learning interest, motivation, self-learning skill, knowledge mastery, teamwork, problem-solving and innovation higher than LBL students](ddboo-higher-self-perceived-competence.md) — related
 - [71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability](cbl-student-perception-favorable.md) — related
 - [The experimental group reported higher learning-effectiveness satisfaction than the control group across seven dimensions, each statistically significant](virtual-real-combination-higher-learning-satisfaction.md) — related
+- [Satisfied and unsatisfied students did not differ significantly in self-perceived skill ratings in either teaching group](no-satisfaction-skill-rating-difference-satisfied-unsatisfied.md) — related

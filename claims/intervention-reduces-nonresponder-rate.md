@@ -69,3 +69,4 @@ Subgroup analysis of children with IEPs in the earlier study, comparing nonrespo
 - [For first-grade nonresponders, PALS showed no statistically significant effects on seven alphabetics outcomes compared with adult tutoring](pals-first-grade-alphabetics-indeterminate-versus-adult-tutoring.md)
 - [For first-grade nonresponders, PALS showed a substantively important negative (but statistically non-significant) effect on reading comprehension versus adult tutoring](pals-mcmaster-comprehension-negative-effect.md)
 - [Peer-Assisted Literacy Strategies showed a substantively important positive (but statistically non-significant) effect on WRMT-R Passage Comprehension for first graders](pals-mathes-babyak-positive-comprehension-effect.md)
+- [The interventions substantially reduced the proportion of children remaining below the 30th percentile in reading at the end of first grade, with gains persisting one year later](reduced-poor-reader-proportion.md) — related

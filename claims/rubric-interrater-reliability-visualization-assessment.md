@@ -60,3 +60,4 @@ Two authors independently scored all blinded submissions across T0–T2 after ca
 - [Surgical triage agreement improved over the four-week rotation, from strong to almost perfect](triage-agreement-learning-curve.md) — related
 - [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related
 - [Interrater reliability of the EnTPACK rubric across all three datasets reached a Cohen's Kappa of 0.704.](entpack-rubric-kappa-0704-three-datasets.md) — related
+- [No statistically significant interaction between encoders and question prompt type, with substantial-to-nearly-perfect physician interrater agreement](no-encoder-prompt-type-interaction-usmle.md) — related

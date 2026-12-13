@@ -54,3 +54,4 @@ Moderator analysis of the pooled studies on game characteristics. The review rep
 - [Estimated effects of game-based learning on motivation and engagement are sensitive to study duration and sample size](motivation-engagement-effects-sensitive-study-characteristics.md) — related
 - [Courses shorter than one semester show larger synchronous learning effects than semester-long or longer courses](course-duration-moderates-sol-effects.md) — related
 - [Mean SAT performance increased with longer total test sessions, contradicting the expectation that longer tests impair performance](ackerman-kanfer-sat-performance-increased-longer-sessions.md) — related
+- [Spacing of study sessions and video modality mediate learning attitude effects in flipped classrooms](spacing-and-video-modality-mediate-learning-attitude.md) — related

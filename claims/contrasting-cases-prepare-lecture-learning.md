@@ -70,3 +70,4 @@ A third condition analyzed the contrasting cases a second time instead of hearin
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — a broader claim this one bears on
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
 - [Over-assimilating new problems to everyday intuitions produces wrong decisions, whereas formulating learning goals from contrasting cases supports adaptive expertise](assimilation-impedes-adaptive-learning-goals-support.md) — related
+- [Analyzing contrasting cases before a lecture leads students to predict outcomes using the concepts exemplified in the cases they analyzed, in a crossover interaction](contrasting-cases-before-lecture-crossover-predictions.md) — related

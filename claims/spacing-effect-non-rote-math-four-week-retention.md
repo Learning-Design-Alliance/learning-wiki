@@ -53,3 +53,4 @@ Randomized experiment (Experiment 1) with 116 undergraduates randomly assigned t
 - [Spacing mathematics practice across weeks raised Year 7 students' test scores a month later and made their score predictions more accurate than massed practice](spaced-math-practice-raises-scores-and-calibration.md) — related
 - [Relearning-to-criterion designs confound distribution of practice with amount of second-session practice](relearning-confound-distributed-practice-designs.md) — related
 - [Distributed (spaced) learning is reported to work best compared with massed study in one long session](distributed-practice-beats-cramming-principle.md) — a broader claim this one bears on
+- [Spacing effects generalize to math skill learning: spacing had no effect at a 1-week retention interval but a substantial effect at 4 weeks](spacing-effect-math-problem-solving.md) — related

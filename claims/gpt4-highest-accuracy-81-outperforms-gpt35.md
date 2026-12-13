@@ -94,3 +94,4 @@ Subgroup analysis by LLM type across the 36 included studies (GPT-4 n=30, GPT-3.
 - [Large language models scored at or above passing thresholds on some medical exams but performed modestly or poorly on others, with highly variable performance in non-English languages](llm-medical-exam-performance-mixed.md) — related
 - [GPT-4 outperformed ChatGPT-3.5 on medical exams, while ChatGPT-3.5 outperformed earlier GPT models](gpt-4-outperformed-chatgpt-35-medical-exams.md) — possibly the same claim (merge candidate)
 - [ChatGPT-4.0 answers orthopedics-related MCQs with 70.60% accuracy across 1051 questions](chatgpt-4-orthopedics-mcq-70-6-percent-accuracy.md) — a narrower finding that bears on this claim
+- [ChatGPT achieves 44-64% accuracy across four USMLE-aligned question sets, exceeding the 60% passing benchmark on NBME-Free-Step1](chatgpt-usmle-accuracy-four-datasets.md) — related

@@ -59,3 +59,4 @@ Latent variable regression in a 230-participant SEM study (fluid intelligence an
 - [Intelligence and creativity share more variance than the traditional assumption of distinct abilities holds](intelligence-creativity-more-in-common.md) — related
 - [Working memory capacity correlates strongly with fluid intelligence (r between .72 and .85 in meta-analyses) but less with g (r = .48)](wmc-fluid-reasoning-meta-analytic-correlation.md) — related
 - [Latent factors for updating, shifting, and inhibition show medium to large inter-correlations, and nested-factor studies find a robust general executive function dimension](ef-latent-factors-correlated-general-dimension.md) — related
+- [Individual differences in the three executive functions (updating, shifting, inhibition) show both unity and diversity: the EF latent variables correlate substantially but far from perfectly](ef-unity-diversity-latent-correlations.md) — related

@@ -30,6 +30,7 @@ A branded phonological-awareness and decoding intervention developed by Lindamoo
 
 ## Components
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
+- **Lindamood Phoneme Sequencing Program (LIPS) with specially developed computer practice software and Poppin Readers**: The Lindamood Phoneme Sequencing Program for Reading, Spelling, and Speech (Lindamood & Lindamood, 1998) provides explicit instruction in phonemic awareness by leading children to discover and label the articulatory gestures associated with each phoneme, followed by tracking activities using mouth/form pictures, colored blocks, and letters. Specially developed software mimicked the teachers' activities and feedback, and a computerized version of the Poppin Readers with highly decodable text supported independent text reading. A significant portion of instructional time establishes oral motor awareness as an aid to decoding and encoding. (Torgesen JK et al. (2010))
 
 ### Claims
 - [The evidence base for LiPS with students with learning disabilities is small: one RCT met WWC standards out of 31 reviewed studies](../claims/lips-evidence-base-small-one-rct.md) [~W]
@@ -52,9 +53,9 @@ A branded phonological-awareness and decoding intervention developed by Lindamoo
 ## Key Sources
 - What Works Clearinghouse, U.S. Department of Education. (2010). What Works Clearinghouse Intervention Report: Lindamood Phoneme Sequencing® (LiPS®). Students with Learning Disabilities. https://ies.ed.gov/ncee/wwc/InterventionReport/279
 - Lindamood Phoneme Sequencing® (LiPS®): Beginning Reading. (2015). What Works Clearinghouse Intervention Report, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/280
-
 <!-- merged 2026-10-10 from elements/lindamood-phoneme-sequencing-lips-program ("Lindamood Phoneme Sequencing® (LiPS®) program"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Lindamood Phoneme Sequencing® (LiPS®): Beginning Reading. (2015). What Works Clearinghouse Intervention Report, U.S. Department of Education. https://ies.ed.gov/ncee/wwc/InterventionReport/280
+- Torgesen JK, Wagner RK, Rashotte CA, Herron J, Lindamood P. (2010). Computer assisted instruction to prevent early reading difficulties in students at risk for dyslexia: Outcomes from two instructional approaches. Ann Dyslexia. https://doi.org/10.1007/s11881-009-0032-y
 
 # Lindamood Phoneme Sequencing® (LiPS®) program
 

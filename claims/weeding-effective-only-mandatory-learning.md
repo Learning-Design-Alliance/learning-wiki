@@ -51,3 +51,4 @@ The review reports a recent study contrasting mandatory versus voluntary learnin
 - [Weeding extraneous information such as music and complex backgrounds improves retention and transfer from video](weeding-extraneous-content-improves-video-learning.md) — related
 - [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — related
 - [Kennedy's (2016) review finds programs fostering teachers' intellectual involvement and voluntary enrollment tended to be more effective at improving student achievement](kennedy-2016-voluntary-intellectual-involvement-effective.md) — related
+- [Constructs related to social influence were significant in mandatory settings but not significant in voluntary settings](social-influence-significant-only-mandatory-settings.md) — related

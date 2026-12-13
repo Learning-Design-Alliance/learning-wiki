@@ -64,3 +64,4 @@ Mixed effects models on the same cluster-randomized trial (Table 4): interventio
 - [P3 amplitude was not modulated by either fitness or a single bout of aerobic exercise in children](p3-not-modulated-fitness-single-bout-stroth-2009.md) — related
 - [Intervention children increased their physical activity knowledge significantly more than control children over the 8-month study](abc-physical-activity-knowledge-gain.md) — related
 - [Both the yoga and physical exercise groups showed significant increases in BMI and in the number of sit-ups in 30 seconds over three months](bmi-situps-increased-both-groups.md) — related
+- [Physical fitness and physical activity are positively associated with children's cognitive functioning, with an Evidence Category rating of B](pa-fitness-positive-association-child-cognition-category-b.md) — related

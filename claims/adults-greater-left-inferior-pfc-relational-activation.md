@@ -54,3 +54,4 @@ Voxel-wise analysis within the relational-integration network found only one reg
 - [Age-related increases in dorsolateral PFC recruitment during encoding are most evident when tasks explicitly engage controlled processes](dlpfc-encoding-recruitment-controlled-tasks.md) — related
 - [Divergent thinking performance (AU-score) positively correlates with left IFG/MFG activation for AU relative to OC trials](au-performance-correlates-left-ifg-mfg-activation.md) — related
 - [Relational integration is less accurate and slower than single-relation matching regardless of audience or age](relational-harder-than-control-main-effect.md) — related
+- [With development, EF task performance shows increased localization and efficiency of neural activity, with children showing greater activation volume than adults](ef-neural-localization-efficiency.md) — related

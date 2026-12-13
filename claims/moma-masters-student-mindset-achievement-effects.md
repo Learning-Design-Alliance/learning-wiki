@@ -56,3 +56,4 @@ In the cluster-randomized trial, the master's-student condition (28 classes, n =
 - [A classroom-delivered relevance intervention raised ninth-graders' utility value at 3-month follow-up in both delivery conditions, despite an average decline in self-reported utility value](moma-utility-value-effectiveness-scale.md) — related
 - [Prior fixed mindset was not an important predictor of intervention effectiveness despite the intervention reducing fixed mindset.](prior-mindset-not-a-key-moderator.md) — related
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related
+- [Teacher-focused growth mindset interventions delivered to and by classroom teachers have so far shown no discernable effects on student achievement](teacher-mindset-interventions-null-effects.md) — related

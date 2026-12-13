@@ -125,3 +125,4 @@ Undergraduates read educational texts (textbook chapters or a Scientific America
 - [Explaining to a fictitious student outperformed restudying for conceptual knowledge acquisition, with evidence limited to video and oral explanation modes](explaining-fictitious-student-beats-restudying.md) — related
 - [Practice testing substantially boosts student learning compared with rereading, especially when tests require recall from memory](practice-testing-boosts-retention-versus-rereading.md) — related
 - [Rereading shows inconsistent and possibly short-lived benefits, and highlighting has failed to help students across populations](rereading-and-highlighting-weak-effects.md) — a broader claim this one bears on
+- [Testing effects with educational materials reflect processes beyond reexposure, since testing often beats additional study of the same target material](testing-effect-exceeds-restudy.md) — related

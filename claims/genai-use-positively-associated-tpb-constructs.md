@@ -62,3 +62,5 @@ Direct-path results from the structural equation model of the 1243-student surve
 - [The game showed a small improvement over time in Theory of Planned Behaviour variables but no significant condition effect on attitudes, intentions or behaviour](tpb-time-effect-no-condition-effect.md) — related
 - [Perceived usefulness of AI positively and significantly predicted behavioral intention toward AI, with a small effect](perceived-usefulness-predicts-behavioral-intention-ai.md) — related
 - [Attitude and subjective norm, but not self-efficacy or TPACK, significantly predicted pre-service teachers' behavioral intention to use digital incremental scaffolds](attitude-and-subjective-norm-predict-scaffold-intention.md) — related
+- [Perceived behavioral control became a significant direct determinant of use over and above intention with increasing experience (at T3)](pbc-direct-determinant-use-increasing-experience.md) — related
+- [Prediction of intentions from attitudes and subjective norms was better under conditions requiring careful responding](tpb-careful-responding-improves-prediction.md) — related

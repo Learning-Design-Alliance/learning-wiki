@@ -97,3 +97,5 @@ Chi-squared tests on survey data from 327 students compared perceptions across f
 - [Most experimental-group students perceived the design thinking project as positively impacting their academic training and the practical applicability of mathematics](dt-project-positive-student-perception.md) — related
 - [71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability](cbl-student-perception-favorable.md) — related
 - [Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability](tfc-student-experience-reported-competency-gains.md) — related
+- [Satisfied and unsatisfied students did not differ significantly in self-perceived skill ratings in either teaching group](no-satisfaction-skill-rating-difference-satisfied-unsatisfied.md) — related
+- [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related

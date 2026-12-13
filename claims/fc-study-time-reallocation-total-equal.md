@@ -65,3 +65,4 @@ Self-reported study times recorded through the course's online studying platform
 - [Extra instructional time raised flipped learning effects, while formative assessment and feedback and instructor consistency showed no effects](flipped-confounds-time-feedback-instructor.md) — related
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — possibly the same claim (merge candidate)
 - [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related
+- [PBL–CBL students spent significantly more recorded time preparing before class than traditional-group students](pbl-cbl-more-preclass-preparation-time.md) — related

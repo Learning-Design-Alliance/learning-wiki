@@ -49,6 +49,7 @@ The article recommends that, given ChatGPT-4.0's demonstrated proficiency on the
 - [Use AI language models as adjunctive tools in medical education, especially for test preparation or knowledge reinforcement](ai-adjunctive-tool-medical-education-test-prep.md)
 - [Integrate AI tools into A-SPIRE's practical stages as an adjunct to human expertise, with ethical oversight](ai-integration-into-a-spire-practical-stages.md)
 - [Assess social sensibility and multitasking in residency applicants using OSCEs, situational judgment tests and simulated multitasking scenarios](og-residency-selection-assessment-strategies.md)
+- [Use ChatGPT as a dialogic adjunct or surrogate for small-group education in medical studying](chatgpt-small-group-education-adjunct-strategy.md)
 
 ## Examples
 -

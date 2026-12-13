@@ -13,7 +13,7 @@ generated:
 # Arithmetic Fact Retrieval
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 65 claims (42 show a difference, 10 mixed, 13 no difference) · 32 studies (19 causal, 11 associational, 2 review), `q2`–`q3` · 11 of 32 report an effect size · 62 claims rest on one study
+> **Evidence** · 68 claims (45 show a difference, 10 mixed, 13 no difference) · 35 studies (21 causal, 12 associational, 2 review), `q2`–`q3` · 11 of 35 report an effect size · 65 claims rest on one study
 
 ## Description
 Arithmetic fact retrieval is the ability to pull basic number combinations (3 + 4, 6 × 7) from long-term memory efficiently, accurately and flexibly, rather than working them out each time, so that they can be used inside larger calculations. It is usually assessed by having learners solve simple problems while their strategy is observed or self-reported (did they retrieve the answer or count it out?), and, for a fuller picture of accuracy, flexibility and efficiency, through interviews, observations and short untimed quizzes.
@@ -112,6 +112,9 @@ Facts are usually in place by the end of primary school, but the Learner Variabi
 - [Speeded practice produced larger immediate effects than non-speeded practice on proximal arithmetic outcomes](../claims/speeded-practice-larger-immediate-effects-than-nonspeeded.md) [+M] — measured as an outcome of the instruction studied
 - [Schema teaching produced significantly lower post-test error rates in mental addition and subtraction than traditional drill](../claims/schema-teaching-lower-mental-arithmetic-error-rates.md) [+W] — measured as an outcome of the instruction studied
 - [Hippocampal-prefrontal connectivity predicts arithmetic fact retrieval gains and tutoring-related improvement in children](../claims/hippocampal-pfc-connectivity-predicts-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Delayed feedback outperforms immediate feedback on delayed final tests of facts](../claims/delayed-feedback-better-than-immediate.md) [+M] — measured as an outcome of the instruction studied
+- [In an actual college course, both short-answer and multiple-choice quizzes raised unit-exam performance relative to unquizzed content, while focused reading of the facts did not](../claims/classroom-quizzing-boosts-unit-exams.md) [+M] — measured as an outcome of the instruction studied
+- [Simple addition fact retrieval predicted early word reading scores, the only mathematical cognition predictor of reading](../claims/addition-retrieval-predicts-word-reading.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Open-ended formats** (Kling & Bay-William, 2014): Using a range of measures including student interviews, observations, writing prompts, and short, untimed quizzes around solving simple arithmetic problems can help capture students' accuracy, flexibility, and efficiency which are core components of Arithmetic Fact Retrieval.

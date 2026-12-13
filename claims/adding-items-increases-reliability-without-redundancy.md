@@ -52,3 +52,5 @@ Theoretical argument from the alpha formula: since error variance depends on the
 - [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](alpha-not-reliability-knowledge-tests.md) — related
 - [Number-right scoring yields substantially lower progress test reliability than formula scoring](nr-scoring-lower-reliability-than-fs-progress-tests.md) — related
 - [Effective test length can be derived analytically from a score's mean, variance, and reliability coefficient, and it increases with the possible score range](effective-length-estimated-from-reliability.md) — related
+- [Alpha is affected by test length, so a high alpha does not always mean high internal consistency](alpha-affected-by-test-length.md) — related
+- [A very high value of alpha may be undesirable when developing a test, as it can indicate inefficient redundancy of items](very-high-alpha-may-indicate-redundancy.md) — related

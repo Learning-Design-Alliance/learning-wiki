@@ -68,6 +68,7 @@ Formative evaluation is among the highest-yield interventions in education; revi
 - [Support tutorless PBL with ongoing formative assessment and daily feedback](formative-assessment-support-tutorless-pbl.md)
 - [Use a five-question PI compliance checklist when designing course material](pi-compliance-checklist-strategy.md)
 - [Combine formative assessment throughout the course with summative assessment at course end](formative-summative-assessment-synergy-pbl-legal.md)
+- [Design assessment so students can act on feedback and close the performance gap](closing-the-gap-resubmission-strategies.md)
 
 ## Examples
 - **Dylan Wiliam's "minute paper" routine** — end each class with one question on what was learned and one on what remains unclear; open the next class by addressing the patterns.

@@ -60,3 +60,4 @@ Comparison analysis restricting PSID-CDS to ages 6–11 to mirror ECLS-K:2011: "
 - [Math achievement growth from preschool through second grade is best characterized by a latent basis curve rather than linear, exponential, or quadratic functions](latent-basis-best-fit-math-growth.md) — related
 - [Growth models show substantial variability in the shape and rate of learning, but no statistically significant EAPGS associations with that variation](growth-models-pgs-null-shape-rate.md) — related
 - [A quadratic model provides the best characterization of age-related change in processing speed between 5 and 18 years of age](quadratic-model-best-describes-processing-speed-development.md) — related
+- [Working memory develops linearly from preschool through adolescence, with the age of mastery depending on task complexity rather than content domain](wm-linear-trajectory-complexity-dependent.md) — related

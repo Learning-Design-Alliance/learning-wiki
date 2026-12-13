@@ -56,3 +56,4 @@ Narrative review statement attributed to Baddeley (1996). The article notes some
 - [Lesion evidence links written-language processes to language, working memory, and other cognitive skills](written-language-neural-instantiation-relates-cognitive-skills.md)
 - [Distinct neural substrates selectively support orthographic long-term memory and orthographic working memory in spelling](selective-substrates-orthographic-ltm-versus-wm.md) — related
 - [Processing speed is linked to working memory in both studies, but its link to short-term memory is inconsistent across studies](processing-speed-links-wm-consistent-stm-inconsistent.md) — a narrower finding that bears on this claim
+- [Working memory (holding and manipulating information) is distinct from short-term memory (just holding information)](working-memory-distinct-from-short-term-memory.md) — possibly the same claim (merge candidate)

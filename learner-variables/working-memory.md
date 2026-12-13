@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 215 claims (121 show a difference, 60 mixed, 34 no difference) · 175 studies (74 causal, 37 associational, 29 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 37 of 175 report an effect size · 206 claims rest on one study
+> **Evidence** · 216 claims (121 show a difference, 60 mixed, 35 no difference) · 176 studies (75 causal, 37 associational, 29 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 3 design), `q1`–`q4` · 37 of 176 report an effect size · 207 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -261,6 +261,7 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [A low-GI breakfast improved short-term memory in girls only on the backward digit span task, with a significant treatment × sex interaction](../claims/low-gi-breakfast-short-term-memory-girls.md) [~M] — measured as an outcome of the instruction studied
 - [The authors conclude that near-transfer gains from working memory training largely represent a narrow task-specific training effect rather than an increase in working memory as a cognitive function](../claims/wm-near-transfer-narrow-task-effect-interpretation.md) [-M] — measured as an outcome of the instruction studied
 - [Connecting abstract math content to concrete bodily experience is expected to optimize comprehension and memory, and breaking up cognitive load is expected to limit working memory overload](../claims/bodily-experience-math-comprehension-rationale.md) [+W] — measured as an outcome of the instruction studied
+- [The training-related gain in fluid intelligence is not restricted by initial fluid intelligence or initial working-memory capacity](../claims/gf-gain-independent-of-initial-ability.md) [-M] — an instructional effect differs with it
 
 ## The evidence by question
 

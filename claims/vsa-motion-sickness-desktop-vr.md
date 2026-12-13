@@ -76,3 +76,4 @@ Study 1 ANCOVA interaction term on motion sickness was a non-significant tendenc
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
 - [Cybersickness increases over time in VR simulation regardless of movement condition](cybersickness-increases-over-time-vr.md) — related
 - [Visuospatial ability was weakly and negligibly associated with bellringer and VR question success, and unrelated to cybersickness](mrt-negligible-association-br-success.md) — reports the opposite
+- [External factors including usability, cyber sickness, prior experience, and individual differences moderate IVR learning](external-factors-moderate-ivr-learning.md) — a broader claim this one bears on

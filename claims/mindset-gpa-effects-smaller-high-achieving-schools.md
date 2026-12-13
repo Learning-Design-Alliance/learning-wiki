@@ -59,3 +59,6 @@ Pre-registered moderation test in the national experiment, standardized β = −
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related
 - [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related
 - [Challenge-seeking significantly mediated the intervention's GPA impact among low-achieving students only in medium-achieving schools, not in low- or high-achieving schools](challenge-seeking-mediation-medium-achieving-schools.md) — related
+- [Growth-mindset intervention gains in 9th-grade GPA were greatest in schools where peers sought out academic challenges](growth-mindset-gains-greatest-in-challenge-seeking-schools.md) — related
+- [Mindset intervention effects are moderated by context: effects were larger where peers showed challenge-seeking norms and teachers endorsed growth mindsets](nslm-context-moderation-peer-teacher.md) — related
+- [The NSLM online growth mindset intervention improved grades for lower-achieving 9th graders and increased advanced math course-taking](nslm-intervention-lower-achievers-grades.md) — related

@@ -52,3 +52,4 @@ Regression results reported in Results and Table 2: negative emotional functioni
 - [A latent global non-cognitive factor predicts a latent three-year GPA factor, explaining 27–29% of its variance](latent-noncognitive-factor-predicts-latent-gpa-27-29-percent.md) — related
 - [A three-predictor regression model (Source, APTTD, positive emotion) explains 32% of variance in group project grades](regression-model-32-percent-variance-grades.md) — related
 - [A reduced set of non-cognitive factors alone explains 17–25% of the variance in university GPA across three years of a degree](noncognitive-factors-explain-17-25-percent-gpa-variance-three-years.md) — related
+- [Summary constructs of positive and negative affect independently predict achievement, but positive affect did not significantly predict test scores](positive-negative-affect-independent-prediction.md) — related

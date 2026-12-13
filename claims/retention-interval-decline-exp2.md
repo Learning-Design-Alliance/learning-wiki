@@ -53,3 +53,4 @@ Experiment 2 (100 undergraduates, Hi vs Lo Massers, 1- or 4-week RI) showed "the
 - [Retention declines with interval (time-dependent forgetting) across images, details, and details-per-image measures](time-dependent-forgetting-across-intervals.md) — related
 - [Skills taught with hands-on simulator practice are retained better at 4 weeks, and lecture-only teaching shows the greatest learning decay](simulator-practice-better-four-week-retention.md) — related
 - [Distributing 10 mathematics practice problems across two sessions sharply outperforms massing the same 10 problems at a four-week retention interval](spacing-effect-non-rote-math-four-week-retention.md) — related
+- [Spacing effects generalize to math skill learning: spacing had no effect at a 1-week retention interval but a substantial effect at 4 weeks](spacing-effect-math-problem-solving.md) — related

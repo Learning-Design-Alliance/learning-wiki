@@ -52,3 +52,4 @@ Recent study (DeMaster, Pathman, & Ghetti, 2012, as reviewed) reporting developm
 - [Aerobic fitness and diet affect hippocampal volume and predict episodic memory differences, with effects possibly magnified in childhood](aerobic-fitness-diet-hippocampus-episodic-memory.md) — related
 - [The anterior hippocampus becomes functionally specialized for episodic memory around the transition to adolescence](anterior-hippocampus-functional-specialization-adolescence.md) — related
 - [Hippocampal engagement during problem solving rises in middle childhood and then decreases to adult-like levels by adolescence](hippocampal-engagement-inverted-u-development.md) — related
+- [Physical activity and fitness relate to brain structure and function in regions supporting executive function and memory, with selective rather than global effects](pa-fitness-brain-structure-function-selective.md) — related

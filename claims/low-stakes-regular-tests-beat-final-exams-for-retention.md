@@ -50,3 +50,4 @@ The review's synthesis of cognitive psychology studies of the testing effect (Th
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
+- [The benefits of short-answer quizzing extended to a cumulative final about 40 days later, whereas the benefits of multiple-choice quizzes did not continue to the final examination](short-answer-benefits-persist-to-cumulative-final.md) — a narrower finding that bears on this claim

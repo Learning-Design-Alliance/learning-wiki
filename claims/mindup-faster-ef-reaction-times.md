@@ -75,3 +75,4 @@ Multilevel modeling of posttest RTs on the hearts and flowers incongruent condit
 - [The group-play MVPA intervention produced faster decreases in reaction time on EF tasks than usual activity](group-play-mvpa-improves-ef-reaction-time.md) — related
 - [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related
 - [A single bout of aerobic exercise improved response accuracy and increased P3 amplitude relative to seated rest in preadolescent children](acute-exercise-p3-accuracy-flanker-hillman-2009b.md) — related
+- [Improved metacognition, such as slowing responses on shift trials to preserve accuracy, may be one mechanism of developing accurate set-shifting](metacognition-mechanism-shifting.md) — related

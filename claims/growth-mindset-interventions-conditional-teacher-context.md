@@ -94,3 +94,6 @@ The review reports that meta-analyses find benefits concentrated among "economic
 - [The growth mindset intervention significantly increased low-achieving 9th graders' GPA by 0.213 grade points in the population of schools, with significant between-school variation in the impact](nslm-gpa-gain-low-achievers-0-213.md) — related
 - [Automated, interactive feedback in mathematics was particularly effective in enhancing engagement and academic performance among educationally disadvantaged students](automated-interactive-feedback-disadvantaged-engagement.md) — related
 - [Positive teacher expectations, support and motivation have progressive effects on students, particularly lower-income students](teacher-expectations-support-lower-income-students.md) — related
+- [Faculty fixed mindset beliefs are more strongly associated with lower course performance among URM students than among non-URM students](faculty-fixed-mindset-urm-grade-gap-interaction.md) — related
+- [The NSLM online growth mindset intervention improved grades for lower-achieving 9th graders and increased advanced math course-taking](nslm-intervention-lower-achievers-grades.md) — related
+- [Teacher-focused growth mindset interventions delivered to and by classroom teachers have so far shown no discernable effects on student achievement](teacher-mindset-interventions-null-effects.md) — related

@@ -56,3 +56,4 @@ Comparison of self-reported study times before and after class between the two g
 - [Students spent more time preparing all learning objectives under PBL 2.0, but less or equal time on their own assigned objective](pbl2-0-more-preparation-time-all-objectives.md) — related
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — related
 - [Students spent less total time doing activities than reading pages, arguing against time-on-task as an explanation for the doing advantage](doing-time-less-than-reading-time.md) — related
+- [PBL–CBL students spent significantly more recorded time preparing before class than traditional-group students](pbl-cbl-more-preclass-preparation-time.md) — related

@@ -56,3 +56,4 @@ Post-teaching questionnaire survey in the randomized comparison, rated on a 5-le
 - [BOPPPS/FC-CBL residents self-rated their teamwork and clinical thinking higher than LBL residents on a five-point questionnaire](boppps-fc-cbl-higher-teamwork-clinical-thinking.md) — related
 - [Difference in learning targeted ratings between the DDBOO and LBL groups was not statistically significant](ddboo-learning-targeted-not-significant.md) — reports the opposite
 - [Most DDBOO students reported improved study habits and more dynamic classroom interaction](ddboo-student-feedback-study-habits.md) — related
+- [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related

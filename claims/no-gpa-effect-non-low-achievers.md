@@ -53,3 +53,4 @@ Weighted population-average estimate for non-low-achieving students in the same 
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [The growth mindset intervention increased tenth-grade advanced mathematics course enrolment overall, with larger gains in the highest-achieving schools](growth-mindset-increases-advanced-math-enrolment.md) — related
 - [Mind-set interventions show weak overall effects on achievement, with some support that low-SES or academically at-risk students might benefit](mindset-intervention-effects-weak-subgroup-benefit.md) — a broader claim this one bears on
+- [The NSLM online growth mindset intervention improved grades for lower-achieving 9th graders and increased advanced math course-taking](nslm-intervention-lower-achievers-grades.md) — related

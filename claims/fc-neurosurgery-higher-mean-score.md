@@ -59,3 +59,4 @@ Quasi-experimental comparison of four teaching units in the 2021/2022 academic y
 - [Final-exam mean differences between flipped and non-flipped students were not statistically significant, with only three non-flipped students sitting the final](flipped-final-exam-no-significant-difference.md) — related
 - [Across the three unit exams, exam performance was significantly higher in the blended learning semester than in the traditional baseline semester (partial η2 = 0.14)](blended-semester-higher-exam-performance.md) — related
 - [Flipped classroom teaching significantly improves medical students' physiology final exam scores compared with traditional lecture teaching](fc-improves-physiology-exam-scores.md) — related
+- [Continuously reviewing learning objectives is associated with significantly higher grades in flipped classrooms](reviewing-learning-objectives-higher-grades.md) — related

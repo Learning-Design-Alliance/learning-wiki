@@ -54,3 +54,4 @@ Longitudinal ML analysis of the same matched cohort testing each well-being comp
 - [Greater composite youth subjective well-being predicts higher NAPLAN Numeracy scores 7–8 months later, controlling for prior scores and confounders, but does not significantly predict Reading scores](wellbeing-index-predicts-numeracy-not-reading.md) — related
 - [Baseline depressive symptoms, but not anxiety symptoms, predict lower GPA at six-month follow-up, though not after controlling for baseline GPA](depression-not-anxiety-predicts-followup-gpa.md) — related
 - [NAPLAN testing elevates student stress and anxiety, with feelings intense among older students](naplan-student-anxiety-stress.md) — related
+- [Summary constructs of positive and negative affect independently predict achievement, but positive affect did not significantly predict test scores](positive-negative-affect-independent-prediction.md) — related

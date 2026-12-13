@@ -68,3 +68,4 @@ Path analysis mediation model (final pruned model) fitted to longitudinal data f
 - [Adding specific fluency–fluency and word-problem–comprehension paths does not improve the domain-general model](specific-domain-paths-no-improvement-masem.md) — related
 - [Word problems correlate more strongly with reading comprehension (r=0.50) than with reading fluency (r=0.41)](word-problems-reading-comprehension-stronger-than-fluency.md) — related
 - [A domain-general factor explains most of the covariance between reading and mathematics, leaving only 8% residual variance](domain-general-factor-explains-reading-math-covariance.md) — related
+- [Simple addition fact retrieval predicted early word reading scores, the only mathematical cognition predictor of reading](addition-retrieval-predicts-word-reading.md) — related

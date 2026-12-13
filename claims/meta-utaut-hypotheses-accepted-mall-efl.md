@@ -57,3 +57,4 @@ Cross-sectional online survey of 396 MALL users in EFL contexts, analyzed with P
 - [MALL effect sizes show no visible correlation with grade level or sample size](mall-effect-independent-of-grade-and-sample-size.md) — related
 - [In extended UTAUT models, attitude is a significant positive predictor of both behavioral intention and use behavior](attitude-significant-predictor-bi-ub-utaut.md) — related
 - Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
+- [The hypothesized intention-by-perceived-control interaction received little empirical support](tpb-intention-control-interaction-unsupported.md) — related

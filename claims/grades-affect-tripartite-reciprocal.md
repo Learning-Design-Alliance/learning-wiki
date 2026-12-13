@@ -54,3 +54,4 @@ Tripartite RI-CLPM combining all seven emotions into higher-order positive and n
 - [Negative affective reactions mediate the grades-to-emotional-engagement link but not the grades-to-behavioral-engagement link](negative-affect-mediation-emotional-only.md) — related
 - [Boredom and anxiety have negative reciprocal effects with math grades over time](boredom-anxiety-grades-negative-reciprocal.md) — a narrower finding that bears on this claim
 - [Enjoyment and math grades are linked by positive reciprocal effects over time](enjoyment-grades-positive-reciprocal-effects.md) — related
+- [Math achievement reciprocally predicts subsequent emotions: grades positively predict positive emotions and negatively predict negative emotions](achievement-predicts-subsequent-emotions.md) — a narrower finding that bears on this claim

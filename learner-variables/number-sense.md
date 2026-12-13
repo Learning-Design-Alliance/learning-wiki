@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 172 claims (116 show a difference, 33 mixed, 23 no difference) · 76 studies (35 causal, 30 associational, 4 review, 2 qualitative, 2 design, 2 theoretical, 1 quant-synthesis), `q1`–`q4` · 32 of 76 report an effect size · 166 claims rest on one study
+> **Evidence** · 174 claims (117 show a difference, 34 mixed, 23 no difference) · 78 studies (35 causal, 31 associational, 4 review, 2 quant-synthesis, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 33 of 78 report an effect size · 168 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -222,6 +222,8 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [The correlation is higher for fraction estimation than for whole-number estimation](../claims/fraction-estimation-correlates-more-strongly-than-whole-number.md) [~M] — learners who differ on it differ in outcomes
 - [The correlation is significantly positive for bounded number lines but not for unbounded number lines](../claims/bounded-lines-correlate-unbounded-do-not.md) [~M] — learners who differ on it differ in outcomes
 - [The estimation-competence correlation increases with age, mainly because fractions are used more often in older children](../claims/number-line-competence-correlation-increases-with-age.md) [~M] — learners who differ on it differ in outcomes
+- [Number line estimation accuracy in first grade predicts later mathematics achievement growth, with benefits emerging in later grades](../claims/number-line-accuracy-predicts-later-math.md) [~M] — learners who differ on it differ in outcomes
+- [Numerical magnitude comparison is reliably but weakly associated with mathematical competence (overall r = .278)](../claims/magnitude-comparison-competence-overall-r-278.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

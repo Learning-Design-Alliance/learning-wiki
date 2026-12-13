@@ -50,3 +50,4 @@ Randomized controlled trial in 44 Head Start classrooms; CLEO observations of ch
 - [REDI intervention effects on teaching quality are similar for lead and assistant teachers.](redi-effects-similar-lead-assistant-teachers.md) — related
 - [The REDI intervention improves positive emotional climate in Head Start classrooms.](redi-improves-positive-emotional-climate.md) — related
 - [The REDI intervention shows a non-significant trend favoring higher CLASS Instructional Support.](redi-instructional-support-trend.md) — related
+- [The Head Start REDI enrichment produced significant intervention effects on 7 of 11 directly targeted child skills, with effect sizes from .15 to .39](redi-significant-effects-seven-of-eleven-targeted-skills.md) — related

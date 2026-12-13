@@ -52,3 +52,4 @@ The review reports, citing Yoganathan et al, a randomized controlled trial in wh
 - [Final-year medical students learning knot-tying online with household items reported high confidence and ease of use, practicing a median of 7 times before submission](online-knot-tying-high-confidence-self-practice.md) — related
 - [Face-to-face teaching has previously outperformed e-learning and no education for US-guided PVC placement success rates, suggesting blended learning as preferred approach](face-to-face-outperforms-elearning-us-guided-pvc.md) — related
 - [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — related
+- [Enactment after a lesson improves procedural knowledge and transfer in IVR but not video](media-method-interaction-enactment-ivr.md) — related

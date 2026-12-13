@@ -93,3 +93,5 @@ Authors' interpretation citing the Yerkes-Dodson inverted-U hypothesis and evide
 - [In acute interventions, shorter exercise bouts are associated with greater improvements in attention and cognitive flexibility](acute-shorter-bouts-more-effective.md) — possibly the same claim (merge candidate)
 - [Daily 10-min classroom exercise breaks increased children's moderate-to-vigorous physical activity during school hours by 2.9 min per day](exercise-breaks-increase-school-mvpa-2-9-min.md) — related
 - [Evidence is insufficient on whether curriculum-integrated PA breaks or content-free PA breaks more effectively improve academic performance in children](pa-breaks-academic-performance-evidence-gap.md) — related
+- [Acute single bouts of physical activity show beneficial but task-specific and mixed effects on children's cognitive performance](acute-pa-mixed-task-specific-cognition-effects.md) — related
+- [Physical fitness and physical activity are positively associated with children's cognitive functioning, with an Evidence Category rating of B](pa-fitness-positive-association-child-cognition-category-b.md) — related

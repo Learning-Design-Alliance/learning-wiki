@@ -72,3 +72,4 @@ Experiment 1 post-study recall; the printed test is "t (94) = 6.45, p < .001" ov
 - [Judgments of learning are higher for easy than difficult items at all ages and increase with age, confirming the difficulty manipulation aligned with subjective difficulty](jol-difficulty-and-age-effects.md) — related
 - [Study time allocation becomes more strategic with age: older learners allocate relatively more time to difficult items, and the easy-difficult allocation gap is larger in the untimed condition](strategic-study-time-allocation-develops-with-age.md) — reports the opposite
 - [Related word pairs were far better recalled than unrelated pairs, while younger and older adults recalled a similar overall proportion of pairs](relatedness-and-age-main-effects-recall.md) — related
+- [Deliberate item selection and self-perpetuating perseverance can conflict: participants choose easy items but persist longest on difficult ones](selection-perseverance-conflict.md) — related

@@ -58,3 +58,5 @@ The article reports, citing Mnguni et al. (2024b), that zero-order associations 
 - [Changes in attitude, social norms, and intention were not significantly associated with changes in academic achievement](attitude-norms-intention-change-null-achievement.md) — related
 - [Among the extended TPB's additional measures, only past behaviour correlated significantly with intention; social pressure and modelling did not](social-pressure-modelling-no-intention-correlation.md) — related
 - [Perceived power/control beliefs and behavioral intention are the most central dimensions in the network of integrative-qualitative intentional behavior](network-centrality-control-beliefs-intention.md) — related
+- [Intentions and perceived behavioral control combine to predict behavior, with multiple correlations averaging .51](tpb-intention-pbc-predict-behavior-average-r-51.md) — related
+- [Attitudes, subjective norms, and perceived behavioral control predict intentions, with multiple correlations averaging .71](tpb-three-predictors-intention-average-r-71.md) — reports the opposite

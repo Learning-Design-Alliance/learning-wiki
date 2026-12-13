@@ -55,3 +55,5 @@ Reciprocal effects models (latent cross-lagged SEM) of emotions and end-of-year 
 - [Later mathematics achievement did not predict subsequent autonomous motivation over a school year](achievement-does-not-predict-autonomous-motivation.md) — related
 - [Teacher-rated effort has a reciprocal relationship with children's math grades across the primary years](teacher-rated-effort-reciprocal-math-grades.md) — related
 - [Effort and math achievement show a reciprocal longitudinal relationship](reciprocal-effort-achievement-relationship.md) — related
+- [Math achievement reciprocally predicts subsequent emotions: grades positively predict positive emotions and negatively predict negative emotions](achievement-predicts-subsequent-emotions.md) — related
+- [Reciprocal emotion-achievement effects are invariant across the three German school tracks and across one-year intervals (developmental equilibrium)](emotion-achievement-effects-invariant-across-tracks-and-time.md) — related

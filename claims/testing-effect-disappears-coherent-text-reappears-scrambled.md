@@ -71,3 +71,4 @@ The review's account of De Jonge et al.'s experiment 2, which used the same mate
 - [Testing benefits retention over a conservative restudy control, establishing the testing effect as robust](testing-effect-robust-versus-restudy-control.md) — reports the opposite
 - [For a highly coherent text, taking a fill-in-the-blank practice test yields no retention benefit and does not slow forgetting compared to restudy](coherent-text-no-testing-benefit-fill-in-blank.md) — a narrower finding that bears on this claim
 - [For incoherent text presented as a list of facts, testing slows the rate of forgetting compared to restudy](incoherent-material-testing-slows-forgetting.md) — related
+- [Testing reduces the rate of forgetting more than restudying according to power-function fits in two of three experiments, but ANOVA interactions were significant only in Experiment 2](testing-reduces-forgetting-rate-mixed-methods.md) — related

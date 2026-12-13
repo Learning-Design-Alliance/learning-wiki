@@ -60,3 +60,4 @@ Regression analysis reported in the Discussion of results from both school group
 - [No statistically significant gender differences in pretest or posttest mathematics anxiety in either group](peer-tutoring-anxiety-no-gender-differences.md) — related
 - [Female learners scored higher than male learners on all six self-regulated learning indicators](female-higher-srl-indicators.md) — related
 - [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](promehs-sel-moderators-school-gender-disadvantage.md) — related
+- [Females show more mathematics anxiety than males despite similar performance, and mathematics anxiety independently predicts girls' performance after controlling for test anxiety](gender-differences-math-anxiety-girls-performance.md) — related

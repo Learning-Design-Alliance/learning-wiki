@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 344 claims (169 for, 160 mixed, 15 against) · 259 studies (81 causal, 77 associational, 32 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 62 of 259 report an effect size · 323 claims rest on one study
+> **Evidence** · 346 claims (171 for, 160 mixed, 15 against) · 260 studies (81 causal, 77 associational, 33 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 62 of 260 report an effect size · 325 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -392,6 +392,8 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Growth mindset shows a medium pooled correlation (r = 0.49) with performance-phase SRL strategies](../claims/growth-mindset-performance-phase-r049.md) [+W] — attached 2026-12-12 from Xu KM et al. (2025), which proposed "Zimmerman's three-phase cyclical model of self-regulated learning as the review's organizing framework".
 - [Growth mindset shows a large pooled correlation (r = 0.52) with self-reflection-phase strategies such as evaluation, revision, and acting on feedback](../claims/growth-mindset-self-reflection-phase-r052.md) [+W] — attached 2026-12-12 from Xu KM et al. (2025), which proposed "Zimmerman's three-phase cyclical model of self-regulated learning as the review's organizing framework".
 - [Performance and self-reflection phases of SRL show larger associations with achievement than the forethought phase among Chinese students](../claims/srl-performance-self-reflection-phases-larger-than-forethought.md) [~W] — attached 2026-12-13 from Li J et al. (2018), which proposed "Zimmerman's cyclical model of self-regulated learning (forethought, performance, self-reflection phases)".
+- [Item selection depends on mastery goals: learners choose yet-to-be-learned items when mastery is possible but the easiest unlearned items when mastery is impossible](../claims/rpl-selection-depends-on-mastery-goal.md) [+W] — attached 2026-12-13 from Nate Kornell et al. (2007), which proposed "Region of proximal learning (RPL) framework of study-time allocation"; tests this page's relationship.
+- [Honoring learners' study choices improves learning, and participants whose choices violate the region of proximal learning model perform poorly](../claims/rpl-choice-honoring-improves-learning.md) [+W] — attached 2026-12-13 from Nate Kornell et al. (2007), which proposed "Region of proximal learning (RPL) framework of study-time allocation"; tests this page's relationship.
 
 ## The evidence by question
 

@@ -54,3 +54,4 @@ Medium-term outcomes from national grade-3 math tests (16–18 months post-inter
 - [ALAS effects on progressing in school and completing school fade or are non-significant after the intervention](alas-progressing-completing-null-follow-up.md) — related
 - [PPTE responses become more likely to include solution-relevant terms after lecture coverage and exam studying, and the change persists](ppte-sensitive-to-course-coverage.md) — a narrower finding that bears on this claim
 - [Teacher-induced learning has low persistence, with three-quarters or more fading out within one year](teacher-induced-learning-low-persistence.md) — related
+- [Whether exercise-induced cognitive gains endure after training termination is unknown, with quantitative effects predicted to fade and qualitative strategy-based gains predicted to persist](endurance-of-exercise-cognitive-gains-unknown.md) — related

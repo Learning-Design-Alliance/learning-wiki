@@ -60,3 +60,5 @@ Descriptive reporting of posttest outcomes in the randomized study: the authors 
 - [A word- and text-based intervention significantly improved performance on a researcher-developed experimental word reading list for fourth- and fifth-grade struggling readers (ES = 0.58)](word-text-intervention-experimental-word-reading-gain.md) — related
 - [A generally efficacious first-grade reading program produced word-reading and comprehension gains over controls, with 58% of treated children superior to controls at posttreatment and follow-up](grade1-reading-program-word-reading-gains-hedges-g.md) — related
 - [Standard deviations on follow-up reading measures were smaller in the RtI group than in the comparison group](smaller-sd-rti-group-followup.md) — related
+- [The two normed comprehension measures identified substantially different struggling-reader subgroups](comprehension-measures-identify-different-subgroups.md) — related
+- [The interventions substantially reduced the proportion of children remaining below the 30th percentile in reading at the end of first grade, with gains persisting one year later](reduced-poor-reader-proportion.md) — related

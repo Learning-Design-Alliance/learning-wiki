@@ -53,3 +53,5 @@ Results section reporting Table 1 post-class test scores for the two randomized 
 - [Periodic evaluations showed active student participation and tutor-reported improvement in theoretical study and scientific research abilities](wechat-pbl-periodic-evaluation-participation.md) — related
 - [The MF + CBL group outperformed the LBL group on both final-examination components, fundamental knowledge and case study](mf-cbl-exam-subcomponent-scores.md) — related
 - [The experimental group scored significantly higher than the control group on the practical course operation examination](flipped-virtual-simulation-higher-operation-exam-scores.md) — related
+- [After class, quiz scores showed no significant difference between the PBL–CBL and traditional groups](no-postclass-quiz-difference-pbl-cbl-vs-lecture.md) — reports the opposite
+- [In the PBL–CBL group, clinical case analysis scores improved more than basic knowledge scores](pbl-cbl-case-analysis-gains-exceed-basic-knowledge.md) — related

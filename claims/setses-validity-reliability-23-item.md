@@ -72,3 +72,4 @@ HTMT analysis of SETSES sub-scales in the same 144-participant sample showed mas
 - [The structural and measurement models fit satisfactorily, but the programming latent variable showed low loadings and convergent validity (AVE = 0.188), with ASC and INH items removed](cfa-model-fit-low-prog-convergent-validity.md) — related
 - [Enactive mastery experiences are the most influential of the four sources of self-efficacy information](mastery-experiences-most-influential-efficacy-source.md) — related
 - [The most often targeted sources of self-efficacy were mastery, vicarious, and social persuasion experiences in combination](most-often-targeted-sources-self-efficacy-combination.md) — related
+- [Acceptable alpha values (≥0.7) can be reported even when instruments have recognised problems such as multiple constructs, loosely related items, or poor factor loadings](acceptable-alpha-with-instrument-problems.md) — related

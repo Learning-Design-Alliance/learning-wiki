@@ -13,7 +13,7 @@ generated:
 # Syntax
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 94 claims (62 show a difference, 14 mixed, 18 no difference) · 71 studies (43 causal, 9 associational, 8 review, 6 quant-synthesis, 3 design, 2 theoretical), `q1`–`q3` · 8 of 71 report an effect size · 91 claims rest on one study
+> **Evidence** · 95 claims (62 show a difference, 14 mixed, 19 no difference) · 72 studies (44 causal, 9 associational, 8 review, 6 quant-synthesis, 3 design, 2 theoretical), `q1`–`q3` · 8 of 72 report an effect size · 92 claims rest on one study
 
 ## Description
 Syntax is knowledge of how sentences work: how the order of words, the arrangement of clauses and the use of punctuation change what a sentence means. Readers draw on it to work out who did what to whom in a long sentence, and writers draw on it to turn an idea into a sentence that says what they intend. It is assessed through samples of a learner's speech or writing, coded for features such as words per clause and clauses per sentence, and through standardised language batteries with syntax subtests.
@@ -157,6 +157,7 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](../claims/ai-grammar-tool-posttest-accuracy-ld.md) [+M] — measured as an outcome of the instruction studied
 - [The average random-effects correlation between baseline learner characteristics and response to instruction modeled as growth curves was r = .31 (95% CI = .27 to .36)](../claims/growth-curve-model-mean-correlation-r31.md) [+M] — learners who differ on it differ in outcomes
 - [Reading comprehension impairment arises from weaknesses in a range of oral language skills including poor vocabulary, weak grammar and poor oral comprehension](../claims/reading-comprehension-impairment-oral-language-weakness.md) [+M] — learners who differ on it differ in outcomes
+- [REDI significantly improved children's vocabulary, phonological awareness (blending and elision), and print knowledge showed a non-significant trend, but no effects emerged on grammatical understanding or sentence imitation](../claims/redi-language-emergent-literacy-gains.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measures of syntactic complexity** (Beers & Nagy, 2007): Student writing samples are coded to identify how many words per clause and clauses per T-units (sentences) students use.

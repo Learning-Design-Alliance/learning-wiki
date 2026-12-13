@@ -90,3 +90,5 @@ Random‐effects proportional meta‐analysis of 41 articles comprising 207 prop
 - [ChatGPT-4o and ChatGPT o1 complemented each other in TA-led sessions, with 4o supporting routine tasks and o1 excelling at complex reasoning](chatgpt-4o-o1-complementary-roles.md) — related
 - [Text-only accuracy across 19 LLMs spans 0.20 to 0.88 with a grand mean of 0.67, stratified by model generation and reasoning budget](cross-model-text-only-accuracy-stratified.md) — a narrower finding that bears on this claim
 - [GPT-4 outperformed ChatGPT-3.5 on medical exams, while ChatGPT-3.5 outperformed earlier GPT models](gpt-4-outperformed-chatgpt-35-medical-exams.md) — a narrower finding that bears on this claim
+- [ChatGPT achieved accuracy at or near the USMLE passing threshold across Steps 1, 2CK, and 3 in open-ended and multiple-choice prompt formats without specialized training](chatgpt-near-passing-usmle-accuracy.md) — related
+- [The authors report ChatGPT outperformed PubMedGPT, a biomedical-domain-trained LLM, on USMLE-style questions (50.3% accuracy)](chatgpt-outperformed-pubmedgpt-authors-report.md) — related

@@ -61,3 +61,4 @@ The comparison doubled practice from two problems to four, so it says nothing ab
 - [Interleaved practice produces much greater retention than massed practice in problem-solving domains, though benefits do not extend to all disciplines](interleaved-practice-improves-retention-mixed-domains.md) — related
 - [Spaced education with retrieval practice via a smartphone app more than doubled the odds of evidence-concordant intravenous fluid ordering immediately after training](spaced-education-app-doubled-fluid-ordering-odds.md) — related
 - [Overlearning of associative structures reduced contextual recollection, with remember responses declining over 302 days](overlearning-declines-remember-responses-decontextualization.md) — related
+- [Overlearning yields short-term gains that fade: extra practice benefits disappear at longer retention intervals](overlearning-gains-fade-long-term.md) — reports the opposite

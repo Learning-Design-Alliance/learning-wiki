@@ -57,3 +57,4 @@ Within the highest-achieving 25% of schools the enrolment increase was 4 percent
 - [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
 - [The growth mindset intervention did not significantly increase non-low achievers' GPA across schools](no-gpa-effect-non-low-achievers.md) — related
 - [The growth mindset intervention significantly increased low-achieving 9th graders' GPA by 0.213 grade points in the population of schools, with significant between-school variation in the impact](nslm-gpa-gain-low-achievers-0-213.md) — related
+- [The NSLM online growth mindset intervention improved grades for lower-achieving 9th graders and increased advanced math course-taking](nslm-intervention-lower-achievers-grades.md) — related

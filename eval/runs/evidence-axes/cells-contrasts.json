@@ -148734,5 +148734,89 @@
  "media-design\treconciliation radio soap opera\thealth radio soap opera": {
   "label": "Reconciliation radio soap opera vs health radio soap opera",
   "treatment_is_a": true
+ },
+ "active-learning\tcombined PBL–CBL teaching\ttraditional lecture teaching": {
+  "label": "PBL/CBL vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with guided in-class application and active learning\ttraditional classroom": {
+  "label": "flipped active-learning classroom vs traditional classroom",
+  "treatment_is_a": true
+ },
+ "active-learning\tjigsaw cooperative learning\tpre-instruction": {
+  "label": "jigsaw cooperative learning vs pre-instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tteaching a fellow student after learning through IVR\tno teaching activity after learning through IVR": {
+  "label": "peer teaching vs no teaching activity",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tpermission to drop flashcards\tno permission to drop flashcards": {
+  "label": "choice vs no choice",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudy the items participants chose\tstudy the items participants did not choose": {
+  "label": "self-selected items vs assigned items",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalyzed contrasting cases\tread about the cases": {
+  "label": "analyzing contrasting cases vs reading case descriptions",
+  "treatment_is_a": true
+ },
+ "case-comparison\tanalyzed contrasting cases before lecture\tread descriptions of the cases before lecture": {
+  "label": "analyzing contrasting cases vs reading case descriptions",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tIVR lesson with pre-training\tIVR lesson without pre-training": {
+  "label": "pre-training vs no pre-training",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tformal BBT training with practice ranking peer-written questions\tnot stated": {
+  "label": "formal BBT training with practice vs not stated",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tmultiple-component reading programs\talternative and phonological control programs": {
+  "label": "multiple-component reading programs vs alternative/phonological control programs",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tcorrect-answer feedback after errors\tno corrective feedback after errors": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback\tno feedback or comparison condition": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback after correct recall\twithholding feedback after correct recall": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-presence\timmediate feedback on tested items\tno feedback on tested items": {
+  "label": "feedback vs no feedback",
+  "treatment_is_a": true
+ },
+ "feedback-timing\tdelayed feedback by 1 day\timmediate feedback": {
+  "label": "delayed vs immediate feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tfeedback comments alone\tfeedback comments and marks": {
+  "label": "comments and marks vs comments alone",
+  "treatment_is_a": false
+ },
+ "feedback-type\tfeedback comments alone\tmarks only": {
+  "label": "comments vs marks",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tlittle-and-often assessment\tnot stated": {
+  "label": "frequent formative assessment vs no stated formative assessment",
+  "treatment_is_a": true
+ },
+ "media-design\tseductive details included\tseductive details not included": {
+  "label": "seductive details included vs not included",
+  "treatment_is_a": true
+ },
+ "media-design\tvideos\treading materials": {
+  "label": "videos vs reading materials",
+  "treatment_is_a": true
  }
 }

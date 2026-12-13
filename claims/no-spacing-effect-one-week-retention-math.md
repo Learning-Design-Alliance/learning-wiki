@@ -50,3 +50,4 @@ Experiment 1 test results show "the Spacers and Massers were not reliably differ
 - [Increasing single-session practice from 3 to 9 problems (overlearning) has virtually no effect on one- or four-week retention of a mathematics procedure](overlearning-null-effect-math-retention.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related
 - [The retention-interval main effect shows forgetting occurred over one week in both experiments](one-week-forgetting-main-effect-both-experiments.md) — related
+- [Spacing effects generalize to math skill learning: spacing had no effect at a 1-week retention interval but a substantial effect at 4 weeks](spacing-effect-math-problem-solving.md) — related

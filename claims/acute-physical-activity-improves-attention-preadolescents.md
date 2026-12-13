@@ -57,3 +57,4 @@ Meta-analysis pooling 6 acute physical activity intervention studies in children
 - [Acute physical exercise improves cognitive control of attention in preadolescent children](acute-exercise-improves-attention-children.md) — possibly the same claim (merge candidate)
 - [Meta-analyses report small-to-moderate positive effects of physical activity and acute exercise on children's cognitive performance](pa-cognition-children-meta-analytic-positive-effects.md) — a broader claim this one bears on
 - [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — related
+- [Physical fitness and physical activity are positively associated with children's cognitive functioning, with an Evidence Category rating of B](pa-fitness-positive-association-child-cognition-category-b.md) — a broader claim this one bears on

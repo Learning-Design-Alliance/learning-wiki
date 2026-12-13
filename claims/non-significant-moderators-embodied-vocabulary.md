@@ -75,3 +75,4 @@ Between-subject meta-regressions found no significant moderation by target langu
 - [Whole-body embodied learning in an interactive digital environment yields higher performance, engagement and attitudes than desktop learning](whole-body-embodied-learning-outperforms-desktop.md) — related
 - [Active embodied learning has a greater effect than passive embodied learning](embodied-learning-active-vs-passive.md) — related
 - [High-level embodied learning has a greater effect than low-level embodied learning](embodied-learning-level-moderator.md) — reports the opposite
+- [Higher bodily engagement does not in all cases lead to better learning outcomes than lower bodily involvement](high-bodily-engagement-not-always-better-learning.md) — a broader claim this one bears on

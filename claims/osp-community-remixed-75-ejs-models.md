@@ -61,3 +61,4 @@ Descriptive report of community activity in the article: the community "has remi
 - [Students reported that Tracker lessons supported fun, self-directed inquiry learning of physics](students-reported-fun-inquiry-tracker-lessons.md) — related
 - [Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning](teachers-report-improved-understanding-video-modeling.md) — related
 - [The Singapore OSP learning community comprises about 23 core members, of whom around 11 are very active](osp-singapore-community-size-23-members.md) — related
+- [The tidyverse packages share a high-level design philosophy and low-level grammar and data structures, which the authors state makes learning one package easier for learning the next](shared-grammar-eases-learning-next-tidyverse-package.md) — related

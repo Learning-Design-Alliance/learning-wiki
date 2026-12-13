@@ -73,3 +73,6 @@ Experiment 2 (60 younger, 31 older adults) with manipulated point values and goa
 - [Judgments of learning are higher for easy than difficult items at all ages and increase with age, confirming the difficulty manipulation aligned with subjective difficulty](jol-difficulty-and-age-effects.md) — related
 - [Ramp task levels are ordered by difficulty: performance declines as the number of variables to set increases](cvs-level-difficulty-ordering.md) — related
 - [Study time allocation becomes more strategic with age: older learners allocate relatively more time to difficult items, and the easy-difficult allocation gap is larger in the untimed condition](strategic-study-time-allocation-develops-with-age.md) — related
+- [Honoring learners' study choices improves learning, and participants whose choices violate the region of proximal learning model perform poorly](rpl-choice-honoring-improves-learning.md) — related
+- [Item selection depends on mastery goals: learners choose yet-to-be-learned items when mastery is possible but the easiest unlearned items when mastery is impossible](rpl-selection-depends-on-mastery-goal.md) — related
+- [Deliberate item selection and self-perpetuating perseverance can conflict: participants choose easy items but persist longest on difficult ones](selection-perseverance-conflict.md) — related

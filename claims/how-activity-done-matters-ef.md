@@ -51,3 +51,5 @@ Narrative review reporting Trulson's (1986) study of adolescent juvenile delinqu
 - [Strong guidance and repetition may be needed to discover what cannot be told (Trninic's martial arts case)](repetition-guided-discovery-martial-arts-case.md) — related
 - [Weak metacognitive-regulation capacities are associated with disengagement, aggression, and delinquency, while reflective scaffolding interventions improve psychosocial functioning](mr-weakness-delinquency-scaffolding-improves.md) — related
 - [Aerobic physical activity reduces depression and increases self-esteem in children, with no change in anxiety](apa-reduced-depression-increased-self-esteem-no-anxiety-change.md) — related
+- [Chronic qualitative exercise programs (martial arts, enhanced PE) improve children's self-regulation, conduct, and executive function, with greatest gains for overweight children in enhanced training](chronic-qualitative-exercise-self-regulation-executive-gains.md) — related
+- [Exercise that requires EF skills (thought, planning, WM, inhibitory control) produces EF benefits that mindless exercise does not](exercise-plus-cognitive-challenges-improves-efs.md) — related

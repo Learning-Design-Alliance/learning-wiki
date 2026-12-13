@@ -76,3 +76,5 @@ Subgroup analysis of chronic exercise effects on working memory by intervention 
 - [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](cognitively-engaging-exercise-ef-mixed-evidence.md) — a broader claim this one bears on
 - [Mindfulness meditation training shows a small-to-medium pooled effect on inhibitory control (g = 0.42)](mindfulness-inhibitory-control-effect.md) — related
 - [Motor skill interventions show medium-to-large effects versus no treatment or academic instruction and small effects versus aerobic PA, with one comparison favoring traditional PE](motor-skill-interventions-effects-by-comparator.md) — related
+- [Exercise that requires EF skills (thought, planning, WM, inhibitory control) produces EF benefits that mindless exercise does not](exercise-plus-cognitive-challenges-improves-efs.md) — related
+- [Qualitative exercise interventions provide only limited support for the mental-engagement hypothesis, and few studies isolate task complexity](limited-support-mental-engagement-hypothesis.md) — related

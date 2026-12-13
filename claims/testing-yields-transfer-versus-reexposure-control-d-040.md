@@ -54,3 +54,4 @@ Meta-analysis of 192 transfer effect sizes from 122 experiments in 67 published 
 - [Positive and negative testing effects occur for questions tapping higher levels of Bloom's taxonomy, and question level does not change the memorial consequences of testing](testing-effects-bloom-higher-levels.md) — related
 - [Retrieval practice boosts learning, and the testing effect generalizes to the acquisition of entirely new material (forward testing effect)](testing-effect-backward-and-forward.md) — related
 - [Guided notes produce consistently higher performance on later quizzes than conditions without guided notes, including for learning-disabled students](guided-notes-higher-quiz-performance.md) — related
+- [Testing effects with educational materials reflect processes beyond reexposure, since testing often beats additional study of the same target material](testing-effect-exceeds-restudy.md) — related

@@ -53,3 +53,4 @@ Synthesis of the 34 experimental studies' causal and parallel analyses of motor 
 - [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — related
 - [Intervention responsiveness is not moderated by baseline motor coordination, executive function, creative thinking, or sex](no-baseline-moderators-motor-creativity.md) — reports the opposite
 - [Enriched, cognitively demanding physical activity is expected to yield greater improvements in cognitive processes and motor competence than standardized and repetitive exercises (MOVI-da10! rationale)](enriched-pa-breaks-greater-cognitive-motor-gains-rationale.md) — related
+- [External factors including usability, cyber sickness, prior experience, and individual differences moderate IVR learning](external-factors-moderate-ivr-learning.md) — related

@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 144 claims (81 show a difference, 49 mixed, 14 no difference) · 66 studies (30 associational, 18 causal, 8 review, 6 quant-synthesis, 4 theoretical), `q1`–`q4` · 24 of 66 report an effect size · 141 claims rest on one study
+> **Evidence** · 148 claims (85 show a difference, 49 mixed, 14 no difference) · 67 studies (31 associational, 18 causal, 8 review, 6 quant-synthesis, 4 theoretical), `q1`–`q4` · 24 of 67 report an effect size · 145 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -178,6 +178,10 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [Growth mindset relates positively to SRL strategy use regardless of achievement level](../claims/growth-mindset-srl-association-regardless-achievement-level.md) [+W] — learners who differ on it differ in outcomes
 - [Growth mindset shows a large pooled correlation (r = 0.52) with self-reflection-phase strategies such as evaluation, revision, and acting on feedback](../claims/growth-mindset-self-reflection-phase-r052.md) [+M] — learners who differ on it differ in outcomes
 - [Growth mindset shows a medium pooled correlation (r = 0.49) with performance-phase SRL strategies](../claims/growth-mindset-performance-phase-r049.md) [+M] — learners who differ on it differ in outcomes
+- [All students performed more poorly, on average, in STEM courses taught by faculty who endorsed more fixed mindset beliefs](../claims/fixed-mindset-faculty-lower-grades-all-students.md) [+M] — learners who differ on it differ in outcomes
+- [Faculty fixed mindset beliefs are more strongly associated with lower course performance among URM students than among non-URM students](../claims/faculty-fixed-mindset-urm-grade-gap-interaction.md) [+M] — learners who differ on it differ in outcomes
+- [Students reported lower motivation, less emphasis on learning and development, and lower course recommendations in classes taught by fixed-mindset faculty](../claims/fixed-mindset-faculty-demotivating-course-evaluations.md) [+M] — learners who differ on it differ in outcomes
+- [The racial achievement gap in STEM courses was nearly twice as large in courses taught by fixed-mindset faculty as in courses taught by growth-mindset faculty](../claims/fixed-mindset-faculty-twice-achievement-gap.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]

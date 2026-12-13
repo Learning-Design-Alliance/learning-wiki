@@ -78,3 +78,6 @@ The chapter reports studies where students restudied correct answers after multi
 - [Corrective feedback during intervening tests improved final retention for short-answer tests but not for multiple-choice tests](feedback-benefits-sa-tests-not-mc-tests.md) — related
 - [List-learning experiments averaged 0.34 favoring immediate feedback, but effects varied widely across studies](list-learning-immediate-feedback-es-034-high-variability.md) — related
 - [Wrong responses on intervening multiple-choice tests propagated to the final test, and corrective feedback diminished this negative effect of MC lures](mc-lures-propagate-false-answers-feedback-diminishes.md) — possibly the same claim (merge candidate)
+- [Delayed feedback outperforms immediate feedback on delayed final tests of facts](delayed-feedback-better-than-immediate.md) — reports the opposite
+- [Correct-answer feedback after errors greatly improves later recall, but feedback after correct responses makes essentially no difference](feedback-essential-only-after-errors.md) — related
+- [Forced guessing when completely unsure does not impair learning as long as feedback is eventually provided](forced-guessing-harmless-with-feedback.md) — related

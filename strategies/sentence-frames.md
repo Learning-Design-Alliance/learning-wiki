@@ -89,6 +89,7 @@ Sentence frames reduce the linguistic and cognitive burden of response productio
 - [Active-Listening](../strategies/active-listening.md) — frames often encode listening moves ("So what you're saying is…") that support this strategy
 - [Scaffold mathematical discussion with paraphrasing, restating, formulaic expressions, elaborating questions, and key vocabulary in context](discussion-scaffolds-paraphrase-formulaic-expressions.md)
 - [Offer generative formulaic expressions instead of rigid sentence starters](generative-formulaic-expressions-not-sentence-starters.md)
+- [Use classroom communication systems and structured peer dialogue to make feedback dialogic in large classes](clicker-feedback-dialogue-large-classes.md)
 
 ## Examples
 - **Science argumentation**: "The evidence shows ______, which supports my claim that ______" used in claim–evidence–reasoning (CER) writing frames common in NGSS-aligned curricula.

@@ -52,3 +52,5 @@ The review reports, citing Limeri et al. (2020), that undergraduates interpret "
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [In Study 1, measured fixed mindset correlated with fixed-trait attributions (r=.28), performance avoidance goals (r=.23), and hypothetical easy-problem choice (r=.12)](fixed-mindset-correlates-study1-replication.md) — related
 - [Students who define intelligence as knowledge tend to agree with growth items and disagree with fixed items on the mindset scale, while abilities-definers span the range](intelligence-definition-shapes-mindset-scale-responses.md) — related
+- [Mindset meaning-system correlations (goals, effort beliefs, attributions) replicate in large samples when standardized measures are used](mindset-meaning-system-replication.md) — related
+- [About one-third of a large undergraduate sample held beliefs in fixed intelligence (attributed)](one-third-undergraduates-fixed-intelligence.md) — related

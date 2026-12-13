@@ -53,3 +53,5 @@ The review's synthesis of acute studies testing the cognitive stimulation hypoth
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — a broader claim this one bears on
 - [Open-skill exercises yield larger executive function benefits than closed-skill exercises for inhibitory control and working memory](open-skill-exercise-larger-ef-benefits.md) — a narrower finding that bears on this claim
 - [Simple repetitive acute aerobic exercise shows null effects on some EF components, with effects varying by age and EF component](simple-exercise-null-ef-effects-moderation.md) — a narrower finding that bears on this claim
+- [Aerobic exercise or resistance training without a cognitive component produces little or no EF benefit](mindless-aerobic-exercise-little-ef-benefit.md) — related
+- [Integrated physical learning tasks yield higher performance than bodily exercise unrelated to learning content](task-integration-improves-embodied-learning-outcomes.md) — related

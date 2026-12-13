@@ -67,3 +67,4 @@ The review reports that physicians in non-facilitated studies identified a need 
 - [Clerkship students reported the MCC 360 UGME had a positive, moderate-to-major educational impact on their learning, with facilitated sessions seen as critical](mcc-360-ugme-positive-educational-impact.md) — related
 - [Students found the MCC 360 UGME acceptable, unanimously endorsing the facilitated session and valuing report information unavailable elsewhere](mcc-360-ugme-acceptability.md) — related
 - [Reflection, particularly when facilitated, is integral to whether MSF feedback is learned from and used to change practice](facilitated-reflection-integral-to-msf-use.md) — related
+- [Teacher acceptance, role change from lecturer to coach, and teacher motivation mediate flipped classroom effectiveness](teacher-role-change-acceptance-mediate-effectiveness.md) — related

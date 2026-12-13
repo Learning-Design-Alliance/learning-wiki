@@ -55,3 +55,4 @@ Online between-subjects experiment with 120 MTurk participants in four condition
 - [Correct retrievals were faster and more accurate than restudied-only items at final test, but response speed did not differ between one and two prior tests](rt-advantage-prior-retrieval.md) — related
 - [In spaced practice with post-feedback memory ratings, restudied Swahili–English pairs were recalled better than covertly or overtly retrieved pairs on a delayed final cued-recall test.](restudy-beat-retrieval-with-memory-ratings-spaced-practice.md) — related
 - [Spontaneous keyword mnemonic use occurred without instruction and was associated with somewhat better final test performance (Experiment 1)](spontaneous-keyword-use-better-learning.md) — related
+- [Testing with feedback enhances overall cued recall more than restudying across obscure facts and Swahili–English word pairs over intervals up to 42 days](testing-with-feedback-enhances-recall-over-restudy.md) — related

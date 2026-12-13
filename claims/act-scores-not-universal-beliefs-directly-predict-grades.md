@@ -87,3 +87,4 @@ Spearman bivariate correlation matrix (Fig. 2), used as a descriptive check for 
 - [Students' perceptions of instructors' universal beliefs positively predicted students' growth beliefs and classroom comfort in STEM courses](universal-beliefs-predict-growth-beliefs-classroom-comfort.md) — related
 - [Students' growth beliefs and classroom comfort positively and significantly predicted their STEM course grades](growth-beliefs-classroom-comfort-predict-stem-grades.md) — related
 - [Non-universal beliefs, faculty support, and peer support did not significantly predict STEM course grades and were dropped from the final model](nonuniversal-beliefs-faculty-peer-support-null-predictors.md) — related
+- [All students performed more poorly, on average, in STEM courses taught by faculty who endorsed more fixed mindset beliefs](fixed-mindset-faculty-lower-grades-all-students.md) — related

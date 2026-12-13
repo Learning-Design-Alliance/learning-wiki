@@ -50,3 +50,4 @@ Descriptive comparison of ranked individual exam results from the same retrospec
 - [Students rated the flipped classroom more positively than the traditional classroom, but the satisfaction difference was not statistically significant](fc-satisfaction-higher-not-significant.md) — related
 - [The flipped classroom group obtained better qualitative exam grade distributions, with more merit and outstanding grades and fewer failures, than the lecture-based group](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
 - [Instructors preferred the flipped classroom to the traditional classroom and agreed to continue using it](instructors-preferred-fc-and-supported-continuation.md) — related
+- [Continuously reviewing learning objectives is associated with significantly higher grades in flipped classrooms](reviewing-learning-objectives-higher-grades.md) — related

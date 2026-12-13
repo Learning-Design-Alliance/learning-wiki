@@ -50,3 +50,4 @@ The review attributes this to Cepeda et al. (2008): a very large Internet-based 
 - [Percentage improvements from optimal versus zero-day gaps grow with retention interval, reaching 111% for recall at a 70-day RI](percentage-improvements-optimal-gap-by-ri.md) — related
 - [ISI effects on recall are nonmonotonic and depend jointly on retention interval](isi-effect-nonmonotonic-joint-retention-interval.md) — related
 - [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — possibly the same claim (merge candidate)
+- [Optimal interstudy interval increases with retention interval, with final-test memory optimized when ISI is about 10%-20% of the retention interval](optimal-isi-10-20-percent-of-ri.md) — related

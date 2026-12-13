@@ -55,3 +55,4 @@ Time-on-task measurement in the randomized trial: CG preparation included watchi
 - [Adding spaced education to face-to-face lectures leads students to spend significantly more time on the learning content](spaced-education-increases-time-on-learning-content.md) — related
 - [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related
 - [TBL students spent significantly more time learning and used more diverse learning methods than lecture-based students](tbl-increases-learning-time-and-method-diversity.md) — related
+- [PBL–CBL students spent significantly more recorded time preparing before class than traditional-group students](pbl-cbl-more-preclass-preparation-time.md) — related

@@ -71,3 +71,4 @@ Same experiment, third condition: students analyzed the contrasting cases a seco
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
 - [Students learn from applying material to new problems rather than from lectures or reading (authors' teaching experience)](students-learn-by-applying-bnin-exercises.md) — reports the opposite
 - [Analyzing contrasting cases before a lecture improved later transfer on a memory prediction task, but contrasting cases without the lecture did not](contrasting-cases-prepare-lecture-learning.md) — possibly the same claim (merge candidate)
+- [Analyzing contrasting cases before a lecture leads students to predict outcomes using the concepts exemplified in the cases they analyzed, in a crossover interaction](contrasting-cases-before-lecture-crossover-predictions.md) — related

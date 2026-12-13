@@ -70,3 +70,4 @@ Theoretical argument in the paper's reliability section. The authors argue that 
 - [In simulated epistemic games, the weighted density statistic distinguishes simulated learner types with distinct mastery trajectories, with the expert trajectory showing the largest WD values](wd-detects-simulated-learner-trajectory-differences.md) — related
 - [Measurement models based on vaguely quantified behavioral frequency reports differ in structure from those based on numerically quantified reports](vague-vs-numeric-frequency-measurement-models-differ.md) — related
 - [Formal education exhibits the defining properties of a complex system](education-as-complex-system-properties.md) — related
+- [Reliability quantifies measurement error: a reliability of 0.80 implies 0.36 error variance in scores](reliability-080-implies-036-error-variance.md) — related

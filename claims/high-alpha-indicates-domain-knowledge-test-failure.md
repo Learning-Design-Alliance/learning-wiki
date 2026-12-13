@@ -79,3 +79,6 @@ Analytical argument in the article's section on inadequate selection criteria. F
 - [The multiple-choice reading pre-test was standardized with high reliability and a single-factor structure](standardized-reading-pretest-psychometrics.md) — related
 - [Scale-based feedback questionnaires tend to outperform single-item instruments in effectiveness](scale-constructs-higher-effect-than-single-items.md) — related
 - [The DigCompEdu Check-In instrument showed high internal consistency in this sample, with a Cronbach's alpha of 0.949 across the 22 items](digcompedu-checkin-high-reliability-utm-sample.md) — reports the opposite
+- [Acceptable alpha values (≥0.7) can be reported even when instruments have recognised problems such as multiple constructs, loosely related items, or poor factor loadings](acceptable-alpha-with-instrument-problems.md) — related
+- [Alpha is affected by test length, so a high alpha does not always mean high internal consistency](alpha-affected-by-test-length.md) — related
+- [A very high value of alpha may be undesirable when developing a test, as it can indicate inefficient redundancy of items](very-high-alpha-may-indicate-redundancy.md) — related

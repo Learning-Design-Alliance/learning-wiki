@@ -55,3 +55,4 @@ Model-comparison tests adding a quadratic arousal term to each regression model 
 - [Common and exceptional problems elicit distinct speed-accuracy profiles: curvilinear for common problems versus linear for exceptional problems, converging in older and higher-achieving students](speed-accuracy-profiles-differ-by-problem-type.md) — related
 - [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](overmotivation-worse-anagram-performance.md) — reports the opposite
 - [The original Yerkes-Dodson Law is task-difficulty dependent (linear for simple, curvilinear for complex tasks), and the single inverted-U version is a historical misrepresentation](yerkes-dodson-original-dual-linear-curvilinear.md) — related
+- [All three taxonomy dimensions contribute significantly to explaining variation in achievement emotion scores (Study 1)](facet-analysis-three-dimensions-significant-study1.md) — related

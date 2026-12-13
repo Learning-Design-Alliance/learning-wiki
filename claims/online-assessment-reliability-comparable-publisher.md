@@ -45,3 +45,4 @@ Reliability analysis of the remote behavioral battery (Table 4), computing Cronb
 
 ## Related Claims
 - [Remote OSCE double scoring shows high rater agreement and total-score consistency (weighted Cohen's Kappa 0.97; Pearson correlation 0.9; Cronbach's alpha 0.66)](remote-osce-double-scoring-high-agreement-kappa-097.md) — related
+- [Alpha is a property of scores from a specific sample, so it should be measured at each test administration](alpha-sample-specific-recompute.md) — related

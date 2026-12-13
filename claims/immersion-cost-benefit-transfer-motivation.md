@@ -118,3 +118,5 @@ The review reports, citing Frederiksen et al. (2020) in surgical training, that 
 - [Team-based mixed reality CPR simulation increased nurses' motivation of learning transfer compared with written CPR materials](mr-team-cpr-simulation-learning-transfer-motivation.md) — related
 - [Team-based mixed reality CPR simulation produced higher learning immersion in simulation than written CPR materials](mr-team-cpr-simulation-learning-immersion-increase.md) — related
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — related
+- [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — related
+- [Pre-training improves retention, transfer, and self-efficacy in IVR but not video, indicating a media-by-method interaction](media-method-interaction-pre-training-ivr.md) — related

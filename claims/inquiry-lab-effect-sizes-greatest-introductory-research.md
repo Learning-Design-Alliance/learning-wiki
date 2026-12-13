@@ -53,3 +53,4 @@ Descriptive comparison of effect sizes by course level, inquiry type, and assess
 - [Empirical studies show online labs produce equal or greater content-knowledge gains than hands-on labs, with no meaningful difference in inquiry skills](online-labs-equal-or-greater-gains-brinson.md) — related
 - [Groups starting with little prior knowledge showed notable grade improvements, with undergraduate Groups 3 and 4 showing the greatest increments and quantum-professional Group 6 lower ones](ensar-gains-largest-for-low-prior-knowledge-groups.md) — related
 - [A review of 50 empirical studies found virtual laboratory learning outcomes equal or better than traditional labs](virtual-labs-outcomes-equal-or-better-50-study-review.md) — related
+- [Introducing a transparent grading rubric and peer-review panel improved research-proposal criteria requiring higher-order cognitive skills](rubric-peer-review-improved-hocs-proposal-criteria.md) — related

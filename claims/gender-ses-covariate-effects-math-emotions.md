@@ -48,3 +48,4 @@ Covariate effects in the reciprocal effects models showed gender differences in 
 - [Higher parental expectations contemporaneously predict more positive and fewer negative mathematics achievement emotions, with boredom an exception](parental-expectations-contemporaneous-achievement-emotions.md) — related
 - [Girls report higher initial mathematics enjoyment and boys higher initial boredom, with no gender differences in arithmetic skill development or mathematics performance](gender-differences-enjoyment-boredom-early-grades.md) — reports the opposite
 - [Female EFL students report more positive and fewer negative achievement emotions than males, and age and home resources show distinct associations](gender-age-home-resources-emotion-associations.md) — related
+- [Gender, intelligence, and SES show distinct covariate effects on math emotions and achievement](gender-intelligence-ses-covariate-effects-math-emotions.md) — possibly the same claim (merge candidate)

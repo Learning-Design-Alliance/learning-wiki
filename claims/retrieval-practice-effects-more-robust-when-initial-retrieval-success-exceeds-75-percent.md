@@ -74,3 +74,4 @@ The chapter cites Carpenter and DeLosh (2006) and Karpicke and Roediger (2007a) 
 - [The meta-analysis supports retrieval effort as a contributor to the testing effect](retrieval-effort-support-testing-effect.md) — related
 - [Spaced retrieval practice produces better final retention than massed retrieval even though spacing lowers initial retrieval success, and more absolute spacing enhances long-term retention](spaced-retrieval-outperforms-massed-retrieval-despite-lower-initial-recall.md) — related
 - [Keyword-retrieval groups reached initial retrieval success rates near or above 50 %, while the non-keyword testing group stayed around 25 %, in the two-time condition](keyword-mnemonic-raises-initial-retrieval-success-rate.md) — a narrower finding that bears on this claim
+- [Items retrieved with fewer retrieval cues on intervening tests are better retained on a final test (Experiment 2)](fewer-cues-better-retention-exp2.md) — related

@@ -73,3 +73,4 @@ Measurement model evaluation of the 38-item, nine-construct questionnaire in the
 - [Psychometric profile of evaluation instruments: satisfactory Cronbach's alpha for most questionnaires, but criterion and construct validity data often lacking](psychometrics-evaluation-instruments.md) — related
 - [Internal consistency of the OCTQ five-factor solution exceeded 0.70, though Factors 4 and 5 were moderate](octq-internal-consistency-above-070.md) — related
 - [The custom cognitive-skill questionnaire showed strong reliability and validity](pbl-cognitive-skill-measurement-model-reliability.md) — related
+- [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha for multi-scale instruments can exceed the alphas of their component scales](alpha-not-unidimensionality-evidence.md) — related

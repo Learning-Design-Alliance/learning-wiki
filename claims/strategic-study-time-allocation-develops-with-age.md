@@ -54,3 +54,4 @@ GLMM on mean study time in the study time allocation experiment. The best-fit mo
 - [Learning efficiency increases with age, with adults and 14-year-olds more efficient than 10-year-olds, and no age-by-condition interaction](study-efficiency-increases-with-age.md) — related
 - [Younger and older adults select study items in an easy-to-difficult order, consistent with the region of proximal learning model](rpl-easy-to-difficult-selection-both-ages.md) — related
 - [Long time limits yield larger effects on fluency and flexibility when the long condition is timed rather than untimed](time-limits-timed-vs-untimed-moderator.md) — related
+- [Deliberate item selection and self-perpetuating perseverance can conflict: participants choose easy items but persist longest on difficult ones](selection-perseverance-conflict.md) — related

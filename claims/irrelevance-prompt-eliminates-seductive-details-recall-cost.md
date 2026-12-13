@@ -73,3 +73,4 @@ Two-step mediation (prompt → perceived relevance → relative processing time 
 - [Self-explanation promotes transfer of general patterns but can reduce recall of details and cause overgeneralization](self-explanation-improves-transfer-reduces-detail-recall.md) — related
 - [A medium degree of both focus support and reward is sufficient for good learning outcomes](fore-h2-medium-degree-sufficient.md) — related
 - [Activated prior knowledge must be relevant to the task; irrelevant knowledge can hamper learning](relevance-irrelevant-knowledge-hampers.md) — related
+- [Inclusion of seductive details mediates the effect of prior knowledge on flipped classroom effectiveness](seductive-details-mediate-prior-knowledge-effect.md) — related

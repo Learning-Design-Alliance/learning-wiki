@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 222 claims (152 show a difference, 42 mixed, 28 no difference) · 137 studies (65 causal, 29 associational, 18 review, 17 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 50 of 137 report an effect size · 214 claims rest on one study
+> **Evidence** · 223 claims (153 show a difference, 42 mixed, 28 no difference) · 138 studies (66 causal, 29 associational, 18 review, 17 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 50 of 138 report an effect size · 215 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -266,6 +266,7 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Trait EI is strongly positively correlated with problem-focused coping in the situation modification family](../claims/trait-ei-problem-focused-coping-r57.md) [+M] — learners who differ on it differ in outcomes
 - [Trait EI shows incremental validity over other predictors for task-induced stress outcomes](../claims/trait-ei-incremental-validity-task-stress.md) [+W] — learners who differ on it differ in outcomes
 - [An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size](../claims/ei-programme-improves-eq-i-posttest-trainee-teachers.md) [+M] — measured as an outcome of the instruction studied
+- [REDI significantly improved children's emotional understanding and social problem-solving skills, with effect sizes ranging from .21 to .35](../claims/redi-emotional-understanding-social-problem-solving-gains.md) [+W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

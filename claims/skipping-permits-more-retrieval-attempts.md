@@ -50,3 +50,4 @@ Trial-count analysis in the Results section of the fixed-time experiment: permit
 - [When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
 - [Items retrieved successfully more often during learning were more likely to be recalled on a final test, in two experiments and in a medical-student cross-over study](repeated-retrieval-success-predicts-final-recall.md) — related
 - [Instructed students allocated more total time to learning, and time was correlated with successful retrieval attempts](instructions-increase-learning-time-allocation.md) — related
+- [Study pace accelerates with repeated list passes, allowing more total passes than a fixed initial rate would permit](self-paced-study-rate-accelerates.md) — related

@@ -69,3 +69,4 @@ Longitudinal mixed-effects modeling of the PSID-CDS accelerated longitudinal sam
 - [A quadratic model provides the best characterization of age-related change in processing speed between 5 and 18 years of age](quadratic-model-best-describes-processing-speed-development.md) — related
 - [Performance on working memory measures follows broadly similar linear functions of age between 4 and 15 years](linear-age-functions-wm-measures-4-15.md) — reports the opposite
 - [The basic modular structure of working memory is present from 6 years of age and possibly earlier, with each component undergoing sizable expansion in functional capacity through the school years to adolescence](wm-modular-structure-from-6-capacity-expansion.md) — related
+- [Working memory develops linearly from preschool through adolescence, with the age of mastery depending on task complexity rather than content domain](wm-linear-trajectory-complexity-dependent.md) — reports the opposite

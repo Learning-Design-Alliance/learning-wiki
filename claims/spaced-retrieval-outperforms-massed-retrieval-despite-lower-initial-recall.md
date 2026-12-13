@@ -119,3 +119,4 @@ In the same Karpicke and Bauernschmidt (2011) experiment, as the chapter reports
 - [Spacing practice enhanced retention: accuracy was higher for items initially studied at a long ITI than at a short ITI on the intermediate retention tests of Experiment 1](spacing-enhanced-retention-long-iti-advantage.md) — related
 - [The testing effect replicates in actual classroom settings, with results generally favorable to retrieval practice regardless of feedback](testing-effect-replicates-classroom-settings.md) — related
 - [One-week spaced learning produces superior 5-week vocabulary recall compared with massed learning in fifth-grade classrooms](one-week-spacing-improves-classroom-vocabulary-recall.md) — a narrower finding that bears on this claim
+- [Items retrieved with fewer retrieval cues on intervening tests are better retained on a final test (Experiment 2)](fewer-cues-better-retention-exp2.md) — a narrower finding that bears on this claim

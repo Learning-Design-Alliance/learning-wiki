@@ -84,3 +84,5 @@ Meta-analytic moderator analysis of quiz–exam format consistency; the review r
 - [The clicker question bank also works well as a source of quiz and test questions, revealed by the pandemic shift online](clicker-bank-repurposed-for-online-quizzes.md) — related
 - [Classroom retrieval practice effect sizes are larger when retrieval practice and final test formats match](format-match-larger-effect-sizes.md) — possibly the same claim (merge candidate)
 - [Retrieval practice in classroom settings consistently improves student learning, with the majority of effect sizes medium or large](retrieval-practice-classroom-benefits-majority-medium-large.md) — related
+- [Short-answer quizzing produced significantly higher unit-exam performance than multiple-choice quizzing or focused reading, even though the summative tests were multiple-choice](short-answer-quizzing-beats-multiple-choice-in-course.md) — related
+- [The testing effect across different final test types runs contrary to a transfer-appropriate-processing account](testing-effect-contrary-to-tap-view.md) — related

@@ -70,3 +70,4 @@ Same follow-up analysis within the combined-treatment group: "there was no longe
 - [ELLs score substantially below native English speakers on unaccommodated large-scale math and science assessments](ell-native-speaker-achievement-gap-math-science.md) — a broader claim this one bears on
 - [English learners lag behind their peers in achievement and attainment; limited exposure to academic content is offered as a partial explanation, not tested](el-lag-limited-academic-content-exposure.md) — related
 - [A purpose lay theory intervention improved writing performance only when paired with a purpose-affording teacher note](purpose-intervention-note-interaction-writing-scores.md) — a broader claim this one bears on
+- [Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — a broader claim this one bears on

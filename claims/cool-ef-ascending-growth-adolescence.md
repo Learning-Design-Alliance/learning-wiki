@@ -67,3 +67,4 @@ Cross-sectional ANCOVA of 136 adolescents in six age groups (12–17), controlli
 - [The basic modular structure of working memory is present from 6 years of age and possibly earlier, with each component undergoing sizable expansion in functional capacity through the school years to adolescence](wm-modular-structure-from-6-capacity-expansion.md) — related
 - [Executive function component scores increased with age between four and seven years](ef-component-scores-improve-age-four-to-seven.md) — related
 - [Hot and cool executive functioning are ends of a continuum, though the distinction faces psychometric validation difficulties](hot-cool-ef-continuum.md) — related
+- [The magnitude of EF improvement is large in early childhood, moderate from ages 8 to 15, and drops between ages 15 and 17](ef-improvement-magnitude-slows-adolescence.md) — related

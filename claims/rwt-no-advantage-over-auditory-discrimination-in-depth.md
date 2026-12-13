@@ -49,3 +49,4 @@ Randomized comparison of RWT (final analysis sample 52) with ADD (52) across fiv
 - [Read, Write & Type!™ shows statistically significant positive effects on phoneme segmenting and word attack relative to regular classroom instruction for low-achieving first graders](rwt-significant-alphabetics-gains-versus-regular-instruction.md) — related
 - [Read, Write & Type!™ shows no discernible effects on reading comprehension or vocabulary for beginning readers](rwt-no-discernible-comprehension-effects.md) — related
 - [No individual alphabetics outcome reached statistical significance in the WWC analysis](voyager-alphabetics-null-significance.md) — related
+- [The RWT and LIPS computer-supported interventions did not differ significantly on any reading outcome at posttest or one-year follow-up](rwt-lips-no-significant-differences.md) — possibly the same claim (merge candidate)

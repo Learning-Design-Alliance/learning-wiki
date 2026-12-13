@@ -65,3 +65,4 @@ Step 2 of the same hierarchical regression, entering indirect TPB measures, prod
 
 ## Related Claims
 - [Among the extended TPB's additional measures, only past behaviour correlated significantly with intention; social pressure and modelling did not](social-pressure-modelling-no-intention-correlation.md) — related
+- [Determinants of intention varied over time, with some determinants going from significant to nonsignificant with increasing experience](determinants-intention-vary-over-time-experience.md) — related

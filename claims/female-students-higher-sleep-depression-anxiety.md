@@ -56,3 +56,4 @@ Independent t-tests (Table 4) compared male and female students: females scored 
 - [The high-stable and low-stable depressive symptom trajectory groups share similar sleep schedules across all but the last month of the semester](high-stable-low-stable-similar-sleep-schedules.md) — related
 - [Mean PSQI total scores did not differ significantly across disciplines](psqi-total-no-discipline-difference.md) — related
 - [Stress, negative mood, somatization, anxiety, depression, sleep impairment, and caffeine consumption rose from baseline to pre-exam during exam preparation in a pre-post comparison of the total sample](exam-preparation-increases-distress-measures.md) — related
+- [Gender differences in AEQ emotions are small and setting-specific, replicating higher female anxiety](aeq-gender-differences-small-setting-specific.md) — related

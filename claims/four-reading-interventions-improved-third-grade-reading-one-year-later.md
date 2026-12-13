@@ -89,3 +89,4 @@ Randomized trial in which 50 schools were assigned to four interventions and stu
 - [The multicomponent reading intervention showed no significant main effect on end-of-year reading comprehension relative to control](no-main-treatment-effect-mcri-comprehension.md) — related
 - [A Tier-2 multicomponent fluency intervention improved word reading accuracy more than delayed intervention in Grade 3 at-risk readers](tier2-intervention-improves-word-reading-accuracy-grade3.md) — related
 - [The intervention showed no reliable effect on word-level reading after 9 weeks (d = 0.10) or 18 weeks (d = 0.04)](rali-no-reliable-word-reading-effect.md) — reports the opposite
+- [One year after instruction ended, intervention students still outperformed controls on all measures, but differences were statistically significant only for phonemic decoding, rapid naming, and spelling](followup-effects-less-robust.md) — related

@@ -85,3 +85,7 @@ Same RI-CLPM models: several paths did not reach significance. The article notes
 - [Anger shows the strongest negative meta-analytic correlation with academic performance (ρ = -.35)](anger-negative-correlation-academic-performance-meta-analysis.md) — related
 - [Relations of activity emotions with performance are stronger in secondary school and weakest in tertiary settings](education-level-moderates-emotion-performance-relations.md) — related
 - [Mastery experience relates to adolescents' achievement emotions at both within- and between-person levels](mastery-experience-within-person-emotions-adolescents.md) — related
+- [Math achievement reciprocally predicts subsequent emotions: grades positively predict positive emotions and negatively predict negative emotions](achievement-predicts-subsequent-emotions.md) — a broader claim this one bears on
+- [Negative activating emotions (anger, anxiety, shame) show variable linkages with learning but negative links with effort and performance](negative-activating-emotions-variable-learning-effects.md) — related
+- [Hopelessness and boredom show uniformly negative linkages with motivation, strategies, self-regulation, and performance](negative-deactivating-emotions-uniformly-negative-linkages.md) — related
+- [Adolescents' negative math emotions (anger, anxiety, shame, boredom, hopelessness) negatively predict subsequent math grades](negative-math-emotions-predict-subsequent-grades.md) — related

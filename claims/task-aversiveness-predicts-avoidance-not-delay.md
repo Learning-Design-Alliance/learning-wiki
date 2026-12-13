@@ -49,3 +49,4 @@ Theoretical review of task characteristics: the article argues that because we s
 - [Inhibitory and attentional control deficit, delay aversion, and time perception/working memory deficit are three dissociable neuropsychological factors in preschoolers](three-dissociable-neuropsychological-factors-preschool-adhd.md) — related
 - [Neuroticism, rebelliousness, and sensation seeking show only a weak connection with procrastination](weak-predictors-neuroticism-rebelliousness-sensation-seeking.md) — related
 - [A majority of young children make choices consistent with hyperbolic discounting, preferring immediate over larger delayed rewards](children-hyperbolic-discounting-bettinger-slonim.md) — related
+- [Delay improves young children's inhibitory-control performance, supporting the passive-dissipation account rather than the answer-computation account](delay-improves-children-inhibitory-control-passive-dissipation.md) — related
