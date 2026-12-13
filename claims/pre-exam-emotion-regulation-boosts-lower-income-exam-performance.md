@@ -49,3 +49,4 @@ Large-scale randomized field experiment in ninth-grade biology classrooms (total
 - [Pre-exam emotion regulation interventions show no benefit for higher-income students on any primary outcome](no-emotion-regulation-benefit-higher-income-students.md) — related
 - [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](expressive-writing-improves-exam-performance.md) — a narrower finding that bears on this claim
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
+- [Brief expressive writing before a test improves performance by freeing WM resources tied to worries about failure](expressive-writing-frees-wm-from-test-worry.md) — related

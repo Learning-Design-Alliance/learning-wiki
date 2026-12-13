@@ -47,3 +47,4 @@ The review reports, citing Cámara-Martínez et al. (2022), a randomized study o
 - [Embedded comprehension lessons did not improve story comprehension relative to story exposure alone](no-comprehension-effect-asc.md) — related
 - [Embedded vocabulary lessons in prerecorded storybooks produce large vocabulary learning gains relative to hearing the same stories without lessons](embedded-lessons-vocabulary-gains-story-friends.md) — related
 - [Xbox Kinect motion-based games enhanced memory and vocabulary skills in primary-school children (review reports Kosmas et al., 2019)](kinect-games-memory-vocabulary-gains.md) — related
+- [Gesture-based activities in a Kinect literacy game enhanced key literacy outcomes for beginning readers](kinect-gestures-enhance-literacy-outcomes.md) — related

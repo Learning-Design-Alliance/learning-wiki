@@ -50,3 +50,4 @@ Citing the Vellutino et al. (2000) intervention study, the article reports a uni
 ## Related Claims
 - [Simulations show IQ's small effect size yields little practical gain in predicting which struggling readers respond to intervention](iq-practical-predictive-gain-simulation.md) — related
 - [Child cognitive skills other than initial word reading (phonemic decoding, working memory, phonological awareness, rapid letter naming) did not significantly predict exposures to mastery](non-significant-child-predictors-exposures.md) — related
+- [IQ-achievement discrepancy classifications show negligible to small differences between discrepant and nondiscrepant poor readers](iq-discrepancy-classification-invalidity.md) — related

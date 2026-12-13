@@ -73,6 +73,7 @@ The article recommends a blended debrief approach: the four PEARLS phases (react
 - [PEARLS-based structured debriefing after each pathophysiology simulation](pearls-debriefing-pathophysiology-simulation.md)
 - [Use a structured three-phase debriefing after each resuscitation scenario, including reaction, advocacy-inquiry, and generalization phases](three-phase-debriefing-shock-simulation-strategy.md)
 - [Include debriefing sessions run by qualified facilitators in team training to stimulate reflective learning](debriefing-qualified-facilitators-team-training-strategy.md)
+- [Four-element post-operative debriefing: reflection, rules, reinforcement, correction](four-element-postoperative-debriefing.md)
 
 ## Examples
 -

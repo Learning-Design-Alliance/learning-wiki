@@ -70,3 +70,4 @@ General linear model on log-transformed RAPID scores predicting posttest from pr
 - [Struggling adult readers make significant reading gains across all instructional groups, but with small effect sizes](adult-literacy-significant-gains-small-effect-sizes.md) — related
 - [Students at the larger study site made greater gains on WJ III Passage Comprehension than students at the smaller site](site-main-effect-passage-comprehension.md) — related
 - [Typical readers outperformed struggling readers on all reading measures in the battery](typical-outperform-struggling-all-measures.md) — related
+- [Typical readers outperformed Tier 2 students on all measures at both pretest and posttest, indicating the gap with typical peers was not closed](gap-with-typical-readers-not-closed.md) — related

@@ -52,3 +52,4 @@ Null result from the 27-child counterbalanced design: words recalled at criterio
 - [Working-memory performance on the letter-number control task was not affected by time of day or relation to sleep in adolescents](working-memory-unaffected-by-sleep-or-time-of-day.md) — related
 - [The sleep benefit cannot be explained by time of day: groups learned equally well and second-list recall did not differ between morning and evening testing](time-of-day-no-confound.md) — related
 - [Order of feedback condition and instructor identity did not affect performance scores in the trial](order-and-instructor-no-performance-impact.md) — related
+- [Session order (rest first vs. exercise first) did not affect any dependent measure](session-order-null-hillman-2009.md) — related

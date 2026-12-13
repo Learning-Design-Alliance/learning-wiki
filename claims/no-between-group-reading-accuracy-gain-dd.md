@@ -72,3 +72,4 @@ Post-hoc within-group analyses showed the waitlist group's 'only modest improvem
 - [Text reading speed improved significantly more in the rPA treatment group than in waitlist among adolescents with developmental dyslexia](text-reading-speed-increased-treatment-group-only-dd.md) — related
 - [Processing speed index improved significantly more in the rPA treatment group than in waitlist among adolescents with developmental dyslexia](psi-increased-treatment-group-only-dd.md) — related
 - [Working memory index improved significantly more in the rPA treatment group than in waitlist among adolescents with developmental dyslexia](wmi-increased-treatment-group-only-dd.md) — related
+- [Fitness-related accuracy improvements are set-size dependent: significant for the three-letter condition (d = 0.73), not detected for the one- or five-letter conditions](fitness-accuracy-effect-set-size-dependent.md) — related

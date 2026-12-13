@@ -78,3 +78,5 @@ Stepwise backward model selection on exam points retained only treatment, test a
 - [Combining expressive writing with arousal reappraisal yields no additional benefit over either intervention alone](combined-expressive-writing-reappraisal-no-added-benefit.md) — related
 - [Emotion regulation interventions increase lower-income students' reappraisal of test anxiety as enhancing rather than debilitating](emotion-regulation-increases-lower-income-anxiety-reappraisal.md) — related
 - [Pre-exam emotion regulation interventions show no benefit for higher-income students on any primary outcome](no-emotion-regulation-benefit-higher-income-students.md) — related
+- [Reappraisal of arousal improved math but not verbal performance, a section-specific effect the authors attribute to executive-resource demands](reappraisal-effect-limited-to-math-section.md) — related
+- [The reappraisal manipulation persisted subjectively: participants later reported arousal helped performance more and felt less unsure of themselves during the actual GRE](reappraisal-persists-subjective-experience.md) — related

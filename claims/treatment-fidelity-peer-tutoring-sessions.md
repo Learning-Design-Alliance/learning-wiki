@@ -63,3 +63,4 @@ Treatment fidelity check on peer tutoring sessions: the first and fourth authors
 - [Intervention sessions were delivered with high content fidelity (98% as planned) alongside some deviancies](invented-writing-program-content-fidelity.md) — related
 - [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related
 - [Audiotaped fidelity checks showed near-complete implementation of essential lesson points at the distal Houston site](fuchs-2008-high-fidelity-distal-site.md) — related
+- [Tutoring implementation fidelity was high and statistically comparable across the two practice conditions](high-comparable-fidelity-across-practice-conditions.md) — related

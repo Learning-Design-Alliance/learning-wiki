@@ -47,6 +47,7 @@ The article concludes that "bilingualism should be supported also among linguist
 ## Related Strategies
 
 - [Maintaining Sensitivity to Language Concerns](maintaining_sensitivity_to_language_concerns.md)
+- [Support English skill development while valuing and making use of children's home language skills](add-english-while-valuing-home-language.md)
 
 ## Examples
 -

@@ -69,3 +69,4 @@ The omnibus mixed ANOVA on recognition A-primes (Figure 4) revealed the interact
 - [Distraction during maintenance impairs working memory, with distractor processing inversely related to recognition accuracy](distraction-during-maintenance-impairs-wm.md) — related
 - [Students focused mainly on the relevant visualization features of the Composer flowscene](composer-students-focus-relevant-features.md) — related
 - [Task switching impairs memory for task-relevant targets but improves memory for task-irrelevant information, reducing memory selectivity](task-switching-target-cost-distractor-benefit.md) — related
+- [Participants' self-reported approach to the task supports that most were searching for similarities within bird families](self-reports-searching-for-similarities.md) — related

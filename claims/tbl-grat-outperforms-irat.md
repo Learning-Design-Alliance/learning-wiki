@@ -61,3 +61,4 @@ In Spencer (2022), "iRAT scores improving from 72% to 89% in group readiness ass
 - [Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education](flipped-classroom-higher-irat-scores-dental-rct.md) — related
 - [Instructional style was positively correlated with team readiness assurance test (TRAT) scores after adjustment](instructional-style-positively-correlated-trat.md) — related
 - [Within the TBL group, both terminal test scores were significantly higher than the individual baseline readiness test score](tbl-terminal-tests-exceed-irat-baseline.md) — related
+- [Undersized two-student teams scored significantly lower on readiness assurance tests than regular-sized five-to-seven-student teams](undersized-tbl-teams-lower-rat-scores.md) — related

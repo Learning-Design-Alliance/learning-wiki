@@ -72,3 +72,5 @@ Sex-stratified logistic regressions. Maths interest predicted STEM career choice
 - [Maths self-efficacy did not independently predict STEM career choice when analysed jointly with maths anxiety and interest](maths-self-efficacy-no-independent-prediction-stem-choice.md) — related
 - [Female participants reported significantly higher maths anxiety and general anxiety, while males reported higher maths self-efficacy and maths interest](sex-differences-maths-anxiety-motivation-means.md) — related
 - [Girls dissociate their gender from cleverness by age 6, and by age 10-11 STEM loses the interest of girls who already believe a science career is not for them](girls-dissociate-cleverness-age-six.md) — related
+- [Mathematically capable individuals with high verbal ability are less likely to pursue STEM careers, and this group includes more females than males](high-math-high-verbal-less-likely-stem.md) — related
+- [Single-sex schooling shows mixed academic benefits for girls and no demonstrated advantage in STEM enrollment, advanced course placement, or STEM career choice](single-sex-schooling-mixed-stem-outcomes.md) — related

@@ -82,3 +82,4 @@ Format main effect on accuracy in the same ANOVA: symbolic numbers were responde
 - [Lower accuracy and near-identical reaction-time variances in the high group argue against careful reading as the explanation for their slower responses](reading-habit-explanation-rejected.md) — related
 - [Children with developmental dyscalculia show very consistent deficits in symbolic number comparison, most robustly in global response times](dd-symbolic-comparison-deficit-consistent.md) — related
 - [The numerical-task deficit of children with dyscalculia is accounted for by a single global factor, with group differences growing linearly with condition difficulty (Brinley slope 2.04, R2 = 0.99)](dyscalculia-numerical-deficit-single-global-factor.md) — related
+- [Reaction time on the Sternberg task shows no group effects: it shortens with time and lengthens with set size for both groups](sternberg-rt-no-group-effect.md) — related

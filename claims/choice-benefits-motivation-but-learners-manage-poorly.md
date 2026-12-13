@@ -67,3 +67,4 @@ The review states there is little evidence for agency benefits in complex learni
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [UVIs are more effective when students generate their own examples of utility, invest more engagement, and are given choices](uvi-generated-examples-choice-moderators.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance](autonomy-support-choice-engagement-motivation.md) — related

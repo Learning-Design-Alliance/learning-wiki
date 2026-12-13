@@ -52,3 +52,4 @@ Off-line replay ('meta-cognitive model tracing after the fact') of logs from 49 
 - [Help Abuse and Miscellaneous Bugs correlate negatively with learning, whereas Try-Step Abuse and Help Avoidance do not](help-abuse-misc-bugs-correlate-learning.md) — related
 - [Students' actions in the Geometry Cognitive Tutor's Angles unit did not conform to the help-seeking model 73% of the time, with Help Abuse and Clicking Through Hints the most frequent meta-cognitive errors](help-seeking-errors-73-percent-of-actions.md) — possibly the same claim (merge candidate)
 - [Use of the Click Through Help strategy was positively predicted by mastery avoidance goals.](click-through-help-predicted-by-mastery-avoidance.md) — related
+- [Students' help-seeking actions conformed to the model only 27% of the time, with Clicking Through Hints the most frequent error](help-seeking-error-rate-73-percent.md) — possibly the same claim (merge candidate)

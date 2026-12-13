@@ -49,3 +49,4 @@ Editorial summary of Alterman and Larusson's extended theoretical and empirical 
 - CATPCA of openness components yielded two dimensions largely matching the theoretical cognitive/social framework, with transactivity not included — related
 - [Component frequencies: elaboration, other transactivity and expert authority are frequent; multiple justification, personal positioning and questioning are rare](openness-component-frequency-pattern.md) — related
 - [Communication and coordination costs of transactive activities can annul the benefit of sharing cognitive load in a group](transactive-costs-annul-load-sharing-benefit.md) — related
+- [The more a CSCL practice requires transactive application of knowledge, the better that knowledge is learned](transactive-knowledge-application-improves-learning.md) — related

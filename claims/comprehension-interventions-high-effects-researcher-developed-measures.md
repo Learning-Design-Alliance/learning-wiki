@@ -49,3 +49,4 @@ Synthesis of five experimental/quasi-experimental comprehension studies (Lederer
 - [Reading interventions for struggling readers in Grades 4–12 yield a smaller mean effect of 0.21 on standardized, norm-referenced measures](standardized-measures-mean-effect-0-21.md) — a broader claim this one bears on
 - [The text-processing intervention significantly improved struggling middle school readers' identification of key words and main ideas on a proximal measure](text-processing-intervention-proximal-main-idea-gain.md) — related
 - [Upper elementary reading interventions yield small effects on standardized outcomes](upper-elementary-standardized-outcomes-small-effects.md) — related
+- [Cognitive strategy interventions of the 1980s yielded positive effects on reading comprehension and vocabulary, but outcomes were typically measured on unstandardized proximal measures](1980s-cognitive-strategy-interventions-positive-proximal-measures.md) — a broader claim this one bears on

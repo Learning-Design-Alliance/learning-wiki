@@ -69,3 +69,4 @@ The review reports, citing Tice and Baumeister (1997), a small-sample study in w
 - [Perceived student misbehavior is consistently identified as a key source of teacher stress and is positively associated with emotional exhaustion](student-misbehavior-teacher-stress-emotional-exhaustion.md) — related
 - [Loss of a study routine reduced productivity and fed a cycle of procrastination, workload pile-up, stress and escapism for many students](lost-routine-procrastination-stress-cycle.md) — a narrower finding that bears on this claim
 - [Late identification of SpLDs is associated with poorer academic outcomes, increased stress, and higher burnout risk among medical students](delayed-spld-diagnosis-poorer-outcomes.md) — related
+- [Positive emotions and broad-minded coping mutually build on one another in an upward spiral toward emotional well-being](positive-emotions-trigger-upward-spirals-wellbeing.md) — related

@@ -52,3 +52,4 @@ Main-effects model on square-root-transformed calculations scores from the same 
 - [The multi-component measurement-focused fraction intervention outperforms part-whole-focused control on NAEP items, number line estimation, and calculations](measurement-fraction-intervention-beats-control-generalized-knowledge.md) — related
 - [Speeded strategic practice outperforms nonspeeded practice on arithmetic (ES = 0.44) but not on transfer outcomes](speeded-practice-arithmetic-advantage-es-044.md) — related
 - [Both intervention variants significantly outperformed control on first-grade mathematics outcomes at spring of first grade](significant-first-grade-math-intervention-immediate-effects.md) — a broader claim this one bears on
+- [Speeded practice outperforms nonspeeded practice on arithmetic and 2-digit calculations, with comparable effects on number knowledge and word problems](speeded-vs-nonspeeded-practice-outcome-dependent.md) — related

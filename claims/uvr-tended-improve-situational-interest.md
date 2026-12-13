@@ -56,3 +56,4 @@ Linear mixed model of situational interest across four experimental periods in a
 - [A utility-value writing intervention increases course grades in introductory biology relative to a summarizing control](uv-intervention-increases-biology-grades.md) — related
 - [Individual interest remained stable from pretest to posttest across the semester](individual-interest-stable-pre-to-post.md) — related
 - [Related decorative pictures do not increase triggered or maintained situational interest; in Experiment 2 they reduced maintained interest](related-pictures-no-interest-increase.md) — related
+- [Utility-value writing interventions enhance science interest and grades for students with low success expectancies](utility-value-writing-intervention-science-interest.md) — related

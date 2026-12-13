@@ -61,3 +61,4 @@ Sensitivity analysis of the exam-performance outcome across the included RCTs. S
 - [The narrative advantage is robust to leave-one-out sensitivity analyses at the effect-size and study levels](narrative-advantage-robust-sensitivity-analyses.md) — related
 - [CBL benefits are larger for nursing interns than for on-campus nursing students](cbl-larger-effect-nursing-interns.md) — related
 - [Effect sizes in the grade-retention literature are heterogeneous across studies, and the funnel plot and Q statistic indicate a lack of publication bias](retention-effect-sizes-heterogeneous-no-publication-bias.md) — related
+- [Average effect sizes in most thematic subgroups show non-linear dynamics over time, with different patterns per subgroup](effect-size-temporal-dynamics-nonlinear-by-subgroup.md) — related

@@ -109,3 +109,4 @@ Leave-one-out sensitivity analysis for theoretical knowledge: pooled effects sta
 - [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — related
 - [The flipped classroom intervention remained a significant predictor of final test scores in multiple linear regression controlling for prior performance and GPA](fc-regression-predicts-final-scores.md) — a narrower finding that bears on this claim
 - [Flipped classroom significantly improves Chinese nursing students' skill scores compared to lecture-based learning](fc-improves-skill-scores-china.md) — related
+- [Flipped classroom learning is associated with significantly higher examination scores than lecture-based learning in higher education (pooled SMD 0.468)](fc-better-examination-scores-than-lb.md) — related

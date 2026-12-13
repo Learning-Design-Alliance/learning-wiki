@@ -50,3 +50,4 @@ The authors' interpretive analysis (not a tested result) linking the flipped Rea
 - [Increasing math self-efficacy co-occurs with increasing verbal persuasion, vicarious experiences, and mastery experiences and decreasing negative arousal](increasing-se-social-sources-support.md) — related
 - [Team RATs almost always reuse the i-RAT MCQs immediately afterwards, with in-session immediate feedback via IF-AT mechanisms and facilitator-led clarification](trat-same-mcqs-immediate-feedback-ifat.md) — related
 - [The most often targeted sources of self-efficacy were mastery, vicarious, and social persuasion experiences in combination](most-often-targeted-sources-self-efficacy-combination.md) — related
+- [Eleven of the reviewed TBL programs provided immediate feedback after the tRAT via class discussion, with scratch-off sheets, audience response systems, and scanners as alternatives](tbl-immediate-feedback-methods-review.md) — related

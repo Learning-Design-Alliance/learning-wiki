@@ -63,3 +63,5 @@ The review reports, citing Hannak, Joseph, Larremore, and Cimpian (2023), an ana
 - [Minorities in brilliance-oriented disciplines experience higher levels of imposterism with negative career consequences](imposterism-in-brilliance-disciplines.md) — related
 - [Students perceived barriers to quantum careers including the belief that quantum is only accessible to geniuses, a requirement of advanced education, perceived risk, and lack of women in the field](quantum-career-barriers-genius-perception.md) — related
 - [Educators view the inequitable culture of physics, including brilliance attribution and overconfident self-presentation, as a major barrier that could seep into QIST](physics-culture-barrier-qist-diversity.md) — related
+- [Fields perceived to require innate brilliance are male-dominated, and fixed mindsets disproportionately harm girls' math performance](brilliance-beliefs-linked-to-male-dominated-fields.md) — related
+- [Parents who endorse math-gender stereotypes underestimate daughters' and overestimate sons' math ability, shaping children's ability beliefs and career choices](parental-math-gender-stereotypes-children-ability-beliefs.md) — related

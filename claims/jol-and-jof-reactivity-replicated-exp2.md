@@ -68,3 +68,5 @@ Same Experiment 2 design; the JOF group's paired t-test showed the printed d = 0
 - [Both JOLs and JOFs reactively enhance cued recall of word pairs, with minimal difference between their reactivity effects](jol-jof-reactivity-word-pairs-cued-recall.md) — related
 - [No significant difference between the reactivity effects of JOFs and JOLs on learning of single words](minimal-jol-jof-reactivity-difference-single-words.md) — related
 - [Meta-analysis of 33 effects from 12 studies finds no significant difference in test performance between JOL and JOF items](meta-analysis-no-jol-jof-performance-difference.md) — related
+- [Making JOLs improves item recognition hits for words studied in related pairs, a small effect](jols-improve-recognition-hits-related-items.md) — related
+- [Test type significantly moderates JOL reactivity, which is larger on cued recall and recognition than on free recall](test-type-moderates-jol-reactivity.md) — related

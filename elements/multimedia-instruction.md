@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 108 claims (63 for, 41 mixed, 4 against) · 93 studies (66 causal, 10 quant-synthesis, 9 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 25 of 93 report an effect size · 102 claims rest on one study
+> **Evidence** · 108 claims (63 for, 41 mixed, 4 against) · 94 studies (66 causal, 10 quant-synthesis, 10 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 25 of 94 report an effect size · 102 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.

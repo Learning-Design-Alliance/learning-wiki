@@ -72,3 +72,4 @@ Meta-analytic integration of profile score differences. Male top performers' sci
 - [Among top-performing math students, male students show strongly math-oriented math–reading achievement profiles whereas female students' profiles are more balanced](math-reading-profile-gender-tilt-top5.md) — related
 - [Gender differences in the math–science achievement profile of top-performing math students are small, with both genders tilted toward mathematics](math-science-profile-small-gender-difference.md) — related
 - [Male top-performing math students report higher math self-efficacy and stronger math-oriented motivation than female top performers](math-self-efficacy-gender-gap-top5.md) — related
+- [Mean gender differences in math ability are negligible, but males are overrepresented in the extreme right tail of the distribution](negligible-mean-math-gaps-male-right-tail-overrepresentation.md) — related

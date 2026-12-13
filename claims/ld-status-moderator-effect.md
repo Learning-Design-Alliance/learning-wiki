@@ -67,3 +67,4 @@ Moderator analysis of LD status within the 2005–2011 corpus; "No significant d
 - [Researcher-implemented interventions showed larger effects than teacher-implemented ones overall, but not in 2005–2011 studies](implementer-moderator-effect.md) — related
 - [Vocabulary and comprehension interventions show larger mean effects than other intervention types, though vocabulary effects rest on older studies](intervention-type-moderator-effects.md) — related
 - [Reading interventions for struggling readers in Grades 4–12 produce a mean effect of 0.49 standard deviations across all outcome measures](reading-interventions-grades-4-12-mean-effect-0-49.md) — related
+- [Meta-analysis of interventions for students with LDs shows moderate to high average effects, larger in resource room than general education settings](ld-intervention-meta-analysis-moderate-high-effects.md) — related

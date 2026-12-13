@@ -73,3 +73,4 @@ Same questionnaire time estimates. Post-class time did not differ between groups
 - [Time spent preparing for the exam did not differ significantly between flipped classroom and lecture-based students](flipped-classroom-no-study-hours-difference.md) — reports the opposite
 - [Flipped classroom students invested more study time before class while LBL students invested more after class](fc-shifts-study-time-before-class.md) — related
 - [PBL–CBL students spent significantly more recorded time preparing before class than traditional-group students](pbl-cbl-more-preclass-preparation-time.md) — related
+- [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — related

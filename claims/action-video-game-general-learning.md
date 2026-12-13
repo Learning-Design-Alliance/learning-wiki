@@ -73,3 +73,6 @@ The review describes training studies in which non-game-players were trained on 
 - [Long-term intervention studies show action video game training causally improves cognition by about a third of a standard deviation (g = 0.34) relative to other commercial game genres](avgp-intervention-g-034.md) — related
 - [No significant moderators of the action video game effect were found in either meta-analysis](no-significant-moderators-avg-meta-analysis.md) — related
 - [Cross-sectional advantages are largest for perception, multitasking, spatial cognition, and top-down attention](avg-domain-pattern-perception-attention-spatial.md) — related
+- [Non-players' visual abilities showed a marked rise from pre-training to post-training after action video game training, in one uncontrolled pre-post study](action-game-training-improves-non-players-visual-attention.md) — a narrower finding that bears on this claim
+- [Action video game playing is capable of altering a range of visual skills, unlike typical task-specific perceptual learning](action-video-game-playing-alters-range-of-visual-skills.md) — a narrower finding that bears on this claim
+- [Habitual video-game players show changes in different aspects of visual attention compared with non-video-game players](habitual-players-differ-in-visual-attention-aspects.md) — a narrower finding that bears on this claim

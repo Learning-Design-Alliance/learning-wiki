@@ -1,0 +1,70 @@
+---
+type: claim
+title: Bilingual children on average have lower skill in each language than monolinguals, but equal or exceed monolinguals in total language knowledge across both languages
+description: Bilingual children on average have lower skill in each language than monolinguals, but equal or exceed monolinguals in total language knowledge across both languages
+id: bilingual-per-language-lag-total-knowledge-equal
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-13
+evidence_strength: moderate
+newest_evidence: 2013
+sources:
+  - id: hoff-2013
+    resource: "https://doi.org/10.1037/a0027238"
+    title: "Hoff, E. (2013). Interpreting the Early Language Trajectories of Children from Low SES and Language Minority Homes: Implications for Closing Achievement Gaps. Developmental Psychology, 49(1), 4-14. https://doi.org/10.1037/a0027238"
+    author: Hoff, E.
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 3
+  - id: hoff-2013-2
+    resource: "https://doi.org/10.1037/a0027238"
+    title: "Hoff, E. (2013). Interpreting the Early Language Trajectories of Children from Low SES and Language Minority Homes: Implications for Closing Achievement Gaps. Developmental Psychology, 49(1), 4-14. https://doi.org/10.1037/a0027238"
+    author: Hoff, E.
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 2
+---
+
+# Bilingual children on average have lower skill in each language than monolinguals, but equal or exceed monolinguals in total language knowledge across both languages
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Preschool bilingual children show lower vocabulary and grammatical skill in each language than monolinguals, even when matched for SES. [→ Hoff 2013](#hoff-2013)
+`q2 i?` Combined across both languages, bilingual children equal or exceed monolingual children in rates of vocabulary development. [→ Hoff 2013 (2)](#hoff-2013-2)
+
+## Evidence
+
+### Hoff 2013
+
+Hoff, E. (2013). Interpreting the Early Language Trajectories of Children from Low SES and Language Minority Homes: Implications for Closing Achievement Gaps. Developmental Psychology, 49(1), 4-14. https://doi.org/10.1037/a0027238
+
+`q2 · i?` · `review · r3`
+
+The review reports this from multiple preschool studies (Marchman et al., 2010; Vagh et al., 2009; Thordardottir et al., 2006), noting significant differences appear in both vocabulary and grammatical development, including SES-matched comparisons.
+
+> "Studies of preschool children with sufficient sample sizes for statistical comparison find that on average, children who are acquiring two languages have lower levels of skill in each language than do monolingual children"
+
+### Hoff 2013 (2)
+
+Hoff, E. (2013). Interpreting the Early Language Trajectories of Children from Low SES and Language Minority Homes: Implications for Closing Achievement Gaps. Developmental Psychology, 49(1), 4-14. https://doi.org/10.1037/a0027238
+
+`q2 · i?` · `review · r2`
+
+The review states children learning two languages do not learn language in total at a slower rate, citing Hoff et al. (2011), Pearson et al. (1993), and Thordardottir et al. (2006), with one study showing the same for grammatical development.
+
+> "Measures of bilingual children's total language knowledge, combined across both their languages, show that bilingual children equal or exceed monolingual children in their rates of vocabulary development"
+
+## Discussion
+
+
+## Related Claims
+- [DLL preschoolers may show a metalinguistic advantage over monolingual peers in grammatical awareness as their language abilities develop](dll-metalinguistic-advantage.md) — related
+- [DLL children can catch up to monolingual norms in English vocabulary, but need substantial time and exposure to do so](dll-catch-up-over-time.md) — related
+- [Controlling for SES, monolingual children outperform both simultaneous and sequential bilinguals on single-language English receptive and expressive vocabulary measures](monolinguals-outperform-bilinguals-single-language-english-vocabulary.md) — related
+- [Socioeconomic status differences between bilingual and monolingual groups may determine study outcomes](ses-moderates-bilingual-executive-function-results.md) — related

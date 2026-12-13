@@ -53,3 +53,7 @@ Within-subjects clinical study in which children (mean age = 9.6) completed the 
 - [Overweight children assigned to aerobic exercise show increased flanker-task activation in the incongruent vs. fixation contrast relative to controls, surviving pretest adjustment only in left STG/insula](exercise-increases-flanker-incongruent-activation.md) — related
 - [Acute moderate-intensity aerobic exercise improves children's inhibitory control and selectively improves reading achievement](acute-quantitative-exercise-improves-inhibitory-control-reading.md) — possibly the same claim (merge candidate)
 - [Physically fit children show faster cognitive processing and greater attention allocation on EEG measures than less fit children](fit-children-faster-processing-greater-attention-eeg.md) — related
+- [Acute moderate treadmill walking improves response accuracy on incongruent flanker trials in preadolescent children](acute-exercise-improves-incongruent-flanker-accuracy-children.md) — possibly the same claim (merge candidate)
+- [Acute exercise increases P3 amplitude, with selective effects for incongruent trials at centro-parietal sites](acute-exercise-increases-p3-amplitude-children.md) — related
+- [Acute treadmill walking does not change flanker reaction time in preadolescent children](acute-exercise-no-flanker-rt-effect-children.md) — related
+- [Acute exercise reduces the flanker interference effect on accuracy in preadolescent children (d = .5)](acute-exercise-reduces-flanker-interference-accuracy.md) — related

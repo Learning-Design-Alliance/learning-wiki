@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 174 claims (111 for, 61 mixed, 2 against) · 152 studies (48 causal, 32 review, 29 associational, 13 quant-synthesis, 13 theoretical, 10 qualitative, 7 design), `q1`–`q4` · 30 of 152 report an effect size · 159 claims rest on one study
+> **Evidence** · 176 claims (113 for, 61 mixed, 2 against) · 153 studies (48 causal, 33 review, 29 associational, 13 quant-synthesis, 13 theoretical, 10 qualitative, 7 design), `q1`–`q4` · 30 of 153 report an effect size · 161 claims rest on one study
 
 ## Conditional relationship
 
@@ -255,6 +255,8 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Teacher and peer support negatively predict work avoidance, while parent support is not a significant predictor](../claims/teacher-peer-support-buffer-work-avoidance.md) [+W] — attached 2026-12-12 from King et al. (2014), which proposed "Target entity theories and strengthen teacher and peer support to buffer work avoidance goal pursuit".
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](../claims/superfluous-extrinsic-incentives-undermine-later-interest.md) [+W] — attached 2026-12-12 from Mark R. Lepper (1988), which proposed "Design principles for promoting intrinsic motivation through control, challenge, curiosity, and contextualization"; tests this page's relationship.
 - [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](../claims/cbt-anxiety-intervention-increases-academic-self-efficacy.md) [+W] — attached 2026-12-13 from Edgar Bresó et al. (2011), which proposed "University counseling programs should offer workshops and cognitive-behavioral interventions that reduce negative psychological states to promote self-efficacy, engagement, and performance"; tests this page's relationship.
+- [Utility-value writing interventions enhance science interest and grades for students with low success expectancies](../claims/utility-value-writing-intervention-science-interest.md) [+W] — attached 2026-12-13 from Lisa Linnenbrink-Garcia et al. (2016), which proposed "Select personally relevant, interesting activities that provide opportunities for identification and active involvement"; tests this page's relationship.
+- [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](../claims/attribution-retraining-growth-mindset-benefits.md) [+W] — attached 2026-12-13 from Lisa Linnenbrink-Garcia et al. (2016), which proposed "Support competence through well-designed instruction, challenging work, and informational and encouraging feedback"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

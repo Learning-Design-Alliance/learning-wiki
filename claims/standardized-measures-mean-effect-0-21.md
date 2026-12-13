@@ -54,3 +54,4 @@ Separate random-effects meta-analysis restricted to the 53 effects from standard
 - [One-to-one and small-group tutoring programs improve reading outcomes for secondary struggling readers](secondary-tutoring-reading-programs-effective.md) — a narrower finding that bears on this claim
 - [Upper elementary intervention effects are moderated by intervention type, group size, standardization, and duration](upper-elementary-intervention-moderators.md) — related
 - [Upper elementary reading interventions yield small effects on standardized outcomes](upper-elementary-standardized-outcomes-small-effects.md) — related
+- [Cognitive strategy interventions of the 1980s yielded positive effects on reading comprehension and vocabulary, but outcomes were typically measured on unstandardized proximal measures](1980s-cognitive-strategy-interventions-positive-proximal-measures.md) — a narrower finding that bears on this claim

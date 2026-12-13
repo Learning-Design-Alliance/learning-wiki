@@ -52,3 +52,4 @@ Kruskal-Wallis post-test comparisons in the 173-pupil intervention study found "
 - [The multisport group showed a significantly larger increase in standing long jump performance than the control group over nine months](standing-long-jump-greater-increase-msg.md) — related
 - [From pre-test to post-test, the experimental group improved significantly in all physical fitness variables, afterschool physical activity and sedentary time](eg-prepost-gains-fitness-pa-sedentary.md) — related
 - [Seven weeks of adapted versus classic basketball produce no significant differences in physical fitness measures between groups](adapted-pe-fitness-no-difference.md) — related
+- [Motor competence is positively associated with cardiorespiratory fitness and muscular strength/endurance, with associations strengthening from childhood into adolescence](mc-associated-cardiorespiratory-fitness-muscular-strength.md) — related

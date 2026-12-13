@@ -51,3 +51,4 @@ Large-scale national assessment data (NAEP 2005) cited as the article's motivati
 - [Low reading-group first graders read far fewer words than high-group peers, limiting elaboration](low-group-first-graders-read-few-words.md) — related
 - [A large share of black fourth-graders score below NAEP Basic in reading, and the article argues many are children with undiagnosed dyslexia](naep-below-basic-black-fourth-graders-dyslexia.md) — related
 - [National writing assessment data show most US 8th graders perform below proficiency in writing](naep-8th-grade-writing-below-proficiency.md) — related
+- [The 2013 NAEP reading assessment found 65% of fourth graders and 64% of eighth graders were not proficient readers, improving little from prior decades](naep-2013-65-percent-fourth-graders-not-proficient.md) — a broader claim this one bears on

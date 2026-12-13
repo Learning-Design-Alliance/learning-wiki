@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 427 claims (325 show a difference, 59 mixed, 43 no difference) · 336 studies (119 causal, 104 associational, 37 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 69 of 336 report an effect size · 422 claims rest on one study
+> **Evidence** · 428 claims (325 show a difference, 60 mixed, 43 no difference) · 337 studies (119 causal, 104 associational, 38 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 69 of 337 report an effect size · 423 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -476,6 +476,7 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Both interventions raise parental engagement, self-efficacy and perceptions of child learning, with parents updating beliefs about their child's level](../claims/parental-engagement-self-efficacy-mechanisms.md) [+M] — measured as an outcome of the instruction studied
 - [PBL and SDL do not differ significantly in self-efficacy, learning confidence, or academic performance gains](../claims/pbl-sdl-no-difference-self-efficacy-confidence-performance.md) [-W] — measured as an outcome of the instruction studied
 - [Self-reported confidence in using PPE did not change after the course in either group](../claims/ppe-confidence-unchanged-after-course.md) [-M] — measured as an outcome of the instruction studied
+- [Perceived motor competence is positively associated with actual motor competence and physical activity, with preliminary mediation support emerging in adolescence](../claims/perceived-competence-associates-with-mc-and-pa.md) [~W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

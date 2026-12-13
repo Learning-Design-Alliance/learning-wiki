@@ -57,3 +57,4 @@ The authors offer several explanations, untested here: common causes such as int
 - [Math and verbal achievements correlate strongly (r = .67) while math and verbal self-concepts are near zero (r = .10)](ie-model-achievement-self-concept-correlation-contrast.md) — related
 - [Spatial, mathematical, fluid-reasoning, and verbal skills intercorrelate moderately, with pooled coefficients from r = .277 to r = .418](pooled-correlations-four-cognitive-variables.md) — related
 - [Numeracy, reading, and comprehension scores are significantly intercorrelated, with the highest correlation between reading and comprehension](numeracy-literacy-concurrent-correlations.md) — related
+- [Math self-concept correlates more strongly with school grades than with test scores](msc-grades-correlate-more-than-test-scores.md) — related

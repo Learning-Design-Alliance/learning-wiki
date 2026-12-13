@@ -62,3 +62,5 @@ Narrative review of observational studies comparing parental speech across SES g
 - [Teacher mediation interacts with SES: the SES gap in elaborated utterances appears only in the low-mediating classroom](mediation-ses-interaction-elaborated-utterances.md) — related
 - [Elaborative reminiscing delivered by non-parents benefits children, with strongest effects for low-SES and lower-ability children](non-parent-elaborative-reminiscing-low-ses-benefits.md) — related
 - [Teacher vocabulary use and vocabulary supports varied widely across teachers, indicating children receive inconsistent vocabulary input across classrooms](wide-variability-teacher-vocabulary-input.md) — related
+- [By age 3, higher SES children produced over 1000 different words while lower SES children produced half that many (Hart & Risley)](hart-risley-vocabulary-gap-age-3.md) — a narrower finding that bears on this claim
+- [Differences in maternal speech properties fully mediated an SES-related difference in 2-year-olds' vocabulary](maternal-speech-mediation-ses-vocabulary.md) — a narrower finding that bears on this claim

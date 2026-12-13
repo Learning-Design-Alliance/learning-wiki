@@ -77,3 +77,4 @@ Publication-bias analyses using multilevel Egger's regression and power-enhanced
 - [The evidence base for MBIs for teachers is limited by small samples, insufficient statistical power, absence of active controls, and possible selection and publication bias](mbi-teacher-evidence-base-limitations.md) — related
 - [Publication bias is present in the blended-versus-traditional outcomes literature, with positive results over-published](publication-bias-blended-outcomes.md) — related
 - [Publication bias inflates the pooled SA and PA effects; bias-adjusted estimates are 0.343 (SA) and 0.406 (PA)](publication-bias-in-sa-pa-meta-analysis.md) — related
+- [Flipped classroom outcomes improve progressively by publication year, with meta-regression showing a significant year–effect-size correlation](fc-outcomes-improve-by-publication-year.md) — reports the opposite

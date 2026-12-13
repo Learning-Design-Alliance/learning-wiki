@@ -47,3 +47,4 @@ Structural equation modeling of the randomized controlled trial with 181 familie
 ## Related Claims
 - [The intervention increased 11th- and 12th-grade STEM course-taking by nearly one semester (0.81 semesters)](parent-utility-value-intervention-stem-course-taking.md) — related
 - [The intervention was equally effective for high and low SES families, with the ACT effect equal to about 50% of the SES gap in math/science test scores](ses-equivalence-and-gap-closure.md) — related
+- [Communicating utility value to parents increased teens' math and science course-taking in high school](parent-utility-value-intervention-course-taking.md) — related

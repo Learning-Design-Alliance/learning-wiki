@@ -56,3 +56,4 @@ Cross-year comparison of an 11-question exam marked by the same individual: 2013
 - [Participation in a NextGenU/flipped classroom public health course was followed by a statistically significant increase in students' self-perceived EOH knowledge for every competency](flipped-nextgenu-self-perceived-knowledge-increase.md) — related
 - [Online and classroom PBL statistics students achieved similar examination results, with no meaningful difference between groups](online-pbl-statistics-similar-exam-outcomes.md) — related
 - [Students approved the flipped classroom and lecture-based learning to a similar extent](equal-student-approval-flipped-lbl.md) — related
+- [The flipped classroom advantage is not observed in randomised controlled trials, non-USA countries, nursing and other health disciplines, or 2013–2014 publication years](fc-advantage-absent-rct-nonusa-nursing.md) — related

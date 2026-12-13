@@ -65,3 +65,4 @@ Exploratory supplementary path analysis with SIMS80 data modeling mathematics se
 - [Higher mathematics achievement was statistically significantly associated with higher mathematics self-concept](math-achievement-associated-with-self-concept.md) — related
 - [School-average achievement has a negative contextual effect (BFLPE) on academic self-concept, while individual achievement has a positive effect](bflpe-negative-school-average-achievement-effect.md) — related
 - [School mean achievement is negatively correlated with student self-concept of learning mathematics and science in Taiwan (BFLPE)](school-mean-achievement-negative-self-concept-bflpe-taiwan.md) — related
+- [Negative effects of school-average achievement on math self-concept (BFLPE)](bflpe-school-average-achievement-negative-msc.md) — related

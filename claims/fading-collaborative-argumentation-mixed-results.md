@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: mixed
 newest_evidence: 2018
+source_checked: 2026-12-13
 sources:
   - id: noroozi-2018
     resource: "https://doi.org/10.1007/s10648-017-9400-z"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · theoretical `r2`–`r3` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-13 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Fading support over time led students to provide stronger reasoning explanations than continuous support in one study. [→ Noroozi 2018](#noroozi-2018)
@@ -87,3 +88,4 @@ The review reports a study by Lee and Songer in which phase-controlled fading "y
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](ai-scaffold-fading-independent-justification.md) — related
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related
+- [Effects of fading external collaboration scripts are mixed and depend on securing continuous application of the scripted strategy](fading-external-scripts-mixed-effects.md) — a narrower finding that bears on this claim

@@ -66,3 +66,5 @@ Longitudinal studies using AEQ trait or state scales with university students, w
 - [Hopelessness and boredom show uniformly negative linkages with motivation, strategies, self-regulation, and performance](negative-deactivating-emotions-uniformly-negative-linkages.md) — a narrower finding that bears on this claim
 - [Positive activating emotions (enjoyment, hope, pride) relate positively to motivation, flexible strategies, self-regulation, and GPA](positive-activating-emotions-linked-to-learning-and-gpa.md) — related
 - [Relief shows atypical correlational links: negative with relaxation and positive with anxiety (Study 1)](relief-atypical-correlations-study1.md) — related
+- [Achievement boredom is an unpleasant, physiologically deactivating emotion](boredom-negative-deactivating-emotion.md) — related
+- [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — a narrower finding that bears on this claim

@@ -48,3 +48,4 @@ Narrative moderator analysis across the 9 heterogeneous RCTs; the review found t
 - [ICT-based physical activity interventions for children and adolescents show mostly small between-group effects, with significant advantages in only 3 of 9 RCTs](ict-pa-interventions-small-between-group-effects-youth.md) — related
 - [Successful interventions combined multiple experiential strategies, involved parents, used theory, and were shorter but more intense](successful-intervention-features-multiple-strategies-parents-intensity.md) — related
 - [Effective experiential learning interventions combine enjoyable practical activities with behaviour change techniques, theory, and short intense delivery](effective-experiential-learning-intervention-characteristics.md) — related
+- [Theory-based, multicomponent interventions show small effects on adolescent girls' physical activity behaviour](theory-based-multicomponent-interventions-small-effects-girls.md) — related

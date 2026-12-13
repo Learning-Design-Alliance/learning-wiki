@@ -49,6 +49,7 @@ JEMP administrators and teachers reported that effective mathematics teaching co
 
 - [Teach ratio through varied contextual problem states solved with multiple strategies](teach-ratio-varied-contextual-problems-multiple-strategies.md)
 - [Utility Value Connections](utility-value-connections.md)
+- [Increase subjective task values through choice, real-world ties, group work, hands-on activities, and effort-focused evaluation](task-value-teaching-practices-stem-motivation.md)
 
 ## Examples
 -

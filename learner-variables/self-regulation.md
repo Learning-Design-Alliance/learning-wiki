@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 312 claims (217 show a difference, 57 mixed, 38 no difference) · 232 studies (92 causal, 51 associational, 42 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 47 of 232 report an effect size · 300 claims rest on one study
+> **Evidence** · 314 claims (218 show a difference, 57 mixed, 39 no difference) · 234 studies (92 causal, 51 associational, 44 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 47 of 234 report an effect size · 302 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -371,6 +371,8 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Executive functioning was improved by exergame interventions signiﬁcantly more than control conditions, but with evidence of heterogeneity](../claims/exergames-improve-executive-functioning-pooled.md) [~W] — measured as an outcome of the instruction studied
 - [MBI effects on self-regulation were greatest for children with lower executive function, lower self-regulation, or higher behavioral and social risk](../claims/mbi-greatest-effects-children-needing-support.md) [+M] — an instructional effect differs with it
 - [Frequent regular feedback enables better student monitoring and self-regulation of progress (Gibbs and Simpson, attributed)](../claims/frequent-regular-feedback-self-regulation.md) [+M] — measured as an outcome of the instruction studied
+- [Physicians' self-assessment relates poorly to observed performance, motivating early monitoring training](../claims/physician-self-assessment-poor-relation.md) [-M] — learners who differ on it differ in outcomes
+- [Torgesen's 1977 study found students with reading disabilities used fewer spontaneous strategies and recalled less, but strategy instruction raised recall to levels not significantly different from nondisabled peers](../claims/torgesen-1977-strategy-instruction-closed-recall-gap.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

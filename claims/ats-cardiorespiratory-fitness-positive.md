@@ -47,3 +47,4 @@ Review synthesis of five studies of ATS and cardiorespiratory fitness. Four stud
 ## Related Claims
 - [A 6-year longitudinal study found that changing travel mode to school from non-cycling to cycling significantly predicted cardiorespiratory fitness at follow-up](cycling-mode-change-predicts-crf-longitudinal.md) — a narrower finding that bears on this claim
 - [Evidence for associations between ATS and muscular fitness or flexibility is equivocal and limited by low study numbers, though Danish cyclists showed better muscular fitness and flexibility than walkers and passive travelers](ats-muscular-fitness-flexibility-equivocal.md) — related
+- [Motor competence is positively associated with cardiorespiratory fitness and muscular strength/endurance, with associations strengthening from childhood into adolescence](mc-associated-cardiorespiratory-fitness-muscular-strength.md) — related

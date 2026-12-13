@@ -50,3 +50,4 @@ Theoretical framing section of the paper, attributed to the physics education li
 - [Backward curiosity may be an optimal starting point for promoting student learning](backward-curiosity-promotes-learning.md) — related
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — a narrower finding that bears on this claim
 - [Interactive explorations preceded by prediction, using motion sensors on air tracks, greatly improve student understanding of force and motion concepts](predict-then-explore-air-track-improves-understanding.md) — related
+- [Complex problems promote learning and repeatedly trigger situational interest, unlike intriguing problems whose interest declines once solved](complex-problems-repeatedly-trigger-situational-interest.md) — related

@@ -51,3 +51,4 @@ The authors' concluding speculation, framed from the perspective of transfer. Th
 - [Disfluency increased study times without improving performance, suggesting time was spent deciphering text rather than processing contents more deeply](disfluency-study-time-decoding-not-deeper.md) — related
 - [Eye tracking shows fluency does not affect recall but learners spend more time on later sentences of degraded text](eye-tracking-degraded-text-later-sentences.md) — related
 - [Perceptual disfluency effects on memory are inconsistent and moderated by cognitive load: beneficial under low load, reversed under high load](disfluency-memory-load-moderated.md) — related
+- [Perceptual learning, when it occurs, tends to be specific to the trained task, with generalization to new tasks rarely found](perceptual-learning-tends-task-specific.md) — related

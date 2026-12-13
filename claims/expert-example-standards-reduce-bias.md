@@ -53,3 +53,4 @@ Linda Froese, Julian Roelle. (2022). Expert example standards but not idea unit 
 - [Negative example standards do not reliably improve judgment accuracy and significantly decrease relative accuracy in evaluating self-generated examples](negative-example-standards-inconsistent-effects.md) — related
 - [Expert example standards improve university students' judgment accuracy (bias, absolute accuracy, and relative accuracy) when evaluating self-generated examples](expert-example-standards-improve-judgment-accuracy.md) — a broader claim this one bears on
 - [Providing a rubric reduces bias in self-assessment, moving judgments closer to expert ratings](rubrics-reduce-self-assessment-bias.md) — related
+- [Self-generated definitions can still yield overconfidence; idea-unit support dramatically reduces it](idea-unit-support-reduces-overconfidence.md) — related

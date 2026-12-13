@@ -87,3 +87,4 @@ Mixed-effects meta-regression with unrestricted maximum likelihood using publica
 - [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — related
 - [Shorter interventions (15 hours or less) show significantly larger mean effects than interventions of 26 hours or more](shorter-interventions-larger-effects.md) — related
 - [Researcher-implemented interventions showed larger effects than teacher-implemented ones overall, but not in 2005–2011 studies](implementer-moderator-effect.md) — related
+- [Reading interventions for older struggling students yield positive effects, with larger effects on experimenter-designed than standardized measures](adolescent-reading-intervention-effects-scammacca.md) — related

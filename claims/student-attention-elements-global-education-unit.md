@@ -50,3 +50,4 @@ Qualitative case-study interviews with 10 experimental-group students (five girl
 - [Students reported behavior and awareness changes after the performing-arts unit, most often about spitting on the ground and protecting natural beauties](performing-arts-awareness-behavior-change.md) — related
 - [Primary school students evaluate the scenario-based case study method as a positive learning experience in the 'from Production to Consumption' unit](scenario-case-study-positive-student-experience.md) — related
 - [Most workshop topics were well received and attracted the students' attention](most-topics-well-received.md) — related
+- [Universities affected by earthquakes and hurricanes used e-learning tools to continue teaching after disasters](disaster-case-studies-elearning-continuity.md) — related

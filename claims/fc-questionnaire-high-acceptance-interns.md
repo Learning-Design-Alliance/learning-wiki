@@ -90,3 +90,4 @@ Same FC questionnaire, offline-course items: 90.5% liked teacher-student interac
 - [Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related
 - [In a low-response voluntary survey, most responding students reported that the flipped classroom increased learning gains and interest and decreased effort](fc-student-survey-perceptions.md) — related
 - [Teacher acceptance, role change from lecturer to coach, and teacher motivation mediate flipped classroom effectiveness](teacher-role-change-acceptance-mediate-effectiveness.md) — related
+- [Medical students in undergraduate medical education generally express strong satisfaction with flipped classroom applications, especially pre-class online resources and interactive small-group activities](medical-students-strong-satisfaction-flipped-classroom.md) — related

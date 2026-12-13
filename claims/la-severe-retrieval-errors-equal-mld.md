@@ -53,3 +53,5 @@ Longitudinal multilevel analysis (PROC MIXED) of forced retrieval task performan
 - [Children with LA show a less severe impairment pattern than children with MLD, differing only on symbolic approximate addition](la-less-severe-pattern-than-mld.md) — reports the opposite
 - [Fact retrieval deficits in LA-Severe children occur alongside intact addition procedural competencies and modest, improving number-task performance](retrieval-deficit-dissociated-from-procedures.md) — related
 - [Mathematical deficits among children with dyslexia are heterogeneous, spanning four distinct deficit profiles](four-math-deficit-subtypes-dyslexia.md) — related
+- [LA children's deficits cluster in number line log reliance, number set fluency, and addition fact retrieval, with most LA children far below the TA mean on these measures](la-circumscribed-deficits-fluency-retrieval.md) — related
+- [Compared with LA peers, children with MLD use less mature counting procedures, commit more counting and retrieval errors, and rarely use decomposition or retrieval in addition](mld-addition-strategy-deficits-versus-la.md) — related

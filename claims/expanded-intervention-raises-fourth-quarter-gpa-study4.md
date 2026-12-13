@@ -58,3 +58,4 @@ Randomized field experiment with sixth graders (N = 427, ~78% of invited) compar
 - [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — reports the opposite
 - [The growth mindset intervention reduced academic amotivation at 3 weeks post-test, but the reduction disappeared by the end of the semester](mindset-intervention-reduced-amotivation-short-term.md) — related
 - [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related
+- [A brief one-time self-transcendent purpose intervention improves high school STEM GPA months later, with a larger effect among lower-performing students](purpose-intervention-improves-stem-gpa.md) — related

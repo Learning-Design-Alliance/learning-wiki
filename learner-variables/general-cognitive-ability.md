@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 290 claims (184 show a difference, 59 mixed, 47 no difference) · 194 studies (73 causal, 71 associational, 23 quant-synthesis, 18 review, 5 theoretical, 4 design), `q1`–`q4` · 45 of 194 report an effect size · 287 claims rest on one study
+> **Evidence** · 292 claims (184 show a difference, 60 mixed, 48 no difference) · 196 studies (74 causal, 71 associational, 23 quant-synthesis, 19 review, 5 theoretical, 4 design), `q1`–`q4` · 45 of 196 report an effect size · 289 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -346,6 +346,8 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [The training-related gain in fluid intelligence is not restricted by initial fluid intelligence or initial working-memory capacity](../claims/gf-gain-independent-of-initial-ability.md) [-M] — an instructional effect differs with it
 - [The training-time-dependent gain in fluid intelligence remains intact after controlling for gains in working-memory capacity and for the n-back level reached](../claims/gf-gain-beyond-wm-capacity-gain.md) [+M] — measured as an outcome of the instruction studied
 - [Training on an adaptive dual n-back working-memory task produces larger gains in fluid intelligence than retesting alone in healthy young adults](../claims/wm-training-transfers-to-fluid-intelligence.md) [+M] — measured as an outcome of the instruction studied
+- [Effects of both practice forms on arithmetic are partially mediated by increased reliance on retrieval, but only speeded practice helps at-risk children compensate for weak reasoning ability](../claims/retrieval-mediation-speeded-compensates-weak-reasoning.md) [~M] — an instructional effect differs with it
+- [IQ-achievement discrepancy classifications show negligible to small differences between discrepant and nondiscrepant poor readers](../claims/iq-discrepancy-classification-invalidity.md) [-W] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

@@ -57,3 +57,4 @@ Experiment 2 ANCOVA (topic interest as covariate) on the behavioral take-home te
 - [Triggered situational interest shows anecdotal evidence of being higher in the VR condition while maintained situational interest does not differ](desktop-vr-scaffolded-self-explanation-situational-interest.md) — related
 - [The authors interpret the real-world group's worst performance as evidence that layout learning is highly sensitive to distraction in crowded group field trips](layout-learning-sensitive-to-distraction.md) — related
 - [Brief written utility-value reflections tended to improve situational interest in introductory animal science students](uvr-tended-improve-situational-interest.md) — related
+- [Catchy situational interest triggers help students low in individual interest but backfire for students with more developed interest](interest-triggers-moderated-by-individual-interest.md) — related

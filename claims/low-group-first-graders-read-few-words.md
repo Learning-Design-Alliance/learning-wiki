@@ -57,3 +57,4 @@ A conceptual conference paper presenting an interactive model of reading and rea
 - [Elaborated coding was associated with higher reading scores among the observed children](elaborated-coding-higher-reading-scores.md) — related
 - [Large shares of U.S. 4th and 8th graders read below the NAEP Basic level in reading comprehension](naep-2005-below-basic-reading.md) — related
 - [Learners who entered more words per interaction with the LLM system achieved higher vocabulary learning outcomes, though an exception learned effectively with few words](cl-word-entry-engagement-learning-outcomes.md) — related
+- [Torgesen's 1977 study found students with reading disabilities used fewer spontaneous strategies and recalled less, but strategy instruction raised recall to levels not significantly different from nondisabled peers](torgesen-1977-strategy-instruction-closed-recall-gap.md) — related

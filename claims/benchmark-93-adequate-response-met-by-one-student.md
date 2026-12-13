@@ -61,3 +61,4 @@ Postintervention benchmark analysis of the WJ III Basic Reading Skills cluster (
 - [Despite faster growth, treated struggling readers remained well below typical readers in reading ability at the end of eighth grade](treated-readers-remained-behind-typical-peers-eighth-grade.md) — related
 - [Control-group struggling readers made small to no gains in reading skills over a school year despite most receiving alternative literacy interventions](control-group-minimal-reading-gains.md) — related
 - [Children with the most severe language difficulties responded to the intervention to the same degree as children with less severe difficulties](equal-response-across-severity-neli.md) — related
+- [Typical readers outperformed Tier 2 students on all measures at both pretest and posttest, indicating the gap with typical peers was not closed](gap-with-typical-readers-not-closed.md) — related

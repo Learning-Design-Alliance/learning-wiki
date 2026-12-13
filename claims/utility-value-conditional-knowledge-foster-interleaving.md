@@ -74,3 +74,4 @@ Same two-experiment study by Abel et al. (2024), reporting the null effect of th
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [GenAI-supported utility value reflection produced more favorable development of perceived utility value than GenAI-supported cognitive learning strategy prompting in secondary students](genai-utility-value-prompts-preserve-utility-value.md) — related
 - Two types of equation in school mathematics are easily confused and the confusion can be avoided by suggested means — related
+- [The blocking preference persists across selection formats that vary the ease and cost of interleaving, including formats designed to minimize environmental bias](blocking-preference-robust-across-selection-formats.md) — related

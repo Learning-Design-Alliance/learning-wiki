@@ -46,6 +46,7 @@ Based on the finding that STEM students show higher mathematics mastery and lear
 
 - [Three design recommendations for gender-responsive AI literacy programs](gender-responsive-ai-literacy-program-recommendations.md)
 - [Manage pre-task expectation anxiety with cognitive restructuring or relaxation alongside gradual exposure to mathematics](manage-anticipatory-math-anxiety-strategy.md)
+- [Cultivate girls' STEM interest early by stressing communal relevance, effort over talent, storytelling, and female role models](cultivate-girls-stem-interest-communal-effort-storytelling-role-models.md)
 
 ## Examples
 -

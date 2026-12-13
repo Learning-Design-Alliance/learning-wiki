@@ -52,3 +52,4 @@ In the N = 131 factorial experiment, the ANOVA on overall bias found no signific
 - [Expert example standards improve university students' judgment accuracy (bias, absolute accuracy, and relative accuracy) when evaluating self-generated examples](expert-example-standards-improve-judgment-accuracy.md) — related
 - [Learners are substantially overconfident when evaluating the quality of their self-generated examples](overconfidence-evaluating-self-generated-examples.md) — related
 - [Negative example standards do not reliably improve judgment accuracy and significantly decrease relative accuracy in evaluating self-generated examples](negative-example-standards-inconsistent-effects.md) — related
+- [Self-generated definitions can still yield overconfidence; idea-unit support dramatically reduces it](idea-unit-support-reduces-overconfidence.md) — related

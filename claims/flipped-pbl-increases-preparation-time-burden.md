@@ -56,3 +56,4 @@ Time-on-task measurement in the randomized trial: CG preparation included watchi
 - [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related
 - [TBL students spent significantly more time learning and used more diverse learning methods than lecture-based students](tbl-increases-learning-time-and-method-diversity.md) — related
 - [PBL–CBL students spent significantly more recorded time preparing before class than traditional-group students](pbl-cbl-more-preclass-preparation-time.md) — related
+- [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — related

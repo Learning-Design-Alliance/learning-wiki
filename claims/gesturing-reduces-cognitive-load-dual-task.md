@@ -49,3 +49,4 @@ The review attributes this dual-task finding to Goldin-Meadow et al. (2001), int
 - [Under dual-task load, discordant children recall words less well than concordant children while both fail the math task, suggesting extra cognitive effort from concurrent hypotheses](discordant-dual-task-word-recall-cost.md) — related
 - [Dual-task (secondary-task) measures offer concurrent cognitive load assessment but are rarely used](dual-task-concurrent-load-measurement.md) — related
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](gestures-material-scaffolding-collaboration.md) — related
+- [Gesturing supports working memory processing by off-loading information to the motor modality](gesturing-offloads-working-memory.md) — possibly the same claim (merge candidate)

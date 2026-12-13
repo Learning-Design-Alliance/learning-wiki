@@ -55,3 +55,4 @@ Correlational analysis of the overall sixth-grade sample (n = 1,091) with Fisher
 - [Mathematics anxiety correlates negatively with mathematics performance in both girls and boys, more strongly in girls](ma-performance-correlation-gender-difference.md) — related
 - [After controlling for test anxiety, the negative MA-performance correlation remains significant only for girls](ma-performance-remains-after-ta-control-girls-only.md) — related
 - [Test anxiety correlates negatively with mathematics performance more strongly in girls than in boys](ta-performance-correlation-gender-difference.md) — related
+- [Trait math anxiety correlates negatively with achievement and competence beliefs, while state math anxiety shows no significant correlation with achievement](trait-state-anxiety-achievement-correlations.md) — related

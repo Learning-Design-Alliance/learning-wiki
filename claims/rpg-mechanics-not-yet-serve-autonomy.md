@@ -70,3 +70,4 @@ Authors' interpretation of the questionnaire data: the lowest-ranked items were 
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
 - [Gamification improves student intrinsic motivation in the majority of reviewed studies](gamification-improves-intrinsic-motivation-review.md) — related
 - [Students rated Quizizz favorably for vocabulary training and autonomy, with all means above 3.5](quizizz-favorable-perception-means-above-3-5.md) — related
+- [Game mechanics mismatched with the learning goal produce worse vocabulary learning than observing the same gameplay](mechanic-goal-mismatch-worse-vocabulary-learning.md) — related

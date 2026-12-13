@@ -62,3 +62,4 @@ Pre-registered moderation test in the national experiment, standardized β = −
 - [Growth-mindset intervention gains in 9th-grade GPA were greatest in schools where peers sought out academic challenges](growth-mindset-gains-greatest-in-challenge-seeking-schools.md) — related
 - [Mindset intervention effects are moderated by context: effects were larger where peers showed challenge-seeking norms and teachers endorsed growth mindsets](nslm-context-moderation-peer-teacher.md) — related
 - [The NSLM online growth mindset intervention improved grades for lower-achieving 9th graders and increased advanced math course-taking](nslm-intervention-lower-achievers-grades.md) — related
+- [A brief one-time self-transcendent purpose intervention improves high school STEM GPA months later, with a larger effect among lower-performing students](purpose-intervention-improves-stem-gpa.md) — related

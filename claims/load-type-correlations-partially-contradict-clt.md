@@ -56,3 +56,4 @@ Construct validity part of the meta-analysis: correlations between ICL, ECL, and
 - [No group differences in intrinsic or germane cognitive load between video-analysis and traditional conditions](no-group-differences-icl-gcl.md) — related
 - [Germane cognitive load did not differ significantly between the exploRNN and text groups](no-gcl-difference-explornn-text.md) — related
 - [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related
+- [The active item correlates strongly with the GCL scale and the passive item with the ICL scale, with weaker passive-ECL links, replicated in two studies](active-passive-correlations-gcl-icl.md) — a narrower finding that bears on this claim

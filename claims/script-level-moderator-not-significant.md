@@ -73,3 +73,5 @@ Moderator analysis for collaboration skills across script levels (play d = 0.62,
 - [The effectiveness of CSCL scripts for domain learning does not significantly depend on the number of different collaborative activities prompted](cscl-effectiveness-independent-of-number-of-activity-prompts.md) — related
 - [The effect of CSCL scripts on collaboration skills is significantly greater than their effect on domain-specific knowledge](cscl-scripts-effect-larger-for-skills-than-knowledge.md) — related
 - [The editorial reports that CSCL scripts show positive effects on domain learning and collaboration process skills, and that scaffolding single versus combinations of collaborative activities affects script impact](cscl-scripts-positive-learning-collaboration-skills.md) — related
+- [External collaboration scripts improve CSCL discourse and knowledge building compared to unstructured CSCL](external-scripts-improve-cscl-discourse.md) — related
+- [External scripts targeted at too low a hierarchical level can impede knowledge acquisition (overscripting)](optimal-external-scripting-level-overscripting.md) — reports the opposite

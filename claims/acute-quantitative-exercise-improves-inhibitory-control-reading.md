@@ -53,3 +53,6 @@ Laboratory-based acute quantitative intervention in which 20 children (mean 9.5 
 - [Only one study found acute inhibition benefits from a cognitively engaged 20-min active break, with effects lasting less than 40 minutes](acute-inhibition-benefit-transient-cognitively-engaged.md) — related
 - [Exercise intensity differentially moderates acute exercise cognitive benefits, with moderate intensity favoring executive functions and high intensity favoring information processing](exercise-intensity-moderates-cognitive-benefits.md) — related
 - [Small pilot studies provide preliminary evidence that exercise interventions improve behavioral symptoms and neuropsychological functioning in children with ADHD](exercise-pilots-improve-adhd-symptoms-cognition.md) — related
+- [Acute exercise improves reading achievement on the WRAT3 but not spelling or arithmetic](acute-exercise-improves-wrat3-reading-only.md) — possibly the same claim (merge candidate)
+- [Acute treadmill walking does not change flanker reaction time in preadolescent children](acute-exercise-no-flanker-rt-effect-children.md) — related
+- [Acute exercise reduces the flanker interference effect on accuracy in preadolescent children (d = .5)](acute-exercise-reduces-flanker-interference-accuracy.md) — related

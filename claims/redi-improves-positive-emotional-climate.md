@@ -58,3 +58,4 @@ End-of-year CLASS observations in the REDI randomized controlled trial of 44 Hea
 - [In the absence of intervention, classroom quality in control Head Start classrooms substantially deteriorated over the school year](control-classroom-quality-deteriorated-over-year.md) — related
 - [REDI produced significant improvements in teacher-rated aggression, observer-rated task orientation, and parent-rated communication at home, with behavioral effect sizes from .11 to .29](redi-behavioral-improvements-aggression-task-orientation.md) — related
 - [The Head Start REDI enrichment produced significant intervention effects on 7 of 11 directly targeted child skills, with effect sizes from .15 to .39](redi-significant-effects-seven-of-eleven-targeted-skills.md) — related
+- [One year after REDI, kindergarten teachers rated intervention children as more engaged and motivated learners than control children](redi-sustained-learning-engagement-kindergarten.md) — related

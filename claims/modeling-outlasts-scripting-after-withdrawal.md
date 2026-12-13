@@ -58,3 +58,4 @@ The editorial describes the Rummel, Spada and Hauser experiment with dyads of a 
 - [Alternating observation and performance in dyads yielded better transfer than individual practice or a control condition in a video-game task](dyad-observation-performance-alternation-transfer.md) — related
 - [A five-step structured video-based reflection cycle led teachers to produce substantially more new and more specific solutions than a vicarious-reflection control condition](ceble-structured-reflection-more-specific-solutions.md) — related
 - [Scaffolds such as prompts, thinking aloud, checklists, and expert models helped students learn difficult tasks](rosenshine-scaffolds-difficult-tasks.md) — a broader claim this one bears on
+- [Internal collaboration scripts develop through induction from model observation and reconfiguration after expectation failure](internal-script-induction-and-reconfiguration.md) — possibly the same claim (merge candidate)

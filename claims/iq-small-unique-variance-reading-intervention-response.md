@@ -67,3 +67,4 @@ Same meta-analysis, models adding covariates such as phonological awareness and 
 - [When previous academic achievement is controlled, intelligence predicts only later reading comprehension and age-10 mathematics, and WMC predicts nothing additionally](precursors-reduce-iq-wmc-prediction.md) — related
 - [Previous domain knowledge accounts for most of the variance in later achievement, considerably reducing the predictive impact of IQ and WM](domain-knowledge-dominates-later-achievement.md) — a broader claim this one bears on
 - [A cumulative risk index and nonverbal IQ together account for 31% of variance in reading readiness at school entry](cumulative-risk-iq-31-percent-reading-readiness.md) — related
+- [IQ-achievement discrepancy classifications show negligible to small differences between discrepant and nondiscrepant poor readers](iq-discrepancy-classification-invalidity.md) — related

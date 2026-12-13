@@ -49,3 +49,4 @@ Randomized two-condition experiment in teacher education seminars (n = 36 with p
 - [Related decorative pictures improve metacognitive monitoring accuracy for knowledge items in eighth-graders (Experiment 2), but not for transfer items](related-pictures-improve-metacognitive-monitoring-exp2.md) — related
 - [Related decorative pictures do not enhance transfer performance in either experiment (null results for correctness and metacognitive monitoring)](related-decorative-pictures-no-transfer-effect.md) — related
 - [About 80 percent of verbal test items were answered correctly by trainees who heard the best commentary without seeing the pictures](audio-only-commentary-80-percent-verbal-items.md) — related
+- [Decorated classroom environments consume children's working memory resources and lower test scores](decorated-classroom-consumes-wm-lowers-scores.md) — reports the opposite

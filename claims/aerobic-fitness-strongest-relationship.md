@@ -57,3 +57,4 @@ Cross-component comparison from the adjusted ANOVAs in the nationwide sample of 
 - [Fitness-related exam score differences corresponded to percentile-rank gaps large enough to affect high school placement in Taiwan](fitness-pr-gaps-school-placement.md) — related
 - [Students high-fit in muscular endurance in both years outperformed other endurance-change groups, but the H-N and N-N groups did not differ](muscular-endurance-hh-outperforms-exam.md) — related
 - [Students high-fit in muscular strength in both years outperformed other strength-change groups on the exam](muscular-strength-hh-outperforms-exam.md) — related
+- [Motor competence is positively associated with cardiorespiratory fitness and muscular strength/endurance, with associations strengthening from childhood into adolescence](mc-associated-cardiorespiratory-fitness-muscular-strength.md) — related

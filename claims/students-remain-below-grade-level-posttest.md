@@ -62,3 +62,5 @@ Descriptive reporting of posttest outcomes in the randomized study: the authors 
 - [Standard deviations on follow-up reading measures were smaller in the RtI group than in the comparison group](smaller-sd-rti-group-followup.md) — related
 - [The two normed comprehension measures identified substantially different struggling-reader subgroups](comprehension-measures-identify-different-subgroups.md) — related
 - [The interventions substantially reduced the proportion of children remaining below the 30th percentile in reading at the end of first grade, with gains persisting one year later](reduced-poor-reader-proportion.md) — related
+- [Typical readers outperformed Tier 2 students on all measures at both pretest and posttest, indicating the gap with typical peers was not closed](gap-with-typical-readers-not-closed.md) — related
+- [A yearlong Tier 2 reading intervention produced small overall advantages over comparison instruction for sixth-grade struggling readers (median d = +0.16)](tier2-middle-school-reading-small-effects.md) — related

@@ -57,3 +57,6 @@ Narrative review of Marsh et al. (2008), a study in which students completed a m
 - [Schoolmates' achievement (big-fish-little-pond effect) relates only to academic self-concepts, not to labor market beliefs or disengagement](big-fish-little-pond-only-self-concepts-end-of-schooling.md) — related
 - [BFLPE is stronger on the regular class level and strongest on the domain-specific math class level](math-class-strongest-bflpe-course-tracking.md) — related
 - [Prior longitudinal and cross-cultural studies support the BFLPE's temporal development and generalizability](bflpe-longitudinal-cross-cultural-prior-evidence.md) — related
+- [Negative effects of school-average achievement on math self-concept (BFLPE)](bflpe-school-average-achievement-negative-msc.md) — related
+- [Imposed comparative evaluation against a chosen target produces contrast: feeling inferior to the target lowers self-concept, and the BFLPE is reduced but remains significant](relative-comparison-choice-contrast-effect.md) — related
+- [Higher absolute comparison-level choice is associated with higher academic self-concept and higher subsequent grades (cognitive upward assimilation)](upward-comparison-choice-assimilation-self-concept.md) — reports the opposite

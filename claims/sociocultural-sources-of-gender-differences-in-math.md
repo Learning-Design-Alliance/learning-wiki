@@ -63,3 +63,5 @@ This is the authors' interpretive discussion citing prior literature rather than
 - [Instructors can incorporate the history of women's exclusion from physics into classrooms in varied ways, but should avoid teaching it immediately before an exam to avoid activating stereotype threat](teaching-womens-history-physics-classroom-strategy.md) — related
 - [Stereotype threat does little to explain subgroup differences in selection contexts](stereotype-threat-not-supported-in-selection.md) — reports the opposite
 - [Perceived fixed-mindset teacher climates are associated with greater stereotype threat and mathematics anxiety](fixed-teacher-climate-stereotype-threat-math-anxiety.md) — related
+- [Fields perceived to require innate brilliance are male-dominated, and fixed mindsets disproportionately harm girls' math performance](brilliance-beliefs-linked-to-male-dominated-fields.md) — related
+- [Covert stereotypes and implicit bias — from parents, teachers, peers, and higher education — deter girls from STEM even as overt discrimination has declined](implicit-bias-and-stereotypes-deter-girls-from-stem.md) — a narrower finding that bears on this claim

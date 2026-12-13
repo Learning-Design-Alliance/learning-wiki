@@ -52,3 +52,4 @@ Theoretical argument in the introduction, citing bestselling puzzle games (Braid
 - [Interactive 3D mixed-reality environments let learners 'play' with STEM problems, which the authors argue improves understanding of theory and applications](mr-3d-play-with-stem-problems.md) — related
 - [The game is argued to be playable and educational for novices as well as for those versed in particle physics](card-game-accessible-across-knowledge-levels.md) — related
 - [Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments](cabg-puzzle-game-improved-knowledge.md) — a narrower finding that bears on this claim
+- [In the Noobs v. Leets geometry game, the rule mechanic yielded higher learning outcomes than the numeric mechanic](rule-mechanic-higher-learning-outcomes-geometry.md) — related

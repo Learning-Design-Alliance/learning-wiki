@@ -56,3 +56,4 @@ Correlational analysis of student-tutor log data across Cognitive Tutor units, i
 - [Improved help-seeking skills transfer to new domain content after the metacognitive support is no longer in effect, but only after extended support across two units](help-seeking-transfer-after-extended-support.md) — related
 - [Immediate metacognitive feedback on help-seeking errors improves students' help-seeking behavior while learning with a tutoring system](metacognitive-feedback-improves-help-seeking-behavior.md) — related
 - [The frequency of students' help-seeking bugs strongly predicts lower post-test performance, but meta-cognitive success adds no significant variance beyond cognitive success](help-seeking-bug-rate-correlates-lower-posttest.md) — related
+- [In a four-student pilot, one session with the Help Tutor produced a statistically significant reduction in meta-cognitive error rate](pilot-significant-reduction-metacognitive-error-rate.md) — related

@@ -48,3 +48,4 @@ The commentary reports a 2018 US observational study of STEM teaching: "in more 
 ## Related Claims
 - [Most STEM faculty still rely primarily on lecture despite evidence favoring active learning](faculty-still-primarily-lecture-stem.md) — a broader claim this one bears on
 - [Using clickers alone does not significantly change the percentage of class time spent on instructor lecturing or student listening.](clickers-alone-no-lecture-time-change.md) — related
+- [Lecturing dominates undergraduate STEM classes, occupying on average 74.9% of two-minute intervals, with students primarily listening](lecture-dominates-undergraduate-stem-classes.md) — related

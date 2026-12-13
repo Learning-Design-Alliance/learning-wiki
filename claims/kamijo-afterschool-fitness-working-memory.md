@@ -64,3 +64,5 @@ Nine-month daily afterschool physical activity program study by Kamijo et al. in
 - [Physical fitness correlates positively with academic performance in secondary students](fitness-academic-positive-correlation.md) — related
 - [Structured soccer sessions improved attention, working memory, planning, and inhibition in children relative to sedentary controls](soccer-intervention-cognitive-gains-children.md) — related
 - [Nine months of after-school aerobic exercise increased VO2max percentile in preadolescent children relative to wait-list controls](cl-vo2max-group-time-interaction-fitkids.md) — related
+- [The physical activity intervention improves overall Sternberg task response accuracy in preadolescent children, with no such change in the waitlist group](pa-intervention-improves-sternberg-accuracy.md) — related
+- [A 9-month afterschool physical activity intervention significantly increases cardiorespiratory fitness (VO2max) in preadolescent children relative to a waitlist control](pa-intervention-increases-vo2max-preadolescents.md) — related

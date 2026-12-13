@@ -51,3 +51,4 @@ Analysis of deficit incidence (scores more than 1SD below the mean) in MLD (n=29
 - [After controlling for domain-general abilities and reading, MLD children show deficits on all mathematical cognition tasks while LA-Severe children show a specific counting-string intrusion deficit](adjusted-group-differences-math-cognition-tasks.md) — a broader claim this one bears on
 - [Children with MLD show pervasive working memory deficits while both LA groups score in the average range on all three working memory components](mld-pervasive-working-memory-deficits.md) — related
 - [Number-processing deficits represent the most pervasive profile, lowering performance across the whole mathematics battery](number-processing-deficit-lowest-across-battery.md) — related
+- [Children with MLD show substantial deficits on all three working memory components and slower processing speed than both LA and TA children](mld-working-memory-speed-deficits.md) — related

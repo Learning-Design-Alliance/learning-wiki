@@ -39,7 +39,7 @@ sources:
 # Cognitive Load Management
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 113 claims (55 for, 55 mixed, 3 against) · 92 studies (44 causal, 19 review, 10 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 28 of 92 report an effect size · 104 claims rest on one study
+> **Evidence** · 114 claims (55 for, 56 mixed, 3 against) · 94 studies (44 causal, 21 review, 10 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 28 of 94 report an effect size · 104 claims rest on one study
 
 ## Conditional relationship
 
@@ -163,6 +163,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](../claims/exp4-no-benefit-expert-learners.md) [~W] — attached 2026-12-12 from E. Pollock et al. (2002), which proposed "Two-phase isolated-interacting elements instructional sequence for complex material"; tests this page's relationship.
 - [VR game-based learning imposed lower perceived cognitive load than the Web platform on both mental effort and mental load](../claims/vr-dgbl-lower-cognitive-load-than-web.md) [~W] — attached 2026-12-12 from Chuang T-Y et al. (2025), which proposed "Provide clear task structure and easy-to-follow guidance cues to keep cognitive load manageable in immersive VR learning".
 - [Linking too many embodied interventions at once risks extraneous cognitive load](../claims/excessive-embodiment-extraneous-cognitive-load.md) [+W] — attached 2026-12-13 from Alexander Skulmowski et al. (2018), which proposed "Design embodied learning settings considering both bodily engagement and task integration, not bodily involvement alone"; tests this page's relationship.
+- [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](../claims/expertise-reversal-support-should-fade.md) [~W] — attached 2026-12-13 from Jimmie Leppink (2015), which proposed "Six strategies for reducing extraneous cognitive load geared towards neophyte learners"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -65,3 +65,4 @@ Exploratory correlational analysis of school-provided instruction outside the re
 
 ## Related Claims
 - [Extended Schedule Coverage Units Per Session](extended-schedule-coverage-units-per-session.md)
+- [Within the Tier 2 group, fidelity, intervention time, and group size were weakly related to outcomes, while additional instruction was modestly related to outcomes in the whole sample](dose-fidelity-group-size-weakly-related.md) — related

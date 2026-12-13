@@ -48,6 +48,7 @@ The presentation directs districts and providers to establish mutual accountabil
 - [Evaluate AI systems before deploying them with students](evaluate-ai-before-deployment-with-students.md)
 - [Strengthen implementation scaffolding for new edtech rollouts with routines, guided practice, and change management grounded in observed workflows](implementation-scaffolding-change-management.md)
 - [Establish an inclusive AI task force before revising responsible use policies](ai-task-force-before-policy-revision.md)
+- [Prepare scale-up readiness supports: cost tools, materials, training, technical assistance, fidelity monitoring, and recruitment systems](scaleup-readiness-supports-strategy.md)
 
 ## Examples
 -

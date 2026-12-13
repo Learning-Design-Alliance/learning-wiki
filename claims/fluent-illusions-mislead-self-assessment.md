@@ -207,3 +207,4 @@ Participants studied words printed in different font sizes for a free-recall tes
 - [ChatGPT use can inflate subjective mastery without stronger retention (borrowed competence)](borrowed-competence-chatgpt-mastery-retention.md) — related
 - [Difficulty during studying is a misleading sign that one is not learning](study-difficulty-misleading-sign-of-learning.md) — related
 - [Providing a model of fluent reading (adult, proficient peer, or video self-modeling) improved reading rates, and video self-modeling outperformed video peer modeling](fluent-reading-modeling-improves-rr.md) — related
+- [Fluency (processing speed) is a pervasive but often non-predictive cue that misleads monitoring](fluency-non-predictive-cue.md) — related

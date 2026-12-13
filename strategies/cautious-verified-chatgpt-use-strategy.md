@@ -56,6 +56,7 @@ The article recommends using ChatGPT as a thesis-writing assistant while verifyi
 - [Require literature citations on every substantive AI claim to build trust-but-verify habits](ai-claims-with-citations-strategy.md)
 - [Peer review of AI-assisted writing with hallucination-flagging to build awareness of fabricated content](peer-review-hallucination-flagging-strategy.md)
 - [Verify LLM outputs against primary sources, cross-check models against each other, prompt for reasoning, and start a new chat when errors persist](llm-research-verification-practices-strategy.md)
+- [Teach learners to critically evaluate AI-generated content by cross-referencing reliable sources, questioning plausibility, and recognising hallucination signs](critical-evaluation-of-ai-generated-content-strategy.md)
 
 ## Examples
 -

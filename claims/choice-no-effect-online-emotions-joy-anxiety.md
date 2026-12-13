@@ -51,3 +51,4 @@ Regressions of CIFERS-recorded maximum joy and anxiety on choice condition, cont
 - [Higher real-time anxiety is associated with lower self-reliance persistence in online problem-solving](real-time-anxiety-diminishes-self-reliance-persistence.md) — related
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related
 - [Students' prior physics grades moderated the intervention's effects on three outcomes, with higher-grade students reporting greater optional choices, joy, and effort](prior-grades-moderate-autonomy-support-effects.md) — related
+- [Induced positive emotions broaden thought-action repertoires while induced negative emotions narrow them](positive-emotions-broaden-thought-action-repertoires.md) — related

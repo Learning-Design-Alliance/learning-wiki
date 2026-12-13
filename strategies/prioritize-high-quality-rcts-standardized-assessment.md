@@ -53,6 +53,7 @@ The authors recommend that "Future studies should prioritize high-quality RCTs w
 - [Future flipped classroom research should use larger multi-site samples, standardized facilitator training, and mixed-methods data collection](flipped-classroom-future-research-recommendations.md)
 - [Future flipped-classroom research should address pre-class workload, video style, and longitudinal effects](fc-future-research-workload-video-style-longitudinal.md)
 - [Prioritize under-studied satisfaction themes, qualitative and mixed methods, and a comprehensive updated satisfaction scale](ols-review-future-research-strategy.md)
+- [Future flipped classroom research should use a standardised FC format, rigorous designs and assessments of higher cognitive learning and behaviour change](fc-future-research-rigour-strategy.md)
 
 ## Examples
 -

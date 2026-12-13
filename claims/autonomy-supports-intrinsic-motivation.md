@@ -261,3 +261,4 @@ There is also a cultural dimension: in high-power-distance educational contexts,
 - [Gamified VR environments enhance extrinsic motivation while AR fosters intrinsic and socially supported motivation in ESL learners](gamified-vr-extrinsic-ar-intrinsic-motivation-esl.md) — related
 - [Active methodologies increase student motivation and engagement, with durability contingent on guided autonomy, meaningful tasks, and regular low-stakes feedback](active-methodologies-motivation-engagement-gains.md) — related
 - [An autonomy supportive learning climate predicts students' autonomous motivation in health professions education](autonomy-supportive-climate-predicts-autonomous-motivation.md) — a narrower finding that bears on this claim
+- [Autonomy-supportive practices, including homework choice, increase engagement, intrinsic motivation, and test performance](autonomy-support-choice-engagement-motivation.md) — a narrower finding that bears on this claim

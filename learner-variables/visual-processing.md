@@ -13,7 +13,7 @@ generated:
 # Visual Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 107 claims (70 show a difference, 20 mixed, 17 no difference) · 74 studies (36 causal, 12 associational, 11 review, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q2`–`q4` · 18 of 74 report an effect size · 104 claims rest on one study
+> **Evidence** · 112 claims (72 show a difference, 23 mixed, 17 no difference) · 76 studies (38 causal, 12 associational, 11 review, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q2`–`q4` · 18 of 76 report an effect size · 109 claims rest on one study
 
 ## Description
 Visual processing is what the brain does with the input that comes through vision: recognising, ordering and interpreting visual information. It lets learners recognise letters, numbers and symbols, read quickly and accurately, copy and solve problems correctly, and work with diagrams, drawings and geometric shapes; visual-motor integration, the coordination of hand and eye, is part of it and supports handwriting. Learners with dyslexia or dyscalculia may process words and numbers visually in different ways, which the LVN traces in many cases to phonological difficulties that disrupt visual attention during reading. It is measured with visual discrimination and matching tasks, figure-copying and design-copying tests, block design and mental rotation tasks, and computer-based tasks that use non-linguistic symbols so language skills do not affect scores. It overlaps closely with [spatial ability](spatial-ability.md), and is distinct from eyesight itself, which [access](access.md) covers.
@@ -146,6 +146,11 @@ Visual processing is what the brain does with the input that comes through visio
 - [Exercise significantly improves working memory, social cognition, and attention/vigilance, but not processing speed, verbal memory, visual memory, or reasoning](../claims/exercise-cognitive-domain-differential-effects.md) [-W] — measured as an outcome of the instruction studied
 - [Information-processing domain moderates video-game effects, with auditory and visual processing showing larger effects than other domains](../claims/domain-moderates-video-game-effects.md) [+M] — an instructional effect differs with it
 - [Ten hours of visual speed of processing training produced significant small-to-medium improvements on the UFOV primary outcome versus an attention control group in middle-aged and older adults](../claims/cl-ufov-improvement-vsp-training.md) [+M] — measured as an outcome of the instruction studied
+- [Habitual video-game players show changes in different aspects of visual attention compared with non-video-game players](../claims/habitual-players-differ-in-visual-attention-aspects.md) [+W] — measured as an outcome of the instruction studied
+- [Rapidity of learning the white-black discrimination habit increases as the brightness difference between the boxes is increased](../claims/learning-rate-increases-with-brightness-difference.md) [+W] — learners who differ on it differ in outcomes
+- [Under medium-difficulty visual discrimination, an intermediate electric shock strength is more favorable to habit formation than either a weak or a strong shock](../claims/intermediate-stimulus-optimal-medium-discrimination.md) [~W] — an instructional effect differs with it
+- [When visual discrimination is easy (great brightness difference), rapidity of learning increases as shock strength increases from threshold toward harmful intensity](../claims/easy-discrimination-learning-increases-with-stimulus-strength.md) [~W] — an instructional effect differs with it
+- [When visual discrimination is extremely difficult, learning first improves then declines with stimulus strength, and a stimulus nearer the threshold than harmful intensity is most favorable](../claims/difficult-discrimination-inverted-stimulus-relation.md) [~W] — an instructional effect differs with it
 
 ## Measures
 - **NAB Visual Discrimination Task** (Stern & White, 2003): a match-to-sample task measuring adults' visual perception and visual-spatial skill.

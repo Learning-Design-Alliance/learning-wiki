@@ -85,3 +85,4 @@ Cross-sectional comparison of calculation strategies in Chinese and American TD 
 ## Related Claims
 - [Finger use is related to arithmetic performance in children, but the strength of this relation decreases significantly over development](finger-use-arithmetic-relation-decreases-over-time.md) — related
 - [Second graders with MLD commit at least 2.5 times more counting errors than children in the other groups but narrow the gap by fourth grade](mld-elevated-counting-errors-second-grade.md) — related
+- [Compared with LA peers, children with MLD use less mature counting procedures, commit more counting and retrieval errors, and rarely use decomposition or retrieval in addition](mld-addition-strategy-deficits-versus-la.md) — a narrower finding that bears on this claim

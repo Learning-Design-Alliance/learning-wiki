@@ -50,6 +50,7 @@ Before each flipped anatomy session, students take a short closed-book specimen 
 - [Pre Reading Quizzes](pre-reading-quizzes.md)
 - [Retrieval Practice Openers](retrieval-practice-openers.md)
 - [Use seminar quizzes as low-stakes formative tools for readiness, feedback and identifying struggling students](seminar-quiz-formative-feedback-strategy.md)
+- [Reinforce student accountability and preparedness in flipped classrooms via in-class review of pre-class formative quizzes, low-stakes readiness quizzes, and trained small-group facilitators](fc-accountability-facilitator-training-strategy.md)
 
 ## Examples
 -

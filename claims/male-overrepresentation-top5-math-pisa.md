@@ -50,3 +50,4 @@ Meta-analytical random coefficient models integrated country-specific estimates 
 ## Related Claims
 - [Gender differences in mathematics and science achievement are negligible among top-performing math students, while female students show better reading achievement](achievement-gaps-top5-math-negligible-reading-female.md) — related
 - [Gender equality indicators moderate gender differences among top-performing math students: tertiary enrollment ratios predict the share of female students and their achievement profiles](gender-equality-moderators-top5-math.md) — related
+- [Mean gender differences in math ability are negligible, but males are overrepresented in the extreme right tail of the distribution](negligible-mean-math-gaps-male-right-tail-overrepresentation.md) — related

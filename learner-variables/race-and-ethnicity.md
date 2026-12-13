@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 310 claims (235 show a difference, 52 mixed, 23 no difference) · 237 studies (124 associational, 46 causal, 35 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 237 report an effect size · 308 claims rest on one study
+> **Evidence** · 311 claims (236 show a difference, 52 mixed, 23 no difference) · 238 studies (124 associational, 46 causal, 36 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 238 report an effect size · 309 claims rest on one study
 
 ## How to read this page
 
@@ -361,6 +361,7 @@ Race and ethnicity are social categories, recorded in most education research fr
 - [A de-tracked accelerated mathematics reform increased the probability of students earning diplomas, with the largest gains for FSM-ineligible African-American/Latino students](../claims/detracking-reform-diploma-attainment-increase.md) [+M] — an instructional effect differs by group
 - [Faculty mindset beliefs predicted the racial achievement gap above and beyond faculty gender, race/ethnicity, age, teaching experience, and tenure status](../claims/mindset-predicts-gap-beyond-faculty-characteristics.md) [+M] — an instructional effect differs by group
 - [The racial achievement gap in STEM courses was nearly twice as large in courses taught by fixed-mindset faculty as in courses taught by growth-mindset faculty](../claims/fixed-mindset-faculty-twice-achievement-gap.md) [+M] — an instructional effect differs by group
+- [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](../claims/utility-value-intervention-intro-biology-first-gen-urm.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *For whom: does it narrow gaps for underrepresented and low-income students?* [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]

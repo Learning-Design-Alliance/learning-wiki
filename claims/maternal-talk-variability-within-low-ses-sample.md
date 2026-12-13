@@ -56,3 +56,4 @@ Descriptive analysis of maternal speech from 12-minute play sessions at 18 month
 - [Parental language input differs in quantity and quality across SES groups and relates to children's vocabulary, grammar, and processing development](ses-differences-quantity-quality-parental-input.md) — reports the opposite
 - [Amount of child-directed speech at 19 months predicts expressive vocabulary size at 24 months in low-SES Spanish-learning infants](child-directed-speech-predicts-vocabulary-low-ses.md) — related
 - [Children's SES substantially predicts academic performance in the Guizhou sample](ses-predicts-academic-performance-china.md) — related
+- [By age 3, higher SES children produced over 1000 different words while lower SES children produced half that many (Hart & Risley)](hart-risley-vocabulary-gap-age-3.md) — reports the opposite

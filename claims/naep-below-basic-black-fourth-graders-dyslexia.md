@@ -70,3 +70,4 @@ Quote is from White and associates' examination of a nationally representative s
 - [Most U.S. 8th graders read below proficiency: 69 percent fall below the proficient level and 26 percent below the basic level on the 2007 NAEP reading assessment](2007-naep-69-percent-8th-grade-below-proficient-reading.md) — related
 - [The authors argue that conventional reading classes with no strategies cannot improve reading performance](conventional-strategy-free-reading-classes-ineffective.md) — related
 - [National writing assessment data show most US 8th graders perform below proficiency in writing](naep-8th-grade-writing-below-proficiency.md) — related
+- [The 2013 NAEP reading assessment found 65% of fourth graders and 64% of eighth graders were not proficient readers, improving little from prior decades](naep-2013-65-percent-fourth-graders-not-proficient.md) — a broader claim this one bears on

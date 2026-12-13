@@ -91,3 +91,4 @@ Non-randomized trial of the Chisanbop finger counting method (Stegemann, 2014); 
 - [Suppressing or restricting hand movements disrupts children's arithmetic performance, suggesting gestures play a functional role in calculation](hand-movement-interference-disrupts-calculation.md) — related
 - [Finger use is related to arithmetic performance in children, but the strength of this relation decreases significantly over development](finger-use-arithmetic-relation-decreases-over-time.md) — related
 - Study design moderates reported effects: RCTs gave more conservative or mixed results while non-randomized and uncontrolled designs more consistently reported positive effects — a broader claim this one bears on
+- [Intervention children increasingly used counting-on rather than counting-all finger strategies, while control children's counting-on use stayed low](counting-on-increase-intervention-group.md) — a narrower finding that bears on this claim

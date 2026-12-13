@@ -61,3 +61,4 @@ The review reports, citing Ehm et al. (2019), that RI-CLPMs showed no statistica
 - [Longitudinal studies of the anxiety–achievement direction yield mixed evidence: one bidirectional, one achievement-to-anxiety only](reading-anxiety-longitudinal-direction-mixed.md) — related
 - [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — related
 - [Reading anxiety and reading achievement showed a bidirectional longitudinal association across first and second grade (Ramirez et al., 2019)](bidirectional-reading-anxiety-achievement-association-ramirez-2019.md) — related
+- [Reciprocal effects between math self-concept and math achievement over five secondary school years (REM)](reciprocal-effects-msc-achievement-german-secondary.md) — related

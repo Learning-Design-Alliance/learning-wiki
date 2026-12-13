@@ -51,6 +51,7 @@ The article recommends applying TBL within the FC because flipped-classroom lear
 
 - [Refine team-building guidelines and pre-class materials when implementing FC-TBL](refine-team-building-and-pre-class-materials-strategy.md)
 - [Provide instructors a suitable curriculum and sufficient preparation time, and give students information and time for pre-class self-directed learning before adopting TBL](tbl-adoption-support-strategy.md)
+- [Before adopting the flipped classroom, evaluate subject suitability, pre-class workload, and the student evaluation system](flipped-classroom-adoption-considerations-ophthalmology.md)
 
 ## Examples
 -

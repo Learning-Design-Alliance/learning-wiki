@@ -53,3 +53,4 @@ Repeated measures ANCOVAs collapsed across instructional group with the four WJ 
 - [Neither treatment nor typical-practice students with severe reading difficulties demonstrated significant standard-score growth over the 13-week study](no-significant-growth-severe-adolescent-readers-either-condition.md) — related
 - [Control-group struggling readers made small to no gains in reading skills over a school year despite most receiving alternative literacy interventions](control-group-minimal-reading-gains.md) — related
 - [Adult struggling readers taught morpho-phonemic analysis make greater gains on standardized word attack and word recognition than those taught whole word study](mpa-greater-word-reading-gains-adults.md) — related
+- [Interventions for struggling readers in the 1930s were universally successful in raising reading grade-equivalent scores regardless of approach](1930s-interventions-universally-raised-ge-scores.md) — related

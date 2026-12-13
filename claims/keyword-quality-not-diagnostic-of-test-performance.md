@@ -55,3 +55,4 @@ Experiment 1 cue-diagnosticity analysis: keywords coded by rubric (main idea, de
 - [Teachers' self-reported cue utilization attributes are not significantly correlated with their monitoring accuracy (Experiment 2).](teacher-self-reported-cue-use-not-linked-to-accuracy.md) — related
 - [The keyword-quality–JOL correlation increases after comparison with expert keywords, indicating learners exploit keyword quality as a cue only when given external standards](keyword-quality-jol-correlation-increases-with-expert-standards.md) — related
 - [Organizational cues during a lecture have a large effect on understanding of lecture structure and memory for details](organizational-cues-large-effect-lecture.md) — related
+- [Delayed, self-generated cue prompts are the effective form: delay and self-generation are crucial characteristics](delay-and-self-generation-crucial-cue-prompts.md) — related

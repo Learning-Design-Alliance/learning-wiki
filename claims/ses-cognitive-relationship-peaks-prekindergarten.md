@@ -60,3 +60,4 @@ Growth curve (multilevel) analyses of the nationally representative ECLS-B cohor
 - [No moderators other than nation significantly predict the G × SES effect](no-other-moderators-of-gene-ses-effect.md) — related
 - [Ability gaps across socioeconomic groups open up at early ages for both cognitive and noncognitive skills](early-ability-gaps-open-before-school.md) — related
 - [Low-SES children score lower than mid- or high-SES children on both behavioral engagement and reading achievement at every measured grade](ses-gaps-engagement-and-reading.md) — related
+- [Children from low SES homes show lower oral language skill than more advantaged children from infancy through high school, and the gap widens with age](ses-gap-oral-language-widens-with-age.md) — related

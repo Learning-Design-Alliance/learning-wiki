@@ -48,3 +48,5 @@ Off-line replay ('meta-cognitive model tracing after the fact') of an existing l
 - [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](73-percent-help-seeking-errors-log-analysis.md) — possibly the same claim (merge candidate)
 - [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](ineffective-help-seeking-log-data-findings.md) — related
 - [Frequency of meta-cognitive bugs strongly predicts lower post-test scores (partial r = -0.65), but the relation is correlational](bug-rate-correlates-with-learning-partial-r-065.md) — related
+- [Students' help-seeking actions conformed to the model only 27% of the time, with Clicking Through Hints the most frequent error](help-seeking-error-rate-73-percent.md) — possibly the same claim (merge candidate)
+- [In a four-student pilot, one session with the Help Tutor produced a statistically significant reduction in meta-cognitive error rate](pilot-significant-reduction-metacognitive-error-rate.md) — related

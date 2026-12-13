@@ -63,3 +63,5 @@ Baseline OLS regression on pre-workshop survey data from Npre = 199 Australian s
 - [Female first-year physics students were more likely to enroll in life science subjects in later years, while male students were more likely to enroll in computer science](female-physics-students-life-science-enrollment.md) — related
 - [Girls dissociate their gender from cleverness by age 6, and by age 10-11 STEM loses the interest of girls who already believe a science career is not for them](girls-dissociate-cleverness-age-six.md) — related
 - [Math interest and recognition positively predict engineering career choice, with a recognition-by-gender interaction stronger for females](math-interest-recognition-predict-engineering-choice.md) — related
+- [Gendered people-versus-things occupational values contribute to female underrepresentation in math-intensive STEM fields](people-versus-things-occupational-values-gender-stem.md) — related
+- [Single-sex schooling shows mixed academic benefits for girls and no demonstrated advantage in STEM enrollment, advanced course placement, or STEM career choice](single-sex-schooling-mixed-stem-outcomes.md) — related

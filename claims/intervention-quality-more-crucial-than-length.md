@@ -50,3 +50,4 @@ Synthesis of moderator analyses reported across the included meta-analyses (RQ4)
 - [VBC session length of over 20 minutes is likely optimal, with shorter sessions more often failing to show significant benefit](vbc-session-length-over-20-minutes.md) — reports the opposite
 - [No dose-response effect: video benefits do not systematically increase with intervention length](no-dose-response-video-duration.md) — possibly the same claim (merge candidate)
 - [Program intensity is a significant moderator: high-duration gloss interventions yield larger effects (ES = 1.48) than low-duration ones (ES = 0.57)](program-intensity-moderates-gloss-effect.md) — reports the opposite
+- [Both shorter (≤63 hours) and longer (>63 hours) intensive interventions produce significant moderate effects, suggesting number of sessions may matter more than hours](sessions-matter-more-than-hours-intensive-reading.md) — related

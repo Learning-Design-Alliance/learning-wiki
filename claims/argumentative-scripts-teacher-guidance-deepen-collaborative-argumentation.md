@@ -67,3 +67,4 @@ Same quasi-experiment: the intervention mean on argumentations with five or fewe
 - [Prior research indicates argumentative scripts improve argumentation skill development but not participation and interactivity](argumentative-scripts-improve-skills-not-participation.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — a broader claim this one bears on
 - [Self-regulation skills are particularly needed when learning with minimally structured or adaptable collaboration scripts in CSCL](self-regulation-needed-minimally-structured-adaptable-scripts.md) — related
+- [Learners with more elaborate internal collaboration scripts contribute more appropriate arguments in CSCL discussions](internal-scripts-guide-collaboration-quality.md) — related

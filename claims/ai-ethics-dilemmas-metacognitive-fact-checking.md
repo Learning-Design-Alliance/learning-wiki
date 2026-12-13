@@ -53,3 +53,4 @@ Thematic analysis of student surveys: qualitative findings 'highlighted ethical 
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [Teachers' diaries reported student improvement in critical thinking and metacognitive skills, while contradictions in texts were often missed by students](teacher-diaries-engagement-and-missed-contradictions.md) — related
+- [Low metacognitive sensitivity cannot be taken unequivocally to mean lack of conscious experience](low-metacognitive-sensitivity-not-equivalent-to-lack-of-awareness.md) — related

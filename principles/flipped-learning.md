@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 263 claims (167 for, 90 mixed, 6 against) · 170 studies (110 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 48 of 170 report an effect size · 251 claims rest on one study
+> **Evidence** · 264 claims (168 for, 90 mixed, 6 against) · 171 studies (111 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 49 of 171 report an effect size · 252 claims rest on one study
 
 ## Conditional relationship
 
@@ -304,6 +304,7 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Flipped classroom teaching of respiratory pathophysiology raised December exam scores relative to a historic lecture-taught cohort, while traditionally taught blood pathophysiology scores did not change](../claims/fc-pathophysiology-exam-gain.md) [+W] — attached 2026-12-13 from J. Ignacio Herrero (2019), which proposed "Flipped classroom session structure for large-group pathophysiology: pre-class videos plus a four-part active in-class session"; tests this page's relationship.
 - [The flipped classroom benefit in respiratory pathophysiology was significant only for students scoring below the median in general pathology](../claims/fc-benefit-below-median-students.md) [+W] — attached 2026-12-13 from J. Ignacio Herrero (2019), which proposed "Target flipped classroom implementation at students in the mid-low performance range, who appear to benefit more"; tests this page's relationship.
 - [After the flipped classroom, 20-year-old students but not older students improved significantly in respiratory pathophysiology, with the maximum gain in male below-median 20-year-olds](../claims/fc-age-academic-delay-moderation.md) [~W] — attached 2026-12-13 from J. Ignacio Herrero (2019), which proposed "Target flipped classroom implementation at students in the mid-low performance range, who appear to benefit more"; tests this page's relationship.
+- [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](../claims/flipped-classroom-motivation-understanding-exam-prep.md) [+M] — attached 2026-12-13 from Tang Fen et al. (2017), which proposed "Ophthalmology flipped classroom pattern: pre-class video and materials with team presentations and facilitated in-class discussion"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

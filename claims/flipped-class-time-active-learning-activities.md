@@ -52,3 +52,4 @@ The during-class component began with 15-20 minutes of question-and-answer on vi
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — a broader claim this one bears on
 - [The flipped classroom has two components: direct video instruction outside class and active face-to-face learning inside class](flipped-classroom-two-components.md) — related
 - [Flipped classroom techniques with video lectures were reported by one teacher to improve engagement and learning outcomes](flipped-classroom-video-lectures-report-improvement.md) — a narrower finding that bears on this claim
+- [Lecturing dominates undergraduate STEM classes, occupying on average 74.9% of two-minute intervals, with students primarily listening](lecture-dominates-undergraduate-stem-classes.md) — related

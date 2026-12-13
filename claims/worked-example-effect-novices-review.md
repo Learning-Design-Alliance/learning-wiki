@@ -91,3 +91,4 @@ Narrative review reporting the accumulated worked-example research, citing Coope
 - [Worked example groups used fewer unnecessary expansion moves, indicating less inappropriate application of previously acquired schemas](worked-examples-reduce-unnecessary-expansion.md) — a narrower finding that bears on this claim
 - [Transfer-test problems demanded more perceived mental effort after conventional training than after worked or completion training](mental-effort-transfer-test-conventional-higher.md) — a narrower finding that bears on this claim
 - [Perceived mental effort during specific instruction did not differ across the conventional, worked, and completion conditions](equal-mental-effort-during-instruction.md) — a narrower finding that bears on this claim
+- [Novice students learn more from studying worked examples than from solving equivalent problems (worked-example effect)](worked-example-effect-novices.md) — possibly the same claim (merge candidate)

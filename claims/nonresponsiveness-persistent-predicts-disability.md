@@ -73,3 +73,4 @@ Chi-square analysis of third-grade educational placement (Table 10) for the 50 l
 - [Nonresponsive, sometimes responsive, and always responsive students differ reliably on problem behavior, vocabulary, naming speed, sentence imitation, syntactic awareness, and segmentation](responsiveness-groups-differ-child-characteristics.md) — related
 - [A meta-analysis attributes the strongest predictors of nonresponsiveness to rapid naming and problem behavior](meta-analysis-predictors-of-nonresponsiveness.md) — related
 - [Most students identified as significantly below benchmark on early literacy screeners remain significantly below benchmark 1 and 2 years later](significantly-below-benchmark-persists-across-years.md) — related
+- [Intensive early reading interventions (100+ sessions) produce positive reading outcomes for struggling readers in kindergarten through third grade](intensive-early-reading-interventions-positive-outcomes-k-3.md) — related

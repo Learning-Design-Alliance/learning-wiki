@@ -57,3 +57,4 @@ Structural equation model testing symmetric bidirectional paths in the same 368-
 - [Cognitive reappraisal protects teachers from emotional exhaustion and burnout, while expressive suppression and surface acting are negatively linked to teaching effectiveness](reappraisal-protective-suppression-harmful-teachers.md) — related
 - Reappraisal negatively predicts subsequent suppression, but suppression does not predict subsequent reappraisal — related
 - [Test anxiety precedes subsequent emotion regulation in unidirectional relations: positive to acceptance and self-blame, negative to refocus on planning and positive reappraisal](test-anxiety-predicts-subsequent-regulation-strategies.md) — related
+- [Reappraisal of arousal improved math but not verbal performance, a section-specific effect the authors attribute to executive-resource demands](reappraisal-effect-limited-to-math-section.md) — related

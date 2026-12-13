@@ -58,3 +58,5 @@ Editorial report of the meta-analysis results on learning and collaboration outc
 - [The script level a CSCL script mainly targets does not significantly moderate its effects on domain-specific knowledge or collaboration skills](script-level-moderator-not-significant.md) — related
 - [Scripts scaffolding coordination alone or negotiation with information sharing show the largest domain-learning effects, while three-way combinations show smaller significant effects](specific-activity-combinations-domain-learning-moderator.md) — a narrower finding that bears on this claim
 - [Meta-analysis finds collaboration, computer use, and learning environments/tools/scaffolds each have significantly positive effects on knowledge acquisition in CSCL](chen-2018-meta-analysis-cscl-positive-effects.md) — related
+- [External collaboration scripts improve CSCL discourse and knowledge building compared to unstructured CSCL](external-scripts-improve-cscl-discourse.md) — related
+- [Internal collaboration scripts develop through induction from model observation and reconfiguration after expectation failure](internal-script-induction-and-reconfiguration.md) — related

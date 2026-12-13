@@ -50,3 +50,4 @@ A hypothetical simulation assuming 1,000 struggling readers with a 50% response 
 ## Related Claims
 - [Baseline word recognition skill is a far stronger predictor of intervention response than IQ, with a unique eta2 of .33](baseline-word-recognition-stronger-response-predictor.md) — related
 - [Simulations indicate PSW cognitive assessment would improve classification of response by only about 5-10 students per 1,000 in the best case](psw-cognitive-assessment-minimal-prediction-gain-simulation.md) — related
+- [IQ-achievement discrepancy classifications show negligible to small differences between discrepant and nondiscrepant poor readers](iq-discrepancy-classification-invalidity.md) — related

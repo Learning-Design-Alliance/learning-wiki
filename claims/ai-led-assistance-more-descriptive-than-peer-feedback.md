@@ -52,3 +52,4 @@ The review reports, citing Banihashem et al. (2024), that "AI-led assistance ten
 - [Students given AI assistance in peer feedback tended to rely on the AI-generated feedback and struggled to perform the task when the assistance was removed](ai-assistance-peer-feedback-overreliance.md) — related
 - [Uptake of AI assistance in peer feedback was low, with just 9% of AI suggestions leading to revisions](low-uptake-ai-assistance-peer-feedback.md) — related
 - [ChatGPT provides more descriptive feedback while peers excel at identifying problems, and students prefer mixed feedback from ChatGPT, peers, and teachers](chatgpt-descriptive-feedback-peers-problem-identification.md) — related
+- [ChatGPT generates more in-depth and fluent feedback that coherently summarises student performance compared to human educators](chatgpt-feedback-more-in-depth-than-human-educators.md) — reports the opposite

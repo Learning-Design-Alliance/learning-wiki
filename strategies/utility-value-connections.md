@@ -66,6 +66,7 @@ Utility value interventions raise interest, perceived value, and course performa
 - [Provide parents of high-school students with mailed utility-value materials (brochures and a website) to spur conversations about the relevance of math and science](parent-mailed-utility-value-materials-strategy.md)
 - [Emphasizing clinical relevance during theoretical teaching to support motivation and perceived value of lecture attendance](clinical-relevance-emphasis-lecture-motivation.md)
 - [Apply motivation theory in practical courses by providing choices, setting challenging goals, and emphasizing career relevance](motivation-theory-strategies-practical-courses.md)
+- [Increase subjective task values through choice, real-world ties, group work, hands-on activities, and effort-focused evaluation](task-value-teaching-practices-stem-motivation.md)
 
 ## Examples
 - **Hulleman & Harackiewicz (2009) science writing intervention:** high school students wrote ~1-paragraph essays connecting science topics to their own lives at several points in a semester; students with low success expectations raised grades and interest in science careers.

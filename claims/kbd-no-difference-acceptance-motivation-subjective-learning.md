@@ -83,3 +83,4 @@ Welch t-test on the Perceived Competence subscale; the control group (M = 4.71, 
 - [Several perceived-advantage comparisons between the social robotic and computer-based platforms did not reach statistical significance](social-robotic-vp-nonsignificant-comparisons.md) — related
 - [Acceptance and motivation for the ultrasound teaching videos were rated low while subjective learning success was rated positively by up to 88% of respondents](vist-video-acceptance-low-learning-success-positive.md) — related
 - [Students rate DiffGame as enjoyable and valuable, but intrinsic motivation does not correlate with performance](diffgame-intrinsic-motivation-performance-null.md) — related
+- [Tutoring condition produced no differences in children's attitudes, motivation, or effort](no-condition-differences-attitudes-motivation-effort.md) — related

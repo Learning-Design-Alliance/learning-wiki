@@ -50,3 +50,4 @@ Stepwise regression analysis with age entered at step 1 and the T1 Hearts and Fl
 - [IQ and working memory are reliable predictors of academic achievement at the beginning of school when domain knowledge is not controlled](iq-and-wm-predict-early-academic-achievement.md) — related
 - [Executive skills, but not nonverbal IQ, at age 3–4 predict preschool counting and number knowledge](executive-skills-not-nonverbal-iq-predict-number-skills.md) — related
 - [Inhibition accuracy in the Hearts and Flowers incongruent block is positively correlated with fluid intelligence in kindergarten children](inhibition-accuracy-correlates-fluid-intelligence-kindergarten.md) — related
+- [Children's EF skills at the start of prekindergarten predict gains in language/emergent literacy skills and end-of-year behavioral outcomes](initial-ef-predicts-head-start-readiness-gains.md) — related

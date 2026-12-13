@@ -52,6 +52,7 @@ Based on their findings that girls were more anxious and had lower quality of li
 - [Reducing Test Anxiety](reducing-test-anxiety.md)
 - [Test Anxiety Reduction](test-anxiety-reduction.md)
 - [Implement exercise-based intervention programmes within physical education to support adolescent psychosocial adjustment and reduce anxiety](pe-exercise-intervention-for-psychosocial-adjustment-strategy.md)
+- [Inform girls that their actual math achievement and in-situation anxiety do not differ from boys', and use cognitive interventions to reduce the trait anxiety gap](address-girls-self-defeating-math-cognitions.md)
 
 ## Examples
 -

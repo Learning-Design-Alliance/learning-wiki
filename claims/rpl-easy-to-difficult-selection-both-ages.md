@@ -76,3 +76,4 @@ Experiment 2 (60 younger, 31 older adults) with manipulated point values and goa
 - [Honoring learners' study choices improves learning, and participants whose choices violate the region of proximal learning model perform poorly](rpl-choice-honoring-improves-learning.md) — related
 - [Item selection depends on mastery goals: learners choose yet-to-be-learned items when mastery is possible but the easiest unlearned items when mastery is impossible](rpl-selection-depends-on-mastery-goal.md) — related
 - [Deliberate item selection and self-perpetuating perseverance can conflict: participants choose easy items but persist longest on difficult ones](selection-perseverance-conflict.md) — related
+- [When already-learned items are eliminated, people choose the easiest remaining items, supporting the region-of-proximal-learning framework over discrepancy reduction](choose-easiest-unlearned-items-first.md) — a narrower finding that bears on this claim

@@ -70,3 +70,4 @@ Sensitivity analysis of achievement gap estimates with and without adjustment fo
 - [A small male advantage on Level 3/4 complex problem solving appears in high school (d = +0.16) but reverses among college students (d = −0.11), based on few studies](complex-problem-solving-high-school-male-advantage-d016.md) — related
 - [Accounting for rapid guessing left estimated ability differences between girls and boys essentially unchanged](rapid-guessing-filtering-minimal-impact-gender-ability-gaps.md) — reports the opposite
 - [Early tests differed markedly in sensitivity to instruction, biasing research that ignored sensitivity](tests-differ-markedly-instructional-sensitivity.md) — related
+- [Distribution differences in mathematical ability do not appear to be a leading or sole cause of female underrepresentation in STEM careers](math-ability-distribution-not-sole-cause-female-stem-gap.md) — related

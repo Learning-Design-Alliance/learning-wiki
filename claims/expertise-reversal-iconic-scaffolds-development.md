@@ -57,3 +57,4 @@ A study of computer-based narrated chemistry visualizations with middle- and hig
 - [Expertise reversal: high-guidance worked examples become ineffective or detrimental once learners have developed cognitive schemata](expertise-reversal-worked-examples-review.md) — related
 - [Feedback benefits are stronger for children with low prior knowledge, resembling an expertise-reversal effect](feedback-stronger-for-low-prior-knowledge-children.md) — related
 - [The expertise reversal effect is a strong overall interaction effect (d = 0.971)](expertise-reversal-strong-interaction-effect.md) — related
+- [Iconic representations of key information particularly help learners with low prior knowledge and younger learners](iconic-representations-low-prior-knowledge.md) — related

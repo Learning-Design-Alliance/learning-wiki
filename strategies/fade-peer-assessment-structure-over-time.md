@@ -46,6 +46,7 @@ Because the effect of the PFB request diminished after more practice occasions, 
 
 - [Choose reminder versus direct instruction according to whether the missing scriptlet is in the learner's repertoire](reminder-versus-direct-instruction-scriptlet-diagnosis.md)
 - [Implement a structured PFB template and foresee multiple practice occasions when involving students as assessors and assessees](structured-pfb-template-multiple-practice-occasions.md)
+- [Design external collaboration scripts at the highest internal level with subordinate components available, then fade adaptively](design-external-scripts-highest-level-then-fade.md)
 
 ## Examples
 -

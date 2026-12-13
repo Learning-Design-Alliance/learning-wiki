@@ -49,3 +49,4 @@ Cross-sectional school-based survey of 1976 Tibetan students at a Yushu boarding
 - [Five years after the Yushu earthquake, 19.5% of Tibetan adolescent survivors screened positive for probable PTSD](yushu-adolescent-ptsd-19-5-percent.md) — related
 - [Bereavement and burial under a collapsed building predicted poor school adaptation, while being female, senior, or participating in reconstruction predicted better adaptation](yushu-school-maladaptation-predictors.md) — related
 - [PTSD symptoms showed only weak evidence of an association with overall school maladaptation](yushu-ptsd-school-maladaptation-weak-association.md) — related
+- [Universities affected by earthquakes and hurricanes used e-learning tools to continue teaching after disasters](disaster-case-studies-elearning-continuity.md) — related

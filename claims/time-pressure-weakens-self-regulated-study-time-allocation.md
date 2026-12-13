@@ -57,3 +57,4 @@ GLMM on gamma correlations from the study time allocation experiment (183 partic
 - [Goal-driven manipulations weaken the negative effort–monitoring correlation, which is nonsignificant under incentives, time pressure or self-agency ratings taken singly](goal-driven-manipulations-eliminate-negative-correlation.md) — related
 - [Key feature arm students experienced more time pressure and perceived the material as more difficult than systematic arm students](kf-arm-time-pressure-difficulty-evaluation.md) — related
 - [Long time limits yield larger effects on fluency and flexibility when the long condition is timed rather than untimed](time-limits-timed-vs-untimed-moderator.md) — related
+- [The negative correlation between judgments of learning and study time is not prima facie evidence of metacognitive control](negative-jol-study-time-correlation-not-causal-evidence.md) — related

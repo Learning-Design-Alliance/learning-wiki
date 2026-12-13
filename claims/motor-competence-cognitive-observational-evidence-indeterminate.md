@@ -50,3 +50,4 @@ Systematic review of 49 longitudinal studies (15 observational, 34 experimental)
 - [FiMS relate more strongly than GMS to reading, writing, mathematics, general academics and cognition, but not to language; GMS show no significant link to general academic skills](fims-gms-domain-specific-associations.md) — related
 - [Fine motor skills show a significant moderate overall correlation (r = .329) with academic-cognitive skills in children and adolescents](fms-moderate-correlation-academic-cognitive.md) — related
 - [Fine motor skills correlate more strongly with overall academic-cognitive skills (r = .302) than gross motor skills (r = .170) in children aged 3–16](fims-stronger-than-gms-overall-academic-cognitive.md) — related
+- [Perceived motor competence is positively associated with actual motor competence and physical activity, with preliminary mediation support emerging in adolescence](perceived-competence-associates-with-mc-and-pa.md) — related

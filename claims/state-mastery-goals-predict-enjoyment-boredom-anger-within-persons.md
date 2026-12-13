@@ -55,3 +55,5 @@ Intraindividual multilevel regression of ESM state data (1409 assessments nested
 - [Session-specific performance-approach goals were positively related to students' overall rating and learning and negatively to boredom, while performance-avoidance goals showed the opposite pattern](session-specific-performance-goals-student-experiences.md) — related
 - [Control appraisals strongly predict student teachers' emotions, whereas value appraisals show no significant relation](control-appraisals-predict-emotions.md) — related
 - [Mastery-approach goals positively predict reading enjoyment and perceived reading competence, and negatively predict perceived difficulty](map-goals-task-motivational-outcomes-pisa2018.md) — a narrower finding that bears on this claim
+- [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](control-value-appraisals-shape-achievement-emotions.md) — related
+- [Achievement boredom is negatively related to students' subjective control and subjective value in demanding academic settings](control-value-negatively-predict-achievement-boredom.md) — related

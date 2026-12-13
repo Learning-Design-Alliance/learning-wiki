@@ -73,3 +73,4 @@ Conference report of maze-learning experiments with human and animal learners: m
 - [Learning can occur while acquisition performance shows no gains, as demonstrated by latent-learning experiments in rats and humans](latent-learning-without-performance.md) — related
 - [In Experiment 1, spaced practice led to higher working memory test scores and higher fraction-addition post-test scores than massed practice](exp1-spaced-beats-massed-wm-and-posttest.md) — related
 - [In Experiment 2, spaced practice produced more correctly classified equations and higher post-test scores than massed practice, but no significant difference in memorized digits](exp2-spacing-effect-equations-posttest-null-digits.md) — related
+- [Perceived rate of learning governs stop rules, producing spacing choices for easy items and massing for difficult items in adults, but children mass indiscriminately](stop-rule-spacing-choices-by-jol.md) — related

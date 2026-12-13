@@ -50,3 +50,4 @@ Two-way mixed measures ANOVA of VO2max data from the FITKids randomized controll
 ## Related Claims
 - [Aerobic exercise intervention produced greater viewing time to correctly identified faces selectively in the relational memory condition of preadolescent children](cl-eye-movement-viewing-time-relational-advantage.md) — related
 - [A 9-month afterschool physical activity program improved cardiorespiratory fitness and the cognitive control of working memory, with ERP evidence of more effective cognitive control](kamijo-afterschool-fitness-working-memory.md) — related
+- [A 9-month afterschool physical activity intervention significantly increases cardiorespiratory fitness (VO2max) in preadolescent children relative to a waitlist control](pa-intervention-increases-vo2max-preadolescents.md) — possibly the same claim (merge candidate)

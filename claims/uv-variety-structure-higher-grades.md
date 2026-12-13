@@ -53,3 +53,4 @@ In the RCT (N = 590), regression within a path-modeling framework tested five or
 - [Choice increased task engagement and end-of-semester interest, and task engagement mediated the effect of choice on course performance](uv-choice-engagement-mediation.md) — related
 - [A utility-value writing intervention increases course grades in introductory biology relative to a summarizing control](uv-intervention-increases-biology-grades.md) — related
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — related
+- [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](utility-value-intervention-intro-biology-first-gen-urm.md) — related

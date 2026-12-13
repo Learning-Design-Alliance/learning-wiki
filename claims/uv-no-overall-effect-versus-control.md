@@ -77,3 +77,4 @@ In the supplementary dummy-coded replication model comparing each UV condition i
 - [A utility-value writing intervention increases STEM major persistence across the semester](uv-intervention-increases-stem-major-persistence.md) — reports the opposite
 - [Choice-based personalization did not affect assignment submission likelihood, essay length, or self-reported time-on-task](choice-personalization-no-assignment-effort-effect.md) — related
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — reports the opposite
+- [Utility-value writing interventions enhance science interest and grades for students with low success expectancies](utility-value-writing-intervention-science-interest.md) — reports the opposite

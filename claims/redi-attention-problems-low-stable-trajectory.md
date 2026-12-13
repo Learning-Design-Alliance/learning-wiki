@@ -53,3 +53,5 @@ Results of the latent class growth analyses of attention problems (325 children,
 - [Head Start REDI increased the likelihood of following the most optimal social competence trajectory through third grade (OR = 1.80)](redi-social-competence-high-increasing-trajectory.md) — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
 - [Sustained REDI effects attributed to early gains past a threshold of social-emotional functioning that set self-perpetuating processes in motion](redi-early-threshold-self-perpetuating-processes.md) — related
+- [REDI effects on attention problems, teacher-rated social competence, and aggression were strongest for children entering schools with many low-achieving students](redi-effects-moderated-by-school-achievement.md) — related
+- [One year after REDI, children showed sustained improvement in competent social problem-solving skills, amplified in higher-quality classrooms](redi-sustained-social-problem-solving-kindergarten.md) — related

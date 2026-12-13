@@ -107,3 +107,4 @@ Testimony of Phyllis Rosser, a consultant on sex bias in testing, at the April 2
 - [Among academically able students with equal science potential, females are more likely than males to abandon science at every decision stage](females-abandon-science-despite-equal-achievement.md) — related
 - [Girls' mathematics self-concept was significantly lower than boys' and the gap persisted throughout the intervention](girls-math-self-concept-lower-persisted.md) — related
 - [Females show more mathematics anxiety than males despite similar performance, and mathematics anxiety independently predicts girls' performance after controlling for test anxiety](gender-differences-math-anxiety-girls-performance.md) — related
+- [Covert stereotypes and implicit bias — from parents, teachers, peers, and higher education — deter girls from STEM even as overt discrimination has declined](implicit-bias-and-stereotypes-deter-girls-from-stem.md) — related

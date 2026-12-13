@@ -54,3 +54,4 @@ Meta-regression across Studies 1–7 of the D-UV contrast on utility value perce
 - [Both choice and utility value manipulations increase maintained situational interest in regression by similar small amounts](both-manipulations-increase-maintained-situational-interest.md) — related
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Labelling mushrooms as poisonous versus edible successfully raised the perceived utility value of distinguishing, interest, and perceived authenticity in Experiment 1](utility-value-label-manipulation-check-exp1.md) — related
+- [Directly communicated utility value benefits students with well-developed interests, while self-generated utility value is more effective for students initially low in interest](direct-versus-self-generated-utility-value-moderation.md) — related

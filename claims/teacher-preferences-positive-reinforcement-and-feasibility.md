@@ -46,3 +46,4 @@ Qualitative interviews with intervention-group teachers (answers not quantified)
 
 ## Related Claims
 - [Mentee participation in a school-wide positive behaviour support program (Program Achieve) enabled confident implementation of learned strategies in other lessons](program-achieve-participation-builds-mentee-behaviour-management-confidence.md) — related
+- [In Camp and van Doorninck's 1971 randomized experiment, students reinforced with tokens for completing drill-and-practice exercises scored significantly higher than a comparison group reinforced only for correct responses](camp-1971-token-reinforcement-drill-practice-significantly-higher.md) — related

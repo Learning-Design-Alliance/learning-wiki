@@ -39,6 +39,7 @@ The brief presents a playbook of practical strategies and recommendations aimed 
 ## Related Strategies
 
 - [Provide teachers with support to meet students' varied needs after weather-related disruptions](support-teachers-after-weather-disruption-strategy.md)
+- [Institutions should conduct scenario planning and build resilience, including robust IT infrastructure, before disaster strikes](scenario-planning-resilience-before-disaster.md)
 
 ## Examples
 -

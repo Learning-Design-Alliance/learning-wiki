@@ -68,3 +68,7 @@ Same experiment: for related word pairs there was "no reactivity for related wor
 - [Exploratory analyses suggest older adults' negative reactivity was specific to unrelated word pairs, with no reactivity for related pairs in either age group](older-adults-negative-reactivity-unrelated-pairs-exploratory.md) — a narrower finding that bears on this claim
 - [JOL reactivity differed by age: making JOLs impaired older adults' recall but did not affect younger adults' recall](jol-reactivity-age-interaction.md) — related
 - [Making judgments of learning produced overall negative reactivity: participants making JOLs recalled fewer word pairs than participants not making JOLs](jol-negative-reactivity-overall.md) — a broader claim this one bears on
+- [Making JOLs improves cued recall of related word pairs relative to not making JOLs](jols-improve-cued-recall-related-pairs.md) — reports the opposite
+- [Making JOLs improves item recognition hits for words studied in related pairs, a small effect](jols-improve-recognition-hits-related-items.md) — reports the opposite
+- [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) — reports the opposite
+- [JOLs benefit related pairs more than unrelated pairs, though this pair-type moderation did not reach the alpha threshold](pair-type-moderates-jol-reactivity.md) — related

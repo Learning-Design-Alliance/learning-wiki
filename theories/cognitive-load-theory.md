@@ -35,7 +35,7 @@ moved_from: [pattern/cognitive-load-theory]
 # Cognitive Load Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 178 claims (122 for, 44 mixed, 12 against) · 143 studies (69 causal, 28 review, 21 theoretical, 14 quant-synthesis, 5 associational, 4 design, 2 qualitative), `q1`–`q4` · 29 of 143 report an effect size · 165 claims rest on one study
+> **Evidence** · 180 claims (123 for, 45 mixed, 12 against) · 145 studies (69 causal, 30 review, 21 theoretical, 14 quant-synthesis, 5 associational, 4 design, 2 qualitative), `q1`–`q4` · 29 of 145 report an effect size · 166 claims rest on one study
 
 ## Description
 Cognitive Load Theory (CLT) proposes that learning is constrained by the limited capacity of working memory. When the total cognitive demand of a learning task exceeds that capacity, learning breaks down — not because the learner lacks ability, but because the instructional design has exhausted the resources available for processing. The theory distinguishes three sources of load and argues that effective instruction reduces unnecessary load to free capacity for the mental work that actually builds schema.
@@ -250,6 +250,8 @@ CLT was developed by John Sweller and colleagues in the 1980s–1990s, drawing o
 - [Isolated-interacting elements instruction produced superior high-element interactivity test performance for novices (Experiment 1)](../claims/exp1-high-element-interactivity-superiority.md) [+W] — attached 2026-12-12 from E. Pollock et al. (2002), which proposed "Element interactivity determines intrinsic cognitive load within cognitive load theory"; tests this page's relationship.
 - [For more experienced learners the only significant difference between conditions was instruction time (Experiment 2)](../claims/exp2-no-performance-benefit-experienced-learners.md) [~W] — attached 2026-12-12 from E. Pollock et al. (2002), which proposed "Element interactivity determines intrinsic cognitive load within cognitive load theory"; tests this page's relationship.
 - [Learner-paced part-part presentation yielded better transfer than whole-whole presentation in Experiment 2](../claims/exp2-part-part-transfer-advantage.md) [+W] — attached 2026-12-12 from Richard E. Mayer et al. (2000), which proposed "Two-stage theory of mental model construction"; tests this page's relationship.
+- [A whole-task hypothesis-driven physical examination with somewhat higher intrinsic cognitive load yielded better backward and forward diagnostic reasoning than a part-task OSCE](../claims/hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning.md) [~W] — attached 2026-12-13 from Jimmie Leppink (2015), which proposed "Holistic cube model for medical education design: task fidelity, task complexity, and instructional support as three dimensions constituting three steps to proficient learning"; tests this page's relationship.
+- [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](../claims/expertise-reversal-support-should-fade.md) [+W] — attached 2026-12-13 from Jimmie Leppink (2015), which proposed "Holistic cube model for medical education design: task fidelity, task complexity, and instructional support as three dimensions constituting three steps to proficient learning"; tests this page's relationship.
 
 ## The evidence by question
 

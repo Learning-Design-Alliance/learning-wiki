@@ -56,3 +56,5 @@ The review reports, citing Stains et al. 2018, a large-scale observation study u
 - [Observed classroom teaching relies overwhelmingly on expository lecturing and deductive methods with limited didactic resources](lecture-dominance-deductive-methods-observation.md) — a narrower finding that bears on this claim
 - [In a 2018 US study, lecture occupied 80% or more of class time in more than half of 709 observed STEM classes](lecture-dominates-us-stem-classrooms.md) — a narrower finding that bears on this claim
 - [The lecturing-based learning process in the Biology Education program showed low student involvement and did not build pedagogical knowledge.](lecturing-low-involvement-pedagogical-gap.md) — a narrower finding that bears on this claim
+- [Flexible-seating classrooms are more likely to be student-centered, yet about half of flexible-seating classes remain didactic](flexible-seating-half-still-didactic.md) — related
+- [Lecturing dominates undergraduate STEM classes, occupying on average 74.9% of two-minute intervals, with students primarily listening](lecture-dominates-undergraduate-stem-classes.md) — a narrower finding that bears on this claim

@@ -50,3 +50,5 @@ Data-simulation and stepwise regression study (Methods, Research question 1) sim
 - [Incremental variance predicted by PGS over progress monitoring grows with PGS effectiveness, reaching up to 4% and 8.9% at 10% and 20% predictive power and up to 35.9% at the 50% theoretical limit](pgs-incremental-variance-grows-with-predictive-power.md) — related
 - [Age at assessment and achievement measure moderate polygenic score predictions of educational achievement; the adjusted pooled estimate rises to ρ = 0.50](pgs-achievement-age-grade-moderators-rho-50.md) — related
 - [Polygenic scores add only modest incremental variance to academic achievement prediction but a clearer incremental benefit for aggression and conduct problems](pgs-incremental-variance-achievement-modest.md) — related
+- [Curriculum-based measurement progress monitoring is associated with improved academic outcomes when used by classroom teachers](cbm-progress-monitoring-improves-outcomes.md) — related
+- [First-grade slope adds little predictive value over end-of-first-grade intercept for second-grade reading development](slope-little-value-over-intercept.md) — related

@@ -48,3 +48,4 @@ Longitudinal SEM linking 11th/12th-grade course-taking to outcomes measured 5 y 
 - [The intervention had significant indirect effects on college STEM course-taking, STEM career aspirations, and perceived STEM value through high-school STEM preparation, but not on desiring a STEM major](indirect-effects-via-stem-preparation.md) — related
 - [The intervention showed no significant direct effects on posthigh-school STEM career pursuit variables](no-direct-effects-posthigh-school-career-pursuit.md) — related
 - [The intervention increased 11th- and 12th-grade STEM course-taking by nearly one semester (0.81 semesters)](parent-utility-value-intervention-stem-course-taking.md) — related
+- [Communicating utility value to parents increased teens' math and science course-taking in high school](parent-utility-value-intervention-course-taking.md) — related

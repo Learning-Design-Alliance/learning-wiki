@@ -85,3 +85,4 @@ Interview finding from the concerns subcategory; participants noted that "connec
 - [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related
 - [Control-group students most often praised 24/7 availability of digital slides for self-directed learning, while limited server availability and slow internet were the most common problems](digital-microscopy-availability-cg-feedback.md) — a narrower finding that bears on this claim
 - [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related
+- [Students report lack of community, technical problems, and difficulty understanding instructional goals as major barriers to online learning](student-perceived-barriers-online-learning.md) — related

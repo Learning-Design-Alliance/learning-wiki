@@ -43,7 +43,9 @@ The article's concluding recommendation for reducing differential attainment is 
 - [A hidden-curriculum culture in which difficulties are seen as a sign of weakness makes seeking support and additional training stigmatising, particularly for IMGs and BME UKGs](../claims/hidden-curriculum-weakness-stigma-help-seeking.md) [+W]
 
 ## Related Strategies
+
 - [Img Cultural Differences Lack Trust Peer Support](../claims/img-cultural-differences-lack-trust-peer-support.md)
+- [Accommodate women's familial obligations in STEM workplaces and target future research at within-STEM gaps, racial minority women, and rigorous intervention evaluation](workplace-family-accommodations-and-future-stem-gap-research.md)
 
 ## Examples
 -

@@ -80,3 +80,4 @@ The commentary reports, citing David et al. (2024), a meta-analysis finding the 
 - [The RBP protocol's subjectivity and imprecision compel monitors to rely on background knowledge and personal experience, and its scales can mislead](rbp-protocol-interpretation-challenges.md) — related
 - [Overall course ratings correlated with math preparation, attendance, reading completion, interest, and homework timeliness, but appeared independent of GPA and only weakly correlated with perceived pace](course-overall-correlates-with-engagement.md) — related
 - [Meta-analyses report self-assessment interventions boost subsequent test performance, though some effect sizes are negative](self-assessment-boosts-performance-meta-analytic.md) — related
+- [The negative correlation between judgments of learning and study time is not prima facie evidence of metacognitive control](negative-jol-study-time-correlation-not-causal-evidence.md) — related

@@ -51,3 +51,4 @@ Confirmatory factor analysis of SAS responses tested a single general attributio
 - [High self-concept subjects attribute success internally whereas low self-concept subjects attribute positive outcomes externally (review-reported)](high-self-concept-internal-success-low-external-attributions.md) — related
 - [Academic self-concept is positively correlated with success/ability and success/effort attributions, negatively with failure/ability, less negatively with failure/effort, and nearly uncorrelated with external attributions](self-concept-attribution-correlation-pattern.md) — related
 - [Inescapable noise produces failure to escape in humans, moderated by chance instructions and locus of control](human-helplessness-inescapable-noise-hiroto.md) — related
+- [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](attribution-retraining-growth-mindset-benefits.md) — related

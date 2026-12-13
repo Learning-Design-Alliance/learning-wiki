@@ -46,6 +46,7 @@ Because girls graduating school are as likely as boys to have earned grades high
 ## Related Strategies
 
 - [Build educational games in a genre with high female participation, such as Match 3, when targeting girls for STEM recruitment](match3-genre-female-recruitment.md)
+- [Cultivate girls' STEM interest early by stressing communal relevance, effort over talent, storytelling, and female role models](cultivate-girls-stem-interest-communal-effort-storytelling-role-models.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Descriptive analysis of score differences between terms by passage position, usi
 - [Equated WCPM scores from non-reference passages show smaller residuals against reference-passage scores than raw scores, with one passage exception](equated-wcpm-smaller-residuals-one-exception.md) — related
 - [Equated WCPM scores generally correlate more highly with MAP Growth Reading RIT scores than raw WCPM scores, with one exception](equated-wcpm-higher-external-validity-correlations.md) — related
 - [Reading fluency development is greater during enclosed-classroom phases than open-plan phases in 7–10-year-olds](enclosed-classroom-faster-reading-fluency-development.md) — related
+- [Equated progress-monitoring passages: equating is needed for form effects, but difficulty level matters less at middle than elementary school](passage-equating-form-effects-grade-difference.md) — related

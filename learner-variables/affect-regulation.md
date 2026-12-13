@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 418 claims (285 show a difference, 84 mixed, 49 no difference) · 278 studies (105 associational, 81 causal, 35 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 67 of 278 report an effect size · 405 claims rest on one study
+> **Evidence** · 419 claims (285 show a difference, 85 mixed, 49 no difference) · 279 studies (106 associational, 81 causal, 35 review, 20 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 68 of 279 report an effect size · 406 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -476,6 +476,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Females show more mathematics anxiety than males despite similar performance, and mathematics anxiety independently predicts girls' performance after controlling for test anxiety](../claims/gender-differences-math-anxiety-girls-performance.md) [+M] — learners who differ on it differ in outcomes
 - [Mathematics anxiety increases with age during childhood, and country-level anxiety is not consistently related to national mathematics achievement](../claims/math-anxiety-increases-with-age-country-patterns.md) [~M] — learners who differ on it differ in outcomes
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](../claims/math-anxiety-related-to-test-anxiety-not-reducible.md) [~M] — learners who differ on it differ in outcomes
+- [Trait math anxiety correlates negatively with achievement and competence beliefs, while state math anxiety shows no significant correlation with achievement](../claims/trait-state-anxiety-achievement-correlations.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

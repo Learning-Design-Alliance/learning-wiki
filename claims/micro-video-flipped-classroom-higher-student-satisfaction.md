@@ -60,3 +60,4 @@ Anonymous 5-point Likert questionnaire (151 of 158 returned, 95.57% recovery) an
 - [Instructors rate the integrated CBL, micro-learning, and bedside teaching model more favorably in post-class self-evaluations than the lecture-based model](cbl-ml-bt-higher-instructor-self-evaluation.md) — related
 - [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related
 - [Most TFC students found pre-class preparation efficient and reported improved teamwork, communication, presentation, clinical problem-solving and accountability](tfc-student-experience-reported-competency-gains.md) — related
+- [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related

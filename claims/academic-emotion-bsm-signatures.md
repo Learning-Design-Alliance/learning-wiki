@@ -70,3 +70,4 @@ The same BSM analysis showed emotion-specific negative profiles; the article sta
 - [Sex differences in bodily sensation maps are minimal across learning contexts but evident for anxiety, with females showing stronger head and torso activation](sex-difference-anxiety-bsm.md) — related
 - [Students' own bodily responses to the VR film became resources in reflective dialogue for characterizing emotional reactions and reinterpreting prior experiences](students-own-bodily-responses-vr.md) — related
 - Bodily health and activity make for a normal and happy emotional life, supported by serviceable physical outlets — related
+- [Induced positive emotions broaden thought-action repertoires while induced negative emotions narrow them](positive-emotions-broaden-thought-action-repertoires.md) — related

@@ -48,3 +48,4 @@ Random-effects meta-analysis of 25 independent samples, corrected for sampling a
 - [Boredom shows a moderate negative meta-analytic correlation with academic performance (ρ = -.25)](boredom-negative-correlation-academic-performance-meta-analysis.md) — related
 - [Within persons, grades negatively predict subsequent anger and hopelessness, and anger, anxiety, boredom, and hopelessness negatively predict subsequent grades](grades-negative-emotions-within-person-effects.md) — related
 - [Frustration shows a near-zero, non-significant meta-analytic correlation with academic performance (ρ = -.02)](frustration-near-zero-correlation-academic-performance.md) — related
+- [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — related

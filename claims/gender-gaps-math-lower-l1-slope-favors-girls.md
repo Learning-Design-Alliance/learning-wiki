@@ -56,3 +56,4 @@ Multiple-group growth model (N = 612) compared boys and girls; Wald tests showed
 - [Both girls and boys achieved pedagogically significant self-esteem gains despite pre-test baseline differences, with the educator's gender showing no effect](self-esteem-gains-both-genders-male-educator.md) — related
 - [SES predicts initial achievement levels and gender predicts mathematics growth within settings, without altering between-setting growth comparisons](ses-gender-covariates-achievement-growth.md) — related
 - [Girls' self-confidence declines more sharply than boys' between elementary and high school, preceding a widening achievement gap](confidence-gap-adolescence-girls.md) — related
+- [Boys and girls do not differ significantly in mathematics achievement](no-gender-difference-math-achievement.md) — related

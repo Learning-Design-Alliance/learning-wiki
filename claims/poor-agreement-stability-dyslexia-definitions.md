@@ -50,3 +50,4 @@ Study by Waesche et al. (2011) of agreement among alternative operational defini
 - [Results provide no support for the IQ-achievement discrepancy model of dyslexia; non-verbal IQ correlated with all Year-1 language measures](no-support-iq-discrepancy-model.md) — related
 - [Autoregressive effects greatly exceed cross-lagged effects (mean OR 31.46 vs 1.05), indicating strong temporal stability of constructs](autoregressive-effects-exceed-cross-lagged.md) — related
 - [School VA language scores show only moderate stability over two years (r = .37)](va-language-school-scores-moderate-two-year-stability.md) — related
+- [IQ-achievement discrepancy classifications show negligible to small differences between discrepant and nondiscrepant poor readers](iq-discrepancy-classification-invalidity.md) — related

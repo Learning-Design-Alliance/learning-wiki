@@ -89,3 +89,5 @@ Bayesian ANOVA on cued recall in Experiment 3 showed the printed non-significant
 - [Making judgments of learning produced overall negative reactivity: participants making JOLs recalled fewer word pairs than participants not making JOLs](jol-negative-reactivity-overall.md) — related
 - [Making JOLs is not a neutral act: metacognitive ratings reactively affect subsequent learning, so experiments need judgment-free conditions](jol-reactivity-requires-judgment-free-control-condition.md) — related
 - [Meta-analysis of 33 effects from 12 studies finds no significant difference in test performance between JOL and JOF items](meta-analysis-no-jol-jof-performance-difference.md) — related
+- [Making JOLs improves cued recall of related word pairs relative to not making JOLs](jols-improve-cued-recall-related-pairs.md) — a narrower finding that bears on this claim
+- [Test type significantly moderates JOL reactivity, which is larger on cued recall and recognition than on free recall](test-type-moderates-jol-reactivity.md) — related

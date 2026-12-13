@@ -169,6 +169,7 @@ Accurate identification, timely added instruction, reading at grade level and ch
 - [TPRI Diagnostic Assessment](../strategies/tpri_diagnostic_assessment.md)
 - [Curriculum Based Measurement](../strategies/curriculum-based-measurement.md)
 - [95 Phonics Screener for Intervention (progress-monitoring screener)](../products/95-phonics-screener-for-intervention.md)
+- [Use multistage screening to simultaneously route students to short-term tutoring or immediate intensive intervention](../strategies/multistage-screening-routing-strategy.md)
 
 ## Key Sources
 - Comprehensive Early Literacy Policy: Fundamental Principles. (2024). ExcelinEd Policy Toolkit. https://www.excelined.org

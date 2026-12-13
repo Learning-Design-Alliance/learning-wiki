@@ -148818,5 +148818,221 @@
  "media-design\tvideos\treading materials": {
   "label": "videos vs reading materials",
   "treatment_is_a": true
+ },
+ "active-learning\tflexible seating\tfixed seating": {
+  "label": "flexible vs fixed seating",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped biochemistry course with pre-session short videos and in-session clinical case discussions\ttraditional lecture-based model": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\ttraditional instruction": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom\ttraditional instruction or lecture-based teaching": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom EBM instruction\tnot stated": {
+  "label": "flipped vs no comparison stated",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom EBM instruction\ttraditional instruction": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom anatomy course\tprior cohort with traditional didactic teaching": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom approach\ttraditional instruction or lecture-based teaching": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom learning\ttraditional lecture-based learning": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with interactive active-learning sessions\tlecture-based instruction": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with online preparation and interactive class activities\tlecture-based instruction": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with pre-class video, reading, and discussion\ttraditional lecture-based classroom": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with preclass video and reading followed by in-class discussion\ttraditional didactic lecture followed by homework": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with self-directed and active-learning activities\ttraditional lecture-based instruction": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped classroom with team discussion and presentations\ttraditional lecture-based classroom": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped clerkship instruction\ttraditional instruction in historical cohorts": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped emergency medicine clerkship case discussions\tno comparison stated": {
+  "label": "flipped vs no comparison stated",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped evidence-based medicine instruction\ttraditional instruction": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped obstetrics–gynecology clerkship\ttraditional teaching": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tflipped surgery clerkship modules\tno comparison stated": {
+  "label": "flipped vs no comparison stated",
+  "treatment_is_a": true
+ },
+ "active-learning\thigher-level courses\tlower-level courses": {
+  "label": "higher-level vs lower-level courses",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive active-learning FC environment\ttraditional lecture-based instruction": {
+  "label": "flipped vs traditional instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tinteractive, engaging small group classroom activities\ttraditional lecture-based instruction": {
+  "label": "interactive active-learning vs lecture-based instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tsmall courses\tlarge courses": {
+  "label": "small vs large courses",
+  "treatment_is_a": true
+ },
+ "active-learning\tsmall-group collaboration for feedback and cooperative writing\tindividual or other writing instruction": {
+  "label": "small-group collaborative writing vs individual or other writing instruction",
+  "treatment_is_a": true
+ },
+ "active-learning\tteam-based learning programs\tnot stated": {
+  "label": "team-based learning vs no comparison stated",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tchoice of homework assignments\tno choice of homework assignments": {
+  "label": "choice vs no choice",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tteachers trained to be autonomy-supportive\tteachers who did not receive this training": {
+  "label": "autonomy-supportive teaching vs untrained teaching",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8-week number sense intervention\tbusiness-as-usual control": {
+  "label": "number sense intervention vs business-as-usual control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\t8-week small-group number sense intervention\tbusiness-as-usual control": {
+  "label": "number sense intervention vs business-as-usual control",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\texplicitly taught writing strategies\tother writing instruction": {
+  "label": "explicit strategy instruction vs other instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\toverly didactic faculty instruction\tfacilitative student-centered teaching": {
+  "label": "teacher-directed instruction vs student-centered instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treappraisal instruction\tno-appraisal control": {
+  "label": "reappraisal instruction vs no-appraisal instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treappraisal instruction framing arousal as performance-helping\tno appraisal instruction": {
+  "label": "reappraisal instruction vs no-appraisal instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\treappraising test arousal as beneficial\tno appraisal information": {
+  "label": "reappraisal instruction vs no-appraisal instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tresearcher-provided yearlong Tier 2 intervention\tschool-provided comparison instruction": {
+  "label": "researcher-provided intervention vs school-provided comparison instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tresearcher-provided yearlong Tier 2 reading intervention\tschool-provided instruction": {
+  "label": "researcher-provided intervention vs school-provided comparison instruction",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tscripted small-group number sense intervention\tbusiness-as-usual control": {
+  "label": "number sense intervention vs business-as-usual control",
+  "treatment_is_a": true
+ },
+ "fading\tfaded external script\tcontinuously available unfaded script": {
+  "label": "faded vs unfaded external script",
+  "treatment_is_a": true
+ },
+ "fading\tfaded external script with scriptlet scaffolds\tunfaded external script with scriptlet scaffolds": {
+  "label": "faded vs unfaded external script",
+  "treatment_is_a": true
+ },
+ "fading\tfading worked-example guidance as expertise increases\tretaining worked examples for all learners": {
+  "label": "faded vs retained worked-example guidance",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tactual definitions shown during judgement\tno external definition support": {
+  "label": "External definition support vs no external definition support",
+  "treatment_is_a": true
+ },
+ "feedback-presence\timmediate feedback after tRAT\tfeedback not reported or not described": {
+  "label": "Immediate feedback vs feedback not reported",
+  "treatment_is_a": true
+ },
+ "feedback-type\tChatGPT-generated feedback\tfeedback from human educators": {
+  "label": "AI-generated feedback vs human feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tidea-unit support for evaluating recalled definitions\tactual definitions supplied alone": {
+  "label": "idea-unit-supported feedback vs definition-only feedback",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tclassrooms using CBM\tclassrooms not using CBM": {
+  "label": "formative assessment vs no formative assessment",
+  "treatment_is_a": true
+ },
+ "interleaving\tblocking exemplars during study\tinterleaving exemplars during study": {
+  "label": "interleaving vs blocking",
+  "treatment_is_a": false
+ },
+ "interleaving\tblocking exemplars within bird families\tinterleaving exemplars across bird families": {
+  "label": "interleaving vs blocking",
+  "treatment_is_a": false
+ },
+ "interleaving\tblocking study\tinterleaving study": {
+  "label": "interleaving vs blocking",
+  "treatment_is_a": false
+ },
+ "interleaving\tblocking study within bird families\tinterleaving study across bird families": {
+  "label": "interleaving vs blocking",
+  "treatment_is_a": false
+ },
+ "media-design\ticonic representations\tsymbolic representations": {
+  "label": "iconic representations vs symbolic representations",
+  "treatment_is_a": true
+ },
+ "media-design\tintegrated material for holists\tsplit-source material for holists": {
+  "label": "integrated material vs split-source material",
+  "treatment_is_a": true
+ },
+ "media-design\tmatrix representation format\tgraph or text representation format": {
+  "label": "matrix representation format vs graph or text representation format",
+  "treatment_is_a": true
+ },
+ "media-design\tsplit-source material\tintegrated material": {
+  "label": "integrated material vs split-source material",
+  "treatment_is_a": false
  }
 }

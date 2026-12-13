@@ -55,3 +55,5 @@ Baseline cross-sectional correlations from a latent variable cross-lagged panel 
 - [On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline](preschool-mc-pa-improve-over-one-year.md) — related
 - [Preschoolers receiving the All 4 Kids© intervention improved more in the 12-skill composite than children receiving usual physical activity programming](all4kids-12skills-intervention-beats-comparison.md) — related
 - [Higher BMI is negatively correlated with motor coordination, stability, and the skill composite, but not with object control skill competency](bmi-negative-correlate-motor-competence.md) — related
+- [Longitudinal evidence links childhood object control skill to adolescent physical activity, but locomotor skill does not](childhood-object-control-predicts-adolescent-pa.md) — related
+- [Motor competence is positively associated with physical activity across childhood, with low to moderate associations](mc-positive-association-physical-activity-childhood.md) — a broader claim this one bears on

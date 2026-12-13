@@ -54,3 +54,4 @@ Hierarchical linear modeling results for the symbolic number line task in the sa
 - [Both numerical training conditions improve magnitude processing more than a story-understanding control condition](numerical-magnitude-training-beats-control.md) — related
 - [Number line training did not produce significantly greater gains than the control condition on any outcome measure](number-line-training-no-gains-over-control.md) — related
 - [Gains of the counting group did not differ significantly from gains of the number line group](counting-versus-number-line-group-gains-not-significant.md) — related
+- [Intervention children grew more than controls in frequency of adaptive counting-strategy use on story problems and number combinations](counting-strategy-use-group-by-time-interaction.md) — related

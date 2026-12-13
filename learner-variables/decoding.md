@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 214 claims (138 show a difference, 39 mixed, 37 no difference) · 144 studies (65 causal, 32 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 55 of 144 report an effect size · 205 claims rest on one study
+> **Evidence** · 215 claims (138 show a difference, 39 mixed, 38 no difference) · 145 studies (66 causal, 32 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 55 of 145 report an effect size · 206 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -268,6 +268,7 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [Simple addition fact retrieval predicted early word reading scores, the only mathematical cognition predictor of reading](../claims/addition-retrieval-predicts-word-reading.md) [+M] — measured as an outcome of the instruction studied
 - [The relation of decoding to fluency is stronger, and decoding to comprehension weaker, in struggling than in typical middle school readers](../claims/decoding-correlations-differ-by-reader-group.md) [~M] — learners who differ on it differ in outcomes
 - [Treatment-versus-control effect sizes at posttest were .77 for phonemic decoding, .53 for word identification, and .40 for passage comprehension, declining by follow-up](../claims/effect-sizes-treatment-control.md) [+M] — measured as an outcome of the instruction studied
+- [Fluency outcomes showed no significant treatment effects, and apparent effect sizes for sight word efficiency and passage fluency were confounded by pretest group differences](../claims/fluency-outcomes-no-treatment-effects.md) [-W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

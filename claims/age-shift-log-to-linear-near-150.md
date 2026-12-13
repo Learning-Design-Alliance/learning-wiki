@@ -50,3 +50,4 @@ Analysis of absolute error change per number between age groups in Experiment 1,
 - [A single feedback trial on the number 150 shifted most children from logarithmic to linear estimation abruptly](single-trial-feedback-abrupt-shift.md) — related
 - [Improvement in estimation accuracy was predicted by the log-linear discrepancy of each number, not by its distance from the feedback items](breadth-change-log-discrepancy-not-distance.md) — reports the opposite
 - [Without feedback, children relying on a logarithmic representation continued to generate logarithmic estimates](no-feedback-logarithmic-stability.md) — related
+- [MLD and LA children rely more on a logarithmic representation for number line estimation than TA children, but are as accurate as TA children on linear-based trials](mld-la-logarithmic-number-line-representation.md) — related

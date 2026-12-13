@@ -40,6 +40,7 @@ For state policymakers, the brief recommends accountability frameworks that go b
 
 - [Disaggregate engagement and performance data by subgroup and regularly evaluate and adjust support plans](disaggregated-data-monitoring-el-supports.md)
 - [Track voluntary engagement measures alongside learning gains and study environments where bypass is possible](track-voluntary-engagement-measures.md)
+- [Expand accountability policies to include multiple indicators of student success that incorporate student interest](accountability-policies-include-student-interest.md)
 
 ## Examples
 -

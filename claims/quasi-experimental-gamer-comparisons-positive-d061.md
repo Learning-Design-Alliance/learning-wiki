@@ -52,3 +52,4 @@ Random-effects meta-analysis of quasi-experimental studies comparing habitual ga
 - [Gender moderates quasi-experimental effects, with male-only samples showing larger effects than female-only and mixed samples](gender-moderates-video-game-effects.md) — related
 - [Habitual action video game players show a positive average cognitive advantage of about half a standard deviation (g = 0.55) in cross-sectional studies](avgp-cross-sectional-g-055.md) — related
 - [True experiments with assigned video-game training show a small-to-medium positive effect on information-processing skills (d = 0.48)](true-experiments-training-positive-d048.md) — related
+- [Habitual video-game players show changes in different aspects of visual attention compared with non-video-game players](habitual-players-differ-in-visual-attention-aspects.md) — a narrower finding that bears on this claim

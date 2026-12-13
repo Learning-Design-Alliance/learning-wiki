@@ -70,3 +70,4 @@ Study 2 classroom experiment with 91 students during the Circles unit; the artic
 - [Students using the integrated tutor were better able to explain how to make unsolvable problems solvable, with a marginally significant interaction](integrated-tutor-unsolvable-explanation-advantage.md) — related
 - [Students using either tutor version improved significantly from pretest to posttest in both classroom studies](prepost-gains-both-tutor-versions.md) — related
 - [Diagram interaction tends to improve solvability-decision transfer at posttest and delayed posttest, but not significantly](diagram-interaction-solvability-decisions-marginal.md) — related
+- [Game mechanic selection affects motivation: the numeric condition reported greater situational interest than the rule condition](numeric-mechanic-greater-situational-interest.md) — related

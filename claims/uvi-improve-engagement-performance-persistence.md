@@ -66,3 +66,8 @@ Narrative review attributing this finding to Harackiewicz et al. (2016) and subs
 - Fiction excerpts increased engagement and interest particularly among students who typically underachieved in science — related
 - [Positive math attitudes enhance performance through increased effort investment](attitudes-enhance-performance-through-effort.md) — related
 - [Generalization of effort's value across physical and cognitive domains is inconsistent](effort-value-generalization-across-domains-inconsistent.md) — related
+- [Directly communicated utility value benefits students with well-developed interests, while self-generated utility value is more effective for students initially low in interest](direct-versus-self-generated-utility-value-moderation.md) — a narrower finding that bears on this claim
+- [Communicating utility value to parents increased teens' math and science course-taking in high school](parent-utility-value-intervention-course-taking.md) — a narrower finding that bears on this claim
+- [Personalized math problems increase effort and performance, with the largest benefits for struggling students and those low in individual interest](personalized-math-problems-improve-performance.md) — related
+- [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](utility-value-intervention-intro-biology-first-gen-urm.md) — a narrower finding that bears on this claim
+- [Utility-value writing interventions enhance science interest and grades for students with low success expectancies](utility-value-writing-intervention-science-interest.md) — a narrower finding that bears on this claim

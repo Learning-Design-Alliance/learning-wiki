@@ -78,3 +78,4 @@ ANOVA on posttest-only measures (second diagnosis, intrinsic, germane, and extra
 - On camera doctor defect-diagnosis questions the conditions did not differ overall, but DAA students generated better malfunction explanations — related
 - [Experienced learners reported lower confidence in recognizing complications after video-based teaching, which the authors attribute to videos showing only ideal scenarios](video-lower-complication-confidence-experienced.md) — related
 - [Grade-one teachers' knowledge of students' problem-solving correlated meaningfully with student performance](teacher-pck-correlated-with-student-performance-arithmetic.md) — related
+- [A whole-task hypothesis-driven physical examination with somewhat higher intrinsic cognitive load yielded better backward and forward diagnostic reasoning than a part-task OSCE](hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning.md) — related

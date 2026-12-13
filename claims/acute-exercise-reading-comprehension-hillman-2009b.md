@@ -51,3 +51,4 @@ An acute-exercise study by Hillman et al. (2009b), reported in this review, in w
 - [Mathematics outcomes benefit from PA with academic instruction of 6–10-week duration at moderate or moderate-to-vigorous intensity, and language outcomes from enriched PA programmes](pa-academic-instruction-benefits-maths-enriched-benefits-language.md) — related
 - [Swimming training improves academic performance in reading comprehension, math, and pass marks in children with ADHD](swimming-improves-academic-performance-adhd.md) — related
 - [Chronic and acute participation in physical activity is beneficially related to brain health and cognition](physical-activity-beneficial-brain-health-cognition-children.md) — a broader claim this one bears on
+- [Acute exercise improves reading achievement on the WRAT3 but not spelling or arithmetic](acute-exercise-improves-wrat3-reading-only.md) — related

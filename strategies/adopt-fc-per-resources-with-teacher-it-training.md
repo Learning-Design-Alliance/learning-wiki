@@ -61,6 +61,7 @@ The article recommends that medical colleges "could consider promoting this mode
 - [Adopt flipped classroom instruction, with particular attention to at-risk students, supported by institutional infrastructure and teacher video-design training](adopt-flipped-classroom-at-risk-infrastructure-strategy.md)
 - [Adopt the flipped classroom when sufficient teaching resources are available, and design distance courses progressively with clearly instructed in-class group activities](adopt-flipped-classroom-with-sufficient-resources.md)
 - [Integrate BOPPPS, flipped classroom, and case-based learning into a single pedagogical model for residency training](integrate-boppps-fc-cbl-single-model-residency.md)
+- [Before adopting the flipped classroom, evaluate subject suitability, pre-class workload, and the student evaluation system](flipped-classroom-adoption-considerations-ophthalmology.md)
 
 ## Examples
 -

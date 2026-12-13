@@ -48,3 +48,4 @@ One-way ANOVA with Tukey's post hoc test comparing the three clicker-use modes o
 - [Using clickers alone does not significantly change the percentage of class time spent on instructor lecturing or student listening.](clickers-alone-no-lecture-time-change.md) — related
 - [Campus-wide clicker use falls into three predominant modes: Peer Discussion, Individual Thinking, and Alternative Collaboration.](three-modes-of-clicker-use.md) — related
 - [Clicker questions in Peer Discussion class sessions tend to be more challenging for students than those in the other two modes.](peer-discussion-sessions-more-challenging-questions.md) — related
+- [Lecturing dominates undergraduate STEM classes, occupying on average 74.9% of two-minute intervals, with students primarily listening](lecture-dominates-undergraduate-stem-classes.md) — related

@@ -53,3 +53,6 @@ Main-effects multilevel model comparing the two practice variants within the RCT
 - [Intervention transfers to an integrative number knowledge task with ES = 0.27](intervention-transfer-number-knowledge-es-027.md) — related
 - [Pre-intervention math skill does not moderate first-grade arithmetic intervention effects on any outcome for either contrast](pre-intervention-math-skill-no-moderation-first-grade-intervention.md) — related
 - [Speeded practice produced larger immediate effects than non-speeded practice on proximal arithmetic outcomes](speeded-practice-larger-immediate-effects-than-nonspeeded.md) — related
+- [Number knowledge tutoring with either form of practice produces stronger mathematics learning than no tutoring for at-risk first graders on all four outcomes](number-knowledge-tutoring-beats-control-first-grade.md) — related
+- [Speeded practice generated far more opportunities to respond than nonspeeded practice](speeded-practice-more-opportunities-to-respond.md) — related
+- [Speeded practice outperforms nonspeeded practice on arithmetic and 2-digit calculations, with comparable effects on number knowledge and word problems](speeded-vs-nonspeeded-practice-outcome-dependent.md) — related

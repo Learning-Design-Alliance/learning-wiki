@@ -319,3 +319,4 @@ The trial itself (Bastani et al. 2025, PNAS) tested students in the closing, clo
 - [RL-timed GenAI access improves metacognitive accuracy of self-assessment compared with unrestricted access](rl-timed-access-metacognitive-accuracy-vs-always.md) — related
 - [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [Adaptive LLM-guided problem sequencing improves unassisted final exam performance by 0.156 SD relative to a fixed easy-to-hard sequence](adaptive-problem-sequencing-exam-gain-0-15sd.md) — related
+- [GenAI assistance can create a performance paradox: it helps students perform better while supported, but removing the support significantly lowers their performance](genai-performance-paradox-removing-support-lowers-performance.md) — possibly the same claim (merge candidate)

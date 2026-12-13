@@ -84,3 +84,4 @@ The review reports, citing Smith, Ghazizadeh and Shadmehr (2006), evidence from 
 - [Proximal measures of local performance and judgments of learning are sometimes negatively correlated with desired long-term learning outcomes](proximal-measures-negative-long-term-correlation.md) — a broader claim this one bears on
 - [Accuracy gains from repeated reading generalize and maintain less well than rate and comprehension gains, and increasing rate may trade off against accuracy](rr-accuracy-generalization-tradeoff.md) — a narrower finding that bears on this claim
 - [High variability in training exemplars and context slows initial learning but yields more accurate retention and greater transfer to new stimuli](training-variability-slows-acquisition-improves-retention.md) — related
+- [Fluency (processing speed) is a pervasive but often non-predictive cue that misleads monitoring](fluency-non-predictive-cue.md) — related

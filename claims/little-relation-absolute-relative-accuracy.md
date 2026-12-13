@@ -51,3 +51,4 @@ Narrative review attributing to Maki et al. (2005) the finding that "there is li
 - [Pre-structured diagrams improved metacomprehension accuracy while self-assessment cues showed no differences](diagramming-metacomprehension-accuracy-cues-null.md) — related
 - [Diagramming scaffold improves relative metacomprehension accuracy for causal relations in expository texts](diagramming-improves-relative-metacomprehension-accuracy.md) — related
 - [Delayed diagram completion improves students' relative monitoring accuracy of text comprehension compared with no diagramming](delayed-diagram-completion-improves-relative-monitoring-accuracy.md) — related
+- [Domain knowledge is unrelated to relative (within-domain) metacomprehension accuracy, contradicting claims that experts judge relative comprehension worse](domain-knowledge-unrelated-relative-metacomprehension-accuracy.md) — related

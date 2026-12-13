@@ -69,3 +69,4 @@ In the reciprocal relations model with 1,242 primary students, test performance 
 - [Teacher-rated effort has a reciprocal relationship with children's math grades across the primary years](teacher-rated-effort-reciprocal-math-grades.md) — related
 - [Students' emotional sides were neglected when mathematics teachers relied on cognitive mathematics tasks, and students reported boredom](cognitive-task-focus-neglects-student-emotion.md) — related
 - [Math achievement reciprocally predicts subsequent emotions: grades positively predict positive emotions and negatively predict negative emotions](achievement-predicts-subsequent-emotions.md) — related
+- [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — reports the opposite

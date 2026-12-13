@@ -48,3 +48,4 @@ Repeated-measures ANOVA on reaction times in the 36-participant detection task c
 - [Predictability enhances P3 amplitude, CNV amplitude, and shortens target-P3 latency equally at all ages, indexing mature prediction encoding, preparation, and implementation](prediction-erp-markers-no-age-differences.md) — related
 - [Misconception-task accuracy increases with age between 12 and 15 years, with no age effect on reaction time](misconception-accuracy-increases-with-age.md) — related
 - [Age did not significantly predict language learning aptitude in this adult sample](age-did-not-predict-language-aptitude-vr-study.md) — related
+- [Reaction time on the Sternberg task shows no group effects: it shortens with time and lengthens with set size for both groups](sternberg-rt-no-group-effect.md) — related

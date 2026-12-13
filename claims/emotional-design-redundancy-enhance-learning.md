@@ -71,3 +71,4 @@ The review reports, citing Mayer and Johnson (2008), that "this very subtle form
 - [Embodied action can harm learning when it adds motor demands, redundant cues, or irrelevant activity without improving understanding](action-hurts-when-adding-motor-demands.md) — reports the opposite
 - [Digital reading introduces disorientation and cognitive overload that can hinder comprehension relative to paper reading](digital-reading-disorientation-cognitive-overload.md) — related
 - [Linking too many embodied interventions at once risks extraneous cognitive load](excessive-embodiment-extraneous-cognitive-load.md) — related
+- [Decorated classroom environments consume children's working memory resources and lower test scores](decorated-classroom-consumes-wm-lowers-scores.md) — reports the opposite

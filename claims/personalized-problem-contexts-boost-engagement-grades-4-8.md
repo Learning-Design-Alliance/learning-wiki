@@ -95,3 +95,4 @@ The guide's practice recommendation asserts, without cited studies or effect siz
 - [Real experiments are perceived as more engaging for learners than simulations, with 56% of surveyed Moroccan science teachers naming them the most motivating method](real-experiments-more-engaging-than-simulations-morocco.md) — related
 - [Inquiry-based instruction designed around individual student interests is the most effective approach to science learning](inquiry-based-instruction-most-effective.md) — related
 - [Personalizing the fantasy context with individually relevant details increased children's liking of the activity](cordova-lepper-1996-personalization-liking.md) — related
+- [Personalized math problems increase effort and performance, with the largest benefits for struggling students and those low in individual interest](personalized-math-problems-improve-performance.md) — related

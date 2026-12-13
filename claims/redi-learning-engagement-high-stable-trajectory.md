@@ -53,3 +53,4 @@ Results of the latent class growth analyses (325 children, teacher ratings acros
 - [Head Start REDI increased the likelihood of following the most optimal low-variable peer rejection trajectory through third grade (OR = 1.66)](redi-peer-rejection-low-variable-trajectory.md) — related
 - [Head Start REDI increased the likelihood of following the most optimal social competence trajectory through third grade (OR = 1.80)](redi-social-competence-high-increasing-trajectory.md) — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
+- [REDI effects on attention problems, teacher-rated social competence, and aggression were strongest for children entering schools with many low-achieving students](redi-effects-moderated-by-school-achievement.md) — related

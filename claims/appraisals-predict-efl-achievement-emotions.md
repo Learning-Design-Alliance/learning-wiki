@@ -59,3 +59,4 @@ Structural paths in the LSEM of 1103 Chinese college EFL learners. The article r
 - [Control appraisals strongly predict student teachers' emotions, whereas value appraisals show no significant relation](control-appraisals-predict-emotions.md) — reports the opposite
 - [Higher student writing assessment literacy is negatively associated with writing anxiety among Chinese EFL undergraduates](swal-negatively-predicts-writing-anxiety.md) — related
 - [A 13-week PERMA-based positive education intervention significantly reduced learning-related academic boredom among Chinese college students relative to a control group](perma-pe-intervention-reduces-learning-related-boredom.md) — related
+- [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](control-value-appraisals-shape-achievement-emotions.md) — a broader claim this one bears on

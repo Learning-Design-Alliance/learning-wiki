@@ -64,3 +64,4 @@ rmANOVAs on CNV amplitude at Cz and on target-P3 latency at CPz in the same samp
 - [CNV and P3 scalp topographies show a frontal shift with increasing age during adolescence](frontal-shift-cnv-p3-topographies-adolescence.md) — related
 - [The magnitude of ERP prediction markers correlates with the behavioral reaction-time benefit of predictability](erp-prediction-markers-correlate-rt-benefit.md) — related
 - [Reaction-time benefit from predictive context is similar across ages 12–24, suggesting mature prediction abilities by age 12](prediction-rt-benefit-mature-by-age-12.md) — related
+- [The intervention group exhibits larger initial CNV amplitude at post-test, with the group difference in pre–post change significant at the frontal site Fz](intervention-larger-frontal-icnv-posttest.md) — related

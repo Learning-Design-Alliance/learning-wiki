@@ -73,3 +73,4 @@ Same odds-ratio analysis of second-year subject enrollment (Table II), across th
 - [Low-achieving female AP1 students are less likely than male counterparts to progress to AP2, with no significant gender differences for middle and top achievers](low-achieving-female-ap1-attrition.md) — related
 - [Male students were consistently more likely to switch into Computer Science from other fields, regardless of prior field](male-computer-science-switching.md) — related
 - [Very few top-achieving high school students enrol in the main physics pathway, and top-achieving females strongly prefer the life-science physics course (PLS) over AP1](top-achievers-avoid-physics-ap1.md) — related
+- [Math ability self-concept predicts advanced math enrollment and STEM career entry, but is necessary rather than sufficient for such choices](ability-self-concept-necessary-not-sufficient-stem-choice.md) — related

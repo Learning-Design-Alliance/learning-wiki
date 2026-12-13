@@ -137,3 +137,4 @@ Open questions for future evidence entries include the durability of effects aft
 - [AWE systems embedded in comprehensive instructional programs with teacher support show stronger writing outcomes](awe-embedded-instructional-programs.md) — a narrower finding that bears on this claim
 - [Students welcomed the professional writers’ specialist expertise, encouragement and help with idea generation in co-taught lessons](professional-writers-expertise-welcomed-students.md) — related
 - [The Self-Regulated Strategy Development model for teaching writing strategies yielded ES 0.84, exceeding the ES of 0.51 for other approaches to teaching writing strategies](srsd-writing-es-084-vs-other-strategies-051.md) — possibly the same claim (merge candidate)
+- [Meta-analyses identify effective writing and mathematics instructional practices with moderate effect sizes](writing-mathematics-effective-practices-effect-sizes.md) — a broader claim this one bears on

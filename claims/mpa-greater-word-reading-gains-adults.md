@@ -56,3 +56,4 @@ Randomized control trial with 34 adult GED students (17 per group) matched on la
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [The intervention produced no statistically significant effects on standardized decoding, sight-word reading, or spelling measures (ES = 0.06–0.10)](no-significant-effects-standardized-decoding-spelling.md) — related
+- [In Burt and Lewis's 1946 randomized experiments comparing reading methods, the visual/whole-word approach produced larger gains than phonics](burt-lewis-1946-visual-approach-larger-gains-than-phonics.md) — related

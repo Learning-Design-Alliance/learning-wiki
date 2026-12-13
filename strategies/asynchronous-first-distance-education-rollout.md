@@ -50,6 +50,7 @@ The article recommends that the NPHS start web-based distance education in an as
 - [For online lectures, decide between synchronous streaming and asynchronous delivery, and always post recordings for equity](online-lecture-synchronous-asynchronous-recordings-equity.md)
 - [Virtual Flipped Classroom](virtual_flipped_classroom.md)
 - [Add synchronous in-person-like interactions to web-based continuing education](add-synchronous-interaction-web-based-continuing-education.md)
+- [Prerecord lectures, keep a backup plan, and make online courses interactive to solve technical and engagement problems](prerecord-backup-plan-interactive-online-courses.md)
 
 ## Examples
 -

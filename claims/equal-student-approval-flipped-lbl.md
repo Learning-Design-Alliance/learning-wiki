@@ -53,3 +53,4 @@ Self-administered 14-item five-point Likert questionnaire of the 90 flipped-clas
 - [Students in the active-learning flipped course reported strongly positive attitudes, and course retention was higher than in the control group](active-learning-positive-attitudes-and-retention-ap.md) — related
 - [Examination scores did not differ significantly between 2013 NextGenU/flipped classroom students and 2011 lecture-based students](flipped-exam-scores-no-significant-difference.md) — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — related
+- [Flipped-classroom students showed no greater satisfaction, preference, or interest in ocular trauma than lecture-based students](flipped-classroom-no-satisfaction-preference-interest-gain.md) — possibly the same claim (merge candidate)

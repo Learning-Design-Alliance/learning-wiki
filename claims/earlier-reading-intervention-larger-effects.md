@@ -50,3 +50,4 @@ The review attributes to the Wanzek and Vaughn (2007) synthesis the finding of "
 - [Effects on reading comprehension are larger for primary schoolers than secondary schoolers and larger for typical readers than struggling readers, with no such differences for affirming motivations](comprehension-effects-sample-moderators.md) — related
 - [Interventions delivered by researchers have larger effects on reading comprehension than interventions delivered by others, mostly teachers](researcher-delivered-larger-comprehension-effects.md) — related
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — related
+- [Extensive early reading interventions show moderate to large effects, larger in kindergarten–grade 1, with comprehensive programs and one-on-one or small-group delivery](extensive-early-reading-intervention-moderators.md) — possibly the same claim (merge candidate)

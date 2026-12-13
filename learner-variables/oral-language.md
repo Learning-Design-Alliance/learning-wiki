@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 249 claims (159 show a difference, 47 mixed, 43 no difference) · 173 studies (85 causal, 32 associational, 27 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 54 of 173 report an effect size · 244 claims rest on one study
+> **Evidence** · 251 claims (161 show a difference, 47 mixed, 43 no difference) · 174 studies (85 causal, 32 associational, 28 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 54 of 174 report an effect size · 246 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -329,6 +329,8 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [No overall between-group differences in expressive language or nonverbal cognition, despite moderate effect sizes favoring the IS group](../claims/no-group-difference-expressive-language-nonverbal-cognition.md) [~M] — measured as an outcome of the instruction studied
 - [Short-term gains in maternal synchronization did not significantly predict long-term expressive language gains, and no moderation of this link was found](../claims/no-mediation-synchronization-to-language-gains.md) [-M] — measured as an outcome of the instruction studied
 - [The 30-week programme starting in nursery did not produce significantly larger oral language gains than the 20-week programme starting in Reception](../claims/no-difference-30-vs-20-week-neli.md) [-M] — measured as an outcome of the instruction studied
+- [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](../claims/heritage-language-skills-transfer-english-literacy.md) [+M] — learners who differ on it differ in outcomes
+- [Oral language skill at kindergarten entry explained most of the effect of SES on elementary school performance](../claims/oral-language-mediation-ses-achievement.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

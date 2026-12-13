@@ -74,3 +74,4 @@ The same short-form evaluation reports test-retest reliability of 0.75 and item 
 - [The PRO-SDLS showed a high degree of reliability in this study's test-retest sample, with a Pearson coefficient of 0.91.](pro-sdls-reliability-confirmed-study-sample.md) — related
 - [Test-retest reliability of the EBMQ was mixed, with most items showing good or fair correlations but some low](ebmq-test-retest-reliability-mixed.md) — related
 - [AEQ scales show good-to-excellent reliability in a university sample](aeq-scales-reliable-alpha-above-75.md) — related
+- [Three-item short forms of academic anxiety and academic self-concept scales show satisfactory reliability (omega .75-.89)](three-item-short-forms-satisfactory-reliability-motivational-affective.md) — related

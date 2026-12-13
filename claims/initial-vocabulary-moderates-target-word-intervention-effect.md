@@ -57,3 +57,4 @@ Multilevel moderation analysis of the efficacy and replication studies using the
 - Students with underdeveloped initial vocabulary knowledge show greater response to the intervention — reports the opposite
 - [Extra services moderate the intervention effect on comprehension strategy use, with a negligible effect for children receiving fewer extra services](extra-services-moderate-comprehension-intervention-effect.md) — related
 - [Mean effect sizes are positive for every reported outcome variable, favoring the treatment group](ilst-positive-effects-all-outcome-variables.md) — related
+- [Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics](tier2-standardized-approaches-favored.md) — related

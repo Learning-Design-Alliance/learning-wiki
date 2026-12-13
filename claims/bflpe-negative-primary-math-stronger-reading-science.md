@@ -77,3 +77,4 @@ Same integrated model: the science BFLPE was smaller and non-significant in 6 of
 - [The BFLPE is stronger in countries whose educational systems are more stratified by achievement, especially for mathematics](bflpe-stronger-ability-stratified-systems-primary.md) — related
 - [DCT and BFLPE path patterns generalize across 15 OECD countries, with high profile similarity and invariant cross-paths](dct-bflpe-cross-cultural-generalizability-primary.md) — related
 - [The negative school-mean-achievement effect on self-concept is stronger for mathematics than for science in Taiwan](bflpe-stronger-mathematics-than-science-taiwan.md) — related
+- [Negative effects of school-average achievement on math self-concept (BFLPE)](bflpe-school-average-achievement-negative-msc.md) — related

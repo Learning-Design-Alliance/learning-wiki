@@ -83,3 +83,4 @@ Publication bias assessment using funnel plots, Kendall's Tau, Egger's regressio
 - [Pooled tutoring effect sizes remain broadly consistent for sample sizes up to around 400 and plateau thereafter](effect-sizes-plateau-above-400-sample.md) — related
 - [Publication bias inflates flipped learning effects: smaller studies report larger effects](flipped-learning-publication-bias-overestimation.md) — possibly the same claim (merge candidate)
 - [Publication bias was detected in the Turkish flipped learning studies and correcting for it reduced the effect size from 1.068 to 0.713](publication-bias-turkish-flipped-learning-studies.md) — related
+- [Flipped classroom outcomes improve progressively by publication year, with meta-regression showing a significant year–effect-size correlation](fc-outcomes-improve-by-publication-year.md) — related

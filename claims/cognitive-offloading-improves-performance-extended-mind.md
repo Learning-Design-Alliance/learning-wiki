@@ -73,3 +73,4 @@ The article reports meta-level findings on metacognitive control of offloading: 
 - [Gesturing facilitates thinking by offloading cognition and providing kinesthetic information that can change predictions](gesturing-facilitates-idea-construction.md) — a narrower finding that bears on this claim
 - [Cognitive offloading via gesture can exceed manipulatives but carries long-term skill costs](cognitive-offloading-gesture-vs-manipulatives.md) — a narrower finding that bears on this claim
 - [Gesture supports STEM learning by externalizing thought and restructuring reasoning, with strongest evidence in mathematics](gesture-representation-mechanism-math-strongest.md) — a narrower finding that bears on this claim
+- [Gesturing supports working memory processing by off-loading information to the motor modality](gesturing-offloads-working-memory.md) — a narrower finding that bears on this claim

@@ -50,3 +50,5 @@ Exploratory post hoc tests following a non-significant three-way interaction: fo
 - [JOL reactivity depended on pair relatedness: negative reactivity for unrelated word pairs but no reactivity for related word pairs](jol-reactivity-relatedness-interaction.md) — a broader claim this one bears on
 - [JOL reactivity differed by age: making JOLs impaired older adults' recall but did not affect younger adults' recall](jol-reactivity-age-interaction.md) — related
 - [Making judgments of learning produced overall negative reactivity: participants making JOLs recalled fewer word pairs than participants not making JOLs](jol-negative-reactivity-overall.md) — a broader claim this one bears on
+- [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) — related
+- [JOLs benefit related pairs more than unrelated pairs, though this pair-type moderation did not reach the alpha threshold](pair-type-moderates-jol-reactivity.md) — related

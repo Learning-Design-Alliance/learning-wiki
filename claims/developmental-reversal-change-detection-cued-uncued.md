@@ -76,3 +76,4 @@ The same mixed ANOVA on A-prime change detection accuracies (2 Age x 2 Shape Typ
 - [Participants attended the implicit task well, with high hit rates and low false alarm rates across all blocks.](color-detection-task-high-compliance.md) — related
 - [Adults aged 42–55 performed statistically indistinguishably from 8–9-year-olds, and adults aged 56 and over performed statistically poorer](older-adults-poorer-vwm-than-young-children.md) — related
 - [Response format dissociation: accuracy is worse on typing levels but hit rate is worse on clicking levels](typing-clicking-dissociation.md) — related
+- [Participants' self-reported approach to the task supports that most were searching for similarities within bird families](self-reports-searching-for-similarities.md) — related
