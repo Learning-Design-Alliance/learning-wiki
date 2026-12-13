@@ -62,3 +62,4 @@ The editorial reports, citing Hofer et al., a secondary analysis of PISA 2018 da
 - [Reading self-confidence is the student variable most strongly linked to academic resilience, significant and positive in every country analyzed](reading-self-confidence-predicts-academic-resilience-all-countries.md) — related
 - [A strong sense of belonging to the school raises the likelihood of academic resilience, by up to 40 percentage points](school-belonging-raises-resilience-up-to-40-points.md) — related
 - [School belonging mediated the relations of parental involvement and individual factors with academic achievement](school-belonging-mediation-achievement.md) — related
+- [Self-confidence had a significant effect on mathematics achievement in all countries, with the effect large in 11 countries, moderate in 36 and low in 29](self-confidence-significant-effect-all-countries-large-moderate-low-distribution.md) — related

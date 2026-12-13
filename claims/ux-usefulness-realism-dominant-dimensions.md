@@ -57,3 +57,4 @@ Review synthesis of UX survey findings across 13 studies assessing UX: usefulnes
 - [User experience favored attractiveness, stimulation, and novelty, but IPQ involvement was unsatisfactory and realism only satisfactory](ncpr-vr-ueq-ipq-profile.md) — related
 - [Skills decay occurred across most participant categories but was not significant for providers with less than one year of work experience, and more-experienced providers decayed more](experience-pattern-skills-decay-one-year.md) — related
 - [Students' top perceived advantage of AR was clearer, more intuitive and vivid presentation (56.14%)](ar-obgy-top-advantage-vividness.md) — related
+- [Individual response scoring is the dominant scoring approach for DT response quality dimensions](irs-dominant-dt-scoring.md) — related

@@ -51,3 +51,4 @@ Meta-analysis combining multivariate meta-analysis and robust variance estimatio
 - Prior meta-analyses of ADHD psychosocial treatment overlapped minimally in the studies they included (2% to 46%), undermining confidence in any single review — related
 - Study year of publication was not significantly related to effect size magnitude in the ADHD psychosocial treatment meta-analysis — related
 - [Associations between psychosocial factors and academic performance are heterogeneous, with 13 of 45 studies reporting null or weak findings](heterogeneous-associations-null-findings-medical-students.md) — related
+- [Behavioral interventions produce a small significant improvement in parenting self-concept (SMD 0.37) but no significant effect on parent mental health (SMD 0.09)](behavioral-interventions-parenting-self-concept-not-mental-health.md) — related

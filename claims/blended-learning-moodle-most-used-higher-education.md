@@ -49,3 +49,4 @@ Second-hand finding reported by this article's review of systematic reviews, att
 - [KNUST conducts almost 90% of classroom activity via virtual classroom without a learning management system](knust-90-percent-virtual-classroom-no-lms.md) — related
 - [A learning management system is implemented in two of the three reviewed Ghanaian universities](lms-two-of-three-ghanaian-universities.md) — related
 - [UPSA's blended learning program for postgraduate Business Administration achieves 70% online learning activity in five-week course models](upsa-70-percent-online-postgraduate.md) — related
+- [Moodle and McGraw-Hill Connect LearnSmart were the most prevalent adaptive learning platforms (n = 6 each, 9%), followed by Smart Sparrow and Realizeit (n = 3 each, 4%)](moodle-learnsmart-most-prevalent-adaptive-platforms.md) — related

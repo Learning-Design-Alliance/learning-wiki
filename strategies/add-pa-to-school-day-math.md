@@ -17,7 +17,7 @@ sources:
 # Add physical activity to the school day via PA breaks, extra PA sessions, more intense PE lessons, or PA integrated into academic lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 9 claims (1 for, 7 mixed, 1 against) · 4 studies (3 quant-synthesis, 1 review), `q2`–`q3` · 1 of 4 report an effect size · 8 claims rest on one study
+> **Evidence** · 9 claims (1 for, 7 mixed, 1 against) · 5 studies (3 quant-synthesis, 1 causal, 1 review), `q2`–`q3` · 1 of 5 report an effect size · 7 claims rest on one study
 
 ## Description
 The review concludes that several types of school-based PA can be recommended to be added to the school day, and that this "may enhance children's mathematics performance or has no negative effects on performance". Recommended forms include physically active mathematics lessons integrating PA into academic learning goals, short PA breaks during lessons, extra or more intense PE lessons, and bursts of activity before mathematics testing. The review found no clear evidence that any one type is more effective than the others.

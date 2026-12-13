@@ -64,3 +64,4 @@ The review reports Wolf et al. (2010) found observing a first year teacher, anot
 - [Descriptive patterns link infrequently reported experiences to initial self-efficacy: teaching others and no impact were reported by higher self-efficacy students, consulting a teacher by lower](infrequent-experiences-descriptive-self-efficacy-patterns.md) — related
 - [Agriculture teachers' self-efficacy is positively related to career persistence indicators such as career commitment and job satisfaction](self-efficacy-positive-career-persistence-agriculture-teachers.md) — related
 - [The MTIS treatment did not significantly change preservice agricultural teachers' personal teaching efficacy](mtis-no-effect-personal-teaching-efficacy.md) — related
+- [The most often targeted sources of self-efficacy were mastery, vicarious, and social persuasion experiences in combination](most-often-targeted-sources-self-efficacy-combination.md) — related

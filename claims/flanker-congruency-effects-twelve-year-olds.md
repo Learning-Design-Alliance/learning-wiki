@@ -66,3 +66,4 @@ Behavioral results from the combined Flanker-Go/No-Go task in 37 children. The s
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — related
 - [Among girls, higher cardiorespiratory fitness is associated with better information processing and inhibitory control of attention on the Flanker task](crf-girls-inhibitory-control-flanker.md) — related
 - [Four-year-olds show no reliable performance differences across feedback conditions in the flanker task](feedback-no-effect-4-year-old-flanker-performance.md) — related
+- [P3 amplitude was not modulated by either fitness or a single bout of aerobic exercise in children](p3-not-modulated-fitness-single-bout-stroth-2009.md) — related

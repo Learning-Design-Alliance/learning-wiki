@@ -66,3 +66,4 @@ The authors' contention that "over-reliance on apps, for example, may have the u
 ## Related Claims
 - [Assessing the quality of medical app content is challenging, and apps and 'adds' may require regulation as medical devices](medical-app-quality-regulation-gap.md) — related
 - [Point-of-care apps on handheld devices are reported to support workplace learning and could improve clinicians' clinical decision-making](point-of-care-apps-support-clinical-decision-making.md) — related
+- [mLearning devices are valued for efficiency and personalization but raise concerns over vigilance and poor device functionality](mlearning-devices-valued-efficiency-personalization-concerns.md) — related

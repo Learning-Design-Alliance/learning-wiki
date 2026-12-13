@@ -90,3 +90,4 @@ The review attributes this to Liaw et al.'s 2020 integration of computer-based V
 - [Simulation problem-based learning significantly increased health profession undergraduates' team efficacy](spbl-increased-team-efficacy.md) — related
 - [Neither the virtual art-based nor the conventional program changed participants' handling of uncertainty](no-effect-on-uncertainty-competence.md) — related
 - [Interprofessional communication knowledge and performance did not differ between AI-powered and human-controlled VRS groups, and both groups improved from baseline](communication-knowledge-performance-no-group-difference.md) — related
+- [Students' attitudes toward interprofessional teamwork improved from pre- to post-intervention after an interprofessional problem-based learning module](ipe-problem-based-module-improved-student-attitudes-toward-teamwork.md) — related

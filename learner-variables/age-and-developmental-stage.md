@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 301 claims (198 show a difference, 64 mixed, 39 no difference) · 250 studies (101 associational, 54 causal, 36 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 33 of 250 report an effect size · 298 claims rest on one study
+> **Evidence** · 303 claims (199 show a difference, 64 mixed, 40 no difference) · 252 studies (101 associational, 54 causal, 38 quant-synthesis, 32 review, 13 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 34 of 252 report an effect size · 300 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -346,6 +346,8 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 - [Condition effects on Correct Rule adoption were significant among older children but not among younger children](../claims/condition-effects-moderated-by-age.md) [+M] — an instructional effect differs with it
 - [Younger students derive less benefit from learner control: median B falls from 0.98 in grade 1 to 0.89 in grade 2 and 0.49 in grade 3](../claims/older-students-benefit-more-from-learner-control.md) [+M] — an instructional effect differs with it
 - [Age moderated intervention effects: younger children (7–9 years) gained more cognitive flexibility while older children (10–12 years) gained more working memory](../claims/age-moderation-ef-pa-effects.md) [+W] — an instructional effect differs with it
+- [No significant difference in the self-confidence effect between school levels (fourth grade d = .57; eighth grade d = .61); equivalence was not tested](../claims/no-significant-school-level-difference-self-confidence-effect-timss.md) [-M] — an instructional effect differs with it
+- [Older students show significantly larger learning effects from CVS instruction in cross-sectional studies](../claims/age-moderator-cvs-learning-effects.md) [+W] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does being older at school entry, or older than one's classmates, give a lasting achievement advantage?* [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+M]

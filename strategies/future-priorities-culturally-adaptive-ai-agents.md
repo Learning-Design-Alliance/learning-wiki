@@ -53,6 +53,7 @@ In its conclusion the chapter recommends that future research and development sh
 - [Address core ethical challenges—data privacy, algorithmic fairness, and transparency—when deploying AI-driven personalized learning](ethical-safeguards-ai-personalized-learning.md)
 - [Ethical governance safeguards for robot-supported mental health education with children](ethical-safeguards-child-robot-mental-health-education.md)
 - [Four-part research agenda: longitudinal studies, hybrid frameworks, ethical frameworks, and underrepresented STEM domains](four-recommendations-ai-metacognition-research-agenda.md)
+- [Develop ethical guidelines addressing data privacy, algorithmic biases, and responsible AI use in education](develop-ethical-guidelines-for-responsible-ai-use-in-education.md)
 
 ## Examples
 -

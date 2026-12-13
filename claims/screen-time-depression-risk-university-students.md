@@ -71,3 +71,4 @@ One-stage restricted cubic spline dose–response analysis of six studies (19,07
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — related
 - [Longer daily screen time is associated with higher risk of physical pain among university students (OR = 1.60; U-shaped dose–response above 3 h)](screen-time-physical-pain-university-students.md) — related
 - [Screen time is associated with poorer sleep quality but not, after sensitivity analysis, with shorter sleep duration among university students](screen-time-sleep-quality-vs-duration.md) — related
+- [Weak evidence for a threshold of 2 hours daily screentime for depressive symptoms and quality of life, with no threshold identified for safe screen use](weak-evidence-two-hour-daily-screentime-threshold-depressive-symptoms-hrqol.md) — related

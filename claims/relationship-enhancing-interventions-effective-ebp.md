@@ -46,3 +46,4 @@ The review's synthesis of intervention studies concludes that "relationship-enha
 - [Students with EBPs perceive positive dyadic TSR dimensions more strongly than their teachers do, and may perceive their relationships as ambivalent](student-teacher-tsr-perception-discrepancies-ebp.md) — related
 - [Teacher support is among the strongest predictors of school belonging](teacher-support-strongest-predictor-school-belonging.md) — related
 - [Social support factors (parent, peer, teacher) are among the themes associated with adolescent school belonging](social-support-themes-school-belonging.md) — related
+- [Negative indicators of affective teacher-student relationships are positively correlated with students' externalizing behavior problems](negative-affective-tsrs-positive-correlation-ebps.md) — related

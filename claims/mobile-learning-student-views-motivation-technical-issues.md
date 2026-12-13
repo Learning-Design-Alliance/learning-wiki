@@ -67,3 +67,4 @@ Semi-structured interviews with five randomly chosen mobile learning group stude
 - [Mobile learning offers advantages over e-learning in portability, continuous access and interactivity, but faces fragmentation, small screens and high initial costs](mobile-learning-advantages-disadvantages.md) — related
 - [Interviews indicated the e-Writing program improved writing skills, allowed study anytime and anywhere, and reinforced autonomous learning](ewriting-interview-autonomy-satisfaction-themes.md) — related
 - [Students held positive perceptions of semi-flipped classes, viewing them as engaging and as linking theory with clinical practice](students-positive-perceptions-sfc-oral-medicine.md) — related
+- [Mobile devices hold symbolic value as recreational technology rather than learning tools in clinical settings](mobile-devices-symbolic-value-recreational-use.md) — related

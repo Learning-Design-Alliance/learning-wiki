@@ -52,3 +52,5 @@ Review narrative of two assisted-reading studies using audiobooks; Esteves and W
 - [The multi-component intervention produced statistically significant advantages over business-as-usual on one decoding measure (ES = 0.58) and one fluency measure (ES = 0.46), but not on reading comprehension](intervention-gains-decoding-fluency-not-comprehension.md) — related
 - [The CCT intervention showed no statistically significant effect on posttest oral reading fluency, including within the low-fluency region of significance](cct-no-posttest-orf-effect.md) — related
 - [Repeated reading interventions with multiple features improve oral reading fluency of elementary students with reading difficulties, with widely varying effect sizes](repeated-reading-improves-orf-reading-difficulties.md) — related
+- [8 studies showed repeated readings group significantly different than control; 21 comparisons did not](8-studies-repeated-readings-significant-21-did-not.md) — related
+- [Fluency outcomes consistently improved following interventions with listening passage previewing](fluency-outcomes-improved-listening-passage-previewing.md) — related

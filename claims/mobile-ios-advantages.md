@@ -71,3 +71,4 @@ Continuation of the same concluding argument: in a mobile IEE each student gains
 - [The authors of three case studies (roughly 28 students) argue that a place-based augmented reality game, Mad City Mystery, holds potential for engaging students in scientific argumentation](mad-city-mystery-ar-argumentation-cases.md) — related
 - [Experience of using augmented reality within cloud-based systems already exists, but its educational success has not yet been proven under natural conditions](ar-in-cloud-systems-unproven-effectiveness.md) — related
 - [Combining collaborative, game-based and mobile activities is argued to create synergies that make learning more effective than each activity type alone](jscm-synergy-argument.md) — related
+- [Mobile use enables learning processes contingent on interaction with institution, peers, and practice](mobile-use-enables-interaction-learning-processes.md) — related

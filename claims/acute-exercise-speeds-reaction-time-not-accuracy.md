@@ -59,3 +59,5 @@ Experimental study by Ellemberg and St. Louis Deschenes of typically developing 
 - [MindUP children respond faster but no less accurately than BAU children on demanding executive function tasks after the 4-month intervention](mindup-faster-ef-reaction-times.md) — related
 - [Tools of the Mind speeds children's reaction time on an executive function interference composite, with no overall accuracy effect but larger reaction-time and accuracy effects in high-poverty schools](tools-mind-faster-ef-reaction-time.md) — related
 - [Executive function is the most consistent cognitive domain affected by PA, though this may reflect assessment prioritization](executive-function-most-consistent-pa-domain.md) — related
+- [A single bout of aerobic exercise improved response accuracy and increased P3 amplitude relative to seated rest in preadolescent children](acute-exercise-p3-accuracy-flanker-hillman-2009b.md) — related
+- [P3 amplitude was not modulated by either fitness or a single bout of aerobic exercise in children](p3-not-modulated-fitness-single-bout-stroth-2009.md) — related

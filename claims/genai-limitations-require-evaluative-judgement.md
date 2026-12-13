@@ -88,3 +88,4 @@ Literature synthesis in the processing-feedback section. The paper cites Essien 
 - [No significant program-of-study differences emerged on the unethical-bias, transparency, or information-literacy items](no-program-differences-bias-transparency-items.md) — related
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [ChatGPT cannot produce the latest information because of a limited time frame](chatgpt-limited-time-frame-latest-information.md) — a narrower finding that bears on this claim

@@ -58,3 +58,4 @@ The review's purpose-and-results synthesis of the 12 studies reports that most o
 - [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — a narrower finding that bears on this claim
 - [Video-based fidelity checks indicated both teachers implemented TGfU and TGfU-SE with all fit means above 0.80](tgfu-se-model-fidelity-checks.md) — related
 - [TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation](tgfu-se-responsibility-mixed-components.md) — related
+- [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — a narrower finding that bears on this claim

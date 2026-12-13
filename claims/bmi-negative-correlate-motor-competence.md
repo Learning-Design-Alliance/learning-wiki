@@ -47,3 +47,4 @@ The review reports this weight-status finding narratively across the included st
 ## Related Claims
 - [Physical activity is a positive correlate of motor coordination and the skill composite, with indeterminate evidence for object control and locomotor skills](physical-activity-positive-correlate-motor-competence.md) — related
 - [Motor competence shows a significant but weak cross-sectional correlation with total physical activity (r = 0.24) and moderate-to-vigorous physical activity (r = 0.23) in preschool children](mc-pa-weak-cross-sectional-correlation-preschoolers.md) — related
+- [There is strong evidence in both directions for a negative association between motor competence and weight status in children and adolescents](strong-negative-association-motor-competence-weight-status.md) — related

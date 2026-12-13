@@ -49,6 +49,7 @@ Building on the fluency finding that low-fluency first graders gained more in hi
 - [Partner Reading](partner-reading.md)
 - [Paired Reading](paired-reading.md)
 - [Reading Fluency Practice](reading-fluency-practice.md)
+- [Repeated reading with a model of good reading](repeated-reading-with-model-good-reading.md)
 
 ## Examples
 -

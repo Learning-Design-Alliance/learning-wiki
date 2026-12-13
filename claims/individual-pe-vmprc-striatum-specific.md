@@ -47,3 +47,4 @@ Whole-brain model-based fMRI contrast of trial-wise prediction errors in 59 part
 ## Related Claims
 - [Observational prediction-error coding in dmPFC, dlPFC, inferior parietal cortex and insula is stronger in adults than children, and dmPFC PE activation predicts observational learning performance in both age groups](dmpfc-observational-pe-age-performance.md) — related
 - [Reward prediction errors are positively correlated with putamen, vmPFC, amygdala and posterior cingulate and anticorrelated with aIns, dmPFC and dlPFC](rpe-network-positive-and-anticorrelated-regions.md) — related
+- [Combination tasks recruited a bilateral and predominantly left network involving lateral PFC including its rostrolateral part.](combination-tasks-recruit-rostrolateral-pfc.md) — related

@@ -60,3 +60,4 @@ Second-hand evidence: the commentary attributes this meta-analytic finding to Yu
 - [Interpersonal relationships are framed as supports for motivation at school](interpersonal-relationships-support-school-motivation.md) — related
 - [Sense of belonging relates more strongly to reading achievement in countries with lower social mobility (b = −3.093)](belonging-stronger-in-lower-mobility-countries.md) — a narrower finding that bears on this claim
 - [The association between relative sense of belonging and achievement varies across schools](relative-belonging-effect-varies-across-schools.md) — related
+- [The self-confidence effect was significantly higher in horizontal-individualistic cultures (d=.64) than in vertical-collectivist cultures (d=,56)](self-confidence-effect-higher-horizontal-individualistic-than-vertical-collectivist-cultures.md) — related

@@ -48,3 +48,4 @@ Hierarchical multiple regression analyses with 36 university freshmen studying w
 - [Most self-explanation characteristics can be regarded as relatively stable person characteristics generalizable across examples](self-explanation-characteristics-stable.md) — related
 - [Students using a worked-example revised probability textbook improved more in probabilistic reasoning than students using the standard textbook](worked-example-textbook-improves-probability-learning.md) — related
 - [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
+- [Baseline learner characteristics accounted for 2.6% to 6% of the variance in gain across multiple studies](blc-variance-in-gain-accounted.md) — related

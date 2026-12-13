@@ -74,3 +74,4 @@ On a 4-point Likert scale, average ratings for enjoyment and perceived improveme
 - [Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials](pre-intermediate-iranian-efl-learners-positive-attitudes-authentic-listening.md) — related
 - [Heritage and non-heritage learners perceive textbook listening activities in reversed ways: no HLL found them difficult and no NHLL found them easy](reversed-perceptions-textbook-listening-activities.md) — related
 - [Students hold positive attitudes toward culture-based activities](positive-attitudes-toward-culture-based-activities.md) — related
+- [The self-confidence effect increased significantly according to the year of the survey (2003 d = .48 to 2015 d = .67)](self-confidence-effect-increased-significantly-according-to-survey-year.md) — related

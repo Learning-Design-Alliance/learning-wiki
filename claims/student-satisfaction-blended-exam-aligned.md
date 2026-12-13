@@ -49,3 +49,4 @@ Anonymous questionnaire survey of the experimental cohort via Wenjuanxing: 400 q
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
 - [Most instructors using adaptive courseware believed it improved student learning and would use it again](instructors-positive-perceptions-adaptive-courseware.md) — related
 - [Most graduate students in a BOPPPS-based blended Clinical Epidemiology course self-report strong overall cognitive performance](boppps-blended-cohort-strong-cognitive-performance.md) — related
+- [79% of respondent US medical schools teach physical examination early in the first year of medical school](us-schools-teach-pe-early-first-year-uchida-survey.md) — related

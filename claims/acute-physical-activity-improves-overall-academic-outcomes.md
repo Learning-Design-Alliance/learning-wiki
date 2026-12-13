@@ -60,3 +60,4 @@ Random-effects univariate meta-analysis (restricted maximum likelihood) pooling 
 - [Physical activity has null or small-to-medium positive effects on school-age children's and adolescents' academic achievement according to meta-analyses](pa-null-or-small-medium-effect-academic-achievement.md) — related
 - [Greater variety of exercise equipment and variety-supported exercise programs increase enjoyment, exercise behavior, adherence and well-being](variety-support-increases-enjoyment-and-adherence.md) — related
 - [Meta-analyses report small-to-moderate positive effects of physical activity and acute exercise on children's cognitive performance](pa-cognition-children-meta-analytic-positive-effects.md) — related
+- [Reading comprehension improved following acute exercise, while no differences were observed for spelling and mathematics](acute-exercise-reading-comprehension-hillman-2009b.md) — a narrower finding that bears on this claim

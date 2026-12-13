@@ -52,3 +52,4 @@ Pearson correlation analyses in the 36-participant sample related ERP predictabi
 - [Reaction-time benefit from predictive context is similar across ages 12–24, suggesting mature prediction abilities by age 12](prediction-rt-benefit-mature-by-age-12.md) — related
 - [Instruction-related brain-state changes were not associated with behavioral improvements (null brain-behavior correlation)](no-brain-behavior-cap-behavior-associations.md) — reports the opposite
 - [Reaction times are faster for predictable targets, but the RT benefit of prediction diminishes with progressing age](rt-prediction-benefit-reduced-with-older-age.md) — related
+- [Higher-fit children exhibited larger P3 amplitude and shorter P3 latency with better task performance compared to lower-fit children](higher-fit-children-larger-p3-shorter-latency-hillman-2005.md) — related

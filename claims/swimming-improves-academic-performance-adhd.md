@@ -53,3 +53,4 @@ Academic performance was assessed via school grades in reading comprehension, ma
 - [Acute cardio exercise improves executive functions, response time, and academic performance in children with ADHD](acute-cardio-exercise-improves-executive-function-adhd-children.md) — a broader claim this one bears on
 - [A 12-week recreational swimming program increases maximum oxygen consumption in children with ADHD with a large effect](swimming-program-increases-vo2max-adhd-children.md) — related
 - [Swimming training reduces error scores on the inhibition condition of the Hayling test in children with ADHD](swimming-reduces-hayling-part-b-error-scores.md) — related
+- [Reading comprehension improved following acute exercise, while no differences were observed for spelling and mathematics](acute-exercise-reading-comprehension-hillman-2009b.md) — related

@@ -51,3 +51,4 @@ RCT of 56 children with ADHD (30 intervention, 26 control) aged 5-9; parent ADHD
 - [Behavioral functioning improves significantly across all intervention groups in similar magnitude](behavioral-improvement-equivalent-across-groups.md) — reports the opposite
 - Both intervention and control groups remained significantly more symptomatic than the normal comparison group at post-assessment — related
 - [Parents' post-test suffered-violence scores differed significantly by group, with contradictory direction across analyses](parent-suffered-violence-group-difference.md) — related
+- [The training effect on inattention was observed in groups of children and adults as well as users with and without ADHD](wm-training-effect-across-participant-groups.md) — a broader claim this one bears on

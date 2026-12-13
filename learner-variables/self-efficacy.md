@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 423 claims (323 show a difference, 59 mixed, 41 no difference) · 332 studies (116 causal, 104 associational, 37 review, 29 qualitative, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 69 of 332 report an effect size · 418 claims rest on one study
+> **Evidence** · 424 claims (324 show a difference, 59 mixed, 41 no difference) · 333 studies (116 causal, 104 associational, 37 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 69 of 333 report an effect size · 419 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -472,6 +472,7 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [Scaffolding improves learners' self-efficacy after learning](../claims/scaffolding-improves-self-efficacy.md) [+M] — measured as an outcome of the instruction studied
 - [Self-efficacy enhances pleasure while anxiety diminishes self-efficacy in AI-driven learning](../claims/self-efficacy-pleasure-anxiety-pathways.md) [+M] — learners who differ on it differ in outcomes
 - [Self-efficacy moderates the pleasure benefit of AI-driven personalized learning](../claims/ai-self-efficacy-moderates-pleasure-gain.md) [~M] — an instructional effect differs with it
+- [Self-confidence had a significant effect on mathematics achievement in all countries, with the effect large in 11 countries, moderate in 36 and low in 29](../claims/self-confidence-significant-effect-all-countries-large-moderate-low-distribution.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

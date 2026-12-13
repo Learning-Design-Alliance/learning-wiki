@@ -74,3 +74,4 @@ Findings on artifact-mediated interaction; learners expected interfaces encompas
 - [The authors attribute the blended group's advantage to enhanced interaction, flexibility, and opportunities for continuous improvement](blended-advantage-attributed-interaction-flexibility.md) — related
 - [Students reported that D-VSim provided multi-sensory (visual and auditory) immersive opportunities for repeated activity, while the authors caution gamification can undermine motivation](dvsim-multisensory-immersion-gamification-caveat.md) — related
 - [The authors expect the immersive interactive learning setting to significantly improve learning outcomes, pending rigorous user studies](immersive-qc-learning-outcome-expectation.md) — related
+- [AI-enhanced VR platforms offer immersive learning environments in three-dimensional space](ai-enhanced-vr-platforms-offer-immersive-learning-environments.md) — related

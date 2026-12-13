@@ -49,3 +49,4 @@ GLMM on the efficiency rate (correct recalls per mean second) from the same 183-
 - [Study time allocation becomes more strategic with age: older learners allocate relatively more time to difficult items, and the easy-difficult allocation gap is larger in the untimed condition](strategic-study-time-allocation-develops-with-age.md) — related
 - [Time pressure weakens monitoring-based self-regulation of study time: gamma correlations between judgments of learning and study time are stronger in the untimed than the timed condition](time-pressure-weakens-self-regulated-study-time-allocation.md) — related
 - [Learning efficiency increases with age, with adults and 14-year-olds more efficient than 10-year-olds, and no age-by-condition interaction](study-efficiency-increases-with-age.md) — related
+- [Long time limits yield larger effects on fluency and flexibility when the long condition is timed rather than untimed](time-limits-timed-vs-untimed-moderator.md) — related

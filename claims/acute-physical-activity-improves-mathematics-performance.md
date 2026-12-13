@@ -74,3 +74,4 @@ Sub-group meta-analysis by mathematics skill type. Math tests showed a significa
 - [Age may moderate acute PA effects on attention: effects appeared for 9–10 year olds but not 7–8 year olds](age-moderates-pa-attention-effect.md) — related
 - [Acute physical activity has a positive effect on attention in preadolescent children (g = 0.43)](acute-physical-activity-improves-attention-preadolescents.md) — related
 - [Meta-analyses of physical activity effects on youth cognition and academic performance show small effect sizes (0.1–0.3) with substantial heterogeneity](pa-metaanalyses-small-effects-high-heterogeneity.md)
+- [Reading comprehension improved following acute exercise, while no differences were observed for spelling and mathematics](acute-exercise-reading-comprehension-hillman-2009b.md) — reports the opposite

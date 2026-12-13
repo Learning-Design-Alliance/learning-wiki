@@ -54,3 +54,4 @@ Correlational analysis of 20 cases (15 unique toddlers, ages 2–3) from an EEG 
 - [A P3-like ERP component can be elicited from toddlers as young as 30 months using an active auditory Oddball task](p3-like-component-elicited-toddlers-active-oddball.md) — related
 - [Higher DAUF sustained attention scores (poorer sustained attention) are significantly negatively correlated with academic performance in children with LD](dauf-attention-negative-correlation-academic-ld.md) — related
 - [P3a amplitudes correlate with reaction times, linking attentional engagement during word analysis to processing efficiency](p3a-amplitude-correlates-reaction-times.md) — related
+- [Higher-fit children exhibited larger P3 amplitude and shorter P3 latency with better task performance compared to lower-fit children](higher-fit-children-larger-p3-shorter-latency-hillman-2005.md) — related

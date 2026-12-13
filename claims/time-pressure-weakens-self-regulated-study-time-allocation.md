@@ -56,3 +56,4 @@ GLMM on gamma correlations from the study time allocation experiment (183 partic
 - [Study time allocation becomes more strategic with age: older learners allocate relatively more time to difficult items, and the easy-difficult allocation gap is larger in the untimed condition](strategic-study-time-allocation-develops-with-age.md) — related
 - [Goal-driven manipulations weaken the negative effort–monitoring correlation, which is nonsignificant under incentives, time pressure or self-agency ratings taken singly](goal-driven-manipulations-eliminate-negative-correlation.md) — related
 - [Key feature arm students experienced more time pressure and perceived the material as more difficult than systematic arm students](kf-arm-time-pressure-difficulty-evaluation.md) — related
+- [Long time limits yield larger effects on fluency and flexibility when the long condition is timed rather than untimed](time-limits-timed-vs-untimed-moderator.md) — related

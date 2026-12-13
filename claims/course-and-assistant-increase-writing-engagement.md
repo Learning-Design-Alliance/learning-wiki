@@ -53,3 +53,4 @@ Multiple regression modeling characters written per prompt (5181 unique messages
 - [Reading comprehension uniquely adjusted behavioral engagement, with better comprehenders investing more time and writing longer responses](reading-comprehension-adjusts-engagement.md) — related
 - [AI-generated questions instead of draft text significantly reduce actors' cognitive burden during character journaling](generative-refusal-reduces-cognitive-burden-journaling.md) — related
 - [Course users create their journal entries earlier relative to the daily notification, while assistant access shows no significant timing effect](course-users-earlier-journal-entry-timing.md) — related
+- [Success features of Internet-based courses are not intrinsic to any course but a function of the course-context interaction](success-features-function-of-course-context-interaction.md) — related

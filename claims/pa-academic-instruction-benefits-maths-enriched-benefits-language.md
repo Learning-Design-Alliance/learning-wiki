@@ -65,3 +65,4 @@ Meta-regressions on mathematics outcomes reported in the Results moderator secti
 - [High-duration structured PA is associated with higher mathematical self-concept than low-duration structured PA, with no difference between low-duration participants and non-participants](high-duration-structured-pa-higher-math-self-concept.md) — related
 - [Physical activity is not significantly associated with high academic performance (cGPA > 3.5) among Jordanian medical-field students](physical-activity-not-associated-cgpa-jordanian-medical-students.md) — related
 - [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — a broader claim this one bears on
+- [Reading comprehension improved following acute exercise, while no differences were observed for spelling and mathematics](acute-exercise-reading-comprehension-hillman-2009b.md) — related

@@ -51,3 +51,4 @@ adj = 0.347, F (3, 50) = 10.395, p = 0.000. This model accounted for 38.4% of th
 - [Family communication mode and hearing status at birth were not significantly related to bilingual abilities](family-communication-mode-null-bilingual.md)
 - [Higher maternal education relates to more proficient bilingual abilities in deaf adults](maternal-education-predicts-bilingual-abilities.md) — related
 - [Native signers of ASL show more proficient bilingual abilities than non-native signers](native-signers-higher-bilingual-abilities.md) — related
+- [Baseline learner characteristics accounted for 2.6% to 6% of the variance in gain across multiple studies](blc-variance-in-gain-accounted.md) — related

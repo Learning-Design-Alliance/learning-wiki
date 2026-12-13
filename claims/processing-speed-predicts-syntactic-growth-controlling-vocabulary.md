@@ -53,3 +53,4 @@ Growth curve analysis of M3L growth between 19 and 30 months with Expressive Voc
 - [Individual differences in processing speed remain broadly stable between 19 and 31 months](processing-speed-individual-differences-stable-19-31-months.md) — related
 - [Faster processing speed predicts greater vocabulary growth only for children with smaller vocabularies at 19 months](processing-speed-predicts-vocabulary-growth-low-vocabulary-only.md) — related
 - [Children get faster at recognising familiar words in speech between 19 and 31 months of age](toddler-lexical-processing-speed-increases-19-31-months.md) — related
+- [The average random-effects correlation between baseline learner characteristics and response to instruction modeled as growth curves was r = .31 (95% CI = .27 to .36)](growth-curve-model-mean-correlation-r31.md) — related

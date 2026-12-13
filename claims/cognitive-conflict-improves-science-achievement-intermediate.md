@@ -47,3 +47,4 @@ Quasi-experiment with 56 intermediate second-grade students in Jeddah, equally s
 ## Related Claims
 - [Cognitive conflict strategy modifies sex education misconceptions more than traditional teaching among intermediate second-grade students](cognitive-conflict-modifies-sex-education-misconceptions.md) — related
 - [Multiple-intelligences-based science instruction produced significantly higher post-test achievement than traditional instruction in a quasi-experiment with fifth graders](mi-instruction-higher-science-achievement-quasi-experiment.md) — related
+- [Only cognitive conflict and demonstrations were significantly related to student achievement among instruction characteristics](cognitive-conflict-demonstrations-significant-moderators.md) — related

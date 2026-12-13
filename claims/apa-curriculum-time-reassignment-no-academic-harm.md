@@ -46,3 +46,4 @@ The review attributes this finding to one of its included randomized controlled 
 
 ## Related Claims
 - [Aerobic physical activity has a generally positive effect on children's cognition, academic achievement, and psychosocial function](apa-positive-association-children-cognition-psychosocial.md) — a broader claim this one bears on
+- [Allocating up to an additional hour per day of curricular time to school physical activity programmes did not affect primary school students' academic performance](additional-curricular-time-physical-activity-no-effect-academic-performance.md) — related

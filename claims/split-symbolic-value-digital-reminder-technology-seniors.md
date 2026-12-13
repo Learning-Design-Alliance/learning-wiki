@@ -50,3 +50,4 @@ Focus group content analysis yielded the 'Symbolic value' theme with two contras
 - [Developing new mobile/smartphone routines is a prerequisite for seniors' use of a digital calendar, and motivation determines whether they make that effort](new-routines-prerequisite-digital-calendar-use-seniors.md) — related
 - [Active SMS reminders followed by actively acknowledging the reminder helped seniors perform more everyday activities and feel more independent and in control](active-sms-acknowledgment-supports-everyday-activities.md) — related
 - [Physical reminder gadgets as an add-on to the digital training were discarded because no participant saw added value in them](physical-reminders-discarded.md) — related
+- [Mobile devices hold symbolic value as recreational technology rather than learning tools in clinical settings](mobile-devices-symbolic-value-recreational-use.md) — related

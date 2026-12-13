@@ -55,3 +55,4 @@ Type-II ANOVA on IMI enjoyment among the 157 active participants in the randomiz
 - [The example-based course increased perceived competence, but neither the course nor the assistant had a significant effect on perceived choice or pressure](course-increases-perceived-competence-journaling.md) — related
 - [Both the course and the assistant increase behavioral engagement, measured as characters written per journaling prompt](course-and-assistant-increase-writing-engagement.md) — related
 - [Question-driven AI journaling increases intrinsic motivation and acting confidence among actors](question-driven-ai-journaling-raises-motivation-confidence.md) — related
+- [Success features of Internet-based courses are not intrinsic to any course but a function of the course-context interaction](success-features-function-of-course-context-interaction.md) — related

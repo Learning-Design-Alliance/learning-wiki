@@ -13,7 +13,7 @@ generated:
 # Working Memory
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 209 claims (118 show a difference, 58 mixed, 33 no difference) · 170 studies (72 causal, 37 associational, 28 review, 17 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 36 of 170 report an effect size · 200 claims rest on one study
+> **Evidence** · 211 claims (120 show a difference, 58 mixed, 33 no difference) · 171 studies (72 causal, 37 associational, 28 review, 18 quant-synthesis, 9 theoretical, 4 qualitative, 2 design), `q1`–`q4` · 37 of 171 report an effect size · 202 claims rest on one study
 
 ## Description
 How much a learner can hold and manipulate at once. It is the best-evidenced dimension here and the most directly actionable: it converts into element counts per screen, whether two sources must be read together, and whether a problem is given whole or as a worked example. Capacity is near-fixed, but *effective* capacity is not — prior knowledge supplies the schemas that let several items be held as one, which is why the same screen overloads a novice and not an expert [~S].
@@ -255,6 +255,8 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [No long-term Montessori advantages in arithmetic fluency, short-term memory, working memory, or sharing in 5th grade](../claims/montessori-no-longterm-other-outcomes.md) [-M] — measured as an outcome of the instruction studied
 - [Public Montessori preschool raised end-of-kindergarten reading, executive function, short-term memory, and theory of mind scores in a national RCT (ITT Hedges' g = 0.222 to 0.297)](../claims/montessori-itt-kindergarten-impacts.md) [+M] — measured as an outcome of the instruction studied
 - [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](../claims/vwm-intervention-greater-vwm-capacity-gains-sld.md) [+M] — measured as an outcome of the instruction studied
+- [Working memory training improves verbal working memory performance (near-transfer)](../claims/wm-training-verbal-wm-near-transfer.md) [+M] — measured as an outcome of the instruction studied
+- [Working memory training improves visuospatial working memory performance (near-transfer)](../claims/wm-training-visuospatial-near-transfer.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

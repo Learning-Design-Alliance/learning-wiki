@@ -107,6 +107,8 @@ Repeated reading builds fluency by strengthening the orthographic representation
 - [Vocabulary Pre-Teaching](pre-teaching-vocabulary.md) — reduces decoding and meaning obstacles before rereading
 - [Teach prosody through dramatized contrasts, slashed passages, and modeled expression](prosody-instruction-activities-strategy.md)
 - [Repeated reading with individualized text sets and progress graphs for fluency training](repeated-reading-progress-graphs-fluency.md)
+- [Repeated reading with a model of good reading](repeated-reading-with-model-good-reading.md)
+- [Rereading criterion of three to four repetitions for fluency](rereading-criterion-three-four-repetitions-fluency.md)
 
 ## Examples
 - **[Read Naturally](https://www.readnaturally.com)** — implements the full sequence: audio modeling, timed repeated readings, graphs of words-correct-per-minute, and comprehension questions.

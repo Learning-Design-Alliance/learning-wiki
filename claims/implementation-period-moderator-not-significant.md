@@ -56,3 +56,5 @@ Moderator analysis reported in Table 7 across implementation periods from 11-15 
 - [The effect of games on mathematics achievement does not differ significantly by learning domain](game-math-effect-no-difference-learning-domain.md) — related
 - [Case analysis scores did not differ significantly between the internal medicine and internship periods](case-analysis-no-period-difference.md) — related
 - [The effect of embodied learning is significantly greater during a one-term experiment period than other periods](embodied-learning-experiment-period-moderator.md) — related
+- [The effect of the flipped learning approach on academic achievement does not differ significantly according to educational level](flipped-learning-effect-not-significant-by-educational-level.md) — related
+- [The effect of the flipped learning approach on academic achievement does not differ significantly according to implementation period](flipped-learning-effect-not-significant-by-implementation-period.md) — related

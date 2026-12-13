@@ -49,3 +49,4 @@ Secondary research-question correlations in the 17-student case study. The artic
 - [Students' Twitter commenting activity correlates positively with final exam grades in a structured four-week course intervention](twitter-activity-correlates-final-exam-grade.md) — related
 - [Change in internet self-efficacy correlates negatively with laboratory performance in the Twitter-supported course](self-efficacy-change-negative-lab-correlation.md) — related
 - [After four weeks of Twitter-mediated activities, students' self-reported academic engagement rose significantly from pretest to posttest in one group with no comparison group, especially in relations with faculty](twitter-activities-increase-academic-engagement.md) — related
+- [Learners needed good reasons to engage with Internet-based courses and, unless they did, the outcomes reported were less favourable](learner-engagement-good-reasons-less-favourable-outcomes.md) — related

@@ -72,3 +72,4 @@ Speed outcome of the same 250-student study, plotted in Fig. 8 as milliseconds t
 - [Tutoring condition interacts with MD subtype status in effects on third graders' fact retrieval skill](fact-retrieval-tutoring-md-subtype-interaction.md) — related
 - [Procedural computation/estimation tutoring does not improve automatic fact retrieval](procedural-tutoring-no-fact-retrieval-gain.md) — related
 - [Students using Wayang Outpost earned higher state standardized test (MCAS) scores at year end than matched control students](wayang-higher-mcas-scores.md) — related
+- [Intelligent tutoring systems address specific learning gaps and adaptively respond to the evolving needs of each student](intelligent-tutoring-systems-address-learning-gaps-and-adapt-to-each-student.md) — related

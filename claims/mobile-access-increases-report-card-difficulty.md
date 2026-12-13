@@ -67,3 +67,4 @@ Design-comparison study of the DC school report card. The summary states that "p
 - [Small device displays and limited input create interface challenges for implementing mobile tutors designed as multi-region desktop interfaces](mobile-tutor-small-display-interface-challenge.md) — related
 - [About one third of students reported technical issues installing or using the tool, mostly related to the 2022 desktop application](vector-field-tool-technical-issues-one-third.md) — related
 - [All video adjunct participants accessed the video at least once, mostly on desktop devices](video-access-analytics-full-viewing-desktop.md) — related
+- [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related

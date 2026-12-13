@@ -48,3 +48,5 @@ Synthesis of the four included studies that surveyed both student and teacher pe
 - [Students with EBPs perceive positive dyadic TSR dimensions more strongly than their teachers do, and may perceive their relationships as ambivalent](student-teacher-tsr-perception-discrepancies-ebp.md) — related
 - [Teacher Treatment improves teachers' perceived teacher-student relationships but shows minimal effect on students' perceived relationships](teacher-treatment-improves-teacher-perceived-tsr-not-student.md) — related
 - [Interventions targeting teacher-student relationships improved relationship ratings, but effects on teacher wellbeing were mixed](tsr-interventions-relationship-gains-mixed-wellbeing.md) — related
+- [Negative indicators of affective teacher-student relationships are positively correlated with students' externalizing behavior problems](negative-affective-tsrs-positive-correlation-ebps.md) — related
+- [Positive indicators of affective teacher-student relationships are negatively correlated with students' externalizing behavior problems](positive-affective-tsrs-negative-correlation-ebps.md) — related

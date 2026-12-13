@@ -47,3 +47,5 @@ The review summarizes the physical activity findings narratively across included
 ## Related Claims
 - [Higher BMI is negatively correlated with motor coordination, stability, and the skill composite, but not with object control skill competency](bmi-negative-correlate-motor-competence.md) — related
 - [Socioeconomic background shows inconsistent associations with motor competence in children](socioeconomic-background-inconsistent-correlate.md) — related
+- [Evidence for a pathway from locomotor, coordination and stability skills to physical activity is indeterminate, with 26% of analyses significant](locomotor-coordination-stability-to-pa-indeterminate.md) — related
+- [There is no evidence for a pathway from object control skill to physical activity, with only 8% of analyses significant](object-control-skill-no-evidence-pa-pathway.md) — related

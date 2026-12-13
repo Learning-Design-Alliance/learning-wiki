@@ -48,3 +48,4 @@ A 2 x 2 MANOVA on a clustered-randomized pre/post study of 148 high school stude
 - [A Sport Education season does not significantly reduce negative approach in high school students](se-no-significant-reduction-negative-approach.md) — reports the opposite
 - [Within-group pre-to-post gains in four sportsmanship orientations occur under Sport Education but not under traditional teaching](se-within-group-gains-four-orientations-tt-null.md) — related
 - [Sportsmanship orientation outcomes do not differ by gender or after-school sport participation in the SE intervention](se-sportsmanship-no-gender-afterschool-effects.md) — related
+- [Sport Education and Traditional Teaching both increase students' learning outcomes, but higher values are observed when Sport Education is implemented](sport-education-higher-learning-gains-than-traditional-teaching.md) — a broader claim this one bears on

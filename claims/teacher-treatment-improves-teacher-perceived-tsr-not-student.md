@@ -72,3 +72,4 @@ Pre-specified hypothesis 2 in the same experiment: students' perceived TSR showe
 - [Teacher Treatment likely raises students' end-of-quarter grades but not mid-quarter grades](teacher-treatment-raises-end-of-quarter-grades.md) — related
 - [Students with EBPs perceive positive dyadic TSR dimensions more strongly than their teachers do, and may perceive their relationships as ambivalent](student-teacher-tsr-perception-discrepancies-ebp.md) — related
 - [Teachers rate their dyadic TSRs with students with EBPs as significantly poorer than with TD students, with larger effect sizes than in student ratings](teachers-rate-ebp-tsr-poorer-larger-effects.md) — related
+- [Negative indicators of affective teacher-student relationships are positively correlated with students' externalizing behavior problems](negative-affective-tsrs-positive-correlation-ebps.md) — related

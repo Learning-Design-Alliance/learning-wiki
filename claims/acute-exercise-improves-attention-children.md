@@ -57,3 +57,4 @@ The review attributes to Hillman et al. (2009) the finding that "single, acute b
 - [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — a broader claim this one bears on
 - [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — related
 - [Only one study found acute inhibition benefits from a cognitively engaged 20-min active break, with effects lasting less than 40 minutes](acute-inhibition-benefit-transient-cognitively-engaged.md) — related
+- [A single bout of aerobic exercise improved response accuracy and increased P3 amplitude relative to seated rest in preadolescent children](acute-exercise-p3-accuracy-flanker-hillman-2009b.md) — possibly the same claim (merge candidate)

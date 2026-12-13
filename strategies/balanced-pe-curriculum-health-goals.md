@@ -46,6 +46,7 @@ The article states that the contents of the curriculum matter and that "a more b
 - [Pair school obesity-prevention programs with anti-bullying programs targeting weight-related bias, particularly for girls](anti-bullying-weight-bias-alongside-obesity-prevention.md)
 - [Implement school-wide policy action to address weight-based teasing and bullying](school-wide-policy-weight-based-teasing.md)
 - [Adapt physical education session content to the profiles of students with obesity to build empathic capacity and inclusion](adapt-pe-sessions-for-students-with-obesity.md)
+- [Teacher-led physical education operationalizing a specific curriculum should be used to enhance motor competence](structured-pe-curricula-more-effective-than-standard-pe.md)
 
 ## Examples
 -

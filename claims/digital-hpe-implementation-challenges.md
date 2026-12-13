@@ -73,3 +73,4 @@ Cluster randomized trial of online diabetes education for rural general practiti
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Online self-study NCD courses largely improved learners' knowledge, including a 36% gain in an acute kidney injury course](online-self-study-ncd-knowledge-gains.md) — related
 - [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — related
+- [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — related

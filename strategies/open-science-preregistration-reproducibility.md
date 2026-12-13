@@ -41,6 +41,7 @@ The article identifies reproducible research as a recurrent workshop issue with 
 
 - [Use multiverse and specification-curve analysis to test meta-analytical robustness to subjective analytical choices](multiverse-specification-curve-meta-analysis.md)
 - [Education journal editors adopt staged TOP-aligned transparency policies, enforced with the TOP Statement](editor-staged-top-policy-adoption-strategy.md)
+- [Share all study materials on open repositories to enhance reproducibility and transparency](share-study-materials-open-repositories.md)
 
 ## Examples
 -

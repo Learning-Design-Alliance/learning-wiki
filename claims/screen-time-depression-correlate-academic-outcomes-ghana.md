@@ -49,3 +49,4 @@ Pearson correlation analysis across the 970-student sample. Note: the depression
 - [ADHD symptoms and depressive symptoms are the only variables remaining significantly correlated with APS after correction across all 26 comparisons](adhd-depression-survive-correction-aps.md) — related
 - [Psychological symptom burden is independently and negatively associated with self-perceived academic performance](psychological-symptom-burden-negative-aps.md) — related
 - [Higher social media use and screen time are significantly associated with poorer mental health among tertiary students in Ghana](social-media-screen-time-poorer-mental-health-ghana-tertiary.md) — related
+- [Screentime is associated with depressive symptoms in children and young people, with the association for overall screentime and very limited evidence for social media screentime](screentime-associated-with-depressive-symptoms-in-cyp.md) — related

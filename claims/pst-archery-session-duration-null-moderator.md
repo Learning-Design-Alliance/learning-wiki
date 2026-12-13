@@ -49,3 +49,4 @@ Subgroup analysis within the meta-analysis compared session lengths. The differe
 - [Psychological skills training effects on archery players do not differ significantly between 1~2 times and 3 times or more training frequency](pst-archery-training-frequency-null-moderator.md) — related
 - [SEM sessions of at least 60 minutes are most effective; shorter sessions show smaller effects](sem-session-duration-moderator.md) — reports the opposite
 - [Psychological skills training shows a significant overall positive effect on archery players' outcomes (ES = 0.469, characterized as a small effect)](pst-archery-small-positive-overall-effect.md) — a broader claim this one bears on
+- [Intervention programs with ≥60 minutes of exercise activities significantly improved overall mental health compared to programs of less than 60 minutes.](60-minute-exercise-programs-improve-mental-health-compared-to-less-than-60-minutes.md) — related

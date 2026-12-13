@@ -50,3 +50,4 @@ Moderated regression on the 970-student survey sample tested whether screen time
 - [Higher social media use and screen time are significantly associated with poorer mental health among tertiary students in Ghana](social-media-screen-time-poorer-mental-health-ghana-tertiary.md) — related
 - [Depression partially mediates the relationship between social media use and academic performance among Ghanaian tertiary students](depression-partially-mediates-social-media-academic-performance.md) — related
 - [Psychological symptom burden is independently and negatively associated with self-perceived academic performance](psychological-symptom-burden-negative-aps.md) — related
+- [Screentime is associated with depressive symptoms in children and young people, with the association for overall screentime and very limited evidence for social media screentime](screentime-associated-with-depressive-symptoms-in-cyp.md) — related

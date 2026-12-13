@@ -69,6 +69,7 @@ Rereading works because repetition drives words toward automatic recognition, wh
 - [Prefer distributing study across days with varied but congruent texts, and treat repeated rereading of one text with caution because it inflates confidence without durable gains](distribute-varied-congruent-text-reading.md)
 - [Repeat exposure to word meanings via a digital dictionary instead of rereading the entire story when the goal is vocabulary enrichment](dictionary-repetition-without-full-story-rereading.md)
 - [Repeated reading with individualized text sets and progress graphs for fluency training](repeated-reading-progress-graphs-fluency.md)
+- [Rereading criterion of three to four repetitions for fluency](rereading-criterion-three-four-repetitions-fluency.md)
 
 ## Examples
 - **Repeated Readings intervention (Samuels, 1979)** — a student reads a 50–200 word passage four times, aiming for a fluency criterion on each pass; the basis of most fluency interventions.

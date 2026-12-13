@@ -53,3 +53,4 @@ The review reports its small randomized pilot study of MOSAIC, in a 2-week summe
 - [Specific training was associated with more advanced strategy use, but most teachers used strategies inconsistently and generically](training-advanced-strategies-inconsistent-use.md) — related
 - [Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
 - [Behavioral classroom management improves teacher-rated ADHD symptoms (SMD = 0.66) and teacher-rated impairment (SMD = 0.72) in children with ADHD](behavioral-classroom-management-teacher-ratings-066-072.md) — related
+- [Behavioral interventions improve social skills (SMD 0.47) and academic achievement (SMD 0.28) by most proximal measures, often via specialized packages, pending blinded confirmation](behavioral-interventions-social-skills-academic-proximal.md) — related

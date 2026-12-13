@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 190 claims (124 for, 61 mixed, 5 against) · 143 studies (60 associational, 45 causal, 23 review, 6 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 36 of 143 report an effect size · 188 claims rest on one study
+> **Evidence** · 191 claims (124 for, 62 mixed, 5 against) · 144 studies (60 associational, 45 causal, 23 review, 7 quant-synthesis, 6 design, 2 qualitative, 1 theoretical), `q1`–`q4` · 36 of 144 report an effect size · 189 claims rest on one study
 
 ## Description
 Self-efficacy is "people's beliefs in their ability to perform a course of action required to achieve a specific task" ([Bandura, 1977](https://doi.org/10.1037/0033-295x.84.2.191)). The theory's central claim is specificity: self-efficacy is not a general trait like self-confidence or self-concept, and it is not the same as documented ability. A learner's self-efficacy for "correctly subtracting fractions" is a distinct belief from their self-efficacy for "writing a persuasive essay," even though both might contribute to a broader (and much less predictive) sense of being "good at school" ([Seifert & Sutton, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_on_learning)). Because self-efficacy beliefs are self-constructed rather than measured, they can diverge from true capability in either direction; the most functional level is at or slightly above actual capacity (Bandura, 1997).
@@ -238,6 +238,7 @@ High self-efficacy for a task produces three effects, each with an upside and a 
 - [A 12-session imagery and self-efficacy intervention significantly improved alpine skiers' imagery abilities and physical self-efficacy (p ≤ 0.05)](../claims/imagery-self-efficacy-intervention-improved-pst-indicators.md) [+W] — attached 2026-12-11 from Volgemute et al. (2024), which proposed "The Improvement of Athletes' Imagery Ability and Physical Self-Efficacy for the Growth of Athletic Achievements in Sport Model".
 - [The authors interpret the results as showing a notable association between imagery, physical self-efficacy, and athletic performance](../claims/imagery-self-efficacy-performance-association-interpretation.md) [+W] — attached 2026-12-11 from Volgemute et al. (2024), which proposed "The Improvement of Athletes' Imagery Ability and Physical Self-Efficacy for the Growth of Athletic Achievements in Sport Model".
 - [A social media-assisted course produced significantly higher post-test learning self-efficacy than a conventional course across all six dimensions](../claims/social-media-course-posttest-self-efficacy-higher.md) [~W] — attached 2026-12-11 from Hu et al. (2024), which proposed "Two-component structure of learning self-efficacy: learning behavioral efficacy and learning ability efficacy".
+- [Interventions with mastery experiences did not differ significantly from interventions without mastery experiences](../claims/mastery-experiences-no-significant-difference.md) [~W] — attached 2026-12-13 from Janina Täschner et al. (2023), which proposed "Bandura's four sources of self-efficacy as a framework for categorizing interventions promoting teacher self-efficacy".
 
 ## The evidence by question
 

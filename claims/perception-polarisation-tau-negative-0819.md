@@ -48,3 +48,4 @@ Kendall's τ relatedness analysis over all 55 category pairs (N = 436, Benjamini
 - [Perceived risk of using ChatGPT is negatively associated with both use frequency and intention to use among undergraduates](perceived-risk-negative-chatgpt-use-frequency-intention.md) — related
 - [Positive perceptions of training and of the technique largely co-occurred across the two themes](positive-interaction-change-co-occurs-positive-technique-attitude.md) — related
 - [More frequent AI use is strongly associated with more positive AI perception scores across all dimensions, but not causally](ai-use-frequency-associated-perceptions.md) — related
+- [Perceived usefulness is of central importance to Internet-based course acceptance, with data support in 38% (95/249) of included studies and none refuting](perceived-usefulness-central-importance-internet-course-acceptance.md) — related

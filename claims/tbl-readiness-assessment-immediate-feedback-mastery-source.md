@@ -49,3 +49,4 @@ The authors' interpretive analysis (not a tested result) linking the flipped Rea
 - [She-identifying students show significant self-efficacy gains in three of four Bandura sources but not vicarious learning](tbl-ipls-three-of-four-sources-gain-she-students.md) — related
 - [Increasing math self-efficacy co-occurs with increasing verbal persuasion, vicarious experiences, and mastery experiences and decreasing negative arousal](increasing-se-social-sources-support.md) — related
 - [Team RATs almost always reuse the i-RAT MCQs immediately afterwards, with in-session immediate feedback via IF-AT mechanisms and facilitator-led clarification](trat-same-mcqs-immediate-feedback-ifat.md) — related
+- [The most often targeted sources of self-efficacy were mastery, vicarious, and social persuasion experiences in combination](most-often-targeted-sources-self-efficacy-combination.md) — related

@@ -53,3 +53,4 @@ The review reports, citing Hospel and Galand (2016), that students were "more em
 - [Study resources buffer the negative impact of study demands on student psychological well-being](study-resources-buffer-demand-impact.md) — related
 - [Main effects and the interaction of classroom autonomy support and structure were tested on the three engagement components using multilevel analyses](multilevel-test-autonomy-structure-interaction-engagement.md) — related
 - [Greatest engagement benefits do not emerge in classrooms high on two or three need-supportive practices (synergistic hypothesis not supported)](need-supportive-synergistic-hypothesis-fails.md) — related
+- [Cognitively demanding jobs may represent challenge stressors, relating positively to competence and relatedness](cognitive-demands-challenge-stressor.md) — related

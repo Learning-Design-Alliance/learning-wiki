@@ -55,3 +55,4 @@ Chen and Klahr gave second-, third-, and fourth-graders explicit instruction on 
 - [Children trained with explicit instruction and probes became good experimenters at transfer more often than untrained children (44% vs. 22% and 13%).](cvs-training-produces-good-experimenters.md) — related
 - [High-then-high guidance produced stronger understanding of CVS than low-then-low guidance in third graders, including on a 5-month post-test](hh-guidance-beats-ll-cvs-children.md) — related
 - [Mediated children made significantly fewer impulsive insertions and showed higher efficiency than practice-only controls at post-teaching and transfer](sti-r-nins-effin-improvement.md) — related
+- [Older students show significantly larger learning effects from CVS instruction in cross-sectional studies](age-moderator-cvs-learning-effects.md) — related

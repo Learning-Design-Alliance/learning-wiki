@@ -3,6 +3,7 @@ type: claim
 title: "Type of PA may moderate acute effects: coordinative exercises outperformed a normal PE lesson of the same intensity"
 description: "Type of PA may moderate acute effects: coordinative exercises outperformed a normal PE lesson of the same intensity"
 id: coordinative-exercises-attention-advantage
+aliases: [coordinative-exercise-d2-concentration-budde-2008]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -19,16 +20,27 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: hillman-ch-2011
+    resource: "https://doi.org/10.1016/j.ypmed.2011.01.024"
+    title: "Hillman CH, Kamijo K, Scudder M (2011). A Review of Chronic and Acute Physical Activity Participation on Neuroelectric Measures of Brain Health and Cognition during Childhood. Preventive Medicine 52(Suppl 1):S21-S28. https://doi.org/10.1016/j.ypmed.2011.01.024"
+    author: Hillman CH, Kamijo K, Scudder M
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
 ---
 
 # Type of PA may moderate acute effects: coordinative exercises outperformed a normal PE lesson of the same intensity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-11-01 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 1 causal `r1`, 1 review `r3` · `q2`
+> **Currency** · newest study 2014 · checked against its sources 2026-11-01 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
+
 `q2 i?` Budde et al. (2008) found a significant difference in attention in favour of coordinative exercises compared to a normal PE lesson of the same intensity level. [→ Janssen M 2014](#janssen-m-2014)
+
+`q2 i?` Task performance on the d2-test improved following exercise for both groups, with further improvements for the coordinative exercise group relative to the normal sports lesson group. [→ Hillman CH 2011](#hillman-ch-2011)
 
 ## Evidence
 
@@ -42,10 +54,22 @@ Review's discussion of Budde et al. (2008), a school experiment with 115 adolesc
 
 > "Budde et al. (2008) compared a PA bout consisting of coordinative exercises to a normal PE lesson of the same intensity level and found a significant difference between the two PA bouts in favour of the coordinative exercise condition."
 
+### Hillman CH 2011
+
+Hillman CH, Kamijo K, Scudder M (2011). A Review of Chronic and Acute Physical Activity Participation on Neuroelectric Measures of Brain Health and Cognition during Childhood. Preventive Medicine 52(Suppl 1):S21-S28. https://doi.org/10.1016/j.ypmed.2011.01.024
+
+`q2 · i?` · `causal · r1`
+
+A study by Budde et al. (2008), reported in this review, in which adolescent children completed a d2-test after coordinative exercise, a normal sports lesson, and a control condition on separate days. The article reports that "task performance was improved following 10 minutes of exercise for both groups compared to the control condition."
+
+> "The results indicated that task performance was improved following 10 minutes of exercise for both groups compared to the control condition, and that further improvements were observed for the coordinative exercise group relative to the normal sports lesson group"
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](acute-physical-activity-children-attention-weak-evidence.md) — related
 - [School-setting studies show no overall significant difference between active and classroom lessons, but subgroup effects emerge](school-setting-acute-pa-attention-subgroups.md) — a broader claim this one bears on
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](pa-duration-intensity-inverted-u-attention.md) — related
@@ -60,3 +84,4 @@ Review's discussion of Budde et al. (2008), a school experiment with 115 adolesc
 - [Acute bouts of moderate-to-vigorous PA have transient cognitive benefits during the post-recovery period, with strong evidence](acute-pa-transient-cognitive-benefits.md) — related
 - [In preadolescent children (6-13 years), PA shows small-to-moderate effects on cognitive and academic outcomes (effect sizes 0.13-0.30)](pa-preadolescent-cognition-small-effects.md) — related
 - [Enriched PE showed no differential effect on working memory updating or attention outcomes relative to traditional PE](no-differential-effect-working-memory-attention.md) — related
+- [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related

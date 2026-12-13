@@ -52,3 +52,4 @@ Correlational result from the toddler EEG sample; behavioral accuracy on target 
 - [A P3-like ERP component can be elicited from toddlers as young as 30 months using an active auditory Oddball task](p3-like-component-elicited-toddlers-active-oddball.md) — related
 - [Irregular sleep is associated with longer target P3 latencies in toddlers](irregular-sleep-longer-toddler-p3-latency.md) — related
 - [P3a amplitudes correlate with reaction times, linking attentional engagement during word analysis to processing efficiency](p3a-amplitude-correlates-reaction-times.md) — related
+- [Higher-fit children exhibited larger P3 amplitude and shorter P3 latency with better task performance compared to lower-fit children](higher-fit-children-larger-p3-shorter-latency-hillman-2005.md) — reports the opposite

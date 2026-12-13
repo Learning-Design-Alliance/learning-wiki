@@ -55,3 +55,4 @@ Action research employing mixed methods examined the online course with 14 inser
 - [Reconceiving a Methods of Physics Teaching course for inservice teachers solves the enrollment problem that plagued preservice-only versions](methods-course-inservice-enrollment-solution.md) — related
 - [A scaffolded robotics intervention significantly increased preservice teachers' self-efficacy to teach with robotics (Cohen's d = 1.649)](scaffolded-robotics-significant-self-efficacy-gain.md) — related
 - [A self-guided robotics intervention significantly increased preservice teachers' self-efficacy to teach with robotics (Cohen's d = 1.398)](self-guided-robotics-significant-self-efficacy-gain.md) — related
+- [The self-confidence effect increased significantly according to the year of the survey (2003 d = .48 to 2015 d = .67)](self-confidence-effect-increased-significantly-according-to-survey-year.md) — related
