@@ -5,6 +5,39 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-13 · Search signals: a block-model (graphon) term tested and not kept
+
+The maintainer asked whether search would improve by combining semantic similarity S, explicit-link relevance T and a
+block-model term H (the histogram estimator of a graphon fitted to the link graph):
+score = α·S + β·T + γ·H. The study is in `eval/search/signals/`, run by `scripts/search_signals.py`.
+
+**How it was run.**
+- **Queries first.** 150 designer queries, each tagged `direct` or `indirect-hop`, author recorded, with a seeded
+  77/73 tune/test split. They were committed together with the pre-registration before any ranking ran.
+- **Blind judging.** The top 20 from each signal were pooled: 12,328 pairs, graded 0–3 by one judge model, blind
+  to system and rank, for $1.52.
+- **Agreement.** A second judge graded a 15% sample.
+- **Weights.** Tuned on the tune split only.
+- **Decision.** A paired bootstrap on test, with H kept only if the lower end of its 95% interval over S + T is
+  above zero for both recall@10 and nDCG@10.
+
+**H is not kept.**
+- Tuning gave H weight 0 for both embedding models, so test Δ = 0.000, with interval [0.000, 0.000].
+- Forcing γ > 0 lowered tune nDCG@10 every time.
+- The 400-block fit (the largest pre-registered k, still improving) has blocks of 2 to 29,600 pages. The
+  histogram graphon's density score favours tiny dense blocks over the seeds' own.
+- T added nothing over the chosen embedding either.
+
+**Semantic search is the finding.**
+- `qwen/qwen3-embedding-8b` beat the rival `BAAI/bge-base-en-v1.5` on tune nDCG@10: 0.861 against 0.730.
+- On test, it beat today's keyword search: nDCG@10 0.827 against 0.593, Δ +0.235 [0.187, 0.286].
+- The gain is largest on indirect-hop queries: 0.758 against 0.441.
+
+Nothing in search was changed: wiring S into the MCP tool or the site is the maintainer's decision.
+
+**One deviation** (DEVIATIONS.md): the rival's vectors came from OpenRouter's copy of the same weights, after the same
+512-token truncation, checked equal to the CPU run (cosine ≥ 0.99994). The CPU run would have taken about 9.8 hours.
+
 ## 2026-12-02 · OpenAlex in the pipeline, the citation chase, and the simulator's sources
 
 **OpenAlex became part of the source tools** (`scripts/openalex.py`, #642), in the four uses the maintainer approved:
