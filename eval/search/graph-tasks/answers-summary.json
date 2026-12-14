@@ -1,0 +1,106 @@
+{
+ "S vs G2 / all": {
+  "n": 16,
+  "other_wins": 5,
+  "S_wins": 5,
+  "ties": 6,
+  "net_win_rate": 0.0,
+  "ci95": [
+   -0.375,
+   0.375
+  ]
+ },
+ "S vs G2 / A": {
+  "n": 2,
+  "other_wins": 0,
+  "S_wins": 0,
+  "ties": 2,
+  "net_win_rate": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ "S vs G2 / B": {
+  "n": 6,
+  "other_wins": 2,
+  "S_wins": 2,
+  "ties": 2,
+  "net_win_rate": 0.0,
+  "ci95": [
+   -0.667,
+   0.667
+  ]
+ },
+ "S vs G2 / C": {
+  "n": 3,
+  "other_wins": 1,
+  "S_wins": 2,
+  "ties": 0,
+  "net_win_rate": -0.333,
+  "ci95": [
+   -1.0,
+   1.0
+  ]
+ },
+ "S vs G2 / D": {
+  "n": 5,
+  "other_wins": 2,
+  "S_wins": 1,
+  "ties": 2,
+  "net_win_rate": 0.2,
+  "ci95": [
+   -0.4,
+   0.8
+  ]
+ },
+ "S vs G2-route / all": {
+  "n": 9,
+  "other_wins": 1,
+  "S_wins": 4,
+  "ties": 4,
+  "net_win_rate": -0.333,
+  "ci95": [
+   -0.778,
+   0.111
+  ]
+ },
+ "S vs G2-route / B": {
+  "n": 3,
+  "other_wins": 0,
+  "S_wins": 1,
+  "ties": 2,
+  "net_win_rate": -0.333,
+  "ci95": [
+   -1.0,
+   0.0
+  ]
+ },
+ "S vs G2-route / C": {
+  "n": 3,
+  "other_wins": 0,
+  "S_wins": 2,
+  "ties": 1,
+  "net_win_rate": -0.667,
+  "ci95": [
+   -1.0,
+   0.0
+  ]
+ },
+ "S vs G2-route / D": {
+  "n": 3,
+  "other_wins": 1,
+  "S_wins": 1,
+  "ties": 1,
+  "net_win_rate": 0.0,
+  "ci95": [
+   -1.0,
+   1.0
+  ]
+ },
+ "mean_context_tokens": {
+  "S": 11784,
+  "G2": 11789,
+  "G2-route": 11786
+ }
+}
