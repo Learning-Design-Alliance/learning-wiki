@@ -82,6 +82,10 @@ def normed(emb, rows):
     return x / np.linalg.norm(x, axis=1, keepdims=True)
 
 
+import threading
+_why = threading.local()
+
+
 def chat(prompt, max_tokens=4000, model=None):
     import requests
     key = os.environ["OPENROUTER_API_KEY"]
@@ -90,12 +94,15 @@ def chat(prompt, max_tokens=4000, model=None):
             r = requests.post("https://openrouter.ai/api/v1/chat/completions",
                               headers={"Authorization": f"Bearer {key}"},
                               json={"model": model or MODEL, "temperature": 0, "max_tokens": max_tokens,
-                                    "messages": [{"role": "user", "content": prompt}]}, timeout=90)
+                                    "messages": [{"role": "user", "content": prompt}]}, timeout=60 + max_tokens // 50)
             if r.status_code == 200:
                 d = r.json()
-                return d["choices"][0]["message"].get("content") or "", float((d.get("usage") or {}).get("cost") or 0)
-        except Exception:
-            pass
+                ch = d["choices"][0]
+                _why.last = f"finish={ch.get('finish_reason')}"
+                return ch["message"].get("content") or "", float((d.get("usage") or {}).get("cost") or 0)
+            _why.last = f"http {r.status_code}: {r.text[:120]}"
+        except Exception as e:
+            _why.last = f"{type(e).__name__}"
         time.sleep(3 * (attempt + 1))
     return "", 0.0
 
@@ -108,10 +115,10 @@ def parse(txt):
         return None
 
 
-def ask(prompt, model=None):
+def ask(prompt, model=None, max_tokens=4000):
     cost = 0.0
     for _ in range(2):
-        t, c = chat(prompt, model=model)
+        t, c = chat(prompt, max_tokens=max_tokens, model=model)
         cost += c
         v = parse(t)
         if v is not None:
@@ -466,10 +473,10 @@ def mine(args):
 
     def screen_one(r):
         key = ids[r]
-        if (got := screen.get(key)) is not None:
+        if (got := screen.get(key)) is not None and got.get("verdict") is not None:
             return got
         v, c = ask(SCREEN_PROMPT.format(title=titles[r], desc=descs[r], patterns=patterns_txt))
-        rec = {"key": key, "verdict": v, "cost": c}
+        rec = {"key": key, "verdict": v, "cost": c, "fail": None if v else getattr(_why, "last", "?")}
         screen.put(rec)
         return rec
 
@@ -488,12 +495,14 @@ def mine(args):
     drafts = Store(OUT / "drafts.ndjson")
 
     def draft_one(sd):
-        if (got := drafts.get(sd["key"])) is not None:
+        if (got := drafts.get(sd["key"])) is not None and got.get("draft") is not None:
             return got
         prin = "\n".join(f"- {ids[r]}: {titles[r]}" for r in nearest("principle", sd["vec"], 6))
         v, c = ask(DRAFT_PROMPT.format(patterns=patterns_txt, principles=prin, seed_note=sd["seed_note"],
-                                       designs=designs_txt(sd["rows"]), elements=elements_txt(sd["vec"])))
-        rec = {"key": sd["key"], "draft": v, "cost": c, "principles": prin}
+                                       designs=designs_txt(sd["rows"]), elements=elements_txt(sd["vec"])),
+                   max_tokens=12000)
+        rec = {"key": sd["key"], "draft": v, "cost": c, "principles": prin,
+               "fail": None if v else getattr(_why, "last", "?")}
         drafts.put(rec)
         return rec
 
@@ -507,14 +516,14 @@ def mine(args):
         d = (drafts.get(sd["key"]) or {}).get("draft") or {}
         if d.get("verdict") != "pattern" or not d.get("title"):
             return None
-        if (got := checks.get(sd["key"])) is not None:
+        if (got := checks.get(sd["key"])) is not None and got.get("check") is not None:
             return got
         ph = "\n".join(f"{i + 1}. {p.get('phase')} [{p.get('role')}] element {p.get('element')}: {p.get('does')}"
                        for i, p in enumerate(d.get("phases") or []) if isinstance(p, dict))
         v, c = ask(CHECK_PROMPT.format(title=d["title"], description=d.get("description", ""), phases=ph,
                                        designs=designs_txt(sd["rows"]), patterns=patterns_txt,
                                        principles=drafts.get(sd["key"])["principles"]), model=CHECK_MODEL)
-        rec = {"key": sd["key"], "check": v, "cost": c}
+        rec = {"key": sd["key"], "check": v, "cost": c, "fail": None if v else getattr(_why, "last", "?")}
         checks.put(rec)
         return rec
 
