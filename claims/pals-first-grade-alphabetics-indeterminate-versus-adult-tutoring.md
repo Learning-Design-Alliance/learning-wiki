@@ -61,3 +61,5 @@ Randomized field trial by McMaster et al. (2005) with 41 first-grade nonresponde
 - [SIWI showed no substantial effect on word identification (SORT-R3) among grade 3-5 d/hh students](siwi-no-word-identification-effect.md) — related
 - [Units of Sound showed no statistically significant effect on spelling (SWST), with a negative non-significant effect size of -0.07](units-of-sound-no-significant-spelling-effect.md) — related
 - [Word recognition interventions yield small to moderate effects on norm-referenced reading outcomes for fourth and fifth graders](word-recognition-small-moderate-effects-norm-referenced.md) — related
+- [In the 2005 RCT, K-PALS students outperformed controls on only one of five reading measures, Rapid Letter Sounds](kpals-2005-advantage-single-measure.md) — related
+- [Across-years models showed a significant negative K-PALS by Time interaction for Word Identification and Word Attack, indicating the relative treatment effect reliably decreased over time](kpals-time-interaction-negative-wid-wat.md) — related

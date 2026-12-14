@@ -61,3 +61,4 @@ Structural equation modeling of 180 children assessed at T1 (kindergarten) and T
 - [Working memory measures taken at age 7–8 predict mathematics performance at age 9–10 two years later, over and above earlier mathematics performance](wm-predicts-math-two-years-later.md) — related
 - [The authors hypothesize that the observed reading and numeracy deficits may be cognitively mediated, directly or through PTSD development](cognitively-mediated-academic-deficits-hypothesis.md) — related
 - [EFs measured at baseline significantly predicted mathematics performance at follow-up but had no predictive value for language performance](t1-efs-predict-math-not-language.md) — related
+- [Executive function predicts all six kindergarten entry achievement outcomes after controlling for background variables and fine motor skills](ef-predicts-kindergarten-entry-achievement.md) — related

@@ -48,3 +48,4 @@ Correlational synthesis in Tables 2–3 of the meta-analytic database; text read
 ## Related Claims
 - [Maze-task reading performance from 1,258 first and second graders yields a reliable Rasch text-complexity scale](maze-task-student-rasch-scale.md) — related
 - [Text reading is strongly related to reading comprehension overall (r = .61)](text-reading-comprehension-overall-relation-r61.md) — related
+- [Novices and experts show strikingly different speed-accuracy functions in sentence verification, with experts' use of the situation model requiring more processing time](novice-expert-speed-accuracy-sentence-verification.md) — related

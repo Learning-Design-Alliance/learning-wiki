@@ -53,3 +53,4 @@ Authors' summary of the randomized trial's spring-of-first-grade impacts: non-sp
 - [Number knowledge tutoring with either form of practice produces stronger mathematics learning than no tutoring for at-risk first graders on all four outcomes](number-knowledge-tutoring-beats-control-first-grade.md) — related
 - [Speeded practice generated far more opportunities to respond than nonspeeded practice](speeded-practice-more-opportunities-to-respond.md) — related
 - [Speeded practice outperforms nonspeeded practice on arithmetic and 2-digit calculations, with comparable effects on number knowledge and word problems](speeded-vs-nonspeeded-practice-outcome-dependent.md) — a broader claim this one bears on
+- [Word-problem response is stronger for MD than MD+RD, and embedded number combination practice advantages word-problem outcomes for MD but not MD+RD](word-problem-response-md-versus-mdrd.md) — related

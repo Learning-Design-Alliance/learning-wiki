@@ -74,3 +74,5 @@ The review reports that three recent major reviews concluded social skills train
 - [Behavioral classroom management improves teacher-rated ADHD symptoms (SMD = 0.66) and teacher-rated impairment (SMD = 0.72) in children with ADHD](behavioral-classroom-management-teacher-ratings-066-072.md) — related
 - [Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
 - [ACCESS does not improve self-reported interpersonal functioning relative to delayed treatment among college students with ADHD](access-no-interpersonal-gains.md) — related
+- [Behavioral peer interventions are well-established, with Parental Friendship Coaching showing mediated gains and cross-setting generalization](bpi-well-established-pfc-mediated.md) — related
+- [MOSAIC classroom management reduces peer rejection of children with ADHD more than traditional BCM, with stronger effects for boys](mosaic-reduces-peer-rejection-adhd.md) — related

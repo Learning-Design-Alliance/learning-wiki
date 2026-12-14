@@ -58,3 +58,4 @@ Descriptive statistics from Table 1 of the pretest-posttest-delayed posttest stu
 - [Students preferred a participation-only clicker grade over grades crediting correctness](participation-only-clicker-grading-preferred.md) — related
 - [Learners who entered more words per interaction with the LLM system achieved higher vocabulary learning outcomes, though an exception learned effectively with few words](cl-word-entry-engagement-learning-outcomes.md) — related
 - [Post-hoc analysis suggested a trend towards better Communication scores with MASK-ED™ among low-GPA students (p = 0.09), which the authors state is not a definitive finding](masked-ed-low-gpa-communication-trend-post-hoc.md) — related
+- [The four spring 2005 course designs (clickers/cards × online/study-group practice) worked equally well overall, with a low-risk advantage for cards and a non-significant high-risk trend favoring clickers](four-course-designs-equally-effective.md) — related

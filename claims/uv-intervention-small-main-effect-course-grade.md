@@ -54,3 +54,5 @@ Main effect of UV condition on final biology grade in the four-semester randomiz
 - [Giving students a choice between self-focused and other-focused utility-value assignments produced higher course grades than fixing the assignment type](uv-choice-structure-higher-grades.md) — related
 - [The UV manipulation check: UV assignments elicit higher-quality utility-value connections than control summaries, and quality rises with more UV essays](uv-assignments-raise-articulated-utility-value.md) — related
 - [Biology course grade partially mediates the UV intervention's effects on course continuation and STEM major persistence](grades-mediate-uv-retention-effects.md) — related
+- [Utility-value intervention dosage: at least one assignment improved grades and STEM persistence, with three assignments yielding the highest grades](utility-value-dosage-stem-persistence.md) — a broader claim this one bears on
+- [A utility-value intervention in introductory biology reduced the FG-URM achievement gap by 61%](utility-value-intervention-fg-urm-gap-reduction.md) — a narrower finding that bears on this claim

@@ -72,3 +72,4 @@ Indirect-effects analysis in the same model. Elevated cortisol in African Americ
 - [Poverty indicators show no direct effects on executive function or IQ at age 3; their relations run indirectly through parenting and household risk](poverty-indirect-parenting-household-risk.md) — related
 - [Low SES children aged 6 to 10 present significantly higher salivary cortisol levels than high SES children](low-ses-children-6-10-higher-cortisol.md) — related
 - [The effect of positive parenting on executive function at age 3 is partially mediated through cortisol, with no significant mediated effect on IQ](positive-parenting-ef-mediated-cortisol.md) — related
+- [Latent executive function is lower in 3-year-olds at higher sociodemographic risk, with a 1.19 SD lower latent mean and smaller latent variance](sociodemographic-risk-lower-latent-ef-age-3.md) — related

@@ -67,3 +67,4 @@ Numerical comparison of average normalized gain gN (Hake, 1998) across 2007–20
 - [All three tutoring methods produced comparable post-test gains on conceptual and computational physics questions](tutoring-methods-comparable-conceptual-computational.md) — related
 - [Interactive-engagement instruction produces roughly twice the average FCI conceptual gain of traditional lecture-and-homework instruction in introductory mechanics](ie-courses-double-normalized-gain-of-traditional.md) — a broader claim this one bears on
 - [Over the experiment, the share of students reaching a high self-regulation level rose on average by 14% in experimental groups versus 4% in control groups](high-self-regulation-share-rose-more-in-experimental-groups.md) — related
+- [Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines](pi-larger-normalized-learning-gains-than-lecture.md) — related

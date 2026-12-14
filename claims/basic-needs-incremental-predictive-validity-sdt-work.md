@@ -68,3 +68,6 @@ Relative-weight analyses show the three needs accounted for between 15% and 46% 
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — related
 - [Need satisfaction accounts for essentially negligible variance in external and introjected motivation](needs-negligible-external-introjected-motivation.md) — related
 - [A perspective piece argues that well-designed games can promote persistence in practice and high-quality engagement, and speculates that where basic needs are met, outsourcing cognitive effort to LLMs may become less tempting](well-designed-games-foster-practice-and-intrinsic-motivation.md) — related
+- [Proposed fourth basic needs (novelty-variety, novelty, morality) show initial but not decisive evidence; beneficence frustration fails the essentialness criterion](candidate-needs-novelty-morality-beneficence-evidence.md) — related
+- [Need frustration predicts maladjustment above and beyond low need satisfaction](need-frustration-predicts-maladjustment-beyond-low-satisfaction.md) — related
+- [Need satisfaction predicts well-being across cultures, supporting SDT's universality claim](need-satisfaction-wellbeing-universality.md) — a narrower finding that bears on this claim

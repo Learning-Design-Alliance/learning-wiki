@@ -50,3 +50,5 @@ Random-effects multilevel meta-analysis of correlations from 90 reports on K-12 
 - [Consistent with the dual process model, autonomy-outcome correlations are stronger when the valence of need experience and outcome match](dual-process-matched-valence-stronger-k12.md) — related
 - [Study region significantly moderates the ANS-well-being correlation among K-12 youth, with the abstract reporting a stronger association in East Asian contexts](region-moderates-ans-wellbeing-k12.md) — related
 - [Meta-analytic evidence supports autonomy's universality, with student and teacher autonomy predicting better outcomes across cultures](autonomy-universality-meta-analytic-support.md) — related
+- [BPNT's universality claim is 'universality without uniformity': need effects hold across demographics and cultures while pathways to fulfillment vary](bpnt-universality-without-uniformity.md) — related
+- [Need frustration relates uniquely to ill-being after controlling for need satisfaction, including an objective immunological marker](need-frustration-uniquely-predicts-ill-being.md) — related

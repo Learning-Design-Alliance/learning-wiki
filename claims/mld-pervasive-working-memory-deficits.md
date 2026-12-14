@@ -55,3 +55,4 @@ First-grade administration of the Working Memory Test Battery for Children to 27
 - [Most children with MLD or low achievement exhibit deficits in both domain-general and numerical factors, supporting a multiple deficits view](multiple-deficits-view-number-difficulties.md) — related
 - [Children with MLD show deficits across all math cognition tasks, many partially or fully mediated by working memory or speed of processing](mld-broad-math-cognition-deficits-wm-mediated.md) — related
 - [Children with MLD show substantial deficits on all three working memory components and slower processing speed than both LA and TA children](mld-working-memory-speed-deficits.md) — related
+- [Working memory span scores increased substantially from first to fifth grade and differed across achievement groups, with a significant three-way group-by-year-by-component interaction](working-memory-growth-group-three-way-interaction.md) — related

@@ -66,3 +66,4 @@ Narrative review citing comparative studies (e.g., Boyer & Ehri, 2011; Ritchey &
 ## Related Claims
 - [After the multisensory phonics program, both reading accuracy subskills—decoding efficiency and sight word efficiency—rose significantly from pre-test to post-test in one uncontrolled pre-post study, with a large calculated effect size](multisensory-phonics-reading-accuracy-subskills-gains.md) — related
 - [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — related
+- [The proportion of phonics instruction versus text reading, and use of decodable versus nondecodable text, showed little influence on reading intervention outcomes](treatment-type-little-influence-reading-outcomes.md) — a narrower finding that bears on this claim

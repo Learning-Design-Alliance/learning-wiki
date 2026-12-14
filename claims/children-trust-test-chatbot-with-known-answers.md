@@ -53,3 +53,4 @@ Qualitative analysis of conversation transcripts and observations from the explo
 - [Children were split about confiding in the chatbot, with about half willing to share secrets or ask advice and half not](children-split-on-confiding-in-chatbot.md) — related
 - [Five prior knowledge types map onto first-, second-, and third-hand credibility evaluation strategies](five-knowledge-types-map-onto-evaluation-strategy-tiers.md) — related
 - [Learners are more willing to act on feedback when they perceive the sender as credible and trustworthy](sender-credibility-supports-feedback-use.md) — related
+- [Trust is a necessary dimension of the learning milieu for sustainable feedback, and power relations constrain what can be designed in](trust-learning-milieu-sustainable-feedback.md) — related

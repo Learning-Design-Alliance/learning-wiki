@@ -71,3 +71,4 @@ First block of Experiment 2's test group (16 Hebrew-speaking undergraduates) wit
 - [Repeated study–test practice reduces the foresight bias for backward pairs, with the illusion of competence disappearing by the fourth presentation](study-test-practice-reduces-foresight-bias.md) — related
 - [Judgments of learning add no new self-assessment information beyond performance estimates for single tasks](jols-redundant-with-performance-estimates.md) — related
 - [Pairing targets with weak input cues does not impair generation of targets to strong extralist cues from semantic memory](generation-unaffected-by-input-pairing.md) — related
+- [In Experiment 3, study choices followed JOLs rather than recall for forward and backward associative pairs](exp3-choice-follows-jols-not-recall.md) — related

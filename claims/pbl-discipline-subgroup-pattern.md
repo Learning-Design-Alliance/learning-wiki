@@ -46,3 +46,4 @@ Discipline subgroup analysis in Table 2: other (2 studies) 1.20 (0.52, 1.88); nu
 
 ## Related Claims
 - [CBL, PBL, and TBL each significantly improve nursing students' problem-solving abilities](cbl-pbl-tbl-problem-solving-subgroups.md) — related
+- [PBL has been used successfully for over 30 years and continues to gain acceptance in multiple disciplines](pbl-three-decades-acceptance-multiple-disciplines.md) — related

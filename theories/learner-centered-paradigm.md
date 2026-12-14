@@ -13,7 +13,7 @@ generated:
 # Learner-Centered Paradigm of Education
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 37 claims (26 for, 9 mixed, 2 against) · 32 studies (14 causal, 6 quant-synthesis, 5 theoretical, 4 associational, 2 review, 1 qualitative), `q1`–`q4` · 9 of 32 report an effect size · 35 claims rest on one study
+> **Evidence** · 38 claims (27 for, 9 mixed, 2 against) · 33 studies (14 causal, 6 quant-synthesis, 6 theoretical, 4 associational, 2 review, 1 qualitative), `q1`–`q4` · 9 of 33 report an effect size · 36 claims rest on one study
 
 ## Description
 Watson and Reigeluth (2008) argue that most school systems are still organized on an Industrial-Age, sorting-based model: time is held constant (a fixed school year, fixed pace), so achievement is forced to vary — some students master the material, others fall behind and accumulate deficits, and the system's implicit function is to sort students into different tracks rather than ensure everyone reaches mastery. The learner-centered paradigm proposes inverting this: hold **attainment** constant (every learner reaches mastery of each standard) and let **time/pace** vary to fit the individual, alongside person-based (rather than group-based) progression, resource-based (rather than purely teacher-based) instruction, and criterion-based (rather than norm-based) assessment.
@@ -84,6 +84,7 @@ Reigeluth (2011) elaborates the roles that shift under this paradigm. **Teachers
 - [Students' PVC insertion performance declines significantly in the week after mastery learning, with only 74.5% passing an unannounced retest](../claims/pvc-skill-decline-eight-days-after-mastery-learning.md) [~W] — attached 2026-11-09 from Friederichs Hendrik et al. (2016), which proposed "Mastery learning: fixed achievement standards with time-to-mastery irrelevant".
 - [Mastery learning approach significantly improves senior school students' achievement in circle geometry compared with conventional teaching](../claims/mastery-learning-improves-circle-geometry-achievement.md) [+W] — attached 2026-12-04 from Adeniji et al. (2018), which proposed "Bloom's mastery learning approach: unit-by-unit instruction with formative testing, remediation and an 80% mastery criterion"; tests this page's relationship.
 - [Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group](../claims/di-post-test-empowered-learning-exceeds-control.md) [+W] — attached 2026-12-12 from Titus (2025), which proposed "Differentiated instruction framework: differentiating content, process and product by readiness, interest and learning profile".
+- [The article asserts ChatGPT enables personalized medical education by generating materials adapted to each student's needs and feedback](../claims/chatgpt-personalized-learning-materials-assertion.md) [+W] — attached 2026-12-14 from de Azevedo Cardoso T et al. (2024), which proposed "Precision medical education as a tailoring framework that ChatGPT's adaptability is argued to support".
 
 ## The evidence by question
 

@@ -149034,5 +149034,229 @@
  "media-design\tsplit-source material\tintegrated material": {
   "label": "integrated material vs split-source material",
   "treatment_is_a": false
+ },
+ "active-learning\tactively participated in the simulation\tobserved the simulation": {
+  "label": "active participation vs observation",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative group discussion and peer feedback\tworking individually": {
+  "label": "collaborative group work vs individual work",
+  "treatment_is_a": true
+ },
+ "active-learning\tcollaborative group work with mutual support\tworking individually": {
+  "label": "collaborative group work vs individual work",
+  "treatment_is_a": true
+ },
+ "active-learning\tconcept tests and Quantum Interactive Learning Tutorials\tclasses without the learning tools": {
+  "label": "active-learning tools vs no active-learning tools",
+  "treatment_is_a": true
+ },
+ "active-learning\tdaily graded multiple-choice questions and weekly graded practice exams\tdaily ungraded active-learning exercises": {
+  "label": "graded practice vs ungraded practice",
+  "treatment_is_a": true
+ },
+ "active-learning\tfall 2005 prescribed active-learning course designs\tspring 2003 modified Socratic course": {
+  "label": "prescribed active-learning design vs modified Socratic teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tfall 2005 prescribed active-learning course designs\tspring 2003 modified Socratic-style course": {
+  "label": "prescribed active-learning design vs modified Socratic teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tfull peer instruction with individual thinking and voting before peer discussion\tmodified peer instruction omitting individual thinking and voting": {
+  "label": "full peer instruction vs modified peer instruction without individual thinking and voting",
+  "treatment_is_a": true
+ },
+ "active-learning\tfull peer instruction with individual thinking and voting before peer discussion\tmodified peer instruction with individual thinking and voting skipped": {
+  "label": "full peer instruction vs modified peer instruction without individual thinking and voting",
+  "treatment_is_a": true
+ },
+ "active-learning\tindividual answer followed by peer discussion and revised answer (Q1ad)\tinitial individual answer (Q1)": {
+  "label": "individual response with peer discussion and revision vs initial individual response",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion after individual voting\tindividual responses as an indicator of understanding": {
+  "label": "peer discussion after voting vs individual response",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion before revoting\tdistraction before revoting": {
+  "label": "peer discussion before revoting vs distraction before revoting",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion before revoting\tsilent reflection before revoting": {
+  "label": "peer discussion before revoting vs silent reflection before revoting",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion on difficult questions\tpeer discussion on easy questions": {
+  "label": "peer discussion on difficult questions vs peer discussion on easy questions",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer discussion plus instructor explanation\tinstructor explanation only": {
+  "label": "peer discussion plus instructor explanation vs instructor explanation only",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer instruction\tnon-PI instruction": {
+  "label": "peer instruction vs non-peer-instruction teaching",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer instruction\tpre-instruction FCI baseline": {
+  "label": "peer instruction vs pre-instruction baseline",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer instruction\ttraditional lecture": {
+  "label": "peer instruction vs traditional lecture",
+  "treatment_is_a": true
+ },
+ "active-learning\tpeer instruction with peer discussion\tanswering concept questions individually without peer discussion": {
+  "label": "peer discussion vs individual answering",
+  "treatment_is_a": true
+ },
+ "active-learning\tprescribed active-learning with graded exercises\tmodified Socratic teaching with ungraded active-learning exercises": {
+  "label": "prescribed active-learning design with graded exercises vs modified Socratic teaching with ungraded exercises",
+  "treatment_is_a": true
+ },
+ "active-learning\tstudy-group practice exams\tindividual online practice exams": {
+  "label": "study-group practice exams vs individual online practice exams",
+  "treatment_is_a": true
+ },
+ "active-learning\tvideo and group discussion\treading aloud and lecture": {
+  "label": "video plus group discussion vs reading aloud plus lecture",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tcontrolling setting\tneutral or autonomy-supportive condition": {
+  "label": "autonomy-supportive vs controlling",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tmaternal controlling parenting\tless controlling parenting": {
+  "label": "less controlling vs controlling parenting",
+  "treatment_is_a": false
+ },
+ "autonomy-support\tneed-supportive social contexts and practices\tneed-thwarting social contexts and practices": {
+  "label": "need-supportive vs need-thwarting social context",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent autonomy and student-led organization of the group work\tteacher-directed or externally controlled group work": {
+  "label": "student-led/autonomous group work vs teacher-directed group work",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent autonomy in choosing and organizing the group work\tless autonomous or teacher-directed group work": {
+  "label": "student-led/autonomous group work vs teacher-directed group work",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent autonomy in choosing topics and organizing work\tless student autonomy or teacher-made decisions": {
+  "label": "student-led/autonomous work selection and organization vs teacher-directed decisions",
+  "treatment_is_a": true
+ },
+ "autonomy-support\tstudent autonomy in group work\tnot stated": {
+  "label": "student autonomy in group work vs unspecified comparison",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpeer discussion plus instructor explanation\tpeer discussion alone": {
+  "label": "peer discussion plus instructor explanation vs peer discussion alone",
+  "treatment_is_a": true
+ },
+ "explicit-instruction\tpeer discussion plus instructor explanation\tpeer discussion only": {
+  "label": "peer discussion plus instructor explanation vs peer discussion alone",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tFeedback Mark 1 with a completed feedback loop\tTeacher transmission of information without monitoring its use": {
+  "label": "feedback present vs feedback absent",
+  "treatment_is_a": true
+ },
+ "feedback-presence\tfeedback available\tfeedback unavailable": {
+  "label": "feedback present vs feedback absent",
+  "treatment_is_a": true
+ },
+ "feedback-type\tConcise General Feedback\tElaborated Specific Feedback": {
+  "label": "Elaborated specific feedback vs concise general feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tConcise General Feedback (CGF)\tElaborated Specific Feedback (ESF)": {
+  "label": "Elaborated specific feedback vs concise general feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tConcise General feedback\tElaborated Specific feedback": {
+  "label": "Elaborated specific feedback vs concise general feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\tESF from a high-competent peer\tother feedback conditions": {
+  "label": "Elaborated specific feedback from a high-competent peer vs other feedback conditions",
+  "treatment_is_a": true
+ },
+ "feedback-type\tElaborated Specific Feedback\tConcise General Feedback": {
+  "label": "Elaborated specific feedback vs concise general feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\tElaborated Specific Feedback (ESF) from a high-competent peer\tother feedback conditions": {
+  "label": "Elaborated specific feedback from a high-competent peer vs other feedback conditions",
+  "treatment_is_a": true
+ },
+ "feedback-type\tElaborated Specific Feedback from a high-competent peer\tOther feedback conditions": {
+  "label": "Elaborated specific feedback from a high-competent peer vs other feedback conditions",
+  "treatment_is_a": true
+ },
+ "feedback-type\tconcise general feedback\telaborated specific feedback": {
+  "label": "Elaborated specific feedback vs concise general feedback",
+  "treatment_is_a": false
+ },
+ "feedback-type\telaborated specific feedback\tconcise general feedback": {
+  "label": "Elaborated specific feedback vs concise general feedback",
+  "treatment_is_a": true
+ },
+ "feedback-type\telaborated specific feedback from a high-competent peer\tother feedback conditions": {
+  "label": "Elaborated specific feedback from a high-competent peer vs other feedback conditions",
+  "treatment_is_a": true
+ },
+ "formative-assessment\tassessment tasks generating and using feedback from varied sources across assignment stages\tnot stated": {
+  "label": "formative assessment vs no formative assessment",
+  "treatment_is_a": true
+ },
+ "gamification\tfemale-dominated leaderboard\tcontrol": {
+  "label": "Female-dominated leaderboard vs control/no leaderboard",
+  "treatment_is_a": true
+ },
+ "gamification\tfemale-dominated leaderboard\tmale-dominated leaderboard": {
+  "label": "Female-dominated leaderboard vs male-dominated leaderboard",
+  "treatment_is_a": true
+ },
+ "gamification\tgame mechanics in a virtual learning environment\tno game mechanics": {
+  "label": "Gamified vs non-gamified/traditional learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified educational contexts\tnon-gamified or traditional educational contexts": {
+  "label": "Gamified vs non-gamified/traditional learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified laboratory simulation\ttraditional teaching": {
+  "label": "Gamified vs non-gamified/traditional learning",
+  "treatment_is_a": true
+ },
+ "gamification\tgamified learning\tnon-gamified or traditional learning": {
+  "label": "Gamified vs non-gamified/traditional learning",
+  "treatment_is_a": true
+ },
+ "gamification\tsedentary competitive academic game\tstandard sedentary lesson": {
+  "label": "Gamified vs non-gamified/traditional learning",
+  "treatment_is_a": true
+ },
+ "learner-difference\t1 SD above average on number line task\taverage on number line task": {
+  "label": "above-average vs average number-line-task performance",
+  "treatment_is_a": true
+ },
+ "learning-time\tChatGPT-4o-generated MCQs\thuman-generated MCQs": {
+  "label": "ChatGPT-generated MCQs vs human-generated MCQs",
+  "treatment_is_a": true
+ },
+ "media-design\tbar graph shown after the first vote\tno bar graph shown after the first vote": {
+  "label": "bar graph shown vs no bar graph shown",
+  "treatment_is_a": true
+ },
+ "media-design\tdistribution graph shown\tdistribution graph not shown": {
+  "label": "distribution graph shown vs distribution graph not shown",
+  "treatment_is_a": true
+ },
+ "media-design\tpictorial representation (Question 1)\twritten representation (Question 30)": {
+  "label": "pictorial representation vs written representation",
+  "treatment_is_a": true
  }
 }

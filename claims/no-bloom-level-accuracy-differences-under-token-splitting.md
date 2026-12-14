@@ -50,3 +50,4 @@ Phase 2 secondary analysis of textbook-derived single-choice items coded by thre
 - [Segmenting domain content into moderate token chunks significantly improves GPT-4.1 accuracy on specialised medical board questions compared with no prior content input](token-splitting-improves-gpt41-specialised-exam-accuracy.md) — related
 - [Focus-group content analysis finds flexible e-learning video students describe cognition at four revised Bloom's taxonomy levels versus three for lecture students](elearning-video-bloom-taxonomy-levels.md) — related
 - [GPT-4 performance degrades on harder and cognitively more complex questions](gpt4-performance-degrades-on-harder-questions.md) — reports the opposite
+- [AI-generated MCQs predominantly tested lower-order Bloom's cognitive levels while human MCQs assessed more Apply and Analyse items](ai-mcqs-lower-order-bloom-levels.md) — related

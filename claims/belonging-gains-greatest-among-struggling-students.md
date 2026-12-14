@@ -67,3 +67,4 @@ GPA moderation analysis in the same experiment: "the greatest gains arose among 
 - [The utility-value intervention was most effective for students with the lowest prior GPAs, but moderation by low performance expectations was not replicated](uv-intervention-most-effective-low-prior-gpa.md) — related
 - [Delayed re-quizzing benefits final exam performance more for students who previously struggled in General Chemistry I](requizzing-benefit-lower-chemistry-students.md) — related
 - [The customized belonging intervention increased socially disadvantaged students' continuous enrollment over one and two years at a broad-access university.](customized-belonging-intervention-persistence-gains.md) — related
+- [Social belonging interventions improve enrollment, persistence, and GPA for disadvantaged students across college contexts](social-belonging-intervention-college-outcomes.md) — related

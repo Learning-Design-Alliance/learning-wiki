@@ -57,3 +57,4 @@ The authors re-ran the original Harackiewicz et al. (2016) moderated mediation m
 - [FG-URM students became particularly engaged with utility-value writing, and essay length partially mediated the intervention's effect on their course grades](uv-essay-engagement-mediates-fg-urm-grade-benefit.md) — related
 - [The utility-value intervention was most effective for students who endorsed more helping motives as reasons for attending college, though helping motives otherwise predicted lower grades](uv-intervention-most-effective-helping-motives.md) — related
 - [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](utility-value-essay-intervention-no-additional-effect.md) — related
+- [Values affirmation effects on FG students' long-term GPAs are mediated by independent themes in their essays](values-affirmation-independence-mediation.md) — related

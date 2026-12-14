@@ -53,3 +53,4 @@ In supplementary bivariate cross-lagged models for the 954-student cohort, addin
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — a broader claim this one bears on
 - [Aerobic and muscular fitness may positively predict academic achievement indirectly through motor skills.](fitness-indirect-effect-via-motor-skills.md) — related
 - [Better academic achievement predicts better motor skills, aerobic fitness, and muscular fitness one year later.](gpa-predicts-future-fitness.md) — related
+- [Body fat percentage shows no significant association with performance in any tested cognitive domain or with academic performance](body-fat-no-association-cognitive-academic.md) — related

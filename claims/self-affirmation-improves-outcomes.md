@@ -130,3 +130,5 @@ Following an earlier successful large-scale replication in the same Midwestern s
 - [Self-affirmation effects persist over time, with cumulative GPA advantages of 0.52 points by Year 9 and higher graduation and college-entry rates up to seven to nine years later](affirmation-long-term-persistence.md) — reports the opposite
 - [Approximately two-thirds of self-affirmation intervention studies show positive or context-dependent effects on adolescent educational outcomes](two-thirds-affirmation-studies-positive-effects.md) — related
 - [The belonging intervention is highly cost-effective and scalable, at approximately $1.35 per student per academic year](belonging-intervention-low-cost-scalable.md) — related
+- [Values affirmation integrated into college science courses reduces gender and social class achievement gaps, but effects are context-sensitive](values-affirmation-college-gaps.md) — related
+- [Values affirmation effects on FG students' long-term GPAs are mediated by independent themes in their essays](values-affirmation-independence-mediation.md) — a narrower finding that bears on this claim

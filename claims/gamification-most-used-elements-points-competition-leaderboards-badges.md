@@ -47,3 +47,4 @@ Systematic review synthesis of the 40 included studies' gameful designs, reporte
 ## Related Claims
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — related
 - [Points, leaderboards, and badges were the most commonly implemented motivational affordances among ten affordance categories identified in the reviewed studies](points-leaderboards-badges-most-common-affordances.md) — possibly the same claim (merge candidate)
+- [Empirical research on gamified learning is fragmented, with no identifiable pattern linking game element configurations, activities and outcomes](fragmented-gamification-research-no-pattern.md) — related

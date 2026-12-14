@@ -111,3 +111,4 @@ On the same survey question 2(a), 9% of the 202 students wrote responses with no
 - [Upper-undergraduate students hold naïve ideas of revival and decay for quantum time evolution after measurement](naive-revival-decay-ideas-quantum-time-evolution.md) — related
 - [Phase kickback was a major difficulty common to almost all interviewed students after the introductory quantum computing course](phase-kickback-major-difficulty.md) — related
 - [Finite-run frequencies fluctuate even when the quantum state and theoretical probabilities remain unchanged — a misconception systematically underemphasized in short superposition modules](finite-sampling-misconception-underemphasized.md) — related
+- [Students struggle with expectation values, including the effect of relative phases and time dependence in non-stationary states](expectation-value-misconceptions-qms.md) — related

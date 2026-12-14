@@ -59,3 +59,5 @@ RI-CLPM analysis of five annual waves (grades 5–9) from the PALMA study of 3,4
 - [Test performance predicts subsequent enjoyment, boredom, and anxiety in primary school students, but only anxiety relates reciprocally to performance](performance-predicts-subsequent-emotions.md) — related
 - [Medical students' positive emotions correlate with better diagnostic performance in a computer-based learning environment](positive-emotions-correlate-diagnostic-performance-medical-students.md) — a narrower finding that bears on this claim
 - [Math achievement reciprocally predicts subsequent emotions: grades positively predict positive emotions and negatively predict negative emotions](achievement-predicts-subsequent-emotions.md) — a broader claim this one bears on
+- [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](control-appraisals-predict-subsequent-math-emotions.md) — related
+- [Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves](math-emotions-achievement-reciprocal.md) — related

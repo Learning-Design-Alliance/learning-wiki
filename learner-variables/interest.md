@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 356 claims (256 show a difference, 57 mixed, 43 no difference) · 244 studies (107 causal, 64 associational, 26 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 62 of 244 report an effect size · 349 claims rest on one study
+> **Evidence** · 360 claims (258 show a difference, 59 mixed, 43 no difference) · 248 studies (108 causal, 66 associational, 27 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 63 of 248 report an effect size · 353 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -401,6 +401,10 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Game mechanic selection affects motivation: the numeric condition reported greater situational interest than the rule condition](../claims/numeric-mechanic-greater-situational-interest.md) [+M] — measured as an outcome of the instruction studied
 - [Personalized math problems increase effort and performance, with the largest benefits for struggling students and those low in individual interest](../claims/personalized-math-problems-improve-performance.md) [+M] — an instructional effect differs with it
 - [Utility-value writing interventions enhance science interest and grades for students with low success expectancies](../claims/utility-value-writing-intervention-science-interest.md) [~W] — measured as an outcome of the instruction studied
+- [Family values, classroom values, and teacher enthusiasm are positively related to students' within-person mathematics interest levels over time](../claims/socializer-values-within-person-interest-levels.md) [+M] — measured as an outcome of the instruction studied
+- [Prior perceived value of math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with value effects on enjoyment and boredom significant only from Time 1 to 2](../claims/value-appraisals-predict-subsequent-math-emotions.md) [~M] — measured as an outcome of the instruction studied
+- [Self-generated utility-value writing interventions improve grades and interest for struggling students in college courses](../claims/utility-value-intervention-struggling-students.md) [+M] — measured as an outcome of the instruction studied
+- [Situational interest ratings differed across lesson conditions, but interest did not moderate the TOT outcome](../claims/situational-interest-no-moderation-of-tot.md) [~M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

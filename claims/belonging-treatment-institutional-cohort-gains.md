@@ -68,3 +68,4 @@ Same institutional cohort comparison, GPA outcome: treated disadvantaged student
 - [Delivering lay theory interventions to entire incoming classes reduced institutional-level enrollment inequality at the public university](lay-theory-institutional-scale-enrollment-gap-reduction.md) — related
 - [The customized belonging intervention increased socially disadvantaged students' continuous enrollment over one and two years at a broad-access university.](customized-belonging-intervention-persistence-gains.md) — related
 - [Greater feelings of social and academic fit one year after intervention mediated the treatment's effect on disadvantaged students' enrollment through the third year.](social-academic-fit-mediates-persistence-gain.md) — related
+- [Social belonging interventions improve enrollment, persistence, and GPA for disadvantaged students across college contexts](social-belonging-intervention-college-outcomes.md) — related

@@ -68,3 +68,4 @@ Correlation analysis (Table 4) among participants in the two AI-assisted conditi
 - [Students' post-task self-assessment partially reflects their measured overreliance behavior](overreliance-self-assessment-partial-awareness.md) — related
 - [The self-serving attributional bias is large and pervasive in the general population (random-effects d = 0.96 across 503 effect sizes)](self-serving-attributional-bias-large-pervasive.md) — related
 - [Non-clinical adults, like children, are generally open to communicated knowledge and use cues to decide whom to trust](adults-open-communicated-knowledge-cues.md) — related
+- [Trust in the AI was positively correlated with overreliance on incorrect AI predictions for carb source detection but not for correct predictions](trust-correlates-with-overreliance.md) — related

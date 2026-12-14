@@ -52,3 +52,4 @@ English sentiment transfer experiment on the balanced 45,000-comment corpus; cla
 - [On Spanish sentiment, the 2026 frontier model shows no advantage over the cheap model, with Haiku zero-shot at 0.923 versus Opus zero-shot at 0.884 and the head-to-head McNemar favoring Haiku](frontier-no-spanish-sentiment-advantage-over-cheap.md) — related
 - [The star-to-sentiment labeling rule agrees with human review-level labels at Cohen's kappa 0.66 with 82% accuracy on 3,000 RateMyProfessor teacher reviews](star-label-rule-kappa-066-82-percent.md)
 - [Keyword matching outperforms zero-shot LLM classification and direct embedding on top-1-prioritising metrics for misconception diagnosis from dialogue](keyword-matching-beats-zeroshot-llm-top1-misconception.md) — related
+- [LLM classification performance is high on simple educational tasks but drops on complex ones](llm-classification-performance-varies-task-complexity.md) — related

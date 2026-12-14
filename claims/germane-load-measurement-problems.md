@@ -80,3 +80,6 @@ Narrative account of the Klepsch et al. (2017) validation using informed and na�
 - [Germane load showed a degree of negative correlation with total score and CA2, suggesting assessment policies may not reward deep reflection](germane-load-negative-correlation-ca2.md) — related
 - [Applying a learning theory is associated with validated instruments and statistically significant primary outcomes](learning-theory-associated-with-validated-instruments-and-significant-outcomes.md) — related
 - [The active item correlates strongly with the GCL scale and the passive item with the ICL scale, with weaker passive-ECL links, replicated in two studies](active-passive-correlations-gcl-icl.md) — related
+- [First-version naïve rating questionnaire reliable for ICL and ECL but invalid for GCL because learners failed to differentiate germane load levels](naive-rating-v1-gcl-invalid.md) — a narrower finding that bears on this claim
+- [The improved naïve rating questionnaire is a useful, feasible, and reliable instrument for differentiated cognitive load measurement](naive-rating-v2-useful-reliable.md) — related
+- [Pilot study identified three redesigned germane-load items that discriminate high from low GCL tasks with large effect sizes](pilot-gcl-items-discriminate.md) — related

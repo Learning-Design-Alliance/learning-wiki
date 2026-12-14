@@ -72,3 +72,4 @@ Paired-samples t-tests comparing confidence values for both orderings of the two
 - [Instructors' interaction distributions during small group time are independent of their distributions during whole class time](sg-wcd-distributions-independent.md) — related
 - [Frustration sometimes preceded persistence and sometimes co-occurred with it during debugging](frustration-precedes-cooccurs-persistence.md) — related
 - [Students pair with neighbors who share their level of understanding more than expected by chance](students-self-pair-by-similar-understanding.md) — related
+- [Need satisfaction and need frustration are asymmetric, distinct experiences rather than opposite poles of one dimension](need-satisfaction-frustration-asymmetry.md) — related

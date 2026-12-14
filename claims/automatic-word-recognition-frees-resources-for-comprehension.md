@@ -151,3 +151,4 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Reading comprehension correlates with sustained attention in high-ability students and with cognitive load in low-load students](comprehension-attention-correlation-high-group.md) — related
 - [Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization](rr-moderators-criterion-text-difficulty.md) — related
 - [No RCT evidence exists for tutor-led one-to-one word recognition or decoding instruction, or for oral language comprehension intervention, at secondary level](secondary-reading-evidence-gaps-decoding-oral-language.md) — related
+- [Novices and experts show strikingly different speed-accuracy functions in sentence verification, with experts' use of the situation model requiring more processing time](novice-expert-speed-accuracy-sentence-verification.md) — related

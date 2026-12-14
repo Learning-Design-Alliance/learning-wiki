@@ -51,3 +51,4 @@ Multi-university survey reviewed (Ref. [64]) on bound and scattering state wavef
 - [Advanced students in quantum mechanics courses show widespread difficulties sketching bound and scattering state wave functions for a finite square well](advanced-students-wave-function-sketch-difficulties.md) — a broader claim this one bears on
 - [Students hold misconceptions that an energy eigenfunction can be simultaneously a bound and a scattering state and that certain potentials allow both](bound-scattering-state-misconceptions.md) — related
 - [Advanced students commonly believe only energy eigenstates are possible wavefunctions and that any well-shaped potential allows bound states](wavefunction-and-bound-state-misconceptions-1d-qm.md) — related
+- [Students hold bound and scattering state misconceptions, believing any well-shaped potential allows bound states and that energy is always discrete](bound-scattering-state-misconceptions-qms.md) — related

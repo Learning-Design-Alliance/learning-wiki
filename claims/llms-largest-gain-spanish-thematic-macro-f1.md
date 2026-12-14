@@ -53,3 +53,4 @@ Descriptive comparison across arms on the unified 233-comment Spanish held-out s
 - [Self-hosted open-weight LLMs offer privacy, reproducibility, and environmental advantages over commercial LLM interfaces in educational ITSs](self-hosted-llm-advantages-education.md) — related
 - [State-of-the-art embedding-based keyphrase models degrade on lecture slides while TF-IDF generalizes better to them](embedding-keyphrase-models-degrade-lecture-slides.md) — related
 - [Sentence-opener-based classification of collaborative skill was imperfect, and connecting openers with closers improved classification](sentence-opener-classification-accuracy.md) — related
+- [LLM classification performance is high on simple educational tasks but drops on complex ones](llm-classification-performance-varies-task-complexity.md) — related

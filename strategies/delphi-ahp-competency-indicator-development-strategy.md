@@ -52,6 +52,7 @@ The article's methodological recipe: generate a preliminary indicator pool from 
 - [Six-step structured prioritisation strategy: exclusion criteria, Delphi filtering, significance scoring, usefulness survey, AHP combination, final selection](six-step-competency-prioritisation-strategy.md)
 - [Develop training content systematically from a literature review plus semistructured interviews with patients, healthcare professionals and counselling experts](needs-based-training-development-interviews-literature.md)
 - [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
+- [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
 
 ## Examples
 -

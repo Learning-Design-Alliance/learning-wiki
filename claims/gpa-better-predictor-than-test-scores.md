@@ -63,3 +63,4 @@ The report identifies a policy-research tension: CPS retained test-score benchma
 - [Admissions metrics (SAT, high school GPA, GMAT) correlate poorly with subsequent college grades compared with college GPA](admissions-metrics-poor-predictors-of-grades.md) — reports the opposite
 - [Prior academic achievement (e.g., HSGPA, entrance exams) is more strongly related to academic performance than SES](prior-achievement-stronger-than-ses.md) — related
 - [High school debate participation is associated with improved graduation and college-readiness outcomes for at-risk adolescents](debate-participation-at-risk-college-readiness.md) — related
+- [UW GPA and SAT verbal were the most reliable predictors of failure risk in the initial biology course, with URM and EOP students disproportionately at high risk](uw-gpa-sat-verbal-predict-biology-failure.md) — related

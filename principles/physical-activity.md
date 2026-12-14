@@ -26,7 +26,7 @@ sources:
 # Physical Activity
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 54 claims (27 for, 24 mixed, 3 against) · 42 studies (17 causal, 11 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 8 of 42 report an effect size · 48 claims rest on one study
+> **Evidence** · 56 claims (29 for, 24 mixed, 3 against) · 43 studies (18 causal, 11 quant-synthesis, 8 review, 3 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q4` · 9 of 43 report an effect size · 50 claims rest on one study
 
 ## Conditional relationship
 
@@ -159,6 +159,8 @@ Claims this page cited before it was rewritten as a conditional model, and other
 - [In acute interventions, shorter exercise bouts are associated with greater improvements in attention and cognitive flexibility](../claims/acute-shorter-bouts-more-effective.md) [~W] — attached 2026-12-13 from Haverkamp et al. (2020), which proposed "Prefer chronic physical activity interventions over acute bouts when aiming to improve cognitive outcomes and academic performance in adolescents and young adults".
 - [Daily 10-min classroom exercise breaks increased children's moderate-to-vigorous physical activity during school hours by 2.9 min per day](../claims/exercise-breaks-increase-school-mvpa-2-9-min.md) [+W] — attached 2026-12-13 from van den Berg V et al. (2019), which proposed "Implement daily short classroom exercise breaks to promote children's physical activity during school time, without adverse effect on cognitive performance".
 - [Time-on-task was significantly higher after F&V lessons than after regular control lessons (ES = 0.41), with effects emerging at the midway and end observations](../claims/fv-lessons-increase-time-on-task.md) [+W] — attached 2026-12-13 from Marijke J Mullender-Wijnsma et al. (2015), which proposed "Use physically active academic lessons to increase academic engagement and physical activity without losing academic instruction time"; tests this page's relationship.
+- [Time on task decreases after a standard sedentary lesson, is unchanged after a sedentary competitive game, and increases after both low-moderate and moderate-vigorous physically active academic games in elementary children](../claims/active-academic-lessons-increase-time-on-task.md) [+W] — attached 2026-12-14 from Grieco Lauren A. et al. (2016), which proposed "Use physically active academic lessons in elementary classrooms to raise subsequent time on task, without claiming a specific optimal intensity"; tests this page's relationship.
+- [Adding physical activity to competitive academic lessons yields a further benefit for time on task beyond the sedentary competitive game](../claims/physical-activity-benefit-beyond-enjoyable-break.md) [+W] — attached 2026-12-14 from Grieco Lauren A. et al. (2016), which proposed "Use physically active academic lessons in elementary classrooms to raise subsequent time on task, without claiming a specific optimal intensity"; tests this page's relationship.
 
 ## Claims
 

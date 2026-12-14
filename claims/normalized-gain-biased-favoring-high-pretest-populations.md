@@ -100,3 +100,4 @@ Correlational analysis of course-level effect sizes and test statistics from the
 - [Average normalized gain is nearly uncorrelated with average pretest score across diverse courses, unlike posttest and raw gain](normalized-gain-uncorrelated-with-pretest.md) — reports the opposite
 - [Normalized gain and Cohen's d are strongly but only moderately correlated, sharing 56% of their variance across concept-inventory courses](g-and-d-correlation-56-percent-shared-variance.md) — related
 - [Multiple linear regression shows pretest mean and standard deviation explain most of the difference between g and d, with the full model explaining 92% of the variance in g](mlr-pretest-statistics-explain-g-d-disagreement.md) — related
+- [Normalized gain is correlated with pretest mean and pretest standard deviation while Cohen's d is not, indicating bias in favor of high pretest populations](g-correlated-with-pretest-statistics.md) — possibly the same claim (merge candidate)

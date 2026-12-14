@@ -50,3 +50,4 @@ Multiple linear regression analysis of 287 Latvian ninth-graders from gymnasiums
 - [Differential coaching effects across academic tracks were examined by sampling German Hauptschule and Gymnasium students](pisa-coaching-track-differential-hauptschule-gymnasium.md) — related
 - [Gymnasium students were more anxious than regular-school students at baseline, but this difference disappeared by follow-up](gymnasium-anxiety-baseline-disappears.md) — related
 - [Final-exam achievement was higher than semester achievement for Latvian and foreign language but lower for mathematics](semester-versus-exam-achievement-shift.md) — related
+- [Students in the lowest German ability track (Hauptschule) show more favorable mathematics interest trajectories than students in the Realschule and Gymnasium](low-track-more-favorable-interest-trajectories.md) — related

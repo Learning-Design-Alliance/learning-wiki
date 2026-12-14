@@ -76,3 +76,4 @@ The review reports this null/unfavorable pilot; it also reports that ChatGPT and
 - [LLMs, particularly GPT-4, can match or exceed medical students' examination performance](llms-match-or-exceed-medical-students-exam-performance.md) — related
 - [The process evaluation found PBL developed pupils' oracy, communication, teamwork and research skills](pbl-process-evaluation-skills-benefits.md) — related
 - [AI-supported module used mainly as a reflective comparison tool rather than an answer provider](ai-module-reflective-scaffold-use.md) — related
+- [The article asserts ChatGPT can act as an intelligent tutor within problem-based learning while patient-based learning remains the cornerstone](chatgpt-intelligent-tutor-pbl-assertion.md) — related

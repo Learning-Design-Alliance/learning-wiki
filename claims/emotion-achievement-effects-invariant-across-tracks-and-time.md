@@ -51,3 +51,4 @@ Supplemental multi-group SEM analyses comparing models with versus without const
 - [Reciprocal emotion–achievement effects show developmental equilibrium, remaining stable across one-year intervals in elementary school](developmental-equilibrium-emotions-achievement.md) — related
 - [Enjoyment and math grades are linked by positive reciprocal effects over time](enjoyment-grades-positive-reciprocal-effects.md) — related
 - [Developmental equilibrium: paths are invariant across Years 5 through 9](developmental-equilibrium-path-invariance-years-5-9.md) — related
+- [Students in the lowest German ability track (Hauptschule) show more favorable mathematics interest trajectories than students in the Realschule and Gymnasium](low-track-more-favorable-interest-trajectories.md) — related

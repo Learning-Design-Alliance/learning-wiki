@@ -57,3 +57,4 @@ The editorial describes Näykki et al.'s exploratory study: video segmented and 
 - [Learner-chosen adaptivity in a collaboration script was feasible as guidance design, but impacted regulatory actions only among students with more advanced self-regulation skills](learner-agency-adaptive-guidance-only-advanced-regulators.md) — related
 - [Classroom-level teacher structure is linked with students' behavioral, cognitive and emotional engagement in language classes](classroom-structure-linked-three-engagement-components.md) — related
 - Tracey and Hutchinson (2019) used an exploratory mixed methods design to study the association between designers' imagined learner experiences and learners' representation of the designed activity — related
+- [Structuring the collaboration process, for example by scripting, seems unnecessary for promoting student interaction among university students](scripting-unnecessary-university-collaboration.md) — related

@@ -109,6 +109,7 @@ MTSS operationalizes prevention over remediation: the goal is to catch strugglin
 - [Schools should conduct systematic progress monitoring and small-group Tier 2 early mathematics instruction for struggling first-graders](systematic-progress-monitoring-small-group-tier2-math-strategy.md)
 - [Return graded three-tier tests, guide student reflection on learning-risk topics, and re-evaluate to monitor progress](return-tests-guide-reflection-reevaluate-risks.md)
 - [Use a time-limited small-group number sense intervention as Tier-style prevention within response-to-intervention models](number-sense-intervention-rti-prevention-strategy.md)
+- [Place students in Grade 3 and higher with low reading scores directly into highly intensive Tier 3 interventions](direct-to-tier3-older-low-scoring-students.md)
 
 ## Examples
 - **[National Center on Intensive Intervention](https://intensiveintervention.org)** — provides tools charts rating the evidence base and efficacy of academic and behavior intervention programs for Tier 3 selection.

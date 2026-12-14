@@ -53,3 +53,4 @@ The article's theoretical argument in the introduction, resting on its decay est
 - [Conventional measures of individual teachers' value added fade out very quickly](teacher-value-added-fades-quickly.md) — related
 - [Regression-adjusted longitudinal correlations imply much larger long-run skill-building effects than experimental impacts show, with TRIAD experimental impacts non-significant by fourth grade](correlational-estimates-overstate-skill-building-effects.md) — a narrower finding that bears on this claim
 - [A latent state-trait model with unmeasured persistent factors reproduces the exponential decay of experimental treatment effects that regression models miss](state-trait-model-reproduces-experimental-decay.md) — related
+- [Teacher impacts on test scores fade out rapidly in later grades, yet impacts on adult earnings re-emerge at magnitudes predicted by cross-sectional score-earnings correlations](fade-out-and-re-emergence-of-teacher-impacts.md) — related

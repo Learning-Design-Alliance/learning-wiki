@@ -58,3 +58,4 @@ Narrative review of early BFLPE studies (Marsh and Parker 1984; Marsh 1987). The
 - [Prior longitudinal and cross-cultural studies support the BFLPE's temporal development and generalizability](bflpe-longitudinal-cross-cultural-prior-evidence.md) — related
 - [School-average achievement negatively affects academic self-concept (the BFLPE) in all 26 countries studied](bflpe-negative-school-average-achievement-26-countries.md) — related
 - [Negative effects of school-average achievement on math self-concept (BFLPE)](bflpe-school-average-achievement-negative-msc.md) — a narrower finding that bears on this claim
+- [The study provides the first longitudinal evidence that ability grouping relates to mathematics interest development, corroborating the BFLPE for academic interest](bflpe-longitudinal-evidence-math-interest.md) — related

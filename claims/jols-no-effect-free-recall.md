@@ -92,3 +92,5 @@ Meta-analysis across the paper's experiments (k = 2, N = 88 for related free rec
 - [Making JOLs is not a neutral act: metacognitive ratings reactively affect subsequent learning, so experiments need judgment-free conditions](jol-reactivity-requires-judgment-free-control-condition.md) — a broader claim this one bears on
 - [Making JOLs with complete words did not significantly enhance interim recall of new List-5 material compared to restudy](jol-complete-words-no-list5-interim-benefit.md) — related
 - [Test type significantly moderates JOL reactivity, which is larger on cued recall and recognition than on free recall](test-type-moderates-jol-reactivity.md) — related
+- [On mixed lists in Experiment 2, the increased relatedness effect was driven primarily by positive reactivity](jol-mixed-list-positive-reactivity-exp2.md) — reports the opposite
+- [JOL reactivity is eliminated on pure lists of solely related or solely unrelated pairs](jol-reactivity-eliminated-pure-lists.md) — possibly the same claim (merge candidate)

@@ -50,3 +50,4 @@ Video qualitative analysis of 14 group recordings from 36 students produced 379 
 - [Regulatory sequencing in synchronous CSCL: cognitive interactions initiate cycles, co-regulation iterates with task execution, and SSRL follows socio-emotional interactions](regulation-sequencing-pattern-synchronous-cscl.md) — related
 - Video-supported collaborative learning research falls into four major categories, with observation and collaborative analysis the most popular and video-supported synchronous collaboration the least utilized — related
 - [Real-time, online-controlled observing sessions foster team-building and synchronous collaborative working among distance learners](real-time-observing-team-building.md) — related
+- [Team and task regulation, including self-set deadlines, task division, and frequent face-to-face meetings, was the most frequently mentioned process factor](team-task-regulation-self-regulation.md) — related

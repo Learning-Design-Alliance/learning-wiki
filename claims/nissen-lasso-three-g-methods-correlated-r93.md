@@ -48,3 +48,4 @@ Correlational and scatter-plot comparison (Figure 1, Table II) of the three norm
 - [Normalized gain and Cohen's d are strongly but only moderately correlated, sharing 56% of their variance across concept-inventory courses](g-and-d-correlation-56-percent-shared-variance.md) — related
 - [The three methods for calculating normalized gain are highly correlated (r ≥ 0.93)](three-normalized-gain-methods-highly-correlated.md) — possibly the same claim (merge candidate)
 - [WGS and RLG correlate strongly in both empirical (r=0.93) and simulated (r=0.92) datasets, with correlations identical across µ-values](wgs-rlg-strong-correlation.md) — related
+- [The three methods of calculating normalized gain (g, gI, and c) are highly correlated (r≥0.93), with the largest disagreements occurring when gI was much lower](normalized-gain-methods-correlations-nissen-2016.md) — possibly the same claim (merge candidate)

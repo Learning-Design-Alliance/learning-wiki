@@ -48,3 +48,4 @@ GEE analysis of near and far transfer performance in the randomized study, predi
 - [Both peer instruction and self-explanation significantly improve post-test comprehension scores relative to pre-test](pi-and-se-improve-comprehension-prepost.md) — related
 - [Peer instruction outperforms self-explanation in improving comprehension of physiological concepts in first-year medical students](pi-outperforms-se-physiology-comprehension.md) — reports the opposite
 - [Both text incongruency and knowledge inaccuracy produce increased reading times on target sentences](incongruency-accuracy-reading-time-effects.md) — related
+- [Peer instruction improves students' ability to solve novel problems and transfer knowledge](pi-improves-problem-solving-transfer.md) — related

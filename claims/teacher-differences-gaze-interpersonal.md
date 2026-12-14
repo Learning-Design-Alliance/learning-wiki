@@ -88,3 +88,4 @@ The per-teacher analysis found Fred's results differed from the others: "the stu
 - [Student-started eye contacts occur when teacher agency is low, and their durations increase as teacher agency decreases](student-started-eye-contacts-low-agency.md) — reports the opposite
 - [Teacher gazes at student faces and teacher-started eye contacts occur during high teacher agency, and teacher-started eye contacts are shorter when agency is higher](teacher-gazes-high-agency.md) — related
 - [Teachers and students use gaze to express agency and communion during classroom problem-solving](haataja-gaze-agency-communion.md) — a broader claim this one bears on
+- [Pairwise synchrony is highest with the face-to-face eye-contact partner, and mutual closeness predicts synchrony only for adjacent face-to-face pairs](eye-contact-partner-highest-synchrony.md) — related

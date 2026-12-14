@@ -71,3 +71,4 @@ The comment's Empirical section asserts, citing cross-societal genetics work, th
 - Adjusting published twin-study ACE estimates for assortative mating raises mean heritability by about 17 points and lowers shared environmental estimates by about 16 points — related
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
 - [Heritability estimates are population-specific parameters, and the heritability of cognitive skills rises gradually through childhood and adolescence](heritability-population-specific-rises-through-childhood.md) — related
+- [Preschool delay-of-gratification wait time predicts self-control ratings and outcomes more than a decade later](delay-of-gratification-wait-time-predicts-later-outcomes.md) — related

@@ -69,3 +69,4 @@ Review synthesis in Results §3.3: six of the 40 studies reported decreased moti
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — possibly the same claim (merge candidate)
 - [Review reports contradictory findings in prior literature on whether gamification yields long-term benefits for motivation and learning outcomes](prior-literature-contradictory-long-term-benefits-gamification.md) — related
 - [Scoping review of 33 studies finds increased motivation was the most frequently reported outcome of gamified applications in TEFL](scoping-review-gamification-tefl-motivation-most-reported-outcome.md) — related
+- [The review finds insufficient evidence to support the long-term benefits of gamification in educational contexts](insufficient-evidence-long-term-benefits-gamification.md) — related

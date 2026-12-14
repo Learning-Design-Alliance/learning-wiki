@@ -69,3 +69,4 @@ Experiment 5, first two presentations: the presentation  pair type interaction f
 - [Test experience alleviates the foresight bias more effectively than study experience](test-experience-beats-study-experience-for-debiasing.md) — related
 - [LFA discovered that backward application of the circle area formula is a distinct, harder skill with no transfer from forward application](lfa-circle-area-backward-separate-skill.md) — related
 - [Backward reasoning problems are significantly more difficult than forward reasoning problems on cross product direction questions](backward-reasoning-harder-than-forward-cross-product.md) — related
+- [In Experiment 3, study choices followed JOLs rather than recall for forward and backward associative pairs](exp3-choice-follows-jols-not-recall.md) — related

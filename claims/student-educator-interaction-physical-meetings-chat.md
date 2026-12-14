@@ -50,3 +50,4 @@ The review's interaction theme reports that "Physical meetings and chatting duri
 - Research output on digital histology and pathology teaching increased steadily from 2013 to 2024, with first-year medical students the most frequently studied group — related
 - [Face-to-face components are used mainly for orientation while monitoring of learning progress is carried out online](f2f-orientation-online-monitoring-division.md) — related
 - [Parents of dental students reported maintained interaction and focus during online classes and mostly favored blended learning](parents-perceptions-tbl-blended-preference.md) — related
+- [Team and task regulation, including self-set deadlines, task division, and frequent face-to-face meetings, was the most frequently mentioned process factor](team-task-regulation-self-regulation.md) — related

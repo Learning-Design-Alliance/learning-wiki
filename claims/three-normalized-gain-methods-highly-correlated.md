@@ -53,3 +53,5 @@ Comparison of the three normalized gain calculation methods across courses in th
 - [Normalized gain (g) and Cohen's d lead to different inferences about student learning on concept inventories](normalized-gain-and-cohens-d-lead-to-different-inferences.md) — related
 - [The tied-score group mean individual normalized gain equals the Hake normalized gain computed from the group's mean pretest and posttest scores](tied-group-gain-equivalence.md) — related
 - [The three common methods for calculating normalized gain (g, gI, and c) are highly correlated at r of at least 0.93, so choice of method made little difference in this dataset](nissen-lasso-three-g-methods-correlated-r93.md) — possibly the same claim (merge candidate)
+- [Normalized gain and Cohen's d share only about half their variance (r=0.75, p<0.001) across concept inventory course data](g-and-d-correlation-56-percent-shared-variance.md) — related
+- [The three methods of calculating normalized gain (g, gI, and c) are highly correlated (r≥0.93), with the largest disagreements occurring when gI was much lower](normalized-gain-methods-correlations-nissen-2016.md) — possibly the same claim (merge candidate)

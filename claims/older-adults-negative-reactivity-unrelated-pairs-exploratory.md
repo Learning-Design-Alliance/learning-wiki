@@ -52,3 +52,6 @@ Exploratory post hoc tests following a non-significant three-way interaction: fo
 - [Making judgments of learning produced overall negative reactivity: participants making JOLs recalled fewer word pairs than participants not making JOLs](jol-negative-reactivity-overall.md) — a broader claim this one bears on
 - [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) — related
 - [JOLs benefit related pairs more than unrelated pairs, though this pair-type moderation did not reach the alpha threshold](pair-type-moderates-jol-reactivity.md) — related
+- [A high-powered Experiment 3 confirms positive reactivity is significant while negative reactivity is not](jol-positive-reactivity-high-powered-replication.md) — related
+- [JOL reactivity is eliminated on pure lists of solely related or solely unrelated pairs](jol-reactivity-eliminated-pure-lists.md) — related
+- [With self-paced study, the increased relatedness effect did not reach significance in Experiment 1](jol-reactivity-self-paced-nonsignificant.md) — related

@@ -53,3 +53,4 @@ Multilevel (PROC MIXED) analysis of 177 children's kindergarten-to-fifth grade a
 - [Visuospatial memory did not predict word reading achievement in any grade, providing a discriminative contrast with mathematics](visuospatial-memory-not-predict-word-reading.md) — related
 - [Visuo-spatial working memory and inhibition jointly predict mathematics performance in 9–10-year-old children](visuospatial-wm-inhibition-predict-maths.md) — related
 - [Math achievement at the end of first grade is predicted by fluid intelligence, visuospatial working memory, and symbolic numerical representation](math-achievement-t1-predictors.md) — related
+- [Working memory span scores increased substantially from first to fifth grade and differed across achievement groups, with a significant three-way group-by-year-by-component interaction](working-memory-growth-group-three-way-interaction.md) — related

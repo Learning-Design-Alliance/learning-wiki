@@ -63,3 +63,5 @@ Combined growth model of the 612-student sample (quadratic factors for math, lin
 - [Adolescents experiencing a 'can't but should' mismatch in classroom decision making showed the largest declines in intrinsic interest in math](cant-but-should-mismatch-intrinsic-interest-decline.md) — related
 - [Math homework effort declines with age across grade levels](math-effort-declines-with-age.md) — related
 - [Within a 3-year teacher-expectation intervention, students' mathematics self-concept increased slightly over time instead of declining with age](math-self-concept-increase-not-decline-in-intervention.md) — reports the opposite
+- [Boys report higher mathematics interest than girls across grades 5-9, with a steeper decline for girls around grade 7 but no gender difference in trajectory curvature](gender-gap-math-interest-levels-similar-trajectories.md) — related
+- [Adolescents' mathematics interest declines curvilinearly from grades 5 to 9, decreasing steeply through grade 7 and then plateauing](math-interest-quadratic-decline-grades-5-9.md) — related

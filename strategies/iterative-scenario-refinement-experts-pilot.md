@@ -50,6 +50,7 @@ The article demonstrates a concrete refinement recipe: build the scenario from e
 - [Use closed beta-testing with anonymous postsession questionnaires to refine VR educational software](closed-beta-testing-vr-education-refinement.md)
 - [Implement four user-suggested improvements when deploying interactive clinical avatar simulations](avatar-implementation-improvement-strategy.md)
 - [Refine the integrated model with richer visual materials, clear team roles, and hyperlinked entry queries](mcd-pbl-improvement-suggestions.md)
+- [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
 
 ## Examples
 -

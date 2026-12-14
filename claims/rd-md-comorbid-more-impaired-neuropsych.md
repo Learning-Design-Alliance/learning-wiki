@@ -58,3 +58,4 @@ Group comparisons (ANOVA/chi-square) in the CLDRC twin sample of 241 RD-only, 18
 - [Math difficulties are more strongly associated with social isolation than reading difficulties, and peer dislike of readers with RD is explained by ADHD symptoms](md-social-isolation-rd-peer-dislike-adhd.md) — related
 - [Group differences in math skills between LD and comorbid groups are more pronounced in symbolic than non-symbolic math tasks](math-group-differences-symbolic-tasks.md) — related
 - [Co-occurring MD and RD follows an additive pattern: growth patterns combine the math patterns of MD and the reading patterns of RD with no compounding cross-domain impairment](additive-co-occurrence-growth-patterns.md) — related
+- [RAN and concept formation are uniquely associated with comorbid LD in cognitive profiles based on lower-order skill definitions](ran-concept-formation-unique-comorbid-profile.md) — a narrower finding that bears on this claim

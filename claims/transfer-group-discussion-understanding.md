@@ -48,4 +48,4 @@ Experiment 3: 98 university students solved two transfer problems individually a
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
--
+- [Peer instruction improves students' ability to solve novel problems and transfer knowledge](pi-improves-problem-solving-transfer.md) — related

@@ -65,3 +65,4 @@ The only entry here is a policy report's narrative summary of Cohen et al. (2009
 - [Stereotype threat does little to explain subgroup differences in selection contexts](stereotype-threat-not-supported-in-selection.md) — related
 - [Limited skill transfer is not explained by stress, stereotype threat, incentives, or hints](transfer-gap-not-explained-by-confounds.md) — related
 - [Self-affirmation interventions improve academic performance, with GPA gains of 0.24-0.34 points and achievement-gap reductions of 45-50% in positive studies](affirmation-gpa-gains-gap-reductions.md) — related
+- [Values affirmation effects on FG students' long-term GPAs are mediated by independent themes in their essays](values-affirmation-independence-mediation.md) — a narrower finding that bears on this claim

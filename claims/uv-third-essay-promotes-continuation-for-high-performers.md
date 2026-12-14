@@ -51,3 +51,4 @@ Logistic regression within the fully crossed 2×2×2 design on continuation to t
 - [Timing of a single UV essay is moderated by prior performance: early UV essays help low performers, late UV essays help high performers](uv-timing-moderated-by-prior-gpa.md) — related
 - [CoC participants persisted into and performed better in subsequent biology courses, especially students with low and medium preparedness](coc-improves-persistence-future-courses.md) — related
 - [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](utility-value-essay-intervention-no-additional-effect.md) — related
+- [Utility-value intervention dosage: at least one assignment improved grades and STEM persistence, with three assignments yielding the highest grades](utility-value-dosage-stem-persistence.md) — a broader claim this one bears on

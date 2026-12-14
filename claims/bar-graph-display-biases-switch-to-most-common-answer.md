@@ -51,3 +51,4 @@ Chi-square analysis of 4182 student-response combinations from a crossover desig
 - [In a post hoc analysis, the bar-graph bias was stronger on harder questions than on easier questions](bar-graph-bias-stronger-on-harder-questions.md) — a narrower finding that bears on this claim
 - [Clicker participation did not differ between the bar-graph and no-graph treatments, ruling out participation as a confound](no-participation-difference-between-treatments.md) — related
 - [Asking students to draw a graph before showing multiple-choice options leads to a significantly higher percentage ultimately answering the clicker question correctly](draw-graph-first-improves-clicker-answers.md) — related
+- [Showing the answer distribution after the first vote biases students toward the most common answer, though findings are mixed across studies](pi-bar-graph-consensus-bias.md) — possibly the same claim (merge candidate)

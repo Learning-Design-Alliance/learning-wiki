@@ -47,3 +47,4 @@ Same 80-participant randomized controlled experiment; self-efficacy was measured
 ## Related Claims
 - [Alpha neurofeedback via a low-cost single-channel BCI improves university students' algebra performance more than sham feedback](alpha-neurofeedback-improves-algebra-performance.md) — related
 - [Alpha neurofeedback increases prefrontal alpha power more than sham feedback](alpha-neurofeedback-increases-frontal-alpha-power.md) — related
+- [Combined training is probably efficacious, neurofeedback possibly efficacious, and cognitive training experimental](ti-treatments-evidence-levels.md) — related

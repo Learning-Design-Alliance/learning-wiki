@@ -95,3 +95,4 @@ FCI administered as pre-test at the start of CLASP A and post-test at the end of
 - [In a multi-institution survey, 90% of Peer Instruction courses fell in Hake's medium-g normalized-gain range with a class-average gain of 0.39, and over 80% of instructors planned to continue using PI](pi-survey-multi-institution-gains-and-adoption.md) — related
 - [The IE-versus-traditional gain difference is not sensitive to the fraction of course time spent on mechanics](gain-advantage-insensitive-to-mechanics-time-fraction.md) — related
 - [PBL produced significantly higher FCI mechanics achievement than traditional instruction in Group Two and Overall, but not in Group One after Bonferroni correction](pbl-fci-achievement-gain-high-school-physics.md) — related
+- [Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines](pi-larger-normalized-learning-gains-than-lecture.md) — related

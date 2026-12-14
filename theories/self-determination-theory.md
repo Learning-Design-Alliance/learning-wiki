@@ -293,6 +293,7 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Precede non-obligatory e-learning with face-to-face education that explains the subject's importance to enhance autonomous motivation and participation](../strategies/face-to-face-rationale-before-elearning.md)
 - [Design an embodied pedagogical agent students can form personal attachment to, and game-like autonomy rewards, to support engagement](../strategies/genie-agent-attachment-and-autonomy-rewards-strategy.md)
 - [Apply motivation theory in practical courses by providing choices, setting challenging goals, and emphasizing career relevance](../strategies/motivation-theory-strategies-practical-courses.md)
+- [Support internalization by meeting learners' needs rather than pressuring compliance, since pressured self-control breaks down](../strategies/support-internalization-through-need-satisfaction.md)
 
 ## Key Sources
 - Deci, E. L., & Ryan, R. M. (2000). The "what" and "why" of goal pursuits: Human needs and the self-determination of behavior. *Psychological Inquiry, 11*(4), 227-268. [https://doi.org/10.1207/S15327965PLI1104_01](https://doi.org/10.1207/S15327965PLI1104_01)

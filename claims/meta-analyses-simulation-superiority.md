@@ -67,3 +67,4 @@ The review reports Cook and colleagues' 2012 comparative meta-analysis finding s
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — possibly the same claim (merge candidate)
 - [Ma et al. (2014) meta-analysis: step-based ITSs outperformed no tutoring and large-group teacher-led instruction, but showed no differences against small-group or one-to-one human tutoring](ma-2014-its-beats-no-tutoring-large-group-not-small-or-one-to-one.md) — related
 - [T-ES effects on knowledge and expert-rated outcomes remained similar to the 2011 Cook et al. meta-analysis despite stricter didactic-teaching control groups](tes-effects-similar-to-cook-2011-update.md) — related
+- [Meta-analyses establish a medium positive effect for simulation-based medical training compared with other forms of training](medium-positive-effect-simulation-based-medical-training.md) — related

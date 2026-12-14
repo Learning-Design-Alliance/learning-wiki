@@ -78,3 +78,4 @@ Manual content analysis of 115 question papers from University of Agriculture Fa
 - [After controlling for Bloom’s level, question familiarity had no effect on MLab exam performance, while Bloom’s level was a significant predictor](bloom-level-predicts-familiarity-does-not.md) — related
 - [Apps were used mainly for low levels of Bloom's taxonomy (knowledge and comprehension), with evaluation activities rare](mlw-apps-low-bloom-levels.md) — related
 - [Curriculum and test analyses using the original taxonomy repeatedly showed heavy emphasis on Knowledge-category objectives](original-taxonomy-analyses-knowledge-emphasis.md) — a broader claim this one bears on
+- [AI-generated MCQs predominantly tested lower-order Bloom's cognitive levels while human MCQs assessed more Apply and Analyse items](ai-mcqs-lower-order-bloom-levels.md) — related

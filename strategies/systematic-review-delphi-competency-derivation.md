@@ -58,6 +58,7 @@ The article describes a novel methodological approach combining a mixed-methods 
 - [Use a modified Delphi expert-consensus process to identify, define, and weigh the steps of a procedure-specific assessment score](modified-delphi-score-development-strategy.md)
 - [Use quantitative work analysis (O*NET questionnaires) to generate local competency frameworks](quantitative-work-analysis-local-competency-framework.md)
 - [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
+- [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
 
 ## Examples
 -

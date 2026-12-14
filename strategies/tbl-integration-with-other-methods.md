@@ -71,6 +71,7 @@ The authors recommend integrating TBL with other teaching methods such as Proble
 - [Combine learning approaches, orientations, and instruction duration to maximize STEM education effectiveness](combine-approaches-duration-stem-effectiveness.md)
 - [Integrate case-based learning with problem-based learning in clinical nursing teaching](integrate-cbl-with-pbl-nursing.md)
 - [Adopt a blended model combining online modules with in-class learning rather than online modules alone](blended-model-over-modules-alone-pharmacy.md)
+- [Integrate ChatGPT with PBL, TBL, and CBL using collaborative exercises and feedback mechanisms to balance individual and team contributions](chatgpt-collaborative-integration-strategy.md)
 
 ## Examples
 -

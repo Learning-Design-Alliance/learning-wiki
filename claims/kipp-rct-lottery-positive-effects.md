@@ -71,3 +71,4 @@ Tuttle et al. (2015) randomized controlled trial: 891 lottery applicants (459 of
 - [Oversubscription is prevalent among charter middle schools, enabling lottery-based evaluation](oversubscribed-charter-middle-schools-prevalence.md) — related
 - [In the earlier National Evaluation of Charter Middle Schools, admission to about 30 charter middle schools produced no significant average effects on achievement, though some schools improved achievement](charter-middle-schools-no-average-achievement-effect.md) — related
 - [Two student-level randomized studies in California, Maine, and Minnesota high schools found significant positive impacts on NWEA MAP reading (average effect size +0.09)](barr-student-level-rcts-nwea-map-reading-009.md) — related
+- [KIPP charter school students outscore matched controls on homework time and achievement but not on self-report self-control items, illustrating reference bias across schools](kipp-self-report-reference-bias.md) — related

@@ -57,3 +57,5 @@ Meta-analysis of 4,561 effect sizes from 881 independent samples (N = 443,556) e
 - [Competence is the strongest independent psychological predictor of AI literacy performance, followed by autonomy; relatedness has no significant independent effect](competence-strongest-predictor-relatedness-null.md) — related
 - [Autonomy shows a strong content signal: 53 of 64 outcomes satisfy the a priori autonomy rule, with exceptions for self-efficacy (competence) and collegial support (relatedness)](autonomy-content-signal-c2.md) — related
 - [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related
+- [BPNT's universality claim is 'universality without uniformity': need effects hold across demographics and cultures while pathways to fulfillment vary](bpnt-universality-without-uniformity.md) — related
+- [Pursuit of extrinsic goals relates to diminished need satisfaction and increased need frustration, explaining their detrimental well-being effects](extrinsic-goal-pursuit-increases-need-frustration.md) — related

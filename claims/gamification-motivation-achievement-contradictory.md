@@ -49,3 +49,4 @@ The review's synthesis of studies on gamification and achievement. It attributes
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — a narrower finding that bears on this claim
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — related
 - [Gamification's short-term performance advantages over control groups do not necessarily translate into sustained improvements in final learning outcomes](short-term-gains-not-sustained-outcomes-gamification.md) — related
+- [The review finds insufficient evidence to support the long-term benefits of gamification in educational contexts](insufficient-evidence-long-term-benefits-gamification.md) — related

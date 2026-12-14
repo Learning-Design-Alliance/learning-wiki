@@ -84,3 +84,5 @@ The article reports, citing Zhang et al. (2016), a team-composition study whose 
 - [Students devise three forward-propulsion methods, and propeller propulsion usually fails under load](three-propulsion-methods-propeller-fails-loaded.md) — related
 - [Simulations predict higher final knowledge when students form clusters than when working individually, with low-achieving students most favored](cluster-formation-improves-simulated-achievement.md) — related
 - [Collaborating learners can overcome individual working memory limitations (collective working memory effect)](collaborative-learning-collective-working-memory-advantage.md) — related
+- [Dense, complex, open, and relevant group tasks that require students to create something new contribute to effective collaboration](challenging-open-complex-tasks-collaboration.md) — related
+- [Instructional support effective for low prior knowledge learners can be less effective or detrimental for high prior knowledge learners (expertise reversal)](expertise-reversal-prior-knowledge-simulation-support.md) — related

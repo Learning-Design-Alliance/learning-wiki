@@ -93,3 +93,4 @@ Quasi-experimental comparison of 222 students in introductory physics courses ta
 - [TTU students in the inquiry-based algebra-based course showed FCI gains of about 30% absolute and normalized gain about 0.4, significantly better than traditionally taught TTU classes](fci-gains-inquiry-algebra-based-ttu.md) — related
 - [PBL produced significantly higher FCI mechanics achievement than traditional instruction in Group Two and Overall, but not in Group One after Bonferroni correction](pbl-fci-achievement-gain-high-school-physics.md) — related
 - [Metacognitive instruction improved far transfer on a delayed conceptual physics test](metacognitive-instruction-far-transfer-fci.md) — related
+- [Peer instruction produces larger normalized learning gains on concept inventories than traditional lecture across STEM disciplines](pi-larger-normalized-learning-gains-than-lecture.md) — related

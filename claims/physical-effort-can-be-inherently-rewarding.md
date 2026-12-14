@@ -49,3 +49,4 @@ The review reports Bernacer et al. (2019), who assigned participants to an exerc
 - [Exerted physical effort adds value to outcomes](exerted-effort-adds-value-to-outcomes.md) — related
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — related
 - [Students perceiving high task value exert greater effort and achieve more than students perceiving low value](high-task-value-effort-achievement.md) — related
+- [The inherent value of the end product, rather than the grade, stimulated student achievement in these group assignments](end-product-value-over-grades-motivates.md) — related

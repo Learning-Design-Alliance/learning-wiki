@@ -71,3 +71,4 @@ Qualitative findings from interviews and focus groups: "some students reported f
 - [Leaderboards prompt upward comparison with group members, continued effort, and forum-based opinion comparison in fully online courses](leaderboard-upward-comparison-and-effort-perceptions.md) — related
 - [Competitive gamification elements produced mixed motivation: badges and trophies demotivated some students and awards did not provide equal opportunities](leaderboard-badges-mixed-motivation-efl-gamification.md) — related
 - [Students perceived the leaderboard as a source of controlled motivation and self-competition rather than autonomy](students-perceive-leaderboard-controlled-motivation-self-competition.md) — related
+- [Gamification effects differ across demographic groups: reported null effects for female students and leaderboard stereotype threat](gamification-demographic-group-differences.md) — related

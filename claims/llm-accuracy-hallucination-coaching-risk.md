@@ -89,3 +89,4 @@ The review cites task- and model-specific accuracy investigations (Ding et al.; 
 - [ChatGPT-3.5's explanations were rated effective, detailed, and comprehensible across four studies](chatgpt-explanations-rated-effective.md) — related
 - [The LLM-based simulation produced no significant safety concerns, and GPT-4 Turbo reduced fabrications to a practical level compared with GPT-3.5 Turbo](llm-simulation-safety-fabrications.md) — related
 - [ChatGPT showed high answer-explanation concordance, with concordance significantly greater among accurate than inaccurate responses](chatgpt-high-answer-explanation-concordance.md) — a narrower finding that bears on this claim
+- [Expert reviewers found more factual inaccuracies, irrelevance, inappropriate difficulty and duplication in AI-generated MCQs than human-generated MCQs](expert-review-ai-mcq-quality-flaws.md) — a narrower finding that bears on this claim

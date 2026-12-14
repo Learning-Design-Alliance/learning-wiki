@@ -65,3 +65,4 @@ WWC review of four studies; Table 4 rates ELA achievement "Positive effects" wit
 - [Impacts of charter middle schools on achievement varied considerably across schools and students](charter-middle-school-impacts-varied-considerably.md) — related
 - [Students in single-discipline courses begin the year with higher achievement, roughly three or four points across subjects](single-discipline-students-higher-baseline.md) — related
 - [KIPP charter schools have potentially positive effects on science achievement for middle and high school students](kipp-potentially-positive-science.md) — related
+- [KIPP charter school students outscore matched controls on homework time and achievement but not on self-report self-control items, illustrating reference bias across schools](kipp-self-report-reference-bias.md) — related

@@ -71,3 +71,4 @@ LLM-assisted four-round thematic analysis of end-of-activity reflections (Table 
 - [Scaffolding-guided augmentation improves pedagogical effectiveness and robustness of the dialogue model](singakids-scaffolding-guided-augmentation.md) — related
 - [Instructors prefer an interactive system delivering brief 1–2 hour pedagogical prompting instruction, with both prompt selection and prompt writing](instructor-preferred-interactive-select-then-write-design.md) — related
 - [Thematic analysis of student reflections identifies four themes on AI integration, including human-AI synergy and over-reliance risks](gci-reflections-four-themes.md) — related
+- [A trade-off exists between acceptability of the human-AI interface and its effectiveness at reducing overreliance: participants preferred and trusted the designs that reduced overreliance the most the least](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related

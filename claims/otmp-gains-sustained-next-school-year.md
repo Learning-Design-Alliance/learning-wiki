@@ -87,3 +87,4 @@ Within-group tests at the year-2 month-4 assessment: COSS-P scores "remained sig
 - [OST showed better long-term maintenance than PATHKO on parent-rated organizational functioning, with stable homework problems in OST versus a significant increase in PATHKO](ost-better-maintenance-coss-p-homework.md) — related
 - [OST was superior to the performance-based intervention PATHKO only on parent-rated organizational functioning, with the treatments largely comparable on other outcomes](ost-pathko-differ-only-parent-coss.md) — related
 - [PATHKO, a performance-based contingency management intervention, was superior to wait-list control on most outcomes but not on academic proficiency or the BASC](pathko-beats-waitlist-except-academic-proficiency.md) — related
+- [Organization training met criteria for a well-established treatment for youth with ADHD](organization-training-well-established-adhd.md) — a broader claim this one bears on

@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 211 claims (137 show a difference, 47 mixed, 27 no difference) · 100 studies (54 associational, 19 review, 12 causal, 10 quant-synthesis, 5 theoretical), `q1`–`q4` · 35 of 100 report an effect size · 211 claims rest on one study
+> **Evidence** · 214 claims (139 show a difference, 48 mixed, 27 no difference) · 101 studies (54 associational, 19 review, 12 causal, 10 quant-synthesis, 6 theoretical), `q1`–`q4` · 35 of 101 report an effect size · 214 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).
@@ -249,6 +249,9 @@ Personality traits are relatively stable individual differences, most often meas
 - [Higher extraversion, agreeableness and conscientiousness, and lower neuroticism, are associated with high life skills among trainees](../claims/big-five-traits-associated-life-skills-lstcp.md) [+W] — learners who differ on it differ in outcomes
 - [Conscientiousness is a significant predictor of academic success in medical school across prospective longitudinal studies.](../claims/conscientiousness-predicts-medical-school-academic-success.md) [+M] — learners who differ on it differ in outcomes
 - [Conscientiousness predicts preclinical academic performance but is linked with worse performance in the clinical years in the Nottingham study.](../claims/conscientiousness-preclinical-not-clinical-years.md) [~M] — learners who differ on it differ in outcomes
+- [Deliberate practice mediates the effect of grit on final ranking in the National Spelling Bee](../claims/grit-deliberate-practice-mediation-spelling-bee.md) [+M] — learners who differ on it differ in outcomes
+- [Grit predicts completion of challenging long-term goals such as on-time graduation, military retention, and teacher retention and effectiveness](../claims/grit-predicts-goal-completion.md) [+M] — learners who differ on it differ in outcomes
+- [Self-control and grit are strongly correlated but separable, with domain-specific predictive dissociations](../claims/self-control-grit-predictive-dissociation.md) [~M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

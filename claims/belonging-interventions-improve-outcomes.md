@@ -130,3 +130,4 @@ Open questions include durability (whether effects persist beyond the transition
 - [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related
 - [Belonging uncertainty before college predicted lower first-year persistence among urban charter graduates](belonging-uncertainty-predicted-charter-persistence.md) — related
 - [Social-belonging intervention gains in first-year full-time completion were greatest for groups whose college context afforded more opportunities to belong](belonging-gains-greatest-where-context-affords-belonging.md) — related
+- [Social belonging interventions improve enrollment, persistence, and GPA for disadvantaged students across college contexts](social-belonging-intervention-college-outcomes.md) — a broader claim this one bears on

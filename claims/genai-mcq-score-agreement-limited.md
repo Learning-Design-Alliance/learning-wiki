@@ -70,3 +70,4 @@ Bland-Altman agreement analysis of paired total scores from the same evaluation.
 - [Bland-Altman analysis shows a systematic positive bias of about 10 percentage points in favor of GRS over checklists](bland-altman-grs-positive-bias-osce.md) — related
 - [Bland–Altman analysis shows systematic bias and wide limits of agreement, with AI tending to assign slightly higher scores than the expert across most criteria](bland-altman-ai-higher-scores-poor-interchangeability.md) — related
 - [Bland–Altman analysis shows peer and instructor scores agree closely, with limits of agreement from -1.17 to +1.16](bland-altman-agreement-peer-instructor.md) — related
+- [Agreement and correlation between candidate performance on AI-generated and human-generated MCQs were only moderate, suggesting limited interchangeability](moderate-agreement-ai-human-mcq-performance.md) — possibly the same claim (merge candidate)

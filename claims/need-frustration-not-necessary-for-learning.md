@@ -65,3 +65,4 @@ Narrative review argument synthesizing research on autonomous motivation, flow, 
 - Working with LEGO Mindstorms robots was highly engaging and motivating for students, but produced stress, insecurity about theoretical knowledge, and logistical frustration — related
 - [Troubleshooting was a significant part of UREs, often cited as where the most learning occurred, and the most common response for needed preparation](troubleshooting-central-ure-learning.md) — related
 - [Inductive learning from examples does not necessarily lead to generalization, which the authors argue is neither sufficient nor necessary](inductive-learning-examples-without-generalization.md) — related
+- [Pursuit of extrinsic goals relates to diminished need satisfaction and increased need frustration, explaining their detrimental well-being effects](extrinsic-goal-pursuit-increases-need-frustration.md) — related

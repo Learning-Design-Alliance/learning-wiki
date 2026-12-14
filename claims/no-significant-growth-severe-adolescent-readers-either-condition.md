@@ -71,3 +71,4 @@ Authors' interpretation of the repeated measures ANOVA of pre/post standard scor
 - [Interventions for struggling readers in the 1930s were universally successful in raising reading grade-equivalent scores regardless of approach](1930s-interventions-universally-raised-ge-scores.md) — reports the opposite
 - [Typical readers outperformed Tier 2 students on all measures at both pretest and posttest, indicating the gap with typical peers was not closed](gap-with-typical-readers-not-closed.md) — related
 - [A yearlong Tier 2 reading intervention produced small overall advantages over comparison instruction for sixth-grade struggling readers (median d = +0.16)](tier2-middle-school-reading-small-effects.md) — related
+- [Extended daily intervention of approximately two hours over 8-16 weeks produced dramatic gains for students with severe reading difficulties](extended-daily-sessions-dramatic-gains-severe-readers.md) — related

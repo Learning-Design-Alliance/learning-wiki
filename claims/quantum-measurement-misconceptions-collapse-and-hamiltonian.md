@@ -3,6 +3,7 @@ type: claim
 title: Students hold measurement misconceptions, including that the Hamiltonian acting on a state is an energy measurement and that states return to their pre-measurement form
 description: Students hold measurement misconceptions, including that the Hamiltonian acting on a state is an energy measurement and that states return to their pre-measurement form
 id: quantum-measurement-misconceptions-collapse-and-hamiltonian
+aliases: [quantum-measurement-misconceptions-qms]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -27,17 +28,38 @@ sources:
     i: "?"
     kind: qualitative
     rigour: 1
+  - id: zhu-2011
+    resource: "http://goo.gl/tSKuK"
+    title: "Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. http://goo.gl/tSKuK"
+    author: Guangtian Zhu and Chandralekha Singh
+    q: 1
+    i: "?"
+    kind: associational
+    rigour: 2
+  - id: zhu-2011-2
+    resource: "http://goo.gl/tSKuK"
+    title: "Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. http://goo.gl/tSKuK"
+    author: Guangtian Zhu and Chandralekha Singh
+    q: 2
+    i: "?"
+    kind: associational
+    rigour: 2
 ---
 
 # Students hold measurement misconceptions, including that the Hamiltonian acting on a state is an energy measurement and that states return to their pre-measurement form
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · associational `r2` · `q2`
+> **Evidence** · 1 study (4 entries) · associational `r2` · `q1`–`q2`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2016**: baselines and conditions change
 
 ## Subclaims
+
 `q2 i?` Only 31% correctly answered Question 13 and realized the state changes after a position measurement; 40% mistakenly thought a subsequent energy measurement could yield only the energies of the initial superposition. [→ Guangtian Zhu and Chandralekha Singh 2011](#guangtian-zhu-and-chandralekha-singh-2011)
 `q2 i?` Interviews indicate a common misconception that the Hamiltonian acting on a state represents an energy measurement, an overgeneralization of the fact that the system is in a stationary state after an energy measurement. [→ Guangtian Zhu and Chandralekha Singh 2011 (2)](#guangtian-zhu-and-chandralekha-singh-2011-2)
+
+`q1 i?` Think-aloud interviews indicate students commonly hold the misconception that the Hamiltonian acting on a state represents an energy measurement. [→ Zhu 2011](#zhu-2011)
+
+`q2 i?` In Question 13, only 31% correctly answered and realized the state changed after a position measurement; 40% mistakenly thought only the initial-state energies could result. [→ Zhu 2011 (2)](#zhu-2011-2)
 
 ## Evidence
 
@@ -61,10 +83,32 @@ Think-aloud interview finding accompanying Question 11, where 33% incorrectly tr
 
 > "Further interviews indicate that students held a common misconception that the Hamiltonian acting on a state represents an energy measurement."
 
+### Zhu 2011
+
+Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. http://goo.gl/tSKuK
+
+`q1 · i?` · `associational · r2`
+
+Think-aloud individual interviews conducted during survey development and difficulty investigation. The article says this incorrect notion is an overgeneralization of the fact that the system is in a stationary state after an energy measurement.
+
+> "Further interviews indicate that students held a common misconception that the Hamiltonian acting on a state represents an energy measurement."
+
+### Zhu 2011 (2)
+
+Guangtian Zhu and Chandralekha Singh. (2011). Surveying students' understanding of quantum mechanics in one spatial dimension. http://goo.gl/tSKuK
+
+`q2 · i?` · `associational · r2`
+
+QMS item analysis of Question 13 on consecutive quantum measurements (energy measured immediately after a position measurement) for the 226 surveyed students. The article reports 40% mistakenly thought the result could be only the two energies corresponding to the initial state.
+
+> "Only 31% of the students correctly answered Question 13 and realized that the state of the system changed after the position measurement."
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [11% of beginning graduate students believed that a Hamiltonian operator acting on a state is a statement about an energy measurement that collapses the state](grad-qm-hamiltonian-as-measurement-misconception.md) — related
 - [Eleven percent of students believed that a Hamiltonian operator acting on a state constitutes a measurement of energy, over-generalizing to Qψ = λψ for any observable](operator-action-measurement-conflation-qm.md) — related
 - [Only 29% of beginning graduate students correctly explained that Ĥψ = Eψ holds only for stationary states; 39% asserted the statement is unconditionally correct](grad-qm-hamiltonian-eigenvalue-overgeneralization.md) — related

@@ -50,3 +50,4 @@ Item analysis of the same 29-student dental cohort; ANOVA found no significant d
 - [GPA and gender effects on performance vary by question format](gpa-gender-effects-vary-by-format.md) — related
 - [Performance differences among formats hold in most courses but not orthodontics](format-performance-differs-by-course.md) — related
 - [Distractor efficiency is higher in MCQs than EMQs](distractor-efficiency-higher-mcqs.md) — related
+- [AI-generated and human-generated MCQs showed no significant difference in discrimination index, though fewer AI items reached optimal discrimination](ai-mcq-discrimination-index-comparable.md) — related

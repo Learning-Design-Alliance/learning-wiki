@@ -47,7 +47,7 @@ sources:
 # Collaborative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 120 claims (55 for, 59 mixed, 6 against) · 115 studies (38 causal, 16 review, 16 theoretical, 14 associational, 13 quant-synthesis, 12 qualitative, 6 design), `q1`–`q4` · 21 of 115 report an effect size · 114 claims rest on one study
+> **Evidence** · 124 claims (59 for, 59 mixed, 6 against) · 116 studies (38 causal, 16 review, 16 theoretical, 14 associational, 13 quant-synthesis, 13 qualitative, 6 design), `q1`–`q4` · 21 of 116 report an effect size · 118 claims rest on one study
 
 ## Conditional relationship
 
@@ -187,6 +187,10 @@ Claims this page cites that do not change the model above. Each was read against
 - [In one single-group pre-post study, Q14 (electrical shielding) group scores were 40% versus 26% individually, while on Q30 (Faraday's law) option E rose from 5% to 10% after peer interaction](../claims/peer-groups-converge-incorrect-beyond-zpf.md) [~W] — attached 2026-11-21 from Ghimire et al. (2024), which proposed "Incorporate unguided peer group interaction inside and outside the classroom so students at all levels learn from each other"; tests this page's relationship.
 - [Collaboration skills can be applied and cultivated among students through project-based learning](../claims/pbl-cultivates-collaboration.md) [+W] — attached 2026-12-10 from Dayang Suryati Ibrahim (2022), which proposed "Cultivate collaboration through project-based learning that combines structured discussion from explicit planning with student-centered activities".
 - [Dyad practice yields higher patient-encounter performance test scores than single practice 2 weeks after training](../claims/dyad-training-higher-patient-encounter-performance.md) [+M] — attached 2026-12-13 from Tolsgaard MG et al. (2013), which proposed "Use dyad practice to halve hands-on time without harming subsequent performance"; tests this page's relationship.
+- [Student-perceived autonomy in topic choice and process organization contributes to effective collaboration in undergraduate group work](../claims/autonomy-fosters-effective-collaboration.md) [+W] — attached 2026-12-13 from Scager K et al. (2016), which proposed "Design collaborative learning in higher education with challenging, relevant tasks that build shared ownership with students".
+- [Dense, complex, open, and relevant group tasks that require students to create something new contribute to effective collaboration](../claims/challenging-open-complex-tasks-collaboration.md) [+W] — attached 2026-12-13 from Scager K et al. (2016), which proposed "Design collaborative learning in higher education with challenging, relevant tasks that build shared ownership with students".
+- [Small groups of three or four students were perceived as optimal for collaboration because of the level of responsibility felt](../claims/small-group-size-three-or-four-responsibility.md) [+W] — attached 2026-12-13 from Scager K et al. (2016), which proposed "Design collaborative learning in higher education with challenging, relevant tasks that build shared ownership with students".
+- [Team and task regulation, including self-set deadlines, task division, and frequent face-to-face meetings, was the most frequently mentioned process factor](../claims/team-task-regulation-self-regulation.md) [+W] — attached 2026-12-13 from Scager K et al. (2016), which proposed "Design collaborative learning in higher education with challenging, relevant tasks that build shared ownership with students".
 
 ## Objective and learner-valued goal
 

@@ -1,0 +1,57 @@
+---
+type: claim
+title: Prior perceived value of math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with value effects on enjoyment and boredom significant only from Time 1 to 2
+description: Prior perceived value of math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with value effects on enjoyment and boredom significant only from Time 1 to 2
+id: value-appraisals-predict-subsequent-math-emotions
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-13
+evidence_strength: moderate
+newest_evidence: 2021
+sources:
+  - id: forsblom-et-al-2021
+    resource: "https://doi.org/10.1037/edu0000671"
+    title: "Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto. (2021). Cognitive Appraisals, Achievement Emotions, and Students' Math Achievement: A Longitudinal Analysis. Journal of Educational Psychology, 114(2), 346–367. https://doi.org/10.1037/edu0000671"
+    author: Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto
+    q: 3
+    i: "?"
+    kind: associational
+    rigour: 3
+---
+
+# Prior perceived value of math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with value effects on enjoyment and boredom significant only from Time 1 to 2
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · associational `r3` · `q3`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i?` Prior perceived positive value positively predicted subsequent enjoyment and negatively predicted subsequent anger and boredom, but the effects on enjoyment and boredom were only significant between the first and second measurement points. [→ Forsblom et al. 2021](#forsblom-et-al-2021)
+`q3 i?` Prior emotions also predicted subsequent value: enjoyment positively, and anger and boredom negatively. [→ Forsblom et al. 2021](#forsblom-et-al-2021)
+
+## Evidence
+
+### Forsblom et al. 2021
+
+Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto. (2021). Cognitive Appraisals, Achievement Emotions, and Students' Math Achievement: A Longitudinal Analysis. Journal of Educational Psychology, 114(2), 346–367. https://doi.org/10.1037/edu0000671
+
+`q3 · i?` · `associational · r3`
+
+Bivariate reciprocal-effects SEM across three annual waves in the same 1,716-student sample, using the perceived positive value of math subscale of the Intrinsic Motivation Inventory. The article reports the time-limited significance, stating the effect "was only significant between the first and second measurement points"; no effect sizes are printed.
+
+> "In the models for perceived positive value and emotion (Figure 2), prior value positively predicted subsequent enjoyment, and negatively predicted subsequent anger and boredom. However, the effect of value on subsequent enjoyment and boredom was only significant between the first and second measurement points."
+
+## Discussion
+
+
+## Learner Variables
+- [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: measured as an outcome of the instruction studied
+- [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](control-appraisals-predict-subsequent-math-emotions.md) — related
+- [Modeling appraisals, emotions, and achievement simultaneously attenuates some bivariate reciprocal effects](four-variate-models-attenuate-bivariate-effects.md) — related
+- [Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves](math-emotions-achievement-reciprocal.md) — related
+- [Test performance predicts subsequent enjoyment, boredom, and anxiety in primary school students, but only anxiety relates reciprocally to performance](performance-predicts-subsequent-emotions.md) — related
+- [Math achievement reciprocally predicts subsequent emotions: grades positively predict positive emotions and negatively predict negative emotions](achievement-predicts-subsequent-emotions.md) — related

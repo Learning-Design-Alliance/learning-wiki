@@ -62,3 +62,4 @@ The paper reports, citing Fan et al.'s study, that the SRL cycle is vulnerable t
 - [Students' use of metacognitive actions to direct group work increased over time when using the Knowledge Catalyser tools](metacognitive-actions-increase-over-time-knowledge-catalyser.md) — related
 - [AI over-reliance can produce inversion effects, reducing cognitive processing depth and learning outcomes](ai-inversion-effects-overreliance-reduce-learning.md) — related
 - [A subset of students showed over-reliance and algorithmic conformity patterns, consulting GenAI before independent analysis or revising to match AI output](over-reliance-algorithmic-conformity-risk.md) — related
+- [Previously identified metacognitive difficulties persist among novices using GenAI tools and can be compounded by them](genai-compounds-existing-metacognitive-difficulties.md) — related

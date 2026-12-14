@@ -56,3 +56,5 @@ Written survey of 202 first-year graduate students at seven universities plus th
 - [Some instructors recall struggling to make conceptual sense of QM as undergraduates despite being facile at calculations and getting good grades](qm-instructors-own-learning-struggles.md) — related
 - [Graduate students scored significantly higher than undergraduates on the QMFPS, but both groups struggled](graduate-students-outperform-undergraduates-qmfps.md) — related
 - [The UNSW Quantum Communications course grew from some 20 students in its first year to a maximum of 120, and the authors attribute an enormous boost to the 2016 Micius satellite launch.](quantum-communications-enrolment-growth-micius.md) — related
+- [Graduate students perform poorly on the conceptual QMS despite doing well on quantitative exams, suggesting graduate courses may not build conceptual understanding](grad-qm-courses-weak-conceptual-understanding.md) — related
+- [Advanced undergraduate and graduate students average only 45% on the 31-item Quantum Mechanics Survey after relevant instruction](qms-45-percent-average-226-students.md) — related

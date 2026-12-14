@@ -51,3 +51,4 @@ Experiment 1 converging measure: number of retrieval-monitoring-feedback trials 
 - [One relearning session to one correct recall nearly eliminated the effect of initial learning criterion on cued recall, indicating subadditive effects](relearning-eliminates-initial-criterion-recall-effect.md) — related
 - [Items needing relearning tended to be easier in lower-criterion than in higher-criterion conditions, which may partly account for the relearning-override effect](item-difficulty-lower-for-relearned-lower-criterion-items.md) — related
 - [The benefit of a higher initial learning criterion is substantially attenuated across successive relearning sessions (a relearning-override effect)](relearning-override-attenuates-initial-criterion-benefits.md) — related
+- [In Experiment 1, difficult items required more relearning trials than easy items, converging evidence of a memory disadvantage](exp1-relearning-trials-difficult-disadvantage.md) — related

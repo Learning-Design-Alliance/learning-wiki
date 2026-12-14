@@ -61,3 +61,4 @@ Hierarchical multiple regression in the 424-student survey: Step 1 (gender, coun
 - [Intrinsic motivation is positively correlated with both GPA and standardized test scores](intrinsic-motivation-positively-correlated-achievement.md) — reports the opposite
 - [Conscientiousness and intrinsic motivation jointly predicted achievement, with school belonging as partial mediator](individual-factors-predict-achievement-belonging-partial-mediation.md) — related
 - [Adding Conscientiousness to high school GPA yields only marginal incremental validity for predicting university grades, so its admission benefit is fairly small](conscientiousness-small-incremental-validity-over-school-gpa.md) — related
+- [Cross-country comparisons of self-reported conscientiousness on PISA show paradoxical patterns attributed to reference bias](pisa-conscientiousness-reference-bias-paradox.md) — related

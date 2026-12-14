@@ -17,7 +17,7 @@ sources:
 # Web-based crowdsourced version of the sequential finger tapping task on Amazon Mechanical Turk
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size
+> **Evidence** · 1 claim (1 for) · 4 studies (4 causal), `q3` · 1 of 4 report an effect size
 
 ## Description
 A web-based implementation of the well-characterized sequential finger tapping task (5-item keypress sequence, 4-1-3-2-4, with the nondominant left hand) programmed in Psytoolkit, administered on Amazon Mechanical Turk with participants using their own computers. It proved "useful to study human motor learning dynamics at a large scale", enabling samples of hundreds of participants (e.g., N = 389) with data collection averaging 16 h and 26 min per experiment, and replicated the in-lab learning-curve shape and microdynamics.

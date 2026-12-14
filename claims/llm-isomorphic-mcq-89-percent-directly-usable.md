@@ -55,3 +55,4 @@ Rubric-based evaluation of the system's output: 13 source MCQs were run through 
 - [Most reviewed studies (5 of 8) demonstrated that LLMs can produce MCQs valid for medical exams](llm-mcq-generation-majority-valid.md) — a broader claim this one bears on
 - [Claude 3.5 Sonnet achieved the highest overall performance (86.28%), accuracy (85.57%), and clarity (91.73%) in generating USMLE-style medical ethics MCQs](claude-35-sonnet-highest-ethics-mcq-performance.md) — related
 - [In a preliminary test, the system generated shared-scenario MCQ sets that preserved the shared-scenario structure of the QMCA](llm-shared-scenario-mcq-generation-preliminary.md) — related
+- [The authors recommend a hybrid AI-human framework in which AI drafts MCQs and experts review, refine and validate them](hybrid-ai-human-mcq-workflow-recommendation.md) — related

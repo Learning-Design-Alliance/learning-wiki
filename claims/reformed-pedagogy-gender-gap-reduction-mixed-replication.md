@@ -72,3 +72,4 @@ The review reports the Colorado group's values-affirmation result reducing gaps 
 - Self-affirmation eliminated the female reading advantage over boys observed in the comparison group — related
 - [The review reports that a brief values-affirmation writing assignment raised Black students' semester grades, narrowing the Black-White achievement gap](values-affirmation-grade-gains-reported.md) — related
 - [Active learning and studio physics show mixed effects on gender gaps, depending on course design and implementation details](active-learning-gender-gap-effects-mixed.md) — a broader claim this one bears on
+- [Values affirmation integrated into college science courses reduces gender and social class achievement gaps, but effects are context-sensitive](values-affirmation-college-gaps.md) — related

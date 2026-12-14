@@ -95,3 +95,5 @@ Review of published SNP-heritability estimates: common variants account for "aro
 - [Genome-wide association studies and polygenic scores link genetic variants to individual differences in educational attainment, with small per-SNP but increasing aggregate effects](gwas-polygenic-scores-educational-attainment.md) — related
 - [An EduYears genome-wide polygenic score significantly predicts university success variables, explaining up to 5% of the variance in each measure](eduyears-gps-predicts-university-success.md) — related
 - [A genome-wide polygenic index for educational attainment explains 12–16% of EduYears variance in European-ancestry holdout samples](ea-pgi-explains-12-16-percent-variance.md) — related
+- [A linear polygenic score from all measured SNPs accounts for about 2-3% of variance in educational attainment](polygenic-score-explains-2-percent-educational-attainment.md) — related
+- [The additive genetic variance captured by current SNP microarrays sets an estimated upper bound of 22.4% for a linear polygenic score of educational attainment](snp-heritability-upper-bound-22-percent.md) — related

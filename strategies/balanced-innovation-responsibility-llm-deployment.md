@@ -54,6 +54,7 @@ The article's forward-looking recommendation set for managing LLM-related inequa
 - [Prepare teachers to use AI expeditiously and provide AI-text detectors for evaluation, alongside updated academic-integrity rules](teacher-ai-preparedness-and-detectors-strategy.md)
 - [Safeguards for equitable and unbiased educational GAI deployment: access subsidies, bias testing, and diverse training datasets](gai-education-equity-bias-safeguards.md)
 - [Deploy AI as an auxiliary tool supplemented by structured measures including transparent auditing of algorithmic bias and data-processing privacy protocols](ai-auxiliary-tool-structured-safeguards-strategy.md)
+- [Three recommendations for future LLM-in-education studies: update models, open-source, and human-centred development](llm-education-three-recommendations-strategy.md)
 
 ## Examples
 -

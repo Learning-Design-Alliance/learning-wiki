@@ -56,3 +56,4 @@ The review reports, citing Marsh, Kong, and Hau (2000), a longitudinal study of 
 - [Class-average achievement and chosen upward comparisons each make substantial, unique negative contributions to math self-beliefs when modeled simultaneously](bflpe-generalized-and-specific-others-unique-effects.md) — related
 - [The BFLPE is domain-specific: school-average achievement affects academic self-concept but not global self-esteem or non-academic self-concept](bflpe-domain-specificity-asc.md) — related
 - [Reanalyses of SCT choice-paradigm studies support the BFLPE, which was not moderated by students' chosen comparison targets](bflpe-reanalyses-not-moderated-by-comparison-choice.md) — related
+- [The study provides the first longitudinal evidence that ability grouping relates to mathematics interest development, corroborating the BFLPE for academic interest](bflpe-longitudinal-evidence-math-interest.md) — a narrower finding that bears on this claim

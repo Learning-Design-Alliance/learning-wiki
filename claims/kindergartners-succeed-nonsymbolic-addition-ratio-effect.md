@@ -59,3 +59,4 @@ Experiment 1's task required approximate addition of two dot arrays and comparis
 - [Preschoolers' ANS task performance follows Weber's Law: accuracy decreases as numerical ratio approaches equality, and improves with age over six months](ans-performance-webers-law-ratio-dependence.md) — related
 - [In a number comparison task, adults outperform 6- to 7-year-old children in accuracy, Arabic numerals are easier than dot arrays, and easy 0.5 ratios are easier than difficult 0.8 ratios](number-comparison-accuracy-group-notation-ratio-effects.md) — related
 - [Children with MLD and LA are less accurate than TA children on symbolic but not non-symbolic approximate addition](symbolic-approximate-addition-group-deficit.md) — related
+- [Preschoolers' ANS discrimination accords with Weber's Law: accuracy decreases as numerical ratio increases, with an average Weber fraction of 0.64](preschool-ans-webers-law-ratio-effect.md) — related

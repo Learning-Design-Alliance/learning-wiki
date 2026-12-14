@@ -90,3 +90,4 @@ Moderated mediation analysis (Hayes Model 12) of UV → essay length → course 
 - [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](utility-value-essay-intervention-no-additional-effect.md) — related
 - [Prosocial utility value is argued to be more personally meaningful and motivationally powerful for first-generation and URM students](prosocial-value-more-powerful-for-fg-urm-students-argument.md) — related
 - [Utility-value assignments produce longer, less analytic, and more personally focused writing than summary-only control assignments](uvi-writing-longer-less-analytic-more-personal-than-control.md) — related
+- [Values affirmation effects on FG students' long-term GPAs are mediated by independent themes in their essays](values-affirmation-independence-mediation.md) — related

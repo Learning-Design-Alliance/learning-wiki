@@ -9,7 +9,6 @@ generated:
   at: 2026-10-17
 evidence_strength: mixed
 newest_evidence: 2012
-source_checked: 2026-11-01
 sources:
   - id: denton-carolyn-a-2012
     resource: "https://doi.org/10.1177/0022219412442155"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-11-01 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2012 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Al Otaiba et al. (2005) found kindergartners receiving small-group intervention four times per week significantly outperformed controls in word reading and comprehension with large effect sizes, while the twice-per-week condition outperformed controls on only one phonemic awareness measure. [→ Denton Carolyn A 2012](#denton-carolyn-a-2012)
@@ -87,3 +86,5 @@ The review reports this randomized first-grade scheduling study comparing three 
 - [Control group students were significantly more likely to receive small-group intervention support than the program group (32% compared with 23%).](control-group-more-small-group-support.md) — related
 - [Tier 2 RtI reading interventions produce statistically significant gains in word reading and related skills](tier2-reading-interventions-effective.md) — related
 - [Combining whole-class schema-broadening instruction with small-group tutoring yields better outcomes than either tier alone](two-tier-schema-instruction-combination.md) — related
+- [Doubling daily intervention time in first grade was not associated with an increase in adequate intervention response](double-dose-time-not-increase-adequate-response.md) — related
+- [For primary-grade students, reading intervention in groups of three produces outcomes comparable to one-on-one intervention](group-of-three-comparable-to-one-on-one-reading-intervention.md) — related

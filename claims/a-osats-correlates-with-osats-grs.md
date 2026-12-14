@@ -51,3 +51,4 @@ Spearman correlation analysis of the blinded video ratings (Results): both versi
 - [A modified Delphi process with an international expert panel produced a final unweighted A-OSATS score with four key steps and 15 defined substeps for minimally invasive linear-stapled intestinal anastomoses](a-osats-delphi-consensus-development.md) — related
 - [Hybrid tools combining checklists with global rating scales (ASSET, OSATS) show promise but require further validation in the live operative theater](hybrid-tools-asset-osats-promise-live-theater-unvalidated.md) — related
 - [Global GOALS, global OSATS, and task-specific OSATS scores rose from pre-test to post-test in three PT/CL training groups of MIS novices](three-pt-cl-mixes-improve-lche-performance-scores.md) — related
+- [AXIS deliberately provides no numerical quality scale, on the argument that checklist outputs are not linear and difficult to sum or weight](axis-no-numerical-quality-scale.md) — related

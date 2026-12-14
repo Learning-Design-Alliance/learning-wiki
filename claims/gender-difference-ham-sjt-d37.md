@@ -54,3 +54,4 @@ Reported in a footnote as a secondary analysis with a printed effect size of "d 
 - [Female medical school applicants outperformed male applicants on the piloted SJT in both years, with a medium effect size in 2017](sjt-gender-female-advantage-indonesia-pilot.md) — related
 - [The article argues SJTs offer more efficient implementation and evaluation than simulated conversations and can complement, but not replace, them](sjt-more-efficient-than-simulated-conversations.md) — related
 - [Male students achieved slightly higher first-three-term outcome than female students (d = 0.19)](male-outcome-advantage-d019.md) — related
+- [Males outperform females on cognitive ability tests whereas females outperform males on the SJT](sjt-gender-reversal-females-outperform.md) — related

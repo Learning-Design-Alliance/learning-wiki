@@ -72,3 +72,4 @@ Regression results for teacher-reported measures (Table 5) across the nine acade
 - [Interpersonal self-control was positively associated with academic achievement among Chilean university students](interpersonal-self-control-positive-achievement-association.md) — related
 - [Behavioral grit, but not survey grit, predicts academic resilience: grittier students register smaller score declines during the pandemic](behavioral-grit-predicts-academic-resilience.md) — related
 - [Time spent focused on a novel Deliberate Practice Task predicts GPA and shows convergent validity with conscientiousness, grit, and self-control in middle schoolers](dpt-time-focused-predicts-gpa-and-self-regulation.md) — related
+- [Grit predicts completion of challenging long-term goals such as on-time graduation, military retention, and teacher retention and effectiveness](grit-predicts-goal-completion.md) — related

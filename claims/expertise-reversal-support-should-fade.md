@@ -58,3 +58,4 @@ Narrative review statement of the expertise reversal effect: support strategies 
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [The intrinsic–extraneous–germane distinction is conceptually problematic: definitions are tautological and expertise-dependent](load-type-distinction-conceptually-problematic.md) — related
 - [Methods for novice learners need to differ from methods for more advanced learners (guidance-fading effect)](guidance-fading-effect-expertise-reversal.md) — possibly the same claim (merge candidate)
+- [Instructional support effective for low prior knowledge learners can be less effective or detrimental for high prior knowledge learners (expertise reversal)](expertise-reversal-prior-knowledge-simulation-support.md) — a broader claim this one bears on

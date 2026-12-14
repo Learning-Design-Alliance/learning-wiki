@@ -69,3 +69,4 @@ Planned contrast within the competence-measure moderator analysis; the article n
 - [The correlation is higher for fraction estimation than for whole-number estimation](fraction-estimation-correlates-more-strongly-than-whole-number.md) — related
 - [Inhibition does not uniquely predict arithmetic fact retrieval above numerical magnitude processing](inhibition-no-unique-contribution-fact-retrieval.md) — related
 - [The comparison-competence correlation is significantly higher for symbolic (r = .302) than non-symbolic (r = .241) magnitude comparison](symbolic-stronger-than-nonsymbolic-comparison-competence.md) — related
+- [Preschoolers' ANS acuity, measured by accuracy, Weber fraction, and response time on a non-symbolic dot comparison task, correlates with math ability before formal math instruction](preschool-ans-acuity-correlates-math-ability.md) — a narrower finding that bears on this claim

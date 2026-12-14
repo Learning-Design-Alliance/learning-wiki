@@ -75,3 +75,4 @@ Discussion reports the pooled correlations: "FiMS showed an association of r = .
 - [Longitudinal observational evidence for domain-specific and global associations between motor competence and cognitive and social-emotional development is indeterminate](motor-competence-cognitive-observational-evidence-indeterminate.md) — related
 - [Improvements in motor competence correlated strongly with executive-function gains (r = 0.58–0.72) across intervention groups](motor-competence-ef-correlation-r58-72.md) — related
 - [Montessori Education shows no statistically significant effects on cognitive abilities, creativity, or motor skills](montessori-no-significant-effect-cognitive-creativity-motor.md) — related
+- [Fine and gross motor skills are associated with better performance in all five tested cognitive domains in preadolescent children](motor-skills-associated-all-cognitive-domains-children.md) — related

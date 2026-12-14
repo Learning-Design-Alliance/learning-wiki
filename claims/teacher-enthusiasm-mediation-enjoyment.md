@@ -56,3 +56,4 @@ Step 3 ML-SEM mediation model (Figure 1) in the same 71-classroom longitudinal f
 - [Enthusiasm for teaching the subject shows no significant relationship with students' performance, only a positive trend](enthusiasm-for-teaching-no-significant-relationship.md) — related
 - [Teachers' subject-specific enthusiasm is significantly positively related to students' performance](subject-specific-enthusiasm-positive-student-performance.md) — related
 - [Value congruence has a significant positive direct effect on teachers' work engagement, mediated by teacher enthusiasm](value-congruence-work-engagement-enthusiasm.md) — related
+- [Family values, classroom values, and teacher enthusiasm are positively related to students' within-person mathematics interest levels over time](socializer-values-within-person-interest-levels.md) — related

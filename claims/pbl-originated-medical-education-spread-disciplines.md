@@ -46,3 +46,4 @@ The article's opening statement of PBL's history and spread, citing Savery & Duf
 
 ## Related Claims
 - [Effect sizes of PBL on science achievement differ significantly by publication type, with conference proceedings showing a negative effect](pbl-effect-differs-by-publication-type.md) — related
+- [PBL has been used successfully for over 30 years and continues to gain acceptance in multiple disciplines](pbl-three-decades-acceptance-multiple-disciplines.md) — related

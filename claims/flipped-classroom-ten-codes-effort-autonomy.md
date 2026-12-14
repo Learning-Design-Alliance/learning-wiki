@@ -46,3 +46,4 @@ Qualitative grounded theory analysis of focus group comments from the flipped co
 
 ## Related Claims
 - [Qualitative interviews and focus groups with students yielded three engagement themes: value of the group activity, personal effort, and instructor contribution](student-generated-engagement-themes-three-categories.md) — related
+- [Student-perceived autonomy in topic choice and process organization contributes to effective collaboration in undergraduate group work](autonomy-fosters-effective-collaboration.md) — related

@@ -87,3 +87,4 @@ A study by Budde et al. (2008), reported in this review, in which adolescent chi
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related
 - [Acute moderate-intensity exercise shows weak-to-modest support for benefiting creativity, primarily divergent thinking](acute-moderate-intensity-exercise-benefits-divergent-thinking.md) — related
 - [Acute complex coordinative exercise and team games improve children's attention and memory encoding beyond moderate-intensity exercise](acute-qualitative-exercise-attention-memory-benefits.md) — possibly the same claim (merge candidate)
+- [Adding physical activity to competitive academic lessons yields a further benefit for time on task beyond the sedentary competitive game](physical-activity-benefit-beyond-enjoyable-break.md) — related

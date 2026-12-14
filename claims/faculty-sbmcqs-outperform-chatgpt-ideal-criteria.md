@@ -71,3 +71,4 @@ Item analysis of four test sessions in a crossover study that enrolled all 120 f
 - [Item pass rates differ significantly between training groups for all but two items, with wide difficulty range](ace-item-difficulty-pass-rates.md) — related
 - [ChatGPT's item difficulty and answer-option distributions are overrepresented at the extremes compared to students](chatgpt-tug-k-extreme-item-difficulty-distribution.md) — related
 - [Item writing flaws in MCQ examinations dropped roughly tenfold after faculty development training](fdp-reduces-item-writing-flaws.md) — related
+- [AI-generated and human-generated MCQs showed no significant difference in discrimination index, though fewer AI items reached optimal discrimination](ai-mcq-discrimination-index-comparable.md) — reports the opposite

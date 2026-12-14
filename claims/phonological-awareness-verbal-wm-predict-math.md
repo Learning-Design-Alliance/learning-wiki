@@ -60,3 +60,4 @@ In final hierarchical regression models for the four grade 1 outcomes, "verbal w
 - [Different domain-general factors uniquely account for variation in different arithmetic skills](domain-general-factors-skill-specific.md) — related
 - [Visuospatial WM independently predicts all five specific mathematical components, while verbal WM independently predicts only algebra](vswm-predicts-all-components-verbal-wm-algebra-only.md) — related
 - [Weak observed relationships between ANS measures and math achievement (r's ≈ 0.15) often vanish altogether when domain-general factors are controlled for](ans-math-weak-correlations-vanish-domain-general.md) — related
+- [Verbal working memory (Counting Recall) accounted for variance in Calculation over and above symbolic number comparison scores](counting-recall-predicts-calculation-over-symbolic.md) — related

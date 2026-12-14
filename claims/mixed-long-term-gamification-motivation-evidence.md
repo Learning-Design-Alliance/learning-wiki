@@ -60,3 +60,4 @@ This is a narrative-review claim: the article attributes, citing Hanus et al. (2
 - [Competition and social comparison in gamified designs can negatively affect some students' motivation and increase anxiety](gamification-competition-social-comparison-negative.md) — possibly the same claim (merge candidate)
 - [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — possibly the same claim (merge candidate)
 - [Gamification strategies generally show a positive influence on students' motivation, but motivation can decline with long-term exposure](gamification-positive-motivation-declines-long-term.md) — possibly the same claim (merge candidate)
+- [The review finds insufficient evidence to support the long-term benefits of gamification in educational contexts](insufficient-evidence-long-term-benefits-gamification.md) — a broader claim this one bears on

@@ -50,3 +50,4 @@ Descriptive synthesis results (Results section, Tables 2–3) coding how each of
 - [In Wanzek and Vaughn (2008), doubling Tier 3 dosage to two daily 30-min sessions did not produce positive effects, while one daily session showed mixed effects for grade 1 inadequate responders versus at-risk controls](wanzek-vaughn-2008-tier3-dosage-mixed.md) — related
 - [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — related
 - [Monitoring frequency in reviewed RtI studies deviates from the theoretical model's recommendations](rti-monitoring-frequency-deviates.md) — related
+- [Doubling daily intervention time in first grade was not associated with an increase in adequate intervention response](double-dose-time-not-increase-adequate-response.md) — related

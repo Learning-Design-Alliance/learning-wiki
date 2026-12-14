@@ -76,3 +76,4 @@ Perceptual fluency is one of the reward-related techniques the review places und
 - [Reward contingency significantly moderates gamification's effect on intrinsic motivation, with 'each unit solved' contingencies showing larger effects](reward-contingency-moderates-gamification-effect.md) — related
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — reports the opposite
 - [Gamification augments student engagement and motivation in EFL/ESL learning and diminishes English learning anxiety, per the review's synthesis](gamification-augments-engagement-motivation-efl-esl.md) — a narrower finding that bears on this claim
+- [A gamified laboratory simulation increased both learning outcomes and motivation compared with traditional teaching in one biotech study](gamified-simulation-learning-motivation-bonde.md) — a narrower finding that bears on this claim

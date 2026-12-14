@@ -54,3 +54,4 @@ Blinded within-participant psychometric evaluation in Singapore: 73 postgraduate
 - [AI-generated X-type questions were easier than human-designed X-type questions (difficulty 0.77 vs. 0.62)](ai-x-type-questions-easier.md) — related
 - [AI-generated questions showed significantly lower discrimination indices than traditional board examination questions despite similar difficulty](ai-exam-lower-discrimination.md) — related
 - [Immunology examination true/false items were easier, more discriminating, and more reliable than Microbiology examination items](immunology-tf-items-easier-more-discriminating.md) — related
+- [Agreement and correlation between candidate performance on AI-generated and human-generated MCQs were only moderate, suggesting limited interchangeability](moderate-agreement-ai-human-mcq-performance.md) — related

@@ -52,6 +52,7 @@ The article recommends that trait-aware learning analytics adopt a dual-sourcing
 - [Combine objective metrics with validated subjective tools and audio-visual recording to contextualize interpretation of surgical performance data](combine-objective-metrics-with-subjective-and-av-context.md)
 - [Pair convenient platform analytics with transparent, education-specific evaluation criteria rather than trusting either alone](pair-platform-analytics-with-transparent-criteria.md)
 - [Include students as active evaluators in the design and validation of learning analytics tools](include-students-as-active-evaluators-of-analytics-validity.md)
+- [Gather validity evidence for evaluation instruments early in study design and prioritize multi-institutional studies with higher-level outcomes](gather-validity-evidence-early-strategy.md)
 
 ## Examples
 -

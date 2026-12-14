@@ -50,3 +50,4 @@ Genome-wide association analysis of science SAT scores (ages 11 and 14) in the A
 - [Genome-wide association studies and polygenic scores link genetic variants to individual differences in educational attainment, with small per-SNP but increasing aggregate effects](gwas-polygenic-scores-educational-attainment.md) — a broader claim this one bears on
 - [rs9529641 is significantly more associated with science than with English attainment, and remains associated with science after regressing out other subjects](rs9529641-more-associated-science-than-english.md) — related
 - [SNP-based heritability of adolescent English, maths and science attainment is moderate to high (GREML 0.41–0.53), highest for science](snp-heritability-english-maths-science-adolescence.md) — related
+- [Seven suggestive loci for educational attainment did not replicate](seven-suggestive-loci-did-not-replicate.md) — related

@@ -53,3 +53,4 @@ Blinded panel assessment of ChatGPT 4.0 output across three sessions (~30 min to
 - [Free-response piloting of QuaRCS questions generated distractors from common misconceptions and led to rejection or revision of problematic items](free-response-piloting-vets-quarcs-items.md) — related
 - [About two-thirds of LLM-generated MCQs did not meet the authors' quality objectives, so at least 15 had to be generated to select 5 usable questions](two-thirds-llm-mcqs-fail-quality-checks.md) — related
 - [89% of LLM-generated isomorphic MCQs were rated fully specified and solvable as written, usable without expert revision](llm-isomorphic-mcq-89-percent-directly-usable.md) — related
+- [Expert reviewers found more factual inaccuracies, irrelevance, inappropriate difficulty and duplication in AI-generated MCQs than human-generated MCQs](expert-review-ai-mcq-quality-flaws.md) — related

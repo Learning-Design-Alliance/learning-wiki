@@ -82,6 +82,7 @@ Stage-matched activities prevent the twin failure modes of tasks that are too de
 - [Montessori method: teach writing as a game from ages three to four using sandpaper letters, crayon filling, and progressive tracing](montessori-sandpaper-writing-method.md)
 - [Adapt assessment formats to preschoolers' incomplete psychomotor skills: cut-and-paste, matching, and play-dough tasks](cut-paste-matching-assessment-preschool.md)
 - [Use guided invented spelling with developmentally appropriate feedback to support entry into reading](guided-invented-spelling-entry-to-reading-strategy.md)
+- [Increase children's opportunities for fine motor learning experiences with design copy elements as early childhood curriculum supplements](fine-motor-design-copy-curriculum-supplements.md)
 
 ## Examples
 - **Head Start / Early Head Start classrooms** — teachers use developmental checklists (based on frameworks like [Teaching Strategies GOLD](https://teachingstrategies.com/product/gold/)) to place drawing and writing behaviors on a birth-to-kindergarten continuum and plan small-group activities accordingly.

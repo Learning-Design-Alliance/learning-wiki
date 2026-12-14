@@ -57,3 +57,5 @@ Controlled experiment: 38 adults completed an implicit serial reaction time task
 - [Micro-offline gains are inconsistent with a dominant contribution of latent motor slowing, supporting consolidation as their driver](micro-offline-gains-support-consolidation-not-fatigue-recovery.md) — related
 - [A single 10-second practice trial of motor skill A produces micro-offline generalization, with performance at the onset of skill B exceeding the end of skill A](one-trial-micro-offline-generalization-early-motor-skill.md) — related
 - [Retroactive interference immediately after practice reduces the learning rate relative to interference after 10 s of rest, indicating within-seconds memory stabilization](microscale-stabilization-early-versus-late-interference.md) — related
+- [Total early learning on Day 1 exceeded overnight offline improvement, and the two were uncorrelated](early-learning-exceeds-overnight-gains-uncorrelated.md) — related
+- [Replay rates of the trained sequence during inter-practice rest predict the magnitude of individual rapid wakeful skill consolidation](replay-rate-predicts-micro-offline-gains.md) — related

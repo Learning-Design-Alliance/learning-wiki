@@ -53,3 +53,4 @@ Systematic fine-tuning experiment (15,120 BERT-based models over two datasets, s
 - [A DeBERTa agent fine-tuned on LLM-generated synthetic data achieved a MAP@3 of 0.936 on a synthetic test set, up from 0.532 for DeBERTa alone](synthetic-data-finetuned-deberta-map3-0936.md) — related
 - [Training with textual explanations improves classification over label-only training](explanation-supervision-improves-classification.md) — related
 - [KC-supervised fine-tuned BERT initialization yields small test-AUC gains over matched baselines on ASSISTments 2009 and 2012, with unchanged or lower accuracy](kc-supervised-bert-small-auc-gains.md) — related
+- [BERT-based models dominate educational LLM research and typically require manual fine-tuning](bert-dominates-education-llm-studies-fine-tuning.md) — related

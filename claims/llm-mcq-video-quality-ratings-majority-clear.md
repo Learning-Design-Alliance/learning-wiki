@@ -56,3 +56,4 @@ Expert-judgment evaluation in which seven instructors from Politecnico di Milano
 - [Reviewers identified recurring weaknesses in AI-generated ethics MCQs: incorrect or missing best answers, overly obvious answers, and non-ethics content](ai-ethics-mcq-recurring-weaknesses.md) — reports the opposite
 - [89% of LLM-generated isomorphic MCQs were rated fully specified and solvable as written, usable without expert revision](llm-isomorphic-mcq-89-percent-directly-usable.md) — related
 - [The system did not consistently preserve distractor logic in generated MCQs, with only 59% preserving the logical structure of distractors overall and 47% for abstract-context numerical questions](llm-mcq-distractor-logic-preservation-weak.md) — related
+- [Expert reviewers found more factual inaccuracies, irrelevance, inappropriate difficulty and duplication in AI-generated MCQs than human-generated MCQs](expert-review-ai-mcq-quality-flaws.md) — reports the opposite

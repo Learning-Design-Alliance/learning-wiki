@@ -71,3 +71,4 @@ Same randomized experiment, two-year horizon: 64% of disadvantaged control stude
 - [Persistence benefits held regardless of disadvantaged students' prior performance, but GPA gains were greatest among students who struggled most in their first semester.](belonging-gains-greatest-among-struggling-students.md) — related
 - [Delivering lay theory interventions to entire incoming classes reduced institutional-level enrollment inequality at the public university](lay-theory-institutional-scale-enrollment-gap-reduction.md) — related
 - [Social-belonging intervention gains in first-year full-time completion were greatest for groups whose college context afforded more opportunities to belong](belonging-gains-greatest-where-context-affords-belonging.md) — related
+- [Social belonging interventions improve enrollment, persistence, and GPA for disadvantaged students across college contexts](social-belonging-intervention-college-outcomes.md) — related

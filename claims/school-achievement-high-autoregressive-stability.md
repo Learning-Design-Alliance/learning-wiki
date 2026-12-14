@@ -69,3 +69,4 @@ QNTS path model fit: CFI = .98, TLI = .95, RMSEA = .05. Variance accounted for r
 - [Preschool crystallized abilities are the strongest predictors of early-grade school achievement over and above fluid abilities and controls](preschool-crystallized-strongest-predictor-early-achievement.md) — related
 - [Achievement rank-order stability is high across primary school, with written-language stability (β = 0.62–0.75) exceeding mathematics stability (β = 0.38–0.45)](high-achievement-stability-primary-school.md) — possibly the same claim (merge candidate)
 - [Academic achievement is highly stable across two years while well-being changes substantially during the transition to upper secondary school](achievement-stable-wellbeing-changes.md) — related
+- [Math achievement and perceived control show substantial autoregressive stability over the three waves](high-autoregressive-stability-achievement-and-control.md) — related

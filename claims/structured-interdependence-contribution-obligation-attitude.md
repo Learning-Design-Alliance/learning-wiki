@@ -57,3 +57,4 @@ Attitude results from the four-condition experiment (Table 2, item significant a
 - [Requiring each student to individually perform all kit experiments and an individual extension eliminated freeloaders, by students' overwhelming agreement (SU35)](individual-kit-experiments-eliminated-freeloaders.md) — related
 - [Observed cooperative lessons enacted the five CL principles, with strongest observer agreement on positive interdependence and individual accountability](lesson-observation-confirmed-five-cl-principles.md) — related
 - [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — related
+- [Positive interdependence experienced as responsibility toward group members was present in all groups, and uneven contribution was not perceived as free riding](positive-interdependence-responsibility-no-free-riding.md) — related

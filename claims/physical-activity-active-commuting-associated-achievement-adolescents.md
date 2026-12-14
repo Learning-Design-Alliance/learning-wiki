@@ -74,3 +74,4 @@ Cross-sectional analysis of physical activity measures against grades, adjusted 
 - [Low leisure screen time is associated with high academic performance after one year regardless of physical activity level](low-screen-time-associated-regardless-of-physical-activity.md) — related
 - [Physical activity is positively associated with academic performance, but the article could not demonstrate an association for team sports specifically](physical-activity-associated-academic-performance-team-sports-not.md) — a broader claim this one bears on
 - [Associations between physical activity and cognitive or academic performance are found more frequently in adolescent girls than in boys](pa-cognition-association-more-frequent-in-girls.md) — related
+- [Participation in organised leisure sports is associated with better reading comprehension and semantic memory but not mathematics](organised-leisure-sports-reading-semantic-memory.md) — a narrower finding that bears on this claim

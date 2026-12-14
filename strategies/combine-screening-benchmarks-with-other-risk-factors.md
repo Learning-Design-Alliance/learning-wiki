@@ -49,6 +49,7 @@ The article recommends that schools and educators not rely solely on MAP Growth 
 - [Employ a comprehensive local assessment model instead of relying solely on standardized test scores](comprehensive-local-assessment-model-strategy.md)
 - [Monitor learning difficulties as they emerge during educational disruption rather than relying solely on preexisting vulnerability indicators](monitor-emerging-learning-difficulties-during-disruption.md)
 - [Use multistage screening to simultaneously route students to short-term tutoring or immediate intensive intervention](multistage-screening-routing-strategy.md)
+- [Place students in Grade 3 and higher with low reading scores directly into highly intensive Tier 3 interventions](direct-to-tier3-older-low-scoring-students.md)
 
 ## Examples
 -

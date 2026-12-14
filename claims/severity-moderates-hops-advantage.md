@@ -51,3 +51,4 @@ Moderation models tested interactions between condition and five baseline modera
 - [Counselor-reported working alliance was a significant predictor of favorable HOPS outcomes in the prior trial](working-alliance-predicts-hops-outcomes.md) — related
 - [In a large-scale school-based RCT, HOPS produced large caregiver-rated improvements in homework performance, task planning, materials management, and organized actions versus TAU/WL](hops-rct-caregiver-large-effects.md) — related
 - [Treatment effects on early disruptive behavior vary by symptom class: largest for general externalizing problems and weakest for impulsivity/hyperactivity](symptom-class-moderates-treatment-response.md) — related
+- [Organization training met criteria for a well-established treatment for youth with ADHD](organization-training-well-established-adhd.md) — related

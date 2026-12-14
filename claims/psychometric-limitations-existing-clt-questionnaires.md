@@ -51,3 +51,4 @@ The authors' narrative review of existing instruments in the psychometric limita
 - [Across three experiments (Studies 3–5), the questionnaire was shown to be sensitive to changes in cognitive load, supporting its predictive validity](questionnaire-sensitive-to-manipulated-cognitive-load.md) — related
 - [Prior to this work, no psychometrically valid instrument existed to test claims that digital learning increases task authenticity](no-valid-authenticity-instrument-existed.md) — a narrower finding that bears on this claim
 - [Scale-based feedback questionnaires tend to outperform single-item instruments in effectiveness](scale-constructs-higher-effect-than-single-items.md) — related
+- [The improved naïve rating questionnaire is a useful, feasible, and reliable instrument for differentiated cognitive load measurement](naive-rating-v2-useful-reliable.md) — a narrower finding that bears on this claim

@@ -57,3 +57,4 @@ This is the report's stated rationale for performance-based compensation, presen
 - [The report recommends four policy strategies: competitive equitable compensation, targeted supply in shortage fields, improved retention, and a national teacher labor market](four-policy-strategies-teacher-shortages.md) — related
 - [A wage bonus incentive raised hand compositors' output by sixty-seven per cent](wage-bonus-compositor-output-increase.md) — related
 - [Texas school salary structures offer minimal incentives for teachers to pursue higher education in physics](texas-teacher-salary-limits-higher-education-incentives.md) — a narrower finding that bears on this claim
+- [Bonus policies to retain high-VA teachers yield gains only slightly larger than their costs, making replacement of low-VA teachers more cost-effective in the short run](retention-bonuses-gains-slightly-exceed-costs.md) — related

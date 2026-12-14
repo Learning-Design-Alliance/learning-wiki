@@ -50,3 +50,6 @@ Effect-size and distribution analysis of LA versus TA math cognition variables i
 - [Children with MLD are less accurate than LA peers at identifying targeted number-set information, and TA children are faster and more accurate than both](mld-number-sets-fluency-deficit.md) — a narrower finding that bears on this claim
 - [Fact retrieval deficits in LA-Severe children occur alongside intact addition procedural competencies and modest, improving number-task performance](retrieval-deficit-dissociated-from-procedures.md) — related
 - [LA-Severe Fact Retrieval children commit retrieval errors on forced retrieval at rates equal to children with MLD, with no across-grade improvement](la-severe-retrieval-errors-equal-mld.md) — related
+- [MLD and LA children start first grade with large deficits in number-sets fluency relative to TA children, with most catch-up occurring between first and second grade](mld-la-number-sets-start-point-deficit.md) — related
+- [Number line estimation deficits: the TA-LA gap closed by fifth grade, while the TA-MLD gap narrowed but remained significant through fifth grade](number-line-gap-closure-mld-la.md) — related
+- [TA children's advantage in correct retrieval of simple addition facts widened across grades, and an LA advantage over MLD emerged from third grade](retrieval-gap-widening-mld-la.md) — related

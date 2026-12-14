@@ -85,3 +85,4 @@ The review's orientation-phase challenge findings, with students relying on gene
 - [Preclinical medical students use ChatGPT during case-based learning to automate answering workbook questions, bypassing retrieval, elaboration and group problem-solving](chatgpt-automates-cbl-workbook-effort.md) — a narrower finding that bears on this claim
 - [SMART occasionally generates outlier responses with fidelity issues that are inaccurately scored and hurt difficulty prediction](smart-outlier-responses-fidelity-issues.md) — a narrower finding that bears on this claim
 - [Instant replies from ChatGPT 3.5 contributed to a flow experience and sustained motivation during learning](instant-replies-flow-learning-chatgpt.md) — related
+- [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related

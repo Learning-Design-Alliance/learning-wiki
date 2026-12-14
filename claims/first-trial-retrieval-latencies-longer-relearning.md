@@ -66,3 +66,4 @@ The same regression analyses in Experiment 2. Trial type again "significantly pr
 ## Related Claims
 - [First key press latencies confirm that retrieval is more difficult after longer ISIs and becomes less difficult as the number of correct retrievals increases](latency-confirms-isi-and-criterion-difficulty-assumptions.md) — a broader claim this one bears on
 - [Retrieval difficulty, not criterion level per se, accounts for the memorial benefit of correct retrievals](retrieval-difficulty-not-criterion-level-drives-benefit.md) — related
+- [Successful retrieval during practice was more effortful for difficult than for easy items, as indexed by first-keypress latencies](retrieval-effort-longer-latencies-difficult-items.md) — related

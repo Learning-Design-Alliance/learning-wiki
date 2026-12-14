@@ -52,3 +52,4 @@ Authors' interpretation in the Discussion, not a tested result. They propose thr
 - [Simulation-based training modestly improved board members' perceived skills and confidence in communicating during board meetings (d=0.40, one-sided p=0.068)](simulation-training-communication-skills-confidence.md) — related
 - [Simulation-based training improved health service board members' perceptions of board meeting processes at 3 months (d=0.54)](simulation-training-improved-board-meeting-processes.md) — related
 - [No significant differences in emotional manifestation scores were found between intervention and control groups.](null-emotion-scores-combined-play-mindfulness.md) — related
+- [Meta-analyses establish a medium positive effect for simulation-based medical training compared with other forms of training](medium-positive-effect-simulation-based-medical-training.md) — related

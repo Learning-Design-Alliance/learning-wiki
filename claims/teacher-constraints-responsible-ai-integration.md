@@ -105,3 +105,4 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [DST implementation faced technological barriers, digital literacy issues, feasibility concerns, and needs for culturally tailored interventions](dst-implementation-challenges-immigrant-groups.md) — related
 - [Adoption barriers for ChatGPT and DeepSeek are structural, institutional, and cultural rather than inherent to the tools](ai-adoption-barriers-structural-institutional-cultural.md) — related
 - [Teachers face nine challenges in AI use, led by limited reliability of AI algorithms (f = 6) and limited technical capacity of AI (f = 3)](nine-challenges-teacher-ai-use.md) — related
+- [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related

@@ -56,3 +56,7 @@ Concurrent linear regressions at Time 2 (Table 5) predicting TEMA-3 from ANS acc
 - [Concurrent validity evidence is sparse: only 11 assessments and one screener aligned with other validated measurement tools](concurrent-validity-sparse-11-assessments-one-screener.md) — related
 - [Verbal \"more\" scores predict numerical discrimination performance beyond Hearing Age, though the \"more\" task showed limited variability](verbal-more-predicts-numerical-discrimination.md) — related
 - [Vocabulary is not a significant predictor of performance on the numerical tasks when Hearing Age is included](vocabulary-not-predictor-numerical-tasks.md) — reports the opposite
+- [The correlation between preschoolers' ANS acuity and math ability remains significant when controlling for age and vocabulary size](ans-math-link-robust-age-vocabulary-controls.md) — related
+- [Preschool ANS precision selectively predicts numerical outcomes, not non-numerical cognitive abilities](ans-prediction-specific-to-numerical-outcomes.md) — related
+- [Preschoolers' ANS acuity, measured by accuracy, Weber fraction, and response time on a non-symbolic dot comparison task, correlates with math ability before formal math instruction](preschool-ans-acuity-correlates-math-ability.md) — related
+- [A Weber fraction index of preschool ANS precision shows a non-significant trend toward predicting later TEMA-3 performance](weber-fraction-tema-nonsignificant-trend.md) — related

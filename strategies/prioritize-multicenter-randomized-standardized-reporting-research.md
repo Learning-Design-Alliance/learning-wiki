@@ -61,6 +61,7 @@ The review identifies key methodological gaps in the current evidence base and s
 - [Adopt delayed post-tests and longitudinal designs as standard practice when evaluating LLM writing interventions](delayed-post-tests-standard-evaluation-strategy.md)
 - [Design standards for future studies of surgical team performance in minimally invasive surgery](future-team-performance-study-design-standards.md)
 - [Design critical procedure simulation studies with larger samples, evidence-based benchmarks, and translational outcomes](design-recommendations-procedure-retention-research.md)
+- [Gather validity evidence for evaluation instruments early in study design and prioritize multi-institutional studies with higher-level outcomes](gather-validity-evidence-early-strategy.md)
 
 ## Examples
 -

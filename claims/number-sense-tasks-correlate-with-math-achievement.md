@@ -74,3 +74,4 @@ The authors note that these correlations run against the expectation that numeri
 - [The estimation-competence correlation increases with age, mainly because fractions are used more often in older children](number-line-competence-correlation-increases-with-age.md) — related
 - [Number line estimation correlates substantially with broader mathematical competence (r = .443 averaged over 263 effect sizes)](number-line-estimation-correlates-with-math-competence-r443.md) — possibly the same claim (merge candidate)
 - [Numerical magnitude comparison is reliably but weakly associated with mathematical competence (overall r = .278)](magnitude-comparison-competence-overall-r-278.md) — related
+- [Both symbolic and nonsymbolic magnitude comparison accuracy on the paper-and-pencil test significantly correlate with arithmetic achievement in grades 1-3](magnitude-comparison-correlates-arithmetic-achievement.md) — a narrower finding that bears on this claim

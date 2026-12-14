@@ -52,6 +52,7 @@ Given that about 44 hours of treatment yielded significant word-reading and flue
 
 - [Intensify and individualize upper-elementary reading remediation beyond standard intervention dosage](intensify-individualize-upper-elementary-reading-remediation.md)
 - [Individualize intervention component time and intensity for students at the lowest achievement levels rather than relying on a standardized protocol](individualize-component-time-lowest-achievers.md)
+- [Place students in Grade 3 and higher with low reading scores directly into highly intensive Tier 3 interventions](direct-to-tier3-older-low-scoring-students.md)
 
 ## Examples
 -

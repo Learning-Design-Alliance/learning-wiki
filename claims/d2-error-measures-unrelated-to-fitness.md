@@ -59,3 +59,4 @@ Correlation analysis of the full sample (Table 2) found the accuracy/consistency
 - [The 20-week physical activity intervention had no statistically significant effect on selective attention, measured as concentration performance or error percentage](pa-intervention-no-effect-selective-attention.md) — related
 - [Students with better aerobic fitness present better-processed elements and smaller omission errors, and girls and older students show better cognitive functioning scores](better-fitness-better-attention-scores.md) — reports the opposite
 - [VO2max correlates with D2 attention scores in age-specific patterns, with large positive correlations at age 15](vo2max-d2-age-specific-correlations.md) — reports the opposite
+- [Body fat percentage shows no significant association with performance in any tested cognitive domain or with academic performance](body-fat-no-association-cognitive-academic.md) — related

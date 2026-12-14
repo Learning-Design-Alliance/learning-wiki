@@ -66,3 +66,4 @@ In the same RMSE comparison under large ability-difficulty mismatch, error range
 
 ## Related Claims
 - [Simulation shows the proposed estimation successfully estimates abilities within finite iterations, faster and with smaller error when historical data is considered](acquisition-estimation-convergence-history-simulation.md) — related
+- [The percentage of students accurately reporting their grades slightly declines over time, with over-estimation increasing from grade 9 to grade 11](accuracy-declines-over-time-overestimation-increases.md) — related

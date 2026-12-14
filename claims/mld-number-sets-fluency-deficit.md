@@ -48,3 +48,4 @@ Analysis of Number Sets Test hits, misses, and correct rejections in the longitu
 - [LA children's deficits cluster in number line log reliance, number set fluency, and addition fact retrieval, with most LA children far below the TA mean on these measures](la-circumscribed-deficits-fluency-retrieval.md) — a broader claim this one bears on
 - [MLD and LA children rely more on a logarithmic representation for number line estimation than TA children, but are as accurate as TA children on linear-based trials](mld-la-logarithmic-number-line-representation.md) — related
 - [Children with MLD and LA are less accurate than TA children on symbolic but not non-symbolic approximate addition](symbolic-approximate-addition-group-deficit.md) — related
+- [MLD and LA children start first grade with large deficits in number-sets fluency relative to TA children, with most catch-up occurring between first and second grade](mld-la-number-sets-start-point-deficit.md) — related

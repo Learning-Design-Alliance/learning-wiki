@@ -46,3 +46,4 @@ Longitudinal repeated-measures analysis of 177 children assessed with the WMTB-C
 ## Related Claims
 - [The central executive coordinates WM subsystems and supports higher-level language-learning functions such as attention switching and strategy switching](central-executive-coordinates-language-learning-functions.md) — related
 - [Phonological memory gains disappeared when central executive was controlled, but visuospatial memory gains remained substantial, suggesting different underlying mechanisms](phonological-gains-strategy-based-visuospatial-gains-persist.md) — related
+- [Working memory span scores increased substantially from first to fifth grade and differed across achievement groups, with a significant three-way group-by-year-by-component interaction](working-memory-growth-group-three-way-interaction.md) — possibly the same claim (merge candidate)

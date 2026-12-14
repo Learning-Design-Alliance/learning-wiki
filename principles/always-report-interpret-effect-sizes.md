@@ -23,7 +23,7 @@ sources:
 # Always report and interpret effect sizes alongside p values for primary outcomes
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 37 claims (22 for, 15 mixed) · 38 studies (14 quant-synthesis, 11 causal, 6 theoretical, 5 review, 2 associational), `q1`–`q4` · 12 of 38 report an effect size · 34 claims rest on one study
+> **Evidence** · 38 claims (23 for, 15 mixed) · 38 studies (14 quant-synthesis, 11 causal, 6 theoretical, 5 review, 2 associational), `q1`–`q4` · 13 of 38 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,6 +141,7 @@ None of these claims measures what a reader does differently with an effect size
 - [Normalized gain g overestimates gender inequities in student learning compared to Cohen's d](../claims/normalized-gain-overestimates-gender-inequities.md) [+W] — attached 2026-11-17 from Jayson M. Nissen et al. (2018), which proposed "Researchers should avoid normalized gain and report Cohen's d with descriptive statistics when measuring student learning gains".
 - [Normalized-learning-gain effect sizes: multilevel d_n = 1.04 (control) and d_n = 1.07 (intervention), showcasing the approach's flexibility](../claims/dn-normalized-learning-gain-effect-sizes.md) [~W] — attached 2026-11-23 from Yannis Bähni (2025), which proposed "Compute and report paired-design effect sizes with explicit subscripts (d_s, d_z, and optionally d_n) together with their 95% credible intervals".
 - [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](../claims/german-growth-benchmark-heterogeneity.md) [+W] — attached 2026-12-02 from Brunner et al. (2023), which proposed "Interpret intervention effects against empirical benchmarks matched to the intervention's target population and outcome".
+- [Normalized gain is correlated with pretest mean and pretest standard deviation while Cohen's d is not, indicating bias in favor of high pretest populations](../claims/g-correlated-with-pretest-statistics.md) [+M] — attached 2026-12-14 from Jayson M. Nissen et al. (2016), which proposed "Report Cohen's d with full descriptive statistics rather than normalized gain when analyzing concept inventory gains".
 
 ## Objective and learner-valued goal
 

@@ -82,3 +82,4 @@ Authors' interpretation of the sex-stratified results in the Discussion, attribu
 - [In a nationally representative U.S. adolescent sample, participating in more sports teams is associated with higher odds of reporting mostly A's or B's, in a dose-dependent pattern](sports-team-participation-dose-dependent-better-grades.md) — related
 - [The association between non-organized physical activity and subsequent Physical Education grades is significant in girls only](non-organized-physical-activity-pe-grades-girls-only.md) — related
 - [Team and extramural sport participation is more strongly associated with academic performance than individual and intramural sport participation in twelfth-grade students](team-sport-participation-academic-performance-adolescents.md) — related
+- [Participation in organised leisure sports is associated with better reading comprehension and semantic memory but not mathematics](organised-leisure-sports-reading-semantic-memory.md) — related

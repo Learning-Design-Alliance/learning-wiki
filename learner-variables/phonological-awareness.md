@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 153 claims (95 show a difference, 23 mixed, 35 no difference) · 99 studies (43 causal, 32 associational, 10 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 31 of 99 report an effect size · 150 claims rest on one study
+> **Evidence** · 157 claims (96 show a difference, 26 mixed, 35 no difference) · 100 studies (44 causal, 32 associational, 10 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 31 of 100 report an effect size · 154 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -209,6 +209,10 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Baseline phonological processing and rapid naming predict remedial outcomes, and initial naming speed interacts with intervention condition for word identification](../claims/baseline-phonological-naming-speed-predict-remediation.md) [+W] — learners who differ on it differ in outcomes
 - [First graders receiving the computer-supported interventions showed significantly stronger outcomes than the treatment-as-usual control group at immediate posttest across word reading, phonemic decoding, phonological awareness, rapid naming, comprehension, and spelling](../claims/computer-interventions-beat-control-posttest.md) [+W] — measured as an outcome of the instruction studied
 - [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](../claims/heritage-language-skills-transfer-english-literacy.md) [+M] — learners who differ on it differ in outcomes
+- [Both GG Rime and GG Phoneme produced medium-to-large relative gains in reading, spelling and phonological skills compared with an untreated control group over a 12-week supplementary intervention.](../claims/graphogame-english-supplementary-intervention-gains.md) [+M] — measured as an outcome of the instruction studied
+- [GG Rime showed larger post-test effect sizes than GG Phoneme for single word reading, nonword reading and rhyme oddity, but these differences only approached statistical significance.](../claims/gg-rime-larger-effects-than-gg-phoneme-trends.md) [~M] — measured as an outcome of the instruction studied
+- [Intervention gains were largely maintained four months after the interventions ceased, with large spelling effects for both games, but GG Phoneme showed no effect on phonological awareness at follow-up.](../claims/graphogame-gains-maintained-followup.md) [~M] — measured as an outcome of the instruction studied
+- [The two games produced differential phonological awareness effects: GG Rime improved awareness at both phoneme and rhyme levels, whereas GG Phoneme improved phoneme-level but only weakly rhyme-level awareness.](../claims/differential-phonological-awareness-training-effects.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

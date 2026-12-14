@@ -51,3 +51,4 @@ Expert contribution to the structured scholarly dialogue: a sociolinguist workin
 - [Automated grading systems may produce systematically inequitable outcomes for international and non-Western students](automated-grading-bias-non-native-english.md) — a narrower finding that bears on this claim
 - [Unstructured LLM use contributes to epistemic narrowing by privileging convergent outputs and dominant viewpoints](unstructured-llm-use-epistemic-narrowing.md) — related
 - [Native speakers rated outputs of LLMs fine-tuned on Nigerian Pidgin English as understandable and context-aware, though no non-fine-tuned baseline was evaluated](pidgin-fine-tuning-improves-linguistic-alignment.md) — related
+- [English dominates educational LLM innovations, and commercial model costs may exacerbate equality issues](llm-education-english-dominance-equality.md) — related

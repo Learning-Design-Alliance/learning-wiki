@@ -62,3 +62,4 @@ Authors' methodological conclusion drawn from the N = 161 experiment: making JOL
 - [Experiment 2's cued-recall replication of JOL reactivity for related pairs was numerically but not significantly different](exp2-cued-recall-marginal-reactivity.md) — a narrower finding that bears on this claim
 - [Making JOLs improves cued recall of related word pairs relative to not making JOLs](jols-improve-cued-recall-related-pairs.md) — a narrower finding that bears on this claim
 - [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) — a narrower finding that bears on this claim
+- [On mixed lists in Experiment 2, the increased relatedness effect was driven primarily by positive reactivity](jol-mixed-list-positive-reactivity-exp2.md) — a narrower finding that bears on this claim

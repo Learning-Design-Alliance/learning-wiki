@@ -66,3 +66,4 @@ Pearson (partial, motor-RT-controlled) correlations in 86 third graders; the sym
 - [Symbolic number ability correlated with arithmetic ability in grade 4 children, replicating the well-known association and validating both measures](symbolic-number-arithmetic-correlation-replicated.md) — related
 - [The choice of mathematical competence measure strongly moderates the association, highest for TEMA early abilities (r = .413) and mental arithmetic (r = .378)](competence-measure-moderates-association.md) — related
 - [The comparison-competence correlation is significantly higher for symbolic (r = .302) than non-symbolic (r = .241) magnitude comparison](symbolic-stronger-than-nonsymbolic-comparison-competence.md) — related
+- [Both symbolic and nonsymbolic magnitude comparison accuracy on the paper-and-pencil test significantly correlate with arithmetic achievement in grades 1-3](magnitude-comparison-correlates-arithmetic-achievement.md) — related

@@ -58,3 +58,4 @@ The review reports, citing Ludwig et al., that BERT-based automated essay scorin
 - [AI showed moderate to high correlations with human evaluators for essay grading and thematic analysis](ai-moderate-high-correlation-human-essay-grading.md) — a broader claim this one bears on
 - [ChatGPT-based automated scoring correlates strongly with human ratings of L2 writing accuracy, surpassing Grammarly in one comparison](chatgpt-writing-accuracy-assessment-human-correlation.md) — a narrower finding that bears on this claim
 - [Automated essay scoring reaches 89 to 97 percent exact or adjacent agreement with expert human scores in preliminary research](automated-essay-scoring-agreement-preliminary.md) — related
+- [BERT-based models dominate educational LLM research and typically require manual fine-tuning](bert-dominates-education-llm-studies-fine-tuning.md) — related

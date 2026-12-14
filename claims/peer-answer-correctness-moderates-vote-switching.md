@@ -48,3 +48,4 @@ Descriptive flowchart analysis (Fig. 4) comparing cooperative-condition subgroup
 - [Students who switch from an incorrect to a correct vote after peer discussion transfer the learning to a new isomorphic question at a rate exceeding a no-feedback reference group](potential-learner-group-transfers-peer-learning.md) — related
 - [Students answering both clicker votes correctly score significantly higher on isomorphic exam questions than all other vote patterns](correct-correct-clicker-pattern-higher-exam-performance.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [Learning gains after peer discussion reflect more than copying, but revote improvements may overestimate understanding](pi-peer-discussion-more-than-copying.md) — related

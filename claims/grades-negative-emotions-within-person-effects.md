@@ -91,3 +91,6 @@ Same RI-CLPM models: several paths did not reach significance. The article notes
 - [Adolescents' negative math emotions (anger, anxiety, shame, boredom, hopelessness) negatively predict subsequent math grades](negative-math-emotions-predict-subsequent-grades.md) — related
 - [Boredom is among the most frequently experienced negative emotions in academic situations, reported in 42.2% of episodes](boredom-frequent-negative-academic-emotion.md) — related
 - [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — a narrower finding that bears on this claim
+- [Effects of math achievement on subsequent emotions are mediated by perceived competence, as posited in control-value theory](achievement-effects-on-emotions-mediated-by-competence.md) — related
+- [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](control-appraisals-predict-subsequent-math-emotions.md) — related
+- [Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves](math-emotions-achievement-reciprocal.md) — related

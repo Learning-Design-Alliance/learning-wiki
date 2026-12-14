@@ -41,6 +41,7 @@ The article's dosage model schedules tutoring "two to three times per week for 3
 ## Related Strategies
 
 - [Certify tutors before tutoring begins and provide professional development to supervising school staff](tutor-certification-and-staff-pd.md)
+- [Provide preventative first-grade Tier 2 intervention in groups of three to four, 4-5 days per week for 20-30 weeks](first-grade-tier2-sufficient-intensity-specification.md)
 
 ## Examples
 -

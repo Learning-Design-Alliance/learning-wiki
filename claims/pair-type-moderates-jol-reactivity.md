@@ -50,3 +50,5 @@ Meta-analysis across all test types: related items showed a small significant ef
 - [Experiment 2's cued-recall replication of JOL reactivity for related pairs was numerically but not significantly different](exp2-cued-recall-marginal-reactivity.md) — related
 - [Making JOLs improves cued recall of related word pairs relative to not making JOLs](jols-improve-cued-recall-related-pairs.md) — related
 - [JOL reactivity depended on pair relatedness: negative reactivity for unrelated word pairs but no reactivity for related word pairs](jol-reactivity-relatedness-interaction.md) — related
+- [A continuously cumulating meta-analysis across the three experiments estimates negative reactivity as small and only marginal](ccma-negative-reactivity-small-marginal.md) — related
+- [A high-powered Experiment 3 confirms positive reactivity is significant while negative reactivity is not](jol-positive-reactivity-high-powered-replication.md) — related
