@@ -46,6 +46,7 @@ ANSWER_JUDGE = "z-ai/glm-5.3-flash"
 
 TOP = 200
 POOL_DEPTH = 50
+FILTERED_DEPTH = 20  # deviation: exploratory kind-filtered metric
 BODY_CHARS = 1500
 ANSWER_TOKENS = 12000
 CHARS_PER_TOKEN = 4  # budget is counted as characters / 4, the same for every system
@@ -503,6 +504,10 @@ def systems_for_pool(rank, qs, tuned=None):
             for pid in lst[:POOL_DEPTH]:
                 if answering(q["family"], pid):
                     out[q["id"]].add(pid)
+            if tuned:
+                # deviation (exploratory): judge each list's top 20 of the answering kinds, so the
+                # kind-filtered metric in `score` rests on judged pages
+                out[q["id"]].update([p for p in lst if answering(q["family"], p)][:FILTERED_DEPTH])
     return out
 
 
@@ -723,6 +728,24 @@ def cmd_score(_):
                                      "p_one_sided": round(sum(x <= 0 for x in bm) / len(bm), 4) if d else None,
                                      "_boot": bm}
         famres["comparisons"] = comps
+        if fam in ("A", "D"):
+            # EXPLORATORY, not pre-registered: each ranking keeps only the kinds the family asks
+            # for, as a search that knows the user wants designs or patterns would. Never decides.
+            fper = defaultdict(dict)
+            for q in [q for q in qs if q["family"] == fam and q["split"] == "test"]:
+                for name, lst in system_lists(q, rank, params, routing, g2).items():
+                    v = metric(fam, [p for p in lst if answering(fam, p)], grades[q["id"]])
+                    if v is not None:
+                        fper[name][q["id"]] = v
+            fc = {}
+            for a_, b_ in (("G2-route", "S"), ("G2", "S"), ("S", "K")):
+                common = sorted(set(fper[a_]) & set(fper[b_]))
+                d = [fper[a_][x] - fper[b_][x] for x in common]
+                bm = bootstrap_means(d) if d else []
+                fc[f"{a_} - {b_}"] = {"mean_diff": round(mean(d), 4) if d else None, "queries": len(d),
+                                      "ci95": [round(bm[249], 4), round(bm[9749], 4)] if d else None}
+            famres["exploratory_kind_filtered"] = {
+                "mean": {k: round(mean(v.values()), 4) for k, v in fper.items()}, "comparisons": fc}
         famres["testable"] = famres["test"]["queries_with_relevant"] >= 10
         res["families"][fam] = famres
         if famres["testable"]:
