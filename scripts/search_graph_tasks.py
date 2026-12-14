@@ -548,7 +548,7 @@ def judge_items(items, model, out_path, workers=8):
         p = (tpl.replace("{family}", q["family"]).replace("{query}", q["query"])
              .replace("{kind}", d["type"]).replace("{title}", d["title"]).replace("{text}", body)
              .replace("{{", "{").replace("}}", "}"))
-        v, c = ask_json(model, p, check_grade, 120)
+        v, c = ask_json(model, p, check_grade, 1000)
         return it, v, c
 
     n = 0
@@ -940,7 +940,7 @@ def cmd_answers(_):
         x, y = (sa, oa) if order == "S-first" else (oa, sa)
         p = (jtpl.replace("{family}", q["family"]).replace("{query}", q["query"])
              .replace("{a}", x).replace("{b}", y).replace("{{", "{").replace("}}", "}"))
-        v, c = ask_json(ANSWER_JUDGE, p, check_better, 300)
+        v, c = ask_json(ANSWER_JUDGE, p, check_better, 1000)
         winner = None
         if v is not None:
             winner = "tie" if v == 0 else (("S" if v == 1 else other) if order == "S-first"
