@@ -1,6 +1,6 @@
 {
 "counts":{
-"claim":102247,
+"claim":102251,
 "design":6889,
 "element":1057,
 "learner-variable":75,
@@ -10,7 +10,7 @@
 "process":18,
 "product":6758,
 "research-method":1826,
-"strategy":19607,
+"strategy":19608,
 "theory":1368
 },
 "kinds":[
@@ -7982,6 +7982,7 @@
 "at-risk-children-benefit-more-ef-training":"at-risk-children-benefit-more-ef-training",
 "at-risk-identification-demographic-patterns":"at-risk-identification-demographic-patterns",
 "at-risk-lower-initial-delayed-growth":"at-risk-lower-initial-delayed-growth",
+"at-risk-profile-negative-arousal-low-efficacy":"at-risk-profile-negative-arousal-low-efficacy",
 "at-risk-students-lower-achievement-sbac":"at-risk-students-lower-achievement-sbac",
 "at-risk-students-lower-outcomes-u-pace-benefits":"at-risk-students-lower-outcomes-u-pace-benefits",
 "at-risk-students-overrepresented-one-star-schools":"at-risk-students-overrepresented-one-star-schools",
@@ -38885,6 +38886,7 @@
 "grade-level-moderator-middle-school-largest":"grade-level-moderator-middle-school-largest",
 "grade-level-moderator-not-significant-dyslexia":"grade-level-moderator-not-significant-dyslexia",
 "grade-level-predicts-rational-number-pathways":"grade-level-predicts-rational-number-pathways",
+"grade-level-shift-toward-at-risk-profile":"grade-level-shift-toward-at-risk-profile",
 "grade-levels-no-significant-difference-model-evaluation-assumptions":"grade-levels-no-significant-difference-model-evaluation-assumptions",
 "grade-low-quality-cai-f2f-pe-evidence":"grade-low-quality-cai-f2f-pe-evidence",
 "grade-match-beats-random-and-mooc-assignment":"grade-match-beats-random-and-mooc-assignment",
@@ -43611,6 +43613,7 @@
 "implicit-swindles-high-contextualization":"implicit-swindles-high-contextualization",
 "implicit-theories-predict-achievement-goals-math":"implicit-theories-predict-achievement-goals-math",
 "implicit-theories-predict-processes-predict-achievement":"implicit-theories-predict-processes-predict-achievement",
+"implicit-theory-grade-predict-efficacy-profile-gender-not":"implicit-theory-grade-predict-efficacy-profile-gender-not",
 "implicit-unsystematized-soft-skills-teaching":"implicit-unsystematized-soft-skills-teaching",
 "implicit-viewpoint-shifts-student-difficulties":"implicit-viewpoint-shifts-student-difficulties",
 "importance-coverage-gap-critical-media-skills":"importance-coverage-gap-critical-media-skills",
@@ -58256,6 +58259,7 @@
 "multi-session-curricula-more-successful-than-single-session":"multi-session-curricula-more-successful-than-single-session",
 "multi-site-alignment-proof-lesson":"multi-site-alignment-proof-lesson",
 "multi-skill-prior-strategy-best-prediction-error":"multi-skill-prior-strategy-best-prediction-error",
+"multi-source-profile-additive-benefit-self-efficacy":"multi-source-profile-additive-benefit-self-efficacy",
 "multi-stage-selection-data-evaluation":"multi-stage-selection-data-evaluation",
 "multi-stakeholder-school-interventions-durable-outcomes":"multi-stakeholder-school-interventions-durable-outcomes",
 "multi-state-parameters-no-group-difference":"multi-state-parameters-no-group-difference",
@@ -124031,6 +124035,7 @@
 "build-curricula-on-nonsymbolic-numerical-knowledge":"build-curricula-on-nonsymbolic-numerical-knowledge",
 "build-design-capacity-and-student-co-configuration":"build-design-capacity-and-student-co-configuration",
 "build-district-capacity-sustainable-improvement":"build-district-capacity-sustainable-improvement",
+"build-efficacy-mastery-metacognitive-skills-counter-anxiety":"build-efficacy-mastery-metacognitive-skills-counter-anxiety",
 "build-intercultural-sensitivity-before-multiethnic-pbl":"build-intercultural-sensitivity-before-multiethnic-pbl",
 "build-interleaved-assignments-from-textbook-problems":"build-interleaved-assignments-from-textbook-problems",
 "build-lpk-knowledge-before-animations":"build-lpk-knowledge-before-animations",

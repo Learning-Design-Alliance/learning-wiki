@@ -84,3 +84,4 @@ Same multinomial logistic regression analysis. The three non-gender predictors w
 - [A reviewed study identified 17 user characteristics considered sources of adaptation for adaptive learning systems](seventeen-user-characteristics-adaptation-sources.md) — related
 - [Students' gender, race, maternal education level, and social-economic ranking predicted latent profile membership](demographics-predict-noncognitive-profiles.md) — related
 - [In a multinomial logistic regression, only the frequency of reading instructional journals significantly predicted profile membership; teaching experience, teacher education, school type and doctoral degree did not.](journal-reading-only-significant-profile-predictor.md) — related
+- [Implicit theory of ability and grade level predict sources-of-self-efficacy profile membership; gender does not](implicit-theory-grade-predict-efficacy-profile-gender-not.md) — reports the opposite

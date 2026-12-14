@@ -65,3 +65,4 @@ Manual three-step BCH multinomial logistic regression of latent class membership
 - [Only first-year classification significantly predicted lower outreach participation; no gender, race, international, or LGBTQIA+ differences were observed](outreach-participation-demographic-nulls-first-years.md) — related
 - [In a multinomial logistic regression, only the frequency of reading instructional journals significantly predicted profile membership; teaching experience, teacher education, school type and doctoral degree did not.](journal-reading-only-significant-profile-predictor.md) — related
 - [No adverse impact on demographic groups was found, though the consequential analysis was weak](no-adverse-impact-demographics-standard-setting.md) — related
+- [Implicit theory of ability and grade level predict sources-of-self-efficacy profile membership; gender does not](implicit-theory-grade-predict-efficacy-profile-gender-not.md) — related

@@ -51,3 +51,4 @@ Multigroup moderation analysis comparing a model with structural paths free vers
 - [Trait and ability EI mediate, at a low level, the link between entity ITEI and negative emotions and Portuguese grades](ei-mediation-of-entity-itei-effects.md) — related
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — related
 - [Gender does not moderate the link between implicit theories of intelligence and academic achievement](gender-does-not-moderate-iti-achievement.md) — related
+- [Implicit theory of ability and grade level predict sources-of-self-efficacy profile membership; gender does not](implicit-theory-grade-predict-efficacy-profile-gender-not.md) — related

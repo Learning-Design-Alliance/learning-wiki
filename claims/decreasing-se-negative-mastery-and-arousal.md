@@ -54,3 +54,4 @@ Latent growth models of the four sources of self-efficacy were compared across t
 - [Changes in mastery experiences and social persuasions were positively associated with changes in math self-efficacy in the SE group but not in the skill group](mastery-persuasion-changes-track-se-changes-se-group.md) — related
 - [Source experiences increased during the intervention, and social-persuasion experiences strengthened in the SE group while decreasing in the skill group](source-experiences-increased-social-persuasions-diverged.md) — related
 - [The most often targeted sources of self-efficacy were mastery, vicarious, and social persuasion experiences in combination](most-often-targeted-sources-self-efficacy-combination.md) — related
+- [An At Risk profile characterized by high negative physiological/affective arousal shows the lowest science self-efficacy and achievement](at-risk-profile-negative-arousal-low-efficacy.md) — related
