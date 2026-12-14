@@ -8,16 +8,16 @@ This wiki is written by language models, from published research, and checked by
 
 | | |
 |---|---|
-| Claims | 102,247, from 24,399 sources |
+| Claims | 102,251, from 24,400 sources |
 | Reviewed by a person | 0 |
 | Every evidence entry compared with its source by the faithfulness judge | 8,436 claims (8%) |
 | Claims citing at least one DOI | 93,924 claims (92%) |
-| Sources whose citations went through the Crossref identity gate | 23,556 of 24,399 |
+| Sources whose citations went through the Crossref identity gate | 23,557 of 24,400 |
 | Sources read for impossible statistics and invented references | 6,251 of 7,135 (2026-10-25) |
 | Cited DOIs checked for retraction | 6,793 of 6,793 (2026-10-25) |
 | Retracted sources found and acted on | 13 |
 | Claims past their recheck year (fast-ageing kinds only) | 8,542 of 18,591 with one |
-| Claims removed by a check, all time | 16,119 |
+| Claims removed by a check, all time | 16,120 |
 
 ## The checks, in the order a claim meets them
 
@@ -27,7 +27,7 @@ Each source is screened against the published [inclusion criteria](https://githu
 
 **Cannot catch.** A source that is in scope and badly done. Inclusion is about what a source is, not how good it is.
 
-**Coverage.** 28,129 sources reviewed: 24,399 ingested, 3,730 refused (out-of-scope 3,153, validation-error 251, no-ingestable-content 246, already-covered 31, uncoded 22, opinion-piece 17, parse-error 7, no-contributions-extracted 3).
+**Coverage.** 28,129 sources reviewed: 24,400 ingested, 3,729 refused (out-of-scope 3,153, validation-error 250, no-ingestable-content 246, already-covered 31, uncoded 22, opinion-piece 17, parse-error 7, no-contributions-extracted 3).
 
 ### 2. Extraction and structural validation
 
@@ -35,7 +35,7 @@ A model reads the article and writes claims with their evidence. A validator ref
 
 **Cannot catch.** A well-formed claim that misreads its article (step 5 looks for that).
 
-**Coverage.** 258 articles refused by the validator.
+**Coverage.** 257 articles refused by the validator.
 
 ### 3. Citation identity
 
@@ -43,7 +43,7 @@ Every DOI written on a page is resolved against Crossref (DataCite after a Cross
 
 **Cannot catch.** A citation with no DOI and no registry record; a correct citation to a study that is itself wrong.
 
-**Coverage.** 23,556 of 24,399 ingested sources passed the gate with the registry reachable; 637 DOIs removed as the wrong paper, 136 flagged for a person; 3 book citations verified by a person.
+**Coverage.** 23,557 of 24,400 ingested sources passed the gate with the registry reachable; 637 DOIs removed as the wrong paper, 136 flagged for a person; 3 book citations verified by a person.
 
 ### 4. A verifiable source for every claim
 
@@ -51,7 +51,7 @@ A claim whose evidence has no DOI after a Crossref and DataCite search is remove
 
 **Cannot catch.** Whether the DOI'd source is any good.
 
-**Coverage.** 93,924 of 102,247 claims (92%) cite a DOI; 7,434 claims removed for having none.
+**Coverage.** 93,924 of 102,251 claims (92%) cite a DOI; 7,434 claims removed for having none.
 
 ### 5. Faithfulness to the source
 
@@ -83,7 +83,7 @@ Each evidence entry carries a design tier (`q1`–`q4`), an impact code (`i0`–
 
 **Cannot catch.** Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.
 
-**Coverage.** 123,933 evidence entries; 16,272 rest on a printed effect size and 107,693 report none (`i?`); 116,704 carry a rigour rating.
+**Coverage.** 123,939 evidence entries; 16,273 rest on a printed effect size and 107,698 report none (`i?`); 116,710 carry a rigour rating.
 
 ### 9. Duplicates and merges
 
@@ -116,7 +116,7 @@ Removals are logged with their reason in `eval/removed/pages.ndjson`; git histor
 | Reason | Claims and pages |
 |---|---|
 | No verifiable source (no DOI after a Crossref and DataCite search) | 7,434 |
-| About how research is done, not a design decision | 4,868 |
+| About how research is done, not a design decision | 4,869 |
 | Local context only (one district, programme or year) | 217 |
 | Source cannot be believed (impossible statistics, invented references, retraction) | 29 |
 | Citation chase: a retracted article or off-topic methods literature | 83 |

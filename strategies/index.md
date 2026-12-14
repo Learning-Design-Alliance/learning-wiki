@@ -2,7 +2,7 @@
 
 Concrete teaching activity recipes — specific, implementable approaches.
 
-**19607 entries** · 0 stable · 19606 in review · 1 drafts
+**19608 entries** · 0 stable · 19607 in review · 1 drafts
 
 ---
 
@@ -2842,6 +2842,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Counter-prompting: deliberately probing AI systems for their assumptions and using responses as data about the apparatus](counter-prompting-probing-ai-assumptions.md) - Counter-prompting is a Critical Interrogation practice in which users probe AI systems reflexively to illuminate their own limitations.
 * [Counter-storytelling as an acceptance practice responding to students' belonging needs](counter-storytelling-acceptance-practice.md) - Counter-storytelling is a method and methodology of constructing personal and collective narratives that center the lived expertise and resistance of marginalized groups.
 * [Counteract instructor implementation variation by writing learning opportunities explicitly into the curriculum or providing more explicit, personalized first-quarter TA training](explicit-curriculum-or-personalized-ta-training.md) - For curricula whose interactive elements are enacted by multiple instructors, the article recommends either building the intended interactive learning opportunities explicitly into the curriculum materials or giving n...
+* [Counteract science anxiety by building self-efficacy through mastery and metacognitive skill development rather than stress-reduction techniques](build-efficacy-mastery-metacognitive-skills-counter-anxiety.md) - For students in the At Risk profile, the article recommends that \"teachers should provide ample opportunities for academic and metacognitive skill development (e.g., frequent mastery; better strategies for goal settin...
 * [Counteract transience in animations by cueing attention or segmenting the animation](cueing-and-segmenting-counteract-animation-transience.md) - For animations other than human-movement demonstrations, the review recommends counteracting the negative load effects of transience.
 * [Counting All](counting-all.md) - A foundational early-arithmetic strategy in which learners solve addition or subtraction problems by counting every object in the combined set from one, rather than computing from a known sum.
 * [Counting Based Arithmetic Strategies](counting-based-arithmetic-strategies.md) - Learners solve arithmetic problems by counting procedures — counting all, counting on, or counting up/down — rather than retrieving facts from memory.
