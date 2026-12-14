@@ -5,6 +5,25 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-14 · Graph-task search study: graph expansion not kept; kind filter and pattern links come first
+
+A second pre-registered study (`eval/search/graph-tasks/`, PR #704 for the plan) tested typed graph expansion on
+the four questions designers ask: recommend a strategy or pattern for these learners (A), all the evidence for and
+against X (B), what we know about theory or principle Y (C), exemplars of Z (D). 160 queries written by the agent
+from randomly drawn subjects, half held out; 16,509 pairs graded by a model, a second model agreeing at weighted
+kappa 0.815. **No family passes the Holm-corrected rule.** B comes closest: +0.095 balanced recall@50 over
+embedding search, 95% CI [0.020, 0.162], p 0.008 against a threshold of 0.006; the gain is largest on queries that
+avoid the page's title words, where the graph finds differently worded contradicting claims. On A and D tuning set
+every graph weight to zero, because **only 18 of 6,889 designs link a pattern** and the wiki has 54 patterns: the
+graph has nothing to traverse there. An exploratory kind filter (keep only the kinds the question asks for) took
+exemplar search from 0.04 to 0.53 nDCG@10 and recommendation from 0.44 to 0.58, the largest effect measured. The
+written answers did not differ (net win rate +0.07 [−0.12, 0.25]). Three token-cap faults were repaired by
+re-judging only the empty replies (`DEVIATIONS.md`), and study 1 was found to have dropped all 61,038
+strategy-sourced edges from its graph. Next, at the maintainer's direction (2026-12-14): no search re-run until
+patterns are mined from designs and strategies (`scripts/mine_patterns.py`, dry run committed) and designs are
+linked to them; a pattern is to be described as a collection of packs and components, as Lazuli builds courses.
+About $12.8.
+
 ## 2026-12-14 · The second backward citation chase is finished
 
 Eighteen batches, j-cite-1 to j-cite-18, ran through `eval/runs/queues/citation-chase-2.ndjson`. That queue

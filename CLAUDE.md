@@ -487,6 +487,13 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
     graphon term this study was built to test, a block model on the link graph, was **not kept**: tuned weight 0,
     test Δ 0.000. Do not re-run it as it stands. A new design (larger k, block co-membership in place of density)
     is a new pre-registered study with new queries.
+11. **Filter search by the kind a question asks for, and link designs to patterns** (from `eval/search/graph-tasks/`,
+    2026-12-14). Keeping only the kinds a designer's question asks for took exemplar search from 0.04 to 0.53 nDCG@10
+    and recommendation from 0.44 to 0.58 (exploratory; needs a confirmatory test on fresh queries). Typed graph
+    expansion helped evidence questions (+0.095 balanced recall@50 [0.020, 0.162]) but missed the Holm threshold, and
+    did nothing for recommend and exemplar questions because only 18 of 6,889 designs link one of the 54 patterns.
+    The maintainer's order (2026-12-14): mine patterns from designs and strategies and link designs to them before
+    any re-run.
 
 ---
 
