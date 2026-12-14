@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-10-22
+source_checked: 2026-12-14
 sources:
   - id: michelle-l-rivers-2025
     resource: "https://doi.org/10.1007/s10648-025-10040-4"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2025 · checked against its sources 2026-10-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-14 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` For participants who practiced and were tested on terms in Experiment 2, overt retrieval beat covert retrieval with a smaller effect (gav = 0.32). [→ Michelle L. Rivers 2025](#michelle-l-rivers-2025)
@@ -54,3 +54,4 @@ In Experiment 2, for participants who practiced and were tested on key terms, ov
 - [Response format (overt vs. covert retrieval) did not affect final cued recall in spaced retrieval practice, and list structure (blocked vs. random; proportion of overt trials) did not moderate the effect.](covert-overt-retrieval-no-effect-spaced-practice.md) — reports the opposite
 - [Overt student behavior is an unreliable proxy for covert cognitive engagement and instructional effectiveness](overt-behavior-unreliable-proxy-engagement.md) — related
 - [No significant difference in learning between overt (observable) and covert (mental) practice during film participation](overt-covert-practice-no-difference.md) — reports the opposite
+- [Covert retrieval produces a testing effect equivalent to overt retrieval when covert retrieval is enforced (Experiment 3)](covert-retrieval-equivalent-testing-effect.md) — reports the opposite

@@ -18,7 +18,7 @@ sources:
 # Transfer-Appropriate Processing Account of Retrieval Practice
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 22 claims (12 for, 4 mixed, 6 against) · 16 studies (9 causal, 4 quant-synthesis, 2 review, 1 qualitative), `q2`–`q4` · 5 of 16 report an effect size · 20 claims rest on one study
+> **Evidence** · 22 claims (12 for, 4 mixed, 6 against) · 17 studies (10 causal, 4 quant-synthesis, 2 review, 1 qualitative), `q2`–`q4` · 5 of 17 report an effect size · 20 claims rest on one study
 
 ## Description
 Transfer-appropriate processing holds that performance is best when initial learning processing matches the processing required on a later final assessment. The chapter says it "provides a useful heuristic for explaining why practicing retrieval during learning should bolster long-term retention", illustrated by the need to practice a skill such as playing the violin.

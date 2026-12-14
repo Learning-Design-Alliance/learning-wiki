@@ -18,7 +18,7 @@ sources:
 # Combine intentional and incidental vocabulary learning rather than relying on incidental learning alone
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 38 claims (22 for, 14 mixed, 2 against) · 24 studies (11 causal, 7 quant-synthesis, 5 review, 1 associational), `q1`–`q3` · 5 of 24 report an effect size · 33 claims rest on one study
+> **Evidence** · 39 claims (23 for, 14 mixed, 2 against) · 25 studies (12 causal, 7 quant-synthesis, 5 review, 1 associational), `q1`–`q3` · 5 of 25 report an effect size · 34 claims rest on one study
 
 ## Conditional relationship
 
@@ -128,6 +128,7 @@ Every claim the earlier page cited is used in the model above. Claims found whil
 - [Intentional learning enabled learning of collocations not learned after first exposure](../claims/intentional-learning-new-collocations.md) [+W] — attached 2026-11-03 from Snoder (2017), which proposed "Ask learners to study target collocations in a glossed list for an announced posttest".
 - [Intentional learning outperformed incidental learning on durability of initially learned collocations](../claims/intentional-learning-durability-collocations.md) [+W] — attached 2026-11-03 from Snoder (2017), which proposed "Ask learners to study target collocations in a glossed list for an announced posttest".
 - [All output vocabulary tasks are more effective than a no-focus control task for EFL learners' receptive and productive vocabulary knowledge](../claims/output-tasks-beat-control-vocabulary-efl.md) [+W] — attached 2026-12-10 from Alavinia et al. (2019), which proposed "Use vocabulary tasks with high involvement load and strong evaluation to support EFL vocabulary learning and retention"; tests this page's relationship.
+- [Five or more encounters may be necessary to incidentally learn the form of collocations, and 15 encounters may be sufficient for recognizing collocation form](../claims/five-encounters-threshold-collocation-form.md) [+W] — attached 2026-12-14 from Stuart Webb et al. (2013), which proposed "Graded reading schemes should be designed to include repeated encounters with target collocations made up of known words".
 
 ## Objective and learner-valued goal
 

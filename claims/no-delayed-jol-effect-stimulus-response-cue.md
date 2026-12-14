@@ -48,3 +48,5 @@ Same paired-associate experiment, stimulus-response cue group. Delayed JOLs show
 - [Absolute JOL accuracy (calibration) is better for delayed stimulus-alone JOLs than for the other three conditions](delayed-stimulus-alone-greatest-absolute-accuracy.md) — related
 - [Delayed JOLs cued by the stimulus alone yield the greatest relative JOL accuracy of the four cue-by-interval conditions](delayed-stimulus-alone-greatest-relative-accuracy.md) — a broader claim this one bears on
 - [Recall shows a reliable JOL-interval-by-cue interaction, with higher recall for delayed stimulus-response JOLs than immediate ones](recall-interaction-jol-interval-cue.md) — related
+- [Immediate practice problems show a non-significant trend toward higher JOL accuracy than delayed practice problems](immediate-practice-problems-trend-higher-accuracy.md) — related
+- [Immediate versus delayed JOL timing does not significantly affect JOL accuracy when learning to solve problems from worked examples](jol-timing-no-effect-problem-solving.md) — a narrower finding that bears on this claim

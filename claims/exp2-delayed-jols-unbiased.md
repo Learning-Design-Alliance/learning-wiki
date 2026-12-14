@@ -47,3 +47,4 @@ Trial 2 JOL analysis in Experiment 2 (50 participants). Post hoc comparisons sho
 ## Related Claims
 - [In Experiment 2, the choice difference appeared only with immediate JOLs and disappeared when JOLs were delayed](exp2-delayed-jol-erases-choice-difference.md) — related
 - [Delaying judgments of learning after study markedly reduces, but does not eliminate, the foresight bias](delayed-jols-reduce-foresight-bias.md) — related
+- [Immediate versus delayed JOL timing does not significantly affect JOL accuracy when learning to solve problems from worked examples](jol-timing-no-effect-problem-solving.md) — related

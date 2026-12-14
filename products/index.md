@@ -2,7 +2,7 @@
 
 Named products and programmes others adopt: software and platforms, curricula, assessments and instruments, datasets, and branded programmes and initiatives, each with its own frameworks and the evidence about it. A design is one setting's.
 
-**6756 entries** · 0 stable · 6756 in review · 0 drafts
+**6758 entries** · 0 stable · 6758 in review · 0 drafts
 
 ---
 
@@ -1154,6 +1154,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Consensus5 computer program for automated unfair-item identification](consensus5-computer-program-for-automated-unfair-item-identification.md) - Consensus5 is Bakman's computer program that automates consensus-based detection and iterative removal of unfair test items from item-level score matrices for educators and measurement professionals.
 * [Consolidated 127-record bibliographic database on the arithmetic-to-algebra transition (2003–2023)](consolidated-127-record-bibliographic-database-on-the-arithmetic-to-algebra-transition-200.md) - A harmonized, deduplicated, and metadata-enriched dataset of 127 publications on the arithmetic-to-algebra transition, compiled by García Fajardo VA et al.
 * [CONSORT 2010 Statement checklist](consort-2010-statement-checklist.md) - A 25-item reporting-guideline checklist developed by the CONSORT Group for improving the completeness, clarity, and transparency of reports of randomised controlled trials.
+* [CONSORT-EHEALTH V1.6.1 checklist instrument with 17 essential and 35 highly recommended subitems](consort-ehealth-v161-checklist-instrument-with-17-essential-and-35-highly-recommended-subi.md) - A checklist instrument developed by Gunther Eysenbach and JMIR to guide and assess the completeness and replicability of reporting in eHealth and mHealth randomized controlled trials.
 * [CONSORT-SPI](consort-spi.md) - An official CONSORT extension developed by the CONSORT-SPI group to guide accurate, comprehensive, and transparent reporting of randomized controlled trials of social and psychological interventions in education and related fields.
 * [Consortium on Chicago School Research biannual survey and individualized confidential school reports](consortium-on-chicago-school-research-biannual-survey-and-individualized-confidential-scho.md) - A biannual school-conditions survey and confidential school reporting system operated by the Consortium on Chicago School Research to support school self-assessment and long-term planning.
 * [Constant-sum share/rotate/split role distribution survey item](constant-sum-sharerotatesplit-role-distribution-survey-item.md) - A constant-sum survey item developed by Jacob Feinleib and colleagues to measure how introductory physics lab students distribute hands-on group roles among sharing, rotating, splitting, and other arrangements.
@@ -4924,6 +4925,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Reverie](reverie.md) - Reverie is a Unity-based generative-AI interactive narrative serious game developed by Ting-Chen Hsu for personalized CBT-informed stress relief and cognitive emotion regulation among college students.
 * [Revised 23-item Foreign Language Classroom Anxiety Scale (FLCAS)](revised-23-item-foreign-language-classroom-anxiety-scale-flcas.md) - A 23-item Likert-scale questionnaire revised by Sadighi et al.
 * [Revised AI literacy framework: TIECD dimensions specified into ten AI Literacy Elements (AILEs)](revised-ai-literacy-framework-tiecd-dimensions-specified-into-ten-ai-literacy-elements-ail.md) - A Niri et al.
+* [Revised first-person Implicit Theories of Intelligence (Self-Theory) Scale](revised-first-person-implicit-theories-of-intelligence-self-theory-scale.md) - An eight-item self-report scale adapted from Dweck's implicit theories questionnaire to measure adolescents' beliefs about whether their own intelligence is fixed or malleable.
 * [Revised two-column word order for the Terman vocabulary test with young children](revised-two-column-word-order-for-the-terman-vocabulary-test-with-young-children.md) - A revised, mimeograph-ready ordering of Terman vocabulary-test words intended to improve difficulty balance and accuracy when assessing the vocabulary of kindergarten and Grade I children.
 * [RevNatus](revnatus.md) - A consent-based nationwide web-based medical quality-register system run through Norwegian rheumatology outpatient clinics to collect and support use of pregnancy and postpartum data from patients with inflammatory rheumatic diseases.
 * [REWARDS (Reading Excellence: Word Attack and Rate Development Strategies)](rewards-reading-excellence-word-attack-and-rate-development-strategies.md) - REWARDS is a structured multisyllabic-word decoding and reading-fluency curriculum for struggling readers in grades 4–12, developed for use in content-area reading instruction.

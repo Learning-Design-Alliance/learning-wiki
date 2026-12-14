@@ -76,3 +76,6 @@ In Experiment 1, covert retrieval of definitions also beat restudy with printed 
 - [The overt-retrieval advantage does not significantly differ by definition complexity (number of idea units), contrary to a retrieval-dynamics prediction](overt-advantage-not-moderated-by-idea-units.md) — related
 - [Overt student behavior is an unreliable proxy for covert cognitive engagement and instructional effectiveness](overt-behavior-unreliable-proxy-engagement.md) — related
 - [In Experiment 1, retrieval practice also enhanced the standard final test (56% vs. 34%), with a slightly smaller effect than for transfer](testing-effect-standard-final-test-experiment-1.md) — related
+- [Covert retrieval produces a testing effect equivalent to overt retrieval when covert retrieval is enforced (Experiment 3)](covert-retrieval-equivalent-testing-effect.md) — related
+- [Covert retrieval via delayed JOL yielded a weaker testing effect than overt retrieval in Experiment 2 (boundary condition)](jol-covert-weaker-with-feedback.md) — a narrower finding that bears on this claim
+- [Retrieval practice (typed, spoken, or covert) outperforms a study-once baseline across all three experiments](testing-effect-robust-across-response-modes.md) — related

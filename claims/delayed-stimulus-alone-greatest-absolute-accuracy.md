@@ -49,3 +49,5 @@ Calibration-curve analysis (Figures 2 and 3) plotting actual against predicted p
 - [Little or no delayed-JOL effect occurs when JOLs are cued by the stimulus-response pair](no-delayed-jol-effect-stimulus-response-cue.md) — related
 - [The superior accuracy of delayed stimulus-alone JOLs is not explained by the number of different JOL ratings used](jol-rating-count-not-responsible.md) — related
 - [Recall shows a reliable JOL-interval-by-cue interaction, with higher recall for delayed stimulus-response JOLs than immediate ones](recall-interaction-jol-interval-cue.md) — related
+- [Absolute JOL accuracy is higher for the most complex problem solving task, with no complexity × condition interaction](absolute-jol-accuracy-higher-most-complex-task.md) — related
+- [Immediate practice problems show a non-significant trend toward higher JOL accuracy than delayed practice problems](immediate-practice-problems-trend-higher-accuracy.md) — related

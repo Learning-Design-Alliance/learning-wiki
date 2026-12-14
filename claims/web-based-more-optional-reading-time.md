@@ -73,3 +73,4 @@ RCT outcome on time spent with further learning resources, reported in the Resul
 - [Web-based and face-to-face delivery of a falls-prevention short course produced comparable learning outcomes in an RCT](web-f2f-comparable-learning-outcomes-rct.md) — a broader claim this one bears on
 - [Applied exercise-design assignment scores were comparable between Web-based and face-to-face groups (rank sum P = .61), with moderate correlation to knowledge test scores (Pearson r = .44)](web-face-to-face-assignment-comparable.md) — related
 - [Knowledge test scores were comparable between Web-based and face-to-face groups one week after course completion (rank sum P = .07)](web-face-to-face-knowledge-test-comparable.md) — related
+- [Attrition rates in Internet-based trials are far higher than in trials with a face-to-face component, so use and non-use metrics must be measured and reported](ehealth-trial-attrition-reporting.md) — related

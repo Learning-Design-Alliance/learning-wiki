@@ -69,3 +69,4 @@ The review reports the Baars et al. (2017) secondary-education study on heredity
 - [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — related
 - [Micro productive failure (problem solving before instruction) improved sixth-graders' isomorphic algebraic procedural problem solving, with the advantage stable across one-day and one-week delays](micro-productive-failure-improves-isomorphic-procedural-problems.md) — related
 - [Generative activities improve students' monitoring accuracy but not their actual learning after restudy](generative-activities-improve-monitoring-not-restudy-learning.md) — related
+- [Practice problems after worked example study improve secondary students' regulation accuracy (restudy choices)](practice-problems-improve-regulation-accuracy-secondary.md) — related

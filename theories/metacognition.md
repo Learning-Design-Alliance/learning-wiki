@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 546 claims (267 for, 249 mixed, 30 against) · 297 studies (148 causal, 63 associational, 34 review, 16 theoretical, 14 quant-synthesis, 14 qualitative, 8 design), `q1`–`q4` · 97 of 297 report an effect size · 539 claims rest on one study
+> **Evidence** · 548 claims (268 for, 250 mixed, 30 against) · 298 studies (149 causal, 63 associational, 34 review, 16 theoretical, 14 quant-synthesis, 14 qualitative, 8 design), `q1`–`q4` · 98 of 298 report an effect size · 541 claims rest on one study
 
 ## Description
 Metacognition is knowledge about, and the ability to regulate, one's own cognitive processes — realistically judging how difficult a task will be, monitoring whether a strategy is working, and adjusting accordingly. It is closely related to, but distinct from, [Executive Function Development](executive-function-development.md): executive function is the underlying capacity to control and coordinate cognition, while metacognition is specifically the learner's own knowledge *about* that cognition and the strategies available to direct it.
@@ -591,6 +591,8 @@ A rough age-8 inflection point has been observed in some longitudinal work: stra
 - [Previously identified metacognitive difficulties persist among novices using GenAI tools and can be compounded by them](../claims/genai-compounds-existing-metacognitive-difficulties.md) [+W] — attached 2026-12-14 from The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers, which proposed "Metacognition as a lens for evaluating novice GenAI use in programming problem solving".
 - [GenAI use introduces three new metacognitive difficulties: Interruption, Mislead, and Progression](../claims/genai-new-metacognitive-difficulties.md) [+W] — attached 2026-12-14 from The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers, which proposed "Metacognition as a lens for evaluating novice GenAI use in programming problem solving".
 - [Little or no delayed-JOL effect occurs when JOLs are cued by the stimulus-response pair](../claims/no-delayed-jol-effect-stimulus-response-cue.md) [~W] — attached 2026-12-14 from John Dunlosky et al. (1992), which proposed "Monitoring-dual-memories explanation of the delayed-JOL effect".
+- [Solving practice problems after worked example study improves secondary students' absolute JOL accuracy, though not after Bonferroni adjustment](../claims/practice-problems-improve-absolute-jol-accuracy-secondary.md) [~M] — attached 2026-12-14 from Martine Baars et al. (2017), which proposed "Practice problems as a generation strategy giving access to the mental model via the postdiction route"; tests this page's relationship.
+- [Practice problems after worked example study improve secondary students' regulation accuracy (restudy choices)](../claims/practice-problems-improve-regulation-accuracy-secondary.md) [+M] — attached 2026-12-14 from Martine Baars et al. (2017), which proposed "Practice problems as a generation strategy giving access to the mental model via the postdiction route"; tests this page's relationship.
 
 ## The evidence by question
 

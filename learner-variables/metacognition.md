@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 214 claims (143 show a difference, 41 mixed, 30 no difference) · 158 studies (81 causal, 24 associational, 17 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 37 of 158 report an effect size · 212 claims rest on one study
+> **Evidence** · 215 claims (143 show a difference, 41 mixed, 31 no difference) · 159 studies (81 causal, 25 associational, 17 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 37 of 159 report an effect size · 213 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -269,6 +269,7 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [The majority of self-monitoring events occurred during drawing construction in the draw condition](../claims/self-monitoring-events-during-drawing-majority.md) [+M] — measured as an outcome of the instruction studied
 - [Metacognitive competencies did not moderate the effects of regulation agency and scaffolding on learning performance](../claims/no-metacognitive-moderation.md) [-W] — an instructional effect differs with it
 - [Frequent regular feedback enables better student monitoring and self-regulation of progress (Gibbs and Simpson, attributed)](../claims/frequent-regular-feedback-self-regulation.md) [+M] — measured as an outcome of the instruction studied
+- [Most college students report self-testing to monitor their learning rather than to boost learning, and this rationale is unrelated to GPA](../claims/self-testing-used-for-monitoring.md) [-M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

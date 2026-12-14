@@ -2,7 +2,7 @@
 
 Methods for studying learning and evaluating education that are specific to it or especially useful in it. General social-science methods are not listed.
 
-**1825 entries** · 0 stable · 1825 in review · 0 drafts
+**1826 entries** · 0 stable · 1826 in review · 0 drafts
 
 ---
 
@@ -274,6 +274,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Consistency plots](consistency-plots.md) - A consistency plot is a 2-d grid representing two separate ways of analyzing student responses, with each student's change shown as a circle-line-triangle response pair and identical initial/final responses shown as squares.
 * [Consistency–equality fairness metric for educational recommenders](consistencyequality-fairness-metric-for-educational-recommenders.md) - The paper formalizes consistency as the similarity between the targeted degree p_u(m) each platform sets for each principle m and the degree q(m) achieved in a learner's recommended list, measured as the complement of a weighted Manhattan distance.
 * [Consistent-rate metric for validating knowledge-tracing relevance signs](consistent-rate-metric-for-validating-knowledge-tracing-relevance-signs.md) - The article defines a question-level agreement measure for LRP interpretations: a consistent question is \"either the correctly-answered questions with a positive relevance value\" or \"the falsely-answered questions with a negative relevance value\".
+* [CONSORT-EHEALTH reporting checklist](consort-ehealth-reporting-checklist.md) - The principle holds that eHealth and mHealth interventions are complex interventions requiring more reporting detail than a drug name and dosage.
 * [Constrained latent structured prediction for dynamic Bayesian-network parameter learning](constrained-latent-structured-prediction-for-dynamic-bayesian-network-parameter-learning.md) - The parameter-learning method applied to the DBN models: constrained latent structured prediction, which extends an unconstrained optimization approach by imposing constraint sets (C1-C4) bounding guessing, slipping, learning and forgetting probabilities so fitted parameters remain interpretable.
 * [Constraint-Based Modelling (CBM)](constraint-based-modelling-cbm.md) - The article uses \"Constraint-Based Modelling (CBM) to model the domain knowledge and generate student models\".
 * [Construct evaluation framework](construct-evaluation-framework.md) - A framework for evaluating the characteristics of psychological constructs prior to automated coding, grounded in educational psychology measurement practices and validity theories (Cronbach & Meehl, 1955; Kane, 2013; Messick, 1995).

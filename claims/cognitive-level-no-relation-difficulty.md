@@ -50,3 +50,5 @@ Spearman correlations across 272 items in the physiology course testing whether 
 - [LLM-assigned difficulty labels fail to predict empirical item difficulty in classroom retrieval practice (ρ=0.06), as do co-generated Bloom levels (ρ=0.02)](llm-difficulty-labels-fail-to-predict-empirical-item-difficulty.md) — related
 - [Faculty members cannot reliably assign a cognitive level to multiple-choice items, agreeing with consensus ratings on only 57% of items (κ = 0.33)](low-agreement-cognitive-level-classification.md) — related
 - [AI-generated MCQs predominantly tested lower-order Bloom's cognitive levels while human MCQs assessed more Apply and Analyse items](ai-mcqs-lower-order-bloom-levels.md) — related
+- [Introductory biology assessment items overwhelmingly target low-level cognitive skills, with 93% of 9713 items rated at Bloom's levels 1 or 2](intro-biology-assessments-93-percent-low-bloom.md) — related
+- [The cognitive level of articulated course goals is not predictive of the cognitive level of assessment items, indicating no goals–assessment alignment](no-alignment-goals-assessments-biology.md) — related

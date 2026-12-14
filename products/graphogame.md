@@ -34,8 +34,7 @@ GraphoGame is a computerized phonics-training program developed for repeated and
 - [Boys respond better to the GG Rime computerised intervention than girls, progressing significantly further through the game](../claims/boys-progress-further-gg-rime-than-girls.md) [+M]
 - [Phoneme awareness and executive function remain significant predictors of GG Rime progression even after controlling for the autoregressor of prior responsiveness to phonics tuition](../claims/phoneme-awareness-dsb-survive-autoregressor.md) [+M]
 - [Both GG Rime and GG Phoneme produced medium-to-large relative gains in reading, spelling and phonological skills compared with an untreated control group over a 12-week supplementary intervention.](../claims/graphogame-english-supplementary-intervention-gains.md) [+M]
-- [The two games produced differential phonological awareness effects: GG Rime improved awareness at both phoneme and rhyme levels, whereas GG Phoneme improved phoneme-level but only weakly rhyme-level awareness.](../claims/differential-phonological-awareness-training-effects.md) [+M]
-- [The two games produced differential phonological awareness effects: GG Rime improved awareness at both phoneme and rhyme levels, whereas GG Phoneme improved phoneme-level but only weakly rhyme-level awareness.](../claims/differential-phonological-awareness-training-effects.md) [~M]
+- [The two games produced differential phonological awareness effects: GG Rime improved awareness at both phoneme and rhyme levels, whereas GG Phoneme improved phoneme-level but only weakly rhyme-level awareness.](../claims/differential-phonological-awareness-training-effects.md) [+M] — (also cited [~M])
 
 ## Related Products and Programmes
 -

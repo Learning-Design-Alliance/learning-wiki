@@ -69,3 +69,4 @@ Review reports the Harackiewicz et al. (2016a) 2×2 field trial crossing values 
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — related
 - [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large same-district replication found no effect](self-affirmation-improves-outcomes.md) — related
 - [Reformed pedagogies and a values-affirmation exercise reduced or eliminated gender gaps in some studies, with replication failures reported](reformed-pedagogy-gender-gap-reduction-mixed-replication.md) — related
+- [Values affirmation significantly improved final course grades for first-generation students in introductory biology, reducing the social class achievement gap by 50%](values-affirmation-improves-fg-biology-grades.md) — related

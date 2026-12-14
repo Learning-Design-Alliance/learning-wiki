@@ -49,3 +49,4 @@ Overall F tests with Tukey pairwise comparisons of percentage of study time per 
 - [Better metacognitive knowledge of study strategies at course entry is associated with higher exam scores in introductory biology](metacognitive-knowledge-predicts-biology-exam-scores.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — related
 - [Studying with friends in high school predicts college study-group use, but demographic and academic predictors are weak overall](high-school-study-friends-predicts-college-use.md) — related
+- [A regression of strategy-checklist endorsements on GPA shows self-testing and rereading predict positively while making outlines and studying with friends predict negatively](regression-strategy-checklist-gpa.md) — related

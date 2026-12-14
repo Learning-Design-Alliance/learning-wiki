@@ -53,3 +53,4 @@ Final OLS regression (Table 4) of total midterm scores on Week 10 strategy-time 
 - [Studying with friends is not associated with exam performance after controlling for demographics and prior achievement](study-friends-no-exam-score-association.md) — related
 - [Exploratory correlations linked strategy knowledge and use to first-midterm performance](strategy-knowledge-use-correlate-exam1.md) — related
 - [Greater distraction while studying negatively predicted exam scores after controlling for preparation, absences, and total study time](study-distraction-negatively-predicts-exam-score.md) — related
+- [A regression of strategy-checklist endorsements on GPA shows self-testing and rereading predict positively while making outlines and studying with friends predict negatively](regression-strategy-checklist-gpa.md) — related

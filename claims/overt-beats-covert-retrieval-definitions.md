@@ -9,7 +9,7 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-10-22
+source_checked: 2026-12-14
 sources:
   - id: michelle-l-rivers-2025
     resource: "https://doi.org/10.1007/s10648-025-10040-4"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2025 · checked against its sources 2026-10-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-14 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In Experiment 1, criterion-test recall of definitions was higher after overt retrieval than after covert retrieval (gav = 0.47). [→ Michelle L. Rivers 2025](#michelle-l-rivers-2025)
@@ -78,3 +78,4 @@ In the high-powered Experiment 2 (382 undergraduates), for participants who prac
 - [High representational fidelity of neural context reinstatement during covert retrieval predicted better verbal recall at both short and one-week delays](fmi-reinstatement-fidelity-predicts-recall.md) — related
 - [No significant difference in learning between overt (observable) and covert (mental) practice during film participation](overt-covert-practice-no-difference.md) — reports the opposite
 - [Retrieval practice benefits generalize across test direction and slow the rate of forgetting](retrieval-practice-generalizes-slows-forgetting.md) — reports the opposite
+- [Covert retrieval produces a testing effect equivalent to overt retrieval when covert retrieval is enforced (Experiment 3)](covert-retrieval-equivalent-testing-effect.md) — reports the opposite

@@ -50,3 +50,4 @@ Between-subjects ANOVA on internal intrusions during interim List-5 recall showe
 - [JOL magnitudes decline across successive lists in both JOL groups, reflecting learners' belief that recall decreases with continued new learning](jol-magnitudes-decline-across-lists.md) — related
 - [Making JOLs with word stems enhances interim recall of new List-5 material compared to restudy](jol-word-stems-enhance-list5-interim-recall.md) — related
 - [Overt retrieval practice enhances interim recall of new List-5 material compared to restudy, and does not differ from JOLs with word stems](retrieval-practice-forward-effect-list5-interim.md) — related
+- [Making a JOL during restudy boosts the restudy benefit and can eliminate the testing effect relative to restudy (Experiment 1)](jol-during-restudy-boosts-retention.md) — related

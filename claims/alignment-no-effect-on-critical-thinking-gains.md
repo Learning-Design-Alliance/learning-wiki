@@ -54,3 +54,4 @@ Regression and ANCOVA analyses across the 15 sections testing alignment scores (
 - [After controlling for Bloom’s level, question familiarity had no effect on MLab exam performance, while Bloom’s level was a significant predictor](bloom-level-predicts-familiarity-does-not.md) — related
 - [RTOP scores correlate with assessment Bloom scores and with student participation rates](rtop-correlates-assessment-bloom-and-participation.md) — related
 - [Most analyzed papers align personalized gamification with high-level rather than low-level Bloom's taxonomy thinking skills](bloom-taxonomy-alignment-high-level-thinking.md) — related
+- [The cognitive level of articulated course goals is not predictive of the cognitive level of assessment items, indicating no goals–assessment alignment](no-alignment-goals-assessments-biology.md) — related

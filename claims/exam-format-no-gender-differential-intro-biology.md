@@ -51,3 +51,4 @@ Multilevel model of exam scores with percent CR as predictor; the gender × perc
 - [For middle/high-SES male students, increasing an exam's weighted Bloom's level predicts decreased exam performance after controlling for prior GPA and exam difficulty](higher-blooms-level-lowers-overall-exam-performance.md) — related
 - [Scaffolding does not preferentially benefit female students; apparent preferential gain is an artifact of achievement-level composition](scaffolding-gains-level-dependent-not-gender.md) — related
 - [There seems to be no need to differentiate between female and male students in TSR research and interventions](tsr-outcome-links-similar-female-male-students.md) — related
+- [Class size does not affect the cognitive level of introductory biology assessments (r = −0.097, p = 0.47)](class-size-unrelated-bloom-level.md) — related

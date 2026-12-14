@@ -49,3 +49,4 @@ Descriptive survey analysis of 140 NZ undergraduates' strategy self-reports (Tab
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — related
 - [Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) — related
 - [Secondary students rarely use spaced practice or retrieval practice, with question-preparation self-testing among the least used behaviours](spacing-retrieval-least-used-secondary.md) — related
+- [A regression of strategy-checklist endorsements on GPA shows self-testing and rereading predict positively while making outlines and studying with friends predict negatively](regression-strategy-checklist-gpa.md) — related

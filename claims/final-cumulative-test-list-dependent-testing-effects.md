@@ -73,3 +73,4 @@ Planned contrasts on final cumulative recall: word-stem JOLs and retrieval pract
 - [Inducing learners to recollect the prior study episode during retrieval practice enhances retention even when reexposure and initial success are held constant](recollecting-the-prior-study-episode-during-retrieval-enhances-retention.md) — a broader claim this one bears on
 - [Retrieval practice enhances performance on final inference and transfer questions relative to restudying, although a single-word fill-in-the-blank task did not](retrieval-practice-improves-final-inference-and-transfer-questions.md) — related
 - [Initial testing shifts the final-recall pattern across study lists from primacy to recency, with the testing effect absent for List 1](testing-shifts-list-primacy-to-recency.md) — related
+- [Making a JOL during restudy boosts the restudy benefit and can eliminate the testing effect relative to restudy (Experiment 1)](jol-during-restudy-boosts-retention.md) — related

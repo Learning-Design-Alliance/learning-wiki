@@ -99,3 +99,4 @@ The chapter describes Hanawalt's (1937) experiment with geometric line drawings 
 - [In the Roediger and Karpicke (2006) testing-effect data, the study condition follows a power function while the test condition follows a linear function](testing-effect-function-form-difference.md) — related
 - [Practice testing substantially boosts student learning compared with rereading, especially when tests require recall from memory](practice-testing-boosts-retention-versus-rereading.md) — related
 - [Students who practiced repeatedly with the VP conducted 17% more effective interviews than their first practice (mean score 89.2)](repeated-vp-practice-17-percent-gain.md) — related
+- [Reported rereading of chapters and notes is positively related to college GPA in a regression controlling for other strategies](rereading-endorsement-related-to-gpa.md) — related

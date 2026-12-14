@@ -55,3 +55,4 @@ One-sided pairwise comparisons with restudy in Experiment 1's GLMMs, reported as
 - [In Experiment 1, the interim learning task did not affect Phase A posttest performance, indicating the forward benefit was not due to improved prior learning](no-backward-effect-phase-a-null.md) — related
 - [Self-reported retrieval use moderated the forward benefit of cue-only JOLs: higher retrieval ratings predicted better Phase B memory and transfer only in the cue-only JOLs condition](retrieval-self-report-moderates-cue-only-jol-benefit.md) — related
 - [Both overt and covert retrieval practice outperform restudy when practice and test match (the testing effect)](both-retrieval-formats-beat-restudy.md) — related
+- [Making a JOL during restudy boosts the restudy benefit and can eliminate the testing effect relative to restudy (Experiment 1)](jol-during-restudy-boosts-retention.md) — related

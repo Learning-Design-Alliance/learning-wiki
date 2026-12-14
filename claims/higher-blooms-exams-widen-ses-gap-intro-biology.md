@@ -54,3 +54,4 @@ Same multilevel model of 4810 students' exam scores, with EOP eligibility as an 
 - [No reduction in the EOP/non-EOP score gap is observed on the student-created problem assessment](problem-project-no-eop-gap-reduction.md) — related
 - [LLM access widens the gap between students with low and high prior knowledge, increasing inequality in education](llms-widen-prior-knowledge-gap.md) — related
 - [Bloom's level is a strong factor in exam performance, with scores progressively lower at higher cognitive levels](blooms-level-strong-performance-factor.md) — related
+- [Introductory biology assessment items overwhelmingly target low-level cognitive skills, with 93% of 9713 items rated at Bloom's levels 1 or 2](intro-biology-assessments-93-percent-low-bloom.md) — related

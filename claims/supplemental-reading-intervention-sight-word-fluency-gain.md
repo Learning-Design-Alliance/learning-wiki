@@ -64,3 +64,4 @@ Randomized experimental study of 120 sixth- to eighth-grade students with LD (65
 - [Core5 supplementation produced no significant difference in oral reading fluency relative to business-as-usual supplemental instruction](core5-null-oral-reading-fluency.md) — related
 - [Academic performance measures showed no significant treatment effects, and the only time effect was a decrease over time on the math division subtest](no-academic-performance-effects-cwmt-pac.md) — reports the opposite
 - [Fluency outcomes showed no significant treatment effects, and apparent effect sizes for sight word efficiency and passage fluency were confounded by pretest group differences](fluency-outcomes-no-treatment-effects.md) — reports the opposite
+- [Treatment effects on decoding, spelling, and fluency measures were positive but not statistically significant relative to comparison](tier3-decoding-fluency-effects-not-significant.md) — reports the opposite

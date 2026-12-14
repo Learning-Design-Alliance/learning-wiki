@@ -57,3 +57,4 @@ Class rhythm heatmap analysis (Figure 3) of the pilot cohort's temporal interact
 - [Questions peaked 2–3 minutes after a new topic was introduced and at the video's final minute](sam-question-timing-peaks.md) — related
 - [Platform chat activity follows a structured pattern, peaking at 5 PM and dropping nearly to zero by 9 PM](hourly-chat-activity-peak-evening.md) — related
 - [Interaction on the WhatsApp groups was time- and place-independent, peaking in the evening and at night](whatsapp-interaction-time-place-independent.md) — a narrower finding that bears on this claim
+- [Low-performing students are especially likely to study based on impending deadlines, study late at night, and almost never plan study time ahead](low-performers-deadline-late-night-scheduling.md) — related

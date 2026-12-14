@@ -72,3 +72,4 @@ The authors' own synthesis of their follow-up data reports a mean effect size of
 - [Five years after the intervention, no significant group differences remained on vocabulary, working memory, spelling, reading comprehension or reading speed](no-sustained-differences-other-measures.md) — related
 - [One-year follow-up and LiPS-vs-RWT supplemental comparisons showed mostly non-significant differences, with some follow-up alphabetics effects remaining significant](lips-supplemental-followup-mixed-findings.md) — related
 - [Supplemental Reading Mastery instruction showed substantively important immediate effects on four of five reading measures for English language learners, none statistically significant](reading-mastery-immediate-posttest-reading-outcomes-ell.md) — related
+- [Treatment effects on decoding, spelling, and fluency measures were positive but not statistically significant relative to comparison](tier3-decoding-fluency-effects-not-significant.md) — related

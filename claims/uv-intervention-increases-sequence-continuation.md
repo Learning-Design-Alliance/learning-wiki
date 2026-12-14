@@ -54,3 +54,4 @@ Binary logistic regression on course records from the same randomized experiment
 - [Exploring Biology students continued into and completed the two-semester introductory biology sequence at higher rates than comparison students](exploring-biology-higher-sequence-persistence.md) — related
 - [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](utility-value-intervention-intro-biology-first-gen-urm.md) — related
 - [Utility-value intervention dosage: at least one assignment improved grades and STEM persistence, with three assignments yielding the highest grades](utility-value-dosage-stem-persistence.md) — related
+- [Values affirmation increased first-generation students' enrollment in the second course of the biology sequence by 20%](values-affirmation-increases-fg-biology-continuation.md) — related

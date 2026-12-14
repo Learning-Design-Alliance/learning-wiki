@@ -71,3 +71,4 @@ Classification of the 40 most frequent verbs against freely available Bloom revi
 - [A facilitated face-to-face focus group of nine pharmacology educators reached consensus on the meanings of common assessment action verbs and collocated words](pharmacology-focus-group-consensus-verb-meanings.md) — related
 - [Focus-group content analysis finds flexible e-learning video students describe cognition at four revised Bloom's taxonomy levels versus three for lecture students](elearning-video-bloom-taxonomy-levels.md) — related
 - [Student-authored PeerWise questions spanned all six revised-Bloom cognitive levels, with Clinical Pharmacology questions skewed toward lower levels](peerwise-question-cognitive-level-distribution.md) — related
+- [The weighted mean Bloom level of assessments in this national sample (1.45 ± 0.02) is lower than Zheng et al.'s (2.43 ± 0.14), a difference the authors attribute to sampling](mean-bloom-1-45-lower-than-zheng-sampling.md) — related

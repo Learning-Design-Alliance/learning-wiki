@@ -79,3 +79,4 @@ Manual content analysis of 115 question papers from University of Agriculture Fa
 - [Apps were used mainly for low levels of Bloom's taxonomy (knowledge and comprehension), with evaluation activities rare](mlw-apps-low-bloom-levels.md) — related
 - [Curriculum and test analyses using the original taxonomy repeatedly showed heavy emphasis on Knowledge-category objectives](original-taxonomy-analyses-knowledge-emphasis.md) — a broader claim this one bears on
 - [AI-generated MCQs predominantly tested lower-order Bloom's cognitive levels while human MCQs assessed more Apply and Analyse items](ai-mcqs-lower-order-bloom-levels.md) — related
+- [Introductory biology assessment items overwhelmingly target low-level cognitive skills, with 93% of 9713 items rated at Bloom's levels 1 or 2](intro-biology-assessments-93-percent-low-bloom.md) — related

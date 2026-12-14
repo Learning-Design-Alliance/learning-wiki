@@ -126,3 +126,4 @@ Undergraduates read educational texts (textbook chapters or a Scientific America
 - [Practice testing substantially boosts student learning compared with rereading, especially when tests require recall from memory](practice-testing-boosts-retention-versus-rereading.md) — related
 - [Rereading shows inconsistent and possibly short-lived benefits, and highlighting has failed to help students across populations](rereading-and-highlighting-weak-effects.md) — a broader claim this one bears on
 - [Testing effects with educational materials reflect processes beyond reexposure, since testing often beats additional study of the same target material](testing-effect-exceeds-restudy.md) — related
+- [Reported rereading of chapters and notes is positively related to college GPA in a regression controlling for other strategies](rereading-endorsement-related-to-gpa.md) — related

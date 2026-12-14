@@ -59,3 +59,4 @@ Bootstrapping mediation analysis (Hayes' PROCESS, 5,000 samples) in the randomiz
 - [College Two showed indirect evidence of improved retention, with 60% of students continuing from AS to A2 Physics versus an average of 50% in prior years](outreach-indirect-retention-evidence.md) — related
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — related
 - [A Fall-semester adverse-outcome check revealed a negative effect of the prosocial-combined UVI on course grades for URM students in introductory chemistry](prosocial-combined-uvi-negative-grades-urm-students.md) — related
+- [Final grade in the first biology course partially mediated the intervention's effect on FG students' continued enrollment](grade-partially-mediates-va-continuation-effect.md) — a narrower finding that bears on this claim
