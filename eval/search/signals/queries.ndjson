@@ -1,0 +1,150 @@
+{"id": "q001", "query": "retrieval practice", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q002", "query": "spacing effect", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q003", "query": "interleaved practice in mathematics", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q004", "query": "worked examples for novices", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q005", "query": "expertise reversal effect", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q006", "query": "self-explanation prompts", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q007", "query": "growth mindset interventions", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q008", "query": "self-efficacy and achievement", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q009", "query": "test anxiety", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q010", "query": "metacognitive monitoring accuracy", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q011", "query": "working memory capacity", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q012", "query": "reading fluency", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q013", "query": "phonics instruction", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q014", "query": "English language learners vocabulary", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q015", "query": "learners with dyslexia", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q016", "query": "students with autism spectrum disorder", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q017", "query": "attention deficit hyperactivity disorder in the classroom", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q018", "query": "socioeconomic status and achievement gaps", "hop": "direct", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q019", "query": "intrinsic motivation", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q020", "query": "achievement goal orientation", "hop": "direct", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q021", "query": "online asynchronous courses", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q022", "query": "flipped classroom", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q023", "query": "massive open online courses completion", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q024", "query": "mobile learning apps", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q025", "query": "video lectures length", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q026", "query": "class size reduction", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q027", "query": "tutoring programs high dosage", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q028", "query": "peer tutoring", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q029", "query": "homework effectiveness", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q030", "query": "summer learning loss", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q031", "query": "game-based learning", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q032", "query": "virtual reality simulations for training", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q033", "query": "intelligent tutoring systems", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q034", "query": "AI chatbots for tutoring", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q035", "query": "teacher professional development coaching", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q036", "query": "school leadership", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q037", "query": "parental involvement", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q038", "query": "workplace onboarding training", "hop": "direct", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q039", "query": "medical simulation training", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q040", "query": "early childhood preschool programs", "hop": "direct", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q041", "query": "conceptual change in science", "hop": "direct", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q042", "query": "problem solving transfer", "hop": "direct", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q043", "query": "critical thinking instruction", "hop": "direct", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q044", "query": "writing instruction strategies", "hop": "direct", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q045", "query": "reading comprehension strategies", "hop": "direct", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q046", "query": "mathematical fluency with facts", "hop": "direct", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q047", "query": "second language speaking proficiency", "hop": "direct", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q048", "query": "collaborative problem solving", "hop": "direct", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q049", "query": "creativity and divergent thinking", "hop": "direct", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q050", "query": "self-regulated learning", "hop": "direct", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q051", "query": "formative assessment", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q052", "query": "feedback timing immediate versus delayed", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q053", "query": "cooperative learning", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q054", "query": "direct instruction", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q055", "query": "inquiry-based learning", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q056", "query": "project-based learning", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q057", "query": "problem-based learning in medical education", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q058", "query": "concept mapping", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q059", "query": "multimedia learning principles", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q060", "query": "segmenting principle", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q061", "query": "signaling cues in multimedia", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q062", "query": "scaffolding", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q063", "query": "mastery learning", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q064", "query": "cognitive apprenticeship", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q065", "query": "elaborative interrogation", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q066", "query": "dual coding", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q067", "query": "productive failure", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q068", "query": "desirable difficulties", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q069", "query": "gamification badges and points", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q070", "query": "universal design for learning", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q071", "query": "culturally responsive teaching", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q072", "query": "classroom discussion dialogic teaching", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q073", "query": "think-pair-share", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q074", "query": "rubrics for assessment", "hop": "direct", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q075", "query": "peer assessment", "hop": "direct", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q076", "query": "my students forget everything by the final exam", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q077", "query": "students say they understood the lecture but fail the quiz", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q078", "query": "learners feel overwhelmed by complicated diagrams with lots of text", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q079", "query": "experienced employees get bored with step-by-step tutorials", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q080", "query": "students give up when the first problem is hard", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q081", "query": "learners believe they are just not a math person", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q082", "query": "students reread their notes instead of studying effectively", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q083", "query": "adults returning to education after many years away", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q084", "query": "students who are anxious about speaking in class", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q085", "query": "children who are not yet able to decode words", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q086", "query": "learners who overestimate how well they know the material", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q087", "query": "students who copy answers without thinking", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q088", "query": "learners from refugee backgrounds with interrupted schooling", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q089", "query": "first generation college students feeling they do not belong", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q090", "query": "older adults learning to use new technology", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q091", "query": "gifted students who finish early", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q092", "query": "students who cannot sustain attention during long sessions", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q093", "query": "learners who differ widely in what they already know", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q094", "query": "students who are not motivated to do homework", "hop": "indirect-hop", "phase": "learner", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q095", "query": "learners who only memorize and cannot apply the idea to new situations", "hop": "indirect-hop", "phase": "learner", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q096", "query": "ten minutes a day on a phone with no teacher", "hop": "indirect-hop", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q097", "query": "a course with hundreds of students and one instructor", "hop": "indirect-hop", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q098", "query": "rural schools with unreliable internet", "hop": "indirect-hop", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q099", "query": "nurses who must learn a procedure between shifts", "hop": "indirect-hop", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q100", "query": "a one hour workshop for volunteers", "hop": "indirect-hop", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q101", "query": "teaching a class where half the students attend remotely", "hop": "indirect-hop", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q102", "query": "limited budget for teacher training", "hop": "indirect-hop", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q103", "query": "students learning at home during school closures", "hop": "indirect-hop", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q104", "query": "after school program run by non-specialist staff", "hop": "indirect-hop", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q105", "query": "a self-paced course where most people drop out in week two", "hop": "indirect-hop", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q106", "query": "soldiers learning to make decisions under time pressure", "hop": "indirect-hop", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q107", "query": "sales staff who need to remember product details months later", "hop": "indirect-hop", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q108", "query": "a classroom where students speak many different home languages", "hop": "indirect-hop", "phase": "context", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q109", "query": "preparing pilots for rare emergencies", "hop": "indirect-hop", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q110", "query": "a lecture hall where nobody asks questions", "hop": "indirect-hop", "phase": "context", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q111", "query": "students can follow the worked solution but cannot solve a new problem alone", "hop": "indirect-hop", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q112", "query": "getting learners to explain why rather than just what", "hop": "indirect-hop", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q113", "query": "students confuse similar categories such as mitosis and meiosis", "hop": "indirect-hop", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q114", "query": "learners need to keep a skill for years after training", "hop": "indirect-hop", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q115", "query": "students hold misconceptions that survive instruction", "hop": "indirect-hop", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q116", "query": "apply classroom knowledge on the job", "hop": "indirect-hop", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q117", "query": "learners need to diagnose faults in complex equipment", "hop": "indirect-hop", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q118", "query": "students should be able to argue from evidence", "hop": "indirect-hop", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q119", "query": "build automatic recall of multiplication facts", "hop": "indirect-hop", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q120", "query": "help students plan and check their own work", "hop": "indirect-hop", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q121", "query": "learners must judge the credibility of online sources", "hop": "indirect-hop", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q122", "query": "teams need to coordinate during a crisis", "hop": "indirect-hop", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q123", "query": "students write essays without clear structure", "hop": "indirect-hop", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q124", "query": "children need to understand that the equals sign means the same as", "hop": "indirect-hop", "phase": "goal", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q125", "query": "learners must recognize patterns in medical images", "hop": "indirect-hop", "phase": "goal", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q126", "query": "how often should quizzes be given", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q127", "query": "should I show the answer right after a mistake or wait", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q128", "query": "is it better to mix problem types or practise one type at a time", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q129", "query": "should students try a problem before being taught how", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q130", "query": "how much guidance should beginners get", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q131", "query": "should narration be added to an animation that already has text", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q132", "query": "when should I remove support as students improve", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q133", "query": "is it worth having students teach each other", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q134", "query": "should grades or comments be given on assignments", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q135", "query": "does adding fun facts and decorative pictures help", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q136", "query": "how long should an instructional video be", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q137", "query": "should students take notes by hand or on a laptop", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q138", "query": "do learning styles matter when designing a lesson", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q139", "query": "should practice be spread over weeks or done in one session", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q140", "query": "how to group students for group work", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q141", "query": "should students choose their own topics", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q142", "query": "is it useful to tell students the learning objectives at the start", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q143", "query": "should a tutor give hints or full solutions", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q144", "query": "what makes feedback actually get used by students", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q145", "query": "how to make a course work for students with disabilities", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q146", "query": "does rewarding students with prizes reduce their interest", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q147", "query": "is reading on screens worse than reading on paper", "hop": "indirect-hop", "phase": "choose", "split": "tune", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q148", "query": "should an adaptive system skip content the learner already knows", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q149", "query": "can a chatbot replace a human tutor", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}
+{"id": "q150", "query": "how many examples should be shown before practice", "hop": "indirect-hop", "phase": "choose", "split": "test", "written_by": "claude/unspecified", "written_at": "2026-12-13"}

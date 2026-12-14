@@ -1,0 +1,31 @@
+{
+ "tune_ndcg@10_S_alone": {
+  "local": 0.7296,
+  "api": 0.8605
+ },
+ "embedding_runs": {
+  "local": {
+   "model": "BAAI/bge-base-en-v1.5",
+   "pages": 139366,
+   "cost_usd": 0.0,
+   "where": "OpenRouter-hosted copy of the same weights",
+   "hosted_seconds": 838,
+   "hosted_cost_usd": 0.269,
+   "cpu_seconds_estimate": 35220,
+   "cost_note": "the CPU run costs nothing; the hosted copy's cost is extrapolated from its log (4,200 of 4,356 batches, $0.2591). CPU hours from the 313-page pilot (79.1 s)"
+  },
+  "api": {
+   "model": "qwen/qwen3-embedding-8b",
+   "pages": 139366,
+   "seconds": 2636,
+   "cost_usd": 0.544,
+   "where": "OpenRouter API",
+   "cost_note": "extrapolated from the run log's last progress line (4,200 of 4,356 batches, $0.5246); the script read the cost after the query call overwrote it"
+  }
+ },
+ "chosen": "api",
+ "chosen_model": "qwen/qwen3-embedding-8b",
+ "rival": "local",
+ "rival_model": "BAAI/bge-base-en-v1.5",
+ "reason": "higher tune nDCG@10 for S alone"
+}
