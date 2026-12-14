@@ -1,0 +1,16 @@
+Two answers to a learning designer's question follow, each written only from wiki pages. Judge which is more useful to the designer, on these points for the question's family ({family}):
+- correct as far as its cited pages show, with no unsupported claims;
+- cites specific claims;
+- states evidence against or limits, where the question is about evidence or about what is known (B, C);
+- fits the stated learners, setting and goal (A);
+- gives concrete examples to model on (D).
+
+Question: {query}
+
+Answer 1:
+{a}
+
+Answer 2:
+{b}
+
+Reply with JSON only: {{"better": 1|2|"tie", "reason": "<one sentence>"}}
