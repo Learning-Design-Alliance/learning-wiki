@@ -65,7 +65,7 @@ def normed(emb, rows):
     return x / np.linalg.norm(x, axis=1, keepdims=True)
 
 
-def chat(prompt, max_tokens=1500):
+def chat(prompt, max_tokens=4000):
     import requests
     key = os.environ["OPENROUTER_API_KEY"]
     for attempt in range(4):
@@ -134,12 +134,12 @@ general across domains and contexts). Context (a subject, a population, a medium
 STRATEGY PAGE: {title}
 {desc}
 
-NEAREST EXISTING PATTERNS: {nearest}
+NEAREST EXISTING PRINCIPLES AND PATTERNS: {nearest}
 
 Is this page really a pattern the wiki lacks: multi-step, lesson-level or larger, general across domains,
-and not already stated by one of the patterns listed? Reply with JSON only:
+and not already stated by one of the pages listed? Reply with JSON only:
 {{"verdict": "pattern" | "covered" | "strategy" | "context-specific",
-  "covered_by": "<pattern id or null>", "why": "<one clause>"}}"""
+  "covered_by": "<page id or null>", "why": "<one clause>"}}"""
 
 
 def claim_evidence(claims):
@@ -165,8 +165,7 @@ def run(args):
     idx = defaultdict(list)
     for i, t in enumerate(types):
         idx[t].append(i)
-    existing = idx["pattern"] + idx["principle"] + idx["element"]
-    ex = normed(emb, existing)
+    kinds_x = {k: normed(emb, idx[k]) for k in ("pattern", "principle", "element")}
     pat = normed(emb, idx["pattern"])
     rng = random.Random(SEED)
     total = 0.0
@@ -187,11 +186,16 @@ def run(args):
             continue
         c = dx[[pos[r] for r in rows]].mean(0)
         c /= np.linalg.norm(c)
-        sims = ex @ c
-        top = np.argsort(-sims)[:5]
+        # the nearest three of EACH kind: elements outnumber patterns twenty to one, so a plain
+        # top five would hide the pattern or principle a draft most needs to be checked against
+        nearest = []
+        for kind, kx in kinds_x.items():
+            sims = kx @ c
+            nearest += [(ids[idx[kind][j]], round(float(sims[j]), 3)) for j in np.argsort(-sims)[:3]]
         clusters.append({"label": int(lab), "rows": rows, "size": len(rows),
-                         "nearest": [(ids[existing[j]], round(float(sims[j]), 3)) for j in top]})
+                         "nearest": sorted(nearest, key=lambda x: -x[1])})
     near = sorted(x["nearest"][0][1] for x in clusters)
+    report["clusters_nearest_kind"] = dict(Counter(x["nearest"][0][0].split("/")[0] for x in clusters))
     report["design_clusters"] = {"designs": len(drows), "k": K_CLUSTERS, "clusters_ge_min": len(clusters),
                                  "nearest_sim_quartiles": [near[len(near) * q // 4] for q in (0, 1, 2, 3)]}
     sample = rng.sample(clusters, min(args.designs, len(clusters)))
@@ -224,7 +228,8 @@ def run(args):
         r = srows[k]
         sims = pat @ sx[k]
         top = np.argsort(-sims)[:5]
-        nr = "; ".join(f"{ids[idx['pattern'][j]]} ({titles[idx['pattern'][j]]})" for j in top)
+        sp = kinds_x["principle"] @ sx[k]
+        nr = "; ".join(f"{ids[idx['principle'][j]]} ({titles[idx['principle'][j]]})" for j in np.argsort(-sp)[:3]) + "; " + "; ".join(f"{ids[idx['pattern'][j]]} ({titles[idx['pattern'][j]]})" for j in top)
         v, c = ask(STRATEGY_PROMPT.format(title=titles[r], desc=descs[r], nearest=nr))
         return {"id": ids[r], "title": titles[r], "verdict": v}, c
 

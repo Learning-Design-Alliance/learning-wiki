@@ -963,7 +963,7 @@ def cmd_answers(_):
         x, y = (sa, oa) if order == "S-first" else (oa, sa)
         p = (jtpl.replace("{family}", q["family"]).replace("{query}", q["query"])
              .replace("{a}", x).replace("{b}", y).replace("{{", "{").replace("}}", "}"))
-        v, c = ask_json(ANSWER_JUDGE, p, check_better, 1000)
+        v, c = ask_json(ANSWER_JUDGE, p, check_better, 4000)
         winner = None
         if v is not None:
             winner = "tie" if v == 0 else (("S" if v == 1 else other) if order == "S-first"
