@@ -75,3 +75,5 @@ Course-grade comparison in the same experiment: FG-URM students trailed CG-Major
 - [A Fall-semester adverse-outcome check revealed a negative effect of the prosocial-combined UVI on course grades for URM students in introductory chemistry](prosocial-combined-uvi-negative-grades-urm-students.md) — related
 - [Prosocial utility value is argued to be more personally meaningful and motivationally powerful for first-generation and URM students](prosocial-value-more-powerful-for-fg-urm-students-argument.md) — related
 - [A utility-value intervention in introductory biology reduced the FG-URM achievement gap by 61%](utility-value-intervention-fg-urm-gap-reduction.md) — possibly the same claim (merge candidate)
+- [The intervention effect was significant for majority first-generation students but not significant for URM students, disentangling generational from ethnic-minority effects](va-effect-fg-not-urm-status.md) — reports the opposite
+- [Values affirmation significantly improved final course grades for first-generation students in introductory biology, reducing the social class achievement gap by 50%](values-affirmation-improves-fg-biology-grades.md) — related

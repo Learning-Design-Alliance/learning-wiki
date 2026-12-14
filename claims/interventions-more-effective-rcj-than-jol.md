@@ -53,3 +53,5 @@ Exploratory moderator analysis of judgment type in the 35-study meta-analysis; T
 - [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — a broader claim this one bears on
 - [Timing interventions significantly decrease monitoring accuracy in problem-solving tasks and differ from all other intervention types](timing-interventions-decrease-monitoring-accuracy-problem-solving.md) — related
 - [Self-explaining does not improve retrospective monitoring accuracy, while problem complexity reduces it](self-explanation-null-complexity-hurts-monitoring.md) — related
+- [Absolute JOL accuracy is higher for the most complex problem solving task, with no complexity × condition interaction](absolute-jol-accuracy-higher-most-complex-task.md) — related
+- [Solving practice problems after worked example study improves secondary students' absolute JOL accuracy, though not after Bonferroni adjustment](practice-problems-improve-absolute-jol-accuracy-secondary.md) — related

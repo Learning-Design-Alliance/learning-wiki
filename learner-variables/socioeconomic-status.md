@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 312 claims (187 show a difference, 69 mixed, 56 no difference) · 232 studies (125 associational, 61 causal, 19 review, 16 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 32 of 232 report an effect size · 310 claims rest on one study
+> **Evidence** · 314 claims (189 show a difference, 69 mixed, 56 no difference) · 233 studies (125 associational, 62 causal, 19 review, 16 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 32 of 233 report an effect size · 312 claims rest on one study
 
 ## How to read this page
 
@@ -441,6 +441,8 @@ A learner's economic and social position: family income or poverty (often measur
 - [No significant differences in ChatGPT perceptions were found by gender, race, or first-generation college status](../claims/no-demographic-differences-chatgpt-perceptions.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Total family income and the Hollingshead composite show no significant association with psychopathology symptoms](../claims/income-hollingshead-null-symptom-association.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [By age 3, higher SES children produced over 1000 different words while lower SES children produced half that many (Hart & Risley)](../claims/hart-risley-vocabulary-gap-age-3.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [First-generation students reported more interdependent motives, lower academic belonging, higher belonging uncertainty, and higher academic concerns than continuing-generation students](../claims/fg-students-motives-belonging-concerns-differences.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Values affirmation shifted first-generation students' grade distribution from C's to B's, while continuing-generation students' distribution was unchanged](../claims/va-shifts-fg-grades-from-cs-to-bs.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

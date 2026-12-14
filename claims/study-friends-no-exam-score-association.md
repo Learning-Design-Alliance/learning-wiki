@@ -50,3 +50,4 @@ Linear regression of total midterm scores on Week 10 strategy use, demographics,
 - [Better metacognitive knowledge of study strategies at course entry is associated with higher exam scores in introductory biology](metacognitive-knowledge-predicts-biology-exam-scores.md) — related
 - [Students most often value study groups for learning from others (38%) and collaboration (32%), but stated reasons do not predict exam performance](reasons-valuing-study-groups-no-exam-effect.md) — related
 - [Incoming cumulative college GPA significantly and positively predicts exam performance in introductory biology](incoming-gpa-predicts-intro-biology-exam-performance.md) — related
+- [Reported rereading of chapters and notes is positively related to college GPA in a regression controlling for other strategies](rereading-endorsement-related-to-gpa.md) — related

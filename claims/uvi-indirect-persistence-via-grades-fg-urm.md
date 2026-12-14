@@ -71,3 +71,5 @@ Because no direct UVI persistence effects mirrored the grade effects, the author
 - [Biology course grade partially mediates the UV intervention's effects on course continuation and STEM major persistence](grades-mediate-uv-retention-effects.md) — a narrower finding that bears on this claim
 - [Sensitivity analysis indicated medium-to-large unobserved confounding would be needed to eliminate the reported pandemic effects](unobserved-confounder-sensitivity-pandemic-effects.md) — related
 - [A utility-value writing intervention reduced the FG-URM achievement gap in biology course grades by 61% via a significant three-way UV × URM × FG interaction](uv-intervention-cuts-fg-urm-grade-gap-61-percent.md) — related
+- [Final grade in the first biology course partially mediated the intervention's effect on FG students' continued enrollment](grade-partially-mediates-va-continuation-effect.md) — related
+- [The intervention effect was significant for majority first-generation students but not significant for URM students, disentangling generational from ethnic-minority effects](va-effect-fg-not-urm-status.md) — related

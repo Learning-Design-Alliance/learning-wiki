@@ -54,3 +54,4 @@ Multiple regression analysis (Table 5) regressing each strategy on self-control,
 - [An intervention study of Learning How to Learn reported improved study behaviors and higher second-semester proficiency scores](lhtl-intervention-improved-study-behaviors.md) — related
 - [Students in an introductory genetics course report self-testing more than any other study strategy (79%), ahead of rereading notes (68%)](students-report-self-testing-most-common-strategy.md) — related
 - [CBM achievement did not differ significantly by self-reported rehearsal times or learning start](cbm-no-study-effort-differences.md) — related
+- [A regression of strategy-checklist endorsements on GPA shows self-testing and rereading predict positively while making outlines and studying with friends predict negatively](regression-strategy-checklist-gpa.md) — related

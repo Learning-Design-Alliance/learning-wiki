@@ -49,3 +49,4 @@ Across all three experiments, test/study trials required only covert recall of t
 - [Audience participation during a factual film improves learning of the practiced verbal material compared with simple viewing, with gains attributable to practice rather than motivation](audience-participation-practice-gains.md) — related
 - [Transfer across response formats is incomplete: practicing terms benefited definition recall, but practicing definitions showed no overt-over-covert advantage on a term test](transfer-across-term-definition-formats-mixed.md) — related
 - [No significant difference in learning between overt (observable) and covert (mental) practice during film participation](overt-covert-practice-no-difference.md) — related
+- [Covert retrieval produces a testing effect equivalent to overt retrieval when covert retrieval is enforced (Experiment 3)](covert-retrieval-equivalent-testing-effect.md) — a narrower finding that bears on this claim

@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 563 claims (313 for, 220 mixed, 30 against) · 423 studies (133 associational, 103 design, 75 causal, 53 review, 37 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 41 of 423 report an effect size · 551 claims rest on one study
+> **Evidence** · 564 claims (314 for, 220 mixed, 30 against) · 424 studies (133 associational, 103 design, 75 causal, 54 review, 37 theoretical, 16 quant-synthesis, 6 qualitative), `q1`–`q3` · 41 of 424 report an effect size · 552 claims rest on one study
 
 ## Conditional relationship
 
@@ -407,6 +407,7 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha for multi-scale instruments can exceed the alphas of their component scales](../claims/alpha-not-unidimensionality-evidence.md) [+W] — attached 2026-12-13 from Taber (2018), which proposed "Authors reporting Cronbach's alpha should explain what the statistic represents, interpret values rather than cite arbitrary thresholds, and report alpha per single-construct scale rather than only for overall multi-scale instruments".
 - [Single-item measures reproduce the nomological network of the long scales despite low reliability (average correlation differences below .08)](../claims/single-items-reproduce-nomological-network.md) [~W] — attached 2026-12-14 from Gogol et al. (2014), which proposed "When testing time is scarce, use three-item short forms — and possibly single items — as psychometrically sound alternatives to long scales for educational research"; tests this page's relationship.
 - [Single-item measures of academic anxiety and academic self-concept show low to modest reliability (omega .22-.72)](../claims/single-item-measures-low-modest-reliability.md) [-W] — attached 2026-12-14 from Gogol et al. (2014), which proposed "When testing time is scarce, use three-item short forms — and possibly single items — as psychometrically sound alternatives to long scales for educational research"; tests this page's relationship.
+- [KIPP charter school students outscore matched controls on homework time and achievement but not on self-report self-control items, illustrating reference bias across schools](../claims/kipp-self-report-reference-bias.md) [+W] — attached 2026-12-14 from Duckworth Angela L. (2015), which proposed "Do not use existing questionnaire measures for between-school accountability judgments"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

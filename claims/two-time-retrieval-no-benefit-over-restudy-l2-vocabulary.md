@@ -50,3 +50,4 @@ Post hoc comparison from a permutation one-way ANOVA (9999 repetitions) of final
 - [Keyword-retrieval groups reached initial retrieval success rates near or above 50 %, while the non-keyword testing group stayed around 25 %, in the two-time condition](keyword-mnemonic-raises-initial-retrieval-success-rate.md) — related
 - [Both the KimposedTT and KinducedTT keyword-retrieval groups outperformed the SRR restudy and STT retrieval-practice groups on the delayed final test](keyword-retrieval-combination-beats-restudy-retrieval-l2.md) — related
 - [With a 1-week delay, retrieval practice enhanced recall only when combined with keyword encoding, and the catalytic interaction contrast was significant (Experiment 2)](exp2-catalytic-keyword-testing-interaction.md) — related
+- [Test performance increases from criterion test to final test after restudy, without condition differences](restudy-increases-performance-criterion-to-final.md) — related

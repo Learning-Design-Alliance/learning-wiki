@@ -49,3 +49,4 @@ Correlational analysis of strategy self-reports (Table 2) in the survey of NZ un
 - [Effort regulation and student engagement were the most consistent predictors of learning strategy use and self-reported achievement](effort-regulation-engagement-consistent-predictors.md) — related
 - [Students self-reported less cramming and more class preparation in the JiTT course than in their non-JiTT courses, except students receiving D or F grades](jitt-improves-study-habits-self-report.md) — related
 - [An intervention study of Learning How to Learn reported improved study behaviors and higher second-semester proficiency scores](lhtl-intervention-improved-study-behaviors.md) — related
+- [Reported spacing of study is associated with using more study strategies overall, including more self-testing and rereading](spacing-associated-with-more-strategies.md) — related

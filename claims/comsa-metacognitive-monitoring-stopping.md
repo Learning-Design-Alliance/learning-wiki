@@ -58,3 +58,4 @@ Model description explaining how metacognitive monitoring operates as a circuit 
 - [Pretest retrospective judgments, rather than actual pretest scores, predict college students' engagement in preparatory metacognitive strategies](judgment-not-actual-score-predicts-strategy-use.md) — related
 - [Unable to calibrate from video, students adopted a low-precision strategy of measuring lengths on the computer display with a ruler and time with a chronometer](ruler-on-display-chronometer-measurement-strategy.md) — related
 - [Readers show a general underconfidence bias in predicting test performance, and the bias is less extreme for higher-knowledge readers](underconfidence-bias-less-extreme-higher-knowledge.md) — a narrower finding that bears on this claim
+- [Most college students report self-testing to monitor their learning rather than to boost learning, and this rationale is unrelated to GPA](self-testing-used-for-monitoring.md) — related

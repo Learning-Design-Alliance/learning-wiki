@@ -54,3 +54,4 @@ Same between-subjects experiment (N = 161); the planned contrast for the JOLs-wi
 - [Making JOLs is not a neutral act: metacognitive ratings reactively affect subsequent learning, so experiments need judgment-free conditions](jol-reactivity-requires-judgment-free-control-condition.md) — a broader claim this one bears on
 - [In paired-associate learning, interim testing about doubles recall of new face-name and foreign-translation pairs relative to a distractor control](forward-testing-paired-associates.md) — related
 - [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) — related
+- [Making a JOL during restudy boosts the restudy benefit and can eliminate the testing effect relative to restudy (Experiment 1)](jol-during-restudy-boosts-retention.md) — related

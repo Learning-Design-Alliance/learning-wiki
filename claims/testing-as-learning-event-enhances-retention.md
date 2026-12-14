@@ -91,3 +91,4 @@ The chapter reports, citing Kornell, Hays, and Bjork (2009), that unsuccessful r
 - [Rereading shows inconsistent and possibly short-lived benefits, and highlighting has failed to help students across populations](rereading-and-highlighting-weak-effects.md) — related
 - [Proximal measures of local performance and judgments of learning are sometimes negatively correlated with desired long-term learning outcomes](proximal-measures-negative-long-term-correlation.md) — a broader claim this one bears on
 - [The delayed-test benefit of longer lags holds even for items the learner answered incorrectly on the first test](spacing-benefit-holds-after-test1-errors.md) — related
+- [A regression of strategy-checklist endorsements on GPA shows self-testing and rereading predict positively while making outlines and studying with friends predict negatively](regression-strategy-checklist-gpa.md) — related

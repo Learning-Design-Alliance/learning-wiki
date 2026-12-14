@@ -13,7 +13,7 @@ generated:
 # Bloom's Taxonomy
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 13 claims (7 for, 4 mixed, 2 against) · 12 studies (4 review, 3 causal, 3 design, 2 associational), `q1`–`q3` · 0 of 12 report an effect size · 13 claims rest on one study
+> **Evidence** · 14 claims (8 for, 4 mixed, 2 against) · 13 studies (4 review, 3 causal, 3 associational, 3 design), `q1`–`q3` · 0 of 13 report an effect size · 14 claims rest on one study
 
 ## Description
 Benjamin Bloom (1913-1999), working with his mentor Ralph W. Tyler at the University of Chicago and with collaborators Engelhart, Furst, Hill, and Krathwohl, published *Taxonomy of Educational Objectives: Handbook I, The Cognitive Domain* in 1956, followed by a second handbook on the affective domain in 1964 (Krathwohl, Bloom, & Masia, 1973). Bloom et al. (1956) identified three domains of educational goals — often summarized as **KSA**:
@@ -94,6 +94,7 @@ As Morshead (1965) pointed out on publication of the affective-domain handbook, 
 - [AI-enabled EFL teaching maps onto all three domains of Bloom's Taxonomy — cognitive, affective, and behavioral — per the review's analysis](../claims/ai-efl-blooms-taxonomy-mapping.md) [+W]
 - [Multiple-choice questions combined with description and open-description items can measure higher-level thinking, including concept understanding at levels C1–C6](../claims/multilevel-mcq-measures-higher-order-chemistry-understanding.md) [+W]
 - [59.14% of geriatric core competencies are classified as Apply in Bloom's cognitive process dimension and 64.2% as Conceptual Knowledge](../claims/geriatric-competencies-apply-conceptual-bloom.md) [+W] — attached 2026-10-31 from Yang Deng-Chi et al. (2025), which proposed "Bloom's revised taxonomy as a framework for classifying geriatric core competencies".
+- [Introductory biology assessment items overwhelmingly target low-level cognitive skills, with 93% of 9713 items rated at Bloom's levels 1 or 2](../claims/intro-biology-assessments-93-percent-low-bloom.md) [+W] — attached 2026-12-14 from Momsen et al. (2010), which proposed "Bloom's taxonomy as a six-level classification tool for the cognitive skills targeted by objectives and assessments".
 
 ## The evidence by question
 - *Are questions at higher Bloom levels harder for learners, as the taxonomy's hierarchy assumes?* [Students perform better overall on LOCS exam questions than on HOCS exam questions](../claims/locs-exam-questions-outperform-hocs.md) [+M]

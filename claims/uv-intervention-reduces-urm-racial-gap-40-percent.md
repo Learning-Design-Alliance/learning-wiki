@@ -52,3 +52,4 @@ Course-grade analysis of the randomized biology experiment: URM students in the 
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — related
 - [Prosocial utility value is argued to be more personally meaningful and motivationally powerful for first-generation and URM students](prosocial-value-more-powerful-for-fg-urm-students-argument.md) — related
 - [A utility-value intervention in introductory biology reduced the FG-URM achievement gap by 61%](utility-value-intervention-fg-urm-gap-reduction.md) — related
+- [The intervention effect was significant for majority first-generation students but not significant for URM students, disentangling generational from ethnic-minority effects](va-effect-fg-not-urm-status.md) — related

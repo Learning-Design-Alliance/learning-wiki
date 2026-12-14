@@ -33,7 +33,7 @@ grain_size: course, program
 # Constructive Alignment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 24 claims (16 for, 7 mixed, 1 against) · 25 studies (6 quant-synthesis, 6 theoretical, 5 causal, 4 associational, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 11 of 25 report an effect size · 21 claims rest on one study
+> **Evidence** · 25 claims (16 for, 7 mixed, 2 against) · 26 studies (6 quant-synthesis, 6 theoretical, 5 causal, 5 associational, 2 review, 1 qualitative, 1 design), `q1`–`q4` · 11 of 26 report an effect size · 22 claims rest on one study
 
 ## Description and scope
 
@@ -133,6 +133,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Students' learning outcomes skew toward quantitative proficiency because assessment and practice prioritize equations even when teaching emphasizes concepts, and faculty agree assessment emphasis drives student focus](../claims/intent-versus-implementation-assessment-skew.md) [+W] — attached 2026-11-21 from Ghimire et al. (2025), which proposed "Explicitly reward all stages of the ASPIRE problem-solving heuristic (Analyze, Plan, Implement, Reflect, Evaluate) so expert-like problem-solving is valued beyond finding and manipulating equations".
 - [Implementing constructive alignment in a scientific MIS course significantly improved students' course experience scores across most questionnaire items](../claims/constructive-alignment-improves-course-experience-mis.md) [+M] — attached 2026-12-10 from Hongfeng Zhang et al. (2022), which proposed "Constructive alignment teaching template combining explicit outcomes, case-driven flipped classroom activities, and criterion-referenced assessment".
 - [Constructive alignment significantly improved students' academic performance in the MIS course](../claims/constructive-alignment-improves-academic-performance-mis.md) [+M] — attached 2026-12-10 from Hongfeng Zhang et al. (2022), which proposed "Constructive alignment teaching template combining explicit outcomes, case-driven flipped classroom activities, and criterion-referenced assessment"; tests this page's relationship.
+- [The cognitive level of articulated course goals is not predictive of the cognitive level of assessment items, indicating no goals–assessment alignment](../claims/no-alignment-goals-assessments-biology.md) [-W] — attached 2026-12-14 from Momsen et al. (2010), which proposed "Introductory science courses should assess and give early practice across a broad range of cognitive levels, not only recall and comprehension"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

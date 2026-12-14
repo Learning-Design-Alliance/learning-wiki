@@ -46,4 +46,4 @@ Procedural report from the test-description section. Two other subtests were lik
 
 
 ## Related Claims
--
+- [Scores were significantly higher within groups 5 and 10 on the first delayed posttest of productive form than on the immediate posttest, and several participants reported looking up the collocations after the immediate posttests, in a pre-post study with no comparison group](delayed-posttests-invalidated-awareness.md) — a narrower finding that bears on this claim

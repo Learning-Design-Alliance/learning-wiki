@@ -149258,5 +149258,13 @@
  "media-design\tpictorial representation (Question 1)\twritten representation (Question 30)": {
   "label": "pictorial representation vs written representation",
   "treatment_is_a": true
+ },
+ "active-learning\tstudy with friends\tdid not endorse studying with friends": {
+  "label": "studying with friends vs not studying with friends",
+  "treatment_is_a": true
+ },
+ "example-problem-sequencing\tdelayed practice problems after worked examples\timmediate practice problems after worked examples": {
+  "label": "delayed vs immediate practice problems",
+  "treatment_is_a": false
  }
 }

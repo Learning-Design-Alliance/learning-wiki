@@ -51,3 +51,4 @@ Across the series of SEMs in the phase-4 sample (n = 1396), the authors report t
 - [Each lay theory contributes unique predictive power to at least one psychosocial or academic outcome after controlling for demographics and the other lay theories](lay-theories-unique-predictive-value.md) — related
 - [Sense of belonging, mastery-approach goals, and self-handicapping were each predicted only by mindset, while evaluative concern was predicted by all three lay theories](mindset-sole-predictor-belonging-goals-handicapping.md) — related
 - [The ULTrA fixed factor predicts more variance in every studied outcome than the original mindset measure, and adds variance explained above and beyond it](ultra-predicts-more-variance-all-outcomes.md) — related
+- [A first-person self-theory scale explains more outcome variance than the general implicit theories scale in hierarchical regressions.](self-theory-scale-explains-more-variance-than-general-scale.md) — related

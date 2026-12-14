@@ -54,3 +54,4 @@ Narrative review of prior profile studies: the article reports, citing Malmberg 
 - [In Study 2 (N=210), the profile-achievement link held while controlling initial performance and using effort and grade as outcomes](study2-effort-grade-controlling-initial-performance.md) — a narrower finding that bears on this claim
 - [High control predicts need frustration even when autonomy support is also present](high-control-predicts-need-frustration-despite-autonomy-support.md) — related
 - [Students' belief in their ability to learn material is linked with success in learning it](self-belief-linked-to-learning-success.md) — related
+- [Entity beliefs about intelligence are associated with higher helplessness attributions, self-handicapping, truancy, disengagement and poorer self-reported grades among high school students.](entity-beliefs-predict-poorer-academic-motivation-outcomes.md) — a narrower finding that bears on this claim

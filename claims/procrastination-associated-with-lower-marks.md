@@ -52,3 +52,4 @@ The article's discussion of the procrastination variable states that "students w
 - [Earlier participation relative to project deadlines (higher APTTD) predicts higher project grades](early-posting-apttd-predicts-grades.md) — related
 - [Procrastination is the strongest negative predictor of daily study satisfaction, reducing satisfaction above and beyond time investment, planning, and effort](procrastination-strongest-negative-predictor-satisfaction.md) — related
 - [Goal-setting participation, word count, and GAP predict taking scheduled exams on time, suggesting reduced procrastination](goal-setting-predicts-taking-exams-on-time.md) — related
+- [Low-performing students are especially likely to study based on impending deadlines, study late at night, and almost never plan study time ahead](low-performers-deadline-late-night-scheduling.md) — related

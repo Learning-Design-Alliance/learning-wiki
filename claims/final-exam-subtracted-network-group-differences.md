@@ -56,3 +56,4 @@ Subtracted epistemic network (Figure 11) for final-exam performance groups using
 - [Counting questions students procrastinate, practicing little until late in the semester, while counting days spreads practice across the term](counting-questions-procrastination-pattern.md) — related
 - [Self-reported preparation behaviors, especially watching tutorial videos, predict performance in the e-learning sessions](preparation-behaviors-predict-session-performance.md) — related
 - [Daily assessments improved final exam performance on five of eight topics](daily-assessments-improved-final-exam-topics.md) — related
+- [Low-performing students are especially likely to study based on impending deadlines, study late at night, and almost never plan study time ahead](low-performers-deadline-late-night-scheduling.md) — related

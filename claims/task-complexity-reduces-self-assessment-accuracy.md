@@ -50,3 +50,4 @@ One-way ANOVA on absolute self-assessment accuracy in the experimental condition
 - [Task complexity increased perceived mental effort during problem-solving in both conditions](task-complexity-increases-mental-effort-both-conditions.md) — related
 - [Thinking aloud does not affect teachers' monitoring accuracy](think-aloud-no-effect-teacher-monitoring-accuracy.md) — related
 - [Think-aloud reports are incomplete and sometimes nonveridical, particularly for metacognitive processes](think-aloud-veridicality-incomplete-reports.md) — related
+- [Absolute JOL accuracy is higher for the most complex problem solving task, with no complexity × condition interaction](absolute-jol-accuracy-higher-most-complex-task.md) — reports the opposite

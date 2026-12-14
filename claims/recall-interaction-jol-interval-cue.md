@@ -67,3 +67,4 @@ Pairwise contrast within the stimulus-response cue group of the same recall ANOV
 - [Delayed JOLs cued by the stimulus alone yield the greatest relative JOL accuracy of the four cue-by-interval conditions](delayed-stimulus-alone-greatest-relative-accuracy.md) — related
 - [Little or no delayed-JOL effect occurs when JOLs are cued by the stimulus-response pair](no-delayed-jol-effect-stimulus-response-cue.md) — related
 - [Absolute JOL accuracy (calibration) is better for delayed stimulus-alone JOLs than for the other three conditions](delayed-stimulus-alone-greatest-absolute-accuracy.md) — related
+- [Immediate versus delayed JOL timing does not significantly affect JOL accuracy when learning to solve problems from worked examples](jol-timing-no-effect-problem-solving.md) — related

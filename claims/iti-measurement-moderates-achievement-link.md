@@ -68,3 +68,4 @@ Moderator analysis of original versus translated/adapted instrument versions (QB
 - [ITI show no significant association with students' self-reported grades](iti-self-reported-grades-null.md) — related
 - [The incremental-belief–achievement link is strongest in middle school and weakens across higher educational levels](educational-level-moderates-iti-link.md) — related
 - [Implicit theories of intelligence are positively but weakly associated with students' academic achievement overall (r = 0.07)](iti-achievement-low-positive-association.md) — a broader claim this one bears on
+- [Students endorse entity beliefs less when appraising their own intelligence than when appraising intelligence in general.](students-endorse-entity-beliefs-less-for-self-than-general.md) — related

@@ -57,3 +57,4 @@ Randomized double-blind experiment with 577 students in three sections of introd
 - [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](utility-value-intervention-intro-biology-first-gen-urm.md) — related
 - [Utility-value writing interventions enhance science interest and grades for students with low success expectancies](utility-value-writing-intervention-science-interest.md) — related
 - [Utility-value intervention dosage: at least one assignment improved grades and STEM persistence, with three assignments yielding the highest grades](utility-value-dosage-stem-persistence.md) — a broader claim this one bears on
+- [Values affirmation significantly improved final course grades for first-generation students in introductory biology, reducing the social class achievement gap by 50%](values-affirmation-improves-fg-biology-grades.md) — related

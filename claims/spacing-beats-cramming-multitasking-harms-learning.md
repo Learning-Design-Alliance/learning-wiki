@@ -71,3 +71,4 @@ Rule 3 also cites Foerde, Knowlton and Poldrack (2006) on distraction modulating
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
 - [Spaced (distributed) practice sessions produced better retention of technical skills than massed practice for novice learners](spaced-practice-better-retention-than-massed.md) — related
+- [Reported spacing versus massing of study and cramming were not significantly related to college GPA](spacing-not-related-to-gpa.md) — related

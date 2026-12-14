@@ -54,3 +54,4 @@ Follow-up ANOVA on WJ-III Letter Word Identification in the RCT. The article rep
 - [The intervention produced no significant effects on word reading, fluency, or broader reading comprehension measures](tier2-intervention-no-effects-word-reading-fluency-comprehension.md) — related
 - [Adult struggling readers taught morpho-phonemic analysis make greater gains on standardized word attack and word recognition than those taught whole word study](mpa-greater-word-reading-gains-adults.md) — related
 - [The three conditions did not differ on reading outcomes other than reading comprehension](no-condition-differences-other-reading-outcomes.md) — related
+- [Treatment effects on decoding, spelling, and fluency measures were positive but not statistically significant relative to comparison](tier3-decoding-fluency-effects-not-significant.md) — related
