@@ -1,0 +1,69 @@
+{
+ "second_judge": "z-ai/glm-5.3-flash",
+ "new": 2505,
+ "cost_usd": 1.102,
+ "by_found": {
+  "all": {
+   "n": 1918,
+   "quadratic_weighted_kappa": 0.815,
+   "exact": 0.721,
+   "relevant_cut_agreement": 0.864
+  },
+  "found by S": {
+   "n": 537,
+   "quadratic_weighted_kappa": 0.726,
+   "exact": 0.706,
+   "relevant_cut_agreement": 0.849
+  },
+  "found by K": {
+   "n": 442,
+   "quadratic_weighted_kappa": 0.78,
+   "exact": 0.769,
+   "relevant_cut_agreement": 0.916
+  },
+  "found by pool only": {
+   "n": 640,
+   "quadratic_weighted_kappa": 0.783,
+   "exact": 0.725,
+   "relevant_cut_agreement": 0.861
+  },
+  "found by G2": {
+   "n": 87,
+   "quadratic_weighted_kappa": 0.669,
+   "exact": 0.632,
+   "relevant_cut_agreement": 0.805
+  },
+  "found by G1": {
+   "n": 212,
+   "quadratic_weighted_kappa": 0.713,
+   "exact": 0.684,
+   "relevant_cut_agreement": 0.825
+  }
+ },
+ "by_family": {
+  "B": {
+   "n": 511,
+   "quadratic_weighted_kappa": 0.765,
+   "exact": 0.652,
+   "relevant_cut_agreement": 0.865
+  },
+  "D": {
+   "n": 169,
+   "quadratic_weighted_kappa": 0.837,
+   "exact": 0.692,
+   "relevant_cut_agreement": 0.888
+  },
+  "A": {
+   "n": 378,
+   "quadratic_weighted_kappa": 0.725,
+   "exact": 0.73,
+   "relevant_cut_agreement": 0.817
+  },
+  "C": {
+   "n": 860,
+   "quadratic_weighted_kappa": 0.85,
+   "exact": 0.764,
+   "relevant_cut_agreement": 0.879
+  }
+ }
+}
