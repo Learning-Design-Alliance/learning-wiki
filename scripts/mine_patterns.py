@@ -1,0 +1,259 @@
+#!/usr/bin/env python3
+"""mine_patterns.py: find patterns the wiki does not have yet, from its designs and strategies.
+
+The wiki has 54 patterns and about 6,900 designs. The candidate ledger builds patterns bottom-up from
+single articles, and one article rarely describes a general design, so of the 83 clusters it has
+promoted only one is a pattern. A design, though, is a pattern applied to one setting, and designs that
+share a structure across settings point at the pattern they share. This script finds those.
+
+DRY RUN ONLY so far: it writes a report and no wiki page. Two sources of candidates:
+
+  designs     the designs are clustered on their page embeddings; a cluster whose centroid sits close
+              to an existing pattern, principle or element is that page's to link, not a new pattern.
+              For a seeded sample of the rest, a model is shown the cluster's designs and the nearest
+              existing pages and asked whether they share a general, cross-domain design (CLAUDE.md:
+              a pattern is general across domains; a course for one setting is a design). The claims
+              the cluster's designs cite are counted against the promotion rule: two independent
+              sources, or one synthesis at q3 or above.
+  strategies  a seeded sample of strategies is screened for pattern grain: a multi-step design at
+              lesson or unit level, general across domains, that no existing pattern already states.
+
+The real run, once the dry run's sample has been read, needs two models agreeing on each draft, the
+duplicate check against every pattern, principle and element, the evidence gate, a page in the
+conditional-model format checked by check_design_page.py, and `## Patterns Used` links from the
+cluster's designs. None of that is done here.
+
+Reads the page embeddings left by search_graph_tasks.py (eval/runs/search-graph-tasks/).
+
+    python3 scripts/mine_patterns.py --dry-run [--designs 25] [--strategies 200]
+"""
+import argparse
+import json
+import os
+import random
+import re
+import sys
+import time
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent.parent
+RUNS = ROOT / "eval" / "runs" / "search-graph-tasks"
+OUT = ROOT / "eval" / "runs" / "mine-patterns"
+SEED = 20261215
+MODEL = "z-ai/glm-5.3-flash"
+K_CLUSTERS = 400
+MIN_CLUSTER = 5
+CLAIM_LINK = re.compile(r"\]\(\.\./claims/([^)#\s]+)\.md")
+
+
+def load_index():
+    ids, types, titles, descs = [], [], [], []
+    with open(RUNS / "docs.ndjson") as f:
+        for line in f:
+            d = json.loads(line)
+            ids.append(d["id"]); types.append(d["type"]); titles.append(d["title"])
+            descs.append((d.get("description") or "")[:300])
+    return ids, types, titles, descs
+
+
+def normed(emb, rows):
+    x = np.asarray(emb[rows], dtype=np.float32)
+    return x / np.linalg.norm(x, axis=1, keepdims=True)
+
+
+def chat(prompt, max_tokens=4000):
+    import requests
+    key = os.environ["OPENROUTER_API_KEY"]
+    for attempt in range(4):
+        try:
+            r = requests.post("https://openrouter.ai/api/v1/chat/completions",
+                              headers={"Authorization": f"Bearer {key}"},
+                              json={"model": MODEL, "temperature": 0, "max_tokens": max_tokens,
+                                    "messages": [{"role": "user", "content": prompt}]}, timeout=180)
+            if r.status_code == 200:
+                d = r.json()
+                return d["choices"][0]["message"].get("content") or "", float((d.get("usage") or {}).get("cost") or 0)
+        except Exception:
+            pass
+        time.sleep(4 * (attempt + 1))
+    return "", 0.0
+
+
+def parse(txt):
+    m = re.search(r"\{.*\}", txt or "", re.S)
+    try:
+        return json.loads(m.group(0)) if m else None
+    except Exception:
+        return None
+
+
+def ask(prompt):
+    cost = 0.0
+    for _ in range(2):
+        t, c = chat(prompt)
+        cost += c
+        v = parse(t)
+        if v is not None:
+            return v, cost
+    return None, cost
+
+
+CLUSTER_PROMPT = """You are helping a learning-design wiki find PATTERNS it lacks. A pattern is a reusable,
+research-based instructional design at lesson, unit or course level, GENERAL ACROSS DOMAINS AND CONTEXTS
+(e.g. "jigsaw", "mastery learning", "worked-example fading"). A course or programme for one setting,
+subject or population is a DESIGN, not a pattern; context (mobile, clinical, 10 minutes a day) is never
+what makes a pattern.
+
+Below are designs that an embedding model grouped together, and the nearest pages the wiki already has.
+
+DESIGNS:
+{designs}
+
+NEAREST EXISTING PAGES:
+{nearest}
+
+Do these designs share one general instructional structure that could be stated as a pattern, usable
+in other subjects and settings? Answer "covered" if an existing page above already states that structure,
+"pattern" if a new general pattern is shared, "no" if they share only a topic, subject or setting.
+Reply with JSON only:
+{{"verdict": "pattern" | "covered" | "no",
+  "covered_by": "<existing page id or null>",
+  "title": "<pattern name or null>",
+  "structure": ["<step 1>", "<step 2>", "..."],
+  "why": "<one sentence>",
+  "member_fit": <how many of the listed designs actually use it>}}"""
+
+STRATEGY_PROMPT = """A learning-design wiki separates STRATEGIES (a concrete classroom activity recipe, often one
+step or one routine) from PATTERNS (a reusable multi-step instructional design at lesson, unit or course level,
+general across domains and contexts). Context (a subject, a population, a medium) never makes a pattern.
+
+STRATEGY PAGE: {title}
+{desc}
+
+NEAREST EXISTING PRINCIPLES AND PATTERNS: {nearest}
+
+Is this page really a pattern the wiki lacks: multi-step, lesson-level or larger, general across domains,
+and not already stated by one of the pages listed? Reply with JSON only:
+{{"verdict": "pattern" | "covered" | "strategy" | "context-specific",
+  "covered_by": "<page id or null>", "why": "<one clause>"}}"""
+
+
+def claim_evidence(claims):
+    """Distinct sources behind a set of claims, and how many sit at q3 or above."""
+    srcs, q3 = set(), set()
+    for c in claims:
+        p = ROOT / "claims" / f"{c}.md"
+        if not p.exists():
+            continue
+        fm = p.read_text(encoding="utf-8", errors="replace").split("\n---", 1)[0]
+        for m in re.finditer(r"resource:\s*\"?([^\"\n]+)\"?(?:[^\n]*\n){1,6}?\s*q:\s*(\d)", fm):
+            srcs.add(m.group(1).strip())
+            if int(m.group(2)) >= 3:
+                q3.add(m.group(1).strip())
+    return len(srcs), len(q3)
+
+
+def run(args):
+    from sklearn.cluster import KMeans
+    OUT.mkdir(parents=True, exist_ok=True)
+    ids, types, titles, descs = load_index()
+    emb = np.load(RUNS / "emb.npy", mmap_mode="r")
+    idx = defaultdict(list)
+    for i, t in enumerate(types):
+        idx[t].append(i)
+    kinds_x = {k: normed(emb, idx[k]) for k in ("pattern", "principle", "element")}
+    pat = normed(emb, idx["pattern"])
+    rng = random.Random(SEED)
+    total = 0.0
+    report = {"model": MODEL, "seed": SEED}
+
+    # ---- designs
+    drows = idx["design"]
+    dx = normed(emb, drows)
+    km = KMeans(n_clusters=K_CLUSTERS, random_state=SEED, n_init=3).fit(dx)
+    groups = defaultdict(list)
+    pos = {}
+    for k, (r, lab) in enumerate(zip(drows, km.labels_)):
+        groups[lab].append(r)
+        pos[r] = k
+    clusters = []
+    for lab, rows in groups.items():
+        if len(rows) < MIN_CLUSTER:
+            continue
+        c = dx[[pos[r] for r in rows]].mean(0)
+        c /= np.linalg.norm(c)
+        # the nearest three of EACH kind: elements outnumber patterns twenty to one, so a plain
+        # top five would hide the pattern or principle a draft most needs to be checked against
+        nearest = []
+        for kind, kx in kinds_x.items():
+            sims = kx @ c
+            nearest += [(ids[idx[kind][j]], round(float(sims[j]), 3)) for j in np.argsort(-sims)[:3]]
+        clusters.append({"label": int(lab), "rows": rows, "size": len(rows),
+                         "nearest": sorted(nearest, key=lambda x: -x[1])})
+    near = sorted(x["nearest"][0][1] for x in clusters)
+    report["clusters_nearest_kind"] = dict(Counter(x["nearest"][0][0].split("/")[0] for x in clusters))
+    report["design_clusters"] = {"designs": len(drows), "k": K_CLUSTERS, "clusters_ge_min": len(clusters),
+                                 "nearest_sim_quartiles": [near[len(near) * q // 4] for q in (0, 1, 2, 3)]}
+    sample = rng.sample(clusters, min(args.designs, len(clusters)))
+
+    def judge_cluster(cl):
+        rows = cl["rows"][:12]
+        ds = "\n".join(f"- {ids[r]}: {titles[r]}. {descs[r]}" for r in rows)
+        nr = "\n".join(f"- {i}: {titles[ids.index(i)]}" for i, _ in cl["nearest"])
+        v, c = ask(CLUSTER_PROMPT.format(designs=ds, nearest=nr))
+        claims = set()
+        for r in cl["rows"]:
+            p = ROOT / "designs" / f"{ids[r].split('/', 1)[1]}.md"
+            if p.exists():
+                claims |= set(CLAIM_LINK.findall(p.read_text(encoding="utf-8", errors="replace")))
+        n_src, n_q3 = claim_evidence(claims)
+        return {**{k: cl[k] for k in ("label", "size", "nearest")},
+                "designs": [f"{ids[r]}: {titles[r]}" for r in rows], "verdict": v,
+                "claims": len(claims), "sources": n_src, "sources_q3": n_q3}, c
+
+    with ThreadPoolExecutor(8) as pool:
+        res = list(pool.map(judge_cluster, sample))
+    total += sum(c for _, c in res)
+    report["design_sample"] = [r for r, _ in res]
+
+    # ---- strategies
+    srows = rng.sample(idx["strategy"], min(args.strategies, len(idx["strategy"])))
+    sx = normed(emb, srows)
+
+    def judge_strategy(k):
+        r = srows[k]
+        sims = pat @ sx[k]
+        top = np.argsort(-sims)[:5]
+        sp = kinds_x["principle"] @ sx[k]
+        nr = "; ".join(f"{ids[idx['principle'][j]]} ({titles[idx['principle'][j]]})" for j in np.argsort(-sp)[:3]) + "; " + "; ".join(f"{ids[idx['pattern'][j]]} ({titles[idx['pattern'][j]]})" for j in top)
+        v, c = ask(STRATEGY_PROMPT.format(title=titles[r], desc=descs[r], nearest=nr))
+        return {"id": ids[r], "title": titles[r], "verdict": v}, c
+
+    with ThreadPoolExecutor(8) as pool:
+        sres = list(pool.map(judge_strategy, range(len(srows))))
+    total += sum(c for _, c in sres)
+    report["strategy_sample"] = [r for r, _ in sres]
+    report["cost_usd"] = round(total, 4)
+
+    dv = Counter((r["verdict"] or {}).get("verdict") for r in report["design_sample"])
+    sv = Counter((r["verdict"] or {}).get("verdict") for r in report["strategy_sample"])
+    report["summary"] = {"design_verdicts": dict(dv), "strategy_verdicts": dict(sv)}
+    (OUT / "dry-run.json").write_text(json.dumps(report, indent=1) + "\n")
+    print(json.dumps(report["design_clusters"]))
+    print(json.dumps(report["summary"]), f"cost ${total:.3f}")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--dry-run", action="store_true", required=True, help="the only mode so far: report, write no page")
+    ap.add_argument("--designs", type=int, default=25, help="design clusters to judge")
+    ap.add_argument("--strategies", type=int, default=200, help="strategies to screen")
+    run(ap.parse_args())
+
+
+if __name__ == "__main__":
+    sys.exit(main())

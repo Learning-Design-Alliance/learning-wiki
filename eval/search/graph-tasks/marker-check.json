@@ -1,0 +1,12 @@
+{
+ "marked edge": {
+  "n": 491,
+  "mean_grade": 1.627,
+  "share_relevant": 0.615
+ },
+ "unmarked or other": {
+  "n": 597,
+  "mean_grade": 1.67,
+  "share_relevant": 0.652
+ }
+}
