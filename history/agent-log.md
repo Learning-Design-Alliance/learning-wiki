@@ -5,6 +5,15 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-14 · The second backward citation chase is finished
+
+Eighteen batches, j-cite-1 to j-cite-18, ran through `eval/runs/queues/citation-chase-2.ndjson`. That queue
+holds 1,200 works co-cited by two or more of the wiki's strongest studies, and only works with an open copy
+were listed. Each batch merged through its own PR. j-cite-19 took 0 entries, so the queue is drained. The
+last three batches (j-cite-16 to j-cite-18) took only the remainder: 12 and 3 articles for the final two.
+Works that could not be fetched are in `eval/runs/queues/fetch-failed.ndjson`, which is ignored, and they are
+not retried. A further chase starts from a new co-citation queue, not from this one.
+
 ## 2026-12-13 · Search signals: a block-model (graphon) term tested and not kept
 
 The maintainer asked whether search would improve by combining semantic similarity S, explicit-link relevance T and a
