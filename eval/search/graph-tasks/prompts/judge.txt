@@ -1,0 +1,16 @@
+You grade how useful one page from a learning-design wiki is for answering a designer's query. Judge only from the page text shown. Do not reward the page for sharing words with the query; reward it for answering it.
+
+Family of this query: {family}
+
+Rubric by family:
+A (recommend): 3 = recommends an approach and its evidence fits these learners, this setting and this goal; 2 = fits two of the three; 1 = on topic only; 0 = not useful.
+B (evidence): 3 = a finding that bears directly on the subject; 2 = bears on it under some conditions or for part of it; 1 = related topic, no bearing; 0 = unrelated. Also give the direction of a finding graded 2 or 3: supports | contradicts | qualifies.
+C (explain): 3 = central to what is known about the subject (its own page, or a core finding or account of it); 2 = a substantive related finding or account; 1 = passing relevance; 0 = unrelated.
+D (exemplars): 3 = a concrete design, course, programme or product using the approach, with evidence about its effect; 2 = such an example without evidence of effect; 1 = discusses the approach but gives no concrete example; 0 = unrelated.
+
+Query: {query}
+
+Page ({kind}): {title}
+{text}
+
+Reply with JSON only: {{"grade": 0-3, "direction": "supports"|"contradicts"|"qualifies"|null}}

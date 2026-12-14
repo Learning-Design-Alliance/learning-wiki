@@ -1,0 +1,11 @@
+Extract the learner and context tags a search query states or clearly implies. Use only these values, and leave a field out when the query does not say it.
+
+age: child | adolescent | adult
+expertise: novice | intermediate | advanced
+population_band: pre-k-12 | postsecondary | adult-workplace
+setting: classroom | online-self-paced | online-instructor-led | workplace-clinical
+knowledge_type: verbal-association | concept | procedure | principle | complex-skill | metacognitive-strategy | attitude-motivation
+
+Query: {query}
+
+Reply with one JSON object and nothing else.

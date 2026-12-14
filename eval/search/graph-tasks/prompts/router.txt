@@ -1,0 +1,10 @@
+Classify a search query to a learning-design wiki into exactly one family.
+
+A  Recommend: asks which strategy, pattern, design or approach works best for some learners, setting or goal.
+B  Evidence: asks for the evidence for or against something.
+C  Explain: asks what is known about a theory, principle or idea.
+D  Exemplars: asks for concrete examples of courses, lessons, programmes or tools to model on.
+
+Query: {query}
+
+Reply with one letter only.
