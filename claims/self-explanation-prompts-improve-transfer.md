@@ -76,3 +76,4 @@ The article reports, citing Aleven and Koedinger (2002), an instructional variat
 - [Self-explanation during practice improves transfer to novel problems, with one experiment showing threefold better final test performance](self-explanation-improves-transfer-performance.md) — related
 - [Incorrect solutions in worked examples did not affect near transfer in either experiment](incorrect-solutions-no-near-transfer-effect.md) — reports the opposite
 - [No condition differences at posttest on problem-solving skills practiced in the tutor](no-condition-differences-practiced-skills-posttest.md) — related
+- [Peer instruction improves students' ability to solve novel problems and transfer knowledge](pi-improves-problem-solving-transfer.md) — related

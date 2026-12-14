@@ -56,3 +56,4 @@ School-level BFLPE paths from the integrated ASC model (Table 1), where school-a
 - [The BFLPE is stronger in countries whose educational systems are more stratified by achievement, especially for mathematics](bflpe-stronger-ability-stratified-systems-primary.md) — related
 - [Class-average achievement negatively predicts mathematics self-concept after controlling individual achievement (BFLPE replication in TIMSS 2019)](bflpe-replication-timss-2019-contextual-mean-effect.md) — related
 - [Class-average achievement shows a small negative indirect effect on subsequent mathematics achievement mediated through mathematics self-concept](bflpe-negative-mediation-achievement.md) — related
+- [The study provides the first longitudinal evidence that ability grouping relates to mathematics interest development, corroborating the BFLPE for academic interest](bflpe-longitudinal-evidence-math-interest.md) — related

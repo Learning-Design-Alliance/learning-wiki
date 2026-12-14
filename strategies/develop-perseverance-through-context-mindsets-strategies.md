@@ -46,6 +46,7 @@ Because direct grit interventions lack evidentiary support, the review recommend
 - [Classroom strategies for developing student psycho-social supports and academic mindsets](classroom-psycho-social-support-strategies.md)
 - [Combine mindset shaping with goal-setting guidance and grit cultivation rather than promoting growth mindset alone](target-goals-and-grit-interventions.md)
 - [Design growth mindset interventions that both promote students' mindsets and foster supportive learning environments matched to school context](foster-supportive-school-environments-with-mindset-interventions.md)
+- [Target psychological antecedents of superordinate-goal commitment in interventions](antecedents-of-superordinate-goal-commitment.md)
 
 ## Examples
 -

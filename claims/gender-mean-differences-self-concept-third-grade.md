@@ -51,3 +51,4 @@ Latent mean invariance testing (Model I7) with boys as reference group; mean dev
 - [Boys report moderately higher academic self-concept than girls in fourth and fifth grades, but not in sixth grade](boys-higher-asc-grades-4-5-not-6.md) — related
 - [In Study 1, boys had lower achievement than girls in all subjects but maths and higher self-concepts in math and biology, while girls had higher self-concepts in German and English](gender-differences-achievement-selfconcept-study1.md) — related
 - [Gender differences: boys reported higher self-concept in math and biology while girls had higher achievement and higher German and English self-concepts (Study 1)](gender-differences-achievement-self-concept-study1.md) — related
+- [Boys report higher mathematics interest than girls across grades 5-9, with a steeper decline for girls around grade 7 but no gender difference in trajectory curvature](gender-gap-math-interest-levels-similar-trajectories.md) — related

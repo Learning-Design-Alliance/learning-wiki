@@ -80,3 +80,5 @@ Same Cheung et al. comparison reported in the review: AI generation of 50 MCQs t
 - [Students perceived the MCQ-writing task as having little educational value despite producing high-quality questions](mcq-writing-low-perceived-value.md) — related
 - [Student-generated MCQs written for a competency-based progress test show high quality in post-review, with only 5 corrected and 4 excluded of 144 questions](student-generated-mcq-high-quality-post-review.md) — related
 - [89% of LLM-generated isomorphic MCQs were rated fully specified and solvable as written, usable without expert revision](llm-isomorphic-mcq-89-percent-directly-usable.md) — related
+- [AI-generated MCQ creation required far fewer person-hours than human creation (24.5 vs 96), mostly in the writing phase](ai-mcq-generation-time-efficiency.md) — related
+- [Expert reviewers found more factual inaccuracies, irrelevance, inappropriate difficulty and duplication in AI-generated MCQs than human-generated MCQs](expert-review-ai-mcq-quality-flaws.md) — possibly the same claim (merge candidate)

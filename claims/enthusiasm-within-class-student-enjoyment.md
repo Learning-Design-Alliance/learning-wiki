@@ -53,3 +53,4 @@ Within-class level of the Step 3 ML-SEM model; the article reports 45.9% of with
 - [Only the current teacher's enthusiasm relates to students' enjoyment; prior-year teacher enthusiasm is unrelated to next-year enjoyment](current-teacher-only-enjoyment-effect.md) — related
 - [Student-perceived teacher enthusiasm mediates the relationship between teacher enjoyment and student enjoyment](teacher-enthusiasm-mediation-enjoyment.md) — related
 - [Teacher enjoyment and student enjoyment in mathematics classrooms are positively related even after controlling for students' prior-year enjoyment](teacher-enjoyment-student-enjoyment-positive-link.md) — related
+- [Family values, classroom values, and teacher enthusiasm are positively related to students' within-person mathematics interest levels over time](socializer-values-within-person-interest-levels.md) — related

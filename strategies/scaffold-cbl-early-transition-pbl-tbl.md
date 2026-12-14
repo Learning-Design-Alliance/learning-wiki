@@ -82,6 +82,7 @@ The authors recommend a "scaffolded integration of these methods": utilizing "Ca
 - [Integrate case-based learning with problem-based learning in clinical nursing teaching](integrate-cbl-with-pbl-nursing.md)
 - [Tailor PBL integration to the specific cognitive skills a course aims to develop](tailor-pbl-to-targeted-cognitive-skills.md)
 - [Implement PBL gradually, from prescriptive approaches in early courses to open-ended projects in later courses](gradual-pbl-implementation-prescriptive-to-open-ended.md)
+- [Integrate ChatGPT with PBL, TBL, and CBL using collaborative exercises and feedback mechanisms to balance individual and team contributions](chatgpt-collaborative-integration-strategy.md)
 
 ## Examples
 -

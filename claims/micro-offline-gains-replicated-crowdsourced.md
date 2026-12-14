@@ -3,14 +3,14 @@ type: claim
 title: Performance improvements during early motor skill learning occur predominantly during short rest periods (micro-offline gains), replicated in a large crowdsourced sample and in a laboratory study
 description: Performance improvements during early motor skill learning occur predominantly during short rest periods (micro-offline gains), replicated in a large crowdsourced sample and in a laboratory study
 id: micro-offline-gains-replicated-crowdsourced
-aliases: [micro-offline-learning-drives-early-motor-gains]
+aliases: [micro-offline-learning-drives-early-motor-gains, micro-offline-gains-explain-early-skill-learning, micro-offline-gains-account-for-early-motor-learning]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-10-26
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-14
 sources:
   - id: marlene-bönstrup-2020
     resource: "https://doi.org/10.1038/s41539-020-0066-9"
@@ -28,19 +28,39 @@ sources:
     i: 3
     kind: causal
     rigour: 2
+  - id: buch-ethan-r-2021
+    resource: "https://doi.org/10.1016/j.celrep.2021.109193"
+    title: "Buch Ethan R., Claudino Leonardo, Quentin Romain, Bönstrup Marlene, Cohen Leonardo G. (2021). Consolidation of human skill linked to waking hippocampo-neocortical replay. Cell Reports. https://doi.org/10.1016/j.celrep.2021.109193"
+    author: Buch Ethan R., Claudino Leonardo, Quentin Romain, Bönstrup Marlene, Cohen Leonardo G.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 1
+  - id: bönstrup-m-2019
+    resource: "https://doi.org/10.1016/j.cub.2019.02.049"
+    title: "Bönstrup M., Iturrate I., Thompson R., Cruciani G., Censor N., Cohen L.G. (2019). A rapid form of offline consolidation in skill learning. Current Biology. https://doi.org/10.1016/j.cub.2019.02.049"
+    author: Bönstrup M., Iturrate I., Thompson R., Cruciani G., Censor N., Cohen L.G.
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 1
 ---
 
 # Performance improvements during early motor skill learning occur predominantly during short rest periods (micro-offline gains), replicated in a large crowdsourced sample and in a laboratory study
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q3` · `i3` large
+> **Currency** · newest study 2026 · checked against its sources 2026-12-14 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 
 `q3 i?` In early learning (trials 1–5), total early learning was accounted for by performance improvements during rest periods, while micro-online changes were nil, in both crowdsourced (N = 389) and in-lab (N = 27) groups. [→ Marlene Bönstrup 2020](#marlene-bonstrup-2020)
 
 `q3 i3` In a no-cue motor sequence task, cumulative and micro-offline learning gains were significantly positive with large effect sizes, while micro-online learning did not contribute positively. [→ Kawasoe 2026](#kawasoe-2026)
+
+`q3 i?` Skill improvement during early learning of a keypress sequence occurred during interleaved waking rest periods rather than during active practice. [→ Buch Ethan R. 2021](#buch-ethan-r-2021)
+
+`q3 i?` Micro-offline gains during 10-s rest periods were substantial and accounted for virtually all early procedural learning, while micro-online changes during practice were nil. [→ Bönstrup M. 2019](#bonstrup-m-2019)
 
 ## Evidence
 
@@ -64,11 +84,32 @@ One-sample t-tests in the TMRno group of a laboratory experiment (17 of the 69 p
 
 > "A one-sample t-test showed significant learning gains for cumulative learning and micro-offline learning (cumulative learning: t = 10.85, p < 0.001, Cohen’s d = 2.63; micro-offline learning: t = 7.22, p < 0.001, Cohen’s d = 1.75), but not for micro-online learning"
 
+### Buch Ethan R. 2021
+
+Buch Ethan R., Claudino Leonardo, Quentin Romain, Bönstrup Marlene, Cohen Leonardo G. (2021). Consolidation of human skill linked to waking hippocampo-neocortical replay. Cell Reports. https://doi.org/10.1016/j.celrep.2021.109193
+
+`q3 · i?` · `causal · r1`
+
+Behavioral analysis of a single-session keypress sequence task in which 36 10-s practice periods were interleaved with 10-s rest periods; skill was measured as correct sequence typing speed. The authors report that "skill improvement occurred during waking rest, but not during active practice" (Figure 1D).
+
+> "Early learning, encompassing the set of trials within which 95% of total learning occurred, was explained by micro-offline, but not micro-online, gains (Figure 1D). That is, skill improvement occurred during waking rest, but not during active practice"
+
+### Bönstrup M. 2019
+
+Bönstrup M., Iturrate I., Thompson R., Cruciani G., Censor N., Cohen L.G. (2019). A rapid form of offline consolidation in skill learning. Current Biology. https://doi.org/10.1016/j.cub.2019.02.049
+
+`q3 · i?` · `causal · r1`
+
+Behavioral experiment in which 27 healthy humans trained on a sequential key-pressing task over 36 trials of 10-s practice and 10-s rest. The authors report "micro-offline gains were substantial" and micro-online changes were nil, with all early learning accounted for by rest-period improvements.
+
+> "on average, micro-online changes were nil (−0.32 ± 0.75 keypresses/s, T = −0.41, P = 0.68) whereas micro-offline gains were substantial (2.69 ± 0.63 keypresses/s; T = 4.19, P < 0.001"
+
 ## Discussion
 
 
 
 ## Learner Variables
+
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
@@ -85,3 +126,6 @@ One-sample t-tests in the TMRno group of a laboratory experiment (17 of the 69 p
 - [A preceding bout of HIIT exercise produced no detectable difference in micro-consolidation of an implicit motor sequence learned in close temporal proximity to exercise](hiit-does-not-modify-micro-consolidation.md) — related
 - [Early learning of an implicit motor sequence is accounted for by micro-offline gains during brief rest periods rather than by gains during active practice](implicit-sequence-micro-offline-gains.md) — possibly the same claim (merge candidate)
 - [The magnitude of micro-online and micro-offline gains is strongly related across participants (r = -0.96 between subjects)](micro-online-offline-tradeoff-correlation.md) — related
+- [Total early learning on Day 1 exceeded overnight offline improvement, and the two were uncorrelated](early-learning-exceeds-overnight-gains-uncorrelated.md) — related
+- [Low beta-band (16–22 Hz) oscillatory activity in a predominantly contralateral frontoparietal network during rest inversely predicts micro-offline gains](frontoparietal-beta-inversely-predicts-micro-offline-gains.md) — related
+- [Replay rates of the trained sequence during inter-practice rest predict the magnitude of individual rapid wakeful skill consolidation](replay-rate-predicts-micro-offline-gains.md) — related

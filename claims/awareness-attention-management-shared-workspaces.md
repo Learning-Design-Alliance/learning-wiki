@@ -73,3 +73,4 @@ Attention protocols (tapping, repositioning materials, self-interruption) let pa
 - [BeeBot polygon activities support geometry learning through decomposition, embodied turn-taking, and mediating artifacts](beebot-polygon-activity-geometry-decomposition.md) — related
 - Rearranging pairs within the group zone of proximal development according to problem-solving needs enhances individual performance — related
 - [Students reported consensus-based decision-making, benefit from their partner's knowledge, and that their own contributions were essential during the team examination](whisper-exam-consensus-and-mutual-contribution.md) — related
+- [Pairwise synchrony is highest with the face-to-face eye-contact partner, and mutual closeness predicts synchrony only for adjacent face-to-face pairs](eye-contact-partner-highest-synchrony.md) — related

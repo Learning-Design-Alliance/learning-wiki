@@ -72,3 +72,4 @@ Theoretical reformulation in this narrative review, motivated because "Numerous 
 - [The desirable-difficulties versus cognitive-load opposition in instructional recommendations may be resolved by differences in kinds of knowledge, learning events, and assessments](desirable-difficulties-cognitive-load-opposition.md) — related
 - [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related
 - [The germane cognitive load factor failed to receive further empirical support in follow-up studies, motivating a return to a two-factor intrinsic/extraneous framework](germane-load-lacks-empirical-support-two-factor-framework.md) — related
+- [Informed rating after CLT training validly differentiates intrinsic, extraneous, and germane cognitive load across learning scenarios](informed-rating-valid-differentiated-load.md) — related

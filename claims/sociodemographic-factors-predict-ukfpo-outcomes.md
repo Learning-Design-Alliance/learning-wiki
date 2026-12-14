@@ -68,3 +68,4 @@ Multilevel model coefficient for IMD quintile in the Results section. The articl
 - [The UKCAT total score and its cognitive subtests have small but significant predictive validity for medical school exit performance on the EPM and SJT](ukcat-predicts-exit-performance-epm-sjt.md) — related
 - [Univariate analyses show significant first-attempt pass-rate differences at MRCS by gender, ethnicity, age, graduate status and socioeconomic measures (all p < 0.05)](univariate-sociodemographic-associations-mrcs.md) — related
 - [School science score predicted EPM only after confounder adjustment, and interview score predicted neither composite outcome in mutually adjusted analysis](tss-interview-composite-prediction-pattern.md) — related
+- [SES is no longer related to SJT scores when cognitive ability is controlled for, while ethnicity and gender effects remain](ses-effect-on-sjt-nonsignificant-controlling-cognitive-ability.md) — related

@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 175 claims (118 show a difference, 34 mixed, 23 no difference) · 79 studies (36 causal, 31 associational, 4 review, 2 quant-synthesis, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 33 of 79 report an effect size · 169 claims rest on one study
+> **Evidence** · 187 claims (124 show a difference, 39 mixed, 24 no difference) · 85 studies (37 associational, 36 causal, 4 review, 2 quant-synthesis, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 34 of 85 report an effect size · 177 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -225,6 +225,18 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Number line estimation accuracy in first grade predicts later mathematics achievement growth, with benefits emerging in later grades](../claims/number-line-accuracy-predicts-later-math.md) [~M] — learners who differ on it differ in outcomes
 - [Numerical magnitude comparison is reliably but weakly associated with mathematical competence (overall r = .278)](../claims/magnitude-comparison-competence-overall-r-278.md) [+M] — learners who differ on it differ in outcomes
 - [An 8-week small-group number sense intervention produces significantly higher Number Sense Brief scores than business-as-usual at posttest and delayed posttest in low-income kindergartners](../claims/number-sense-intervention-nsb-gains-low-income-kindergarten.md) [+M] — measured as an outcome of the instruction studied
+- [Both symbolic and nonsymbolic magnitude comparison accuracy on the paper-and-pencil test significantly correlate with arithmetic achievement in grades 1-3](../claims/magnitude-comparison-correlates-arithmetic-achievement.md) [+M] — learners who differ on it differ in outcomes
+- [Grade 1 correlations between magnitude comparison and Math Fluency were nonsignificant, but Fisher z tests showed no significant grade differences in correlation strength](../claims/grade1-nonsignificant-correlations-no-grade-difference.md) [-M] — learners who differ on it differ in outcomes
+- [Mapping precision (cv) predicts performance on heavily symbolic mathematics tasks more strongly than ANS acuity (w)](../claims/cv-more-predictive-than-w-for-symbolic-tasks.md) [+M] — learners who differ on it differ in outcomes
+- [Neither w nor cv differentiates low-achieving from typically-achieving students, suggesting the ANS deficit is specific to MLD](../claims/ans-measures-do-not-differentiate-low-from-typical-achievers.md) [~M] — learners who differ on it differ in outcomes
+- [Ninth graders with MLD have significantly poorer ANS acuity (higher w) than low-, typically-, and high-achieving peers, controlling for concurrent domain-general skills](../claims/mld-poorer-ans-acuity-weber-fraction.md) [+M] — learners who differ on it differ in outcomes
+- [Number line estimation deficits: the TA-LA gap closed by fifth grade, while the TA-MLD gap narrowed but remained significant through fifth grade](../claims/number-line-gap-closure-mld-la.md) [~M] — learners who differ on it differ in outcomes
+- [Only symbolic, not nonsymbolic, magnitude comparison accounts for unique variance in arithmetic achievement after controlling for age, working memory, reading and IQ](../claims/symbolic-unique-variance-arithmetic.md) [+M] — learners who differ on it differ in outcomes
+- [Preschool ANS precision predicts RAN Numbers response time at age 6, but this does not hold in the above-chance subgroup](../claims/ans-predicts-ran-numbers-rt.md) [~W] — learners who differ on it differ in outcomes
+- [Preschool ANS precision selectively predicts numerical outcomes, not non-numerical cognitive abilities](../claims/ans-prediction-specific-to-numerical-outcomes.md) [+W] — learners who differ on it differ in outcomes
+- [Students with MLD also show poorer mapping precision between ANS representations and number words (higher cv) than all peer groups](../claims/mld-poorer-ans-number-word-mapping-cv.md) [+M] — learners who differ on it differ in outcomes
+- [The preschool ANS-to-mathematics association holds among children performing above chance on the ANS task](../claims/ans-math-link-above-chance-subgroup.md) [~W] — learners who differ on it differ in outcomes
+- [The w group effect persists when six longitudinal domain-general covariates are controlled, whereas the cv effect does not](../claims/w-persists-cv-diminishes-with-domain-general-covariates.md) [~M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

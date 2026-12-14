@@ -60,3 +60,4 @@ A multiple linear regression analysis was performed to isolate the impact of spe
 - [Number of replays correlated with total points achieved in the health claims game (r=0.77)](replay-count-correlates-with-game-points-r77.md) — related
 - [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related
 - [Gamification features are associated with a significantly stronger impact on L2 development](gamification-significantly-stronger-impact.md) — related
+- [Empirical research on gamified learning is fragmented, with no identifiable pattern linking game element configurations, activities and outcomes](fragmented-gamification-research-no-pattern.md) — related

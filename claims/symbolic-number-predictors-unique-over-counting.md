@@ -57,3 +57,4 @@ Hierarchical regression models in a longitudinal study of 193 children assessed 
 - [Number sense measures are non-significant predictors of math once more robust predictors are included](number-sense-non-predictor-of-math.md) — related
 - [Symbolic magnitude comparison is a robust and consistent longitudinal predictor of children's future mathematical achievement across kindergarten, grade 1 and grade 2](symbolic-comparison-robust-longitudinal-predictor-math.md) — related
 - [Early fluency in combining numerical sets, decomposition, and efficient counting for complex addition each predict consistent grade-to-grade mathematics advantages above domain general abilities](early-quantitative-competencies-predict-math-growth.md) — related
+- [Verbal working memory (Counting Recall) accounted for variance in Calculation over and above symbolic number comparison scores](counting-recall-predicts-calculation-over-symbolic.md) — reports the opposite

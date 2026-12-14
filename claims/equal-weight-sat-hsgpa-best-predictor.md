@@ -56,3 +56,4 @@ Numerical search over linear combinations (1-f)·SAT + f·GPAHS of z-scored pred
 - [Grades in the calculus-based physics course correlate 0.75 with upper-division Physics GPA, with slightly higher grades in 25X](phys-25x-upper-division-correlation-075.md) — related
 - [SAT and GRE scores correlate at roughly 0.75, consistent with both measuring a stable trait](sat-gre-correlation-075.md) — related
 - [Students' CT performance correlates with their overall GPA, suggesting CT as a predictor of academic success](ct-performance-correlates-with-gpa.md) — a narrower finding that bears on this claim
+- [UW GPA and SAT verbal were the most reliable predictors of failure risk in the initial biology course, with URM and EOP students disproportionately at high risk](uw-gpa-sat-verbal-predict-biology-failure.md) — a narrower finding that bears on this claim

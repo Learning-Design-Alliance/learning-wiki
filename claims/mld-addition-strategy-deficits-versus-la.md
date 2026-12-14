@@ -72,3 +72,6 @@ Complex-addition strategy contrasts in the same sample, with MLD-LA differences 
 - [Children with LA show a less severe impairment pattern than children with MLD, differing only on symbolic approximate addition](la-less-severe-pattern-than-mld.md) — related
 - [Children with mathematical learning disabilities use finger counting more often and switch to memory-based strategies later than typically developing peers](mld-children-finger-counting-longer-later-switch.md) — a broader claim this one bears on
 - [Children with MLD have specific difficulty detecting double-count errors in counting, while performing near ceiling on correct and right-left trials](mld-double-count-error-detection-deficit.md) — related
+- [Addition procedural competence deficits in MLD and LA children closed by second grade for simple problems and by second (LA) or third (MLD) grade for complex problems](addition-procedural-competence-catch-up.md) — related
+- [MLD children showed little growth in using decomposition for complex addition, while LA children's use increased in parallel with TA children after first grade](complex-addition-decomposition-mld-little-growth.md) — related
+- [TA children's advantage in correct retrieval of simple addition facts widened across grades, and an LA advantage over MLD emerged from third grade](retrieval-gap-widening-mld-la.md) — related

@@ -53,3 +53,4 @@ Narrative review attribution: the paper reports, citing Bucinca et al., that cog
 - [As cited second-hand in an AI-literacy framework paper: ChatGPT use improved short-term essay scores but triggered metacognitive laziness with no significant knowledge-transfer gains](chatgpt-metacognitive-laziness-fan-2025.md) — related
 - [A systematic review reports that over-reliance on AI dialogue systems fosters complacency and dependency and may weaken students' decision-making](ai-overreliance-impairs-decision-making.md) — related
 - [Participants with very little prior experience with Deaf communities reported greater post-intervention gains](low-prior-experience-greater-gains.md) — related
+- [Cognitive forcing interventions benefited participants high in Need for Cognition more than those low in Need for Cognition, creating intervention-generated inequalities](nfc-moderates-cognitive-forcing-effectiveness.md) — a narrower finding that bears on this claim

@@ -63,3 +63,4 @@ The review's critique of LLM applications in education, citing prior work: "Hall
 - [Informal language receives the heaviest grading penalty among perturbation types, with deductions up to 1.90 points on a 10-point scale](informal-language-heaviest-grading-penalty.md) — related
 - [The review reports multi-agent LLM systems showed promise in generating balanced exam content with improved accuracy and reduced hallucination rates, while other cited studies flag algorithmic bias risks](multi-agent-llm-balanced-exam-content-bias-risks.md) — related
 - [Hallucinations in GenAI occur with non-negligible frequency and increase with the complexity and specificity of queries](genai-hallucination-frequency-increases-with-query-complexity.md) — a broader claim this one bears on
+- [English dominates educational LLM innovations, and commercial model costs may exacerbate equality issues](llm-education-english-dominance-equality.md) — related

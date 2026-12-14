@@ -56,3 +56,4 @@ Cross-sectional analyses of 42 children (S2) and 39 children (S5) in the six-mon
 - [Early ANS acuity (accuracy and RT) uniquely predicts preschoolers' math ability six months later, controlling for initial math ability, age, and expressive vocabulary](early-ans-acuity-predicts-math-growth-preschoolers.md) — related
 - [ANS acuity is a unique concurrent predictor of preschool math ability beyond expressive vocabulary, non-numerical attention RT, and memory span](ans-acuity-unique-concurrent-predictor-beyond-domain-general.md) — related
 - [Vocabulary is not a significant predictor of performance on the numerical tasks when Hearing Age is included](vocabulary-not-predictor-numerical-tasks.md) — related
+- [The w group effect persists when six longitudinal domain-general covariates are controlled, whereas the cv effect does not](w-persists-cv-diminishes-with-domain-general-covariates.md) — related

@@ -59,3 +59,4 @@ Moderator synthesis across 25 papers examining individual differences: "children
 - [Students with lower cognitive abilities and prior knowledge are less capable of self-regulating their learning and require more instructional support, known as the expertise-reversal effect](expertise-reversal-effect-self-regulation-support.md) — related
 - [Rank feedback did not produce the detrimental effects on low-ability students reported in some prior relative-rewarding studies](no-detrimental-effect-low-ability-students.md) — related
 - [Iconic representations of key information particularly help learners with low prior knowledge and younger learners](iconic-representations-low-prior-knowledge.md) — related
+- [Instructional support effective for low prior knowledge learners can be less effective or detrimental for high prior knowledge learners (expertise reversal)](expertise-reversal-prior-knowledge-simulation-support.md) — related

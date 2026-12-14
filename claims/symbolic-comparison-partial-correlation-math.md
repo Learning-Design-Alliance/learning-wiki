@@ -60,3 +60,4 @@ Partial correlation analysis in the 98-child sample; the sole number sense measu
 - [EIRT addition-strategy parameters show convergent validity with broad mathematics achievement (R² = .42) but not reading efficiency (R² = .08)](eirt-parameters-math-not-reading-validity.md) — related
 - [The association between non-symbolic (dot) comparison performance and mathematics achievement is inconclusive across studies](nonsymbolic-dot-comparison-math-association-mixed.md) — related
 - [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](symbolic-comparison-robustly-correlated-math-achievement.md) — related
+- [Both symbolic and nonsymbolic magnitude comparison accuracy on the paper-and-pencil test significantly correlate with arithmetic achievement in grades 1-3](magnitude-comparison-correlates-arithmetic-achievement.md) — related

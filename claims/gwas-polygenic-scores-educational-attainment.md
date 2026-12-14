@@ -72,3 +72,7 @@ The review reports that the three SNPs from the original years-of-education GWAS
 - [One genome-wide significant SNP (rs9529641) is associated with science attainment in adolescence, with no genome-wide significant associations for English or maths](rs9529641-genome-wide-significant-science-attainment.md) — a narrower finding that bears on this claim
 - [A dominance GWAS of educational attainment identifies no genome-wide-significant SNPs, ruling out non-negligible common-SNP dominance effects](dominance-gwas-no-significant-snps.md) — related
 - [A genome-wide polygenic index for educational attainment explains 12–16% of EduYears variance in European-ancestry holdout samples](ea-pgi-explains-12-16-percent-variance.md) — related
+- [The education polygenic score also explains about 2.5% of variance in cognitive function, slightly more than it explains for educational attainment in the same sample](polygenic-score-cognitive-function-2-5-percent.md) — related
+- [Seven suggestive loci for educational attainment did not replicate](seven-suggestive-loci-did-not-replicate.md) — related
+- [The additive genetic variance captured by current SNP microarrays sets an estimated upper bound of 22.4% for a linear polygenic score of educational attainment](snp-heritability-upper-bound-22-percent.md) — related
+- [Three genome-wide significant SNPs for educational attainment (rs9320913, rs11584700, rs4851266) replicate in an independent sample](three-gwas-snps-educational-attainment-replicate.md) — a narrower finding that bears on this claim

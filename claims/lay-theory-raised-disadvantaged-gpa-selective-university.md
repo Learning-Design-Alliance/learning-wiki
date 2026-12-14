@@ -68,3 +68,5 @@ Same experiment: the interventions "raised disadvantaged students’ first-year 
 - [Lay theory interventions reduced the share of disadvantaged students in the bottom quintile of first-year class rank at the selective university](lay-theory-reduced-bottom-quintile-class-rank.md) — related
 - [A prematriculation social belonging intervention raised first-year full-time enrollment among urban charter graduates, while growth mindset alone did not](prematriculation-belonging-raised-charter-graduate-enrollment.md) — related
 - [Lay theory interventions increased disadvantaged students' mentor relationships, extracurricular involvement, and use of academic support services at the selective university roughly 11 months later](lay-theory-year-end-integration-selective-university.md) — related
+- [Difference education interventions raise first-generation students' first-year GPAs via increased campus resource use](difference-education-fg-gpa.md) — related
+- [Mindset interventions show mixed effects in college: GPA gap closure in one study but no enrollment effect in another](mindset-intervention-college-mixed.md) — related

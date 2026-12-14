@@ -80,3 +80,7 @@ The review attributes to Qiao et al.'s systematic review of 31 code-comprehensio
 - [AI takeover of metacognitive monitoring may foster illusion of competence (untested conjecture)](metacognitive-displacement-illusion-of-competence.md) — related
 - [GenAI fluency corrupts metacognitive monitoring by producing cognitive ease that is misread as comprehension, weakening the regulation needed to keep offloading beneficial](metacognitive-trap-genai-fluency.md) — related
 - [Teacher-centred students reported cognitive difficulties including inefficient, transient, superficial and rote learning](tcbio-inefficient-transient-superficial-rote-learning.md) — related
+- [Previously identified metacognitive difficulties persist among novices using GenAI tools and can be compounded by them](genai-compounds-existing-metacognitive-difficulties.md) — a narrower finding that bears on this claim
+- [Struggling students expressed cognitive dissonance, overestimated their performance, and finished with an illusion of competence](genai-illusion-of-competence.md) — possibly the same claim (merge candidate)
+- [GenAI use introduces three new metacognitive difficulties: Interruption, Mislead, and Progression](genai-new-metacognitive-difficulties.md) — related
+- [GenAI use divides novices into accelerators who use tools to build code they already intended and strugglers who drift or over-rely](genai-widening-gap-accelerators-strugglers.md) — possibly the same claim (merge candidate)

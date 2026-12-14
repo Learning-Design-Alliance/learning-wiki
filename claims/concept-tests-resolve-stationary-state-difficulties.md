@@ -59,3 +59,4 @@ Percentage-correct analysis of Test A Q1 (whether a wavefunction is an energy ei
 - [The measurement QuILT improved student performance on questions about time development of the wavefunction after measurement beyond what concept tests alone achieved](quilt-improves-time-development-performance.md) — related
 - [Maps based on relations between observables make explicit the eigenstate and commutation knowledge that textbooks underemphasize and students struggle to acquire](observable-relation-maps-eigenstate-difficulties.md) — related
 - [Topic-level co-construction was highest for commutators/compatibility (33%) and eigenstates (31%) and lowest for Hilbert space dimensionality (8%) and expectation values (15%)](qm-topic-co-construction-commutators-highest.md) — related
+- [Students conflate stationary states with eigenstates of any observable and misjudge the time dependence of non-stationary states](stationary-state-misconceptions-qms.md) — related

@@ -54,3 +54,4 @@ The author's second-hand report of meta-analytic findings (citing Howard et al.,
 - [Autonomy need satisfaction and autonomy need frustration are each negatively correlated with outcomes among K-12 youth (ill-being and well-being respectively)](ans-anf-negative-outcomes-k12-meta.md) — related
 - [Embedded online quizzes are the article's proposed explanation for bPBL's knowledge gain among examination-oriented East Asian students](quizzes-explain-bpbl-knowledge-gain.md) — related
 - [Cultural individualism moderates need-support effects in opposite directions for autonomy and relatedness support](individualism-moderates-autonomy-relatedness-support.md) — related
+- [BPNT's universality claim is 'universality without uniformity': need effects hold across demographics and cultures while pathways to fulfillment vary](bpnt-universality-without-uniformity.md) — a broader claim this one bears on

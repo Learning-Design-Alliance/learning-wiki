@@ -52,3 +52,4 @@ Random-effects meta-analysis of three studies (Ntotal = 2365), two assessing BMI
 - [Sex, body mass index, muscle strength, cardiorespiratory function, inhibition, working memory, and shifting are key factors collaboratively influencing primary school students' academic achievement, with shifting rated most important by most algorithms](ef-fitness-demographics-key-factors-academic-achievement.md) — related
 - [Body mass index was negatively associated with GPA scores in children](bmi-negatively-associated-gpa.md) — related
 - [BMI and aerobic fitness were eliminated from the regression models and showed no effect on mathematics scores](bmi-aerobic-fitness-no-math-effect.md) — related
+- [TOT changes following the lessons were unrelated to fitness, BMI or sex categories](tot-change-unrelated-to-fitness-bmi-sex.md) — related

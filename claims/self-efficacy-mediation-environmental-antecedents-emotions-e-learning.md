@@ -47,3 +47,4 @@ Cross-sectional SEM (robust maximum likelihood, N = 17019) testing CVT mediation
 ## Related Claims
 - [Class and teacher organization and peer support positively predict self-efficacy, while workload negatively predicts e-learning self-efficacy but positively predicts computer self-efficacy](environmental-antecedents-self-efficacy-e-learning.md) — a narrower finding that bears on this claim
 - [E-learning self-efficacy relates to both positive and negative achievement emotions, while computer self-efficacy relates only to positive emotions](e-learning-vs-computer-self-efficacy-emotions.md) — a narrower finding that bears on this claim
+- [Effects of math achievement on subsequent emotions are mediated by perceived competence, as posited in control-value theory](achievement-effects-on-emotions-mediated-by-competence.md) — related

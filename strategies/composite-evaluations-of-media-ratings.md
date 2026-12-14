@@ -45,7 +45,8 @@ This strategy addresses rater unreliability in media evaluation: because there w
 - [Human inter-rater reliability with a single rubric exceeded the ±5-point equivalence margin used for rubric-source comparisons](../claims/human-inter-rater-disagreement-exceeds-margin.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Aggregate multiple measurement approaches into composites when assessing personal qualities](multi-method-composite-measurement-strategy.md)
 
 ## Examples
 -

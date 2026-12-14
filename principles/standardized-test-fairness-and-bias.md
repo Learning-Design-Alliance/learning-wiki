@@ -27,7 +27,7 @@ sources:
 # Standardized Test Fairness and Bias
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 83 claims (32 for, 45 mixed, 6 against) · 57 studies (20 associational, 17 causal, 9 review, 5 design, 4 theoretical, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 5 of 57 report an effect size · 82 claims rest on one study
+> **Evidence** · 84 claims (33 for, 45 mixed, 6 against) · 58 studies (21 associational, 17 causal, 9 review, 5 design, 4 theoretical, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 6 of 58 report an effect size · 83 claims rest on one study
 
 ## Conditional relationship
 
@@ -169,6 +169,7 @@ Claims found while rewriting, used in the default design or the situation table 
 - [Simulated single-examiner analyses of ethnic bias produce massive false positives because examiner marks are confounded with candidate performance](../claims/single-examiner-bias-analysis-false-positives.md) [+W] — attached 2026-11-22 from McManus I C et al. (2013), which proposed "Use two independent examiners per station in high-stakes clinical examinations to support probity and enable bias detection"; tests this page's relationship.
 - [In MRCP(UK) PACES/nPACES, no examiners showed significant sex bias and only one examiner showed evidence consistent with ethnic bias](../claims/no-sex-bias-one-ethnic-bias-examiner.md) [~W] — attached 2026-11-22 from McManus I C et al. (2013), which proposed "Use two independent examiners per station in high-stakes clinical examinations to support probity and enable bias detection"; tests this page's relationship.
 - [Age at testing accounts for the vast majority of month-of-birth differences in children's cognitive skills](../claims/age-at-test-dominates-month-of-birth-cognitive-gap.md) [+W] — attached 2026-12-10 from Crawford Claire et al. (2014), which proposed "Age-adjust national achievement test scores to overcome the penalty associated with being born later in the academic year".
+- [SJT scores show smaller socio-economic status subgroup differences than cognitive ability test scores in UKCAT applicant cohorts](../claims/sjt-smaller-ses-effect-than-cognitive-tests.md) [+W] — attached 2026-12-13 from Lievens F et al. (2016), which proposed "Complement cognitive selection tests with an SJT to reduce socio-economic and gender disadvantage in admissions".
 
 ## Objective and learner-valued goal
 

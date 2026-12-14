@@ -66,3 +66,4 @@ The review cites multiple experiments showing the negative correlation between j
 ## Related Claims
 - [Subjective effort ratings are affected by invalid cues and only weakly valid as cues to judged learning outcomes](effort-ratings-invalid-cues-weak-validity.md) — related
 - [Time pressure weakens monitoring-based self-regulation of study time: gamma correlations between judgments of learning and study time are stronger in the untimed than the timed condition](time-pressure-weakens-self-regulated-study-time-allocation.md) — related
+- [Across all three experiments, gamma correlations show people preferentially chose to restudy items given low JOLs](negative-jol-choice-gammas-all-experiments.md) — related

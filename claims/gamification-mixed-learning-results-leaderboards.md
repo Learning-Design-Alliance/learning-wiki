@@ -68,3 +68,4 @@ The chapter reports, citing Seaborn & Fels (2015) and Toda, Valle, & Isotani (20
 - [Competitive gamification elements produced mixed motivation: badges and trophies demotivated some students and awards did not provide equal opportunities](leaderboard-badges-mixed-motivation-efl-gamification.md) — related
 - [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related
 - [Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing](leaderboard-gains-taper-repeated-use-wear-out.md) — a narrower finding that bears on this claim
+- [Gamification effects differ across demographic groups: reported null effects for female students and leaderboard stereotype threat](gamification-demographic-group-differences.md) — related

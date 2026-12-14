@@ -85,3 +85,4 @@ The Key Findings section reports a temporal pattern in middle school impacts ove
 - [Recent evidence confirms teacher quality is a critical component of student achievement](teacher-quality-critical-to-student-achievement.md)
 - [In the earlier National Evaluation of Charter Middle Schools, admission to about 30 charter middle schools produced no significant average effects on achievement, though some schools improved achievement](charter-middle-schools-no-average-achievement-effect.md) — related
 - [Unlike district schools, KIPP middle schools tend to replace exiting students with higher-achieving students](kipp-replaces-exiting-students-with-higher-achievers.md) — related
+- [KIPP charter school students outscore matched controls on homework time and achievement but not on self-report self-control items, illustrating reference bias across schools](kipp-self-report-reference-bias.md) — related

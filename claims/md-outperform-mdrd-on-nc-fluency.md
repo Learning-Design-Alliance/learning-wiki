@@ -52,3 +52,5 @@ Posttest analysis of covariance on the NC factor score in the randomized trial, 
 - [MD-only students outperform MDRD students in fact retrieval skill overall](md-only-outperform-mdrd-fact-retrieval.md) — related
 - [Both Math Flash (NC) tutoring and Pirate Math (WP) tutoring outperform no tutoring on number-combination fluency, and the two tutoring groups do not differ](nc-and-wp-tutoring-improve-nc-fluency.md) — related
 - [Remediation effects did not differ between students with mathematics difficulty alone (MD) and mathematics difficulty with reading difficulty (MDRD)](fuchs-2008-remediation-not-differential-by-difficulty-status.md) — reports the opposite
+- [In first grade, combined word-level reading plus number combination intervention outperformed control on reading outcomes, while reading intervention alone did not](combined-reading-number-combination-intervention-reading-outcomes.md) — related
+- [Improvement in number combination fluency mediated the reading outcome advantage of combined over reading-only intervention](number-combination-fluency-mediation-reading-outcomes.md) — related

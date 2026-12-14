@@ -74,3 +74,6 @@ Response analysis of QMS Question (23), where a 1D simple harmonic oscillator is
 - [Secondary and lower undergraduate students have difficulty relating quantum physics to physical reality](students-difficulty-relating-quantum-physics-physical-reality.md) — related
 - [Question 5 remained the most difficult after the CQS, with Class A averaging below 50% even after implementation](cqs-larmor-question-5-difficulty-persists.md) — related
 - [Student difficulty with time-independence of expectation values in stationary states was resistant to CQS instruction: correct selection on CQS 4.2 rose only from 54% to 57% between polling rounds](stationary-state-expectation-values-resistant-difficulty.md) — a narrower finding that bears on this claim
+- [Students struggle with expectation values, including the effect of relative phases and time dependence in non-stationary states](expectation-value-misconceptions-qms.md) — a narrower finding that bears on this claim
+- [Advanced undergraduate and graduate students average only 45% on the 31-item Quantum Mechanics Survey after relevant instruction](qms-45-percent-average-226-students.md) — related
+- [Students conflate stationary states with eigenstates of any observable and misjudge the time dependence of non-stationary states](stationary-state-misconceptions-qms.md) — related

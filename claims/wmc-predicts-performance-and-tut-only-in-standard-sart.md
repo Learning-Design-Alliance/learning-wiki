@@ -69,3 +69,5 @@ The same correlational analyses in the Vigilance SART (N = 142) found WMC "did n
 - [WMC and TUT rate both predict the τ tail parameter of RT distributions, and TUT rate substantially mediates the WMC–τ relation](wmc-and-tut-predict-tau-tail-parameter.md) — related
 - [WMC and TUT rate each account for shared and unique variance in Standard SART accuracy and RT variability](wmc-and-tut-shared-unique-variance-sart.md) — related
 - [In-the-moment target accuracy is lower preceding off-task than on-task thought reports, and more so in the Standard SART](tuts-predict-in-the-moment-sart-errors.md) — related
+- [In a prior SART study, mind-wandering rate accounted for about half of WMC's shared variance with task performance](tut-partially-mediates-wmc-sart-performance.md) — related
+- [Within-task mind-wandering rates correlate negatively with task performance, and participants are less accurate immediately after reporting TUTs](tut-rates-correlate-with-task-performance.md) — related

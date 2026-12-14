@@ -58,3 +58,4 @@ Meta-analysis of 53 intervention studies (351 effect sizes, total student N = 6,
 - [Read-aloud interventions did not produce a statistically significant effect on word recognition outcomes](read-alouds-no-word-recognition-effect.md) — related
 - [Upper elementary intervention effects are moderated by intervention type, group size, standardization, and duration](upper-elementary-intervention-moderators.md) — related
 - [Writing and spelling instruction improve reading outcomes, including for students with reading difficulties](writing-spelling-instruction-reading-outcomes.md) — a narrower finding that bears on this claim
+- [For primary-grade students, reading intervention in groups of three produces outcomes comparable to one-on-one intervention](group-of-three-comparable-to-one-on-one-reading-intervention.md) — a narrower finding that bears on this claim

@@ -50,3 +50,4 @@ System evaluation in which participants were randomly assigned to the ELICIT ver
 - [Systematic prompting of an LLM can generate cognitively activating formative feedback aligned with research-based scaffold types (demonstrated, not yet empirically validated)](leap-prompt-design-generates-cognitively-activating-feedback.md) — related
 - [The BEETLE II curriculum produces large pre- to post-test learning gains relative to a no-training control group (effect size 1.72)](beetle-ii-large-learning-gains-vs-control.md) — related
 - [Students given scaffolding questions performed better than students given hints that told the same information on a set of 4 items, though the results were not always statistically significant](scaffolds-outperform-tell-hints-assistment.md) — related
+- [Feedback in higher education became synonymous with one-way telling, used without any mechanism to ensure information was utilised](feedback-as-telling-without-loop-completion.md) — related

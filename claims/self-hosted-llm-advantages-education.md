@@ -55,3 +55,4 @@ This is the authors' design argument (type e), not a tested result: the article 
 - [A LoRA-adapted open-weight Gemma-3-27B model fine-tuned on 120 essays outperforms a fine-tuned GPT-3.5 baseline on TOEFL essay scoring across all reported metrics](gemma-27b-lora-beats-gpt35-essay-scoring.md) — related
 - [CITADEL was designed with flexibility, portability, usability, security, reusability and expansion in mind and is not platform dependent](citadel-platform-independent-design-goals.md) — related
 - [Cloud-hosted GPT-5 reproduced expert misconception mappings with higher recall and F1 than local Llama-3.1-8B](cloud-gpt5-higher-expert-alignment-than-local-llama.md) — related
+- [Privacy issues of LLM-based educational innovations were rarely addressed, with no study explaining consenting strategies for student data](llm-education-innovations-privacy-rarely-addressed.md) — related

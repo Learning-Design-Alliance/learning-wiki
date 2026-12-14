@@ -79,3 +79,4 @@ Interview study on misuse of data and consequences; thematic analysis identified
 - [Patients are more concerned about AI tool accuracy and data privacy than about tool explainability](patients-prioritize-accuracy-privacy-over-explainability.md) — related
 - [Patient privacy is at risk in the WeChat–PBL model and requires explicit protective measures](wechat-pbl-patient-privacy-risk.md) — related
 - [95.7% of patients consent to recording once they understand surgical coaching](patients-consent-recording-coaching-95-7-percent.md) — related
+- [Privacy issues of LLM-based educational innovations were rarely addressed, with no study explaining consenting strategies for student data](llm-education-innovations-privacy-rarely-addressed.md) — related

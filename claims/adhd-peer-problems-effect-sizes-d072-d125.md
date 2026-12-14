@@ -54,3 +54,4 @@ The review cites a meta-analysis comparing peer problems of children with ADHD t
 - [Children with ADHD show marked peer rejection and friendship impairment: approximately four times more likely to be rejected, 52–82% scoring over 1 SD above the classroom mean in rejection, and nearly twice as likely to have no classroom friends](adhd-peer-rejection-and-friendship-deficits.md) — related
 - [Findings are mixed on whether friendship buffers the negative effects of peer rejection for children with ADHD](friendship-buffering-peer-rejection-mixed-evidence.md) — related
 - [Parental recognition or referral request and comorbid behaviour problems predicted GP recognition and referral of child hyperactivity in a London community sample](parent-request-predicts-gp-adhd-recognition.md) — related
+- [MOSAIC classroom management reduces peer rejection of children with ADHD more than traditional BCM, with stronger effects for boys](mosaic-reduces-peer-rejection-adhd.md) — related

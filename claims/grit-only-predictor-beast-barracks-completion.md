@@ -50,3 +50,4 @@ Binary logistic regression on Beast Barracks completion across 9 cohorts, with p
 - [No reliable interactions among grit, cognitive ability, and physical ability in predicting success](no-interactions-grit-cognitive-physical-ability.md) — related
 - [Grit and physical ability better predict 4-y graduation than cognitive ability](grit-physical-ability-better-predict-graduation.md) — related
 - [Grit contributes only modestly to military, academic, and physical performance grades](grit-modest-predictor-of-gpas.md) — related
+- [Grit predicts completion of challenging long-term goals such as on-time graduation, military retention, and teacher retention and effectiveness](grit-predicts-goal-completion.md) — related

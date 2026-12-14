@@ -52,3 +52,4 @@ A 2 x 2 repeated measures ANOVA with 103 kindergarteners (Mage = 5.98) compared 
 - [Nonsymbolic exact addition is predicted by the VSSP plus the CE and symbolic number line estimation, suggesting an alternate transcoding to the symbolic code](alternate-transcoding-nonsymbolic-exact-addition.md) — related
 - [Symbolic exact addition is predicted by symbolic number line representation and the phonological loop, reflecting phonological storage of numerical information](phonological-storage-symbolic-exact-addition.md) — related
 - [Children succeed at non-symbolic approximate addition above chance with a ratio effect, without relying on non-numerical strategies](kindergartners-succeed-nonsymbolic-addition-ratio-effect.md) — related
+- [A format-by-grade interaction: Grade 1 children were more accurate on nonsymbolic than symbolic items, while grades 2 and 3 showed no format difference](format-grade-interaction-nonsymbolic-advantage-grade1.md) — related

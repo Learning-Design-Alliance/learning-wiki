@@ -47,3 +47,4 @@ A 3-round modified online Delphi study among a purposively sampled multidiscipli
 ## Related Claims
 - [All 4 consensus EPAs were rated applicable in clinical practice, but only 11 of 18 behavioral indicators reached the applicability threshold.](applicability-ratings-epas-vs-indicators.md) — possibly the same claim (merge candidate)
 - [No consensus was reached on a behavioral indicator about the resident introducing own preferences, because experts feared undue influence on the patient.](no-consensus-resident-own-preferences-indicator.md) — related
+- [An international Delphi panel of 18 experts, recruited from 27 contacts across medicine, veterinary medicine, epidemiology, nursing and public health, reached consensus on the tool components](axis-delphi-panel-18-experts.md) — related

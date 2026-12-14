@@ -53,3 +53,4 @@ Meta-analytic incremental variance analysis. The review reports that competence-
 - [Satisfaction of basic psychological needs is positively associated with autonomous motivation, with competence the strongest predictor](basic-needs-satisfaction-autonomous-motivation.md) — related
 - [Competence need satisfaction is the strongest psychological-need predictor of students' self-determined motivation types](competence-strongest-need-predictor-student-motivation.md) — related
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — a broader claim this one bears on
+- [Pursuit of extrinsic goals relates to diminished need satisfaction and increased need frustration, explaining their detrimental well-being effects](extrinsic-goal-pursuit-increases-need-frustration.md) — related

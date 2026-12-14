@@ -69,3 +69,4 @@ Hierarchical regression predicting Standard SART RT variability; the article pri
 - [WMC and TUT rate both predict the τ tail parameter of RT distributions, and TUT rate substantially mediates the WMC–τ relation](wmc-and-tut-predict-tau-tail-parameter.md) — related
 - [WMC predicts SART performance and TUT rate in the Standard SART but not in the Vigilance SART](wmc-predicts-performance-and-tut-only-in-standard-sart.md) — related
 - [In-the-moment target accuracy is lower preceding off-task than on-task thought reports, and more so in the Standard SART](tuts-predict-in-the-moment-sart-errors.md) — related
+- [In a prior SART study, mind-wandering rate accounted for about half of WMC's shared variance with task performance](tut-partially-mediates-wmc-sart-performance.md) — related

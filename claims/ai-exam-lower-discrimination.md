@@ -88,3 +88,4 @@ Comparison of discrimination indices between AI-generated validated questions an
 - [Educometric item analysis identified and eliminated one inadequate question, and the revised test showed satisfactory difficulty and discrimination indices](educometric-item-analysis-revised-bls-test.md) — related
 - [Second-year student-authored questions were significantly easier and less discriminatory than first-year questions](year2-questions-easier-less-discriminatory.md) — related
 - [Immunology examination true/false items were easier, more discriminating, and more reliable than Microbiology examination items](immunology-tf-items-easier-more-discriminating.md) — related
+- [AI-generated and human-generated MCQs showed no significant difference in discrimination index, though fewer AI items reached optimal discrimination](ai-mcq-discrimination-index-comparable.md) — reports the opposite

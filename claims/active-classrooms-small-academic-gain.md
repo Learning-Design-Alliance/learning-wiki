@@ -65,3 +65,4 @@ Meta-analysis pooling 20 randomized trials (cluster-adjusted n = 842) using rand
 - [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — related
 - [Cognitive training shows no significant effects on standardized measures of reading or arithmetic in children with ADHD](cognitive-training-no-academic-gains.md) — related
 - [Physical activity interventions increase time in on-task classroom behavior (pooled ES 0.77)](pa-interventions-increase-on-task-behavior.md) — related
+- [Adding physical activity to competitive academic lessons yields a further benefit for time on task beyond the sedentary competitive game](physical-activity-benefit-beyond-enjoyable-break.md) — related

@@ -69,3 +69,5 @@ Post hoc comparisons within the same experiment: "growth mindset only = 36%; soc
 - [Prematriculation lay theory interventions raised disadvantaged students' first-year GPA at a selective private university, where the control-condition achievement gap was large (d = 0.80)](lay-theory-raised-disadvantaged-gpa-selective-university.md) — related
 - [Prematriculation lay theory interventions cut the first-year full-time enrollment gap at a public flagship university by 40%](lay-theory-cut-public-university-enrollment-gap-40-percent.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
+- [Mindset interventions show mixed effects in college: GPA gap closure in one study but no enrollment effect in another](mindset-intervention-college-mixed.md) — related
+- [Social belonging interventions improve enrollment, persistence, and GPA for disadvantaged students across college contexts](social-belonging-intervention-college-outcomes.md) — related

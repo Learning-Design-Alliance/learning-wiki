@@ -75,3 +75,4 @@ Three additional two-level HLM models controlled for fall WJ scores to test gain
 - [Baseline reading and untaught Grade 2 vocabulary scores correlated moderately with near-, mid-, and far-transfer comprehension outcomes](baseline-reading-and-untaught-vocabulary-correlations-transfer.md) — related
 - [Posttest performance on both WKe-Books was higher for fourth and fifth graders than third graders and was associated with baseline decoding and comprehension skills](wkebook-grade-and-baseline-predictors.md) — related
 - [All three schedule groups improved significantly in word identification and oral reading fluency over the course of first grade](all-groups-improved-word-reading-orf.md) — related
+- [Design copy predicts kindergarten entry achievement in letter-word identification, passage comprehension, and sound awareness](design-copy-predicts-entry-literacy.md) — related

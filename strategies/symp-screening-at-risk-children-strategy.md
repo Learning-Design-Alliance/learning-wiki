@@ -51,6 +51,7 @@ The article recommends administering the SYMP Test as an early screening tool: b
 - [Early identification battery for children at risk for long-term mathematics difficulties](early-math-risk-identification-battery.md)
 - [Use kindergarten-age screening information to identify children at potential risk of math difficulties and provide access to early support](kindergarten-screening-early-md-support.md)
 - [Administer concept tests at the beginning of the semester to identify students weak in mathematics and provide early intervention](concept-test-early-intervention-ipls.md)
+- [Use the two-minute paper-and-pencil magnitude comparison test as a classroom screening tool for students at risk of mathematics difficulties](magnitude-comparison-screening-at-risk-students.md)
 
 ## Examples
 -

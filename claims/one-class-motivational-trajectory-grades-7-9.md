@@ -57,3 +57,4 @@ Growth mixture modeling of 612 students across four time points (Grades 7–9) c
 - [Three distinct racial-mathematical identity profiles emerge among Black adolescents and are robust across two time points one year apart](three-racial-mathematical-identity-profiles-lpa.md) — related
 - [The competency profiles differ by overall level, with all seven CIRN dimensions increasing synchronously, rather than by divergent strength-and-weakness combinations](synchronous-dimension-increases-across-profiles.md) — related
 - [University students report heterogeneous retrospectively perceived GenAI skill-development trajectories, with rapid-early-improvement-then-plateau the most frequent pattern](heterogeneous-perceived-genai-skill-trajectories.md) — related
+- [Adolescents' mathematics interest declines curvilinearly from grades 5 to 9, decreasing steeply through grade 7 and then plateauing](math-interest-quadratic-decline-grades-5-9.md) — related

@@ -53,3 +53,8 @@ Longitudinal regression (model 1, Table 4) predicting TEMA-3 at Time 2 from Time
 - [Children's knower level of verbal number words is cross-sectionally associated with ANS acuity even after controlling for age and sex](knower-level-correlated-ans-acuity-cross-sectional.md) — related
 - [Preschoolers' ANS task performance follows Weber's Law: accuracy decreases as numerical ratio approaches equality, and improves with age over six months](ans-performance-webers-law-ratio-dependence.md) — related
 - [Early numeracy mastery at 54 months predicts high school math course-taking](early-numeracy-mastery-predicts-hs-math-course-taking.md) — related
+- [The correlation between preschoolers' ANS acuity and math ability remains significant when controlling for age and vocabulary size](ans-math-link-robust-age-vocabulary-controls.md) — related
+- [Preschool ANS precision selectively predicts numerical outcomes, not non-numerical cognitive abilities](ans-prediction-specific-to-numerical-outcomes.md) — related
+- [Preschoolers' ANS acuity, measured by accuracy, Weber fraction, and response time on a non-symbolic dot comparison task, correlates with math ability before formal math instruction](preschool-ans-acuity-correlates-math-ability.md) — related
+- [ANS precision measured at preschool, before formal math instruction, predicts school mathematics performance at age 6](preschool-ans-precision-predicts-age-6-math.md) — related
+- [A Weber fraction index of preschool ANS precision shows a non-significant trend toward predicting later TEMA-3 performance](weber-fraction-tema-nonsignificant-trend.md) — related

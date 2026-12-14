@@ -72,3 +72,4 @@ Same IPT-weighted PSID analysis, nonblack children. Predicted graduation falls f
 - [The racial disparity in long-term exposure to the most disadvantaged neighborhoods is more pronounced than the disparity at any single age](racial-disparity-cumulative-neighborhood-exposure.md) — related
 - [Neighborhood effects on graduation appear to operate in part through neighborhood effects on parents (time-varying family characteristics)](neighborhood-effects-mediated-through-parents.md) — related
 - [Greater early-life daycare exposure predicts reduced stereotype-driven adjustment and faster communicative convergence at age 17, beyond familial environment and later social experiences](daycare-exposure-predicts-faster-communicative-convergence.md)
+- [Higher teacher VA reduces teenage childbearing and raises adult neighborhood quality and 401(k) participation](teacher-va-improves-other-adult-outcomes.md) — related

@@ -128,3 +128,4 @@ Critical-reflection items of the post-course questionnaire (n=29 respondents). S
 - [Teachers valued AI-mediated feedback particularly during the joint-construction phase of the Teaching and Learning Cycle](ai-mediated-feedback-valued-joint-construction-tlc.md) — related
 - [ChatGPT and DeepSeek show complementary pedagogical strengths in higher education: ChatGPT in creative ideation and motivation, DeepSeek in analytical accuracy](chatgpt-deepseek-complementary-strengths.md) — related
 - [Student perceptions showed no significant group differences in comfort with the assigned resource or perceived retention, while ChatGPT users reported high satisfaction but mixed confidence in AI reliability](student-perceptions-survey-mixed-confidence.md) — related
+- [The article asserts ChatGPT can act as an intelligent tutor within problem-based learning while patient-based learning remains the cornerstone](chatgpt-intelligent-tutor-pbl-assertion.md) — related

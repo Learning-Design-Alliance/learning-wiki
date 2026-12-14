@@ -57,3 +57,4 @@ Preliminary evaluation in a junior-senior level quantum mechanics course: the co
 - [Undergraduates taught with research-based learning tools scored significantly higher on the QMFPS than those who were not](research-based-learning-tools-higher-qmfps-scores.md) — possibly the same claim (merge candidate)
 - [Students in a lecture-free IPP/PBL quantum mechanics course averaged 34.2% on the QMS, above a traditional lecture-based section's 24.3%](pbl-quantum-mechanics-qms-scores.md) — related
 - [Preliminary analyses suggest students are more likely to master a concept if they teach it than if they cover textbook homework for the same time](teaching-topic-aids-conceptual-mastery.md) — related
+- [Classes using concept tests and Quantum Interactive Learning Tutorials scored about 70% on the QMS, far above classes that did not use them](qilt-concept-tests-higher-qms-scores.md) — related

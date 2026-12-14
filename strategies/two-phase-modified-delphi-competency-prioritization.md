@@ -58,6 +58,7 @@ The study demonstrates a replicable strategy for competency development: an inte
 - [Use nominal group technique in expert workshops to reach consensus on training principles](nominal-group-technique-expert-consensus.md)
 - [Use expert-defined topics and topic modeling to prioritize and organize FOAM resources for residency curricula](nlp-prioritize-organize-foam-resources.md)
 - [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
+- [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
 
 ## Examples
 -

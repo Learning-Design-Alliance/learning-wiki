@@ -48,3 +48,4 @@ The article reports, citing a systematic literature review of LLMs in education,
 ## Related Claims
 - [The most frequent limitation of AI in instructional design is content reliability and transparency (16 of 28 studies, 57.14%)](ai-id-limitation-content-reliability-transparency.md) — related
 - [The most reported risks of AI tools in science and chemistry education are ethical issues, including gender and racial bias, hallucinations, copyright infringement, and plagiarism](ethical-issues-most-reported-ai-risk.md) — related
+- [Existing LLM-based educational innovations reach at most Tier 1 transparency, with none transparent to educators and parents](llm-education-innovations-low-transparency.md) — related

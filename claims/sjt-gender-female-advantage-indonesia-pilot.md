@@ -68,3 +68,4 @@ Table 3 reports the 2017 gender comparison of SJT mean scores: the male and fema
 - [Females outperformed males on the HAM-SJT with an effect size of d = .37, and gender was controlled in the regression models](gender-difference-ham-sjt-d37.md) — related
 - [SJT scores showed no significant differences across ethnic subgroups in two Indonesian applicant cohorts](sjt-no-ethnic-score-differences-indonesia-pilot.md) — related
 - [Male students achieved slightly higher first-three-term outcome than female students (d = 0.19)](male-outcome-advantage-d019.md) — related
+- [Males outperform females on cognitive ability tests whereas females outperform males on the SJT](sjt-gender-reversal-females-outperform.md) — related

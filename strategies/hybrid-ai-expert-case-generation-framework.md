@@ -53,6 +53,7 @@ The article proposes using LLMs such as ChatGPT to rapidly produce first-draft c
 - [Teachers iteratively refine LLM-simulated student ideas with classroom context before instructional use](iterative-teacher-llm-refinement-strategy.md)
 - [Use AI-generated disease images as a standardized supplement to limited real clinical teaching materials](ai-generated-images-as-standardized-teaching-supplement.md)
 - [Hybrid AI question-development workflow: AI generation with standardized prompts, then expert review, psychometric validation, and continuous monitoring](hybrid-ai-question-generation-expert-validation-workflow.md)
+- [Prompt-engineering measures for raising the cognitive level and accuracy of AI-generated MCQs](prompt-engineering-higher-order-ai-mcqs.md)
 
 ## Examples
 -

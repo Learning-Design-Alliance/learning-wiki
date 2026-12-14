@@ -35,7 +35,7 @@ sources:
 # Multiple Methods of Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 65 claims (43 for, 20 mixed, 2 against) · 70 studies (18 causal, 14 associational, 11 review, 8 design, 8 theoretical, 6 qualitative, 5 quant-synthesis), `q1`–`q4` · 5 of 70 report an effect size · 59 claims rest on one study
+> **Evidence** · 66 claims (44 for, 20 mixed, 2 against) · 71 studies (18 causal, 15 associational, 11 review, 8 design, 8 theoretical, 6 qualitative, 5 quant-synthesis), `q1`–`q4` · 5 of 71 report an effect size · 60 claims rest on one study
 
 ## Conditional relationship
 
@@ -175,6 +175,7 @@ Relevant claims read against the model that do not change it, and off-topic clai
 - [Students can give favorable Likert-scale responses for unfavorable reasons, which written comments on the MPEX reveal](../claims/favorable-likert-responses-unfavorable-reasons.md) [+W] — attached 2026-11-22 from Michael C. Wittmann (1998), which proposed "Do not rely solely on standardized tests when exploring student responses and attitudes toward learning".
 - [Aggregate return can be inconclusive between curriculum variants while capability profiles separate completely: base15 and longStack returns do not differ detectably, yet base15 exceeds longStack on deep-skill success rates](../claims/aggregate-return-hides-capability-differences.md) [+W] — attached 2026-11-28 from Zhu et al. (2026), which proposed "Monitor the original task and report raw held-out skill rates alongside aggregate return when evaluating curricula".
 - [Combining WBA tools in a portfolio reaches a reliability coefficient of 0.80 with seven mini-CEX, eight DOPS, and one MSF round (six DOPS and five mini-CEX for the year-1 portfolio)](../claims/portfolio-composite-reliability-g08.md) [+W] — attached 2026-12-10 from Moonen-van Loon et al. (2013), which proposed "Judge residents on the portfolio composite of multiple WBA tools rather than on single tools alone"; tests this page's relationship.
+- [The cognitive ability test battery (CATB) added small but significant incremental validity over the CPST and SJT](../claims/catb-small-incremental-validity.md) [+W] — attached 2026-12-14 from Koczwara et al. (2012), which proposed "For high-stakes postgraduate selection, retain job-specific knowledge and situational judgement tests over generic cognitive ability tests"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

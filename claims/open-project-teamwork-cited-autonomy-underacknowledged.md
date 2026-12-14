@@ -67,3 +67,4 @@ Same survey, personal-impact question; the authors note students appreciated the
 - [Open-project students more often cited experimental capacities as the lab's contribution to their scientific formation, while focused-lab students more often cited academic knowledge](open-project-students-emphasize-experimental-process.md) — related
 - [Open-project students more often mentioned interactions with teachers despite equal teacher time in both lab formats](open-project-students-mention-teacher-interactions-more.md) — related
 - [Peer tutoring benefits extend to the tutors themselves, including confidence, autonomy, leadership, teamwork, and empowerment](peer-tutor-role-benefits-to-tutors.md) — related
+- [Student-perceived autonomy in topic choice and process organization contributes to effective collaboration in undergraduate group work](autonomy-fosters-effective-collaboration.md) — related

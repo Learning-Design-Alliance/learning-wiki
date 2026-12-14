@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 289 claims (182 show a difference, 63 mixed, 44 no difference) · 218 studies (90 causal, 45 associational, 38 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 49 of 218 report an effect size · 277 claims rest on one study
+> **Evidence** · 294 claims (187 show a difference, 63 mixed, 44 no difference) · 219 studies (90 causal, 46 associational, 38 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 49 of 219 report an effect size · 282 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -336,6 +336,11 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Dialogic book-sharing training produces substantially greater gains in infant sustained attention than no intervention, with a large effect](../claims/bs-training-sustained-attention-gain.md) [+M] — measured as an outcome of the instruction studied
 - [CalmSpace children were rated as showing greater attention and concentration skills than waitlist controls on the hyperactivity/inattention subscale at Post1](../claims/calm-space-hyperactivity-attention-improvement.md) [+S] — measured as an outcome of the instruction studied
 - [Caregiver-mediated intervention improves responsiveness to joint attention but not initiations of joint attention or symbolic play diversity](../claims/it-greater-rja-not-initiations.md) [~M] — measured as an outcome of the instruction studied
+- [An executive-attention factor (variance common to WMC and attention-control tasks) predicts comprehension both directly and indirectly through mind wandering](../claims/executive-attention-factor-predicts-comprehension-via-tut.md) [+M] — learners who differ on it differ in outcomes
+- [In a prior SART study, mind-wandering rate accounted for about half of WMC's shared variance with task performance](../claims/tut-partially-mediates-wmc-sart-performance.md) [+M] — learners who differ on it differ in outcomes
+- [Mind wandering partially mediates the relationship between WMC and reading comprehension](../claims/mind-wandering-partially-mediates-wmc-comprehension.md) [+M] — learners who differ on it differ in outcomes
+- [The variance shared between WMC and attention-control tasks, rather than WMC's memory-related variance, drives the WMC–comprehension correlation](../claims/wmc-attention-shared-variance-drives-comprehension-link.md) [+M] — learners who differ on it differ in outcomes
+- [Within-task mind-wandering rates correlate negatively with task performance, and participants are less accurate immediately after reporting TUTs](../claims/tut-rates-correlate-with-task-performance.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

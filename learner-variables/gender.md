@@ -13,7 +13,7 @@ generated:
 # Gender
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 770 claims (407 show a difference, 205 mixed, 158 no difference) · 550 studies (302 associational, 156 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 77 of 550 report an effect size · 759 claims rest on one study
+> **Evidence** · 773 claims (407 show a difference, 206 mixed, 160 no difference) · 552 studies (304 associational, 156 causal, 32 review, 23 quant-synthesis, 17 design, 12 theoretical, 8 qualitative), `q1`–`q4` · 78 of 552 report an effect size · 762 claims rest on one study
 
 ## How to read this page
 
@@ -902,6 +902,9 @@ Gender is recorded in most education studies, usually as a binary category taken
 - [Girls were less active than boys in nearly all countries, with 27 countries at 90% or more insufficient activity for girls versus two for boys](../claims/girls-less-active-nearly-all-countries.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Large gender differences in career preferences: males prefer working with objects, females with people, and communal goals pull women away from math-intensive STEM](../claims/large-gender-differences-in-people-versus-things-career-preferences.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [Relative cognitive strengths predict STEM career choice better than absolute ability, with women more likely to hold balanced math-verbal profiles](../claims/relative-cognitive-strengths-predict-stem-career-choice.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [At the manifest level, low-risk 3-year-olds outperform at-risk peers on five of seven task indicators, with no sex differences and no sex-by-risk interaction](../claims/manifest-ef-task-differences-risk-and-sex.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [Males outperform females on cognitive ability tests whereas females outperform males on the SJT](../claims/sjt-gender-reversal-females-outperform.md) [~W] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [No sex differences in latent executive function at age 3, with full measurement invariance across boys and girls](../claims/no-sex-differences-latent-ef-age-3.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## The evidence by question
 - *Do girls and boys differ in mathematics and reading achievement, by how much, and where in the distribution?* [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](../claims/pisa-sex-differences-math-small-reading-three-times-larger.md) [+M]

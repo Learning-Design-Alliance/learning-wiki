@@ -53,3 +53,4 @@ Authors' interpretation of the Table 1 proportions in both experiments, where fa
 - [False alarms are more often assigned know than remember responses, and remember false alarms are greater for item than associative recognition](know-false-alarms-exceed-remember.md) — related
 - [Know responses are more frequent for item recognition than associative recognition and increase with retention interval](know-responses-item-recognition-increase-delay.md) — related
 - [Measuring item and source memory with the same recognition test can underestimate item forgetting](same-test-index-underestimates-item-forgetting.md) — related
+- [Corrected associative recognition was greater for easy than for difficult items, driven primarily by fewer false alarms](exp2-associative-recognition-easy-advantage.md) — related

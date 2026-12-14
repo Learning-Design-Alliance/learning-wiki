@@ -6,11 +6,11 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **23,237 distinct studies** behind 101,896 claims. What they add up to (the sections below have the detail):
+The wiki holds **23,292 distinct studies** behind 102,197 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 33% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 58% are quasi-experiments, observational studies or narrative reviews, and 9% are case studies, opinion or theory.
-- **Few print an effect size.** 5,991 of 23,237 studies (26%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
-- **Strong work is not only trials.** 2,579 studies are rated `r3`, done well for their kind; 1,696 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
+- **Few print an effect size.** 6,010 of 23,292 studies (26%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Strong work is not only trials.** 2,589 studies are rated `r3`, done well for their kind; 1,703 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 99% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 77% of studies, and 50% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
 - **Principles and patterns.** Of 229 pages written in the conditional format, 111 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 3% strong, 29% moderate and 68% weak, and 55% supporting, 40% conditional and 5% against.
@@ -21,33 +21,33 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 101,896 |
-| Evidence entries | 123,095 |
-| Distinct studies | 23,237 |
-| Claims resting on one study | 100,411 (99%) |
+| Claims | 102,197 |
+| Evidence entries | 123,475 |
+| Distinct studies | 23,292 |
+| Claims resting on one study | 100,704 (99%) |
 | Claims with no coded evidence | 3 |
-| Studies reporting an effect size | 5,991 of 23,237 (26%) |
+| Studies reporting an effect size | 6,010 of 23,292 (26%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 226 | 4,640 | 3,152 | 492 | 8,510 |
-| quant-synthesis | 336 | 606 | 105 | 155 | 1,202 |
-| review | 480 | 1,376 | 198 | 166 | 2,220 |
-| associational | 321 | 2,851 | 1,555 | 329 | 5,056 |
-| qualitative | 600 | 726 | 122 | 126 | 1,574 |
-| design | 269 | 2,456 | 592 | 87 | 3,404 |
-| theoretical | 347 | 717 | 109 | 97 | 1,270 |
+| causal | 226 | 4,650 | 3,157 | 494 | 8,527 |
+| quant-synthesis | 336 | 606 | 106 | 155 | 1,203 |
+| review | 481 | 1,384 | 198 | 167 | 2,230 |
+| associational | 324 | 2,865 | 1,556 | 329 | 5,074 |
+| qualitative | 602 | 726 | 122 | 126 | 1,576 |
+| design | 270 | 2,457 | 592 | 87 | 3,406 |
+| theoretical | 350 | 718 | 110 | 97 | 1,275 |
 | not yet coded | | | | | 1 |
 
 **Studies by design tier `q`** (the causal-design ladder; where one study is coded differently on two claims, the tier most of its entries give):
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,184 (9%) | 13,486 (58%) | 7,278 (31%) | 289 (1%) |
+| 2,187 (9%) | 13,509 (58%) | 7,307 (31%) | 289 (1%) |
 
-**Studies per claim:** 0: 3, 1: 100,411, 2: 1,295, 3: 159, 4 or more: 28.
+**Studies per claim:** 0: 3, 1: 100,704, 2: 1,302, 3: 159, 4 or more: 29.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -63,6 +63,7 @@ The studies the most claims rest on. A study that many claims *rest on alone* is
 | [ClassWide Peer Tutoring: WWC Intervention Report. (2007). What Works Clearinghouse, U.S. Department of …](claims/cwpt-ctbs-effect-significance-discrepancy.md) | q3 | 25 | 25 |
 | [John Q. Easton, Stephen Ponisciak, Stuart Luppescu. (2008). From High School to the Future: The Pathway to …](claims/academic-culture-raises-act-scores.md) | q2 | 20 | 20 |
 | [Financial Incentives for Teen Parents to Stay in School. (2006). What Works Clearinghouse Intervention …](claims/cal-learn-evidence-standards-reservations-attrition.md) | q3 | 18 | 17 |
+| [Singh, C. and Zhu, G. (2010). Surveying Students' Understanding of Quantum Mechanics. Department of Physics …](claims/advanced-students-time-dependence-expectation-values-difficulties.md) | q2 | 18 | 18 |
 | [Bobos Pavlos, Pouliopoulou Dimitra V., Harriss Alexandra, Sadi Jackie, Rushton Alison, MacDermid Joy C. …](claims/canada-only-country-clinical-competency-exam-pt-licensure.md) | q3 | 18 | 18 |
 | [Frith Chris D. (2012). The role of metacognition in human social interactions. Philosophical Transactions of …](claims/agency-responsibility-altruistic-punishment.md) | q2 | 17 | 17 |
 | [Kohs, S. C. (1917). An annotated bibliography of recent literature on the Binet-Simon scale (1913-1917). Part …](claims/binet-alone-insufficient-rough-diagnosis.md) | q2 | 16 | 16 |
@@ -76,7 +77,6 @@ The studies the most claims rest on. A study that many claims *rest on alone* is
 | [Arthur I. Gates. (1923). The correlations of achievement in school subjects with intelligence tests and other …](claims/arithmetic-correlation-peaks-somewhat-verbal.md) | q2 | 14 | 14 |
 | [WWC Intervention Report: ALAS. (2006). What Works Clearinghouse, U.S. Department of Education. …](claims/alas-progressing-completing-null-follow-up.md) | q3 | 14 | 14 |
 | [Kok Maryse C, Dieleman Marjolein, Taegtmeyer Miriam, Broerse Jacqueline EW, Kane Sumit S, Ormel Hermen, Tijm …](claims/chw-characteristics-performance-associations.md) | q2 | 14 | 14 |
-| [Guangtian Zhu and Chandralekha Singh. (2016). Improving Students' Understanding of Quantum Measurement. …](claims/classical-descriptions-of-post-measurement-evolution.md) | q2 | 14 | 13 |
 
 ## Citation load against evidence base
 
@@ -87,7 +87,7 @@ The claims the rest of the wiki cites most, beside what they rest on. A claim ci
 | [Chunking reduces working memory load by grouping information into fewer, more meaningful …](claims/chunking-reduces-working-memory-load.md) | 571 pages | 3 | q2–q3 | 0 of 3 |
 | [Prompting learners to self-explain improves understanding and problem solving on …](claims/self-explanation-improves-conceptual-understanding.md) | 476 pages | 4 | q2–q4 | 1 of 4 |
 | [Feedback Most Effective At Task And Process Levels](claims/feedback-most-effective-at-task-and-process-levels.md) | 394 pages | 2 | q4 | 2 of 2 |
-| [Self-determination theory holds that autonomy support raises intrinsic motivation, and a …](claims/autonomy-supports-intrinsic-motivation.md) | 380 pages | 3 | q1–q4 | 1 of 3 |
+| [Self-determination theory holds that autonomy support raises intrinsic motivation, and a …](claims/autonomy-supports-intrinsic-motivation.md) | 381 pages | 3 | q1–q4 | 1 of 3 |
 | [Cognitive Overload Degrades Learning](claims/cognitive-overload-degrades-learning.md) | 347 pages | 2 | q3–q4 | 1 of 2 |
 | [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist …](claims/self-efficacy-predicts-academic-persistence.md) | 332 pages | 2 | q2 | 0 of 2 |
 | [Self-regulated learning models treat self-monitoring as a core process through which …](claims/self-monitoring-improves-self-regulation.md) | 309 pages | 2 | q3 | 0 of 2 |
@@ -122,7 +122,7 @@ Claims cited as support on some pages and as counter-evidence on others (`[+]` a
 |---|---|---|---|---|
 | [Cognitive Overload Degrades Learning](claims/cognitive-overload-degrades-learning.md) | 127 | 81 | 139 | 2 |
 | [Interesting but irrelevant details can impair comprehension and transfer, with effects …](claims/seductive-details-effect.md) | 21 | 17 | 49 | 6 |
-| [Self-determination theory holds that autonomy support raises intrinsic motivation, and a …](claims/autonomy-supports-intrinsic-motivation.md) | 318 | 43 | 19 | 3 |
+| [Self-determination theory holds that autonomy support raises intrinsic motivation, and a …](claims/autonomy-supports-intrinsic-motivation.md) | 319 | 43 | 19 | 3 |
 | [Minimal guidance is less effective for novices than explicit instruction](claims/minimal-guidance-less-effective-for-novices.md) | 29 | 25 | 18 | 3 |
 | [Chunking reduces working memory load by grouping information into fewer, more meaningful …](claims/chunking-reduces-working-memory-load.md) | 488 | 66 | 17 | 3 |
 | [Learning Styles Matching Does Not Improve Learning](claims/learning-styles-matching-does-not-improve-learning.md) | 5 | 1 | 15 | 4 |
@@ -150,14 +150,14 @@ Each page that cites claims carries its own profile under its title. Summarised 
 | [principles](principles/index.md) | 175 | 175 | 37 | 0 |
 | [elements](elements/index.md) | 1,057 | 798 | 2 | 0 |
 | [patterns](patterns/index.md) | 54 | 54 | 41.5 | 0 |
-| [strategies](strategies/index.md) | 19,580 | 14,253 | 1 | 0 |
+| [strategies](strategies/index.md) | 19,603 | 14,273 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 14 | 0 |
 | [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |
 | [theories](theories/index.md) | 1,368 | 932 | 1 | 0 |
 | [learner-variables](learner-variables/index.md) | 75 | 75 | 124 | 0 |
-| [designs](designs/index.md) | 6,887 | 4,356 | 1 | 1 |
-| [products](products/index.md) | 6,747 | 4,399 | 1 | 1 |
-| [research-methods](research-methods/index.md) | 1,820 | 1,324 | 1 | 0 |
+| [designs](designs/index.md) | 6,888 | 4,357 | 1 | 1 |
+| [products](products/index.md) | 6,756 | 4,404 | 1 | 1 |
+| [research-methods](research-methods/index.md) | 1,825 | 1,329 | 1 | 0 |
 
 ## Toward pooled estimates
 

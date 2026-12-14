@@ -74,3 +74,4 @@ Follow-up tests in the same ANOVA; the thought report × SART-type interaction w
 - [Task-unrelated thought rates increase with time on task in both standard and vigilance SART versions](tut-rate-increases-over-blocks-both-sarts.md) — related
 - [WMC and TUT rate each account for shared and unique variance in Standard SART accuracy and RT variability](wmc-and-tut-shared-unique-variance-sart.md) — related
 - [WMC predicts SART performance and TUT rate in the Standard SART but not in the Vigilance SART](wmc-predicts-performance-and-tut-only-in-standard-sart.md) — related
+- [Within-task mind-wandering rates correlate negatively with task performance, and participants are less accurate immediately after reporting TUTs](tut-rates-correlate-with-task-performance.md) — related

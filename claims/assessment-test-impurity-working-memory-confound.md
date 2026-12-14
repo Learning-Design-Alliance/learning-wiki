@@ -49,3 +49,4 @@ Theoretical argument in the Introduction, reasoned from the WM engagement litera
 - [A shared attentional resource for storage and processing is the best supported resource theory of WM capacity but faces empirical challenges](shared-resource-storage-processing-wm.md) — related
 - [Same-construct memory task correlations exceed different-construct correlations](within-construct-span-correlations-larger.md) — related
 - [Math anxiety compromises working memory only when the anxiety is aroused by computation-based tasks, not on verbal span assessments](math-anxiety-compromises-working-memory-when-aroused.md) — related
+- [Performance tasks assessing executive function are only weakly correlated with questionnaire measures of self-control, partly due to task impurity](task-impurity-weak-task-questionnaire-correlation.md) — a narrower finding that bears on this claim

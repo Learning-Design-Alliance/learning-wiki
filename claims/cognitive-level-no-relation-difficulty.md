@@ -49,3 +49,4 @@ Spearman correlations across 272 items in the physiology course testing whether 
 - [Well-constructed context-rich multiple-choice items can assess five of Bloom's six cognitive levels, so the question's phrasing rather than the response format determines the cognitive level tested](context-rich-mcq-higher-order.md) — related
 - [LLM-assigned difficulty labels fail to predict empirical item difficulty in classroom retrieval practice (ρ=0.06), as do co-generated Bloom levels (ρ=0.02)](llm-difficulty-labels-fail-to-predict-empirical-item-difficulty.md) — related
 - [Faculty members cannot reliably assign a cognitive level to multiple-choice items, agreeing with consensus ratings on only 57% of items (κ = 0.33)](low-agreement-cognitive-level-classification.md) — related
+- [AI-generated MCQs predominantly tested lower-order Bloom's cognitive levels while human MCQs assessed more Apply and Analyse items](ai-mcqs-lower-order-bloom-levels.md) — related

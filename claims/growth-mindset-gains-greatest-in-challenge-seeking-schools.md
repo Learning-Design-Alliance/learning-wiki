@@ -51,3 +51,4 @@ Narrative review reporting Yeager and colleagues' (2019) national experiment in 
 - [Brief online growth-mindset interventions produce modest academic gains concentrated among students at risk of underperformance](online-growth-mindset-intervention-modest-effects.md) — related
 - [GPA treatment effects among lower-achieving students were smaller in higher-achieving schools (moderation by school achievement level)](mindset-gpa-effects-smaller-high-achieving-schools.md) — related
 - [Cross-school variability in the GPA treatment effect was significant while variability in the mindset treatment effect was not](heterogeneous-gpa-effects-homogeneous-mindset-effects.md) — related
+- [The student growth mindset intervention positively interacts with math teachers' growth mindsets in predicting 9th-grade math grades (B = .09, p = .005)](growth-mindset-intervention-teacher-mindset-interaction.md) — related

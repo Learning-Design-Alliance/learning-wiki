@@ -71,3 +71,4 @@ Authors' interpretation of the quasi-experimental pattern: 'These findings suppo
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — a broader claim this one bears on
 - [Telegram-based chatbot use declined after initial novelty, with platform friction cited as a barrier](telegram-chatbot-use-declined-novelty-platform-friction.md) — related
 - [Complex gamified designs can reduce the novelty effect, sustaining motivation even with longer exposure](complex-gamified-designs-reduce-novelty-effect.md) — related
+- [The review finds insufficient evidence to support the long-term benefits of gamification in educational contexts](insufficient-evidence-long-term-benefits-gamification.md) — a broader claim this one bears on

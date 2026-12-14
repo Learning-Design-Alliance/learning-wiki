@@ -49,3 +49,4 @@ Between-school comparison of ASEBA anxiety scores in the 287-student cohort; bas
 - [Mean anxiety decreased slightly before state exams without a statistically significant change in overall anxiety level between time points](anxiety-unchanged-before-state-exams.md) — related
 - [Differential coaching effects across academic tracks were examined by sampling German Hauptschule and Gymnasium students](pisa-coaching-track-differential-hauptschule-gymnasium.md) — related
 - [School type consistently predicted academic achievement, with gymnasium students outperforming regular-school students in all three subjects](school-type-predicts-latvian-achievement.md) — related
+- [Students in the lowest German ability track (Hauptschule) show more favorable mathematics interest trajectories than students in the Realschule and Gymnasium](low-track-more-favorable-interest-trajectories.md) — related

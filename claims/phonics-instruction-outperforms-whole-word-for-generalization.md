@@ -186,3 +186,4 @@ Open questions include the optimal pacing of the letter–sound sequence, how mu
 - [The synthetic phonics trial significantly improved students' text comprehension scores](comprehension-significant-prepost-gain.md) — a narrower finding that bears on this claim
 - [No RCT evidence exists for tutor-led one-to-one word recognition or decoding instruction, or for oral language comprehension intervention, at secondary level](secondary-reading-evidence-gaps-decoding-oral-language.md) — related
 - [In Burt and Lewis's 1946 randomized experiments comparing reading methods, the visual/whole-word approach produced larger gains than phonics](burt-lewis-1946-visual-approach-larger-gains-than-phonics.md) — reports the opposite
+- [The proportion of phonics instruction versus text reading, and use of decodable versus nondecodable text, showed little influence on reading intervention outcomes](treatment-type-little-influence-reading-outcomes.md) — related

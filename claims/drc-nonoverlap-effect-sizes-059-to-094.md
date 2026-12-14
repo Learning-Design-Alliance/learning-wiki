@@ -51,3 +51,4 @@ Effect size calculations across the 14 included single-case studies. The paper s
 - [Neither age nor gender significantly moderated DRC treatment effects, though subgroup samples were small](drc-age-gender-no-moderation.md) — related
 - [Class type moderated DRC outcomes, with the single special-education study showing approximately 33 percentage points greater gains, though only one study was in this subgroup](drc-class-type-moderation-single-study-caution.md) — related
 - [In single-case DRC data, after reversal students showed faster change from baseline to intervention, and goal type (on-task versus disruptive) did not differentially affect outcomes](drc-hlm-order-and-goal-type-effects.md) — related
+- [A Daily Report Card intervention with teacher consultation improves classroom behavior and academic productivity in special education settings](drc-consultation-improves-classroom-behavior.md) — a narrower finding that bears on this claim

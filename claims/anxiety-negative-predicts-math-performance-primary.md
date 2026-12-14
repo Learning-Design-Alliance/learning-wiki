@@ -55,3 +55,4 @@ Structural equation modeling of four-wave longitudinal data from 1,242 primary s
 - [When enjoyment, boredom, and anxiety are modeled simultaneously, anxiety exerts the strongest predictive power for mathematics achievement](anxiety-strongest-predictor-when-emotions-modeled-together.md) — possibly the same claim (merge candidate)
 - [Academic buoyancy moderates the relation between anxiety and mathematics test performance, with performance highest when anxiety is low and buoyancy high](buoyancy-moderates-anxiety-performance.md) — related
 - [Boredom and anxiety have negative reciprocal effects with math grades over time](boredom-anxiety-grades-negative-reciprocal.md) — a broader claim this one bears on
+- [Modeling appraisals, emotions, and achievement simultaneously attenuates some bivariate reciprocal effects](four-variate-models-attenuate-bivariate-effects.md) — related

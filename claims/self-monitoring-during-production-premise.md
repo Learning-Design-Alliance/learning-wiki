@@ -53,3 +53,4 @@ Theoretical argument stated in the article's abstract; no empirical study is rep
 - [A medium feature's affordance does not guarantee its actual cognitive effects: LOGO instruction designed to enhance conditional reasoning may not do so](affordance-does-not-guarantee-cognitive-effect.md) — related
 - The most cited papers in Instructional Science are Sadler's 1989 formative assessment paper (1,686 citations) and Marton's 1981 phenomenography paper (1,547 citations) — related
 - [Working memory capacity predicts monitoring accuracy after a single reading but not after rereading, independently of comprehension ability (Experiment 2)](wmc-by-rereading-interaction.md) — related
+- [Effective feedback requires Sadler's three conditions: knowledge of standards, comparison of standards to one's own work, and action to close the gap](sadler-three-conditions-effective-feedback.md) — related

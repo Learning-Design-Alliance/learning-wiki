@@ -48,6 +48,7 @@ The article proposes a structured integration framework in which AI systems firs
 - [Generative-AI-assisted content creation with domain-expert validation for adaptive tutoring systems](genai-assisted-content-creation-expert-validation.md)
 - [Start AI-based MCQ generation from a test blueprint specifying topic and cognitive domain](blueprint-first-ai-mcq-generation.md)
 - [Use ChatGPT to break case scripts into scenes, prompt Midjourney for animation, and generate and place question-bank items in scenario simulation videos](chatgpt-midjourney-scenario-video-production-strategy.md)
+- [Prompt-engineering measures for raising the cognitive level and accuracy of AI-generated MCQs](prompt-engineering-higher-order-ai-mcqs.md)
 
 ## Examples
 -

@@ -59,3 +59,4 @@ Exploratory weighted-kappa analysis of the global rating scale in the same seven
 - [Blinded video assessment showed good inter-rater reliability for checklist scores but poor, non-significant reliability for GRS scores](inter-rater-reliability-checklist-good-grs-poor.md) — related
 - [Inter-rater agreement on ovarian cancer infiltration ranges from substantial to very good across sites, lowest in the upper abdomen and highest in the pelvis](substantial-very-good-inter-rater-agreement-ultrasound-staging.md) — related
 - [Studies cited in the review found differences between on-site and remote examiner scores only when using the more subjective global rating scale](remote-versus-onsite-examiner-differences-global-rating-scale.md) — related
+- [AXIS deliberately provides no numerical quality scale, on the argument that checklist outputs are not linear and difficult to sum or weight](axis-no-numerical-quality-scale.md) — related

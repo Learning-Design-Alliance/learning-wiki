@@ -44,7 +44,8 @@ The authors recommend that future instructional designs focus on motivation tied
 - [Baseline general motivation measured by the MSLQ is not significantly associated with posttest motivation or knowledge scores](../claims/baseline-mslq-no-association.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Target psychological antecedents of superordinate-goal commitment in interventions](antecedents-of-superordinate-goal-commitment.md)
 
 ## Examples
 -

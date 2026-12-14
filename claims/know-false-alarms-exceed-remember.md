@@ -51,3 +51,4 @@ Analysis of incorrect remember and know responses to new test probes in both exp
 - [Know responses are more frequent for item recognition than associative recognition and increase with retention interval](know-responses-item-recognition-increase-delay.md) — related
 - [When recollection fails in associative recognition, know responses based on item familiarity provide no basis for discriminating old from new pairs](associative-know-responses-no-discrimination.md) — related
 - [Synonym fillers do not increase false alarm rates or confidence in false alarms in delayed recognition](synonym-fillers-do-not-increase-false-alarms.md) — related
+- [Corrected associative recognition was greater for easy than for difficult items, driven primarily by fewer false alarms](exp2-associative-recognition-easy-advantage.md) — related

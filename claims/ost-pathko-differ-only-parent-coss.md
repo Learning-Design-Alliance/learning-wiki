@@ -90,3 +90,5 @@ Site-by-treatment interaction analyses in the same trial: at Duke, OST children 
 - [PATHKO, a performance-based contingency management intervention, was superior to wait-list control on most outcomes but not on academic proficiency or the BASC](pathko-beats-waitlist-except-academic-proficiency.md) — related
 - [Parent-rated EF behavior and general problem behavior improved significantly over time in all conditions, without differing between treatment conditions](bgb-ef-and-problem-behavior-nonspecific-gains.md) — related
 - [ADHD symptoms decreased significantly over time in all treatment conditions, with no Treatment condition x Time interaction](bgb-adhd-symptom-decrease-nonspecific.md) — related
+- [Combining well-established BM treatments improves homework management and organizational functioning beyond any single treatment](combined-bm-treatments-improve-functioning.md) — related
+- [Organization training met criteria for a well-established treatment for youth with ADHD](organization-training-well-established-adhd.md) — a broader claim this one bears on

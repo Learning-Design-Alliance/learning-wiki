@@ -57,3 +57,4 @@ Multiple-group growth model (N = 612) compared boys and girls; Wald tests showed
 - [SES predicts initial achievement levels and gender predicts mathematics growth within settings, without altering between-setting growth comparisons](ses-gender-covariates-achievement-growth.md) — related
 - [Girls' self-confidence declines more sharply than boys' between elementary and high school, preceding a widening achievement gap](confidence-gap-adolescence-girls.md) — related
 - [Boys and girls do not differ significantly in mathematics achievement](no-gender-difference-math-achievement.md) — related
+- [Boys report higher mathematics interest than girls across grades 5-9, with a steeper decline for girls around grade 7 but no gender difference in trajectory curvature](gender-gap-math-interest-levels-similar-trajectories.md) — related

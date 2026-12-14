@@ -59,3 +59,4 @@ RCT at a public university in Michigan with incoming first-year students blocked
 - [The growth mindset intervention increased tenth-grade advanced mathematics course enrolment overall, with larger gains in the highest-achieving schools](growth-mindset-increases-advanced-math-enrolment.md) — related
 - [The growth mindset intervention had a small but statistically significant positive effect on GPA.](small-significant-gpa-effect-of-mindset-intervention.md) — related
 - Students reported coaching improved six academic skills, including self-advocacy, grades and GPA, writing, persistence, study skills, and on-time assignment submission — related
+- [Mindset interventions show mixed effects in college: GPA gap closure in one study but no enrollment effect in another](mindset-intervention-college-mixed.md) — related

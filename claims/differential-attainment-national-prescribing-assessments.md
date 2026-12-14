@@ -51,3 +51,4 @@ Analysis of the NHS National Pharmacist Recruitment Programme 2022–2023 assess
 - [Female sex, white ethnicity, and higher UKCAT scores are significant predictors of FPAS SJT score among graduate entrants](sex-ethnicity-ukcat-predict-sjt.md) — related
 - [There was no evidence of an interaction between candidate sex and ethnicity in any of the three subgroups](no-sex-ethnicity-interaction-paces.md) — related
 - [SJT reductions in subgroup differences depend on the subgroup of interest: Asians score lower than Whites on SJTs but higher on cognitive ability](sjt-differences-depend-on-subgroup.md) — related
+- [Ethnicity subgroup differences on the SJT are substantial and similar to those on cognitive ability tests, favouring White candidates](sjt-ethnicity-gap-similar-to-cognitive-tests.md) — related

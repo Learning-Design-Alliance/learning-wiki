@@ -74,3 +74,4 @@ Narrative synthesis in the concerns section of the review. The review reports ch
 - [PL students expressed ethical concerns about GenAI and awareness of its limitations in complex tasks, accuracy, and context](pl-students-ethical-concerns-genai-limitations.md) — related
 - [Structured AI integration can promote critical thinking while biased outputs and limited transparency raise ethical concerns](structured-ai-integration-critical-thinking.md) — related
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
+- [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related

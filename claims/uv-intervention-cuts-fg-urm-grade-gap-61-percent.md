@@ -74,3 +74,4 @@ Course-grade comparison in the same experiment: FG-URM students trailed CG-Major
 - [The utility value short intervention (essay writing) added no effect beyond reading examples of the usefulness of educational sciences](utility-value-essay-intervention-no-additional-effect.md) — related
 - [A Fall-semester adverse-outcome check revealed a negative effect of the prosocial-combined UVI on course grades for URM students in introductory chemistry](prosocial-combined-uvi-negative-grades-urm-students.md) — related
 - [Prosocial utility value is argued to be more personally meaningful and motivationally powerful for first-generation and URM students](prosocial-value-more-powerful-for-fg-urm-students-argument.md) — related
+- [A utility-value intervention in introductory biology reduced the FG-URM achievement gap by 61%](utility-value-intervention-fg-urm-gap-reduction.md) — possibly the same claim (merge candidate)

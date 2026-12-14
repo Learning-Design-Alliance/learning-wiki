@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-14
 sources:
   - id: coelho-2025
     resource: "https://doi.org/10.1007/s40692-025-00366-x"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-14 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` IGAll significantly outperformed the control group on learning performance (post-hoc p = 0.009), while the isolated-element groups did not outperform control, partially supporting H1. [→ Coelho 2025](#coelho-2025)
@@ -60,3 +61,4 @@ Post-hoc Tukey comparison from the RCT Results section, comparing the combined-e
 - [Gamified practice tests produced an initial total-point advantage at the start of the semester that diminished over time and eventually turned over](ba-gamified-practice-test-initial-point-advantage-faded.md) — related
 - [Adding the digital platform and certification to gamification improved final grades over gamification alone](platform-plus-gamification-beats-gamification-alone.md) — related
 - [Experimental-group students perceived Duolingo's gamified elements as significant contributors to their motivation and engagement in reading](duolingo-gamified-elements-motivation-engagement-perceived.md) — related
+- [Empirical research on gamified learning is fragmented, with no identifiable pattern linking game element configurations, activities and outcomes](fragmented-gamification-research-no-pattern.md) — related

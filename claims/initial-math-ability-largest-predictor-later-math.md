@@ -47,3 +47,5 @@ Longitudinal regression analysis (Table 4, model 1) in the same preschool sample
 ## Related Claims
 - [ANS acuity is a unique concurrent predictor of preschool math ability beyond expressive vocabulary, non-numerical attention RT, and memory span](ans-acuity-unique-concurrent-predictor-beyond-domain-general.md) — related
 - [Early ANS acuity (accuracy and RT) uniquely predicts preschoolers' math ability six months later, controlling for initial math ability, age, and expressive vocabulary](early-ans-acuity-predicts-math-growth-preschoolers.md) — related
+- [ANS precision measured at preschool, before formal math instruction, predicts school mathematics performance at age 6](preschool-ans-precision-predicts-age-6-math.md) — related
+- [A Weber fraction index of preschool ANS precision shows a non-significant trend toward predicting later TEMA-3 performance](weber-fraction-tema-nonsignificant-trend.md) — related

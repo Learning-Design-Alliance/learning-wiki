@@ -72,3 +72,7 @@ Same experiment: for related word pairs there was "no reactivity for related wor
 - [Making JOLs improves item recognition hits for words studied in related pairs, a small effect](jols-improve-recognition-hits-related-items.md) — reports the opposite
 - [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) — reports the opposite
 - [JOLs benefit related pairs more than unrelated pairs, though this pair-type moderation did not reach the alpha threshold](pair-type-moderates-jol-reactivity.md) — related
+- [Making JOLs produces an increased relatedness effect under experimenter-paced study, driven more by positive than negative reactivity](jol-increased-relatedness-effect-experimenter-paced.md) — related
+- [A high-powered Experiment 3 confirms positive reactivity is significant while negative reactivity is not](jol-positive-reactivity-high-powered-replication.md) — related
+- [JOL reactivity is eliminated on pure lists of solely related or solely unrelated pairs](jol-reactivity-eliminated-pure-lists.md) — reports the opposite
+- [With self-paced study, the increased relatedness effect did not reach significance in Experiment 1](jol-reactivity-self-paced-nonsignificant.md) — related

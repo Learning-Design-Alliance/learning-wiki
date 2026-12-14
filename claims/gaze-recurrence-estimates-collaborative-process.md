@@ -51,3 +51,4 @@ Narrative review of prior work, reporting the study by Schneider and Pea (2014) 
 - [Lexical alignment reduces ambiguity and cognitive costs and is detectable as recurrence in conversational data](lexical-alignment-reduces-ambiguity.md) — related
 - [Machine learning, including neural nets, can detect localized instances of good or poor collaboration during collaborative learning](neural-nets-detect-collaboration-quality.md) — related
 - [Gaze synchrony measures (KLD and MultiMatch similarity) do not significantly predict learning outcomes, failing to replicate prior findings](gaze-synchrony-does-not-predict-learning-outcomes.md) — related
+- [Pairwise synchrony is highest with the face-to-face eye-contact partner, and mutual closeness predicts synchrony only for adjacent face-to-face pairs](eye-contact-partner-highest-synchrony.md) — related

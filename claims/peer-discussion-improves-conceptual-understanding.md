@@ -166,3 +166,7 @@ An open question is how much of the benefit comes from the discussion itself ver
 - [Students paired with either an unfamiliar or a familiar peer showed significantly better transfer from a video lecture than students who learned alone](paired-peer-better-transfer-video-lectures.md) — a narrower finding that bears on this claim
 - [Individuals who had been in groups performed better on the third administration than individuals who had not, indicating positive group-to-individual transfer](group-to-individual-transfer-third-administration.md) — related
 - [Groups performed considerably better than control individuals on the second administration of the same problems](groups-outperform-individuals-second-administration.md) — related
+- [Students gain the most from peer instruction when questions are difficult and higher-order rather than easy recall questions](pi-difficult-questions-greatest-gains.md) — related
+- [Individual thinking and voting before peer discussion improve students' engagement and discussion quality, so steps 2 and 3 should not be skipped](pi-individual-voting-before-discussion-matters.md) — related
+- [Combining peer discussion with instructor explanation yields larger learning gains than peer discussion alone](pi-instructor-explanation-adds-gains.md) — related
+- [Learning gains after peer discussion reflect more than copying, but revote improvements may overestimate understanding](pi-peer-discussion-more-than-copying.md) — a narrower finding that bears on this claim

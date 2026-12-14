@@ -67,3 +67,4 @@ Narrative synthesis of eight included publications mentioning "Trust or conﬁde
 - [Participants identified staff turnover as a critical factor threatening sustainability of pilot solutions](turnover-threatens-sustainability-inclusive-innovation.md) — related
 - [Interviews after the Inclusive Innovation pilots identified multi-level buy-in, implementation iteration, embedding in existing systems, and demonstrating benefits as key lessons for sustaining district-community solutions](inclusive-innovation-sustainability-factors.md) — related
 - [Involvement of stakeholders nationally enhanced programme acceptance, clinician buy-in and funding sustainability](stakeholder-involvement-buy-in-sustainability.md) — related
+- [Carless et al. identified four characteristics of sustainable feedback, including student dialogue about learning and capacities for self-monitoring](four-characteristics-sustainable-feedback-carless.md) — related

@@ -50,3 +50,4 @@ Educator interview findings (§5.3, Exacerbating Systemic Inequality). Some worr
 - [AI's democratizing capacity is structurally contradictory: it amplifies existing capabilities rather than closing gaps between users](ai-democratization-contradiction-multiplier.md) — a broader claim this one bears on
 - [Computing education has historically excluded marginalized student populations, and large inequities in access persist](computing-education-historic-exclusion-inequity.md) — related
 - [Edtech providers focus primarily on technical harms while educators are most concerned about broader-impact harms of LLM-based edtech](provider-educator-harm-conception-gap.md) — related
+- [English dominates educational LLM innovations, and commercial model costs may exacerbate equality issues](llm-education-english-dominance-equality.md) — related

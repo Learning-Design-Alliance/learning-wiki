@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 114 claims (71 for, 39 mixed, 4 against) · 90 studies (49 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 18 of 90 report an effect size · 106 claims rest on one study
+> **Evidence** · 116 claims (73 for, 39 mixed, 4 against) · 91 studies (50 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 18 of 91 report an effect size · 108 claims rest on one study
 
 ## Conditional relationship
 
@@ -195,6 +195,8 @@ Claims read against the model on 2026-10-19 that do not change it. Each says why
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](../claims/4c-critical-thinking-aspect-pattern.md) [+W] — attached 2026-12-06 from Supena et al. (2021), which proposed "Use collaborative-constructivist learning models to develop students' critical thinking rather than lecture-dominated teaching"; tests this page's relationship.
 - [Blackboard Collaborate breakout groups produced higher cognitive achievement of physical education teaching styles than online lectures alone](../claims/blackboard-breakout-groups-superior-cognitive-achievement.md) [+W] — attached 2026-12-11 from Rakha AH (2023), which proposed "Integrate active learning strategies such as collaborative learning into online lecturing rather than relying on webinars alone"; tests this page's relationship.
 - [Brainstorming-taught students significantly outperformed conventionally taught controls on geometry posttest scores](../claims/brainstorming-outperforms-conventional-geometry-posttest.md) [+W] — attached 2026-12-12 from Danlami KB et al. (2025), which proposed "Integrate brainstorming into mathematics classrooms"; tests this page's relationship.
+- [Prescribed active-learning course designs significantly lowered the failure rate in introductory biology compared with a modified Socratic version of the same course](../claims/prescribed-active-learning-lower-failure-rate-biology.md) [+W] — attached 2026-12-14 from Freeman S. et al. (2007), which proposed "Prescribe active participation by grading daily and weekly practice exercises rather than leaving active learning voluntary"; tests this page's relationship.
+- [Students in prescribed active-learning designs earned significantly more exam points and scored higher on an identical midterm than students in the prior course version](../claims/prescribed-active-learning-higher-exam-scores.md) [+W] — attached 2026-12-14 from Freeman S. et al. (2007), which proposed "Prescribe active participation by grading daily and weekly practice exercises rather than leaving active learning voluntary"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

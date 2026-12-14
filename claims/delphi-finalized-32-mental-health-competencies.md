@@ -67,3 +67,4 @@ Modified Delphi study reporting final voting outcomes. The abstract states "Foll
 - [A Delphi study identified 18 skills for Advanced Access and 22 skills for Process Redesign logistics improvement projects](delphi-18-22-skills-logistics-improvement.md) — related
 - [A modified Delphi panel of 23 health professions education experts reached consensus on 62 of 64 health literacy educational competencies and 32 of 33 health literacy practices after four rating rounds](delphi-consensus-62-competencies-32-practices.md) — related
 - A Delphi expert panel finalized 72 clinical competencies for alcohol care teams, aligned to eight core service descriptors — related
+- [An international Delphi panel of 18 experts, recruited from 27 contacts across medicine, veterinary medicine, epidemiology, nursing and public health, reached consensus on the tool components](axis-delphi-panel-18-experts.md) — related

@@ -52,3 +52,4 @@ Two-way interaction terms tested in all regression models across the five outcom
 - [Physical ability is the best measured pretraining predictor of physical GPA](physical-ability-best-predictor-physical-gpa.md) — related
 - [Grit does not significantly predict GPA among physical education and sport university students](grit-not-significant-predictor-gpa-pes-students.md) — related
 - [Cognitive ability is the strongest pretraining predictor of academic and military GPA](cognitive-ability-best-predictor-academic-military-gpa.md) — related
+- [Grit predicts completion of challenging long-term goals such as on-time graduation, military retention, and teacher retention and effectiveness](grit-predicts-goal-completion.md) — related

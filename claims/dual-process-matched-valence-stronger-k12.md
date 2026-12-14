@@ -52,3 +52,4 @@ Meta-analytic comparison of pooled correlations within the same synthesis. The A
 - [Study region significantly moderates the ANS-well-being correlation among K-12 youth, with the abstract reporting a stronger association in East Asian contexts](region-moderates-ans-wellbeing-k12.md) — related
 - [Meta-analytic evidence supports autonomy's universality, with student and teacher autonomy predicting better outcomes across cultures](autonomy-universality-meta-analytic-support.md) — related
 - [Consistent with a dual process model of engagement, structure shows stronger associations with engagement than with disengagement](structure-stronger-engagement-than-disengagement.md) — a narrower finding that bears on this claim
+- [Need satisfaction predicts well-being across cultures, supporting SDT's universality claim](need-satisfaction-wellbeing-universality.md) — related

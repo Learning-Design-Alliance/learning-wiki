@@ -49,3 +49,4 @@ Regression analysis in the Study 1 sample. The article explains that zero-order 
 - [Autonomous or intrinsic motivation is positively associated with academic performance, while controlled or extrinsic motivation shows minimal or negative associations](autonomous-motivation-positive-controlled-motivation-not.md) — a broader claim this one bears on
 - [Intrinsic and extrinsic motivation each positively predict academic success, while amotivation shows no significant direct effect](motivation-predicts-academic-success-nursing-gpa.md) — related
 - [Extrinsic goals are more strongly associated with cheating than intrinsic enjoyment of learning](extrinsic-goals-associated-with-cheating.md) — related
+- [Extrinsic goal pursuit and attainment relate to ill-being, whereas intrinsic goal attainment relates to well-being](extrinsic-goal-pursuit-relates-to-ill-being.md) — related

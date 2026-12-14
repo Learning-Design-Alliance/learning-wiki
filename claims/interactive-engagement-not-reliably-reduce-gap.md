@@ -73,3 +73,4 @@ The review recounts the failed replications: Pollock et al. found 'no statistica
 - [Active learning and studio physics show mixed effects on gender gaps, depending on course design and implementation details](active-learning-gender-gap-effects-mixed.md) — possibly the same claim (merge candidate)
 - [Statistically significant gender gaps favoring men appear on physics concept inventories at pretest and posttest](gender-gaps-physics-concept-inventories.md) — related
 - [Interactive engagement alone may not reduce gender gaps in physics performance and can increase them without intentional equity efforts](interactive-engagement-alone-not-reduce-gender-gaps.md) — possibly the same claim (merge candidate)
+- [Values affirmation integrated into college science courses reduces gender and social class achievement gaps, but effects are context-sensitive](values-affirmation-college-gaps.md) — related

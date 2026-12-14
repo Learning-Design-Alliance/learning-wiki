@@ -53,3 +53,4 @@ Momentary time-sampling observation (2-second sweeps with an in-ear metronome, b
 - [PAL produces no difference in academic outcomes compared with NAL, though teaching raised scores in both conditions](pal-no-academic-difference.md) — related
 - [Knowledge gains from both PAL and NAL weeks were not significantly retained at the one-week follow-up](pal-nal-retention-not-significant.md) — related
 - [The intended intensity of PAL depends on the desired learning outcome, setting, and teacher capability](pal-intensity-learning-outcome-dependence.md) — related
+- [Adding physical activity to competitive academic lessons yields a further benefit for time on task beyond the sedentary competitive game](physical-activity-benefit-beyond-enjoyable-break.md) — related

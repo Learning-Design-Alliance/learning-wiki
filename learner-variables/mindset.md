@@ -13,7 +13,7 @@ generated:
 # Mindset
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 149 claims (86 show a difference, 49 mixed, 14 no difference) · 68 studies (31 associational, 18 causal, 9 review, 6 quant-synthesis, 4 theoretical), `q1`–`q4` · 24 of 68 report an effect size · 146 claims rest on one study
+> **Evidence** · 151 claims (87 show a difference, 50 mixed, 14 no difference) · 69 studies (31 associational, 19 causal, 9 review, 6 quant-synthesis, 4 theoretical), `q1`–`q4` · 24 of 69 report an effect size · 148 claims rest on one study
 
 ## Description
 Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset holds that ability is set, a growth mindset that it can be developed. It is measured with short self-report scales. Research tests it as a predictor of achievement, as a moderator, and above all as an outcome of brief growth-mindset interventions. Large preregistered trials and meta-analyses find that the average effect of those interventions on achievement is small and concentrated in lower-achieving students in supportive settings, and that the correlation between mindset and achievement is weak.
@@ -183,6 +183,8 @@ Mindset is Dweck's term for implicit theories of intelligence: a fixed mindset h
 - [Students reported lower motivation, less emphasis on learning and development, and lower course recommendations in classes taught by fixed-mindset faculty](../claims/fixed-mindset-faculty-demotivating-course-evaluations.md) [+M] — learners who differ on it differ in outcomes
 - [The racial achievement gap in STEM courses was nearly twice as large in courses taught by fixed-mindset faculty as in courses taught by growth-mindset faculty](../claims/fixed-mindset-faculty-twice-achievement-gap.md) [+M] — learners who differ on it differ in outcomes
 - [Fields perceived to require innate brilliance are male-dominated, and fixed mindsets disproportionately harm girls' math performance](../claims/brilliance-beliefs-linked-to-male-dominated-fields.md) [+W] — learners who differ on it differ in outcomes
+- [The intervention changed students' self-reported mindsets on average (d = .37) but this manipulation-check effect was not moderated by teachers' mindsets](../claims/manipulation-check-not-moderated-by-teacher-mindset.md) [+M] — measured as an outcome of the instruction studied
+- [The intervention effect was stronger for students who began with more of a fixed mindset, especially in growth-mindset classrooms (0.16 grade points, p < .001)](../claims/baseline-fixed-mindset-students-benefit-most.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Do growth-mindset interventions raise achievement, and for which learners and in which settings?* [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](../claims/growth-mindset-improves-achievement.md) [+S]

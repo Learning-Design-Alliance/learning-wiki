@@ -52,3 +52,4 @@ Same OLS regression models as the ability findings, comparing grit's coefficient
 - [No reliable interactions among grit, cognitive ability, and physical ability in predicting success](no-interactions-grit-cognitive-physical-ability.md) — related
 - [Grit is the only reliable pretraining predictor of completing Beast Barracks initiation training](grit-only-predictor-beast-barracks-completion.md) — related
 - [Grit and physical ability better predict 4-y graduation than cognitive ability](grit-physical-ability-better-predict-graduation.md) — related
+- [Grit predicts completion of challenging long-term goals such as on-time graduation, military retention, and teacher retention and effectiveness](grit-predicts-goal-completion.md) — related

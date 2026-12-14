@@ -2,7 +2,7 @@
 
 Designs for a particular setting, course, population or product: what a design uses the general patterns for. A pattern is general across contexts; a design is not.
 
-**6887 entries** · 0 stable · 6887 in review · 0 drafts
+**6888 entries** · 0 stable · 6888 in review · 0 drafts
 
 ---
 
@@ -2184,6 +2184,7 @@ Jump to: [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) ·
 * [Four interpretations of quantum mechanics employed to organize conceptual discussion](four-interpretations-of-qm-taxonomy.md) - The article organizes epistemological discussion around four interpretations of quantum mechanics: i) the undulatory interpretation or Schrödinger wavefunction, ii) the complementarity principle or Copenhagen school,...
 * [Four isomorphic graphical vector addition questions varying arrangement and grid](four-isomorphic-vector-addition-question-set.md) - The article developed a set of four graphical vector addition questions, each asking students to \"Add the two vectors A and B to get a new vector R where R=A+B\" and to explain their reasoning.
 * [Four key pedagogical approaches (constructivist, blended, collaborative, active learning) derived from user requirements](unite-four-pedagogical-approaches.md) - User requirements collected across the 14-school network established that \"teachers want to use the system while applying autonomous and active learning principles in both individual and collaborative contexts\".
+* [Four key principles of effective PK-3 programs: continuity, organization, instruction, and family support services](pk3-four-principles-continuity-organization-instruction-family-support.md) - The article identifies four attributes of effective PK-3 programs and practices: \"continuity, organization, instruction, and family support services.\" Continuity covers consistency and time in learning environments; o...
 * [Four learning theories underpinning the flipped classroom: constructivist, social development, self-determination, and cognitive load theory](learning-theories-underpinning-flipped-classroom.md) - The article states the flipped classroom \"is underpinned by many learning theories\", naming constructivist theory, social development theory, self-determination theory and cognitive load theory.
 * [Four modalities of embodied collaboration in shared VR environments](four-modalities-embodied-vr-collaboration.md) - The article integrates theories of embodied cognition with distributed and extended cognition to focus on four modalities for embodied collaboration in shared VR: actions on virtual objects, gesture, body movement, an...
 * [Four pedagogical principles for AI companion design derived from the HELF](four-pedagogical-principles-ai-companion-design.md) - Building on the Higher Education Learning Framework, the paper derives four principles for AI companion design: \"deep and interactive learning, which prompts learners to actively process and connect new knowledge thro...

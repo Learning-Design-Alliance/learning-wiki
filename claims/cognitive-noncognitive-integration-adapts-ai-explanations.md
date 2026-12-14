@@ -59,3 +59,4 @@ Demonstration with two student cases: Student 1 scored 83.75 academic with an ov
 - [The placement developed multiple facets of communication skills, including adapting explanations to diverse learner needs](anatomy-ems-communication-development.md) — related
 - [Students' perceived ease in generating explanations reflects disciplinary knowledge, agency to customize explanations, and personal attributes](themes-perceived-ease-analogy-generation.md) — related
 - [A KLI-informed hybrid LLM agent that adapts scaffolding to the practiced diagnostic strategy is hypothesized to enable better learning gains than globally applied scaffolding](kli-informed-hybrid-llm-agent-hypothesis.md) — related
+- [The article asserts ChatGPT enables personalized medical education by generating materials adapted to each student's needs and feedback](chatgpt-personalized-learning-materials-assertion.md) — related

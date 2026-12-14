@@ -70,3 +70,4 @@ The article's own summary of the disparity across its three success measures in 
 - [GAMSAT correlates more strongly with FPAS-EPM whereas UKCAT correlates more strongly with FPAS-SJT, though the two aptitude tests share much variance](gamsat-epm-ukcat-sjt-differential-validity.md) — related
 - [Successful completion rates of graduate entrants are about 95% and do not differ significantly between 4-year and 5-year medicine programme types](graduate-entrant-completion-95-percent-no-programme-type-difference.md) — related
 - [Socioeconomic status and course type are not significant independent predictors of EPM ranking after adjustment](ses-course-type-not-independent-predictors-epm.md) — related
+- [Ethnicity subgroup differences on the SJT are substantial and similar to those on cognitive ability tests, favouring White candidates](sjt-ethnicity-gap-similar-to-cognitive-tests.md) — related

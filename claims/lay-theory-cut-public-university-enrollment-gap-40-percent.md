@@ -70,3 +70,5 @@ Double-blind randomized experiment (n = 7,335; 91% of the entering class), inter
 - [Prematriculation lay theory interventions raised disadvantaged students' first-year GPA at a selective private university, where the control-condition achievement gap was large (d = 0.80)](lay-theory-raised-disadvantaged-gpa-selective-university.md) — related
 - [A prematriculation social belonging intervention raised first-year full-time enrollment among urban charter graduates, while growth mindset alone did not](prematriculation-belonging-raised-charter-graduate-enrollment.md) — related
 - [Social-belonging intervention gains in first-year full-time completion were greatest for groups whose college context afforded more opportunities to belong](belonging-gains-greatest-where-context-affords-belonging.md) — related
+- [Mindset interventions show mixed effects in college: GPA gap closure in one study but no enrollment effect in another](mindset-intervention-college-mixed.md) — related
+- [Social belonging interventions improve enrollment, persistence, and GPA for disadvantaged students across college contexts](social-belonging-intervention-college-outcomes.md) — related

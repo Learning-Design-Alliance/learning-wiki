@@ -53,3 +53,4 @@ Systematic review synthesis of nine observational studies of total fine motor sc
 - [Total gross motor scores show a very weak to moderate positive association with mathematical skills despite conflicting findings](total-gross-motor-scores-mathematics-association.md) — related
 - [Fine motor skills show a significant moderate overall correlation (r = .329) with academic-cognitive skills in children and adolescents](fms-moderate-correlation-academic-cognitive.md) — a broader claim this one bears on
 - [Whole-body gross motor competence tasks are more consistently related to academic performance than more specific motor competence tasks, per the authors' interpretation](whole-body-motor-tasks-more-consistently-related-academic-performance.md) — related
+- [Fine motor skill, gross motor skill and exercise capacity are each associated with better mathematics and reading comprehension performance](motor-skills-exercise-capacity-predict-academic-achievement.md) — related

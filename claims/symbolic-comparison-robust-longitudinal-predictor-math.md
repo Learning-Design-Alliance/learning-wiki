@@ -56,3 +56,4 @@ Longitudinal study assessing a large sample in kindergarten, grade 1 and grade 2
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — related
 - [Symbolic magnitude comparison is a stronger longitudinal predictor of mathematical achievement than nonsymbolic comparison](symbolic-stronger-predictor-than-nonsymbolic.md) — related
 - [Symbolic number comparison performance is robustly and significantly correlated with children's concurrent and future mathematics achievement](symbolic-comparison-robustly-correlated-math-achievement.md) — possibly the same claim (merge candidate)
+- [Only symbolic, not nonsymbolic, magnitude comparison accounts for unique variance in arithmetic achievement after controlling for age, working memory, reading and IQ](symbolic-unique-variance-arithmetic.md) — related

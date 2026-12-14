@@ -58,3 +58,4 @@ Review's synthesis across investigations, some multi-university with total stude
 - [Marginal evidence suggests 'giant' and 'dwarf' student populations analogous to the stellar ones, persisting across teaching styles](giant-dwarf-student-populations-hr-analog.md) — related
 - [Advanced physics students share common difficulties with the method of images similar to those found in introductory physics courses](advanced-students-moi-difficulties-mirror-introductory.md) — a narrower finding that bears on this claim
 - [Analogical reasoning aids initial quantum comprehension for young students and non-specialists, but over-applied classical intuition risks misconceptions](quantum-analogies-aid-comprehension-risk-misconceptions.md) — related
+- [Advanced undergraduate and graduate students average only 45% on the 31-item Quantum Mechanics Survey after relevant instruction](qms-45-percent-average-226-students.md) — related

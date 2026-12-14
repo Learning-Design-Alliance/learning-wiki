@@ -68,3 +68,4 @@ Psychometric analysis of the 226-student survey administration. The article repo
 - [The final 25-item test shows good reliability and item discrimination, with post-test item difficulty ranging from 0.2 to 0.8 and point biserial discrimination from 0.21 to 0.48](test-psychometrics-difficulty-discrimination.md) — related
 - [Advanced students' QMS scores are far higher in a class that used concept tests and QuILTs than in classes that did not use these research-based learning tools](qilt-concept-tests-associated-higher-qms-scores.md) — related
 - [The QMFPS is reliable and shows good item discrimination for low-stakes assessment](qmfps-reliable-kr20-item-discrimination.md) — related
+- [Advanced undergraduate and graduate students average only 45% on the 31-item Quantum Mechanics Survey after relevant instruction](qms-45-percent-average-226-students.md) — possibly the same claim (merge candidate)

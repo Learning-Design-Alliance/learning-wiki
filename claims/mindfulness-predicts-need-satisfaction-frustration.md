@@ -59,3 +59,5 @@ Cross-sectional survey regression analyses; mindfulness measured with the Chines
 - [Mindfulness moderates the positive association between autonomy-supportive teaching and need satisfaction, strengthening it at higher mindfulness](mindfulness-moderates-teaching-need-satisfaction.md) — related
 - [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — related
 - [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related
+- [Autonomy and mindfulness serve as resilience factors, with controlled orientation priming sufficient to elicit defensiveness](autonomy-mindfulness-resilience-factors.md) — related
+- [Proposed fourth basic needs (novelty-variety, novelty, morality) show initial but not decisive evidence; beneficence frustration fails the essentialness criterion](candidate-needs-novelty-morality-beneficence-evidence.md) — related

@@ -65,3 +65,5 @@ The review attributes to Thiede, Anderson, and Therriault (2003) a three-conditi
 
 ## Related Claims
 - [Children's recognition choices overwhelmingly follow the alternative given the highest pre-monitoring judgment](highest-pre-monitoring-judgment-predicts-recognition-choice.md) — related
+- [In Experiment 2, the choice difference appeared only with immediate JOLs and disappeared when JOLs were delayed](exp2-delayed-jol-erases-choice-difference.md) — related
+- [Across all three experiments, gamma correlations show people preferentially chose to restudy items given low JOLs](negative-jol-choice-gammas-all-experiments.md) — a narrower finding that bears on this claim

@@ -69,3 +69,5 @@ Rapid Automatized Naming tasks using letter and number stimuli, with TA advantag
 - [Children with MLD show pervasive working memory deficits while both LA groups score in the average range on all three working memory components](mld-pervasive-working-memory-deficits.md) — related
 - [Most children with MLD or low achievement exhibit deficits in both domain-general and numerical factors, supporting a multiple deficits view](multiple-deficits-view-number-difficulties.md) — related
 - [Working-memory task type moderates MLD deficits: processing speed and updating yield larger effects than inhibition, independent of numerical content](wm-task-type-moderates-mld-deficit.md) — related
+- [MLD children showed large word reading deficits relative to TA and LA children, attributed to slow automatized naming, while TA and LA reading did not differ](mld-word-reading-deficit-ran-mediation.md) — related
+- [Working memory span scores increased substantially from first to fifth grade and differed across achievement groups, with a significant three-way group-by-year-by-component interaction](working-memory-growth-group-three-way-interaction.md) — related

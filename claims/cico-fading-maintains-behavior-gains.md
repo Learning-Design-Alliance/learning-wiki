@@ -69,3 +69,4 @@ Fading-phase observation data for James, who was returned to an earlier fading p
 - [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) — a broader claim this one bears on
 - [CICO was implemented with 100% fidelity by coordinators and teachers, with parent DRC use averaging 80% of sessions](cico-implementation-fidelity-100-percent.md) — related
 - [Check-In/Check-Out increased academic engagement with medium-to-large Tau-U effects in three at-risk first-grade students](cico-increases-academic-engagement-tau-u.md) — related
+- [A Daily Report Card intervention with teacher consultation improves classroom behavior and academic productivity in special education settings](drc-consultation-improves-classroom-behavior.md) — related

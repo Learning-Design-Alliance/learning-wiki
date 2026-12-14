@@ -53,3 +53,4 @@ Fully conditional HLM model with student-level moderators. The quote reports "Ag
 - [Non-overlap-based effect sizes averaging 0.59 to 0.94 support the DRC as a moderate- to highly-effective stand-alone intervention for students with ADHD](drc-nonoverlap-effect-sizes-059-to-094.md) — related
 - Number relationships instruction shows no differential benefit by gender — related
 - [Age and gender showed no statistical influence on students' ratings of clinical training](age-gender-no-influence-on-training-ratings.md) — related
+- [A Daily Report Card intervention with teacher consultation improves classroom behavior and academic productivity in special education settings](drc-consultation-improves-classroom-behavior.md) — related

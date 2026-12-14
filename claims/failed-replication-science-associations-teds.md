@@ -47,3 +47,4 @@ Replication attempt in the Twins Early Development Study (N = 2330 for science),
 ## Related Claims
 - [One genome-wide significant SNP (rs9529641) is associated with science attainment in adolescence, with no genome-wide significant associations for English or maths](rs9529641-genome-wide-significant-science-attainment.md) — related
 - [Four genes (MEF2C, BRINP1, S100A1, S100A13) show genome-wide significant gene-based association with science attainment, with none for maths or English](four-genes-gene-based-association-science-attainment.md) — reports the opposite
+- [Seven suggestive loci for educational attainment did not replicate](seven-suggestive-loci-did-not-replicate.md) — related

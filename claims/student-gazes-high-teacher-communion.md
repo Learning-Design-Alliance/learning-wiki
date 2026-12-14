@@ -68,3 +68,4 @@ Two-way within-subject ANOVA across the pooled gaze data of three teachers and 4
 - [Student-started eye contacts occur when teacher agency is low, and their durations increase as teacher agency decreases](student-started-eye-contacts-low-agency.md) — related
 - [The relation between eye contact and teacher interpersonal behavior differed between teachers: Joanne's agency effect was opposite and Lily's communion effect was non-significant](teacher-differences-gaze-interpersonal.md) — related
 - [Teacher gazes at student faces and teacher-started eye contacts occur during high teacher agency, and teacher-started eye contacts are shorter when agency is higher](teacher-gazes-high-agency.md) — related
+- [Pairwise synchrony is highest with the face-to-face eye-contact partner, and mutual closeness predicts synchrony only for adjacent face-to-face pairs](eye-contact-partner-highest-synchrony.md) — related

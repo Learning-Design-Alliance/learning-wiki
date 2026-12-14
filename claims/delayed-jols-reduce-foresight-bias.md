@@ -68,3 +68,4 @@ Experiment 4 resolution analysis for the 20 participants with recall data: JOL�
 - [Delayed JOL bias: multiple text readers are underconfident, rereaders overconfident at one day, and single readers overconfident at one week](mtr-underconfident-rr-overconfident-bias.md) — related
 - [Backward-associated word pairs produce a foresight bias: judgments of learning are inflated relative to actual recall when the dominant association runs from target to cue](foresight-bias-backward-pairs-inflated-jols.md) — related
 - [Repeated study–test practice reduces the foresight bias for backward pairs, with the illusion of competence disappearing by the fourth presentation](study-test-practice-reduces-foresight-bias.md) — related
+- [In Experiment 2, delayed JOLs eliminated the metacognitive illusion: immediate JOLs differed between repetition conditions but delayed JOLs did not](exp2-delayed-jols-unbiased.md) — related

@@ -50,3 +50,4 @@ Cross-study finding from the review's descriptive summary of results, tabulated 
 - [In the one human-vs-LLM comparison, human-written MCQs outperformed ChatGPT-generated MCQs in quality and validity, while AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related
 - [Most reviewed studies (5 of 8) demonstrated that LLMs can produce MCQs valid for medical exams](llm-mcq-generation-majority-valid.md) — reports the opposite
 - [AI-generated exam questions and AI-based surgical training tools show promise for urology education but require expert oversight and validation](ai-tools-urology-education-exam-questions-feedback.md) — related
+- [Expert reviewers found more factual inaccuracies, irrelevance, inappropriate difficulty and duplication in AI-generated MCQs than human-generated MCQs](expert-review-ai-mcq-quality-flaws.md) — a narrower finding that bears on this claim

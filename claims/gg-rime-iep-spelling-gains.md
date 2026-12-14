@@ -65,3 +65,4 @@ Repeated measures ANOVAs (three 2×2 Group × Test and two 2×3 Group × Test Se
 - [Real word reading progressed to an equivalent extent for the top-half GG Rime players and the business-as-usual control group](gg-rime-real-word-reading-equivalent-top-half.md) — related
 - [For children in schools rated as requiring improvement by OFSTED, GG Rime led to significantly greater gains in both real word reading and phonic decoding, with decoding gains maintained over the summer holidays](gg-rime-requiring-improvement-schools-gains.md) — related
 - [Spelling showed only a small differential effect, consistent with the authors' view that spelling is more challenging than reading](see-word-spelling-small-effect.md) — related
+- [Children playing GG Rime gained 0.69 standard score points per intervention hour and GG Phoneme players 0.49, both exceeding the 0.13-0.23 benchmark for intervention effectiveness.](graphogame-ss-gains-per-hour.md) — related

@@ -71,3 +71,5 @@ QMS item analysis of bound/scattering-state items. On Question 24, "About 2/3 of
 - [Students cannot set up the probability of measuring an energy eigenvalue for a state not written as a superposition of energy eigenstates](energy-measurement-probability-triangle-wavefunction-difficulty.md) — related
 - [More than one-third of surveyed students did not recognize that scattering states have a continuous energy spectrum, claiming energy is always discrete in quantum mechanics](qm-scattering-states-continuous-spectrum-difficulty.md) — related
 - [Students confuse stationary states with superpositions and expect non-stationary states to evolve into stationary states](stationary-state-and-time-evolution-misconceptions.md) — related
+- [Students hold bound and scattering state misconceptions, believing any well-shaped potential allows bound states and that energy is always discrete](bound-scattering-state-misconceptions-qms.md) — related
+- [Students commonly believe only energy eigenstates or symmetric wavefunctions are possible wavefunctions](wavefunction-possibility-misconceptions.md) — possibly the same claim (merge candidate)

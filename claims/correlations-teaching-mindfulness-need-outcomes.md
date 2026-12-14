@@ -52,3 +52,4 @@ Descriptive correlations among the 390-student survey variables (Table 1). The p
 - [Mindfulness buffers the negative association between autonomy-supportive teaching and need frustration](mindfulness-buffers-teaching-need-frustration.md) — related
 - [Trait mindfulness positively predicts need satisfaction and negatively predicts need frustration among PE students](mindfulness-predicts-need-satisfaction-frustration.md) — related
 - [Perceived autonomy-supportive teaching negatively predicts students' basic psychological need frustration in physical education classes](autonomy-supportive-teaching-predicts-need-frustration-pe.md) — related
+- [Autonomy and mindfulness serve as resilience factors, with controlled orientation priming sufficient to elicit defensiveness](autonomy-mindfulness-resilience-factors.md) — related

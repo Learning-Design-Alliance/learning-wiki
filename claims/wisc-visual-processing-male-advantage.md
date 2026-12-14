@@ -70,3 +70,4 @@ Meta-regression moderator test on the gV factor; the article notes Block design 
 - [Females outperformed males on the HAM-SJT with an effect size of d = .37, and gender was controlled in the regression models](gender-difference-ham-sjt-d37.md) — related
 - [Male participants significantly outperform female participants on large-scale spatial navigation tasks, with a small-to-medium effect size (d = 0.341 to 0.381)](meta-analysis-male-advantage-navigation-d-034.md) — related
 - [Males show a small but significant overall advantage over females in visual-spatial working memory (mean d = 0.155)](small-male-advantage-visual-spatial-working-memory.md) — related
+- [Males outperform females on cognitive ability tests whereas females outperform males on the SJT](sjt-gender-reversal-females-outperform.md) — related

@@ -58,3 +58,4 @@ The Berlin tracking study found the big-fish-little-pond effect was "only releva
 - [Educational certificates are the most important tracking feature shaping students' self-beliefs and school disengagement at the end of schooling](certificates-most-important-factor-self-beliefs-disengagement.md) — related
 - [Students with the intermediate school-leaving certificate report higher academic self-concepts, better perceived labor market chances, and less disengagement than students with the low certificate](intermediate-certificate-higher-self-beliefs-less-disengagement.md) — related
 - [Track level did not predict students' self-beliefs or school disengagement at the end of schooling](track-level-not-a-predictor-end-of-schooling.md) — related
+- [The study provides the first longitudinal evidence that ability grouping relates to mathematics interest development, corroborating the BFLPE for academic interest](bflpe-longitudinal-evidence-math-interest.md) — related

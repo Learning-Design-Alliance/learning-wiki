@@ -68,3 +68,4 @@ Point biserial discrimination, the correlation between the score on a particular
 - [Advanced undergraduate and graduate students average only 45% on the QMS, with good reliability and item discrimination](qms-average-score-45-percent-reliability-0-91.md) — related
 - [The final 25-item test shows good reliability and item discrimination, with post-test item difficulty ranging from 0.2 to 0.8 and point biserial discrimination from 0.21 to 0.48](test-psychometrics-difficulty-discrimination.md) — related
 - [QMCS Version 2.0 shows item difficulties from 0.27 to 0.91, Cronbach Alpha of 0.44, and Ferguson's delta of 0.93](qmcs-item-and-test-statistics-v2.md) — related
+- [Advanced undergraduate and graduate students average only 45% on the 31-item Quantum Mechanics Survey after relevant instruction](qms-45-percent-average-226-students.md) — related

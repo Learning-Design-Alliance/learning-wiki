@@ -52,3 +52,4 @@ Fully conditional HLM model testing classroom type (0 = general education, 1 = s
 - Higher study quality is associated with greater behavioral gains from the DRC in students with ADHD — related
 - [Non-overlap-based effect sizes averaging 0.59 to 0.94 support the DRC as a moderate- to highly-effective stand-alone intervention for students with ADHD](drc-nonoverlap-effect-sizes-059-to-094.md) — related
 - [A points system alone had no significant effect on outcomes in two of three studies that used only points](points-alone-no-significant-effect.md) — related
+- [A Daily Report Card intervention with teacher consultation improves classroom behavior and academic productivity in special education settings](drc-consultation-improves-classroom-behavior.md) — related

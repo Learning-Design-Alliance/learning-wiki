@@ -52,3 +52,4 @@ Multiple logistic regression on the imputed UKMED dataset (pooled n = 2720) pred
 - [Ethnicity effects on MRCS Part A are no longer independently predictive once all sociodemographic factors including socioeconomic and educational background are adjusted for](part-a-ethnicity-not-independent-full-adjustment.md) — related
 - [Successful completion rates of graduate entrants are about 95% and do not differ significantly between 4-year and 5-year medicine programme types](graduate-entrant-completion-95-percent-no-programme-type-difference.md) — related
 - [BME candidates performed less well than White candidates on all five assessments (P < .001)](bme-candidates-underperform-all-five-assessments.md) — related
+- [Ethnicity subgroup differences on the SJT are substantial and similar to those on cognitive ability tests, favouring White candidates](sjt-ethnicity-gap-similar-to-cognitive-tests.md) — related

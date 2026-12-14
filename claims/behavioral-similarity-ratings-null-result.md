@@ -47,3 +47,4 @@ Null result from the behavioral similarity probe, in which participants rated pa
 
 ## Related Claims
 - [GCL-raising activations did not improve learning outcomes: neither prompted imagination nor disfluency produced a significant task-performance advantage](gcl-activation-no-task-performance-effect.md) — related
+- [In the model, situation-model-based inferences start weak and rise slowly to high activation, while surface-similarity-based inferences acquire activation quickly but change little with further processing](model-based-versus-surface-based-inference-activation-dynamics.md) — related

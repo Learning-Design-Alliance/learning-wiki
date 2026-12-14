@@ -55,3 +55,4 @@ Correlation analysis (Table 2) in the same 36-player sample prints %BF–science
 - [Upper-limb strength and sprint speed show no correlation with academic performance in schoolchild handball players](upper-limb-strength-sprint-no-correlation-academic.md) — related
 - [Body fat percentage appears to hinder the predictive effect of fitness on academic achievement.](body-fat-hinders-fitness-gpa-effect.md) — related
 - [Physical fitness correlates positively with academic performance in secondary students](fitness-academic-positive-correlation.md) — related
+- [Body fat percentage shows no significant association with performance in any tested cognitive domain or with academic performance](body-fat-no-association-cognitive-academic.md) — reports the opposite

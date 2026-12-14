@@ -52,3 +52,4 @@ Response-time ANOVA from the behavioral results of the same fMRI experiment. The
 - [The numerical ratio effect in BOLD activity appears in superior parietal cortex in adults but in inferior frontal gyrus, precentral gyrus, and thalamus in children, with no group-level parietal ratio effect in children](ratio-effect-bold-regions-differ-developmentally.md) — related
 - [Numerosity comparison accuracy is ratio-dependent across grades three to five](numerosity-accuracy-ratio-dependent-grades-3-5.md) — related
 - [Accuracy on approximate addition decreases as ratio approaches 1, with a stronger ratio effect on the non-symbolic task](ratio-effect-approximate-addition.md) — related
+- [Magnitude comparison accuracy on the paper-and-pencil test improves with grade level, characterizing developmental change](grade-effect-magnitude-comparison-accuracy.md) — related

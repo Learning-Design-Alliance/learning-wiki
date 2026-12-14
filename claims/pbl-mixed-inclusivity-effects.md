@@ -50,3 +50,4 @@ From the review's Table 7 summary of personalization strategies and inclusivity 
 - [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](leaderboards-mixed-motivation-effects.md) — possibly the same claim (merge candidate)
 - [Points, badges, and leaderboards are the most prevalent and most effective gamification elements for intrinsic motivation](points-badges-leaderboards-most-effective.md) — reports the opposite
 - [Competitive gamification elements produced mixed motivation: badges and trophies demotivated some students and awards did not provide equal opportunities](leaderboard-badges-mixed-motivation-efl-gamification.md) — a narrower finding that bears on this claim
+- [Gamification effects differ across demographic groups: reported null effects for female students and leaderboard stereotype threat](gamification-demographic-group-differences.md) — related

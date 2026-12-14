@@ -52,3 +52,4 @@ Cross-sectional survey of 1520 Slovenian students in grades 4–6; teachers rate
 - [The Overall achievement model was significant, with EF deficits negative and physical activity and female gender positive (F(3169) = 19.65, p ≤ 0.001)](overall-aa-model-significant-three-variables.md) — related
 - [Multi-predictor regression models of total grade scores explain 30.5% of variance in females but only 4.3% in males](regression-fitness-academics-gender-variance.md) — related
 - [Minimal-intensity physical activity such as walking is positively associated with teacher-reported academic performance scores among Shanghai fifth-graders](minimal-intensity-activity-positive-teacher-reported-aps.md) — related
+- [Participation in organised leisure sports is associated with better reading comprehension and semantic memory but not mathematics](organised-leisure-sports-reading-semantic-memory.md) — a narrower finding that bears on this claim

@@ -53,3 +53,5 @@ Authors' interpretation in the Discussion, offered as a possible explanation ("I
 - [Fine motor skills show a significant moderate overall correlation (r = .329) with academic-cognitive skills in children and adolescents](fms-moderate-correlation-academic-cognitive.md) — reports the opposite
 - [The FiMS–GMS difference is larger for intelligence than for executive functions, where both motor skills show similar moderate links](intelligence-versus-executive-functions-motor-links.md) — reports the opposite
 - [Human Orrery activities with 10 to 16 year old children activate and link cognitive activities about kinematics and dynamics to sensori-motor activities](human-orrery-kinematics-sensorimotor-activation.md) — related
+- [Fine and gross motor skills are associated with better performance in all five tested cognitive domains in preadolescent children](motor-skills-associated-all-cognitive-domains-children.md) — related
+- [Fine motor skill, gross motor skill and exercise capacity are each associated with better mathematics and reading comprehension performance](motor-skills-exercise-capacity-predict-academic-achievement.md) — related

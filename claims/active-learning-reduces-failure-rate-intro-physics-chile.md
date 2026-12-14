@@ -55,3 +55,4 @@ Quasi-experimental pilot comparing 4 active-learning sections with 4 traditional
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [Students in traditionally taught Omani physics sections were more than 3.5 times as likely to fail as students in active-learning sections](mena-active-learning-lowers-failure-odds.md) — related
 - [Treatment-section students were likely to increase almost a point in their physics grades relative to Traditional-section students under similar conditions](treatment-section-higher-physics-grades.md) — related
+- [Prescribed active-learning course designs significantly lowered the failure rate in introductory biology compared with a modified Socratic version of the same course](prescribed-active-learning-lower-failure-rate-biology.md) — related

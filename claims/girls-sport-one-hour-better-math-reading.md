@@ -60,3 +60,4 @@ The review attributes this finding to Carlson et al.: sport-participating girls 
 - [Regular physical activity is significantly positively associated with academic performance in both French and mathematics](physical-activity-positive-academic-performance.md) — related
 - [Physical activity is positively associated with academic performance, but the article could not demonstrate an association for team sports specifically](physical-activity-associated-academic-performance-team-sports-not.md) — related
 - [Associations between physical activity and cognitive or academic performance are found more frequently in adolescent girls than in boys](pa-cognition-association-more-frequent-in-girls.md) — a broader claim this one bears on
+- [Participation in organised leisure sports is associated with better reading comprehension and semantic memory but not mathematics](organised-leisure-sports-reading-semantic-memory.md) — related

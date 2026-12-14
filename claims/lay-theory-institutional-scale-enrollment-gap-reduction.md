@@ -69,3 +69,4 @@ Same year-over-year comparisons: the treated-versus-untreated differences "produ
 - [Prematriculation lay theory interventions cut the first-year full-time enrollment gap at a public flagship university by 40%](lay-theory-cut-public-university-enrollment-gap-40-percent.md) — related
 - [A prematriculation social belonging intervention raised first-year full-time enrollment among urban charter graduates, while growth mindset alone did not](prematriculation-belonging-raised-charter-graduate-enrollment.md) — related
 - [Lay theory interventions increased disadvantaged students' mentor relationships, extracurricular involvement, and use of academic support services at the selective university roughly 11 months later](lay-theory-year-end-integration-selective-university.md) — related
+- [Social belonging interventions improve enrollment, persistence, and GPA for disadvantaged students across college contexts](social-belonging-intervention-college-outcomes.md) — related

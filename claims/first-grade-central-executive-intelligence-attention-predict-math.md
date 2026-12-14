@@ -53,3 +53,4 @@ Multilevel model of 177 children's achievement growth; intercept effects from Ta
 - [Phonological memory gains disappeared when central executive was controlled, but visuospatial memory gains remained substantial, suggesting different underlying mechanisms](phonological-gains-strategy-based-visuospatial-gains-persist.md) — related
 - [Math achievement at the end of first grade is predicted by fluid intelligence, visuospatial working memory, and symbolic numerical representation](math-achievement-t1-predictors.md) — related
 - [The central executive's benefit for mathematics emerges with grade level, reaching a 1.75 point advantage by fifth grade](central-executive-math-benefit-grows-with-grade.md) — related
+- [Working memory span scores increased substantially from first to fifth grade and differed across achievement groups, with a significant three-way group-by-year-by-component interaction](working-memory-growth-group-three-way-interaction.md) — related

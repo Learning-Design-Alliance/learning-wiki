@@ -52,3 +52,5 @@ Pre-registered online mixed-factor experiment with 481 younger and older adults 
 - [Both JOLs and JOFs reactively enhance cued recall of word pairs, with minimal difference between their reactivity effects](jol-jof-reactivity-word-pairs-cued-recall.md) — related
 - [Making JOLs improves cued recall of related word pairs relative to not making JOLs](jols-improve-cued-recall-related-pairs.md) — related
 - [Making JOLs does not influence free recall of either related or unrelated word pairs](jols-no-effect-free-recall.md) — reports the opposite
+- [On mixed lists in Experiment 2, the increased relatedness effect was driven primarily by positive reactivity](jol-mixed-list-positive-reactivity-exp2.md) — reports the opposite
+- [JOL reactivity is eliminated on pure lists of solely related or solely unrelated pairs](jol-reactivity-eliminated-pure-lists.md) — related

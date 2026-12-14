@@ -53,6 +53,7 @@ The ECAQ items were developed through a documented multi-stage process: a databa
 - [Use a two-round modified Delphi process with specialty Scientific Committees and a predefined consensus threshold to build national competency catalogs](modified-delphi-national-competency-catalog-strategy.md)
 - [Use a two-phase modified Delphi approach with a purposive voting panel to prioritize competencies](two-phase-modified-delphi-competency-prioritization.md)
 - [Multistage consensus process combining nominal-group scope definition, two-stage blinded screening, a modified Delphi process with anonymous voting plus structured online discussion, and blinded categorisation](multistage-delphi-core-set-process.md)
+- [Gather validity evidence for evaluation instruments early in study design and prioritize multi-institutional studies with higher-level outcomes](gather-validity-evidence-early-strategy.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ WWC synthesis across studies meeting standards: the college enrollment outcome a
 - [Linked learning communities show no discernible effects on any of five outcome domains for community college students in developmental education](linked-learning-communities-no-discernible-effects-five-domains.md) — related
 - [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — related
 - [Teacher-focused growth mindset interventions delivered to and by classroom teachers have so far shown no discernable effects on student achievement](teacher-mindset-interventions-null-effects.md) — related
+- [Mindset interventions show mixed effects in college: GPA gap closure in one study but no enrollment effect in another](mindset-intervention-college-mixed.md) — related

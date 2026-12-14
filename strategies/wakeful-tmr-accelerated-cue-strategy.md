@@ -17,7 +17,7 @@ sources:
 # Deliver task-congruent auditory cues during short wakeful rest intervals at a temporally accelerated rate to boost early motor learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 4 studies (4 causal), `q3` · 1 of 4 report an effect size · 2 claims rest on one study
 
 ## Description
 The strategy pairs motor practice with task-linked auditory cues replayed during brief wakeful rest intervals, with cue speed set faster than the learner's preceding practice speed. The article reports that "auditory stimuli presented at 1.3x the preceding practice speed during rest intervals improved early motor learning compared to stimuli presented at the same speed," and concludes that "optimizing sensory cue parameters during wakeful rest intervals actively promotes early motor learning." Cues must map onto the learned motor pattern, since random cues showed no benefit.

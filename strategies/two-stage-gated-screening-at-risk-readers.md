@@ -48,6 +48,7 @@ The article recommends a screening approach in which an initial reading screen i
 - [Response To Intervention](response-to-intervention.md)
 - [Multi-Tiered System of Supports (MTSS)](multi-tiered-system-of-supports-mtss.md)
 - [Use multiple evidence sources alongside benchmark scores when identifying students for intensive intervention](combine-screening-benchmarks-with-other-risk-factors.md)
+- [Provide preventative first-grade Tier 2 intervention in groups of three to four, 4-5 days per week for 20-30 weeks](first-grade-tier2-sufficient-intensity-specification.md)
 
 ## Examples
 -

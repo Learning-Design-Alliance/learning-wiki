@@ -99,3 +99,4 @@ Year-by-year analysis of the best-performing algorithm per study (Figure 8, RQ7)
 - [BERT-based models outperformed traditional machine learning models at predicting essay cohesion scores on both Portuguese datasets](bert-outperforms-traditional-cohesion.md) — a narrower finding that bears on this claim
 - [Multi-label annotation of toxic text yields higher alignment with external ML classifiers than forced single-label consensus, though not always higher inter-annotator agreement](multi-label-annotation-higher-classifier-alignment.md) — related
 - [DeSCA performs substantially worse on a selective coding task that includes an Other category than on the simulated exhaustive task](desca-lower-agreement-selective-coding.md) — related
+- [LLM prediction and generation performance is reliable for essay scoring, short-answer grading, and content generation](llm-prediction-generation-performance-reliable.md) — a narrower finding that bears on this claim

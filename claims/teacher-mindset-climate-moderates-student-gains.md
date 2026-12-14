@@ -55,3 +55,5 @@ The review reports Yeager et al.'s NSLM analysis of 9,167 students matched with 
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — related
 - [The growth mindset intervention did not improve students' GPA compared to control](mindset-intervention-no-gpa-improvement.md) — related
 - [Teacher-focused growth mindset interventions delivered to and by classroom teachers have so far shown no discernable effects on student achievement](teacher-mindset-interventions-null-effects.md) — related
+- [The intervention effect was stronger for students who began with more of a fixed mindset, especially in growth-mindset classrooms (0.16 grade points, p < .001)](baseline-fixed-mindset-students-benefit-most.md) — related
+- [The intervention raised math grades (0.11 grade points, p < .001) only in classrooms of teachers reporting more of a growth mindset, with no significant effect in classrooms of more fixed-mindset teachers](mindset-intervention-effect-only-growth-mindset-teachers.md) — possibly the same claim (merge candidate)

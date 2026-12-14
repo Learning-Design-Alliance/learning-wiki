@@ -49,3 +49,5 @@ The review summarizes a meta-analysis by Nguyen, McDaniel, and Whetzel (2005) on
 - [Constructed response formats sharply reduce White–Black subgroup differences on cognitive ability tests relative to multiple choice](constructed-response-reduces-white-black-differences.md) — related
 - [National demographic data show significant differential attainment on prescribing-related assessments by age, sex and ethnicity](differential-attainment-national-prescribing-assessments.md) — related
 - [Projected White-Black and White-Hispanic ability gaps roughly halve by 2060 while the Asian-White gap widens several-fold](naep-gap-projections-2060.md) — related
+- [Subgroup analyses show the largest SJT ethnicity gap is White–Asian whereas the largest cognitive-test gap is White–Black](sjt-cognitive-ethnicity-subgroup-patterns-differ.md) — a narrower finding that bears on this claim
+- [Ethnicity subgroup differences on the SJT are substantial and similar to those on cognitive ability tests, favouring White candidates](sjt-ethnicity-gap-similar-to-cognitive-tests.md) — related

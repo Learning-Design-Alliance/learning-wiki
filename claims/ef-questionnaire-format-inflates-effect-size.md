@@ -70,3 +70,4 @@ Sensitivity analysis of the same meta-analysis excluding questionnaire outcomes;
 - [Computerised task presentation attenuates the observed EF deficit in ASD overall and for Concept Formation and Response Inhibition](computerised-presentation-attenuates-ef-deficit.md) — related
 - [The strength of the relationship between metacognitive measures and academic achievement depends on the operationalisation, with think-aloud protocols correlating highly and self-report questionnaires weakly](protocol-type-moderates-metacognition-achievement-link.md) — related
 - [Year of publication significantly moderates EF impairment in ASD, with the overall effect gradually reducing since ASD's introduction](year-of-publication-reduces-ef-effect.md) — related
+- [Performance tasks assessing executive function are only weakly correlated with questionnaire measures of self-control, partly due to task impurity](task-impurity-weak-task-questionnaire-correlation.md) — related

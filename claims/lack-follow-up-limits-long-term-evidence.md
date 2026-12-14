@@ -56,3 +56,4 @@ The review's synthesis found that "Long‐term follow‐up studies provided inco
 - [Evidence for bootcamp benefits is limited by absent control groups, self-reported subjective measures and lack of long-term follow-up](bootcamp-evidence-limits-no-control-no-followup.md) — a narrower finding that bears on this claim
 - [Students reported that the flipped classroom with clinical scenarios helped them remember material longer and achieve deeper understanding of basic and clinical science concepts](flipped-scenario-deeper-understanding-student-report.md) — related
 - [Hybrid-PBL is associated with improved long-term retention of knowledge in a five-year follow-up of the same biology cohort](h-pbl-long-term-retention-carrio.md) — related
+- [The review finds insufficient evidence to support the long-term benefits of gamification in educational contexts](insufficient-evidence-long-term-benefits-gamification.md) — a broader claim this one bears on

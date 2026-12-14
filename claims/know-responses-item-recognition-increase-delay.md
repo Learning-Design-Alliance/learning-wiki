@@ -52,3 +52,4 @@ Analyses of know responses in the same two remember/know experiments (50 student
 - [Overall forgetting rates are similar for item and associative recognition over retention intervals up to 7 days](item-associative-similar-long-term-forgetting.md) — related
 - [Overlearning of associative structures reduced contextual recollection, with remember responses declining over 302 days](overlearning-declines-remember-responses-decontextualization.md) — related
 - [Synonym fillers do not increase false alarm rates or confidence in false alarms in delayed recognition](synonym-fillers-do-not-increase-false-alarms.md) — related
+- [Corrected associative recognition was greater for easy than for difficult items, driven primarily by fewer false alarms](exp2-associative-recognition-easy-advantage.md) — related

@@ -69,3 +69,6 @@ Hierarchical-regression analysis predicting the τ parameter; the article report
 ## Related Claims
 - [WMC and TUT rate each account for shared and unique variance in Standard SART accuracy and RT variability](wmc-and-tut-shared-unique-variance-sart.md) — related
 - [WMC predicts SART performance and TUT rate in the Standard SART but not in the Vigilance SART](wmc-predicts-performance-and-tut-only-in-standard-sart.md) — related
+- [An executive-attention factor (variance common to WMC and attention-control tasks) predicts comprehension both directly and indirectly through mind wandering](executive-attention-factor-predicts-comprehension-via-tut.md) — related
+- [Mind wandering partially mediates the relationship between WMC and reading comprehension](mind-wandering-partially-mediates-wmc-comprehension.md) — related
+- [In a prior SART study, mind-wandering rate accounted for about half of WMC's shared variance with task performance](tut-partially-mediates-wmc-sart-performance.md) — related

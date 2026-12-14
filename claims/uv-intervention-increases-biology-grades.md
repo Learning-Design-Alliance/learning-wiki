@@ -56,3 +56,4 @@ Randomized double-blind experiment with 577 students in three sections of introd
 - [Communicating utility value to parents increased teens' math and science course-taking in high school](parent-utility-value-intervention-course-taking.md) — related
 - [A utility-value writing intervention in introductory biology benefited all students and especially first-generation underrepresented minority students](utility-value-intervention-intro-biology-first-gen-urm.md) — related
 - [Utility-value writing interventions enhance science interest and grades for students with low success expectancies](utility-value-writing-intervention-science-interest.md) — related
+- [Utility-value intervention dosage: at least one assignment improved grades and STEM persistence, with three assignments yielding the highest grades](utility-value-dosage-stem-persistence.md) — a broader claim this one bears on

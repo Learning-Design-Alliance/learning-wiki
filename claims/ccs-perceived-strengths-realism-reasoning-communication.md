@@ -68,3 +68,4 @@ Qualitative thematic analysis of reflective narratives from 103 students, coded 
 - [Students' perceptions of the simulated learning environment cluster into three positive themes (preparation for professional practice, exposure to different body types, positive challenge) and two negative themes (lack of feedback, stressful situation)](sp-perceptions-five-themes.md) — related
 - [Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving](web-simulation-valued-themes.md) — related
 - [Team-based learning facilitates critical reasoning and team working, empowering nurses to provide safe care with confidence](tbl-facilitates-critical-reasoning-and-team-working.md) — related
+- [PBL empowers learners to conduct research, integrate theory and practice, and apply knowledge and skills to a defined problem](pbl-empowers-research-theory-practice-integration.md) — related

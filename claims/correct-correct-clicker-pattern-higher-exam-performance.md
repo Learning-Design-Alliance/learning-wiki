@@ -74,3 +74,5 @@ Post hoc contrast from the same vote-pattern model on isomorphic exam questions;
 - [Perceived deepening of knowledge and confidence in answers did not significantly predict exam scores](participation-perceptions-not-predicting-exam-scores.md) — related
 - [Answer accuracy rose from pre-discussion to post-discussion across classes and question difficulty levels in one uncontrolled pre-post study](peer-discussion-improves-accuracy-pre-to-post.md) — related
 - [Correct-vote switching after peer discussion depends strongly on whether the peer answered correctly, but subsequent isomorphic-question success is similar across peer-correctness subgroups](peer-answer-correctness-moderates-vote-switching.md) — related
+- [Individual thinking and voting before peer discussion improve students' engagement and discussion quality, so steps 2 and 3 should not be skipped](pi-individual-voting-before-discussion-matters.md) — related
+- [Learning gains after peer discussion reflect more than copying, but revote improvements may overestimate understanding](pi-peer-discussion-more-than-copying.md) — related

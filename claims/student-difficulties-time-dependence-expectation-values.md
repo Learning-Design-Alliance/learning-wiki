@@ -95,3 +95,4 @@ Same written survey probing confusion between stationary states and eigenstates 
 - [Most students incorrectly assume the probability distribution for an energy measurement depends on time](students-assume-energy-measurement-probability-time-dependent.md) — related
 - [Maps based on relations between observables make explicit the eigenstate and commutation knowledge that textbooks underemphasize and students struggle to acquire](observable-relation-maps-eigenstate-difficulties.md) — a broader claim this one bears on
 - [Topic-level co-construction was highest for commutators/compatibility (33%) and eigenstates (31%) and lowest for Hilbert space dimensionality (8%) and expectation values (15%)](qm-topic-co-construction-commutators-highest.md) — related
+- [Students conflate stationary states with eigenstates of any observable and misjudge the time dependence of non-stationary states](stationary-state-misconceptions-qms.md) — related

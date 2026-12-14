@@ -50,3 +50,4 @@ Generalized linear mixed model analysis of coded homework explanations (binary c
 - [Students answering both clicker votes correctly score significantly higher on isomorphic exam questions than all other vote patterns](correct-correct-clicker-pattern-higher-exam-performance.md) — related
 - [Homework explanations demonstrating understanding predict better isomorphic exam performance across all quartiles](homework-explanation-quality-predicts-exam-performance.md) — related
 - [Descriptive patterns trend toward the Clicker Group, with higher score variability suggesting clickers may benefit some learners more than others](clicker-group-descriptive-trend-individual-differences.md) — related
+- [Individual thinking and voting before peer discussion improve students' engagement and discussion quality, so steps 2 and 3 should not be skipped](pi-individual-voting-before-discussion-matters.md) — related

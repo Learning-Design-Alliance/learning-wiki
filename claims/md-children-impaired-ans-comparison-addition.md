@@ -73,3 +73,6 @@ The same ANCOVA battery found the TA group "showed better performance in exact c
 - [First graders with MLD are slower than typically achieving peers on symbolic but not non-symbolic numerical magnitude comparison](mld-symbolic-comparison-slower-first-grade.md) — reports the opposite
 - [Children with MLD and LA are less accurate than TA children on symbolic but not non-symbolic approximate addition](symbolic-approximate-addition-group-deficit.md) — reports the opposite
 - [People with MLD show lower number sense than typically developing peers (g = 0.88), with the largest deficits on mapping tasks](mld-number-sense-deficit-mapping-largest.md) — a broader claim this one bears on
+- [Neither w nor cv differentiates low-achieving from typically-achieving students, suggesting the ANS deficit is specific to MLD](ans-measures-do-not-differentiate-low-from-typical-achievers.md) — reports the opposite
+- [Ninth graders with MLD have significantly poorer ANS acuity (higher w) than low-, typically-, and high-achieving peers, controlling for concurrent domain-general skills](mld-poorer-ans-acuity-weber-fraction.md) — related
+- [Students with MLD also show poorer mapping precision between ANS representations and number words (higher cv) than all peer groups](mld-poorer-ans-number-word-mapping-cv.md) — related

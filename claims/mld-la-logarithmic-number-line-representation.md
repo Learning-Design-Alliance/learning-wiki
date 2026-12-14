@@ -67,3 +67,4 @@ Fit-accuracy analysis of log-classified number line trials in the same sample, w
 - [LA children's deficits cluster in number line log reliance, number set fluency, and addition fact retrieval, with most LA children far below the TA mean on these measures](la-circumscribed-deficits-fluency-retrieval.md) — a broader claim this one bears on
 - [Between second and fourth grade, estimates shift from logarithmic to linear, with the greatest improvement near 150 where the two representations diverge most](age-shift-log-to-linear-near-150.md) — related
 - [Children with MLD are less accurate than LA peers at identifying targeted number-set information, and TA children are faster and more accurate than both](mld-number-sets-fluency-deficit.md) — related
+- [Number line estimation deficits: the TA-LA gap closed by fifth grade, while the TA-MLD gap narrowed but remained significant through fifth grade](number-line-gap-closure-mld-la.md) — related

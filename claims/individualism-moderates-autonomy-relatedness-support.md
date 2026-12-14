@@ -51,3 +51,5 @@ Moderation analyses within the meta-analytic database. The review reports that t
 - [Student age and sample gender composition moderate associations between motivation antecedents and motivation types](age-gender-moderate-motivation-antecedents.md) — related
 - [Meta-analytic evidence supports autonomy's universality, with student and teacher autonomy predicting better outcomes across cultures](autonomy-universality-meta-analytic-support.md) — related
 - [Interpersonal supports for autonomy, competence, and relatedness are strongly positively related to satisfaction of those needs and strongly negatively related to their frustration](need-supports-relate-to-need-satisfaction-and-frustration.md) — related
+- [BPNT's universality claim is 'universality without uniformity': need effects hold across demographics and cultures while pathways to fulfillment vary](bpnt-universality-without-uniformity.md) — reports the opposite
+- [Need satisfaction predicts well-being across cultures, supporting SDT's universality claim](need-satisfaction-wellbeing-universality.md) — reports the opposite

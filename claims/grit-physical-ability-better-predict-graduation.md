@@ -50,3 +50,4 @@ Binary logistic regression on 4-y graduation (about 81 of every 100 cadets gradu
 - [Grit is the only reliable pretraining predictor of completing Beast Barracks initiation training](grit-only-predictor-beast-barracks-completion.md) — related
 - [Grit contributes only modestly to military, academic, and physical performance grades](grit-modest-predictor-of-gpas.md) — related
 - [No reliable interactions among grit, cognitive ability, and physical ability in predicting success](no-interactions-grit-cognitive-physical-ability.md) — related
+- [Grit predicts completion of challenging long-term goals such as on-time graduation, military retention, and teacher retention and effectiveness](grit-predicts-goal-completion.md) — related

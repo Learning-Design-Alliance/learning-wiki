@@ -54,3 +54,4 @@ Correlational analysis of a nationally representative sample of more than 14,000
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — related
 - [Growth mindset shifts indirectly predicted higher final 10th-grade averages, though the total effect on grades was not significant](mindset-indirect-effect-grades.md) — related
 - [Growth mindset is positively correlated with academic achievement in large generalizable samples, with stronger associations among struggling students](mindset-achievement-correlation-large-samples.md) — related
+- [The student growth mindset intervention positively interacts with math teachers' growth mindsets in predicting 9th-grade math grades (B = .09, p = .005)](growth-mindset-intervention-teacher-mindset-interaction.md) — related

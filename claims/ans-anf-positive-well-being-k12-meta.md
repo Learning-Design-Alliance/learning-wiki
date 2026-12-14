@@ -49,3 +49,4 @@ Random-effects multilevel meta-analysis (RVE) of correlations from 90 reports on
 - [Autonomy need satisfaction and autonomy need frustration are each negatively correlated with outcomes among K-12 youth (ill-being and well-being respectively)](ans-anf-negative-outcomes-k12-meta.md) — possibly the same claim (merge candidate)
 - [Consistent with the dual process model, autonomy-outcome correlations are stronger when the valence of need experience and outcome match](dual-process-matched-valence-stronger-k12.md) — related
 - [Study region significantly moderates the ANS-well-being correlation among K-12 youth, with the abstract reporting a stronger association in East Asian contexts](region-moderates-ans-wellbeing-k12.md) — related
+- [Need frustration relates uniquely to ill-being after controlling for need satisfaction, including an objective immunological marker](need-frustration-uniquely-predicts-ill-being.md) — related

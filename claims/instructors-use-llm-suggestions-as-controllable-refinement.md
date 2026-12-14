@@ -62,3 +62,4 @@ Observational data from three instructors teaching in VR with LumiNote, drawing 
 - [Instructors were open to AI grading assistance but emphasized maintaining human control over key parts of the grading workflow](ai-suitable-standardized-not-subjective-grading.md) — a narrower finding that bears on this claim
 - [LLM-generated resources frequently failed expert acceptance, suggesting LLMs may overlook intended learning outcomes when tailoring resources](llm-generated-resources-fail-expert-acceptance.md) — related
 - [Teachers developed conceptual awareness of generative AI's probabilistic modeling and shifted from viewing AI as a static black box](teachers-conceptual-awareness-genai-probabilistic-modeling.md) — related
+- [The authors recommend a hybrid AI-human framework in which AI drafts MCQs and experts review, refine and validate them](hybrid-ai-human-mcq-workflow-recommendation.md) — related

@@ -67,3 +67,4 @@ Responder analysis using parent CGI-I ratings covarying baseline CGI-Severity in
 - [Organizational skills training (OST) is superior to wait-list control on parent-, teacher- and child-rated organizational functioning and on academic, homework and family outcomes in children with ADHD](ost-beats-waitlist-organization-adhd-children.md) — related
 - [OST was superior to the performance-based intervention PATHKO only on parent-rated organizational functioning, with the treatments largely comparable on other outcomes](ost-pathko-differ-only-parent-coss.md) — related
 - [PATHKO, a performance-based contingency management intervention, was superior to wait-list control on most outcomes but not on academic proficiency or the BASC](pathko-beats-waitlist-except-academic-proficiency.md) — related
+- [Organization training met criteria for a well-established treatment for youth with ADHD](organization-training-well-established-adhd.md) — a broader claim this one bears on
