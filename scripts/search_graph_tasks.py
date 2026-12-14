@@ -99,8 +99,8 @@ def chat(model, prompt, max_tokens=400):
             if r.status_code == 200:
                 d = r.json()
                 txt = d["choices"][0]["message"].get("content")
-                if txt:
-                    return txt, float((d.get("usage") or {}).get("cost") or 0)
+                # an empty reply is a reply: the caller's parse check decides, and retries once
+                return txt or "", float((d.get("usage") or {}).get("cost") or 0)
         except Exception:
             pass
         time.sleep(4 * (attempt + 1))
@@ -234,8 +234,8 @@ def cmd_route(_):
     qs = queries()
 
     def one(q):
-        fam, c1 = ask_json(ROUTER_MODEL, rt.replace("{query}", q["query"]), check_family, 20)
-        tags, c2 = ask_json(ROUTER_MODEL, tg.replace("{query}", q["query"]), check_tags, 200)
+        fam, c1 = ask_json(ROUTER_MODEL, rt.replace("{query}", q["query"]), check_family, 1000)
+        tags, c2 = ask_json(ROUTER_MODEL, tg.replace("{query}", q["query"]), check_tags, 1000)
         return {"id": q["id"], "router_family": fam, "tags": tags}, c1 + c2
 
     cost = 0.0
