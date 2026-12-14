@@ -481,6 +481,12 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
    This reverses the standing rule "Do not clean up `evidence_strength:`" (under *Evidence markers are
    the evidence layer*), so it needs the maintainer.
 9. **Fix slugs that contradict their titles** (a claim whose slug states the opposite of its finding).
+10. **Semantic search** (from `eval/search/signals/`, 2026-12-13). On 73 held-out designer queries, page embeddings
+    (`qwen/qwen3-embedding-8b`) beat today's keyword search: nDCG@10 0.827 against 0.593, Δ +0.235 [0.187, 0.286],
+    with the largest gain on indirect-hop queries. Wiring it in needs page vectors kept current by each batch. The
+    graphon term this study was built to test, a block model on the link graph, was **not kept**: tuned weight 0,
+    test Δ 0.000. Do not re-run it as it stands. A new design (larger k, block co-membership in place of density)
+    is a new pre-registered study with new queries.
 
 ---
 

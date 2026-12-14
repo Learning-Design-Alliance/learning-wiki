@@ -1,0 +1,10 @@
+{
+  "second_judge": "z-ai/glm-5.3-flash",
+  "sample": "seeded 15% of judged pairs (1,730 drawn)",
+  "pairs_with_both_grades": 1632,
+  "quadratic_weighted_kappa": 0.744,
+  "exact_agreement": 0.6,
+  "agreement_at_relevant_cut_grade_ge_2": 0.81,
+  "cost_usd": 0.22,
+  "note": "98 sampled pairs got no usable second grade and are left out; a repeated pair counts once."
+}
