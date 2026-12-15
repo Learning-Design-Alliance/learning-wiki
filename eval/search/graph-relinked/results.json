@@ -1,0 +1,747 @@
+{
+ "families": {
+  "A": {
+   "tune": {
+    "queries_with_relevant": 40,
+    "queries": 40,
+    "mean": {
+     "K": 0.3737,
+     "S": 0.5765,
+     "G1": 0.5761,
+     "G2": 0.5856,
+     "G2-route": 0.5856,
+     "S-unfiltered": 0.4558
+    },
+    "by_phrasing": {
+     "named": {
+      "K": 0.4023,
+      "S": 0.5934,
+      "G1": 0.5934,
+      "G2": 0.598,
+      "G2-route": 0.598,
+      "S-unfiltered": 0.4915
+     },
+     "described": {
+      "K": 0.3452,
+      "S": 0.5597,
+      "G1": 0.5588,
+      "G2": 0.5732,
+      "G2-route": 0.5732,
+      "S-unfiltered": 0.42
+     }
+    }
+   },
+   "test": {
+    "queries_with_relevant": 20,
+    "queries": 20,
+    "mean": {
+     "K": 0.3805,
+     "S": 0.584,
+     "G1": 0.584,
+     "G2": 0.5955,
+     "G2-route": 0.5955,
+     "S-unfiltered": 0.4851
+    },
+    "by_phrasing": {
+     "named": {
+      "K": 0.4182,
+      "S": 0.6603,
+      "G1": 0.6603,
+      "G2": 0.6691,
+      "G2-route": 0.6691,
+      "S-unfiltered": 0.5205
+     },
+     "described": {
+      "K": 0.3429,
+      "S": 0.5077,
+      "G1": 0.5077,
+      "G2": 0.5219,
+      "G2-route": 0.5219,
+      "S-unfiltered": 0.4497
+     }
+    }
+   },
+   "comparisons": {
+    "G2-route - S": {
+     "mean_diff": 0.0115,
+     "queries": 20,
+     "ci95": [
+      -0.0075,
+      0.0293
+     ],
+     "p_one_sided": 0.1116
+    },
+    "G2 - S": {
+     "mean_diff": 0.0115,
+     "queries": 20,
+     "ci95": [
+      -0.0075,
+      0.0293
+     ],
+     "p_one_sided": 0.1116
+    },
+    "G2 - G1": {
+     "mean_diff": 0.0115,
+     "queries": 20,
+     "ci95": [
+      -0.0075,
+      0.0293
+     ],
+     "p_one_sided": 0.1116
+    },
+    "G1 - S": {
+     "mean_diff": 0.0,
+     "queries": 20,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p_one_sided": 1.0
+    },
+    "S - K": {
+     "mean_diff": 0.2035,
+     "queries": 20,
+     "ci95": [
+      0.1298,
+      0.2759
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2-route - K": {
+     "mean_diff": 0.215,
+     "queries": 20,
+     "ci95": [
+      0.1456,
+      0.2839
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2 - K": {
+     "mean_diff": 0.215,
+     "queries": 20,
+     "ci95": [
+      0.1456,
+      0.2839
+     ],
+     "p_one_sided": 0.0
+    },
+    "S - S-unfiltered": {
+     "mean_diff": 0.0989,
+     "queries": 20,
+     "ci95": [
+      0.0661,
+      0.1321
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2-route - S-unfiltered": {
+     "mean_diff": 0.1104,
+     "queries": 20,
+     "ci95": [
+      0.0759,
+      0.1434
+     ],
+     "p_one_sided": 0.0
+    }
+   },
+   "testable": true,
+   "decision": "see confirmatory"
+  },
+  "B": {
+   "tune": {
+    "queries_with_relevant": 40,
+    "queries": 40,
+    "mean": {
+     "K": 0.0861,
+     "S": 0.4989,
+     "G1": 0.4603,
+     "G2": 0.5197,
+     "G2-route": 0.5197,
+     "S-unfiltered": 0.2888
+    },
+    "by_phrasing": {
+     "named": {
+      "K": 0.0956,
+      "S": 0.5003,
+      "G1": 0.4775,
+      "G2": 0.5285,
+      "G2-route": 0.5285,
+      "S-unfiltered": 0.3146
+     },
+     "described": {
+      "K": 0.0766,
+      "S": 0.4975,
+      "G1": 0.4431,
+      "G2": 0.5109,
+      "G2-route": 0.5109,
+      "S-unfiltered": 0.263
+     }
+    }
+   },
+   "test": {
+    "queries_with_relevant": 20,
+    "queries": 20,
+    "mean": {
+     "K": 0.1022,
+     "S": 0.5288,
+     "G1": 0.5311,
+     "G2": 0.5484,
+     "G2-route": 0.5484,
+     "S-unfiltered": 0.3528
+    },
+    "by_phrasing": {
+     "named": {
+      "K": 0.1539,
+      "S": 0.5582,
+      "G1": 0.59,
+      "G2": 0.6008,
+      "G2-route": 0.6008,
+      "S-unfiltered": 0.492
+     },
+     "described": {
+      "K": 0.0506,
+      "S": 0.4994,
+      "G1": 0.4722,
+      "G2": 0.4961,
+      "G2-route": 0.4961,
+      "S-unfiltered": 0.2136
+     }
+    }
+   },
+   "comparisons": {
+    "G2-route - S": {
+     "mean_diff": 0.0197,
+     "queries": 20,
+     "ci95": [
+      -0.0003,
+      0.0436
+     ],
+     "p_one_sided": 0.0266
+    },
+    "G2 - S": {
+     "mean_diff": 0.0197,
+     "queries": 20,
+     "ci95": [
+      -0.0003,
+      0.0436
+     ],
+     "p_one_sided": 0.0266
+    },
+    "G2 - G1": {
+     "mean_diff": 0.0173,
+     "queries": 20,
+     "ci95": [
+      -0.0281,
+      0.0671
+     ],
+     "p_one_sided": 0.2374
+    },
+    "G1 - S": {
+     "mean_diff": 0.0023,
+     "queries": 20,
+     "ci95": [
+      -0.0522,
+      0.0509
+     ],
+     "p_one_sided": 0.4545
+    },
+    "S - K": {
+     "mean_diff": 0.4266,
+     "queries": 20,
+     "ci95": [
+      0.3329,
+      0.5271
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2-route - K": {
+     "mean_diff": 0.4462,
+     "queries": 20,
+     "ci95": [
+      0.3535,
+      0.5444
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2 - K": {
+     "mean_diff": 0.4462,
+     "queries": 20,
+     "ci95": [
+      0.3535,
+      0.5444
+     ],
+     "p_one_sided": 0.0
+    },
+    "S - S-unfiltered": {
+     "mean_diff": 0.176,
+     "queries": 20,
+     "ci95": [
+      0.1199,
+      0.2318
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2-route - S-unfiltered": {
+     "mean_diff": 0.1956,
+     "queries": 20,
+     "ci95": [
+      0.1468,
+      0.2442
+     ],
+     "p_one_sided": 0.0
+    }
+   },
+   "testable": true,
+   "decision": "see confirmatory"
+  },
+  "C": {
+   "tune": {
+    "queries_with_relevant": 40,
+    "queries": 40,
+    "mean": {
+     "K": 0.3269,
+     "S": 0.8017,
+     "G1": 0.8101,
+     "G2": 0.8106,
+     "G2-route": 0.8106,
+     "S-unfiltered": 0.804
+    },
+    "by_phrasing": {
+     "named": {
+      "K": 0.2924,
+      "S": 0.7678,
+      "G1": 0.7806,
+      "G2": 0.7828,
+      "G2-route": 0.7828,
+      "S-unfiltered": 0.7678
+     },
+     "described": {
+      "K": 0.3613,
+      "S": 0.8355,
+      "G1": 0.8397,
+      "G2": 0.8385,
+      "G2-route": 0.8385,
+      "S-unfiltered": 0.8401
+     }
+    }
+   },
+   "test": {
+    "queries_with_relevant": 20,
+    "queries": 20,
+    "mean": {
+     "K": 0.2509,
+     "S": 0.7861,
+     "G1": 0.7834,
+     "G2": 0.7893,
+     "G2-route": 0.7901,
+     "S-unfiltered": 0.7986
+    },
+    "by_phrasing": {
+     "named": {
+      "K": 0.2609,
+      "S": 0.7518,
+      "G1": 0.749,
+      "G2": 0.7545,
+      "G2-route": 0.7561,
+      "S-unfiltered": 0.7768
+     },
+     "described": {
+      "K": 0.241,
+      "S": 0.8204,
+      "G1": 0.8178,
+      "G2": 0.8242,
+      "G2-route": 0.8242,
+      "S-unfiltered": 0.8204
+     }
+    }
+   },
+   "comparisons": {
+    "G2-route - S": {
+     "mean_diff": 0.004,
+     "queries": 20,
+     "ci95": [
+      -0.0048,
+      0.0125
+     ],
+     "p_one_sided": 0.1748
+    },
+    "G2 - S": {
+     "mean_diff": 0.0032,
+     "queries": 20,
+     "ci95": [
+      -0.0055,
+      0.0116
+     ],
+     "p_one_sided": 0.221
+    },
+    "G2 - G1": {
+     "mean_diff": 0.006,
+     "queries": 20,
+     "ci95": [
+      -0.0054,
+      0.0173
+     ],
+     "p_one_sided": 0.1469
+    },
+    "G1 - S": {
+     "mean_diff": -0.0027,
+     "queries": 20,
+     "ci95": [
+      -0.0142,
+      0.0082
+     ],
+     "p_one_sided": 0.6824
+    },
+    "S - K": {
+     "mean_diff": 0.5352,
+     "queries": 20,
+     "ci95": [
+      0.4717,
+      0.6034
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2-route - K": {
+     "mean_diff": 0.5392,
+     "queries": 20,
+     "ci95": [
+      0.4736,
+      0.6093
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2 - K": {
+     "mean_diff": 0.5384,
+     "queries": 20,
+     "ci95": [
+      0.4726,
+      0.609
+     ],
+     "p_one_sided": 0.0
+    },
+    "S - S-unfiltered": {
+     "mean_diff": -0.0125,
+     "queries": 20,
+     "ci95": [
+      -0.0375,
+      0.0
+     ],
+     "p_one_sided": 1.0
+    },
+    "G2-route - S-unfiltered": {
+     "mean_diff": -0.0085,
+     "queries": 20,
+     "ci95": [
+      -0.0364,
+      0.0098
+     ],
+     "p_one_sided": 0.7105
+    }
+   },
+   "testable": true,
+   "decision": "see confirmatory"
+  },
+  "D": {
+   "tune": {
+    "queries_with_relevant": 40,
+    "queries": 40,
+    "mean": {
+     "K": 0.2428,
+     "S": 0.5106,
+     "G1": 0.5179,
+     "G2": 0.5434,
+     "G2-route": 0.5434,
+     "S-unfiltered": 0.0404
+    },
+    "by_phrasing": {
+     "named": {
+      "K": 0.2438,
+      "S": 0.5061,
+      "G1": 0.5119,
+      "G2": 0.5402,
+      "G2-route": 0.5402,
+      "S-unfiltered": 0.0339
+     },
+     "described": {
+      "K": 0.2418,
+      "S": 0.5152,
+      "G1": 0.5239,
+      "G2": 0.5466,
+      "G2-route": 0.5466,
+      "S-unfiltered": 0.0469
+     }
+    }
+   },
+   "test": {
+    "queries_with_relevant": 20,
+    "queries": 20,
+    "mean": {
+     "K": 0.2021,
+     "S": 0.5772,
+     "G1": 0.5872,
+     "G2": 0.563,
+     "G2-route": 0.563,
+     "S-unfiltered": 0.0728
+    },
+    "by_phrasing": {
+     "named": {
+      "K": 0.1662,
+      "S": 0.6247,
+      "G1": 0.6175,
+      "G2": 0.6085,
+      "G2-route": 0.6085,
+      "S-unfiltered": 0.0788
+     },
+     "described": {
+      "K": 0.238,
+      "S": 0.5298,
+      "G1": 0.557,
+      "G2": 0.5175,
+      "G2-route": 0.5175,
+      "S-unfiltered": 0.0669
+     }
+    }
+   },
+   "comparisons": {
+    "G2-route - S": {
+     "mean_diff": -0.0142,
+     "queries": 20,
+     "ci95": [
+      -0.0865,
+      0.0442
+     ],
+     "p_one_sided": 0.6496
+    },
+    "G2 - S": {
+     "mean_diff": -0.0142,
+     "queries": 20,
+     "ci95": [
+      -0.0865,
+      0.0442
+     ],
+     "p_one_sided": 0.6496
+    },
+    "G2 - G1": {
+     "mean_diff": -0.0242,
+     "queries": 20,
+     "ci95": [
+      -0.0984,
+      0.037
+     ],
+     "p_one_sided": 0.7552
+    },
+    "G1 - S": {
+     "mean_diff": 0.01,
+     "queries": 20,
+     "ci95": [
+      -0.0261,
+      0.0474
+     ],
+     "p_one_sided": 0.2996
+    },
+    "S - K": {
+     "mean_diff": 0.3752,
+     "queries": 20,
+     "ci95": [
+      0.2621,
+      0.4849
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2-route - K": {
+     "mean_diff": 0.3609,
+     "queries": 20,
+     "ci95": [
+      0.2531,
+      0.4683
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2 - K": {
+     "mean_diff": 0.3609,
+     "queries": 20,
+     "ci95": [
+      0.2531,
+      0.4683
+     ],
+     "p_one_sided": 0.0
+    },
+    "S - S-unfiltered": {
+     "mean_diff": 0.5044,
+     "queries": 20,
+     "ci95": [
+      0.4303,
+      0.5747
+     ],
+     "p_one_sided": 0.0
+    },
+    "G2-route - S-unfiltered": {
+     "mean_diff": 0.4902,
+     "queries": 20,
+     "ci95": [
+      0.4158,
+      0.5618
+     ],
+     "p_one_sided": 0.0
+    }
+   },
+   "testable": true,
+   "decision": "see confirmatory"
+  }
+ },
+ "judged_pairs": 33546,
+ "confirmatory": [
+  {
+   "family": "A",
+   "comparison": "S - S-unfiltered",
+   "mean_diff": 0.0989,
+   "ci95": [
+    0.0661,
+    0.1321
+   ],
+   "p_one_sided": 0.0,
+   "holm_alpha_one_sided": 0.005,
+   "holm_lower": 0.056,
+   "decision": "supported"
+  },
+  {
+   "family": "D",
+   "comparison": "S - S-unfiltered",
+   "mean_diff": 0.5044,
+   "ci95": [
+    0.4303,
+    0.5747
+   ],
+   "p_one_sided": 0.0,
+   "holm_alpha_one_sided": 0.00625,
+   "holm_lower": 0.4102,
+   "decision": "supported"
+  },
+  {
+   "family": "B",
+   "comparison": "G2-route - S",
+   "mean_diff": 0.0197,
+   "ci95": [
+    -0.0003,
+    0.0436
+   ],
+   "p_one_sided": 0.0266,
+   "holm_alpha_one_sided": 0.00833,
+   "holm_lower": -0.0038,
+   "decision": "not supported"
+  },
+  {
+   "family": "A",
+   "comparison": "G2-route - S",
+   "mean_diff": 0.0115,
+   "ci95": [
+    -0.0075,
+    0.0293
+   ],
+   "p_one_sided": 0.1116,
+   "holm_alpha_one_sided": 0.0125,
+   "holm_lower": -0.0103,
+   "decision": "not supported"
+  },
+  {
+   "family": "D",
+   "comparison": "G2-route - S",
+   "mean_diff": -0.0142,
+   "ci95": [
+    -0.0865,
+    0.0442
+   ],
+   "p_one_sided": 0.6496,
+   "holm_alpha_one_sided": 0.025,
+   "holm_lower": -0.0865,
+   "decision": "not supported"
+  }
+ ],
+ "router_accuracy_test": 0.9875,
+ "params": {
+  "A": {
+   "G1": {
+    "m": 20,
+    "tune": 0.5760826441788466
+   },
+   "G2": {
+    "m": 5,
+    "hops": 2,
+    "lam_e": 0.4,
+    "lam_s": 0.0,
+    "w": [
+     1.0,
+     0.5,
+     1.0,
+     1.0,
+     0.0
+    ]
+   },
+   "G2_tune": 0.585614131165152,
+   "S_tune": 0.5765370783802677
+  },
+  "B": {
+   "G1": {
+    "m": 20,
+    "tune": 0.46028445097287
+   },
+   "G2": {
+    "m": 10,
+    "hops": 2,
+    "lam_e": 0.2,
+    "lam_s": 0.0,
+    "w": [
+     1.0,
+     0.5,
+     1.0,
+     0.5,
+     0.5
+    ]
+   },
+   "G2_tune": 0.519710729702836,
+   "S_tune": 0.4989027708100252
+  },
+  "C": {
+   "G1": {
+    "m": 10,
+    "tune": 0.8101433453523184
+   },
+   "G2": {
+    "m": 10,
+    "hops": 2,
+    "lam_e": 0.1,
+    "lam_s": 0.0,
+    "w": [
+     1.0,
+     0.5,
+     0.0,
+     1.0,
+     0.5
+    ]
+   },
+   "G2_tune": 0.8106480488038075,
+   "S_tune": 0.8016653122931494
+  },
+  "D": {
+   "G1": {
+    "m": 20,
+    "tune": 0.5178959859130645
+   },
+   "G2": {
+    "m": 20,
+    "hops": 1,
+    "lam_e": 0.5,
+    "lam_s": 0.0,
+    "w": [
+     0.0,
+     0.5,
+     0.0,
+     1.0,
+     1.0
+    ]
+   },
+   "G2_tune": 0.543440547588703,
+   "S_tune": 0.5106374733496095
+  }
+ }
+}

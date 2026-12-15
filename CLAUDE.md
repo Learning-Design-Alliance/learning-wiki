@@ -499,7 +499,10 @@ cannot answer today, so the tool falls back to keywords, markers or regexes ther
     did nothing for recommend and exemplar questions because only 18 of 6,889 designs link one of the 54 patterns.
     The maintainer's order (2026-12-14): mine patterns from designs and strategies and link designs to them before
     any re-run. **Done 2026-12-15:** 76 mined patterns written (`write_mined_patterns.py`) and 873 designs linked
-    (`link_design_patterns.py`); the re-test is pre-registered in `eval/search/graph-relinked/`.
+    (`link_design_patterns.py`). The pre-registered re-test on fresh queries (`eval/search/graph-relinked/`)
+    **confirmed the kind filter** (exemplars +0.50 nDCG@10, recommendations +0.10, routed by one model call that was
+    99% right) and **again found no gain from graph expansion**, even with the links in place and used. Proposed: route
+    and filter by kind in `mcp_server.py` search; keep graph expansion out of ranking. Not applied.
 
 ---
 

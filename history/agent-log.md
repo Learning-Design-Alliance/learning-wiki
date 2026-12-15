@@ -5,6 +5,19 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-15 · Search re-test on the relinked wiki: the kind filter is confirmed, graph expansion is not
+
+The pre-registered re-test (`eval/search/graph-relinked/`) ran the graph-task study's code on the wiki after the 76
+mined patterns and 873 new design-pattern links: the first study's 160 queries became the tune set, 80 new queries
+written before any ranking were the test set, and every list was filtered to the kinds the routed family asks for.
+**Keeping to the asked-for kinds is supported** for exemplar questions (+0.504 nDCG@10 [0.430, 0.575]) and
+recommendations (+0.099 [0.066, 0.132]), Holm-adjusted. **Graph expansion is not**, for recommend (+0.012), exemplar
+(−0.014) or evidence questions (+0.020 [−0.000, 0.044]). Unlike the first study, the graph did use the new links
+(tuning gave the design-pattern edge full weight for exemplars, and it filled 49 of 200 top-10 slots), but the designs
+it brought in were judged no better than those embedding search already found; two thirds of judged-relevant
+exemplars still link no pattern. Recommendation: ship routing plus the kind filter, keep the links for navigation and
+course building, not ranking. Second judge kappa 0.796. About $6.60.
+
 ## 2026-12-15 · 76 patterns mined from the designs, and 873 designs linked to the patterns they use
 
 The graph-task study found the wiki had 54 patterns and 18 of 6,889 designs linking one, so nothing connected a

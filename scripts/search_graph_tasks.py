@@ -548,7 +548,7 @@ def check_grade(txt):
     return {"grade": g, "direction": di}
 
 
-def judge_items(items, model, out_path, workers=8):
+def judge_items(items, model, out_path, workers=int(os.environ.get("JUDGE_WORKERS", "8"))):
     docs = {d["id"]: d for d in load_docs()}
     qmap = {q["id"]: q for q in queries()}
     tpl = (PROMPTS / "judge.txt").read_text()
@@ -859,6 +859,9 @@ def found_by(q, rank, params, routing, g2):
 
 def cmd_agree(_):
     prim = [r for r in read_ndjson(STUDY / "judgments.ndjson") if r["grade"] is not None]
+    if RELINKED:  # the re-test samples only the pairs it judged, not those carried over from the first study
+        old = {(r["query_id"], r["page"]) for r in read_ndjson(ROOT / "eval/search/graph-tasks/judgments.ndjson")}
+        prim = [r for r in prim if (r["query_id"], r["page"]) not in old]
     rng = random.Random(SEED)
     sample = [r for r in prim if rng.random() < 0.15]
     have = {(r["query_id"], r["page"]) for r in read_ndjson(STUDY / "judgments-second.ndjson")}
@@ -1062,13 +1065,45 @@ def cmd_answers(_):
     print(json.dumps(summary, indent=1))
 
 
+# ---------------------------------------------------------------- embed (the re-test builds its own)
+
+
+def cmd_embed(_):
+    """Page text exactly as study 1 builds it (search_signals.cmd_docs), every page and query embedded with
+    qwen3-embedding-8b through the API, and the wiki's link state recorded in wiki-state.json."""
+    import numpy as np
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import search_signals as ss
+    RUNS.mkdir(parents=True, exist_ok=True)
+    ss.RUNS = RUNS
+    ss.cmd_docs(None)
+    docs = load_docs()
+    t0 = time.time()
+    v = ss.embed_api([d["text"] for d in docs])
+    np.save(RUNS / "emb.npy", v.astype("float32"))
+    qv = ss.embed_api([q["query"] for q in queries()], query=True)
+    np.save(RUNS / "qemb.npy", np.asarray(qv, dtype="float32"))
+    meta = {"model": ss.API_MODEL, "pages": len(docs), "seconds": round(time.time() - t0),
+            "cost_usd": round(getattr(ss.embed_api, "cost", 0.0), 4)}
+    (RUNS / "emb.json").write_text(json.dumps(meta))
+    linked = 0
+    for f in (ROOT / "designs").glob("*.md"):
+        t = f.read_text(encoding="utf-8", errors="replace")
+        if "## Patterns Used" in t and "../patterns/" in t.split("## Patterns Used", 1)[1].split("\n## ")[0]:
+            linked += 1
+    state = {"pages": len(docs), "patterns": sum(1 for d in docs if d["type"] == "pattern"),
+             "designs": sum(1 for d in docs if d["type"] == "design"), "designs_linking_a_pattern": linked}
+    (STUDY / "wiki-state.json").write_text(json.dumps(state, indent=1) + "\n")
+    print(meta, state)
+
+
 # ---------------------------------------------------------------- main
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name, fn in (("draw", cmd_draw), ("route", cmd_route), ("graph", cmd_graph), ("rank", cmd_rank),
+    for name, fn in (("draw", cmd_draw), ("embed", cmd_embed), ("route", cmd_route), ("graph", cmd_graph), ("rank", cmd_rank),
                      ("judge", cmd_judge), ("tune", cmd_tune), ("score", cmd_score), ("agree", cmd_agree),
                      ("marker-check", cmd_marker_check), ("answers", cmd_answers)):
         sp_ = sub.add_parser(name)
